@@ -276,6 +276,16 @@ dialog.gd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .cost .tot td{font-weight:500;border-top:1px solid var(--ink);border-bottom:0}
 .pa{display:flex;gap:8px;flex-wrap:wrap}
 .pa .add{flex:1 1 200px}
+.rtk{display:inline-block;font-size:12px;color:var(--mut);border:1px solid var(--bd);border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.rtk.c{color:var(--acc);border-color:color-mix(in srgb,var(--acc) 35%,var(--bd))}
+.rtempty{border:1px dashed var(--bd);border-radius:16px;padding:28px;text-align:center;color:var(--mut);grid-column:1/-1}
+.rtempty button{margin-top:12px}
+.rth{margin:36px 0 12px;font-size:18px}
+.rtmini{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.rtmini article{border:1px solid var(--bd);border-radius:14px;padding:16px}
+.rtmini p{font-size:14px;color:var(--mut);margin:6px 0 12px}
+.days li.ec .dd{color:var(--ink)}
+.days li.ec b::before{content:'◐ ';color:var(--acc)}
 .recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
 .rec{display:flex;flex-direction:column;padding:0;overflow:hidden}
 .rd{padding:18px 20px 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
@@ -426,9 +436,10 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <div data-tab="roteiros" hidden>
 <section class="band propband">
  <div class="wrap">
-  <h2>Duas viagens já montadas</h2>
-  <p class="note" style="margin-top:6px">Roteiros dia a dia com custos estimados para os dois. Já entraram no plano; toquem no botão para tirar.</p>
+  <h2>Nossos roteiros</h2>
+  <p class="note" style="margin-top:6px" id="rtsum">Um roteiro dia a dia para cada viagem do plano, com custos estimados para os dois. Muda sozinho quando vocês escolhem ou trocam um destino.</p>
   <div class="props" id="props"></div>
+  <div id="propx"></div>
  </div>
 </section>
 </div>
@@ -852,20 +863,57 @@ function renderEcl(){
  +`<p class="credits" style="grid-column:1/-1">Fotos do Wikimedia Commons: ${ECL.flatMap(o=>o.ph).map(p=>`<a href="https://commons.wikimedia.org/wiki/File:${p[3]}">${esc(p[1])}</a> (${p[2]})`).join(', ')}. Duração da totalidade calculada para o centro de cada lugar; muda alguns segundos conforme a praia.</p>`;
 }
 $('#ecl').addEventListener('click',e=>{const g=e.target.closest('[data-gn]');if(g){const el=g.previousElementSibling,w=el.clientWidth;el.scrollTo({left:el.scrollLeft+w>=el.scrollWidth-2?0:el.scrollLeft+w,behavior:'smooth'});return}const b=e.target.closest('[data-e]');if(b)togglePlan('eclipse',0,ECL[+b.dataset.e].d)});
-function renderProps(){
- $('#props').innerHTML=PROP.map((o,k)=>{const w=win(o.w),v=w.v[o.v],s=stats(v),dd=dest(o.d),on=inPlanQ(o.w,o.v,o.d);
-  const cs=o.cost.map(c=>[c[0],c[1]==='fl'?price(dd,w)*2:c[1]]),tot=cs.reduce((t,c)=>t+c[1],0);
-  return`<article class="prop"><header><h3>${esc(o.t)}</h3><p>${esc(w.n)} · ${fmt(s.a)} → ${fmt(s.b)} · <b>${s.off} dias</b> por ${s.vac} de férias</p></header>
-  <p class="why">${esc(o.why)}</p>
-  <ol class="days">${o.days.map(x=>`<li><span class="dd">${fmt(P(x[0]))}</span><div><b>${esc(x[1])}</b><p>${esc(x[2])}</p></div></li>`).join('')}</ol>
-  <table class="cost"><tbody>${cs.map(c=>`<tr><td>${esc(c[0])}</td><td class="n">~€${c[1].toLocaleString('pt-BR')}</td></tr>`).join('')}<tr class="tot"><td>Total estimado, sem comida e passeios</td><td class="n">~€${tot.toLocaleString('pt-BR')}</td></tr></tbody></table>
-  <p class="links">Ver voos reais: ${o.links.map(l=>`<a href="${l[1]}">${esc(l[0])}</a>`).join(' · ')}</p>
-  <p class="note">${esc(o.note)}</p>
-  <div class="pa"><button class="add ${on?'off':''}" data-p="${k}">${on?'No plano: toque para tirar':'Pôr no nosso plano'}</button><button class="mapb" data-m="${k}">Ver no mapa</button></div></article>`}).join('');
+const NIGHT=[0,80,120,170];
+const iname=t=>t.split(':')[0].trim(),idesc=t=>t.includes(':')?t.slice(t.indexOf(':')+1).trim().replace(/^./,c=>c.toUpperCase()):'';
+const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+function autoTrip(w,pv,dn){
+ const v=w.v[Math.min(pv,w.v.length-1)],s=stats(v),dd=dest(dn),g=GUIDE[dn]||{},ec=w.id==='eclipse'?ECL.find(e=>e.d===dn):null;
+ const n=Math.round((s.b-s.a)/864e5)+1,h=dd[4],long=h>=7,F=(g.fazer||[]).slice(),C=(g.comer||[]).slice(),days=[];
+ const hs=String(h).replace('.',','),c1=g.wiki?g.wiki[0]:dn;
+ days.push([key(s.a),`Barcelona → ${c1}`,`Voo de cerca de ${hs} h${long?', chegando provavelmente no dia seguinte pelo fuso':''}.`+(!long&&F.length&&n>2?` No fim do dia: ${iname(F.shift())}.`:'')+(g.base?` Onde ficar: ${g.base}`:'')]);
+ const mid=[];for(let i=1;i<n-1;i++)mid.push(addD(s.a,i));
+ const ecDay=ec?mid.findIndex(d=>key(d)==='2027-08-02'):-1;
+ const slots=mid.length-(ecDay>=0?1:0),per=slots&&F.length>slots?Math.min(2,Math.ceil(F.length/slots)):1;
+ let free=null;const flush=()=>{if(!free)return;const[a,b]=free;days.push([key(a),a===b?'Dia livre':`${Math.round((b-a)/864e5)+1} dias livres`,'Para repetir o que mais gostaram, fazer um bate-volta ou só descansar.',a===b?null:b]);free=null};
+ mid.forEach((d,i)=>{
+  if(i===ecDay){flush();days.push([key(d),'Dia do eclipse',`Totalidade de ${ec.tot} por volta das ${ec.hr} (hora local). Acordem cedo e garantam um lugar com o horizonte livre a leste.`,null,'ec']);return}
+  if(F.length){flush();const it=F.splice(0,per);days.push([key(d),it.map(iname).join(' e '),it.map(t=>idesc(t)).filter(Boolean).join('. ')+(C.length&&!it.some(t=>/comer|mercado|comida/i.test(t))?'. Para comer: '+iname(C.shift())+'.':'.')]);return}
+  if(C.length){flush();const c=C.shift();days.push([key(d),'Dia livre e comida local',`Sem roteiro fixo. Vale provar ${iname(c)}${idesc(c)?' ('+idesc(c)+')':''}.`]);return}
+  if(free)free[1]=d;else free=[d,d];
+ });
+ flush();
+ const left=F.splice(0);if(n>1)days.push([key(s.b),`${c1} → Barcelona`,`Voo de volta${left.length===1?'; se der tempo antes, '+iname(left[0]):''}.`]);
+ const fl=price(dd,w)*2,cost=ec?ec.cost.map(c=>[c[0]+(c[1]==='fl'?', os dois':''),c[1]==='fl'?fl:c[1]]):[['Voos BCN ⇄ '+(g.wiki?g.wiki[0]:dn)+', os dois',fl],[`Hotel: ${n-1} ${n-1>1?'noites':'noite'}, cerca de €${NIGHT[g.custo||2]} por noite`,(n-1)*NIGHT[g.custo||2]]];
+ const ia=(PR[dn]||[])[0],q=encodeURIComponent(`Flights from BCN to ${ia||dn} on ${key(s.a)} through ${key(s.b)} 2 adults`);
+ const links=(ia?[['Skyscanner',`https://www.skyscanner.es/transporte/vuelos/bcn/${ia.toLowerCase()}/${ymd(s.a)}/${ymd(s.b)}/?adultsv2=2`]]:[]).concat([['Google Flights','https://www.google.com/travel/flights?q='+q],['Hotéis nessas datas',hotelUrl(dd,s)]]);
+ return{w:w.id,v:pv,d:dn,t:ec?`Eclipse em ${dn}`:dn,why:g.sobre||dd[8],days,cost,links,note:[left.length>1?'Se sobrar tempo: '+left.map(iname).join(', ')+'.':'',ec?ec.x:'',g.mover,g.dica,g.dias?'O guia sugere: '+g.dias:''].filter(Boolean).join(' '),auto:1};
 }
-$('#props').addEventListener('click',e=>{const b=e.target.closest('[data-p],[data-m]');if(!b)return;const o=PROP[+(b.dataset.p??b.dataset.m)];
- if(b.dataset.p!==undefined){togglePlan(o.w,o.v,o.d);return}
- st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.seen=st.seen.filter(c=>!ctry(dest(o.d)).includes(c));st.sel=o.d;save();render();go('destinos')});
+function tripCard(o,k,pl){const w=win(o.w),v=w.v[Math.min(o.v,w.v.length-1)],s=stats(v),dd=dest(o.d);
+ const cs=o.cost.map(c=>[c[0],c[1]==='fl'?price(dd,w)*2:c[1]]),tot=cs.reduce((t,c)=>t+c[1],0);
+ return`<article class="prop"><header><span class="rtk ${o.auto?'':'c'}">${o.auto?'Montado a partir do guia':'Montado pelo Claude'}</span><h3>${esc(o.t)}</h3><p>${esc(w.n)} · ${fmt(s.a)} → ${fmt(s.b)} · <b>${s.off} dias</b> por ${s.vac} de férias</p></header>
+  <p class="why">${esc(o.why)}</p>
+  <ol class="days">${o.days.map(x=>`<li${x[4]?` class="${x[4]}"`:''}><span class="dd">${x[3]?`${P(x[0]).getDate()}–${x[3].getDate()} ${MES[x[3].getMonth()]}`:fmt(P(x[0]))}</span><div><b>${esc(x[1])}</b><p>${esc(x[2])}</p></div></li>`).join('')}</ol>
+  <table class="cost"><tbody>${cs.map(c=>`<tr><td>${esc(c[0])}</td><td class="n">~€${c[1].toLocaleString('pt-BR')}</td></tr>`).join('')}<tr class="tot"><td>Total estimado, sem comida e passeios</td><td class="n">~€${tot.toLocaleString('pt-BR')}</td></tr></tbody></table>
+  <p class="links">${o.links.map(l=>`<a href="${l[1]}">${esc(l[0])}</a>`).join(' · ')}</p>
+  ${o.note?`<p class="note">${esc(o.note)}</p>`:''}
+  <div class="pa">${pl?`<button class="add off" data-rx="${o.w}">No plano: toque para tirar</button><button class="mapb" data-rs="${o.w}">Trocar destino</button>${GUIDE[o.d]?`<button class="mapb" data-rg="${esc(o.d)}">Guia completo</button>`:''}`:`<button class="add" data-p="${k}">Pôr no nosso plano</button><button class="mapb" data-m="${k}">Ver no mapa</button>`}</div></article>`}
+function renderProps(){
+ const T=WIN.filter(w=>st.plan[w.id]&&dest(st.plan[w.id].d)).map(w=>{const p=st.plan[w.id];return PROP.find(o=>o.w===w.id&&o.d===p.d&&o.v===Math.min(p.v,w.v.length-1))||autoTrip(w,p.v,p.d)}).sort((a,b)=>P(a.days[0][0])-P(b.days[0][0]));
+ $('#props').innerHTML=T.length?T.map(o=>tripCard(o,-1,1)).join(''):`<div class="rtempty">Nenhuma viagem no plano ainda. Escolham uma ponte e um destino, e o roteiro aparece aqui.<br><button class="add" data-rgo="destinos">Escolher um destino</button></div>`;
+ $('#rtsum').textContent=T.length?`${T.length} ${T.length>1?'viagens':'viagem'} no plano, com roteiro dia a dia e custos estimados para os dois. Muda sozinho quando vocês escolhem ou trocam um destino.`:'Um roteiro dia a dia para cada viagem do plano. Muda sozinho quando vocês escolhem ou trocam um destino.';
+ const rest=PROP.map((o,k)=>[o,k]).filter(([o])=>!T.includes(o)),ex=st.ex.filter(x=>x.t);
+ $('#propx').innerHTML=(ex.length?`<h3 class="rth">Também no calendário</h3><p class="note">${ex.map(x=>`${esc(x.t)} (${fmt(P(x.a))} → ${fmt(P(x.b))}, ${esc(WHO[exWho(x)])})`).join(' · ')}</p>`:'')
+  +(rest.length?`<h3 class="rth">Ideias prontas que não estão no plano</h3><div class="rtmini">${rest.map(([o,k])=>{const w=win(o.w),s=stats(w.v[o.v]),cur=st.plan[o.w];return`<article><b>${esc(o.t)}</b><p>${esc(w.n)} · ${fmt(s.a)} → ${fmt(s.b)}${cur?` · substitui ${esc(cur.d)}`:''}</p><div class="pa"><button class="add" data-p="${k}">Pôr no plano</button><button class="mapb" data-m="${k}">Ver no mapa</button></div></article>`}).join('')}</div>`:'');
+}
+function rtClick(e){const b=e.target.closest('button');if(!b)return;const D_=b.dataset;
+ if(D_.rx){delete st.plan[D_.rx];save();render();return}
+ if(D_.rs){const p=st.plan[D_.rs];st.w=D_.rs;st.v[D_.rs]=p.v;st.sel=p.d;save();render();go('destinos');return}
+ if(D_.rg){openGuide(D_.rg);return}
+ if(D_.rgo){go(D_.rgo);return}
+ const o=PROP[+(D_.p??D_.m)];if(!o)return;
+ if(D_.p!==undefined){togglePlan(o.w,o.v,o.d);return}
+ st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.seen=st.seen.filter(c=>!ctry(dest(o.d)).includes(c));st.sel=o.d;save();render();go('destinos')}
+$('#props').addEventListener('click',rtClick);$('#propx').addEventListener('click',rtClick);
 function addSeen(c){c=c.trim();if(c&&!st.seen.includes(c))st.seen.push(c);st.sel=null;save();render()}
 function renderSeen(){$('#seenc').textContent=`Já conhecemos (${st.seen.length}): `+(st.seen.join(', ')||'nenhum');$('#seen').innerHTML=st.seen.map(c=>`<button data-un="${esc(c)}" aria-label="Voltar a mostrar ${esc(c)}">${esc(c)} ×</button>`).join('')||'<span class="note">ninguém ainda</span>';
  document.querySelectorAll('#sort button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===st.sort))}
