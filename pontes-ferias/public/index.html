@@ -879,7 +879,9 @@ $('#list').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(
 
 const GUIDE=/*GUIDE*/{};
 const WK={};
-function wiki(t){if(WK[t])return WK[t];return WK[t]=fetch('https://pt.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t.replace(/ /g,'_'))).then(r=>r.ok?r.json():null).then(j=>j&&j.type!=='disambiguation'?{t:j.title,x:j.extract,img:(j.originalimage&&j.originalimage.width<=2400?j.originalimage.source:null)||j.thumbnail?.source?.replace(/\/\d+px-/,'/960px-'),url:j.content_urls?.desktop?.page}:null).catch(()=>null)}
+const WP='https://pt.wikipedia.org/';
+const wsum=t=>fetch(WP+'api/rest_v1/page/summary/'+encodeURIComponent(t.replace(/ /g,'_'))).then(r=>r.ok?r.json():null).then(j=>j&&j.type!=='disambiguation'&&j.extract?{t:j.title,x:j.extract,img:(j.originalimage&&j.originalimage.width<=2400?j.originalimage.source:null)||j.thumbnail?.source?.replace(/\/\d+px-/,'/960px-'),url:j.content_urls?.desktop?.page}:null).catch(()=>null);
+function wiki(t){if(WK[t])return WK[t];return WK[t]=wsum(t).then(r=>r||fetch(WP+'w/rest.php/v1/search/title?limit=1&q='+encodeURIComponent(t.replace(/\s*\(.*\)/,''))).then(x=>x.ok?x.json():null).then(j=>j&&j.pages&&j.pages[0]?wsum(j.pages[0].key):null).catch(()=>null))}
 const wtitles=d=>(GUIDE[d[0]]&&GUIDE[d[0]].wiki)||[d[0]];
 const fusoTxt=f=>f===0?'Mesmo horário':(f>0?'+':'−')+String(Math.abs(f)).replace('.',',')+' h';
 const custoTxt=c=>['','Mais barato','Parecido','Mais caro'][c]||'—';
