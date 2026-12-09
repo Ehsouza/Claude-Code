@@ -47,8 +47,9 @@ button{cursor:pointer}
 .sync.err{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 40%,transparent)}
 .hbud{font-size:13px;font-weight:500;color:var(--acc)!important;background:var(--tint);border:1px solid transparent;border-radius:999px;padding:5px 12px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .hbud.over{color:var(--warn)!important;border-color:var(--warn)}
+.tabs a.tdrag{background:var(--tint);color:var(--acc);border-radius:10px;transform:scale(1.06);box-shadow:0 4px 14px rgb(0 0 0/.15)}.tabs.tdragging a:not(.tdrag){opacity:.7}
 .tabs{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px);display:flex;gap:4px;overflow-x:auto}
-.tabs a{padding:12px 10px 11px;color:var(--mut);font-size:14px;font-weight:500;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:pan-x;padding:12px 10px 11px;color:var(--mut);font-size:14px;font-weight:500;border-bottom:2px solid transparent;white-space:nowrap}
 .tabs a:hover{color:var(--ink)}
 .tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc)}
 .tabs .sm{display:none}
@@ -1895,7 +1896,21 @@ function renderHol(){$('#hol tbody').innerHTML=HOL.map(h=>{const d=P(h[0]),we=d.
 renderHol();
 
 const TABS=['pontes','destinos','roteiros','claude','plano','diario','feriados'];
-function show(t){if(!TABS.includes(t))t='pontes';document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.setAttribute('aria-current',a.dataset.go===t?'page':'false'))}
+// ordem das abas: fica neste aparelho; segurar uma aba e arrastar muda a ordem
+const TABO=()=>{const o=(st.tabo||[]).filter(t=>TABS.includes(t));return[...o,...['diario',...TABS].filter((t,i,a)=>a.indexOf(t)===i&&!o.includes(t))]};
+function applyTabs(){const n=$('.tabs');TABO().forEach(t=>{const a=n.querySelector(`[data-go="${t}"]`);if(a)n.appendChild(a)})}
+applyTabs();
+(()=>{const n=$('.tabs');let tm=null,drag=null,sx=0,sy=0,eat=false;
+ n.querySelectorAll('[data-go]').forEach(a=>{a.title='Segure e arraste para mudar a ordem das abas';a.draggable=false});n.addEventListener('dragstart',e=>e.preventDefault());
+ const end=()=>{clearTimeout(tm);tm=null;if(drag){drag.classList.remove('tdrag');n.classList.remove('tdragging');st.tabo=[...n.querySelectorAll('[data-go]')].map(a=>a.dataset.go);save();drag=null;eat=true;setTimeout(()=>eat=false,350)}};
+ n.addEventListener('pointerdown',e=>{const a=e.target.closest('[data-go]');if(!a)return;sx=e.clientX;sy=e.clientY;clearTimeout(tm);tm=setTimeout(()=>{drag=a;a.classList.add('tdrag');n.classList.add('tdragging');if(navigator.vibrate)navigator.vibrate(15)},450)});
+ n.addEventListener('pointermove',e=>{if(!drag){if(tm&&Math.hypot(e.clientX-sx,e.clientY-sy)>8){clearTimeout(tm);tm=null}return}
+  e.preventDefault();const o=document.elementFromPoint(e.clientX,e.clientY),b=o&&o.closest('.tabs [data-go]');if(!b||b===drag)return;const r=b.getBoundingClientRect();n.insertBefore(drag,e.clientX<r.left+r.width/2?b:b.nextSibling)});
+ n.addEventListener('touchmove',e=>{if(drag)e.preventDefault()},{passive:false});
+ ['pointerup','pointercancel'].forEach(k=>addEventListener(k,end));
+ n.addEventListener('contextmenu',e=>{if(e.target.closest('[data-go]'))e.preventDefault()});
+ n.addEventListener('click',e=>{if(eat){e.preventDefault();e.stopImmediatePropagation()}},true)})();
+function show(t){if(!TABS.includes(t))t=TABO()[0];document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.setAttribute('aria-current',a.dataset.go===t?'page':'false'))}
 function go(t){show(t);try{if(location.hash!=='#'+t)history.replaceState(null,'','#'+t)}catch(e){}window.scrollTo(0,0)}
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(a){e.preventDefault();go(a.dataset.go);if(a.dataset.focus){const f=$('#'+a.dataset.focus);f.scrollIntoView({block:'center'});f.focus()}}});
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
