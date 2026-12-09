@@ -305,19 +305,20 @@ button.stp{background:none;cursor:pointer;font-family:inherit}
 #dmap .sph{fill:var(--ocean);stroke:none}
 #dmap path{fill:var(--land);stroke:var(--brd);stroke-width:.5}
 #dmap path.on,#dmap circle.on{fill:var(--acc)}
-#dmap path.sn,#dmap circle.sn{fill:color-mix(in srgb,var(--acc) 30%,var(--land))}
-#dmap path.bo,#dmap circle.bo{fill:color-mix(in srgb,var(--acc) 62%,var(--land))}
-.dleg i.bo{background:color-mix(in srgb,var(--acc) 62%,var(--land))}
+:root{--kedu:light-dark(#a5d2f7,#3f78a8);--kchi:light-dark(#f7b8cf,#a5506f);--kdois:light-dark(#c4a8ef,#6f56a8)}
+#dmap path.sn,#dmap circle.sn,.dleg i.sn,#dmap path.se,#dmap circle.se,.dleg i.se{fill:var(--kedu);background:var(--kedu)}
+#dmap path.sk,#dmap circle.sk,.dleg i.sk{fill:var(--kchi);background:var(--kchi)}
+#dmap path.bo,#dmap circle.bo,.dleg i.bo{fill:var(--kdois);background:var(--kdois)}
 #dmap path.arc{fill:none;stroke:var(--acc2);stroke-width:1;stroke-dasharray:3 3;opacity:.8}
 #dmap .hm{fill:var(--acc2)}
 .dleg{display:flex;flex-wrap:wrap;gap:6px 16px;padding:8px 14px;font-size:13px;color:var(--mut);background:var(--bg);border-top:1px solid var(--bd);margin:0}
 .dleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--acc);vertical-align:-1px}
-.dleg i.sn{background:color-mix(in srgb,var(--acc) 30%,var(--land))}
 .dpass{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .stp{display:inline-flex;align-items:center;gap:6px;border:1.5px dashed var(--acc);color:var(--acc);border-radius:10px;padding:4px 10px;font-size:14px;font-weight:500;transform:rotate(-1.5deg)}
 .stp:nth-child(2n){transform:rotate(1.5deg)}
-.stp.sn{border-color:var(--bd);color:var(--mut);font-weight:400}
-.stp.bo{border-style:dotted;border-color:color-mix(in srgb,var(--acc) 60%,var(--bd));color:color-mix(in srgb,var(--acc) 75%,var(--ink));font-weight:400}
+.stp.sn{border-color:var(--kedu);color:var(--mut);font-weight:400}
+.stp.sk{border-color:var(--kchi)}
+.stp.bo{border-style:dotted;border-color:var(--kdois);color:var(--mut);font-weight:400}
 .fl{width:20px;height:14px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1px var(--bd);vertical-align:-2px}
 .drank{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
 .rkb{border:1px solid var(--bd);border-radius:14px;padding:14px 16px}
@@ -910,7 +911,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <div class="dmapw"><div class="dmbox"><svg id="dmap" viewBox="0 40 960 420" role="img" aria-label="Mapa dos países visitados. Clique num país para ver as viagens."></svg>
    <div class="dmz"><button type="button" data-dz="1.6" aria-label="Aproximar">+</button><button type="button" data-dz="0.625" aria-label="Afastar">−</button><button type="button" data-dz="0" aria-label="Ver o mundo todo">⟲</button></div>
    <div class="dmtip" id="dmtip" hidden></div><div class="dpop" id="dpop" hidden></div></div>
-   <p class="dleg"><span><i class="pin"></i>Viagem (cor pela nota)</span><span><i class="on"></i>Fomos juntos</span><span><i class="bo"></i>Os dois já conhecem</span><span><i class="sn"></i>Só um conhece</span><span class="note">Clique num país · arraste e use a roda ou os dedos para dar zoom</span></p></div>
+   <p class="dleg"><span><i class="pin"></i>Viagem (cor pela nota)</span><span><i class="on"></i>Fomos juntos</span><span><i class="bo"></i>Os dois já conhecem</span><span><i class="se"></i>Só <span id="dlgE">Edu</span> conhece</span><span><i class="sk"></i>Só <span id="dlgK">Chiara</span> conhece</span><span class="note">Clique num país · arraste e use a roda ou os dedos para dar zoom</span></p></div>
   <h3 class="rth">Passaporte</h3><p class="note" id="dpassn"></p>
   <div class="dpass" id="dpass"></div>
   <h3 class="rth">Conquistas</h3><p class="note" id="dachn"></p>
@@ -1944,10 +1945,10 @@ function tripCard2(z){
   <label class="fld">Quanto gastaram, os dois (€)<input data-f="sp" type="number" inputmode="numeric" min="0" value="${z.sp??''}" placeholder="${est?'estimativa: '+est:''}"></label>${est&&z.sp?`<p class="note">O app estimou ~€${est.toLocaleString('pt-BR')} (voo e hotel). ${z.sp>est?`Gastaram €${(z.sp-est).toLocaleString('pt-BR')} a mais`:`Gastaram €${(est-z.sp).toLocaleString('pt-BR')} a menos`}, contando tudo.</p>`:''}
   <p><button class="lnk" data-del>Apagar esta viagem</button></p>
  </details></article>`}
-function diaryMap(vis,seen,pts,both){both=both||new Set();
+function diaryMap(vis,seen,pts,both,K){both=both||new Set();const sw=c=>'sn '+(K&&K.get(c)&&K.get(c).has('kiara')?'sk':'se');
  const p=window.d3&&d3.geoNaturalEarth1().scale(175).translate([480,250]);
- let h=`<path d="${MAP.sphere}" class="sph"/>`+CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}" class="${vis.has(c[0])?'on':both.has(c[0])?'bo':seen.has(c[0])?'sn':''}${DSEL===c[0]?' sel':''}"></path>`).join('');
- if(p){CT.filter(c=>!c[2]&&c[3]!=null&&(vis.has(c[0])||seen.has(c[0])||both.has(c[0]))).forEach(c=>{const[x,y]=p([c[4],c[3]]);h+=`<circle cx="${x}" cy="${y}" r="4" data-c="${esc(c[0])}" class="sc ${vis.has(c[0])?'on':both.has(c[0])?'bo':'sn'}"></circle>`});
+ let h=`<path d="${MAP.sphere}" class="sph"/>`+CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}" class="${vis.has(c[0])?'on':both.has(c[0])?'bo':seen.has(c[0])?sw(c[0]):''}${DSEL===c[0]?' sel':''}"></path>`).join('');
+ if(p){CT.filter(c=>!c[2]&&c[3]!=null&&(vis.has(c[0])||seen.has(c[0])||both.has(c[0]))).forEach(c=>{const[x,y]=p([c[4],c[3]]);h+=`<circle cx="${x}" cy="${y}" r="4" data-c="${esc(c[0])}" class="sc ${vis.has(c[0])?'on':both.has(c[0])?'bo':sw(c[0])}"></circle>`});
   const gp=d3.geoPath(p);pts.forEach(q=>{h+=`<path class="arc" d="${gp({type:'LineString',coordinates:[[HOME[1],HOME[0]],[q[1],q[0]]]})}"/>`});
   const[bx,by]=p([HOME[1],HOME[0]]);h+=`<rect class="hm" x="${bx-4}" y="${by-4}" width="8" height="8"/>`;
   (DPINS||[]).forEach(z=>{const q=tCoord(z);if(!q)return;const[x,y]=p([q[1],q[0]]),a=avg(z);h+=`<circle class="pin ${a==null?'nr':a>=8?'hi':a>=6?'md':'lo'}" data-pz="${z.id}" cx="${x}" cy="${y}" r="5"></circle>`})}
@@ -1978,8 +1979,8 @@ function renderDiary(){
  const pts=TJ.map(tCoord).filter(Boolean),km=Math.round(pts.reduce((s,q)=>s+2*gcd(HOME,q),0)),days=TJ.reduce((s,z)=>s+tDays(z),0);
  const cont=new Set([...vis].map(contOf).filter(Boolean));
  $('#dstats').innerHTML=[[TJ.length,TJ.length===1?'viagem juntos':'viagens juntos'],[vis.size,vis.size===1?'país':'países'],[cont.size,cont.size===1?'continente':'continentes'],[days,'dias viajando'],[km.toLocaleString('pt-BR'),'km voados'],[(km/40075).toFixed(1).replace('.',','),'voltas ao mundo']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
- $('#dmap').innerHTML=diaryMap(visM,seenM,TJm.map(tCoord).filter(Boolean),bothM);dmScale();if(DSEL||DSELZ)dPopRender();
- $('#dpass').innerHTML=vis.size||seen.size||both.size?[...vis].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp" data-stc="${esc(c)}">${flag(c)}${esc(c)}</button>`).join('')+[...both].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp bo" data-stc="${esc(c)}" title="Os dois já conhecem, mas não foram juntos">${flag(c)}${esc(c)}</button>`).join('')+[...seen].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>{const w=[...KN.get(c)][0];return`<button type="button" class="stp sn" data-stc="${esc(c)}" title="Só ${esc(pname(w))} conhece">${flag(c)}${esc(c)}</button>`}).join(''):'<span class="note">Os carimbos aparecem aqui conforme vocês registram viagens.</span>';
+ $('#dmap').innerHTML=diaryMap(visM,seenM,TJm.map(tCoord).filter(Boolean),bothM,KM);$('#dlgE').textContent=pname('eu');$('#dlgK').textContent=pname('kiara');dmScale();if(DSEL||DSELZ)dPopRender();
+ $('#dpass').innerHTML=vis.size||seen.size||both.size?[...vis].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp" data-stc="${esc(c)}">${flag(c)}${esc(c)}</button>`).join('')+[...both].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp bo" data-stc="${esc(c)}" title="Os dois já conhecem, mas não foram juntos">${flag(c)}${esc(c)}</button>`).join('')+[...seen].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>{const w=[...KN.get(c)][0];return`<button type="button" class="stp sn${w==='kiara'?' sk':''}" data-stc="${esc(c)}" title="Só ${esc(pname(w))} conhece">${flag(c)}${esc(c)}</button>`}).join(''):'<span class="note">Os carimbos aparecem aqui conforme vocês registram viagens.</span>';
  $('#dpassn').textContent=`${vis.size} de 195 países juntos (${(vis.size/195*100).toFixed(1).replace('.',',')}% do mundo)${both.size?` · ${both.size} que os dois já conhecem`:''}${seen.size?` · ${seen.size} que só um conhece`:''}`;
  // ranking
  const rated=T.filter(z=>avg(z)!=null);
