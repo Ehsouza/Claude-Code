@@ -2263,10 +2263,13 @@ function setSync(k,detail){const b=$('#sync');b.hidden=false;b.className='sync '
  const r=await fetch('/__/firebase/init.json');if(!r.ok)return;const cfg=await r.json();if(!cfg||!cfg.projectId)return;
  const B='https://www.gstatic.com/firebasejs/10.12.2/';
  const [A,AU,FS]=await Promise.all(['firebase-app.js','firebase-auth.js','firebase-firestore.js'].map(f=>import(B+f)));
- const app=A.initializeApp(cfg),auth=AU.getAuth(app),db=FS.getFirestore(app),ref=FS.doc(db,'planos','compartilhado');
+ const app=A.initializeApp(cfg),auth=AU.getAuth(app),db=FS.getFirestore(app),ref=FS.doc(db,'planos','compartilhado'),pub=FS.doc(db,'publico','estado');
+ // cópia pública (sem e-mail) para um navegador novo abrir atualizado antes do login; precisa da regra /publico nas regras do Firestore
+ let pubJ='';const pubPush=j=>{if(j===pubJ)return;pubJ=j;FS.setDoc(pub,{json:j,at:Date.now()}).catch(e=>console.warn('cópia pública não salva',e.code))};
+ if(!HADLOCAL)FS.getDoc(pub).then(d=>{if(!d.exists()||REMOTE_SEEN)return;const o=JSON.parse(d.data().json||'null');if(!o)return;applyShared(o);try{localStorage.setItem('pontes2027',JSON.stringify(st))}catch(e){}render()}).catch(()=>{});
  let unsub=null,ready=false,applying=false,lastJ='',pushT=null;
  setSync('out');
- const push=()=>{if(!ready||!auth.currentUser)return;lastJ=shared();setSync('saving');FS.setDoc(ref,{json:lastJ,by:auth.currentUser.email,at:Date.now()}).then(()=>setSync('ok',auth.currentUser?.email)).catch(e=>setSync('err',e.code))};
+ const push=()=>{if(!ready||!auth.currentUser)return;lastJ=shared();setSync('saving');FS.setDoc(ref,{json:lastJ,by:auth.currentUser.email,at:Date.now()}).then(()=>{setSync('ok',auth.currentUser?.email);pubPush(lastJ)}).catch(e=>setSync('err',e.code))};
  syncPush=()=>{if(!auth.currentUser||!ready||applying)return;clearTimeout(pushT);setSync('saving');pushT=setTimeout(push,500)};
  $('#sync').onclick=async()=>{
   if(auth.currentUser){if(confirm('Sair da conta '+auth.currentUser.email+'? O plano continua salvo neste aparelho.'))AU.signOut(auth);return}
@@ -2283,7 +2286,7 @@ function setSync(k,detail){const b=$('#sync');b.hidden=false;b.className='sync '
    if(!snap.exists()){push();return}
    const j=snap.data().json||'{}';
    REMOTE_SEEN=true;if(j!==lastJ){lastJ=j;applying=true;try{const o=JSON.parse(j);applyShared(o);save()}finally{applying=false}render()}
-   setSync('ok',u.email);
+   setSync('ok',u.email);pubPush(j);
   },e=>setSync('err',e.code));
  });
 }catch(e){console.warn('sync off',e)}})();
