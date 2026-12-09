@@ -788,7 +788,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <details class="busyb">
    <summary id="busys">Datas ocupadas</summary>
    <ul id="busy"></ul>
-   <form id="busyf" class="bf"><input id="bt" placeholder="O quê (ex.: casamento)" aria-label="Compromisso"><input id="ba" type="date" min="2027-01-01" max="2028-01-10" aria-label="De"><input id="bb" type="date" min="2027-01-01" max="2028-01-10" aria-label="Até"><select id="bw" aria-label="Quem"><option value="dois">os dois</option><option value="eu">eu</option><option value="kiara">Chiara</option></select><button>Adicionar</button></form>
+   <form id="busyf" class="bf"><input id="bt" placeholder="O quê (ex.: casamento)" aria-label="Compromisso"><input id="ba" type="date" min="2027-01-01" max="2028-01-10" aria-label="De"><input id="bb" type="date" min="2027-01-01" max="2028-01-10" aria-label="Até"><select id="bw" aria-label="Quem"><option value="dois">os dois</option><option value="eu">Edu</option><option value="kiara">Chiara</option></select><button>Adicionar</button></form>
   </details>
  </div>
 </section>
@@ -871,7 +871,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <div class="plan-h">
    <div><h2>Nosso plano para <span class="yr">2027</span></h2><p class="lede" id="plansum"></p></div><div class="budget">
    <div class="bh">Dias de férias de cada um</div>
-   <div class="bp"><label for="budget"><input id="mename" aria-label="Seu nome" placeholder="Seu nome" title="Escreva seu nome" style="width:120px;text-align:left" value="Eu"> <input id="budget" type="number" min="0" max="60" inputmode="numeric" value="22"></label>
+   <div class="bp"><label for="budget"><input id="mename" aria-label="Seu nome" placeholder="Seu nome" title="Escreva seu nome" style="width:120px;text-align:left" value="Edu"> <input id="budget" type="number" min="0" max="60" inputmode="numeric" value="22"></label>
    <div class="meter" id="meter"><i></i></div>
    <div class="bud-t" id="budt"></div></div>
    <div class="bp"><label for="budget2">Chiara <input id="budget2" type="number" min="0" max="60" inputmode="numeric" value="22"></label>
@@ -887,7 +887,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <div class="exbox">
    <h3>Férias já marcadas</h3>
    <p class="note">Viagens ou folgas fora das pontes, como uma viagem que já está comprada. Entram no calendário, no plano e descontam do banco de férias de quem viaja: cada um tem o seu.</p>
-   <form id="exf" class="bf"><input id="et" placeholder="O quê (ex.: viagem para Lisboa)" aria-label="Viagem ou folga"><input id="ea" type="date" min="2027-01-01" max="2028-01-31" aria-label="De" required><input id="eb" type="date" min="2027-01-01" max="2028-01-31" aria-label="Até"><select id="ew" aria-label="Quem tira as férias"><option value="dois">os dois</option><option value="eu">eu</option><option value="kiara">Chiara</option></select><button>Adicionar férias</button></form>
+   <form id="exf" class="bf"><input id="et" placeholder="O quê (ex.: viagem para Lisboa)" aria-label="Viagem ou folga"><input id="ea" type="date" min="2027-01-01" max="2028-01-31" aria-label="De" required><input id="eb" type="date" min="2027-01-01" max="2028-01-31" aria-label="Até"><select id="ew" aria-label="Quem tira as férias"><option value="dois">os dois</option><option value="eu">Edu</option><option value="kiara">Chiara</option></select><button>Adicionar férias</button></form>
   </div>
   <div class="how"><b>Como criar o alerta</b><p>Toquem em Google Flights ou Skyscanner na viagem: a busca já abre com as datas e 2 adultos. No Google Flights, entrem na conta do Google e liguem “Acompanhar preços”, que fica logo acima dos resultados. No Skyscanner, entrem na conta e toquem no sino de alerta de preço. Os dois mandam e-mail quando o preço sobe ou cai. Para Seul e Tóquio, que chega por um país e volta pelo outro, criem um alerta para a ida e outro para a volta.</p></div>
   <p style="margin-top:16px"><button class="copy" id="copy">Copiar plano</button> <span id="copied" class="note" aria-live="polite"></span></p>
@@ -1128,8 +1128,9 @@ const ymd=s=>key(s).slice(2).replace(/-/g,'');
 const BCN={hi:[14,15,17,19,22,26,29,29,26,22,17,14],rn:[5,5,5,6,6,4,2,4,6,7,6,6]};
 const VIBES=[['tudo','Tudo'],['o','Fora do óbvio'],['p','Praia'],['c','Cidade'],['n','Natureza'],['v','Neve']];
 
-let st={w:'santa',v:{},vibe:'tudo',sel:null,budget:22,budget2:22,me:'Eu',plan:{},seen:['Hungria','Sérvia'],sort:'nota',busy:[],ex:[]};
+let st={w:'santa',v:{},vibe:'tudo',sel:null,budget:22,budget2:22,me:'Edu',plan:{},seen:['Hungria','Sérvia'],sort:'nota',busy:[],ex:[]};
 try{const s=JSON.parse(localStorage.getItem('pontes2027')||'null');if(s)st=Object.assign(st,s)}catch(e){}
+if(!st.me||st.me==='Eu')st.me='Edu';
 const YEARS={2027:{HOL:HOL27,WIN:WIN27,nx:[['2028-01-01','Ano Novo'],['2028-01-06','Dia de Reis']]},2028:{HOL:HOL28,WIN:WIN28,nx:[['2029-01-01','Ano Novo'],['2029-01-06','Dia de Reis']]}};
 let Y=2027;
 function normPlans(){if(!st.plans||typeof st.plans!=='object')st.plans={};if(!st.plans[2027])st.plans[2027]=st.plan&&!st.plansOk?st.plan:{};st.plansOk=1;Y=YEARS[st.y]?+st.y:2027;if(!st.plans[Y])st.plans[Y]={};st.plan=st.plans[Y]}
@@ -1140,7 +1141,7 @@ const save=()=>{try{localStorage.setItem('pontes2027',JSON.stringify(st))}catch(
 const win=id=>WIN.find(w=>w.id===id)||WIN[1];
 // quem já conhece cada país: 'eu', 'kiara' ou 'dois' (padrão)
 const swho=c=>(st.seenw&&st.seenw[c])||'dois';
-const swLbl=w=>w==='eu'?(st.me||'Eu'):w==='kiara'?'Chiara':'os dois';
+const swLbl=w=>w==='eu'?(st.me||'Edu'):w==='kiara'?'Chiara':'os dois';
 function seenWho(d){const cs=ctry(d);if(!cs.every(c=>st.seen.includes(c)))return null;const ws=cs.map(swho);
  return ws.every(w=>w==='dois')?'dois':ws.every(w=>w!=='kiara')?'eu':ws.every(w=>w!=='eu')?'kiara':'um'}
 // filtro: 'nao' mostra todos, 'dois' esconde os que os dois conhecem, 'um' esconde se pelo menos um conhece; st.sshow = países mostrados mesmo assim
@@ -1314,7 +1315,7 @@ if(!st.m3){st.busy=[
  {t:'Casamento em Nápoles',a:'2027-12-01',b:'2027-12-12',who:'dois'}];
  {const P7=st.plans[2027];if(P7.const&&P7.const.d==='Viena e Bratislava')delete P7.const;
  if(!P7.joan)P7.joan={v:0,d:'Viena e Bratislava'}}st.m3=1;save()}
-const WHO={dois:'os dois',get eu(){return st.me||'Eu'},kiara:'Chiara'};
+const WHO={dois:'os dois',get eu(){return st.me||'Edu'},kiara:'Chiara'};
 const exWho=x=>x.who||'dois';
 const counts=(r,p)=>r.ex==null||exWho(st.ex[r.ex])==='dois'||exWho(st.ex[r.ex])===p;
 const conf=v=>st.busy.filter(x=>x.a<=v[2]&&x.b>=v[1]);
@@ -1730,7 +1731,7 @@ $('#plan').addEventListener('click',e=>{const b=e.target.closest('[data-x]');if(
 $('#exf').addEventListener('submit',e=>{e.preventDefault();const a=$('#ea').value,b=$('#eb').value||a,t=$('#et').value.trim()||'Férias';if(!a)return;st.ex.push({t,a:a<b?a:b,b:a<b?b:a,who:$('#ew').value});$('#et').value='';$('#ea').value='';$('#eb').value='';save();render()});
 $('#budget').addEventListener('input',e=>{st.budget=Math.max(0,+e.target.value||0);save();renderPlan()});
 $('#budget2').addEventListener('input',e=>{st.budget2=Math.max(0,+e.target.value||0);save();renderPlan()});
-$('#mename').addEventListener('input',e=>{st.me=e.target.value.trim()||'Eu';save();render()});
+$('#mename').addEventListener('input',e=>{st.me=e.target.value.trim()||'Edu';save();render()});
 $('#copy').addEventListener('click',async()=>{
  const rows=planRows();
  const txt=['Pontes '+Y+' em Barcelona: nosso plano',...rows.map(r=>r.ex!=null?`• ${r.w.n} (férias ${exWho(st.ex[r.ex])==='dois'?'dos dois':'só de '+WHO[exWho(st.ex[r.ex])]}): ${fmt(r.s.a)} a ${fmt(r.s.b)}, ${r.s.off} dias, ${r.s.vac} de férias`:`• ${r.w.n} (${r.v[0]}): ${fmt(r.s.a)} a ${fmt(r.s.b)}, ${r.s.off} dias, ${r.s.vac} de férias → ${r.d} (~€${r.c})`),`Voos estimados para os dois: ~€${rows.reduce((t,r)=>t+r.c,0)}.`,`Total: ${rows.reduce((t,r)=>t+r.s.off,0)} dias fora.`,...[['eu',WHO.eu,st.budget],['kiara','Chiara',st.budget2]].map(([k,n,b])=>`${n}: ${rows.filter(r=>counts(r,k)).reduce((t,r)=>t+r.s.vac,0)} de ${b} dias de férias.`)].join('\n');
@@ -1769,7 +1770,7 @@ const cfix=n=>{n=String(n).trim();n=CTA[n]||n;return CTL.get(norm(n))||n};
 const flag=n=>{const c=CTN.get(cfix(n));return c?`<img class="fl" src="https://flagcdn.com/${c[1].toLowerCase()}.svg" alt="" loading="lazy" onerror="this.remove()">`:''};
 if(!Array.isArray(st.trips))st.trips=[];
 let me=(()=>{try{return localStorage.getItem('pontes_eu')||''}catch(e){return''}})();
-const pname=k=>k==='eu'?(st.me||'Eu'):'Chiara';
+const pname=k=>k==='eu'?(st.me||'Edu'):'Chiara';
 const TODAY=()=>{const t=new Date();t.setHours(0,0,0,0);return t};
 const tid=()=>Math.random().toString(36).slice(2,9);
 const tDays=z=>Math.round((P(z.b)-P(z.a))/864e5)+1;
@@ -2122,7 +2123,7 @@ function setSync(k,detail){const b=$('#sync');b.hidden=false;b.className='sync '
    ready=true;
    if(!snap.exists()){push();return}
    const j=snap.data().json||'{}';
-   if(j!==lastJ){lastJ=j;applying=true;try{const o=JSON.parse(j);if(o.plan&&!o.plans){o.plans=Object.assign({},st.plans,{2027:o.plan});delete o.plan}Object.assign(st,o);normPlans();save()}finally{applying=false}render()}
+   if(j!==lastJ){lastJ=j;applying=true;try{const o=JSON.parse(j);if(o.plan&&!o.plans){o.plans=Object.assign({},st.plans,{2027:o.plan});delete o.plan}Object.assign(st,o);if(!st.me||st.me==='Eu')st.me='Edu';normPlans();save()}finally{applying=false}render()}
    setSync('ok',u.email);
   },e=>setSync('err',e.code));
  });
