@@ -274,10 +274,11 @@ dialog.gd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 #dmap circle.pin.hi{fill:#1f9d55}#dmap circle.pin.md{fill:#e0a100}#dmap circle.pin.lo{fill:#d64545}#dmap circle.pin.nr{fill:var(--acc2)}
 #dmap circle.pin:hover,#dmap circle.pin.sel{stroke:var(--ink);stroke-width:2.5}
 .dmbox{position:relative}
+.dmapw.dmfs{position:fixed;inset:0;z-index:2000;border-radius:0;border:0;display:flex;flex-direction:column}.dmfs .dmbox{flex:1;min-height:0}.dmfs #dmap{height:100%}.dmfs .dleg .note{display:none}body.nosc{overflow:hidden}
 .dmz{position:absolute;right:10px;top:10px;display:grid;gap:6px}
 .dmz button{width:34px;height:34px;border-radius:50%;border:1px solid var(--bd);background:var(--bg);color:var(--ink);font-size:17px;line-height:1;box-shadow:0 2px 8px rgb(0 0 0/.12)}
 .dmtip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12.5px;padding:4px 9px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-130%);z-index:3}
-.dmbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.dmbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px;min-height:8px}
 .dmy{display:flex;gap:6px;flex-wrap:wrap}
 .dmy button,.dmplay{border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:999px;padding:5px 12px;font-size:13.5px}
 .dmy button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -917,8 +918,8 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <section class="band">
  <div class="wrap">
   <div class="dmbar"><div class="dmy" id="dmy" role="group" aria-label="Filtrar por ano"></div><button type="button" class="dmplay" id="dmplay">▶ Ver a evolução</button></div>
-  <div class="dmapw"><div class="dmbox"><svg id="dmap" viewBox="0 40 960 420" role="img" aria-label="Mapa dos países visitados. Clique num país para ver as viagens."></svg>
-   <div class="dmz"><button type="button" data-dz="1.6" aria-label="Aproximar">+</button><button type="button" data-dz="0.625" aria-label="Afastar">−</button><button type="button" data-dz="0" aria-label="Ver o mundo todo">⟲</button></div>
+  <div class="dmapw"><div class="dmbox"><svg id="dmap" viewBox="0 18 960 446" role="img" aria-label="Mapa dos países visitados. Clique num país para ver as viagens."></svg>
+   <div class="dmz"><button type="button" data-dz="1.6" aria-label="Aproximar">+</button><button type="button" data-dz="0.625" aria-label="Afastar">−</button><button type="button" data-dz="0" aria-label="Ver o mundo todo">⟲</button><button type="button" data-fs aria-label="Tela cheia" title="Tela cheia">⛶</button></div>
    <div class="dmtip" id="dmtip" hidden></div><div class="dpop" id="dpop" hidden></div></div>
    <p class="dleg"><span><i class="pin"></i>Viagem (cor pela nota)</span><span><i class="on"></i>Fomos juntos</span><span><i class="bo"></i>Os dois já conhecem</span><span><i class="se"></i>Só <span id="dlgE">Edu</span> conhece</span><span><i class="sk"></i>Só <span id="dlgK">Chiara</span> conhece</span><span><i class="wst">★</i>Queremos muito conhecer</span><span class="note">Clique num país · arraste e use a roda ou os dedos para dar zoom</span></p></div>
   <h3 class="rth">Passaporte</h3><p class="note" id="dpassn"></p>
@@ -2061,9 +2062,9 @@ $('#clist').innerHTML=[...new Set([...CT.map(c=>c[0]).filter(n=>!/^(Ilha Bouvet|
 function renderMe(){$('#dme').innerHTML=`Este aparelho é de: ${['eu','kiara'].map(k=>`<button data-me2="${k}" aria-pressed="${me===k}">${esc(pname(k))}</button>`).join('')}`}
 $('#dme').addEventListener('click',e=>{const b=e.target.closest('[data-me2]');if(!b)return;me=b.dataset.me2;try{localStorage.setItem('pontes_eu',me)}catch(x){}renderMe();renderDiary()});
 // mapa do diário: zoom, arrastar, clicar no país
-const DVB0=[0,40,960,420];let DVB=DVB0.slice();
+const DVB0=[0,18,960,446];let DVB=DVB0.slice();
 const dmSvg=()=>$('#dmap');
-function dmSet(v){const k=Math.min(14,Math.max(1,DVB0[2]/v[2])),w=DVB0[2]/k,h=DVB0[3]/k;
+function dmSet(v){const k=Math.min(60,Math.max(1,DVB0[2]/v[2])),w=DVB0[2]/k,h=DVB0[3]/k;
  let x=Math.min(DVB0[0]+DVB0[2]-w,Math.max(DVB0[0],v[0])),y=Math.min(DVB0[1]+DVB0[3]-h,Math.max(DVB0[1],v[1]));DVB=[x,y,w,h];dmSvg().setAttribute('viewBox',DVB.join(' '));dmScale()}
 function dmScale(){const k=DVB0[2]/DVB[2],f=1/Math.pow(k,.75);document.querySelectorAll('#dmap circle').forEach(c=>{const r0=c.classList.contains('pin')?5:c.classList.contains('nk')?2.6:c.classList.contains('il')?3.5:4;c.setAttribute('r',(r0*f).toFixed(2))});document.querySelectorAll('#dmap text.wst').forEach(t=>{t.style.fontSize=(15*f).toFixed(2)+'px';t.style.strokeWidth=(1.2*f).toFixed(2)+'px'});const hm=document.querySelector('#dmap .hm');if(hm){const s=8*f,x=+hm.getAttribute('x')+(+hm.getAttribute('width'))/2,y=+hm.getAttribute('y')+(+hm.getAttribute('height'))/2;hm.setAttribute('x',x-s/2);hm.setAttribute('y',y-s/2);hm.setAttribute('width',s);hm.setAttribute('height',s)}}
 function dmPt(cx,cy){const r=dmSvg().getBoundingClientRect();return[DVB[0]+(cx-r.left)/r.width*DVB[2],DVB[1]+(cy-r.top)/r.height*DVB[3]]}
@@ -2080,10 +2081,17 @@ function dmFocus(c){const el=[...document.querySelectorAll('#dmap [data-c]')].fi
    const nx=(P_[0][0]+P_[1][0])/2,ny=(P_[0][1]+P_[1][1])/2;dmSet([px-(nx-r.left)/r.width*w,py-(ny-r.top)/r.height*h,w,h])}});
  const up=e=>{ptrs.delete(e.pointerId);svg.classList.remove('drag');if(ptrs.size===1)st0={vb:DVB.slice(),p:[...ptrs.values()].map(a=>a.slice())}};
  svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);svg.addEventListener('pointerleave',()=>{$('#dmtip').hidden=true});
- svg.addEventListener('click',e=>{if(moved){moved=0;return}const pz=e.target.closest('[data-pz]');if(pz){DSELZ=pz.dataset.pz;DSEL=null;dPopRender(e);return}const c=e.target.closest('[data-c]');if(c){DSEL=c.dataset.c;DSELZ=null;dPopRender(e);return}dPopClose()});
+ svg.addEventListener('click',e=>{if(moved){moved=0;return}
+  // toque perto de uma bolinha conta como toque nela (dedo é maior que a bolinha)
+  let near=null,bd=24;svg.querySelectorAll('circle[data-c],circle[data-pz]').forEach(c=>{const b=c.getBoundingClientRect(),d=Math.hypot(b.left+b.width/2-e.clientX,b.top+b.height/2-e.clientY);if(d<bd){bd=d;near=c}});
+  const T=near||e.target,pz=T.closest('[data-pz]');if(pz){DSELZ=pz.dataset.pz;DSEL=null;dPopRender(e);return}const c=T.closest('[data-c]');if(c){DSEL=c.dataset.c;DSELZ=null;dPopRender(e);return}dPopClose()});
  svg.addEventListener('dblclick',e=>{e.preventDefault();dmZoom(2,e.clientX,e.clientY)});
 }
-document.querySelector('.dmz').addEventListener('click',e=>{const b=e.target.closest('[data-dz]');if(!b)return;const f=+b.dataset.dz;f?dmZoom(f):dmSet(DVB0.slice())});
+function dmFs(on){const w=$('.dmapw');on=on==null?!w.classList.contains('dmfs'):on;w.classList.toggle('dmfs',on);document.body.classList.toggle('nosc',on);const b=w.querySelector('[data-fs]');b.textContent=on?'✕':'⛶';b.setAttribute('aria-label',on?'Sair da tela cheia':'Tela cheia');
+ try{if(on&&w.requestFullscreen)w.requestFullscreen().then(()=>screen.orientation&&screen.orientation.lock&&screen.orientation.lock('landscape').catch(()=>{})).catch(()=>{});else if(!on&&document.fullscreenElement)document.exitFullscreen()}catch(x){}setTimeout(dmScale,50)}
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&$('.dmapw').classList.contains('dmfs'))dmFs(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('.dmapw').classList.contains('dmfs')&&$('#dpop').hidden)dmFs(false)});
+document.querySelector('.dmz').addEventListener('click',e=>{if(e.target.closest('[data-fs]'))return dmFs();const b=e.target.closest('[data-dz]');if(!b)return;const f=+b.dataset.dz;f?dmZoom(f):dmSet(DVB0.slice())});
 function cTrips(c){return st.trips.filter(z=>tPl(z).includes(c)).sort((a,b)=>P(b.a)-P(a.a))}
 function dmHover(e){const tip=$('#dmtip'),t=e.target.closest('[data-c],[data-pz]');if(!t){tip.hidden=true;return}
  let txt;if(t.dataset.pz){const z=st.trips.find(x=>x.id===t.dataset.pz);if(!z){tip.hidden=true;return}const a=avg(z);txt=`${z.t} · ${P(z.a).getFullYear()}${a!=null?' · '+nf(a):''}`}
