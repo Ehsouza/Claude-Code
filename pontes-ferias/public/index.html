@@ -625,6 +625,7 @@ button.stp{background:none;cursor:pointer;font-family:inherit}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
 .legend .l1{background:var(--acc)}.legend .l2{background:color-mix(in srgb,var(--acc) 45%,var(--ocean))}.legend .l3{background:var(--sub)}.legend .l4{border:1px solid var(--mid)}
 .zb{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}
+.mapbox.mfs{position:fixed!important;inset:0;top:0!important;z-index:2000;background:var(--bg);display:flex;flex-direction:column;margin:0;padding:0}.mfs .fig.map{flex:1;min-height:0;aspect-ratio:auto;border-radius:0;border:0}.mfs #map{width:100%;height:100%}.mfs .legend{padding:8px 14px calc(8px + env(safe-area-inset-bottom,0px))}
 .zb button{width:40px;padding:0;font-size:18px}
 .vibes{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 .lab{font-size:13px;color:var(--mut);align-self:center;margin-right:4px}
@@ -841,7 +842,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
    <div><div class="dqh" id="dqh"></div><div class="cards" id="list"></div><div id="dmore"></div><p class="far" id="far"></p></div>
    <div class="dmw" id="dmw"><div class="mapbox">
     <div class="fig map"><svg id="map" viewBox="0 0 960 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa-múndi com destinos"></svg>
-     <div class="zb"><button id="zin" aria-label="Aproximar">+</button><button id="zout" aria-label="Afastar">−</button><button id="zre" aria-label="Ver o mundo todo" style="font-size:14px">⟲</button></div>
+     <div class="zb"><button id="zin" aria-label="Aproximar">+</button><button id="zout" aria-label="Afastar">−</button><button id="zre" aria-label="Ver o mundo todo" style="font-size:14px">⟲</button><button id="zfs" aria-label="Tela cheia" title="Tela cheia" style="font-size:15px">⛶</button></div>
     </div>
     <div class="legend"><span><i class="l1"></i>Nota 7,5+</span><span><i class="l2"></i>5 a 7,5</span><span><i class="l3"></i>Abaixo de 5</span><span><i class="l4"></i>Fora desta ponte</span><span>Arraste e use + / − para dar zoom</span></div>
    
@@ -2103,6 +2104,11 @@ function dmFocus(c){const el=[...document.querySelectorAll('#dmap [data-c]')].fi
   const T=near||e.target,pz=T.closest('[data-pz]');if(pz){DSELZ=pz.dataset.pz;DSEL=null;dPopRender(e);return}const c=T.closest('[data-c]');if(c){DSEL=c.dataset.c;DSELZ=null;dPopRender(e);return}dPopClose()});
  svg.addEventListener('dblclick',e=>{e.preventDefault();dmZoom(2,e.clientX,e.clientY)});
 }
+function mapFs(on){const m=$('#dmw .mapbox');on=on==null?!m.classList.contains('mfs'):on;m.classList.toggle('mfs',on);document.body.classList.toggle('nosc',on);const b=$('#zfs');b.textContent=on?'✕':'⛶';b.setAttribute('aria-label',on?'Sair da tela cheia':'Tela cheia');
+ try{if(on&&m.requestFullscreen)m.requestFullscreen().then(()=>screen.orientation&&screen.orientation.lock&&screen.orientation.lock('landscape').catch(()=>{})).catch(()=>{});else if(!on&&document.fullscreenElement)document.exitFullscreen()}catch(x){}}
+$('#zfs').addEventListener('click',()=>mapFs());
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&$('#dmw .mapbox').classList.contains('mfs'))mapFs(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#dmw .mapbox').classList.contains('mfs'))mapFs(false)});
 function dmFs(on){const w=$('.dmapw');on=on==null?!w.classList.contains('dmfs'):on;w.classList.toggle('dmfs',on);document.body.classList.toggle('nosc',on);const b=w.querySelector('[data-fs]');b.textContent=on?'✕':'⛶';b.setAttribute('aria-label',on?'Sair da tela cheia':'Tela cheia');
  try{if(on&&w.requestFullscreen)w.requestFullscreen().then(()=>screen.orientation&&screen.orientation.lock&&screen.orientation.lock('landscape').catch(()=>{})).catch(()=>{});else if(!on&&document.fullscreenElement)document.exitFullscreen()}catch(x){}setTimeout(dmScale,50)}
 document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&$('.dmapw').classList.contains('dmfs'))dmFs(false)});
