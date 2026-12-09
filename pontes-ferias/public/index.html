@@ -293,6 +293,7 @@ dialog.gd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .dpt .dpgo{grid-column:1/-1;justify-self:start;border:0;background:none;color:var(--acc);padding:0;font-size:13px}
 .dpa{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .dpa button{border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:999px;padding:5px 11px;font-size:13px}
+.dpsw{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;color:var(--mut);flex-basis:100%}.dpsw button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .dpa button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
 button.stp{background:none;cursor:pointer;font-family:inherit}
 .tc.tcp{overflow:hidden}
@@ -616,7 +617,13 @@ button.stp{background:none;cursor:pointer;font-family:inherit}
 .seenl{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
 .seenl button,.seenb button{min-height:34px;border-radius:999px;border:1px solid var(--bd);background:var(--bg);padding:0 12px;font-size:13px}
 .seenin{display:flex;gap:6px}
-.seenin input{flex:1}
+.seenin input{flex:1;min-width:0}
+.seenin select{height:44px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);padding:0 8px;font-size:15px}
+.sch{display:inline-flex;align-items:center;border:1px solid var(--bd);border-radius:999px;padding-left:12px;font-size:13px;background:var(--bg)}
+.sch b{font-weight:500}
+.seenl .sch button{border:0;min-height:32px;background:none;padding:0 8px;font-size:13px}
+.seenl .sch button[data-sw]{color:var(--acc)}
+.seenl .sch button.ss{color:var(--mut)}.seenl .sch button.ss.on{color:var(--ink)}
 .seenb{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .det{border-radius:14px;padding:18px;border:1px solid var(--bd)}
 .det .row{display:flex;justify-content:space-between;gap:12px;align-items:start}
@@ -811,7 +818,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
     <label class="dsel">Voo até <select id="dfh"><option value="">automático</option><option value="3">3 h</option><option value="5">5 h</option><option value="8">8 h</option><option value="13">13 h</option><option value="30">sem limite</option></select></label>
     <label class="dsel">Voo por pessoa <select id="dfp"><option value="">qualquer</option><option value="100">até €100</option><option value="200">até €200</option><option value="400">até €400</option><option value="800">até €800</option></select></label>
     <button id="dmapt" type="button" aria-pressed="false">🗺 Mapa</button>
-    <button type="button" class="dhs" id="dhs" aria-pressed="true"></button><details class="seenw"><summary id="seenc">Já conhecemos</summary><p class="note seenh">Esta é a lista de países que vocês já conhecem. Esconder ou mostrar os destinos deles é no botão ao lado; tirar daqui é só se a lista estiver errada.</p><form class="seen" id="seenf"><div class="seenl" id="seen"></div><div class="seenin"><input id="seeni" list="clist" placeholder="Adicionar país" autocomplete="off"><button>Adicionar</button></div><datalist id="clist"></datalist></form></details>
+    <label class="dsel dhsw" id="dhsw"><span>Já conhecidos</span><select id="dhs"><option value="nao">mostrar todos</option><option value="dois">esconder se os dois conhecem</option><option value="um">esconder se pelo menos um conhece</option></select></label><details class="seenw"><summary id="seenc">Já conhecemos</summary><p class="note seenh">A lista de países que vocês já conhecem, e quem conhece cada um. O filtro "Já conhecidos" ao lado decide o que some dos destinos; em cada país dá para trocar quem conhece (▾) e mostrar mesmo assim (🙈/👁). O × só tira o país da lista, se estiver errado.</p><form class="seen" id="seenf"><div class="seenl" id="seen"></div><div class="seenin"><select id="seenwho" aria-label="Quem conhece"></select><input id="seeni" list="clist" placeholder="Adicionar país" autocomplete="off"><button>Adicionar</button></div><datalist id="clist"></datalist></form></details>
    </div>
   </div>
   <div class="dgrid">
@@ -1128,6 +1135,15 @@ normPlans();yearData();
 let syncPush=null;
 const save=()=>{try{localStorage.setItem('pontes2027',JSON.stringify(st))}catch(e){}if(syncPush)syncPush()};
 const win=id=>WIN.find(w=>w.id===id)||WIN[1];
+// quem já conhece cada país: 'eu', 'kiara' ou 'dois' (padrão)
+const swho=c=>(st.seenw&&st.seenw[c])||'dois';
+const swLbl=w=>w==='eu'?(st.me||'Eu'):w==='kiara'?'Chiara':'os dois';
+function seenWho(d){const cs=ctry(d);if(!cs.every(c=>st.seen.includes(c)))return null;const ws=cs.map(swho);
+ return ws.every(w=>w==='dois')?'dois':ws.every(w=>w!=='kiara')?'eu':ws.every(w=>w!=='eu')?'kiara':'um'}
+// filtro: 'nao' mostra todos, 'dois' esconde os que os dois conhecem, 'um' esconde se pelo menos um conhece; st.sshow = países mostrados mesmo assim
+const hsMode=()=>st.hs===false?'nao':st.hs===true||st.hs==null?'dois':st.hs;
+const seenHide=d=>{const w=seenWho(d),m=hsMode();if(!w||m==='nao')return false;if(m==='dois'&&w!=='dois')return false;return!ctry(d).some(c=>(st.sshow||[]).includes(c))};
+const seenPill=w=>w?`<span class="pill">${w==='dois'?'já conhecem':w==='um'?'cada um conhece uma parte':esc(swLbl(w))+' já conhece'}</span>`:'';
 const vi=w=>Math.min(st.v[w.id]??st.plan[w.id]?.v??w.d,w.v.length-1);
 // datas livres: a aba Destinos pode usar qualquer intervalo, não só as pontes (fica só neste aparelho)
 let DFREE=(()=>{try{return JSON.parse(localStorage.getItem('pontes_free')||'null')}catch(e){return null}})();
@@ -1147,7 +1163,7 @@ const clamp=x=>Math.max(0,Math.min(1,x));
 const TF={p:h=>h<22?0:h<=33?clamp((h-22)/6):clamp(1-(h-33)/5),c:h=>clamp(1-Math.abs(h-21)/13),n:h=>clamp(1-Math.abs(h-19)/11),v:h=>h<=3?1:clamp(1-(h-3)/7)};
 function maxH(off){return off<=3?2.7:off<=5?4.7:off<=6?6.6:off<=8?9:off<=9?12.5:18}
 let UBI=null,UBK='';
-function ubiq(){const k=st.vibe+'|'+st.hs+'|'+st.seen.join()+'|'+JSON.stringify(st.plan);if(k===UBK)return UBI;UBK=k;UBI=new Map();WIN.forEach(w=>rank(w,w.v[vi(w)],1).out.slice(0,5).forEach(o=>UBI.set(o.i,(UBI.get(o.i)||0)+1)));return UBI}
+function ubiq(){const k=st.vibe+'|'+hsMode()+(st.sshow||[]).join()+'|'+JSON.stringify(st.seenw)+'|'+st.seen.join()+'|'+JSON.stringify(st.plan);if(k===UBK)return UBI;UBK=k;UBI=new Map();WIN.forEach(w=>rank(w,w.v[vi(w)],1).out.slice(0,5).forEach(o=>UBI.set(o.i,(UBI.get(o.i)||0)+1)));return UBI}
 const ECLX={"Lisboa":["p",92,0,"09:44",35],"Porto":["p",82,0,"09:46",35],"Mallorca":["p",89,0,"10:58",46],"Tenerife":["p",79,0,"09:33",26],"Madeira":["p",97,0,"09:34",26],"Açores":["p",87,0,"08:32",19],"Roma":["p",74,0,"11:12",54],"Sicília":["p",89,0,"11:14",57],"Nápoles e Amalfi":["p",77,0,"11:15",56],"Atenas":["p",78,0,"12:32",66],"Santorini":["p",82,0,"12:37",69],"Dubrovnik e Kotor":["p",67,0,"11:20",58],"Paris":["p",51,0,"11:01",43],"Londres":["p",42,0,"10:00",40],"Amsterdã":["p",38,0,"11:05",43],"Berlim":["p",34,0,"11:13",48],"Praga":["p",42,0,"11:14",50],"Viena e Bratislava":["p",47,0,"11:17",53],"Alpes suíços":["p",58,0,"11:06",48],"Reykjavík":["p",6,0,"08:59",25],"Rovaniemi":["p",0,0,"12:25",40],"Bergen e fiordes":["p",14,0,"11:09",39],"Edimburgo":["p",27,0,"10:00",37],"Istambul":["p",59,0,"12:39",66],"Marrakech":["p",89,0,"09:43",35],"Andorra":["p",77,0,"10:57",44],"Luxor":["t",100,385,"13:05",82],"Petra e Wadi Rum":["p",85,0,"13:03",77],"Dubai":["p",53,0,"14:43",57],"Nova York":["n",0,0,"",0],"Cidade do México":["n",0,0,"",0],"Cancún e Riviera Maya":["n",0,0,"",0],"Havana":["n",0,0,"",0],"Rio de Janeiro":["n",0,0,"",0],"Buenos Aires":["n",0,0,"",0],"Patagônia":["n",0,0,"",0],"Cusco e Machu Picchu":["n",0,0,"",0],"Ilha do Sal":["p",37,0,"07:26",16],"Zanzibar":["p",24,0,"14:12",55],"Cidade do Cabo":["n",0,0,"",0],"Tóquio e Kyoto":["n",0,0,"",0],"Phuket e ilhas":["p",26,0,"18:32",3],"Bali":["n",0,0,"",0],"Maldivas":["p",73,0,"16:32",25],"Hanói e Ha Long":["n",0,0,"",0],"Sri Lanka":["p",52,0,"17:01",20],"Seul e Tóquio":["n",0,0,"",0],"Copenhague e Malmö":["p",24,0,"11:13",46],"Tallinn e Helsinki":["p",10,0,"12:25",47],"Nice e Mônaco":["p",70,0,"11:05",49],"Liubliana e Trieste":["p",56,0,"11:14",53],"Malta":["p",97,0,"11:17",60],"Cracóvia":["p",38,0,"11:21",53],"Riviera albanesa":["p",75,0,"11:24",62],"Tbilisi e Cáucaso":["p",32,0,"14:02",63],"San Sebastián e Bilbao":["p",74,0,"10:54",41],"Menorca":["p",87,0,"11:00",47],"Formentera":["p",93,0,"10:56",45],"Lanzarote":["p",80,0,"09:36",29],"Córsega":["p",77,0,"11:07",51],"Sardenha":["p",83,0,"11:06",51],"Sarajevo e Mostar":["p",62,0,"11:20",58],"Lago Ohrid":["p",70,0,"11:25",61],"Sofia e Plovdiv":["p",61,0,"12:28",62],"Transilvânia":["p",47,0,"12:30",60],"Vilnius e Riga":["p",20,0,"12:26",51],"Ilhas Feroé":["p",11,0,"10:03",33],"Lofoten":["p",0,0,"11:19",37],"Túnis e Sidi Bou Said":["p",97,0,"10:10",55],"Ilhas Kerkennah":["t",100,342,"10:12",57],"Tânger e Tarifa":["t",100,294,"09:47",38],"Martil e Tetuão":["t",100,296,"09:47",39],"Fez e Chefchaouen":["p",98,0,"09:47",39],"Alsácia e Floresta Negra":["p",53,0,"11:06",47],"Lago de Como e Lugano":["p",61,0,"11:07",49],"Oeste da Irlanda":["p",36,0,"09:54",34],"Naxos e Milos":["p",79,0,"12:36",68],"Armênia":["p",36,0,"14:03",65],"Samarcanda e Bukhara":["p",5,0,"15:31",47],"Omã":["p",50,0,"14:50",53],"Cartagena e Medellín":["n",0,0,"",0],"Costa Rica":["n",0,0,"",0],"Namíbia":["n",0,0,"",0],"Taiwan":["n",0,0,"",0],"Veneza":["p",60,0,"11:12",52],"Munique":["p",50,0,"11:11",50],"Estocolmo e arquipélago":["p",13,0,"11:19",45]};
 const mmss=x=>`${Math.floor(x/60)} min ${x%60} s`,hh=t=>t.replace(':','h').replace(/^0/,'');
 function eTag(n){const e=ECLX[n];if(!e||e[0]==='n'||e[1]<1)return'<span class="pill">sem eclipse daqui</span>';return e[0]==='t'?`<span class="pill ecl-t">eclipse total ${mmss(e[2])}</span>`:`<span class="pill">eclipse parcial ${e[1]}%</span>`}
@@ -1167,7 +1183,7 @@ function rank(w,v,raw){
   const all=d[5].replace('o','').split('');
   const tags=st.vibe==='tudo'?all:st.vibe==='o'?(d[5].includes('o')?all:null):d[5].includes(st.vibe)?[st.vibe]:null;
   if(!tags)return;
-  const sn=ctry(d).every(c=>st.seen.includes(c));if(sn&&st.hs!==false&&d[0]!==st.sel)return;
+  const sw=seenWho(d);if(seenHide(d)&&d[0]!==st.sel)return;
   const pk=Object.keys(st.plan).find(k=>k!==w.id&&st.plan[k].d===d[0]);
   if(pk)used.push([i,pk]);
   const hi=d[6][m],rn=d[7][m];
@@ -1177,7 +1193,7 @@ function rank(w,v,raw){
   const pr=price(d,w),pf=clamp(1-Math.log(pr/50)/Math.log(30));
   const other=false,ec=w.id==='eclipse'?ECLX[d[0]]||['n',0]:null;
   const sc=Math.min(10,Math.max(0,10*(.45*t+.25*(1-Math.min(rn,20)/20)+.15*pf+.15*(1-.6*d[4]/mh))-risk+(d[5].includes('o')?.5:0)));
-  const ta=tasteAdj(TS,d),xx=Object.assign(pk?{used:pk}:{},sn?{seen:1}:{},ta.x);
+  const ta=tasteAdj(TS,d),xx=Object.assign(pk?{used:pk}:{},sw?{seen:sw}:{},ta.x);
   out.push({i,sc:ec?(ec[0]==='t'?Math.min(10,8.2+.1*sc+ec[2]/385*.7):6.5*(Math.max(0,ec[1]-50)/50)**2*(.6+.04*sc)):Math.min(10,Math.max(0,sc+ta.b)),hi,rn,risk,pr,other,x:Object.keys(xx).length?xx:null});if(pk)out[out.length-1].sc=Math.max(0,out[out.length-1].sc-1.5);
  });
  if(!raw&&w.id!=='eclipse'){const U=ubiq(),cc={};out.sort((a,b)=>b.sc-a.sc);out.forEach(o=>{const d=D[o.i],n=ctry(d)[0];o.sc=Math.max(0,o.sc-.45*Math.max(0,(U.get(o.i)||0)-2)-.6*(cc[n]||0));cc[n]=(cc[n]||0)+1})}
@@ -1413,13 +1429,17 @@ function rtClick(e){const b=e.target.closest('button');if(!b)return;const D_=b.d
  if(D_.p!==undefined){togglePlan(o.w,o.v,o.d);return}
  st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.sel=o.d;save();render();go('destinos')}
 $('#props').addEventListener('click',rtClick);$('#propx').addEventListener('click',rtClick);
-function addSeen(c){c=c.trim();if(c&&!st.seen.includes(c))st.seen.push(c);st.sel=null;save();render()}
-function renderSeen(){const hs=st.hs!==false;$('#dhs').setAttribute('aria-pressed',hs);$('#dhs').innerHTML=`<i aria-hidden="true"></i>${hs?'Escondendo':'Mostrando'} os que já conhecemos`;$('#dhs').hidden=!st.seen.length;
- $('#seenc').textContent=`Já conhecemos (${st.seen.length})`+(st.seen.length?': '+st.seen.join(', '):'');$('#seen').innerHTML=st.seen.map(c=>`<button data-un="${esc(c)}" aria-label="Tirar ${esc(c)} da lista">${esc(c)} ×</button>`).join('')||'<span class="note">ninguém ainda</span>';
+function addSeen(c,w){c=c.trim();if(c&&!st.seen.includes(c))st.seen.push(c);if(c&&w){st.seenw=Object.assign({},st.seenw);if(w==='dois')delete st.seenw[c];else st.seenw[c]=w}st.sel=null;save();render()}
+function renderSeen(){$('#dhs').value=hsMode();$('#dhsw').hidden=!st.seen.length;const m=hsMode(),SS=st.sshow||[];
+ $('#seenc').textContent=`Já conhecemos (${st.seen.length})`+(st.seen.length?': '+st.seen.join(', '):'');$('#seenc').textContent=`Já conhecemos (${st.seen.length})`+(st.seen.length?': '+st.seen.map(c=>swho(c)==='dois'?c:`${c} (${swLbl(swho(c))})`).join(', '):'');
+ $('#seen').innerHTML=st.seen.map(c=>`<span class="sch"><b>${esc(c)}</b><button type="button" data-sw="${esc(c)}" title="Trocar quem conhece">${esc(swLbl(swho(c)))} ▾</button>${m!=='nao'&&(m==='um'||swho(c)==='dois')?`<button type="button" data-ss="${esc(c)}" class="ss${SS.includes(c)?' on':''}" aria-pressed="${SS.includes(c)}" title="${SS.includes(c)?'Aparece nos destinos mesmo assim. Clique para esconder':'Escondido dos destinos. Clique para mostrar mesmo assim'}">${SS.includes(c)?'👁 mostrando':'🙈 escondido'}</button>`:''}<button type="button" data-un="${esc(c)}" aria-label="Tirar ${esc(c)} da lista">×</button></span>`).join('')||'<span class="note">ninguém ainda</span>';
 }
-$('#dhs').addEventListener('click',()=>{st.hs=st.hs===false;st.sel=null;DSHOW=24;save();render()});
-$('#seen').addEventListener('click',e=>{const b=e.target.closest('[data-un]');if(b){st.seen=st.seen.filter(c=>c!==b.dataset.un);save();render()}});
-$('#seenf').addEventListener('submit',e=>{e.preventDefault();const i=$('#seeni');addSeen(i.value);i.value=''});
+$('#dhs').addEventListener('change',e=>{st.hs=e.target.value;st.sel=null;DSHOW=24;save();render()});
+$('#seen').addEventListener('click',e=>{const x=e.target.closest('[data-ss]');if(x){const c=x.dataset.ss,a=st.sshow||[];st.sshow=a.includes(c)?a.filter(y=>y!==c):[...a,c];st.sel=null;save();render();return}
+ const w=e.target.closest('[data-sw]');if(w){const c=w.dataset.sw,o=['dois','eu','kiara'],n=o[(o.indexOf(swho(c))+1)%3];addSeen(c,n);return}
+ const b=e.target.closest('[data-un]');if(b){const c=b.dataset.un;st.seen=st.seen.filter(x=>x!==c);if(st.seenw&&st.seenw[c]){st.seenw=Object.assign({},st.seenw);delete st.seenw[c]}save();render()}});
+$('#seenf').addEventListener('submit',e=>{e.preventDefault();const i=$('#seeni');addSeen(i.value,$('#seenwho').value);i.value=''});
+$('#seenwho').innerHTML=['dois','eu','kiara'].map(w=>`<option value="${w}">${w==='dois'?'Os dois':esc(swLbl(w))}</option>`).join('');
 $('#clist').innerHTML=[...new Set(D.flatMap(ctry).concat(['Sérvia','Hungria','Bósnia','Romênia','Bulgária','Eslováquia','Áustria']))].sort().map(c=>`<option value="${esc(c)}">`).join('');
 let Q='';
 const norm=x=>String(x).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
@@ -1434,10 +1454,10 @@ function entryFor(i){
  let sc=Math.min(10,Math.max(0,10*(.45*t+.25*(1-Math.min(rn,20)/20)+.15*pf+.15*(1-.6*Math.min(d[4],mh*1.6)/mh))-risk+(d[5].includes('o')?.5:0)));
  if(ec)sc=ec[0]==='t'?Math.min(10,8.2+.1*sc+ec[2]/385*.7):6.5*(Math.max(0,ec[1]-50)/50)**2*(.6+.04*sc);
  const used=Object.keys(st.plan).find(k=>k!==w.id&&st.plan[k].d===d[0]);
- return{i,sc,hi,rn,risk,pr,other:false,x:{far:d[4]>mh,used,seen:ctry(d).every(c=>st.seen.includes(c)),mh}};
+ return{i,sc,hi,rn,risk,pr,other:false,x:{far:d[4]>mh,used,seen:seenWho(d),mh}};
 }
 const getE=n=>{const i=D.findIndex(d=>d[0]===n);if(i<0)return null;return(R&&R.out.find(o=>o.i===i))||entryFor(i)};
-const xPills=o=>(isMatch(D[o.i][0])?' · <span class="pill lk">💘 match</span>':'')+(o.x?(o.x.lk?` · <span class="pill lk">♥ como ${esc(o.x.lk.t)}</span>`:'')+(o.x.been!=null?` · <span class="pill">já foram · nota ${nf(o.x.been)}</span>`:'')+(o.x.used?` · <span class="pill bad">no plano em ${esc(win(o.x.used).n)}</span>`:'')+(o.x.far?` · <span class="pill">longe para ${R.s.off} dias</span>`:'')+(o.x.seen?` · <span class="pill">já conhecem</span>`:''):'');
+const xPills=o=>(isMatch(D[o.i][0])?' · <span class="pill lk">💘 match</span>':'')+(o.x?(o.x.lk?` · <span class="pill lk">♥ como ${esc(o.x.lk.t)}</span>`:'')+(o.x.been!=null?` · <span class="pill">já foram · nota ${nf(o.x.been)}</span>`:'')+(o.x.used?` · <span class="pill bad">no plano em ${esc(win(o.x.used).n)}</span>`:'')+(o.x.far?` · <span class="pill">longe para ${R.s.off} dias</span>`:'')+(o.x.seen?` · ${seenPill(o.x.seen)}`:''):'');
 function isMatch(n){const mv=st.mv||{},k=Y+':'+st.w;return((mv.eu||{})[k]||{})[n]===1&&((mv.kiara||{})[k]||{})[n]===1}
 let DSHOW=24,CMP=[];
 const TAGN={p:'praia',c:'cidade',n:'natureza',v:'neve'};
@@ -1453,7 +1473,7 @@ function dPills(o,full){const d=D[o.i],x=o.x||{},p=[];
  if(d[5].includes('o'))p.push('<span class="pill">fora do óbvio</span>');
  if(o.risk)p.push('<span class="pill bad">risco de tempestade</span>');
  if(x.far)p.push(`<span class="pill">longe para ${R.s.off} dias</span>`);
- if(x.seen)p.push('<span class="pill">já conhecem</span>');
+ if(x.seen)p.push(seenPill(x.seen));
  return(full?p:p.slice(0,3)).join('')}
 function cardHtml(o,j){const d=D[o.i],g=GUIDE[d[0]];
  return`<article class="dc${d[0]===st.sel?' on':''}" data-d="${esc(d[0])}" tabindex="0" role="button" aria-label="${esc(d[0])}, nota ${nf(o.sc)}">
@@ -1904,7 +1924,7 @@ document.querySelector('.dmz').addEventListener('click',e=>{const b=e.target.clo
 function cTrips(c){return st.trips.filter(z=>(z.c||[]).map(cfix).includes(c)).sort((a,b)=>P(b.a)-P(a.a))}
 function dmHover(e){const tip=$('#dmtip'),t=e.target.closest('[data-c],[data-pz]');if(!t){tip.hidden=true;return}
  let txt;if(t.dataset.pz){const z=st.trips.find(x=>x.id===t.dataset.pz);if(!z){tip.hidden=true;return}const a=avg(z);txt=`${z.t} · ${P(z.a).getFullYear()}${a!=null?' · '+nf(a):''}`}
- else{const c=t.dataset.c,n=cTrips(c).length;txt=c+(n?` · ${n} ${n>1?'viagens':'viagem'}`:st.seen.map(cfix).includes(c)?' · já conhecemos':'')}
+ else{const c=t.dataset.c,n=cTrips(c).length;txt=c+(n?` · ${n} ${n>1?'viagens':'viagem'}`:(()=>{const raw=st.seen.find(x=>cfix(x)===c);return raw?(swho(raw)==='dois'?' · os dois já conhecem':' · '+swLbl(swho(raw))+' já conhece'):''})())}
  const r=$('.dmbox').getBoundingClientRect();tip.textContent=txt;tip.style.left=(e.clientX-r.left)+'px';tip.style.top=(e.clientY-r.top)+'px';tip.hidden=false}
 let DPXY=null;
 function dpTrip(z){const a=avg(z),R_=raters(z),n=tDays(z),cats=CATS.map(([c,l])=>[l,cavg(z,c)]).filter(x=>x[1]!=null).sort((x,y)=>y[1]-x[1]);
@@ -1917,10 +1937,10 @@ function dPopRender(e){const pop=$('#dpop');let h='';
  if(DSELZ){const z=st.trips.find(x=>x.id===DSELZ);if(!z)return dPopClose();const el=document.querySelector(`#dmap [data-pz="${z.id}"]`);if(el)el.classList.add('sel');
   h=`<h4>📍 ${esc(z.t)}</h4><p class="dps">${(z.c||[]).map(c=>flag(c)+esc(cfix(c))).join(' · ')}</p>${dpTrip(z)}`}
  else if(DSEL){const c=DSEL,T=cTrips(c),J=T.filter(z=>z.who==='dois'),sn=st.seen.map(cfix).includes(c),el=[...document.querySelectorAll('#dmap [data-c]')].find(x=>x.dataset.c===c);if(el)el.classList.add('sel');
-  const st_=J.length?`Fomos juntos ${J.length>1?J.length+' vezes':'uma vez'}`:T.length?`Só ${esc(pname(T[0].who))} foi`:sn?'Um de vocês já conhecia':'Ainda não foram';
+  const st_=J.length?`Fomos juntos ${J.length>1?J.length+' vezes':'uma vez'}`:T.length?`Só ${esc(pname(T[0].who))} foi`:sn?(()=>{const w=swho(st.seen.find(x=>cfix(x)===c));return w==='dois'?'Os dois já conheciam':esc(swLbl(w))+' já conhecia'})():'Ainda não foram';
   const ga=T.map(avg).filter(v=>v!=null),dd=D.filter(d=>ctry(d).map(cfix).includes(c));
   h=`<h4>${flag(c)}${esc(c)}</h4><p class="dps">${st_}${ga.length>1?` · média ${nf(ga.reduce((a,b)=>a+b,0)/ga.length)}`:''}</p>${T.map(dpTrip).join('')}
-  <div class="dpa"><button type="button" class="pri" data-dpadd>+ Registrar viagem aqui</button>${J.length?'':`<button type="button" data-dpseen aria-pressed="${sn}">${sn?'✓ Um de nós já conhece':'Um de nós já conhece'}</button>`}${!T.length&&dd.length?`<button type="button" data-dpdest="${esc(dd[0][0])}">Ver ${esc(dd[0][0])} nos destinos</button>`:''}</div>`}
+  <div class="dpa"><button type="button" class="pri" data-dpadd>+ Registrar viagem aqui</button>${J.length?'':`<span class="dpsw">Quem já conhece:${['eu','kiara','dois'].map(w=>{const raw=st.seen.find(x=>cfix(x)===c),on=!!raw&&swho(raw)===w;return`<button type="button" data-dpseen="${w}" aria-pressed="${on}">${esc(w==='dois'?'Os dois':swLbl(w))}</button>`}).join('')}</span>`}${!T.length&&dd.length?`<button type="button" data-dpdest="${esc(dd[0][0])}">Ver ${esc(dd[0][0])} nos destinos</button>`:''}</div>`}
  else return dPopClose();
  pop.innerHTML=`<button type="button" class="dpx" data-dpx aria-label="Fechar">×</button>`+h;pop.hidden=false;
  const box=$('.dmbox').getBoundingClientRect(),pw=pop.offsetWidth,ph=pop.offsetHeight,[x,y]=DPXY||[box.width/2,box.height/2];
@@ -1930,7 +1950,7 @@ $('#dpop').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
  if(b.dataset.dpx!==undefined)return dPopClose();
  if(b.dataset.dpgo){const el=document.querySelector(`#dlist [data-z="${b.dataset.dpgo}"]`);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}return}
  if(b.dataset.dpadd!==undefined){$('#tcn').value=DSELZ?'':DSEL;$('#tt').value=DSEL&&!DSELZ?DSEL:'';const f=$('#tf');f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>$('#tt').focus(),400);return}
- if(b.dataset.dpseen!==undefined){const c=DSEL,i=st.seen.map(cfix).indexOf(c);if(i>=0)st.seen.splice(i,1);else st.seen.push(c);save();render();return}
+ if(b.dataset.dpseen!==undefined){const c=DSEL,w=b.dataset.dpseen,i=st.seen.map(cfix).indexOf(c),raw=i>=0?st.seen[i]:c;if(i>=0&&swho(raw)===w){st.seen.splice(i,1);if(st.seenw){st.seenw=Object.assign({},st.seenw);delete st.seenw[raw]}save();render();return}addSeen(raw,w);return}
  if(b.dataset.dpdest){const n=b.dataset.dpdest;location.hash='#destinos';const t=document.querySelector('.tabs [data-go=destinos]');if(t)t.click();setTimeout(()=>openDest(n),150)}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#dpop').hidden)dPopClose()});
 $('#dpass').addEventListener('click',e=>{const b=e.target.closest('[data-stc]');if(!b)return;DSEL=b.dataset.stc;DSELZ=null;DPXY=null;const w=$('.dmapw');w.scrollIntoView({behavior:'smooth',block:'center'});dmFocus(DSEL);setTimeout(()=>{const el=[...document.querySelectorAll('#dmap [data-c]')].find(x=>x.dataset.c===DSEL),bx=$('.dmbox').getBoundingClientRect();if(el){const r=el.getBoundingClientRect();DPXY=[r.left+r.width/2-bx.left,r.top+r.height/2-bx.top]}dPopRender()},350)});
@@ -2068,7 +2088,7 @@ var P2_ON=true;
 
 renderAch();renderWrapBtns();
 // sync with Firestore (only when served by Firebase Hosting)
-const SH=['plans','mv','busy','ex','seen','budget','budget2','me','m2','m3','trips','tripsx'];
+const SH=['plans','mv','busy','ex','seen','seenw','budget','budget2','me','m2','m3','trips','tripsx'];
 const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,st[k]===undefined?null:st[k]])));
 const SYT={out:'Entrar para sincronizar',loading:'Conectando…',ok:'Sincronizado',saving:'Salvando…',err:'Erro ao sincronizar'};
 function setSync(k,detail){const b=$('#sync');b.hidden=false;b.className='sync '+k;b.querySelector('span').textContent=k==='err'&&detail==='permission-denied'?'Sem permissão':SYT[k];b.title=k==='ok'?'Mudanças salvas e compartilhadas'+(detail?' · '+detail:'')+'. Toque para sair.':k==='err'?'Erro: '+(detail||'')+(detail==='permission-denied'?'. Esse e-mail não está liberado nas regras do Firestore.':''):k==='out'?'Entrem com a conta Google para ver e editar o mesmo plano nos dois celulares':''}
