@@ -1436,17 +1436,29 @@ $('#list').addEventListener('mouseover',e=>{const c=e.target.closest('.dc');hove
 $('#list').addEventListener('mouseleave',()=>hoverDot(null));
 function hoverDot(n){document.querySelectorAll('#mk .hov').forEach(x=>x.classList.remove('hov'));if(!n)return;const c=[...document.querySelectorAll('#mk circle')].find(x=>x.dataset.d===n);if(c){c.classList.add('hov');c.parentNode.appendChild(c)}}
 // fotos
-const PHC=(()=>{try{return JSON.parse(localStorage.getItem('pontes_ph')||'{}')}catch(e){return{}}})();
+try{localStorage.removeItem('pontes_ph')}catch(e){}
+const PHC=(()=>{try{return JSON.parse(localStorage.getItem('pontes_ph2')||'{}')}catch(e){return{}}})();
+// Wikimedia só serve miniaturas em larguras padrão (250, 330, 500, 960, 1280…); outras dão erro 400
+const thumbW=(u,w)=>{if(!u||!/upload\.wikimedia\.org/.test(u))return u;if(/\/thumb\//.test(u))return u.replace(/\/\d+px-([^/]+)$/,'/'+w+'px-$1');
+ const m=u.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/[^/]+)\/([0-9a-f])\/([0-9a-f]{2})\/([^/]+)$/);return m?`${m[1]}/thumb/${m[2]}/${m[3]}/${m[4]}/${w}px-${m[4]}`:u};
+// carrega a imagem de verdade antes de mostrar; se a miniatura falhar, tenta o original
+function loadImg(u,w){const c=[thumbW(u,w),u].filter((x,i,a)=>x&&a.indexOf(x)===i);
+ return new Promise(res=>{const go=i=>{if(i>=c.length)return res(null);const im=new Image();im.referrerPolicy='no-referrer';im.onload=()=>res(c[i]);im.onerror=()=>go(i+1);im.src=c[i]};go(0)})}
+function setPh(el,u,w){return loadImg(u,w).then(x=>{if(x){el.style.backgroundImage=`url("${x.replace(/"/g,'%22')}")`;el.classList.remove('noph')}return x})}
+// no máximo 3 buscas no Wikipedia ao mesmo tempo, para não levar erro 429
+let PQN=0;const PQ=[];const pq=f=>new Promise((res,rej)=>{PQ.push(()=>f().then(res,rej).finally(()=>{PQN--;if(PQ.length){PQN++;PQ.shift()()}}));if(PQN<3){PQN++;PQ.shift()()}});
 const goodImg=u=>!!u&&/\.(jpe?g|webp)(\/|$|\?)/i.test(u)&&!/(map|mapa|locator|location|localiza|flag|bandeira|coat|bras[aã]o|logo|karte|carte|svg|escudo|diagram)/i.test(decodeURIComponent(u));
 const MLC={};
 const mediaList=t=>MLC[t]||(MLC[t]=fetch(WP+'api/rest_v1/page/media-list/'+encodeURIComponent(t.replace(/ /g,'_'))).then(r=>r.ok?r.json():null).then(j=>j&&j.items?j.items.filter(x=>x.type==='image'&&x.srcset&&x.srcset.length).map(x=>{const s=x.srcset[x.srcset.length-1].src;return(s.startsWith('//')?'https:':'')+s}).filter(goodImg):[]).catch(()=>[]));
-function photoFor(n){if(PHC[n]!==undefined)return Promise.resolve(PHC[n]);const d=dest(n),t=wtitles(d)[0];
- return wiki(t).then(r=>r&&goodImg(r.img)?r.img:mediaList(t).then(a=>a[0]||null)).then(u=>{PHC[n]=u;try{localStorage.setItem('pontes_ph',JSON.stringify(PHC))}catch(e){}return u})}
+const PHP={};
+function photoFor(n){if(PHC[n])return Promise.resolve(PHC[n]);if(PHP[n])return PHP[n];const ts=wtitles(dest(n));
+ return PHP[n]=pq(async()=>{for(const t of ts){const r=await wiki(t);if(r&&goodImg(r.img))return r.img;const a=await mediaList(t);if(a[0])return a[0]}return null})
+  .then(u=>{if(u){PHC[n]=u;try{localStorage.setItem('pontes_ph2',JSON.stringify(PHC))}catch(e){}}else setTimeout(()=>delete PHP[n],60000);return u}).catch(()=>{delete PHP[n];return null})}
 async function gallery(n){const ts=wtitles(dest(n)),out=[];const first=await photoFor(n);if(first)out.push(first);
  for(const t of ts){const a=await mediaList(t);a.forEach(u=>{const k=u.split('/').pop().replace(/^\d+px-/,'');if(!out.some(x=>x.split('/').pop().replace(/^\d+px-/,'')===k))out.push(u)})}
  return out.slice(0,8)}
 let PO=null;
-function photoObs(){if(PO)PO.disconnect();const load=el=>{const n=el.dataset.ph;photoFor(n).then(u=>{if(u)el.style.backgroundImage=`url("${u.replace(/\/\d+px-/,'/480px-')}")`;else el.classList.add('noph')})};
+function photoObs(){if(PO)PO.disconnect();const load=el=>{const n=el.dataset.ph;photoFor(n).then(u=>u?setPh(el,u,500):null).then(x=>{if(!x){el.classList.add('noph');if(PHC[n]&&el.isConnected){delete PHC[n];try{localStorage.setItem('pontes_ph2',JSON.stringify(PHC))}catch(e){}}}})};
  if(!('IntersectionObserver'in window)){document.querySelectorAll('[data-ph]').forEach(load);return}
  PO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){PO.unobserve(e.target);load(e.target)}}),{rootMargin:'200px'});
  document.querySelectorAll('#list [data-ph]').forEach(el=>PO.observe(el))}
@@ -1470,7 +1482,7 @@ function openDest(n){if(!dest(n))return;st.sel=n;save();DDN=n;renderList();drawM
  if(!GAL[n])gallery(n).then(a=>{GAL[n]=a;if(DDN===n)fillGal(a)});
  if(WX[n]===undefined)wiki(wtitles(dest(n))[0]).then(r=>{WX[n]=r&&r.x?r:null;if(DDN===n)fillWx(WX[n])})}
 function fillGal(a){const g=$('#ddg');if(!g)return;if(!a||!a.length){g.parentNode.classList.add('noph');return}
- g.innerHTML=a.map((u,i)=>`<div class="ddi" style="background-image:url('${u.replace(/'/g,'%27')}')" role="img" aria-label="Foto ${i+1}"></div>`).join('');
+ g.innerHTML=a.map((u,i)=>`<div class="ddi" role="img" aria-label="Foto ${i+1}"></div>`).join('');g.querySelectorAll('.ddi').forEach((el,i)=>setPh(el,a[i],960));
  const nv=$('#ddn');if(a.length>1){nv.innerHTML=a.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');document.querySelectorAll('.ddar').forEach(x=>x.hidden=false)}
  g.onscroll=()=>{const i=Math.round(g.scrollLeft/g.clientWidth);nv.querySelectorAll('i').forEach((x,j)=>x.classList.toggle('on',j===i))}}
 function fillWx(r){const el=$('#ddw');if(el&&r)el.innerHTML=`${esc(r.x.length>480?r.x.slice(0,r.x.lastIndexOf(' ',480))+'…':r.x)} <a href="${esc(r.url||'')}" target="_blank" rel="noopener">Wikipédia ↗</a>`}
@@ -1503,7 +1515,7 @@ function ddRender(){const n=DDN,d=dest(n),o=getE(n),g=GUIDE[n]||{},w=win(st.w),v
   <section><p class="src" id="ddw"></p></section>
  </div>
  <footer class="ddf"><button class="add ${inPlan?'off':''}" data-ddadd>${inPlan?'✓ No plano: tirar':pl?'Trocar no plano por '+esc(n):'Adicionar ao plano'}</button><button class="ddv ${mine===1?'on':''}" data-ddv title="Voto no match desta ponte">${mine===1?'💘 Quero!':'♡ Quero'}</button><button class="ddc" data-ddcmp aria-pressed="${CMP.includes(n)}">⇄ ${CMP.includes(n)?'Comparando':'Comparar'}</button></footer>`;
- if(GAL[n])fillGal(GAL[n]);else photoFor(n).then(u=>{const sg=$('#ddg');if(DDN===n&&u&&sg&&!sg.querySelector('.ddi'))sg.innerHTML=`<div class="ddi" style="background-image:url('${u.replace(/'/g,'%27')}')"></div>`});
+ if(GAL[n])fillGal(GAL[n]);else photoFor(n).then(u=>{const sg=$('#ddg');if(DDN===n&&u&&sg&&!sg.querySelector('.ddi')){sg.innerHTML='<div class="ddi"></div>';setPh(sg.firstChild,u,960)}});
  if(WX[n])fillWx(WX[n])}
 $('#dd').addEventListener('click',e=>{if(e.target.id==='dd'){e.target.close();return}const b=e.target.closest('button');if(!b)return;const n=DDN;
  if(b.dataset.ddx!==undefined){$('#dd').close();return}
@@ -1532,7 +1544,7 @@ function openCmp(){const w=win(st.w),s=stats(w.v[vi(w)]),C=CMP.map(n=>{const d=d
  ${row('Destaques',c=>[(c.g.fazer||[]).slice(0,3).map(iname).map(esc).join('<br>')||esc(c.d[8]),0])}
  ${row('',c=>[`<button class="add sm" data-cmpadd="${esc(c.n)}">${planIn(c.n)===st.w?'✓ No plano':'Pôr no plano'}</button>`,0])}
  </tbody></table></div>`;
- const dlg=$('#cmpd');if(!dlg.open)dlg.showModal();document.querySelectorAll('#cmps [data-ph]').forEach(el=>photoFor(el.dataset.ph).then(u=>{if(u)el.style.backgroundImage=`url("${u.replace(/\/\d+px-/,'/480px-')}")`}))}
+ const dlg=$('#cmpd');if(!dlg.open)dlg.showModal();document.querySelectorAll('#cmps [data-ph]').forEach(el=>photoFor(el.dataset.ph).then(u=>{if(u)setPh(el,u,500)}))}
 $('#cmpd').addEventListener('click',e=>{if(e.target.id==='cmpd'){e.target.close();return}const b=e.target.closest('button');if(!b)return;
  if(b.dataset.cmpx!==undefined){$('#cmpd').close();return}
  if(b.dataset.cmpo){$('#cmpd').close();openDest(b.dataset.cmpo);return}
@@ -1884,7 +1896,7 @@ function mRender(){const el=$('#mdlg .mb'),w=win(st.w),M=matchesHere();
  const n=MQ[0],o=getE(n),d=dest(n),g=GUIDE[n]||{};
  el.innerHTML=`<div class="mcard" id="mcard"><div class="mph" id="mph"></div><div class="mtx"><div class="mtt"><b>${esc(n)}</b><span class="msc">${nf(o.sc)}</span></div><p class="mct">${ctry(d).map(c=>flag(c)+esc(c)).join(' · ')} · ${o.hi}° · ${String(d[4]).replace('.',',')} h de voo · ~€${o.pr}</p><p>${esc((g.sobre||d[8]).slice(0,170))}${(g.sobre||d[8]).length>170?'…':''}</p></div><span class="mstamp yes">QUERO</span><span class="mstamp no">NÃO</span></div>
  <div class="mbtns"><button class="mno" data-mvote="0" aria-label="Não quero">✕</button><span class="mleft">${MQ.length} restantes</span><button class="myes" data-mvote="1" aria-label="Quero">♥</button></div>`;
- wiki(wtitles(d)[0]).then(r=>{const ph=$('#mph');if(ph&&MQ[0]===n&&r&&r.img)ph.style.backgroundImage=`url("${r.img}")`});
+ wiki(wtitles(d)[0]).then(r=>{const ph=$('#mph');if(ph&&MQ[0]===n&&r&&r.img)setPh(ph,r.img,960)});
  mDrag()}
 function mVote(v){const n=MQ[0];if(!n)return;st.mv=st.mv||{};st.mv[me]=st.mv[me]||{};const k=mkey();st.mv[me][k]=Object.assign({},st.mv[me][k],{[n]:v});save();
  const oth=me==='eu'?'kiara':'eu',ok=v===1&&(((st.mv[oth]||{})[k]||{})[n]===1);
