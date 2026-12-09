@@ -389,6 +389,11 @@ button.stp{background:none;cursor:pointer;font-family:inherit}
 .dtool{position:sticky;top:var(--toph,96px);z-index:5;background:var(--bg);padding:10px 0 8px;margin:6px 0 8px;border-bottom:1px solid var(--bd)}
 .dtool .vibes{margin:10px 0 0}
 .drow2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.dhs{display:inline-flex;align-items:center;gap:8px;height:38px;border-radius:999px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);padding:0 14px 0 8px;font-size:14px;white-space:nowrap}
+.dhs i{width:30px;height:18px;border-radius:999px;background:var(--bd);position:relative;transition:background .15s;flex:none}
+.dhs i::after{content:'';position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;transition:transform .15s;box-shadow:0 1px 2px rgb(0 0 0/.3)}
+.dhs[aria-pressed=true] i{background:var(--acc)}.dhs[aria-pressed=true] i::after{transform:translateX(12px)}
+.seenh{margin:8px 0}
 @media(max-width:600px){.dtool{position:static}.dtool #vibes,.drow2{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}.dtool #vibes>*,.drow2>*{flex:0 0 auto}.drow2 .seenw summary{white-space:nowrap}}
 .dsel{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);border:1px solid var(--bd);border-radius:999px;padding:0 4px 0 12px;height:38px;background:var(--bg)}
 .dsel select{border:0;background:transparent;font:inherit;font-size:14px;color:var(--ink);font-weight:500;height:36px;padding-right:4px;cursor:pointer}
@@ -806,7 +811,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
     <label class="dsel">Voo até <select id="dfh"><option value="">automático</option><option value="3">3 h</option><option value="5">5 h</option><option value="8">8 h</option><option value="13">13 h</option><option value="30">sem limite</option></select></label>
     <label class="dsel">Voo por pessoa <select id="dfp"><option value="">qualquer</option><option value="100">até €100</option><option value="200">até €200</option><option value="400">até €400</option><option value="800">até €800</option></select></label>
     <button id="dmapt" type="button" aria-pressed="false">🗺 Mapa</button>
-    <details class="seenw"><summary id="seenc">Já conhecemos</summary><form class="seen" id="seenf"><div class="seenl" id="seen"></div><div class="seenin"><input id="seeni" list="clist" placeholder="Adicionar país" autocomplete="off"><button>Esconder</button></div><datalist id="clist"></datalist></form></details>
+    <button type="button" class="dhs" id="dhs" aria-pressed="true"></button><details class="seenw"><summary id="seenc">Já conhecemos</summary><p class="note seenh">Esta é a lista de países que vocês já conhecem. Esconder ou mostrar os destinos deles é no botão ao lado; tirar daqui é só se a lista estiver errada.</p><form class="seen" id="seenf"><div class="seenl" id="seen"></div><div class="seenin"><input id="seeni" list="clist" placeholder="Adicionar país" autocomplete="off"><button>Adicionar</button></div><datalist id="clist"></datalist></form></details>
    </div>
   </div>
   <div class="dgrid">
@@ -1142,7 +1147,7 @@ const clamp=x=>Math.max(0,Math.min(1,x));
 const TF={p:h=>h<22?0:h<=33?clamp((h-22)/6):clamp(1-(h-33)/5),c:h=>clamp(1-Math.abs(h-21)/13),n:h=>clamp(1-Math.abs(h-19)/11),v:h=>h<=3?1:clamp(1-(h-3)/7)};
 function maxH(off){return off<=3?2.7:off<=5?4.7:off<=6?6.6:off<=8?9:off<=9?12.5:18}
 let UBI=null,UBK='';
-function ubiq(){const k=st.vibe+'|'+st.seen.join()+'|'+JSON.stringify(st.plan);if(k===UBK)return UBI;UBK=k;UBI=new Map();WIN.forEach(w=>rank(w,w.v[vi(w)],1).out.slice(0,5).forEach(o=>UBI.set(o.i,(UBI.get(o.i)||0)+1)));return UBI}
+function ubiq(){const k=st.vibe+'|'+st.hs+'|'+st.seen.join()+'|'+JSON.stringify(st.plan);if(k===UBK)return UBI;UBK=k;UBI=new Map();WIN.forEach(w=>rank(w,w.v[vi(w)],1).out.slice(0,5).forEach(o=>UBI.set(o.i,(UBI.get(o.i)||0)+1)));return UBI}
 const ECLX={"Lisboa":["p",92,0,"09:44",35],"Porto":["p",82,0,"09:46",35],"Mallorca":["p",89,0,"10:58",46],"Tenerife":["p",79,0,"09:33",26],"Madeira":["p",97,0,"09:34",26],"Açores":["p",87,0,"08:32",19],"Roma":["p",74,0,"11:12",54],"Sicília":["p",89,0,"11:14",57],"Nápoles e Amalfi":["p",77,0,"11:15",56],"Atenas":["p",78,0,"12:32",66],"Santorini":["p",82,0,"12:37",69],"Dubrovnik e Kotor":["p",67,0,"11:20",58],"Paris":["p",51,0,"11:01",43],"Londres":["p",42,0,"10:00",40],"Amsterdã":["p",38,0,"11:05",43],"Berlim":["p",34,0,"11:13",48],"Praga":["p",42,0,"11:14",50],"Viena e Bratislava":["p",47,0,"11:17",53],"Alpes suíços":["p",58,0,"11:06",48],"Reykjavík":["p",6,0,"08:59",25],"Rovaniemi":["p",0,0,"12:25",40],"Bergen e fiordes":["p",14,0,"11:09",39],"Edimburgo":["p",27,0,"10:00",37],"Istambul":["p",59,0,"12:39",66],"Marrakech":["p",89,0,"09:43",35],"Andorra":["p",77,0,"10:57",44],"Luxor":["t",100,385,"13:05",82],"Petra e Wadi Rum":["p",85,0,"13:03",77],"Dubai":["p",53,0,"14:43",57],"Nova York":["n",0,0,"",0],"Cidade do México":["n",0,0,"",0],"Cancún e Riviera Maya":["n",0,0,"",0],"Havana":["n",0,0,"",0],"Rio de Janeiro":["n",0,0,"",0],"Buenos Aires":["n",0,0,"",0],"Patagônia":["n",0,0,"",0],"Cusco e Machu Picchu":["n",0,0,"",0],"Ilha do Sal":["p",37,0,"07:26",16],"Zanzibar":["p",24,0,"14:12",55],"Cidade do Cabo":["n",0,0,"",0],"Tóquio e Kyoto":["n",0,0,"",0],"Phuket e ilhas":["p",26,0,"18:32",3],"Bali":["n",0,0,"",0],"Maldivas":["p",73,0,"16:32",25],"Hanói e Ha Long":["n",0,0,"",0],"Sri Lanka":["p",52,0,"17:01",20],"Seul e Tóquio":["n",0,0,"",0],"Copenhague e Malmö":["p",24,0,"11:13",46],"Tallinn e Helsinki":["p",10,0,"12:25",47],"Nice e Mônaco":["p",70,0,"11:05",49],"Liubliana e Trieste":["p",56,0,"11:14",53],"Malta":["p",97,0,"11:17",60],"Cracóvia":["p",38,0,"11:21",53],"Riviera albanesa":["p",75,0,"11:24",62],"Tbilisi e Cáucaso":["p",32,0,"14:02",63],"San Sebastián e Bilbao":["p",74,0,"10:54",41],"Menorca":["p",87,0,"11:00",47],"Formentera":["p",93,0,"10:56",45],"Lanzarote":["p",80,0,"09:36",29],"Córsega":["p",77,0,"11:07",51],"Sardenha":["p",83,0,"11:06",51],"Sarajevo e Mostar":["p",62,0,"11:20",58],"Lago Ohrid":["p",70,0,"11:25",61],"Sofia e Plovdiv":["p",61,0,"12:28",62],"Transilvânia":["p",47,0,"12:30",60],"Vilnius e Riga":["p",20,0,"12:26",51],"Ilhas Feroé":["p",11,0,"10:03",33],"Lofoten":["p",0,0,"11:19",37],"Túnis e Sidi Bou Said":["p",97,0,"10:10",55],"Ilhas Kerkennah":["t",100,342,"10:12",57],"Tânger e Tarifa":["t",100,294,"09:47",38],"Martil e Tetuão":["t",100,296,"09:47",39],"Fez e Chefchaouen":["p",98,0,"09:47",39],"Alsácia e Floresta Negra":["p",53,0,"11:06",47],"Lago de Como e Lugano":["p",61,0,"11:07",49],"Oeste da Irlanda":["p",36,0,"09:54",34],"Naxos e Milos":["p",79,0,"12:36",68],"Armênia":["p",36,0,"14:03",65],"Samarcanda e Bukhara":["p",5,0,"15:31",47],"Omã":["p",50,0,"14:50",53],"Cartagena e Medellín":["n",0,0,"",0],"Costa Rica":["n",0,0,"",0],"Namíbia":["n",0,0,"",0],"Taiwan":["n",0,0,"",0],"Veneza":["p",60,0,"11:12",52],"Munique":["p",50,0,"11:11",50],"Estocolmo e arquipélago":["p",13,0,"11:19",45]};
 const mmss=x=>`${Math.floor(x/60)} min ${x%60} s`,hh=t=>t.replace(':','h').replace(/^0/,'');
 function eTag(n){const e=ECLX[n];if(!e||e[0]==='n'||e[1]<1)return'<span class="pill">sem eclipse daqui</span>';return e[0]==='t'?`<span class="pill ecl-t">eclipse total ${mmss(e[2])}</span>`:`<span class="pill">eclipse parcial ${e[1]}%</span>`}
@@ -1162,7 +1167,7 @@ function rank(w,v,raw){
   const all=d[5].replace('o','').split('');
   const tags=st.vibe==='tudo'?all:st.vibe==='o'?(d[5].includes('o')?all:null):d[5].includes(st.vibe)?[st.vibe]:null;
   if(!tags)return;
-  if(ctry(d).every(c=>st.seen.includes(c)))return;
+  const sn=ctry(d).every(c=>st.seen.includes(c));if(sn&&st.hs!==false&&d[0]!==st.sel)return;
   const pk=Object.keys(st.plan).find(k=>k!==w.id&&st.plan[k].d===d[0]);
   if(pk)used.push([i,pk]);
   const hi=d[6][m],rn=d[7][m];
@@ -1172,7 +1177,7 @@ function rank(w,v,raw){
   const pr=price(d,w),pf=clamp(1-Math.log(pr/50)/Math.log(30));
   const other=false,ec=w.id==='eclipse'?ECLX[d[0]]||['n',0]:null;
   const sc=Math.min(10,Math.max(0,10*(.45*t+.25*(1-Math.min(rn,20)/20)+.15*pf+.15*(1-.6*d[4]/mh))-risk+(d[5].includes('o')?.5:0)));
-  const ta=tasteAdj(TS,d),xx=Object.assign(pk?{used:pk}:{},ta.x);
+  const ta=tasteAdj(TS,d),xx=Object.assign(pk?{used:pk}:{},sn?{seen:1}:{},ta.x);
   out.push({i,sc:ec?(ec[0]==='t'?Math.min(10,8.2+.1*sc+ec[2]/385*.7):6.5*(Math.max(0,ec[1]-50)/50)**2*(.6+.04*sc)):Math.min(10,Math.max(0,sc+ta.b)),hi,rn,risk,pr,other,x:Object.keys(xx).length?xx:null});if(pk)out[out.length-1].sc=Math.max(0,out[out.length-1].sc-1.5);
  });
  if(!raw&&w.id!=='eclipse'){const U=ubiq(),cc={};out.sort((a,b)=>b.sc-a.sc);out.forEach(o=>{const d=D[o.i],n=ctry(d)[0];o.sc=Math.max(0,o.sc-.45*Math.max(0,(U.get(o.i)||0)-2)-.6*(cc[n]||0));cc[n]=(cc[n]||0)+1})}
@@ -1252,7 +1257,7 @@ function renderSel(){
 $('#pbox').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const pl=st.plan[st.w];if(!pl)return;
  if(b.dataset.pv!==undefined){st.v[st.w]=+b.dataset.pv;st.sel=null;save();render();return}
  if(b.dataset.prm){delete st.plan[st.w];save();render();return}
- if(b.dataset.pgo){st.v[st.w]=pl.v;st.vibe='tudo';st.seen=st.seen.filter(c=>!ctry(dest(pl.d)||['','']).includes(c));st.sel=pl.d;save();render();go('destinos')}});
+ if(b.dataset.pgo){st.v[st.w]=pl.v;st.vibe='tudo';st.sel=pl.d;save();render();go('destinos')}});
 $('#vars').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;st.v[st.w]=+b.dataset.v;st.sel=null;save();render()});
 
 $('#vibes').innerHTML=VIBES.map(([k,l])=>`<button data-k="${k}" aria-pressed="false">${l}</button>`).join('');
@@ -1327,7 +1332,7 @@ function renderRec(){
 }
 $('#recs').addEventListener('click',e=>{const b=e.target.closest('[data-r],[data-rm]');if(!b)return;const o=RECY()[+(b.dataset.r??b.dataset.rm)];
  if(b.dataset.r!==undefined){togglePlan(o.w,o.v,o.d);return}
- st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.seen=st.seen.filter(c=>!ctry(dest(o.d)).includes(c));st.sel=o.d;save();render();go('destinos')});
+ st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.sel=o.d;save();render();go('destinos')});
 const ECL=[
  {d:'Ilhas Kerkennah',pick:1,tag:'Minha escolha',sub:'Tunísia · golfo de Gabès',tot:'5 min 42 s',hr:'~10h12',ph:[['kk1','Atef Ouni','CC BY-SA 4.0','P%C3%A9cheur_sur_son_bateau_%C3%A0_Kerkennah.jpg'],['kk2','Noomen9','CC BY-SA 4.0','Plage_de_kerkenah.jpg']],
   rows:[['Céu',3,'O mais seguro dos três: agosto no sul da Tunísia é praticamente sem nuvem.'],['Calor',2,'Máxima de ~33°, mas com brisa de mar o dia todo.'],['Mar',3,'Raso, calmo e morno, ~28°. Pescadores, palmeiras e nada de resort.'],['Chegar',1,'~7 h porta a porta: voo até Túnis, 3 h de carro ou trem até Sfax e 1 h de balsa.'],['Gente',2,'Pouquíssimos hotéis na ilha: é reservar já ou ficar em Sfax e atravessar de manhã.']],
@@ -1406,11 +1411,13 @@ function rtClick(e){const b=e.target.closest('button');if(!b)return;const D_=b.d
  if(D_.rgo){go(D_.rgo);return}
  const o=PROPY()[+(D_.p??D_.m)];if(!o)return;
  if(D_.p!==undefined){togglePlan(o.w,o.v,o.d);return}
- st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.seen=st.seen.filter(c=>!ctry(dest(o.d)).includes(c));st.sel=o.d;save();render();go('destinos')}
+ st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.sel=o.d;save();render();go('destinos')}
 $('#props').addEventListener('click',rtClick);$('#propx').addEventListener('click',rtClick);
 function addSeen(c){c=c.trim();if(c&&!st.seen.includes(c))st.seen.push(c);st.sel=null;save();render()}
-function renderSeen(){$('#seenc').textContent=`Já conhecemos (${st.seen.length}): `+(st.seen.join(', ')||'nenhum');$('#seen').innerHTML=st.seen.map(c=>`<button data-un="${esc(c)}" aria-label="Voltar a mostrar ${esc(c)}">${esc(c)} ×</button>`).join('')||'<span class="note">ninguém ainda</span>';
+function renderSeen(){const hs=st.hs!==false;$('#dhs').setAttribute('aria-pressed',hs);$('#dhs').innerHTML=`<i aria-hidden="true"></i>${hs?'Escondendo':'Mostrando'} os que já conhecemos`;$('#dhs').hidden=!st.seen.length;
+ $('#seenc').textContent=`Já conhecemos (${st.seen.length})`+(st.seen.length?': '+st.seen.join(', '):'');$('#seen').innerHTML=st.seen.map(c=>`<button data-un="${esc(c)}" aria-label="Tirar ${esc(c)} da lista">${esc(c)} ×</button>`).join('')||'<span class="note">ninguém ainda</span>';
 }
+$('#dhs').addEventListener('click',()=>{st.hs=st.hs===false;st.sel=null;DSHOW=24;save();render()});
 $('#seen').addEventListener('click',e=>{const b=e.target.closest('[data-un]');if(b){st.seen=st.seen.filter(c=>c!==b.dataset.un);save();render()}});
 $('#seenf').addEventListener('submit',e=>{e.preventDefault();const i=$('#seeni');addSeen(i.value);i.value=''});
 $('#clist').innerHTML=[...new Set(D.flatMap(ctry).concat(['Sérvia','Hungria','Bósnia','Romênia','Bulgária','Eslováquia','Áustria']))].sort().map(c=>`<option value="${esc(c)}">`).join('');
