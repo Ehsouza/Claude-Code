@@ -103,6 +103,8 @@ html{scroll-padding-top:120px}
 .exbox .note{margin-top:4px}
 .exbox .bf{margin:14px 0 0}
 .exbox .bf #et{flex:1 1 220px}
+.calbar{margin-top:20px;align-items:center}
+.calbar button[aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
 .calhint{display:none;font-size:13px;color:var(--mut);margin-top:6px}
 .calsum{margin-top:18px;font-size:15px;color:var(--mut)}
 .calsum b{color:var(--ink);font-weight:500}
@@ -253,7 +255,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px}
 @media(max-width:900px){.props{grid-template-columns:minmax(0,1fr)}.mg{grid-template-columns:minmax(0,1fr)}.mapbox{position:relative;top:0}.sel{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.stack td .al{justify-content:end}.topbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}.tabs .lg{display:none}.tabs .sm{display:inline}.tabs{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--bd);padding:0 0 env(safe-area-inset-bottom,0px);gap:0;z-index:30;overflow:visible}.tabs a{flex:1;text-align:center;font-size:12px;padding:14px 2px;border-bottom:0;border-top:2px solid transparent}.tabs a[aria-current=page]{border-top-color:var(--acc);color:var(--acc)}body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}html{scroll-padding-top:90px}.topbar .in{padding-bottom:10px}.ctx{flex-basis:100%;order:3;font-size:13px;min-height:0;line-height:1.3}[data-tab=pontes] .top h1{display:none}[data-tab=pontes] .top .lede{margin-top:0}.days li{grid-template-columns:minmax(0,1fr);gap:0}.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.chip span{white-space:normal}table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--bd)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}}
-@media(max-width:600px){.cal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:-16px;padding:0 16px 8px;scroll-padding-inline:16px}.mo{flex:0 0 calc(50% - 8px);scroll-snap-align:start}.calhint{display:block}.cal .d{font-size:11px}}
+@media(max-width:600px){.cal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:-16px;padding:0 16px 8px;scroll-padding-inline:16px}.mo{flex:0 0 calc(50% - 8px);scroll-snap-align:start}.cal.one .mo{flex-basis:100%}.calbar{flex-wrap:nowrap}.calbar .lab{display:none}.calbar button{flex:1;padding:0 8px;font-size:13px;min-height:38px}.cal.one .d{font-size:14px}.calhint{display:block}.cal .d{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.meter i,.chip{transition:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -275,9 +277,12 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
  <div class="wrap">
   <h1>Pontes de 2027 em Barcelona</h1>
   <p class="lede">Os 14 feriados da cidade e quanto cada ponte custa em dias de férias. Toquem numa ponte para ver os detalhes e os destinos.</p>
+  <div class="calbar vars" id="calv" role="group" aria-label="Como ver o calendário"><span class="lab">Calendário</span><button data-cv="ano">Ano todo</button><button data-cv="ponte">Só a ponte</button><button data-cv="off">Esconder</button></div>
+  <div id="calw">
   <p class="rleg"><span><i class="on"></i>ponte escolhida: dia livre</span><span><i class="vac"></i>dia de férias</span><span><i class="hol"></i>feriado</span><span><i class="brg"></i>outras pontes</span><span><i class="pln"></i>com destino no plano</span><span><i class="exl"></i>férias já marcadas</span><span><i class="hz"></i>data ocupada</span></p>
   <div class="cal" id="cal" aria-label="Calendário de 2027 com feriados e pontes"></div>
-  <p class="calhint">Deslizem para o lado para ver os outros meses.</p>
+  <p class="calhint" id="calhint">Deslizem para o lado para ver os outros meses.</p>
+  </div>
   <p class="calsum" id="calsum"></p>
   <div class="chips" id="chips"></div>
   <p style="margin-top:14px"><a class="lnk" href="#plano" data-go="plano" data-focus="et" style="font-size:15px">+ Adicionar férias já marcadas</a></p>
@@ -575,16 +580,20 @@ function rank(w,v,raw){
 const HN=Object.fromEntries(HOL.map(h=>[h[0],h[2]]).concat([['2028-01-01','Ano Novo'],['2028-01-06','Dia de Reis']]));
 const DW=['S','T','Q','Q','S','S','D'];
 let calW=null;
+const calView=()=>st.calv||(innerWidth<600?'ponte':'ano');
 function drawRib(){
  const map={};
  WIN.forEach(w=>{const v=w.v[vi(w)];days(v[1],v[2]).forEach(d=>{const k=key(d);if(!map[k]||w.id===st.w)map[k]=w})});
- const sel=win(st.w),sv=sel.v[vi(sel)],exm={};
+ const sel=win(st.w),sv=sel.v[vi(sel)],exm={},cv=calView();
+ document.querySelectorAll('#calv [data-cv]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cv===cv));
+ $('#calw').hidden=cv==='off';
  st.ex.forEach(x=>days(x.a,x.b).forEach(d=>{exm[key(d)]=x}));
  let h='';
  for(let mi=0;mi<13;mi++){
   const y=2027+(mi>11),m=mi%12,first=new Date(y,m,1),n=new Date(y,m+1,0).getDate(),lead=(first.getDay()+6)%7;
   const ws=WIN.filter(w=>{const v=w.v[vi(w)],a=P(v[1]),b=P(v[2]);return a<=new Date(y,m,n)&&b>=first});
   if(mi===12&&!ws.length)break;
+  if(cv==='ponte'&&!(P(sv[1])<=new Date(y,m,n)&&P(sv[2])>=first))continue;
   h+=`<div class="mo" data-m="${mi}"><h4>${MES[m].replace(/^./,c=>c.toUpperCase())}<small>${y>2027?y:''}</small></h4><div class="ml">${st.ex.filter(x=>P(x.a)<=new Date(y,m,n)&&P(x.b)>=first).map(x=>`<span class="ex">${esc(x.t)}${exWho(x)!=='dois'?' · '+esc(WHO[exWho(x)]):''}</span>`).join('')}${ws.map(w=>`<button data-w="${w.id}" class="${w.id===st.w?'on':st.plan[w.id]?'pl':''}">${esc(w.n)}</button>`).join('')}</div><div class="g">${DW.map(x=>`<span class="dw">${x}</span>`).join('')}`;
   for(let i=0;i<lead;i++)h+='<span class="d x2"></span>';
   for(let dd=1;dd<=n;dd++){
@@ -600,12 +609,13 @@ function drawRib(){
   }
   h+='</div></div>';
  }
- const cal=$('#cal');cal.innerHTML=h;
+ const cal=$('#cal');cal.innerHTML=h;const nm=cal.children.length;cal.classList.toggle('one',cv==='ponte'&&nm===1);$('#calhint').hidden=cv==='ponte'&&nm<=2;
  const s=stats(sv);
  $('#calsum').innerHTML=`<b>${esc(sel.n)}</b>: ${fmt(s.a)} → ${fmt(s.b)}, <b>${s.off} dias livres</b> gastando <b>${s.vac} ${s.vac===1?'dia':'dias'} de férias</b>.`+(conf(sv).length?` <span style="color:var(--warn)">Choca com ${esc(conf(sv).map(x=>x.t).join(', '))}.</span>`:'');
- if(calW!==st.w&&cal.scrollWidth>cal.clientWidth){const mi=(s.a.getFullYear()-2027)*12+s.a.getMonth(),el=cal.querySelector(`[data-m="${mi}"]`);if(el)cal.scrollLeft=el.offsetLeft-cal.offsetLeft-16}
+ if(calW!==st.w&&cv==='ano'&&cal.scrollWidth>cal.clientWidth){const mi=(s.a.getFullYear()-2027)*12+s.a.getMonth(),el=cal.querySelector(`[data-m="${mi}"]`);if(el)cal.scrollLeft=el.offsetLeft-cal.offsetLeft-16}
  calW=st.w;
 }
+$('#calv').addEventListener('click',e=>{const b=e.target.closest('[data-cv]');if(b){st.calv=b.dataset.cv;calW=null;save();drawRib()}});
 $('#cal').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b)pickW(b.dataset.w)});
 
 function pickW(id){st.w=id;st.sel=null;save();render();if(innerWidth<900)$('#wname').scrollIntoView({behavior:'smooth',block:'start'})}
