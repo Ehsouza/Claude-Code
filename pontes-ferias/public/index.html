@@ -266,6 +266,8 @@ dialog.gd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 #dmap path[data-c]:hover{fill:color-mix(in srgb,var(--acc) 18%,var(--land))}
 #dmap path.on:hover{fill:color-mix(in srgb,var(--acc) 80%,#fff)}
 #dmap path.sel{stroke:var(--ink);stroke-width:1.6}
+#dmap circle.sc.nk{fill:var(--bg);stroke:var(--mid);stroke-width:1px}
+#dmap circle.sc.sel{stroke:var(--ink);stroke-width:2px}
 #dmap circle.sc{cursor:pointer;stroke:var(--bg);vector-effect:non-scaling-stroke}
 #dmap path.arc{vector-effect:non-scaling-stroke;pointer-events:none}
 #dmap circle.pin{stroke:var(--bg);stroke-width:1.5;vector-effect:non-scaling-stroke;cursor:pointer;fill:var(--mut)}
@@ -1975,8 +1977,9 @@ function tripCard2(z){
 function diaryMap(vis,seen,pts,both,K){both=both||new Set();const sw=c=>'sn '+(K&&K.get(c)&&K.get(c).has('kiara')?'sk':'se');
  const p=window.d3&&d3.geoNaturalEarth1().scale(175).translate([480,250]);
  let h=`<path d="${MAP.sphere}" class="sph"/>`+CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}" class="${vis.has(c[0])?'on':both.has(c[0])?'bo':seen.has(c[0])?sw(c[0]):''}${DSEL===c[0]?' sel':''}"></path>`).join('');
- if(p){CT.filter(c=>!c[2]&&c[3]!=null&&(vis.has(c[0])||seen.has(c[0])||both.has(c[0]))).forEach(c=>{const[x,y]=p([c[4],c[3]]);h+=`<circle cx="${x}" cy="${y}" r="4" data-c="${esc(c[0])}" class="sc ${vis.has(c[0])?'on':both.has(c[0])?'bo':sw(c[0])}"></circle>`});
-  Object.keys(ILHA).filter(c=>vis.has(c)||seen.has(c)||both.has(c)).forEach(c=>{const d=dest(c);if(!d)return;const[x,y]=p([d[3],d[2]]);h+=`<circle cx="${x}" cy="${y}" r="3.5" data-c="${esc(c)}" class="sc il ${vis.has(c)?'on':both.has(c)?'bo':sw(c)}${DSEL===c?' sel':''}"></circle>`});
+ if(p){// países pequenos demais para o desenho do mapa: sempre têm uma bolinha clicável (discreta se ninguém conhece)
+  CT.filter(c=>!c[2]&&c[3]!=null&&!/^(Antártida|Territórios Franceses|Ilha Bouvet|Ilhas Heard)/.test(c[0])).forEach(c=>{const[x,y]=p([c[4],c[3]]),k=vis.has(c[0])?'on':both.has(c[0])?'bo':seen.has(c[0])?sw(c[0]):'nk';h+=`<circle cx="${x}" cy="${y}" r="4" data-c="${esc(c[0])}" class="sc ${k}${DSEL===c[0]?' sel':''}"></circle>`});
+  Object.keys(ILHA).forEach(c=>{const d=dest(c);if(!d)return;const[x,y]=p([d[3],d[2]]),k=vis.has(c)?'on':both.has(c)?'bo':seen.has(c)?sw(c):'nk';h+=`<circle cx="${x}" cy="${y}" r="3.5" data-c="${esc(c)}" class="sc il ${k}${DSEL===c?' sel':''}"></circle>`});
   (st.want||[]).forEach(c=>{c=pfix(c);const d=ILHA[c]&&dest(c),k=CTN.get(c),ll=d?[d[3],d[2]]:k&&k[3]!=null?[k[4],k[3]]:null;if(!ll)return;const[x,y]=p(ll);h+=`<text class="wst" x="${x}" y="${y}">★</text>`});
   const gp=d3.geoPath(p);pts.forEach(q=>{h+=`<path class="arc" d="${gp({type:'LineString',coordinates:[[HOME[1],HOME[0]],[q[1],q[0]]]})}"/>`});
   const[bx,by]=p([HOME[1],HOME[0]]);h+=`<rect class="hm" x="${bx-4}" y="${by-4}" width="8" height="8"/>`;
@@ -2062,7 +2065,7 @@ const DVB0=[0,40,960,420];let DVB=DVB0.slice();
 const dmSvg=()=>$('#dmap');
 function dmSet(v){const k=Math.min(14,Math.max(1,DVB0[2]/v[2])),w=DVB0[2]/k,h=DVB0[3]/k;
  let x=Math.min(DVB0[0]+DVB0[2]-w,Math.max(DVB0[0],v[0])),y=Math.min(DVB0[1]+DVB0[3]-h,Math.max(DVB0[1],v[1]));DVB=[x,y,w,h];dmSvg().setAttribute('viewBox',DVB.join(' '));dmScale()}
-function dmScale(){const k=DVB0[2]/DVB[2],f=1/Math.pow(k,.75);document.querySelectorAll('#dmap circle').forEach(c=>{const r0=c.classList.contains('pin')?5:c.classList.contains('il')?3.5:4;c.setAttribute('r',(r0*f).toFixed(2))});document.querySelectorAll('#dmap text.wst').forEach(t=>{t.style.fontSize=(15*f).toFixed(2)+'px';t.style.strokeWidth=(1.2*f).toFixed(2)+'px'});const hm=document.querySelector('#dmap .hm');if(hm){const s=8*f,x=+hm.getAttribute('x')+(+hm.getAttribute('width'))/2,y=+hm.getAttribute('y')+(+hm.getAttribute('height'))/2;hm.setAttribute('x',x-s/2);hm.setAttribute('y',y-s/2);hm.setAttribute('width',s);hm.setAttribute('height',s)}}
+function dmScale(){const k=DVB0[2]/DVB[2],f=1/Math.pow(k,.75);document.querySelectorAll('#dmap circle').forEach(c=>{const r0=c.classList.contains('pin')?5:c.classList.contains('nk')?2.6:c.classList.contains('il')?3.5:4;c.setAttribute('r',(r0*f).toFixed(2))});document.querySelectorAll('#dmap text.wst').forEach(t=>{t.style.fontSize=(15*f).toFixed(2)+'px';t.style.strokeWidth=(1.2*f).toFixed(2)+'px'});const hm=document.querySelector('#dmap .hm');if(hm){const s=8*f,x=+hm.getAttribute('x')+(+hm.getAttribute('width'))/2,y=+hm.getAttribute('y')+(+hm.getAttribute('height'))/2;hm.setAttribute('x',x-s/2);hm.setAttribute('y',y-s/2);hm.setAttribute('width',s);hm.setAttribute('height',s)}}
 function dmPt(cx,cy){const r=dmSvg().getBoundingClientRect();return[DVB[0]+(cx-r.left)/r.width*DVB[2],DVB[1]+(cy-r.top)/r.height*DVB[3]]}
 function dmZoom(f,cx,cy){const r=dmSvg().getBoundingClientRect();if(cx==null){cx=r.left+r.width/2;cy=r.top+r.height/2}const[px,py]=dmPt(cx,cy),w=DVB[2]/f,h=DVB[3]/f;dmSet([px-(px-DVB[0])/f,py-(py-DVB[1])/f,w,h])}
 function dmFocus(c){const el=[...document.querySelectorAll('#dmap [data-c]')].find(e=>e.dataset.c===c);if(!el)return;const b=el.getBBox();const w=Math.max(b.width,b.height*DVB0[2]/DVB0[3])*2.6+40,h=w*DVB0[3]/DVB0[2];dmSet([b.x+b.width/2-w/2,b.y+b.height/2-h/2,w,h])}
