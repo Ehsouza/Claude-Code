@@ -243,6 +243,43 @@ html{scroll-padding-top:120px}
 .rb .facts{margin-top:4px}
 .rb .warn{margin-top:0}
 .rb .pa{margin-top:auto}
+.ecl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.ec{display:grid;grid-row:span 7;grid-template-rows:subgrid;row-gap:0;border:1px solid var(--bd);border-radius:16px;overflow:hidden;background:var(--bg)}
+.ec.pick{border-color:var(--acc2);box-shadow:0 0 0 1px var(--acc2)}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 100%;margin:0;scroll-snap-align:start;position:relative}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--tint)}
+.gal figcaption{position:absolute;left:8px;bottom:8px;font-size:11px;background:rgb(0 0 0/.55);color:#fff;border-radius:6px;padding:2px 7px}
+.gal figcaption b{font-weight:500}
+.gw{position:relative}
+.gnx{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:rgb(255 255 255/.85);color:#111;font-size:20px;line-height:1;box-shadow:0 1px 4px rgb(0 0 0/.25)}
+.ec .eh{padding:16px 20px 4px}
+.ec .eh p{font-size:13px;color:var(--mut);margin-top:2px}
+.ec .eh em{font-style:normal;font-size:12px;font-weight:500;background:var(--acc2);color:var(--on);border-radius:999px;padding:1px 8px;margin-left:8px;vertical-align:2px}
+.ec .eh em.alt{background:var(--tint);color:var(--acc)}
+.etot{padding:8px 20px;display:flex;align-items:baseline;gap:10px}
+.etot .num{white-space:nowrap;font-size:30px;font-weight:500;color:var(--acc2);font-variant-numeric:tabular-nums}
+.etot span{font-size:13px;color:var(--mut)}
+.erows{list-style:none;margin:0;padding:4px 20px;font-size:14px}
+.erows li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--bd)}
+.erows li>span:first-child{font-size:12px;color:var(--mut);padding-top:2px}
+.erows i{font-style:normal;font-size:12px;margin-right:6px}
+.g3{color:var(--acc)}.g1{color:var(--warn)}
+.ecost{padding:8px 20px}
+.ecost table{margin-top:0;font-size:14px}
+.ecost td{padding:6px 0}
+.ecost .tot td{font-weight:500;border-top:1px solid var(--ink);border-bottom:0}
+.ev{padding:4px 20px;font-size:14px}
+.ev p+p{margin-top:6px}
+.ev .note{color:var(--mut);font-size:13px}
+.ea{padding:8px 20px 20px;align-self:end}
+.ea .add{margin-top:0}
+.ea .links{margin-top:10px}
+.ea .al{display:flex;flex-wrap:wrap;gap:6px}
+.credits{font-size:12px;color:var(--mut);margin-top:16px}
+.credits a{color:inherit}
+@media(max-width:900px){.ecl{grid-template-columns:minmax(0,1fr)}.ec{grid-row:auto;grid-template-rows:none;display:flex;flex-direction:column}}
 .plan-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;margin-top:16px;font-size:15px}
@@ -357,6 +394,13 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 </section>
 <section class="band">
  <div class="wrap recs" id="recs"></div>
+</section>
+<section class="band" id="eclb">
+ <div class="wrap">
+  <h2>Eclipse de 2 de agosto: onde ver</h2>
+  <p class="lede">As três opções mais frescas que Luxor, lado a lado. Os preços são estimativas para os dois, com 4 noites (30 jul a 3 ago); usem os links para ver o preço real.</p>
+  <div class="ecl" id="ecl"></div>
+ </div>
 </section>
 </div>
 <div data-tab="plano" hidden>
@@ -522,6 +566,9 @@ const D=[
  ['Ilhas Feroé','Ilhas Feroé',62.01,-6.77,5.5,'no',[6,6,6,8,9,12,13,13,12,9,7,6],[25,21,23,19,16,15,16,17,21,23,24,25],'Cachoeiras caindo no mar e aldeias com grama no telhado; via Copenhague.'],
  ['Lofoten','Noruega',68.23,14.57,6,'nvo',[1,0,2,5,10,13,16,16,12,8,4,2],[18,15,16,13,11,11,13,14,17,19,17,18],'Picos saindo do mar, cabanas de pescador e auroras de setembro a março.'],
  ['Túnis e Sidi Bou Said','Tunísia',36.87,10.34,1.6,'cpo',[16,17,19,22,26,30,33,33,30,26,21,17],[9,8,8,6,4,2,1,2,4,7,8,9],'A vila azul e branca de Sidi Bou Said, Cartago e a medina de Túnis.'],
+ ['Ilhas Kerkennah','Tunísia',34.7,11.2,1.6,'po',[16,18,20,23,26,30,33,33,30,27,22,17],[4,3,4,3,2,1,0,1,3,4,3,4],'Ilhas planas de pescadores no golfo de Gabès, mar raso e morno e quase nenhum turista.'],
+ ['Tânger e Tarifa','Marrocos e Espanha',35.77,-5.8,1.8,'cp',[16,17,18,20,22,25,28,28,26,23,19,17],[10,9,8,7,5,2,0,1,3,7,9,10],'A medina e o Cabo Espartel de um lado do estreito, as praias de vento de Tarifa do outro, a 1h de barco.'],
+ ['Martil e Tetuão','Marrocos',35.62,-5.27,1.8,'cpo',[16,17,19,20,23,27,30,30,27,24,20,17],[9,8,8,7,4,2,0,1,3,7,9,10],'Praia mediterrânea do Marrocos, a medina branca de Tetuão e Chefchaouen a 1h de estrada.'],
  ['Fez e Chefchaouen','Marrocos',34.03,-5,1.8,'cno',[16,17,20,22,26,31,35,35,30,25,20,17],[9,9,8,8,5,2,0,1,3,6,9,9],'A medina mais labiríntica do mundo e a cidade azul nas montanhas do Rif.'],
  ['Alsácia e Floresta Negra','França e Alemanha',48.08,7.36,1.5,'cno',[5,7,12,16,20,23,26,25,21,15,9,5],[10,9,10,10,12,11,10,10,9,10,10,11],'Colmar e Strasbourg, depois Freiburg e a Floresta Negra; voo para Basileia.'],
  ['Lago de Como e Lugano','Itália e Suíça',45.81,9.09,1.5,'nco',[7,9,14,17,22,26,29,28,24,18,12,8],[6,6,8,10,12,10,8,9,7,9,9,7],'Barcos entre Bellagio e Varenna e Lugano a 40 min de trem.'],
@@ -538,7 +585,7 @@ const D=[
  ['Munique','Alemanha',48.14,11.58,2,'c',[3,5,10,14,19,22,24,24,20,14,8,4],[10,9,10,11,13,14,13,12,10,9,10,10],'Cervejarias, o Englischer Garten e Neuschwanstein ou os lagos alpinos a 2h.'],
  ['Estocolmo e arquipélago','Suécia',59.33,18.07,3.5,'cn',[-1,-1,3,9,16,21,23,22,17,10,5,1],[10,8,7,7,7,8,9,10,9,10,11,11],'Cidade sobre 14 ilhas e mais 30 mil ilhas de barco; no verão quase não escurece.']];
 // IATA code and typical off-peak round trip per person from BCN, in euros (estimate)
-const PR={'Lisboa':['LIS',80],'Porto':['OPO',70],'Mallorca':['PMI',50],'Tenerife':['TFS',110],'Madeira':['FNC',180],'Açores':['PDL',250],'Roma':['FCO',70],'Sicília':['PMO',80],'Nápoles e Amalfi':['NAP',80],'Atenas':['ATH',120],'Santorini':['JTR',180],'Dubrovnik e Kotor':['DBV',130],'Paris':['ORY',70],'Londres':['LGW',70],'Amsterdã':['AMS',90],'Berlim':['BER',70],'Praga':['PRG',80],'Viena e Bratislava':['VIE',90],'Alpes suíços':['ZRH',110],'Reykjavík':['KEF',220],'Rovaniemi':['RVN',350],'Bergen e fiordes':['BGO',170],'Edimburgo':['EDI',90],'Istambul':['IST',130],'Marrakech':['RAK',70],'Andorra':[null,60],'Luxor':['LXR',350],'Petra e Wadi Rum':['AMM',250],'Dubai':['DXB',400],'Nova York':['JFK',450],'Cidade do México':['MEX',650],'Cancún e Riviera Maya':['CUN',650],'Havana':['HAV',600],'Rio de Janeiro':['GIG',750],'Buenos Aires':['EZE',800],'Patagônia':['FTE',1200],'Cusco e Machu Picchu':['CUZ',1000],'Ilha do Sal':['SID',300],'Zanzibar':['ZNZ',700],'Cidade do Cabo':['CPT',750],'Tóquio e Kyoto':['NRT',800],'Phuket e ilhas':['HKT',750],'Bali':['DPS',850],'Maldivas':['MLE',800],'Hanói e Ha Long':['HAN',750],'Sri Lanka':['CMB',700],'Copenhague e Malmö':['CPH',150],'Tallinn e Helsinki':['TLL',180],'Nice e Mônaco':['NCE',90],'Liubliana e Trieste':['TRS',120],'Malta':['MLA',90],'Cracóvia':['KRK',90],'Riviera albanesa':['TIA',140],'Tbilisi e Cáucaso':['TBS',300],'Seul e Tóquio':['ICN',800],'San Sebastián e Bilbao':['BIO',80],'Menorca':['MAH',70],'Formentera':['IBZ',70],'Lanzarote':['ACE',110],'Córsega':['AJA',120],'Sardenha':['AHO',70],'Sarajevo e Mostar':['SJJ',200],'Lago Ohrid':['OHD',160],'Sofia e Plovdiv':['SOF',100],'Transilvânia':['CLJ',120],'Vilnius e Riga':['VNO',120],'Ilhas Feroé':['FAE',450],'Lofoten':['BOO',350],'Túnis e Sidi Bou Said':['TUN',130],'Fez e Chefchaouen':['FEZ',70],'Alsácia e Floresta Negra':['BSL',90],'Lago de Como e Lugano':['MXP',70],'Oeste da Irlanda':['SNN',110],'Naxos e Milos':['ATH',140],'Armênia':['EVN',300],'Samarcanda e Bukhara':['SKD',500],'Omã':['MCT',450],'Cartagena e Medellín':['CTG',700],'Costa Rica':['SJO',750],'Namíbia':['WDH',900],'Taiwan':['TPE',800],'Veneza':['VCE',70],'Munique':['MUC',90],'Estocolmo e arquipélago':['ARN',120]};
+const PR={'Lisboa':['LIS',80],'Porto':['OPO',70],'Mallorca':['PMI',50],'Tenerife':['TFS',110],'Madeira':['FNC',180],'Açores':['PDL',250],'Roma':['FCO',70],'Sicília':['PMO',80],'Nápoles e Amalfi':['NAP',80],'Atenas':['ATH',120],'Santorini':['JTR',180],'Dubrovnik e Kotor':['DBV',130],'Paris':['ORY',70],'Londres':['LGW',70],'Amsterdã':['AMS',90],'Berlim':['BER',70],'Praga':['PRG',80],'Viena e Bratislava':['VIE',90],'Alpes suíços':['ZRH',110],'Reykjavík':['KEF',220],'Rovaniemi':['RVN',350],'Bergen e fiordes':['BGO',170],'Edimburgo':['EDI',90],'Istambul':['IST',130],'Marrakech':['RAK',70],'Andorra':[null,60],'Luxor':['LXR',350],'Petra e Wadi Rum':['AMM',250],'Dubai':['DXB',400],'Nova York':['JFK',450],'Cidade do México':['MEX',650],'Cancún e Riviera Maya':['CUN',650],'Havana':['HAV',600],'Rio de Janeiro':['GIG',750],'Buenos Aires':['EZE',800],'Patagônia':['FTE',1200],'Cusco e Machu Picchu':['CUZ',1000],'Ilha do Sal':['SID',300],'Zanzibar':['ZNZ',700],'Cidade do Cabo':['CPT',750],'Tóquio e Kyoto':['NRT',800],'Phuket e ilhas':['HKT',750],'Bali':['DPS',850],'Maldivas':['MLE',800],'Hanói e Ha Long':['HAN',750],'Sri Lanka':['CMB',700],'Copenhague e Malmö':['CPH',150],'Tallinn e Helsinki':['TLL',180],'Nice e Mônaco':['NCE',90],'Liubliana e Trieste':['TRS',120],'Malta':['MLA',90],'Cracóvia':['KRK',90],'Riviera albanesa':['TIA',140],'Tbilisi e Cáucaso':['TBS',300],'Seul e Tóquio':['ICN',800],'San Sebastián e Bilbao':['BIO',80],'Menorca':['MAH',70],'Formentera':['IBZ',70],'Lanzarote':['ACE',110],'Córsega':['AJA',120],'Sardenha':['AHO',70],'Sarajevo e Mostar':['SJJ',200],'Lago Ohrid':['OHD',160],'Sofia e Plovdiv':['SOF',100],'Transilvânia':['CLJ',120],'Vilnius e Riga':['VNO',120],'Ilhas Feroé':['FAE',450],'Lofoten':['BOO',350],'Túnis e Sidi Bou Said':['TUN',130],'Fez e Chefchaouen':['FEZ',70],'Ilhas Kerkennah':['TUN',130],'Tânger e Tarifa':['TNG',110],'Martil e Tetuão':['TNG',110],'Alsácia e Floresta Negra':['BSL',90],'Lago de Como e Lugano':['MXP',70],'Oeste da Irlanda':['SNN',110],'Naxos e Milos':['ATH',140],'Armênia':['EVN',300],'Samarcanda e Bukhara':['SKD',500],'Omã':['MCT',450],'Cartagena e Medellín':['CTG',700],'Costa Rica':['SJO',750],'Namíbia':['WDH',900],'Taiwan':['TPE',800],'Veneza':['VCE',70],'Munique':['MUC',90],'Estocolmo e arquipélago':['ARN',120]};
 // how much fares rise on each bridge (the whole country travels on national holidays)
 const PK={carnaval:1.5,eclipse:2,reis:1.4,santa:1.5,pente:1,joan:1.15,merce:1,pilar:1.3,tots:1.15,const:1.3,natal:1.5};
 const ctry=d=>d[1].split(' e ');
@@ -709,7 +756,7 @@ const REC=[
  {w:'carnaval',v:0,d:'Veneza',t:'Carnaval de Veneza',why:'O último fim de semana do Carnevale, com máscaras pelas ruas e bailes em palazzos, a 1h45 de voo. Fora do carnaval, fevereiro é dos meses mais baratos do ano para voar.',note:'Hotéis em Veneza esgotam nesse fim de semana: dá para dormir em Mestre, a 10 min de trem. Esticando até a terça gorda (9 fev) custa 3 dias de férias.'},
  {w:'santa',v:3,d:'Tóquio e Kyoto',t:'Cerejeiras no Japão',why:'A Semana Santa de 2027 cai em cima do pico das cerejeiras em Tóquio e Kyoto, que costuma ir do fim de março ao começo de abril. São 16 dias fora: Tóquio, Hakone, Kyoto, Nara e Osaka no momento mais bonito do ano.',note:'Vocês já têm Coreia e Japão em novembro. Uma troca possível: Japão aqui, com as cerejeiras, e novembro só Coreia, ou Coreia e Taiwan. É a época mais disputada do Japão, reservem cedo.'},
  {w:'joan',v:0,d:'Estocolmo e arquipélago',t:'Midsommar na Suécia',why:'Em 2027 a véspera de Midsommar cai na sexta 25, colada no Sant Joan: mastro de flores, arenque, morangos e dança nas ilhas de Estocolmo, com noites quase sem escuro. Custa só 1 dia de férias.',note:'Hoje essa ponte tem Viena e Bratislava no plano. Se trocarem, Viena funciona bem na Mercè (24 a 26 set) ou na Semana Santa.'},
- {w:'eclipse',v:0,d:'Luxor',t:'O eclipse total do século',top:1,why:'Na segunda 2 de agosto a Lua cobre o Sol por 6 min e 22 s em Luxor, o eclipse total mais longo visto de terra até 2114. Ver os templos de Karnak escurecerem ao meio-dia é coisa de uma vez na vida. Agosto no Egito quase não tem nuvem.',note:'Luxor em agosto passa de 40°. Alternativas mais frescas e mais perto: ilhas Kerkennah, na Tunísia (5 min 43 s), ou Tânger, no Marrocos (4 min 50 s). Voos e hotéis na faixa do eclipse já estão subindo.'},
+ {w:'eclipse',v:0,d:'Luxor',t:'O eclipse total do século',top:1,why:'Na segunda 2 de agosto a Lua cobre o Sol por 6 min e 22 s em Luxor, o eclipse total mais longo visto de terra até 2114. Ver os templos de Karnak escurecerem ao meio-dia é coisa de uma vez na vida. Agosto no Egito quase não tem nuvem.',note:'Luxor em agosto passa de 40°. Logo abaixo tem o comparativo das três alternativas mais frescas e mais perto: Kerkennah, Tânger e Martil.'},
  {w:'merce',v:0,d:'Munique',t:'Oktoberfest na ponte da Mercè',why:'A Oktoberfest de 2027 vai de 18 de setembro a 3 de outubro, e a Mercè cai bem no meio. São 3 dias em Munique sem gastar nenhum dia de férias, com Neuschwanstein ou o lago Tegernsee no domingo.',note:'As mesas nas tendas se reservam meses antes, e os hotéis de Munique ficam bem mais caros nessas semanas: Augsburg fica a 30 min de trem.'},
  {w:'natal',v:2,d:'Patagônia',t:'Natal no verão da Patagônia',why:'Do Natal até Reis de 2028 são 17 dias por 10 de férias, no auge do verão austral: Perito Moreno, El Chaltén e Torres del Paine com dias de 17 horas de luz, e Ano Novo em Buenos Aires.',note:'É a viagem mais cara da lista, com voos internos. Se quiserem família no Natal, dá para passar pelo Brasil na ida.'}];
 function renderRec(){
@@ -724,6 +771,33 @@ function renderRec(){
 $('#recs').addEventListener('click',e=>{const b=e.target.closest('[data-r],[data-rm]');if(!b)return;const o=REC[+(b.dataset.r??b.dataset.rm)];
  if(b.dataset.r!==undefined){togglePlan(o.w,o.v,o.d);return}
  st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.seen=st.seen.filter(c=>!ctry(dest(o.d)).includes(c));st.sel=o.d;save();render();go('destinos')});
+const ECL=[
+ {d:'Ilhas Kerkennah',pick:1,tag:'Minha escolha',sub:'Tunísia · golfo de Gabès',tot:'5 min 43 s',hr:'~10h09',ph:[['kk1','Atef Ouni','CC BY-SA 4.0','P%C3%A9cheur_sur_son_bateau_%C3%A0_Kerkennah.jpg'],['kk2','Noomen9','CC BY-SA 4.0','Plage_de_kerkenah.jpg']],
+  rows:[['Céu',3,'O mais seguro dos três: agosto no sul da Tunísia é praticamente sem nuvem.'],['Calor',2,'Máxima de ~33°, mas com brisa de mar o dia todo.'],['Mar',3,'Raso, calmo e morno, ~28°. Pescadores, palmeiras e nada de resort.'],['Chegar',1,'~7 h porta a porta: voo até Túnis, 3 h de carro ou trem até Sfax e 1 h de balsa.'],['Gente',2,'Pouquíssimos hotéis na ilha: é reservar já ou ficar em Sfax e atravessar de manhã.']],
+  cost:[['Voos BCN–Túnis','fl'],['Carro ou trem até Sfax + balsa',150],['Hotel, 4 noites',480]],
+  v:'Mais tempo de eclipse, o céu mais garantido e o lugar mais diferente. Paga-se com um dia de viagem em cada ponta.',x:'Dá para dormir a primeira noite em Sidi Bou Said e fazer a estrada com calma.'},
+ {d:'Tânger e Tarifa',tag:'2 países',alt:1,sub:'Marrocos e Espanha · estreito de Gibraltar',tot:'4 min 49 s',hr:'~9h45',ph:[['tg1','logopop','CC BY-SA 3.0','Cap_Spartel,_Tangier,_Morocco_-_panoramio.jpg'],['tg2','Olivier Bruchez','CC BY-SA 2.0','Beach_view_of_Tarifa.jpg']],
+  rows:[['Céu',2,'Bom, mas o estreito tem neblina de manhã em alguns dias de agosto, justo na hora do eclipse.'],['Calor',3,'Máxima de ~28°, o mais fresco dos três, com vento.'],['Mar',2,'Atlântico, ~21°. Praias grandes e muito vento, ótimo para kite em Tarifa.'],['Chegar',3,'~2 h porta a porta: voo direto de 1h50 até Tânger.'],['Gente',1,'Vai ser o lugar mais lotado: é o ponto da faixa mais perto da Europa, e agosto já é época dos ferries cheios do estreito.']],
+  cost:[['Voos BCN–Tânger','fl'],['Hotel, 4 noites',640],['Balsa até Tarifa, ida e volta',150]],
+  v:'O mais fácil e o mais fresco, e ainda rende dois países. Em troca, multidão e algum risco de neblina.',x:'Com tempo, um dia em Tarifa: o eclipse também é total do lado espanhol (4 min 39 s).'},
+ {d:'Martil e Tetuão',tag:'Mais barato',alt:1,sub:'Marrocos · costa mediterrânea',tot:'4 min 52 s',hr:'~9h46',ph:[['mt1','Ideophagous','CC BY-SA 4.0','Tetouan_Old_Medina_streets_4.jpg'],['mt2','Fbrandao.1963','CC BY-SA 4.0','2018_01_(Blue)_-_Chaouen.jpg']],
+  rows:[['Céu',2,'Melhor que o estreito, mas com alguma bruma de manhã no Mediterrâneo.'],['Calor',2,'Máxima de ~30°, praia com brisa.'],['Mar',3,'Mediterrâneo calmo e morno, ~24°, praia longa de areia.'],['Chegar',2,'~3 h porta a porta: voo até Tânger e 1 h de carro.'],['Gente',2,'Agosto é alta temporada para os próprios marroquinos, mas o povo do eclipse vai se concentrar em Tânger.']],
+  cost:[['Voos BCN–Tânger','fl'],['Carro ou táxi Tânger–Martil, ida e volta',60],['Hotel, 4 noites',440]],
+  v:'O meio-termo: perto, barato, praia boa e duas cidades lindas de passeio. Menos especial que Kerkennah.',x:'A medina branca de Tetuão é Patrimônio da Unesco, e Chefchaouen, a cidade azul, fica a 1h.'}];
+function renderEcl(){
+ const w=win('eclipse'),v=w.v[0],s=stats(v),cur=st.plan.eclipse;
+ $('#ecl').innerHTML=ECL.map((o,k)=>{const dd=dest(o.d),on=inPlanQ('eclipse',0,o.d),cs=o.cost.map(c=>[c[0],c[1]==='fl'?price(dd,w)*2:c[1]]),tot=cs.reduce((t,c)=>t+c[1],0);
+  return`<article class="ec${o.pick?' pick':''}">
+  <div class="gw"><div class="gal" tabindex="0" aria-label="Fotos de ${esc(o.d)}">${o.ph.map((p,i)=>`<figure><img src="img/${p[0]}.jpg" alt="${esc(o.d)}, foto ${i+1} de ${o.ph.length}" loading="lazy" width="900" height="600"><figcaption>${i+1}/${o.ph.length} · <b>${esc(p[1])}</b></figcaption></figure>`).join('')}</div><button class="gnx" data-gn aria-label="Próxima foto">›</button></div>
+  <div class="eh"><h3>${esc(o.d)}<em class="${o.alt?'alt':''}">${esc(o.tag)}</em></h3><p>${esc(o.sub)}</p></div>
+  <div class="etot"><span class="num">${o.tot}</span><span>de totalidade, ${o.hr} da manhã</span></div>
+  <ul class="erows">${o.rows.map(r=>`<li><span>${r[0]}</span><span><i class="g${r[1]}" aria-label="${['','fraco','ok','ótimo'][r[1]]}">${'●'.repeat(r[1])}${'○'.repeat(3-r[1])}</i>${esc(r[2])}</span></li>`).join('')}</ul>
+  <div class="ecost"><table><tbody>${cs.map(c=>`<tr><td>${esc(c[0])}</td><td class="n">~€${c[1].toLocaleString('pt-BR')}</td></tr>`).join('')}<tr class="tot"><td>Total estimado, os dois</td><td class="n">~€${tot.toLocaleString('pt-BR')}</td></tr></tbody></table></div>
+  <div class="ev"><p>${esc(o.v)}</p><p class="note">${esc(o.x)}</p></div>
+  <div class="ea"><button class="add ${on?'off':''}" data-e="${k}">${on?'Escolhido: toque para tirar':'Escolher para o eclipse'}</button>${cur&&!on?`<p class="note" style="margin-top:6px">Substitui ${esc(cur.d)} no plano.</p>`:''}<div class="links">${alertLinks(o.d,s)}</div></div></article>`}).join('')
+ +`<p class="credits" style="grid-column:1/-1">Fotos do Wikimedia Commons: ${ECL.flatMap(o=>o.ph).map(p=>`<a href="https://commons.wikimedia.org/wiki/File:${p[3]}">${esc(p[1])}</a> (${p[2]})`).join(', ')}. Duração da totalidade segundo os mapas do eclipse de 2 ago 2027; horários locais aproximados.</p>`;
+}
+$('#ecl').addEventListener('click',e=>{const g=e.target.closest('[data-gn]');if(g){const el=g.previousElementSibling,w=el.clientWidth;el.scrollTo({left:el.scrollLeft+w>=el.scrollWidth-2?0:el.scrollLeft+w,behavior:'smooth'});return}const b=e.target.closest('[data-e]');if(b)togglePlan('eclipse',0,ECL[+b.dataset.e].d)});
 function renderProps(){
  $('#props').innerHTML=PROP.map((o,k)=>{const w=win(o.w),v=w.v[o.v],s=stats(v),dd=dest(o.d),on=inPlanQ(o.w,o.v,o.d);
   const cs=o.cost.map(c=>[c[0],c[1]==='fl'?price(dd,w)*2:c[1]]),tot=cs.reduce((t,c)=>t+c[1],0);
@@ -858,7 +932,7 @@ function go(t){show(t);try{if(location.hash!=='#'+t)history.replaceState(null,''
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(a){e.preventDefault();go(a.dataset.go);if(a.dataset.focus){const f=$('#'+a.dataset.focus);f.scrollIntoView({block:'center'});f.focus()}}});
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
 show(location.hash.slice(1));
-function render(){renderBusy();renderChips();drawRib();renderSel();renderSeen();renderList();drawMap();renderProps();renderRec();renderPlan()}
+function render(){renderBusy();renderChips();drawRib();renderSel();renderSeen();renderList();drawMap();renderProps();renderRec();renderEcl();renderPlan()}
 render();
 
 // sync with Firestore (only when served by Firebase Hosting)
