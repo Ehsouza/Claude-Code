@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pontes 2027 Barcelona</title>
-<meta name="claude:search" content="Planejador de viagens para os feriados e pontes de 2027 em Barcelona. Escolha uma ponte na linha do ano, veja quantos dias de férias ela custa, e um mapa-múndi classifica destinos pelo clima daquela época, distância de voo e estilo de viagem. Mostra preço estimado do voo, permite esconder países já visitados e destaca combos de dois países vizinhos. Marca datas ocupadas e avisa quando uma ponte choca com elas. Organizado em abas (Pontes, Destinos, Roteiros, Recomendado pelo Claude, Plano, Feriados), incluindo datas especiais como o eclipse total de 2 de agosto de 2027, com cabeçalho fixo. Traz roteiros prontos dia a dia (Viena e Bratislava; Coreia e Japão) e um plano anual com orçamento de dias de férias, que dá para copiar. Parece um mapa de rotas de revista de bordo com um calendário.">
+<meta name="claude:search" content="Planejador de viagens para os feriados e pontes de 2027 em Barcelona. Escolha uma ponte no calendário do ano, veja quantos dias de férias ela custa, e um mapa-múndi classifica destinos pelo clima daquela época, distância de voo e estilo de viagem. Mostra preço estimado do voo, permite esconder países já visitados e destaca combos de dois países vizinhos. Marca datas ocupadas e avisa quando uma ponte choca com elas. Organizado em abas (Pontes, Destinos, Roteiros, Recomendado pelo Claude, Plano, Feriados), incluindo datas especiais como o eclipse total de 2 de agosto de 2027, com cabeçalho fixo. Traz roteiros prontos dia a dia (Viena e Bratislava; Coreia e Japão) e um plano anual com orçamento de dias de férias, que dá para copiar. Parece um mapa de rotas de revista de bordo com um calendário.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -62,16 +62,39 @@ html{scroll-padding-top:120px}
 .meter.over i{background:var(--warn)}
 .bud-t{font-size:13px;margin-top:8px;color:var(--mut)}
 .fig{position:relative}
-.rib{height:120px;margin-top:28px}
-.rib svg{position:absolute;inset:0;width:100%;height:100%}
-.rib text{fill:var(--mut);font-size:12px}
-.rleg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mut);margin:8px 0 0}
-.rleg i{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:2px}
-.rleg .hol{background:var(--acc2);width:3px}
-.rleg .brg{background:var(--sub)}
-.rleg .pln{background:color-mix(in srgb,var(--acc) 40%,var(--bg))}
-.rleg .hz{background:repeating-linear-gradient(45deg,var(--mid) 0 2px,transparent 2px 5px)}
-.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin-top:18px}
+.rleg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mut);margin:16px 0 0;align-items:center}
+.rleg i{display:inline-block;width:14px;height:14px;margin-right:6px;border-radius:4px;vertical-align:-2px}
+.rleg .hol{background:none;position:relative}.rleg .hol::after{content:'';position:absolute;left:5px;top:5px;width:5px;height:5px;border-radius:50%;background:var(--acc2)}
+.rleg .on{background:var(--acc)}
+.rleg .vac{background:var(--tint);box-shadow:inset 0 0 0 1.5px var(--acc)}
+.rleg .brg{background:color-mix(in srgb,var(--sub) 55%,var(--bg))}
+.rleg .pln{background:color-mix(in srgb,var(--acc) 20%,var(--bg))}
+.rleg .hz{background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--warn) 55%,transparent) 0 1.5px,transparent 1.5px 5px);box-shadow:inset 0 0 0 1px var(--bd)}
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:22px 28px;margin-top:24px}
+.mo h4{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 6px;font-size:14px;font-weight:600;letter-spacing:-.01em}
+.mo h4 small{font-weight:400;font-size:12px;color:var(--mut)}
+.mo .ml{display:flex;flex-wrap:wrap;gap:4px;min-height:22px;margin-bottom:6px}
+.mo .ml button{font-size:11px;font-weight:500;border:1px solid var(--bd);background:var(--bg);color:var(--mut);border-radius:999px;padding:1px 8px;line-height:18px}
+.mo .ml button.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.mo .ml button.pl{color:var(--acc);border-color:color-mix(in srgb,var(--acc) 35%,transparent)}
+.mo .g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+.mo .dw{font-size:10px;color:var(--mut);text-align:center;padding-bottom:2px}
+.cal .d{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:12px;border-radius:6px;position:relative;font-variant-numeric:tabular-nums;border:0;background-color:transparent;padding:0;color:var(--ink);min-height:0}
+.cal .d.we{color:var(--mut)}
+.cal .d.hol{font-weight:600;color:var(--acc2)}
+.cal .d.hol::after{content:'';position:absolute;bottom:2px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--acc2)}
+.cal .d.br{background-color:color-mix(in srgb,var(--sub) 55%,var(--bg));cursor:pointer}
+.cal .d.br:hover{box-shadow:inset 0 0 0 1px var(--mid)}
+.cal .d.pl{background-color:color-mix(in srgb,var(--acc) 20%,var(--bg))}
+.cal .d.vac{background-color:var(--tint);color:var(--acc);box-shadow:inset 0 0 0 1.5px var(--acc);font-weight:600}
+.cal .d.on{background-color:var(--acc);color:var(--on)}
+.cal .d.on.hol::after{background:var(--on)}
+.cal .d.bz{background-image:repeating-linear-gradient(45deg,color-mix(in srgb,var(--warn) 55%,transparent) 0 1.5px,transparent 1.5px 5px)}
+.cal .d.x2{visibility:hidden}
+.calhint{display:none;font-size:13px;color:var(--mut);margin-top:6px}
+.calsum{margin-top:18px;font-size:15px;color:var(--mut)}
+.calsum b{color:var(--ink);font-weight:500}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin-top:22px}
 .chip{text-align:left;border:1px solid var(--bd);background:var(--bg);border-radius:12px;padding:10px 12px;min-height:44px;transition:border-color .15s}
 .chip:hover{border-color:var(--mid)}
 .chip b{display:block;font-size:15px;font-weight:500}
@@ -218,6 +241,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px}
 @media(max-width:900px){.props{grid-template-columns:minmax(0,1fr)}.mg{grid-template-columns:minmax(0,1fr)}.mapbox{position:relative;top:0}.sel{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.stack td .al{justify-content:end}.topbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}.tabs .lg{display:none}.tabs .sm{display:inline}.tabs{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--bd);padding:0 0 env(safe-area-inset-bottom,0px);gap:0;z-index:30;overflow:visible}.tabs a{flex:1;text-align:center;font-size:12px;padding:14px 2px;border-bottom:0;border-top:2px solid transparent}.tabs a[aria-current=page]{border-top-color:var(--acc);color:var(--acc)}body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}html{scroll-padding-top:90px}.topbar .in{padding-bottom:10px}.ctx{flex-basis:100%;order:3;font-size:13px;min-height:0;line-height:1.3}[data-tab=pontes] .top h1{display:none}[data-tab=pontes] .top .lede{margin-top:0}.days li{grid-template-columns:minmax(0,1fr);gap:0}.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.chip span{white-space:normal}table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--bd)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}}
+@media(max-width:600px){.cal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:-16px;padding:0 16px 8px;scroll-padding-inline:16px}.mo{flex:0 0 calc(50% - 8px);scroll-snap-align:start}.calhint{display:block}.cal .d{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.meter i,.chip{transition:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -239,8 +263,10 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
  <div class="wrap">
   <h1>Pontes de 2027 em Barcelona</h1>
   <p class="lede">Os 14 feriados da cidade e quanto cada ponte custa em dias de férias. Toquem numa ponte para ver os detalhes e os destinos.</p>
-  <div class="fig rib"><svg id="rib" role="img" aria-label="Linha do ano 2027 com feriados e pontes"></svg></div>
-  <p class="rleg"><span><i class="hol"></i>feriado</span><span><i class="brg"></i>ponte</span><span><i class="pln"></i>com destino no plano</span><span><i class="hz"></i>data ocupada</span></p>
+  <p class="rleg"><span><i class="on"></i>ponte escolhida: dia livre</span><span><i class="vac"></i>dia de férias</span><span><i class="hol"></i>feriado</span><span><i class="brg"></i>outras pontes</span><span><i class="pln"></i>com destino no plano</span><span><i class="hz"></i>data ocupada</span></p>
+  <div class="cal" id="cal" aria-label="Calendário de 2027 com feriados e pontes"></div>
+  <p class="calhint">Deslizem para o lado para ver os outros meses.</p>
+  <p class="calsum" id="calsum"></p>
   <div class="chips" id="chips"></div>
   <details class="busyb">
    <summary id="busys">Datas ocupadas</summary>
@@ -523,22 +549,38 @@ function rank(w,v,raw){
  return{out,far,used,m,mh,s};
 }
 
-// ribbon
-const rib=$('#rib');
-const y0=P('2027-01-01');
-const doy=d=>Math.round((d-y0)/864e5);
+// calendar
+const HN=Object.fromEntries(HOL.map(h=>[h[0],h[2]]).concat([['2028-01-01','Ano Novo'],['2028-01-06','Dia de Reis']]));
+const DW=['S','T','Q','Q','S','S','D'];
+let calW=null;
 function drawRib(){
- const W=rib.clientWidth,H=rib.clientHeight,m=4,N=368,x=n=>m+n/N*(W-2*m),dw=(W-2*m)/N;
- let h='<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="6" fill="var(--mid)"/></pattern></defs>';
- MES.forEach((mm,i)=>{const n=doy(new Date(2027,i,1));h+=`<line x1="${x(n)}" x2="${x(n)}" y1="0" y2="${H}" stroke="var(--bd)"/><text x="${x(n)+4}" y="14">${W<560?mm[0].toUpperCase():mm}</text>`});
- for(let n=0;n<N;n++){const d=new Date(2027,0,1+n);if(d.getDay()%6===0)h+=`<rect x="${x(n)}" y="24" width="${Math.max(dw-.3,.6)}" height="22" fill="var(--pan)"/>`;if(HS.has(key(d)))h+=`<rect x="${x(n)-.5}" y="20" width="${Math.max(dw,2.5)}" height="30" fill="var(--acc2)"/>`}
- st.busy.forEach(bz=>{const a=x(doy(P(bz.a))),b=x(doy(P(bz.b))+1);h+=`<rect x="${a}" y="104" width="${Math.max(b-a,3)}" height="10" fill="url(#hatch)"><title>${esc(bz.t)} (${WHO[bz.who]})</title></rect>`});
- WIN.forEach((w,j)=>{const s=stats(w.v[vi(w)]),a=x(doy(s.a)),b=x(doy(s.b)+1),y=j%2?84:60,on=w.id===st.w;
-  h+=`<rect data-w="${w.id}" x="${a}" y="${y}" width="${Math.max(b-a,6)}" height="18" rx="3" fill="${on?'var(--acc)':st.plan[w.id]?'color-mix(in srgb,var(--acc) 40%,var(--bg))':'var(--sub)'}" style="cursor:pointer"><title>${esc(w.n)}</title></rect>`});
- rib.innerHTML=h;
+ const map={};
+ WIN.forEach(w=>{const v=w.v[vi(w)];days(v[1],v[2]).forEach(d=>{const k=key(d);if(!map[k]||w.id===st.w)map[k]=w})});
+ const sel=win(st.w),sv=sel.v[vi(sel)];
+ let h='';
+ for(let mi=0;mi<13;mi++){
+  const y=2027+(mi>11),m=mi%12,first=new Date(y,m,1),n=new Date(y,m+1,0).getDate(),lead=(first.getDay()+6)%7;
+  const ws=WIN.filter(w=>{const v=w.v[vi(w)],a=P(v[1]),b=P(v[2]);return a<=new Date(y,m,n)&&b>=first});
+  if(mi===12&&!ws.length)break;
+  h+=`<div class="mo" data-m="${mi}"><h4>${MES[m].replace(/^./,c=>c.toUpperCase())}<small>${y>2027?y:''}</small></h4><div class="ml">${ws.map(w=>`<button data-w="${w.id}" class="${w.id===st.w?'on':st.plan[w.id]?'pl':''}">${esc(w.n)}</button>`).join('')}</div><div class="g">${DW.map(x=>`<span class="dw">${x}</span>`).join('')}`;
+  for(let i=0;i<lead;i++)h+='<span class="d x2"></span>';
+  for(let dd=1;dd<=n;dd++){
+   const d=new Date(y,m,dd),k=key(d),we=d.getDay()%6===0,hol=HS.has(k),w=map[k],bz=st.busy.filter(x=>x.a<=k&&x.b>=k);
+   const c=['d'];const t=[fmt(d)];
+   if(we)c.push('we');if(hol){c.push('hol');t.push(HN[k]||'feriado')}
+   if(w){t.push(w.n);if(w.id===st.w)c.push(we||hol?'on':'vac');else c.push(st.plan[w.id]?'br pl':'br');if(w.id===st.w&&!we&&!hol)t.push('dia de férias')}
+   if(bz.length){c.push('bz');bz.forEach(x=>t.push(x.t+' ('+WHO[x.who]+')'))}
+   h+=w?`<button class="${c.join(' ')}" data-w="${w.id}" title="${esc(t.join(' · '))}">${dd}</button>`:`<span class="${c.join(' ')}" title="${esc(t.join(' · '))}">${dd}</span>`;
+  }
+  h+='</div></div>';
+ }
+ const cal=$('#cal');cal.innerHTML=h;
+ const s=stats(sv);
+ $('#calsum').innerHTML=`<b>${esc(sel.n)}</b>: ${fmt(s.a)} → ${fmt(s.b)}, <b>${s.off} dias livres</b> gastando <b>${s.vac} ${s.vac===1?'dia':'dias'} de férias</b>.`+(conf(sv).length?` <span style="color:var(--warn)">Choca com ${esc(conf(sv).map(x=>x.t).join(', '))}.</span>`:'');
+ if(calW!==st.w&&cal.scrollWidth>cal.clientWidth){const mi=(s.a.getFullYear()-2027)*12+s.a.getMonth(),el=cal.querySelector(`[data-m="${mi}"]`);if(el)cal.scrollLeft=el.offsetLeft-cal.offsetLeft-16}
+ calW=st.w;
 }
-const ribRO=new ResizeObserver(drawRib);ribRO.observe(rib);
-rib.addEventListener('click',e=>{const id=e.target.dataset?.w;if(id)pickW(id)});
+$('#cal').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b)pickW(b.dataset.w)});
 
 function pickW(id){st.w=id;st.sel=null;save();render();if(innerWidth<900)$('#wname').scrollIntoView({behavior:'smooth',block:'start'})}
 
