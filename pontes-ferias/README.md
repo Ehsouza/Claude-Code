@@ -10,7 +10,7 @@ Site estático (um único `public/index.html`) pronto para o Firebase Hosting.
 ```bash
 npm install -g firebase-tools
 firebase login
-cd pontes-2027
+cd pontes-ferias
 firebase use --add      # escolha o projeto criado
 firebase deploy --only hosting
 ```
