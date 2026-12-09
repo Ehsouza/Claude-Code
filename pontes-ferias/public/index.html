@@ -36,6 +36,12 @@ button{cursor:pointer}
 .brand{font-weight:600;font-size:17px;letter-spacing:-.02em}
 .ctx{flex:1 1 220px;font-size:14px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:32px;line-height:32px}
 .ctx b{color:var(--ink);font-weight:500}
+.sync[hidden]{display:none!important}
+.sync{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;border:1px solid var(--bd);background:var(--bg);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.sync i{width:7px;height:7px;border-radius:50%;background:var(--mid)}
+.sync.ok i{background:#12b76a}.sync.saving i,.sync.loading i{background:var(--acc)}.sync.err i{background:var(--warn)}
+.sync.out{background:var(--acc);border-color:var(--acc);color:var(--on)}.sync.out i{background:var(--on)}
+.sync.err{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 40%,transparent)}
 .hbud{font-size:13px;font-weight:500;color:var(--acc)!important;background:var(--tint);border:1px solid transparent;border-radius:999px;padding:5px 12px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .hbud.over{color:var(--warn)!important;border-color:var(--warn)}
 .tabs{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px);display:flex;gap:4px;overflow-x:auto}
@@ -266,6 +272,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <a class="brand" href="#pontes" data-go="pontes">Pontes 2027</a>
   <a class="ctx" id="hctx" href="#pontes" data-go="pontes"></a>
   <a class="hbud" id="hbud" href="#plano" data-go="plano"></a>
+  <button class="sync" id="sync" hidden><i></i><span></span></button>
  </div>
  <nav class="tabs" aria-label="Seções">
   <a href="#pontes" data-go="pontes">Pontes</a><a href="#destinos" data-go="destinos">Destinos</a><a href="#roteiros" data-go="roteiros">Roteiros</a><a href="#claude" data-go="claude"><span class="lg">Recomendado pelo Claude</span><span class="sm">Claude</span></a><a href="#plano" data-go="plano">Plano</a><a href="#feriados" data-go="feriados">Feriados</a>
@@ -542,7 +549,8 @@ const VIBES=[['tudo','Tudo'],['o','Fora do óbvio'],['p','Praia'],['c','Cidade']
 
 let st={w:'santa',v:{},vibe:'tudo',sel:null,budget:22,budget2:22,me:'Eu',plan:{},seen:['Hungria','Sérvia'],sort:'nota',busy:[],ex:[]};
 try{const s=JSON.parse(localStorage.getItem('pontes2027')||'null');if(s)st=Object.assign(st,s)}catch(e){}
-const save=()=>{try{localStorage.setItem('pontes2027',JSON.stringify(st))}catch(e){}};
+let syncPush=null;
+const save=()=>{try{localStorage.setItem('pontes2027',JSON.stringify(st))}catch(e){}if(syncPush)syncPush()};
 const win=id=>WIN.find(w=>w.id===id)||WIN[1];
 const vi=w=>Math.min(st.v[w.id]??st.plan[w.id]?.v??w.d,w.v.length-1);
 function days(a,b){const r=[];for(let d=P(a);d<=P(b);d.setDate(d.getDate()+1))r.push(new Date(d));return r}
@@ -852,6 +860,40 @@ addEventListener('hashchange',()=>show(location.hash.slice(1)));
 show(location.hash.slice(1));
 function render(){renderBusy();renderChips();drawRib();renderSel();renderSeen();renderList();drawMap();renderProps();renderRec();renderPlan()}
 render();
+
+// sync with Firestore (only when served by Firebase Hosting)
+const SH=['plan','busy','ex','seen','budget','budget2','me','m2','m3'];
+const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,st[k]===undefined?null:st[k]])));
+const SYT={out:'Entrar para sincronizar',loading:'Conectando…',ok:'Sincronizado',saving:'Salvando…',err:'Erro ao sincronizar'};
+function setSync(k,detail){const b=$('#sync');b.hidden=false;b.className='sync '+k;b.querySelector('span').textContent=k==='err'&&detail==='permission-denied'?'Sem permissão':SYT[k];b.title=k==='ok'?'Mudanças salvas e compartilhadas'+(detail?' · '+detail:'')+'. Toque para sair.':k==='err'?'Erro: '+(detail||'')+(detail==='permission-denied'?'. Esse e-mail não está liberado nas regras do Firestore.':''):k==='out'?'Entrem com a conta Google para ver e editar o mesmo plano nos dois celulares':''}
+(async()=>{try{
+ const r=await fetch('/__/firebase/init.json');if(!r.ok)return;const cfg=await r.json();if(!cfg||!cfg.projectId)return;
+ const B='https://www.gstatic.com/firebasejs/10.12.2/';
+ const [A,AU,FS]=await Promise.all(['firebase-app.js','firebase-auth.js','firebase-firestore.js'].map(f=>import(B+f)));
+ const app=A.initializeApp(cfg),auth=AU.getAuth(app),db=FS.getFirestore(app),ref=FS.doc(db,'planos','compartilhado');
+ let unsub=null,ready=false,applying=false,lastJ='',pushT=null;
+ setSync('out');
+ const push=()=>{if(!ready||!auth.currentUser)return;lastJ=shared();setSync('saving');FS.setDoc(ref,{json:lastJ,by:auth.currentUser.email,at:Date.now()}).then(()=>setSync('ok',auth.currentUser?.email)).catch(e=>setSync('err',e.code))};
+ syncPush=()=>{if(!auth.currentUser||!ready||applying)return;clearTimeout(pushT);setSync('saving');pushT=setTimeout(push,500)};
+ $('#sync').onclick=async()=>{
+  if(auth.currentUser){if(confirm('Sair da conta '+auth.currentUser.email+'? O plano continua salvo neste aparelho.'))AU.signOut(auth);return}
+  const pv=new AU.GoogleAuthProvider();
+  try{await AU.signInWithPopup(auth,pv)}catch(e){if(/popup|environment/.test(e.code||''))AU.signInWithRedirect(auth,pv);else setSync('err',e.code)}};
+ AU.getRedirectResult(auth).catch(e=>setSync('err',e.code));
+ AU.onAuthStateChanged(auth,u=>{
+  if(unsub){unsub();unsub=null}ready=false;
+  if(!u){setSync('out');return}
+  setSync('loading');
+  unsub=FS.onSnapshot(ref,snap=>{
+   if(snap.metadata.hasPendingWrites)return;
+   ready=true;
+   if(!snap.exists()){push();return}
+   const j=snap.data().json||'{}';
+   if(j!==lastJ){lastJ=j;applying=true;try{Object.assign(st,JSON.parse(j));save()}finally{applying=false}render()}
+   setSync('ok',u.email);
+  },e=>setSync('err',e.code));
+ });
+}catch(e){console.warn('sync off',e)}})();
 }
 </script>
 </body>

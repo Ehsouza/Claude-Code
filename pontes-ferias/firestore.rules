@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Só vocês dois leem e editam o plano. Troquem os dois e-mails abaixo.
+    match /planos/{id} {
+      allow read, write: if request.auth != null
+        && request.auth.token.email in ['SEU-EMAIL@gmail.com', 'EMAIL-DA-CHIARA@gmail.com'];
+    }
+  }
+}
