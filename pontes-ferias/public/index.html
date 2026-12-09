@@ -1895,6 +1895,7 @@ $('#tf').addEventListener('submit',e=>{e.preventDefault();const t=$('#tt').value
  st.trips.push({id:tid(),t,d,a:a<=b?a:b,b:a<=b?b:a,who:$('#tw').value,c:c.length?c:d?ctry(dest(d)).map(cfix):[],r:{}});save();$('#tf').reset();renderDiary();
  $('#tfm').textContent=`${t} entrou no diário.`;setTimeout(()=>$('#tfm').textContent='',3000)});
 $('#cdl').innerHTML=CT.map(c=>`<option value="${esc(c[0])}">`).join('');
+$('#clist').innerHTML=[...new Set([...CT.map(c=>c[0]).filter(n=>!/^(Ilha Bouvet|Ilhas Heard|Ilhas Menores|Território Britânico|Territórios Franceses|Ilhas Geórgia do Sul)/.test(n)),...D.flatMap(ctry)])].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<option value="${esc(c)}">`).join('');
 function renderMe(){$('#dme').innerHTML=`Este aparelho é de: ${['eu','kiara'].map(k=>`<button data-me2="${k}" aria-pressed="${me===k}">${esc(pname(k))}</button>`).join('')}`}
 $('#dme').addEventListener('click',e=>{const b=e.target.closest('[data-me2]');if(!b)return;me=b.dataset.me2;try{localStorage.setItem('pontes_eu',me)}catch(x){}renderMe();renderDiary()});
 // mapa do diário: zoom, arrastar, clicar no país
