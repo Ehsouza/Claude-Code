@@ -109,6 +109,42 @@ html{scroll-padding-top:120px}
 .exbox .note{margin-top:4px}
 .exbox .bf{margin:14px 0 0}
 .exbox .bf #et{flex:1 1 220px}
+.dph{margin:-18px -18px 14px;aspect-ratio:16/9;background:var(--tint) center/cover no-repeat;border-radius:14px 14px 0 0}
+.dph:empty{display:block}
+.hl{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:6px;font-size:14px}
+.hl li{padding-left:16px;position:relative;color:var(--mut)}
+.hl li::before{content:'';position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--acc)}
+.hl b{color:var(--ink);font-weight:500}
+.gbtn{margin-top:14px;width:100%;min-height:44px;border-radius:10px;border:1px solid var(--acc);background:var(--tint);color:var(--acc);font-weight:500;font-size:15px}
+dialog.gd{border:0;padding:0;margin:auto;width:min(760px,100vw - 24px);max-height:calc(100dvh - 24px);border-radius:18px;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgb(0 0 0/.35);overflow:hidden}
+dialog.gd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
+.gd .gs{overflow-y:auto;max-height:calc(100dvh - 24px);overscroll-behavior:contain}
+.gd .gh{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:2px;aspect-ratio:21/9;background:var(--tint)}
+.gd .gh div{background:var(--tint) center/cover no-repeat}
+.gd .gx{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:rgb(0 0 0/.55);color:#fff;font-size:20px;line-height:1;z-index:2}
+.gd .gt{padding:20px 24px 4px}
+.gd .gt p{color:var(--mut);font-size:14px;margin-top:4px}
+.gd .gb{padding:4px 24px 24px;display:grid;gap:20px}
+.gd h4{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:0 0 8px}
+.gd .gsec p{font-size:15px}
+.gd .gsec .src{font-size:12px;color:var(--mut);margin-top:6px}
+.gd .gsec .src a{color:inherit}
+.gd ul.gl{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
+.gd ul.gl li{padding-left:18px;position:relative}
+.gd ul.gl li::before{content:'';position:absolute;left:3px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.gd ul.gl.food li::before{background:var(--acc2)}
+.gd ul.gl b{font-weight:500}
+.gd .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.gd .gp{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.gd .gp div{background:var(--pan);border-radius:12px;padding:10px 12px;font-size:13px;color:var(--mut)}
+.gd .gp b{display:block;color:var(--ink);font-weight:500;font-size:15px;margin-top:2px}
+.gd .gnow{background:var(--tint);border-radius:14px;padding:14px 16px;font-size:14px}
+.gd .gnow b{font-weight:500}
+.gd .gnow .facts{margin-top:10px}
+.gd .gtip{border-left:3px solid var(--acc2);padding:4px 0 4px 12px;font-size:15px}
+.gd .gfoot{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.gd .gfoot .add{flex:1 1 220px;margin-top:0;width:auto}
+@media(max-width:600px){dialog.gd{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;margin:0}.gd .gs{max-height:100dvh}.gd .gh{aspect-ratio:4/3}.gd .g2{grid-template-columns:minmax(0,1fr)}.gd .gt,.gd .gb{padding-left:18px;padding-right:18px}.gd .gb{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}}
 .calbar{margin-top:20px;align-items:center}
 .calbar button[aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
 .calhint{display:none;font-size:13px;color:var(--mut);margin-top:6px}
@@ -453,6 +489,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 </section>
 </div>
 </main>
+<dialog class="gd" id="gd" aria-labelledby="gdt"><div class="gs" id="gds"></div></dialog>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script>
@@ -840,13 +877,48 @@ function renderList(){
 }
 $('#list').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){st.sel=b.dataset.d;save();renderList();drawMap();if(innerWidth<900)$('#det').scrollIntoView({behavior:'smooth',block:'start'})}});
 
+const GUIDE=/*GUIDE*/{};
+const WK={};
+function wiki(t){if(WK[t])return WK[t];return WK[t]=fetch('https://pt.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t.replace(/ /g,'_'))).then(r=>r.ok?r.json():null).then(j=>j&&j.type!=='disambiguation'?{t:j.title,x:j.extract,img:(j.originalimage&&j.originalimage.width<=2400?j.originalimage.source:null)||j.thumbnail?.source?.replace(/\/\d+px-/,'/960px-'),url:j.content_urls?.desktop?.page}:null).catch(()=>null)}
+const wtitles=d=>(GUIDE[d[0]]&&GUIDE[d[0]].wiki)||[d[0]];
+const fusoTxt=f=>f===0?'Mesmo horário':(f>0?'+':'−')+String(Math.abs(f)).replace('.',',')+' h';
+const custoTxt=c=>['','Mais barato','Parecido','Mais caro'][c]||'—';
+const hotelUrl=(d,s)=>`https://www.booking.com/searchresults.html?ss=${encodeURIComponent(wtitles(d)[0])}&checkin=${key(s.a)}&checkout=${key(s.b)}&group_adults=2&no_rooms=1`;
+function openGuide(name){
+ const d=dest(name),g=GUIDE[name]||{},o=R&&R.out.find(o=>D[o.i][0]===name),w=win(st.w),v=w.v[vi(w)],s=stats(v),m=s.mid.getMonth(),pl=st.plan[st.w],inPlan=pl&&pl.d===name&&pl.v===vi(w);
+ const hi=d[6][m],rn=d[7][m],pr=PR[name],ts=wtitles(d);
+ const li=a=>(a||[]).map(x=>{const i=x.indexOf(':');return`<li>${i>0?`<b>${esc(x.slice(0,i))}</b>${esc(x.slice(i))}`:esc(x)}</li>`}).join('');
+ $('#gds').innerHTML=`<div class="gh">${ts.map(()=>'<div></div>').join('')}<button class="gx" id="gdx" aria-label="Fechar">×</button></div>
+ <div class="gt"><h2 id="gdt">${esc(name)}</h2><p>${esc(d[1])}${o?` · nota ${nf(o.sc)} para ${esc(w.n)}`:''}</p></div>
+ <div class="gb">
+  <div class="gsec"><p>${esc(g.sobre||d[8])}</p><p class="src" id="gdw"></p></div>
+  <div class="gnow"><b>${esc(w.n)}</b>, ${fmt(s.a)} → ${fmt(s.b)} (${s.off} dias, ${s.vac} de férias): ${season(d,m)}, máxima de ${hi}° e ${rn} ${rn===1?'dia':'dias'} de chuva em ${MES[m]}.${st.w==='eclipse'?' '+esc(eTxt(name)):''}
+   <div class="facts"><div><b>${String(d[4]).replace('.',',')} h</b>${pr&&pr[0]?'de voo':'de carro'}</div><div><b>~€${price(d,w)*2}</b>${pr&&pr[0]?'voos, os dois':'carro, ida e volta'}</div><div><b>${custoTxt(g.custo)}</b>que Barcelona no dia a dia</div></div></div>
+  ${g.fazer?`<div class="gsec"><h4>O que fazer</h4><ul class="gl">${li(g.fazer)}</ul></div>`:''}
+  ${g.comer?`<div class="gsec"><h4>O que comer</h4><ul class="gl food">${li(g.comer)}</ul></div>`:''}
+  ${g.dias?`<div class="g2"><div class="gsec"><h4>Quantos dias</h4><p>${esc(g.dias)}</p></div><div class="gsec"><h4>Onde ficar</h4><p>${esc(g.base)}</p></div></div>
+  <div class="gsec"><h4>Como circular</h4><p>${esc(g.mover)}</p></div>`:''}
+  ${g.moeda?`<div class="gsec"><h4>Na prática</h4><div class="gp"><div>Moeda<b>${esc(g.moeda)}</b></div><div>Língua<b>${esc(g.lingua)}</b></div><div>Fuso<b>${fusoTxt(+g.fuso||0)}</b></div><div>Fronteira<b>${g.schengen?'Schengen, sem controle':'Fora do Schengen'}</b></div></div></div>`:''}
+  ${g.dica?`<div class="gsec"><h4>Dica</h4><p class="gtip">${esc(g.dica)}</p></div>`:''}
+  <div class="gsec"><h4>Links</h4><div class="al">${pr&&pr[0]?`<a href="https://www.skyscanner.es/transporte/vuelos/bcn/${pr[0].toLowerCase()}/${ymd(s.a)}/${ymd(s.b)}/?adultsv2=2">Voos</a>`:''}<a href="${hotelUrl(d,s)}">Hotéis nessas datas</a><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ts.join(' '))}">Mapa</a><a href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(ts.join(' '))}">Mais fotos</a>${ts.map(t=>`<a href="https://pt.wikipedia.org/wiki/${encodeURIComponent(t.replace(/ /g,'_'))}">Wikipédia: ${esc(t)}</a>`).join('')}</div></div>
+  <div class="gfoot"><button class="add ${inPlan?'off':''}" data-gadd>${inPlan?'No plano: toque para tirar':pl?'Trocar no plano por '+esc(name):'Adicionar ao nosso plano'}</button></div>
+ </div>`;
+ const dlg=$('#gd');if(!dlg.open)dlg.showModal();$('#gds').scrollTop=0;
+ $('#gdx').onclick=()=>dlg.close();
+ $('#gds [data-gadd]').onclick=()=>{togglePlan(st.w,vi(win(st.w)),name);openGuide(name)};
+ const cells=[...$('#gds .gh').children].filter(x=>x.tagName==='DIV');
+ ts.forEach((t,i)=>wiki(t).then(r=>{if(!r||$('#gdt')?.textContent!==name)return;if(r.img)cells[i].style.backgroundImage=`url("${r.img}")`;
+  if(i===0&&r.x){$('#gdw').innerHTML=`Wikipédia: ${esc(r.x.length>420?r.x.slice(0,r.x.lastIndexOf(' ',420))+'…':r.x)} <a href="${esc(r.url||'')}">ler mais</a>`}}));
+}
+$('#gd').addEventListener('click',e=>{if(e.target.id==='gd')e.target.close()});
 function renderDet(){
  const el=$('#det'),o=R.out.find(o=>D[o.i][0]===st.sel);
  if(!o){el.innerHTML='<p>Escolham um destino no mapa ou na lista.</p>';return}
  const d=D[o.i],m=R.m,pl=st.plan[st.w],inPlan=pl&&pl.d===d[0]&&pl.v===vi(win(st.w));
  const mx=Math.max(...d[6],30);
- el.innerHTML=`<div class="row"><div><h3>${esc(d[0])}</h3><span class="pill">${esc(d[1])} · ${season(d,m)}</span></div><span class="num sc">${nf(o.sc)}</span></div>
- <p>${esc(d[8])}</p>${st.w==='eclipse'?`<p class="eline${ECLX[d[0]]&&ECLX[d[0]][0]==='t'?' t':''}">${eTxt(d[0])}</p>`:''}
+ const g=GUIDE[d[0]];
+ el.innerHTML=`<div class="dph" id="dph"></div><div class="row"><div><h3>${esc(d[0])}</h3><span class="pill">${esc(d[1])} · ${season(d,m)}</span></div><span class="num sc">${nf(o.sc)}</span></div>
+ <p>${esc(d[8])}</p>${g&&g.fazer?`<ul class="hl">${g.fazer.slice(0,3).map(x=>{const i=x.indexOf(':');return`<li>${i>0?`<b>${esc(x.slice(0,i))}</b>${esc(x.slice(i))}`:esc(x)}</li>`}).join('')}</ul>`:''}<button class="gbtn" id="gbtn">Ver guia completo de ${esc(d[0])}</button>${st.w==='eclipse'?`<p class="eline${ECLX[d[0]]&&ECLX[d[0]][0]==='t'?' t':''}">${eTxt(d[0])}</p>`:''}
  <div class="facts"><div><b>${o.hi}°</b>máxima em ${MES[m]}</div><div><b>${o.rn} ${o.rn===1?'dia':'dias'}</b>com chuva</div><div><b>${String(d[4]).replace('.',',')} h</b>${!PR[d[0]][0]?'de carro':'de voo'}</div></div>
  <div class="price"><div><b class="num">~€${o.pr*2}</b><span>${!PR[d[0]][0]?'gasolina e pedágio, ida e volta':'os dois, ida e volta (~€'+o.pr+' por pessoa)'}</span></div>${PR[d[0]][0]?`<p class="links">Ver preço real nessas datas: <a href="https://www.skyscanner.es/transporte/vuelos/bcn/${PR[d[0]][0].toLowerCase()}/${ymd(R.s.a)}/${ymd(R.s.b)}/?adultsv2=2">Skyscanner</a> · <a href="https://www.google.com/travel/flights?q=${encodeURIComponent('Flights from BCN to '+PR[d[0]][0]+' on '+key(R.s.a)+' through '+key(R.s.b)+' 2 adults')}">Google Flights</a></p>`:''}</div>
  <div class="clim" aria-label="Máximas mês a mês">${d[6].map((h,i)=>`<div class="${i===m?'on':''} ${h>=25?'w':''}" title="${MES[i]}: ${h}°, ${d[7][i]} dias de chuva">${i===m?h+'°':''}<i style="height:${Math.max(4,h/mx*70)}%"></i>${MES[i][0].toUpperCase()}</div>`).join('')}</div>
@@ -854,6 +926,8 @@ function renderDet(){
  <button class="add ${inPlan?'off':''}" id="add">${inPlan?'No plano: toque para tirar':pl?'Trocar no plano por '+esc(d[0]):'Adicionar ao nosso plano'}</button>`;
  el.querySelectorAll('[data-seen]').forEach(b=>b.onclick=()=>{addSeen(b.dataset.seen)});
  $('#add').onclick=()=>togglePlan(st.w,vi(win(st.w)),d[0]);
+ $('#gbtn').onclick=()=>openGuide(d[0]);
+ wiki(wtitles(d)[0]).then(r=>{const ph=$('#dph');if(ph&&st.sel===d[0]){if(r&&r.img)ph.style.backgroundImage=`url("${r.img}")`;else ph.remove()}});
 }
 
 // map
