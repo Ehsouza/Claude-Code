@@ -1504,7 +1504,9 @@ function seaTxt(t){if(!t||!t.length)return'—';const M=['jan','fev','mar','abr'
 function inSea(o,m){return!o.temporada||o.temporada.includes(m+1)}
 function dtags(d){return(SKI[d[0]]?'k':'')+d[5].replace('o','')}
 function neveOK(d,m){const h=d[6][m];return(!SKI[d[0]]||d[5].includes('c'))&&(h<=2||d[5].includes('v')&&h<=8)}
-function SF(d,k,m,h){if(k==='k'){const o=SKI[d[0]];if(!o||!inSea(o,m))return 0;const q=clamp(Math.log(Math.max(o.km||10,10)/10)/Math.log(40));return(.6+.4*q)*(d[5].includes('v')?1:.55)*(/incert/i.test(o.acesso||'')?.85:1)}const f=TF[k](h);if(k==='m'&&DIVE[d[0]])return inSea(DIVE[d[0]],m)?f:f*.5;return f}
+function snowQ(d,m){const o=SKI[d[0]];if(!o||!inSea(o,m))return 0;const t=o.temporada||[],n=t.length,i=t.indexOf(m+1),e=Math.min(i,n-1-i),a=clamp(((+o.topo||1500)-1200)/1800);let p=e<=0?(n<=3?.8:.6):e===1&&n>4?.85:1;p+=(1-p)*a*.6;const h=d[6][m],tf=!d[5].includes('v')||h<=3?1:.5+.5*clamp(1-(h-3)/12);return clamp(p*(.55+.45*a)*tf*(/incert/i.test(o.acesso||'')?.8:1))}
+function snowTxt(d,m){const q=snowQ(d,m);return!q?'fora da temporada':q>=.8?'ótima':q>=.62?'boa':q>=.45?'razoável':'fraca'}
+function SF(d,k,m,h){if(k==='k'){const o=SKI[d[0]];if(!o||!inSea(o,m))return 0;const q=clamp(Math.log(Math.max(o.km||10,10)/10)/Math.log(40));return(.7*snowQ(d,m)+.3*(.6+.4*q))*(d[5].includes('v')?1:.55)}const f=TF[k](h);if(k==='m'&&DIVE[d[0]])return inSea(DIVE[d[0]],m)?f:f*.5;return f}
 const TF={m:h=>h<21?0:h<=28?clamp((h-21)/6):clamp(1-(h-34)/6),p:h=>h<22?0:h<=33?clamp((h-22)/6):clamp(1-(h-33)/5),c:h=>clamp(1-Math.abs(h-21)/13),n:h=>clamp(1-Math.abs(h-19)/11),v:h=>h<=3?1:clamp(1-(h-3)/7)};
 function maxH(off){return off<=3?2.7:off<=5?4.7:off<=6?6.6:off<=8?9:off<=9?12.5:18}
 let UBI=null,UBK='';
@@ -1911,7 +1913,7 @@ function photoObs(){if(PO)PO.disconnect();const load=el=>{const n=el.dataset.ph;
 // por que essa nota
 function scoreParts(n){const w=dW(),v=w.v[vi(w)],s=stats(v),m=s.mid.getMonth(),mh=st.fh?+st.fh:(w.mh||maxH(s.off)),d=dest(n),o=getE(n);
  const tags=dtags(d).split(''),hi=d[6][m],rn=d[7][m],tf=Math.max(...tags.map(k=>SF(d,k,m,hi))),pr=price(d,w),pf=clamp(1-Math.log(pr/50)/Math.log(30));
- const P=[['Clima',4.5*tf,4.5,(()=>{const kb=tags.reduce((a,k)=>SF(d,k,m,hi)>SF(d,a,m,hi)?k:a,tags[0]),bad=tags.filter(k=>k!==kb&&SF(d,k,m,hi)<=.5),why_=k=>k==='k'?'fora da temporada de esqui':(k==='m'&&DIVE[d[0]]&&!inSea(DIVE[d[0]],m))?'fora da melhor época de mergulho':(k==='v'?'quente':hi>30?'quente':'frio')+' para '+TAGN[k];return`${hi}° em ${MES[m]} ${tf>.8?'é ideal':tf>.5?'é bom':tf>.2?'é meio fora':'não combina'} para ${TAGN[kb]}`+(bad.length?` (${bad.map(why_).join(', ')})`:'')})()],
+ const P=[['Clima',4.5*tf,4.5,(()=>{const kb=tags.reduce((a,k)=>SF(d,k,m,hi)>SF(d,a,m,hi)?k:a,tags[0]),bad=tags.filter(k=>k!==kb&&SF(d,k,m,hi)<=.5),why_=k=>k==='k'?'fora da temporada de esqui':(k==='m'&&DIVE[d[0]]&&!inSea(DIVE[d[0]],m))?'fora da melhor época de mergulho':(k==='v'?'quente':hi>30?'quente':'frio')+' para '+TAGN[k];return(kb==='k'?`Neve ${snowTxt(d,m)} em ${MES[m]} para esquiar (estimativa pela altitude, época e tamanho)`:`${hi}° em ${MES[m]} ${tf>.8?'é ideal':tf>.5?'é bom':tf>.2?'é meio fora':'não combina'} para ${TAGN[kb]}`)+(bad.length?` (${bad.map(why_).join(', ')})`:'')})()],
   ['Chuva',2.5*(1-Math.min(rn,20)/20),2.5,`${s_(rn,'dia','dias')} com chuva em ${MES[m]}`],
   ['Preço',1.5*pf,1.5,`~€${pr} por pessoa, ida e volta, nessa época`],
   ['Distância',1.5*(1-.6*Math.min(d[4],mh*1.6)/mh),1.5,`${hrs(d[4])} h de voo para ${s.off} dias fora`]];
@@ -1956,7 +1958,7 @@ function ddRender(){const n=DDN,d=dest(n),o=getE(n),g=GUIDE[n]||{},w=dW(),v=w.v[
   ${g.fazer?`<section><h4>O que fazer</h4><ul class="gl">${li(g.fazer)}</ul></section>`:''}
   ${g.comer?`<section><h4>O que comer</h4><ul class="gl food">${li(g.comer)}</ul></section>`:''}
   ${g.dias?`<div class="g2"><section><h4>Quantos dias</h4><p>${esc(g.dias)}</p></section><section><h4>Onde ficar</h4><p>${esc(g.base)}</p></section></div><section><h4>Como circular</h4><p>${esc(g.mover)}</p></section>`:''}
-  ${SKI[n]?(k=>`<section><h4>❄️ Esqui</h4><div class="gp"><div>Estações<b>${esc(k.estacoes)}</b></div><div>Pistas<b>${k.km} km</b></div><div>Topo<b>${Number(k.topo).toLocaleString('pt-BR')} m</b></div><div>Temporada<b>${seaTxt(k.temporada)}</b></div>${k.acesso?`<div>Acesso<b>${esc(k.acesso)}</b></div>`:''}</div></section>`)(SKI[n]):''}
+  ${SKI[n]?(k=>`<section><h4>❄️ Esqui</h4><div class="gp"><div>Estações<b>${esc(k.estacoes)}</b></div><div>Pistas<b>${k.km} km</b></div><div>Topo<b>${Number(k.topo).toLocaleString('pt-BR')} m</b></div><div>Temporada<b>${seaTxt(k.temporada)}</b></div><div>Neve em ${MES[m]}<b>${snowTxt(d,m)}</b></div>${k.acesso?`<div>Acesso<b>${esc(k.acesso)}</b></div>`:''}</div></section>`)(SKI[n]):''}
   ${DIVE[n]?(k=>`<section><h4>🤿 Mergulho</h4><div class="gp"><div>Melhor época<b>${seaTxt(k.temporada)}</b></div><div>Nível<b>${esc(k.nivel)}</b></div>${k.agua?`<div>Água<b>${k.agua}°</b></div>`:''}</div><p>${esc(k.destaques)}</p></section>`)(DIVE[n]):''}
   ${g.moeda?`<section><h4>Na prática</h4><div class="gp"><div>Moeda<b>${esc(g.moeda)}</b></div><div>Língua<b>${esc(g.lingua)}</b></div><div>Fuso<b>${fusoTxt(+g.fuso||0)}</b></div><div>Fronteira<b>${g.schengen?'Schengen, sem controle':'Fora do Schengen'}</b></div><div>Dia a dia<b>${custoTxt(g.custo)}</b></div></div></section>`:''}
   ${g.dica?`<section><h4>Dica</h4><p class="gtip">${esc(g.dica)}</p></section>`:''}
