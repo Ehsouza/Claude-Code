@@ -1641,7 +1641,7 @@ function rank(w,v,raw){
   const ta=tasteAdj(TS,d),xx=Object.assign(pk?{used:pk}:{},sw?{seen:sw}:{},ta.x);
   out.push({i,sc:ec?(ec[0]==='t'?Math.min(10,8.2+.1*sc+ec[2]/385*.7):6.5*(Math.max(0,ec[1]-50)/50)**2*(.6+.04*sc)):Math.min(10,Math.max(0,sc+ta.b)),hi,rn,risk,pr,other,x:Object.keys(xx).length?xx:null});if(pk)out[out.length-1].sc=Math.max(0,out[out.length-1].sc-1.5);
  });
- if(!raw&&w.id!=='eclipse'){const U=ubiq(),cc={};out.sort((a,b)=>b.sc-a.sc);out.forEach(o=>{const d=D[o.i],n=ctry(d)[0];const sp='kvm'.includes(st.vibe);o.sc=Math.max(0,o.sc-(sp?0:.45)*Math.max(0,(U.get(o.i)||0)-2)-(sp?.06:.6)*(cc[n]||0));cc[n]=(cc[n]||0)+1})}
+ if(!raw&&w.id!=='eclipse'){const U=ubiq(),cc={};out.sort((a,b)=>b.sc-a.sc);const fpX=+st.fp||0;out.forEach(o=>{if(fpX&&o.pr>fpX)return;const d=D[o.i],n=ctry(d)[0];const sp='kvm'.includes(st.vibe);o.sc=Math.max(0,o.sc-(sp?0:.45)*Math.max(0,(U.get(o.i)||0)-2)-(sp?.06:.6)*(cc[n]||0));cc[n]=(cc[n]||0)+1})}
  out.forEach(o=>{if(isWant(D[o.i]))o.sc=Math.min(10,o.sc+1);else if(o.x&&o.x.seen)o.sc=Math.max(0,o.sc-.7)});
  if(w.id==='eclau'){const o=out.find(o=>D[o.i][0]==='Sydney');if(o)o.sc=10}
  out.sort((a,b)=>b.sc-a.sc);
