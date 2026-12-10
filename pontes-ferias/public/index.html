@@ -53,14 +53,14 @@ button{cursor:pointer}
 .tabs a{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:pan-x;padding:12px 10px 11px;color:var(--mut);font-size:14px;font-weight:500;border-bottom:2px solid transparent;white-space:nowrap}
 .tabs a:hover{color:var(--ink)}
 .tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc)}
-.tabs .sm{display:none}
+.tabs .sm{display:none}.tabs .ti,.tmore,.tsheet{display:none}
 html{scroll-padding-top:120px}
 .lede{max-width:60ch;margin-top:10px;color:var(--mut)}
 .note{margin-top:14px;color:var(--mut);max-width:62ch;font-size:15px}
 .cta,.add,.copy,.seenin button,.bf button{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:var(--on);font-weight:500;font-size:15px;padding:0 16px;text-decoration:none}
 .cta{margin-top:16px}
 .add{margin-top:14px;width:100%}
-.inpl{display:inline-flex;align-items:center;font-weight:600;color:var(--acc);padding:0 6px;min-height:38px}.tir{border:0;background:none;color:var(--mut);text-decoration:underline;font-size:13px;padding:8px 6px;min-height:0;width:auto;margin:0;cursor:pointer}.wsel{font:inherit;font-size:13px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 10px;margin-left:8px;align-self:center}.who-mini{font-size:13px;color:var(--mut);margin:6px 0}.add.off{background:var(--tint);color:var(--acc);border-color:transparent}
+.inpl{display:inline-flex;align-items:center;font-weight:600;color:var(--acc);padding:0 6px;min-height:38px}.tir{border:0;background:none;color:var(--mut);text-decoration:underline;font-size:13px;padding:8px 6px;min-height:0;width:auto;margin:0;cursor:pointer}.wsel{font:inherit;font-size:13px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 10px;margin-left:8px;align-self:center}.pfx{margin:14px 0;padding:12px 14px;border-radius:12px;background:var(--tint);font-size:14px}.pfx .mapb{margin-left:6px}.pfree{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}.pfree button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;border:1px dashed var(--bd);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 12px;font:inherit}.pfree span{font-size:12px;color:var(--mut)}.pfree em{font-style:normal;font-size:13px;color:var(--acc)}.who-mini{font-size:13px;color:var(--mut);margin:6px 0}.add.off{background:var(--tint);color:var(--acc);border-color:transparent}
 .cta:hover,.add:hover,.copy:hover{filter:brightness(1.08)}
 .mapb{margin-top:14px;min-height:44px;border-radius:10px;border:1px solid var(--bd);background:transparent;padding:0 16px;font-weight:500;font-size:15px}
 .copy{display:inline-flex}
@@ -109,7 +109,7 @@ html{scroll-padding-top:120px}
 .cal .d.ex.exv{box-shadow:inset 0 0 0 1.5px var(--acc2);font-weight:600}
 .mo .ml span.ex{font-size:11px;font-weight:500;border-radius:999px;padding:1px 8px;line-height:18px;background:color-mix(in srgb,var(--acc2) 18%,var(--bg));color:var(--ink)}
 .rleg .exl{background:color-mix(in srgb,var(--acc2) 22%,var(--bg));box-shadow:inset 0 0 0 1.5px var(--acc2)}
-.exbox{margin-top:28px;border:1px solid var(--bd);border-radius:14px;padding:16px 18px}
+.exbox>summary{cursor:pointer;list-style:none}.exbox>summary::-webkit-details-marker{display:none}.exbox>summary h3{display:inline;margin:0;color:var(--acc)}.exbox[open]>summary{margin-bottom:8px}.exbox{margin-top:28px;border:1px solid var(--bd);border-radius:14px;padding:16px 18px}
 .exbox h3{font-size:17px}
 .exbox .note{margin-top:4px}
 .exbox .bf{margin:14px 0 0}
@@ -767,7 +767,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .foot a{color:var(--ink)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px}
 @media(max-width:900px){.props{grid-template-columns:minmax(0,1fr)}.mg{grid-template-columns:minmax(0,1fr)}.mapbox{position:relative;top:0}.sel{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.sc10{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.sc10 button{min-height:44px;font-size:16px}.stb button{font-size:28px;padding:4px 3px}.stp [data-wun],.stp [data-sun]{min-width:36px;min-height:36px}.stack td .al{justify-content:end}.topbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}.tabs .lg{display:none}.tabs .sm{display:inline}.tabs{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--bd);padding:0 0 env(safe-area-inset-bottom,0px);gap:0;z-index:30;overflow:visible}.tabs a{flex:1;text-align:center;font-size:11px;letter-spacing:-.01em;padding:14px 1px;border-bottom:0;border-top:2px solid transparent}.tabs a[aria-current=page]{border-top-color:var(--acc);color:var(--acc)}body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}html{scroll-padding-top:90px}.topbar .in{padding-bottom:10px}.ctx{flex-basis:100%;order:3;font-size:13px;min-height:0;line-height:1.3}[data-tab=pontes] .top h1{font-size:24px;margin-bottom:4px}[data-tab=pontes] .top .lede{margin-top:0}.days li{grid-template-columns:minmax(0,1fr);gap:0}.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.chip span{white-space:normal}table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--bd)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}}
+@media(max-width:600px){.sc10{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.sc10 button{min-height:44px;font-size:16px}.stb button{font-size:28px;padding:4px 3px}.stp [data-wun],.stp [data-sun]{min-width:36px;min-height:36px}.stack td .al{justify-content:end}.topbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}.tabs .lg{display:none}.tabs .sm{display:inline}.tabs{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--bd);padding:0 0 env(safe-area-inset-bottom,0px);gap:0;z-index:30;overflow:visible}.tabs a,.tmore{flex:1;text-align:center;font-size:11px;letter-spacing:-.01em;padding:7px 1px 6px;border-bottom:0;border-top:2px solid transparent}.tabs .ti{display:block;font-style:normal;font-size:19px;line-height:1.1;margin-bottom:2px}.tabs a.tx{display:none}.tmore{display:block;border-left:0;border-right:0;border-bottom:0;background:none;color:var(--mut);font:inherit;font-size:11px;font-weight:500}.tmore.on{border-top-color:var(--acc);color:var(--acc)}.tsheet:not([hidden]){display:block;position:fixed;left:8px;right:8px;bottom:calc(64px + env(safe-area-inset-bottom,0px));z-index:31;background:var(--bg);border:1px solid var(--bd);border-radius:16px;box-shadow:0 12px 30px rgb(0 0 0/.25);padding:6px 6px 10px}.tsr{display:flex;align-items:center;justify-content:space-between}.tsr a{flex:1;padding:14px 12px;font-size:16px;color:var(--ink)}.tsup{border:0;background:none;color:var(--acc);font-size:13px;padding:12px}.tsh{font-size:12px;color:var(--mut);margin:4px 12px 0}.tabs a[aria-current=page]{border-top-color:var(--acc);color:var(--acc)}body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}html{scroll-padding-top:90px}.topbar .in{padding-bottom:10px}.ctx{flex-basis:100%;order:3;font-size:13px;min-height:0;line-height:1.3}[data-tab=pontes] .top h1{font-size:24px;margin-bottom:4px}[data-tab=pontes] .top .lede{margin-top:0}.days li{grid-template-columns:minmax(0,1fr);gap:0}.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.chip span{white-space:normal}table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--bd)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}}
 @media(max-width:600px){.cal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:-16px;padding:0 16px 8px;scroll-padding-inline:16px}.mo{flex:0 0 calc(50% - 8px);scroll-snap-align:start}.cal.one .mo{flex-basis:100%}.calbar{flex-wrap:nowrap}.calbar .lab{display:none}.calbar button{flex:1;padding:0 8px;font-size:13px;min-height:38px}.cal.one .d{font-size:14px}.calhint{display:block}.cal .d{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.meter i,.chip{transition:none}}
 </style>
@@ -782,8 +782,9 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <button class="sync" id="sync" hidden><i></i><span></span></button>
  </div>
  <nav class="tabs" aria-label="Seções">
-  <a href="#pontes" data-go="pontes">Pontes</a><a href="#destinos" data-go="destinos">Destinos</a><a href="#roteiros" data-go="roteiros">Roteiros</a><a href="#claude" data-go="claude"><span class="lg">Recomendado pelo Claude</span><span class="sm">Claude</span></a><a href="#plano" data-go="plano">Plano</a><a href="#diario" data-go="diario">Diário</a><a href="#feriados" data-go="feriados">Feriados</a>
+  <a href="#pontes" data-go="pontes"><i class="ti" aria-hidden="true">🌉</i>Pontes</a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true">🧭</i>Destinos</a><a href="#roteiros" data-go="roteiros"><i class="ti" aria-hidden="true">🗺️</i>Roteiros</a><a href="#claude" data-go="claude"><i class="ti" aria-hidden="true">✨</i><span class="lg">Recomendado pelo Claude</span><span class="sm">Claude</span></a><a href="#plano" data-go="plano"><i class="ti" aria-hidden="true">📅</i>Plano</a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true">📔</i>Diário</a><a href="#feriados" data-go="feriados"><i class="ti" aria-hidden="true">🎉</i>Feriados</a><button type="button" class="tmore" aria-expanded="false" aria-controls="tsheet"><i class="ti" aria-hidden="true">⋯</i>Mais</button>
  </nav>
+ <div class="tsheet" id="tsheet" hidden></div>
 </header>
 <main>
 <div data-tab="pontes">
@@ -836,7 +837,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
     <label class="dsel">Voo até <select id="dfh"><option value="">automático</option><option value="3">3 h</option><option value="5">5 h</option><option value="8">8 h</option><option value="13">13 h</option><option value="30">sem limite</option></select></label>
     <label class="dsel">Voo por pessoa <select id="dfp"><option value="">qualquer</option><option value="100">até €100</option><option value="200">até €200</option><option value="400">até €400</option><option value="800">até €800</option></select></label>
     <button id="dmapt" type="button" aria-pressed="false">🗺 Mapa</button>
-    <label class="dsel dhsw" id="dhsw"><span>Já conhecidos</span><select id="dhs"><option value="nao">mostrar todos</option><option value="dois">esconder se os dois conhecem</option><option value="um">esconder se pelo menos um conhece</option><option value="eu" id="dhsE">esconder se o Edu conhece</option><option value="kiara">esconder se a Chiara conhece</option></select></label><details class="seenw"><summary id="seenc">Já conhecemos</summary><p class="note seenh">A lista de países que vocês já conhecem, e quem conhece cada um. O filtro "Já conhecidos" ao lado decide o que some dos destinos; em cada país dá para trocar quem conhece (▾) e mostrar mesmo assim (🙈/👁). O × só tira o país da lista, se estiver errado.</p><form class="seen" id="seenf"><div class="seenl" id="seen"></div><div class="seenin"><select id="seenwho" aria-label="Quem conhece"></select><input id="seeni" list="clist" placeholder="Adicionar país" autocomplete="off"><button>Adicionar</button></div><datalist id="clist"></datalist></form></details>
+    <label class="dsel dhsw" id="dhsw" title="Esconde os destinos onde vocês já foram e os países já conhecidos que só têm um destino. Nos países com vários destinos, como Portugal ou Brasil, os outros destinos continuam aparecendo, só descem um pouco na nota."><span>Já conhecidos</span><select id="dhs"><option value="nao">mostrar todos</option><option value="dois">esconder se os dois conhecem</option><option value="um">esconder se pelo menos um conhece</option><option value="eu" id="dhsE">esconder se o Edu conhece</option><option value="kiara">esconder se a Chiara conhece</option></select></label><details class="seenw"><summary id="seenc">Já conhecemos</summary><p class="note seenh">A lista de países que vocês já conhecem, e quem conhece cada um. O filtro "Já conhecidos" ao lado decide o que some dos destinos; em cada país dá para trocar quem conhece (▾) e mostrar mesmo assim (🙈/👁). O × só tira o país da lista, se estiver errado.</p><form class="seen" id="seenf"><div class="seenl" id="seen"></div><div class="seenin"><select id="seenwho" aria-label="Quem conhece"></select><input id="seeni" list="clist" placeholder="Adicionar país" autocomplete="off"><button>Adicionar</button></div><datalist id="clist"></datalist></form></details>
    </div>
   </div>
   <div class="dgrid">
@@ -899,13 +900,14 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <section class="band">
  <div class="wrap">
   <div id="plan"></div>
+  <div id="pfix"></div><div id="pfree"></div>
   <div class="exbox">
    <h3>Férias já marcadas</h3>
    <p class="note">Viagens ou folgas fora das pontes, como uma viagem que já está comprada. Entram no calendário, no plano e descontam do banco de férias de quem viaja: cada um tem o seu.</p>
    <form id="exf" class="bf"><input id="et" placeholder="O quê (ex.: viagem para Lisboa)" aria-label="Viagem ou folga"><input id="ea" type="date" min="2027-01-01" max="2028-01-31" aria-label="De" required><input id="eb" type="date" min="2027-01-01" max="2028-01-31" aria-label="Até"><select id="ew" aria-label="Quem tira as férias"><option value="dois">os dois</option><option value="eu">Edu</option><option value="kiara">Chiara</option></select><button>Adicionar férias</button></form>
   </div>
   <div class="how"><b>Como criar o alerta</b><p>Toquem em Google Flights ou Skyscanner na viagem: a busca já abre com as datas e 2 adultos. No Google Flights, entrem na conta do Google e liguem “Acompanhar preços”, que fica logo acima dos resultados. No Skyscanner, entrem na conta e toquem no sino de alerta de preço. Os dois mandam e-mail quando o preço sobe ou cai. Para Seul e Tóquio, que chega por um país e volta pelo outro, criem um alerta para a ida e outro para a volta.</p></div>
-  <p style="margin-top:16px"><button class="copy" id="copy">Copiar plano</button> <span id="copied" class="note" aria-live="polite"></span></p>
+  <p style="margin-top:16px"><button class="copy" id="copy">Copiar plano</button> <button class="copy" id="share" hidden>Compartilhar</button> <button class="copy" id="ics">📅 Pôr na agenda</button> <span id="copied" class="note" aria-live="polite"></span></p>
  </div>
 </section>
 </div>
@@ -920,6 +922,16 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 </section>
 <section class="band">
  <div class="wrap">
+  <h3 class="rth">Viagens</h3>
+  <div id="dlist"></div>
+  <details class="exbox" id="tfbox">
+   <summary><h3>+ Registrar uma viagem</h3></summary>
+   <p class="note">De qualquer ano. Escolham um destino da lista ou escrevam qualquer lugar.</p>
+   <form id="tf" class="bf"><input id="tt" list="tdl" placeholder="Para onde foram (ex.: Lisboa)" aria-label="Destino" required autocomplete="off"><input id="ta" type="date" aria-label="De" required><input id="tb" type="date" aria-label="Até"><select id="tw" aria-label="Quem foi"><option value="dois">os dois</option><option value="eu" id="twE">só Edu</option><option value="kiara">só Chiara</option></select><input id="tcn" list="cdl" placeholder="Países, separados por vírgula" aria-label="Países" autocomplete="off"><button>Adicionar ao diário</button></form>
+   <p class="note" id="tfm" aria-live="polite"></p>
+   <datalist id="tdl"></datalist><datalist id="cdl"></datalist>
+  </details>
+  <h3 class="rth">Mapa</h3>
   <div class="dmbar"><div class="dmy" id="dmy" role="group" aria-label="Filtrar por ano"></div><button type="button" class="dmplay" id="dmplay">▶ Ver a evolução</button></div>
   <div class="dmapw"><div class="dmbox"><svg id="dmap" viewBox="0 18 960 446" role="img" aria-label="Mapa dos países visitados. Clique num país para ver as viagens."></svg>
    <div class="dmz"><button type="button" data-dz="1.6" aria-label="Aproximar">+</button><button type="button" data-dz="0.625" aria-label="Afastar">−</button><button type="button" data-dz="0" aria-label="Ver o mundo todo">⟲</button><button type="button" data-fs aria-label="Tela cheia" title="Tela cheia">⛶</button></div>
@@ -933,14 +945,6 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <h3 class="rth">Conquistas</h3><p class="note" id="dachn"></p>
   <div class="dach" id="dach"></div>
   <div id="drankw" hidden><h3 class="rth">Notas</h3><div class="drank" id="drank"></div></div>
-  <div class="exbox">
-   <h3>Registrar uma viagem</h3>
-   <p class="note">De qualquer ano. Escolham um destino da lista ou escrevam qualquer lugar.</p>
-   <form id="tf" class="bf"><input id="tt" list="tdl" placeholder="Para onde foram (ex.: Lisboa)" aria-label="Destino" required autocomplete="off"><input id="ta" type="date" aria-label="De" required><input id="tb" type="date" aria-label="Até"><select id="tw" aria-label="Quem foi"><option value="dois">os dois</option><option value="eu" id="twE">só Edu</option><option value="kiara">só Chiara</option></select><input id="tcn" list="cdl" placeholder="Países, separados por vírgula" aria-label="Países" autocomplete="off"><button>Adicionar ao diário</button></form>
-   <p class="note" id="tfm" aria-live="polite"></p>
-   <datalist id="tdl"></datalist><datalist id="cdl"></datalist>
-  </div>
-  <div id="dlist"></div>
  </div>
 </section>
 </div>
@@ -1298,7 +1302,8 @@ function seenWho(d){const cs=places(d);if(!cs.every(sKey))return null;const ws=c
  return ws.every(w=>w==='dois')?'dois':ws.every(w=>w!=='kiara')?'eu':ws.every(w=>w!=='eu')?'kiara':'um'}
 // filtro: 'nao' mostra todos, 'dois' esconde os que os dois conhecem, 'um' esconde se pelo menos um conhece; st.sshow = países mostrados mesmo assim
 const hsMode=()=>st.hs===false?'nao':st.hs===true||st.hs==null?'dois':st.hs;
-const seenHide=d=>{const w=seenWho(d),m=hsMode();if(!w||m==='nao'||isWant(d)||planIn(d[0]))return false;if(m==='dois'&&w!=='dois')return false;if(m==='eu'&&w!=='dois'&&w!=='eu')return false;if(m==='kiara'&&w!=='dois'&&w!=='kiara')return false;return!places(d).some(c=>(st.sshow||[]).some(x=>pfix(x)===c))};
+const seenHide=d=>{const w=seenWho(d),m=hsMode();if(!w||m==='nao'||isWant(d)||planIn(d[0]))return false;if(m==='dois'&&w!=='dois')return false;if(m==='eu'&&w!=='dois'&&w!=='eu')return false;if(m==='kiara'&&w!=='dois'&&w!=='kiara')return false;if(places(d).some(c=>(st.sshow||[]).some(x=>pfix(x)===c)))return false;return(st.trips||[]).some(z=>z.d===d[0])||places(d).every(c=>nDest(c)<=1)};
+var NDC=null;function nDest(c){if(!NDC){NDC={};D.forEach(x=>places(x).forEach(p=>NDC[p]=(NDC[p]||0)+1))}return NDC[c]||0}
 const seenPill=w=>w?`<span class="pill">${w==='dois'?'já conhecem':w==='um'?'cada um conhece uma parte':esc(swLbl(w))+' já conhece'}</span>`:'';
 const vi=w=>Math.min(st.v[w.id]??st.plan[w.id]?.v??w.d,w.v.length-1);
 // datas livres: a aba Destinos pode usar qualquer intervalo, não só as pontes (fica só neste aparelho)
@@ -1354,7 +1359,7 @@ function rank(w,v,raw){
   out.push({i,sc:ec?(ec[0]==='t'?Math.min(10,8.2+.1*sc+ec[2]/385*.7):6.5*(Math.max(0,ec[1]-50)/50)**2*(.6+.04*sc)):Math.min(10,Math.max(0,sc+ta.b)),hi,rn,risk,pr,other,x:Object.keys(xx).length?xx:null});if(pk)out[out.length-1].sc=Math.max(0,out[out.length-1].sc-1.5);
  });
  if(!raw&&w.id!=='eclipse'){const U=ubiq(),cc={};out.sort((a,b)=>b.sc-a.sc);out.forEach(o=>{const d=D[o.i],n=ctry(d)[0];o.sc=Math.max(0,o.sc-.45*Math.max(0,(U.get(o.i)||0)-2)-.6*(cc[n]||0));cc[n]=(cc[n]||0)+1})}
- out.forEach(o=>{if(isWant(D[o.i]))o.sc=Math.min(10,o.sc+1)});
+ out.forEach(o=>{if(isWant(D[o.i]))o.sc=Math.min(10,o.sc+1);else if(o.x&&o.x.seen)o.sc=Math.max(0,o.sc-.7)});
  if(w.id==='eclau'){const o=out.find(o=>D[o.i][0]==='Sydney');if(o)o.sc=10}
  out.sort((a,b)=>b.sc-a.sc);
  return{out,far,used,m,mh,s};
@@ -1724,7 +1729,7 @@ function scoreParts(n){const w=dW(),v=w.v[vi(w)],s=stats(v),m=s.mid.getMonth(),m
   ['Preço',1.5*pf,1.5,`~€${pr} por pessoa, ida e volta, nessa época`],
   ['Distância',1.5*(1-.6*Math.min(d[4],mh*1.6)/mh),1.5,`${hrs(d[4])} h de voo para ${s.off} dias fora`]];
  const base=P.reduce((a,p)=>a+p[1],0),x=o.x||{},why=[];
- if(o.risk)why.push('temporada de tempestades (−2)');if(d[5].includes('o'))why.push('fora do óbvio (+0,5)');if(x.lk)why.push(`vocês dão notas altas a ${x.lk.sh.map(k=>TAGN[k]).join(' e ')||'esse estilo'} (${x.lk.t}, ${nf(x.lk.g)})`);if(x.been!=null)why.push('vocês já foram');if(x.used)why.push(`já está no plano em ${win(x.used).n} (−1,5)`);if(isWant(d))why.push('vocês querem muito conhecer (+1)');
+ if(o.risk)why.push('temporada de tempestades (−2)');if(d[5].includes('o'))why.push('fora do óbvio (+0,5)');if(x.lk)why.push(`vocês dão notas altas a ${x.lk.sh.map(k=>TAGN[k]).join(' e ')||'esse estilo'} (${x.lk.t}, ${nf(x.lk.g)})`);if(x.been!=null)why.push('vocês já foram');if(x.seen&&!isWant(d))why.push('já conhecem o país (−0,7)');if(x.used)why.push(`já está no plano em ${win(x.used).n} (−1,5)`);if(isWant(d))why.push('vocês querem muito conhecer (+1)');
  const ecl=st.w==='eclipse'||st.w==='eclau';
  return{P,adj:o.sc-base,why,sc:o.sc,ecl}}
 const mScore=(d,m)=>{const tags=d[5].replace('o','').split('');return Math.max(...tags.map(k=>TF[k](d[6][m])))*.65+(1-Math.min(d[7][m],20)/20)*.35};
@@ -1821,6 +1826,9 @@ function renderDet(){}
 let proj=null,mg=null,K=1,zoom=null;
 const svg=$('#map');
 svg.innerHTML=`<g id="mg"><path d="${MAP.sphere}" class="sph"/><path d="${MAP.land}" class="land"/><path d="${MAP.borders}" class="brd"/><g id="arcs"></g><g id="mk" class="mk"></g></g>`;
+if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+addEventListener('offline',()=>toast('Sem internet: as mudanças ficam salvas neste aparelho e sincronizam quando a conexão voltar.'));addEventListener('online',()=>toast('Conexão de volta ✓'));
+if(!window.d3){setTimeout(()=>{document.querySelectorAll('#map,#dmap').forEach(m=>{const p=document.createElement('p');p.className='note nomap';p.textContent='O mapa não carregou (sem internet ou bloqueado). As listas continuam funcionando.';m.parentNode.insertBefore(p,m)})},0)}
 if(window.d3){
  proj=d3.geoNaturalEarth1().scale(175).translate([480,250]);
  mg=d3.select('#mg');
@@ -1870,6 +1878,14 @@ function alertLinks(dn,s){
 }
 function planRows(){return WIN.filter(w=>st.plan[w.id]).map(w=>{const p=st.plan[w.id],v=w.v[Math.min(p.v,w.v.length-1)],s=stats(v);const dd=D.find(x=>x[0]===p.d);return{w,v,s,d:p.d,c:dd?price(dd,w)*2:0}}).concat(st.ex.map((x,i)=>{const v=['Férias já marcadas',x.a,x.b];return{w:{n:x.t,id:'ex'+i},v,s:stats(v),d:x.t,c:0,ex:i}}).filter(r=>r.s.a.getFullYear()===Y)).sort((a,b)=>a.s.a-b.s.a)}
 const exRow=r=>`<tr><td><b>${esc(r.w.n)}</b><br><span class="pill" style="color:var(--acc2)">${exWho(st.ex[r.ex])==='dois'?'férias dos dois':'férias só de '+WHO[exWho(st.ex[r.ex])]}</span></td><td class="nw">${fmt(r.s.a)} → ${fmt(r.s.b)}</td><td>—${conf(r.v).length?`<br><span class="pill bad">choca com ${esc(conf(r.v).map(x=>x.t).join(', '))}</span>`:''}</td><td class="n">${r.s.off}</td><td class="n">${r.s.vac}${exWho(st.ex[r.ex])!=='dois'?`<br><span class="pill">só ${esc(WHO[exWho(st.ex[r.ex])])}</span>`:''}</td><td class="n">—</td><td>—</td><td><button class="x" data-ex="${r.ex}" aria-label="Apagar ${esc(r.w.n)}">×</button></td></tr>`;
+function planExtras(rows,P2){const over=Math.max(...P2.map(p=>p.used-p.b));let fx='';
+ if(over>0){const al=[];rows.filter(r=>r.ex==null).forEach(r=>{r.w.v.forEach((v,i)=>{const s2=stats(v);if(s2.vac<r.s.vac)al.push({r,v,i,sv:r.s.vac-s2.vac,off:s2.off})})});
+  al.sort((a,b)=>(b.sv>=over)-(a.sv>=over)||(a.sv>=over?a.sv-b.sv:b.sv-a.sv)||b.off-a.off);const a=al[0];
+  if(a)fx=`<div class="pfx">💡 Passaram ${over} ${over>1?'dias':'dia'} de férias. Trocar <b>${esc(a.r.w.n)}</b> de “${esc(a.r.v[0])}” (${a.r.s.vac} de férias) para “${esc(a.v[0])}” (${s_(stats(a.v).vac,'dia','dias')}) ${a.sv>=over?'resolve':'ajuda: economiza '+a.sv}. <button type="button" class="mapb" data-pfx="${a.r.w.id}:${a.i}">Trocar</button></div>`}
+ $('#pfix').innerHTML=fx;
+ const t=new Date();t.setHours(0,0,0,0);const fr=WIN.filter(w=>!st.plan[w.id]&&stats(w.v[vi(w)]).b>=t);
+ $('#pfree').innerHTML=fr.length?`<h3 class="rth">Pontes ainda livres em ${Y}</h3><div class="pfree">${fr.map(w=>{const s2=stats(w.v[vi(w)]);return`<button type="button" data-pfree="${w.id}"><b>${esc(w.n)}</b><span>${s2.a.getDate()} ${MES[s2.a.getMonth()]} · ${s2.off} dias · ${vt(s2.vac)}</span><em>+ escolher destino</em></button>`}).join('')}</div>`:''}
+document.addEventListener('click',e=>{const f=e.target.closest('[data-pfx]');if(f){const[w,i]=f.dataset.pfx.split(':');st.plan[w].v=+i;save();render();return}const p=e.target.closest('[data-pfree]');if(p){st.w=p.dataset.pfree;st.sel=null;save();render();go('destinos')}});
 function renderPlan(){
  const rows=planRows(),off=rows.reduce((t,r)=>t+r.s.off,0),me=WHO.eu;
  const P2=[['eu',me,'budget','meter','budt'],['kiara','Chiara','budget2','meter2','budt2']].map(([k,n,bi,mi,ti])=>{const used=rows.filter(r=>counts(r,k)).reduce((t,r)=>t+r.s.vac,0),b=+st[bi]||0;
@@ -1877,6 +1893,7 @@ function renderPlan(){
   const mt=$('#'+mi);mt.classList.toggle('over',used>b);mt.firstElementChild.style.width=(b?Math.min(100,used/b*100):0)+'%';
   $('#'+ti).textContent=used>b?`${used} de ${b} dias: passou ${used-b}`:`${used} de ${b} dias usados, sobram ${b-used}`;
   return{n,used,b}});
+ planExtras(rows,P2);
  if(document.activeElement!==$('#mename'))$('#mename').value=me;
  document.querySelectorAll('#ew option[value=eu],#bw option[value=eu]').forEach(o=>o.textContent=me);
  const hb=$('#hbud');hb.textContent=P2.map(p=>`${p.n} ${p.used}/${p.b}`).join(' · ');hb.title='Dias de férias usados de cada um';hb.classList.toggle('over',P2.some(p=>p.used>p.b));
@@ -1888,9 +1905,16 @@ $('#exf').addEventListener('submit',e=>{e.preventDefault();const a=$('#ea').valu
 $('#budget').addEventListener('input',e=>{st.budget=Math.max(0,+e.target.value||0);save();renderPlan()});
 $('#budget2').addEventListener('input',e=>{st.budget2=Math.max(0,+e.target.value||0);save();renderPlan()});
 $('#mename').addEventListener('input',e=>{st.me=e.target.value.trim()||'Edu';save();render()});
-$('#copy').addEventListener('click',async()=>{
+function icsPlan(){const rows=planRows(),d8=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`,es=x=>String(x).replace(/[\\;,]/g,m=>'\\'+m).replace(/\n/g,'\\n'),now=new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
+ const ev=rows.map((r,i)=>{const e=new Date(r.s.b);e.setDate(e.getDate()+1);const nm=r.ex!=null?r.w.n:`${r.w.n}: ${r.d}`;return['BEGIN:VEVENT',`UID:bora-${Y}-${r.w.id}-${i}@pontes-ferias`,`DTSTAMP:${now}`,`DTSTART;VALUE=DATE:${d8(r.s.a)}`,`DTEND;VALUE=DATE:${d8(e)}`,`SUMMARY:${es('✈️ '+nm)}`,`DESCRIPTION:${es(`${r.s.off} dias livres, ${r.s.vac} de férias. Planejado no Bora?`)}`].concat(r.ex!=null?[]:['BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:-P60D',`DESCRIPTION:${es('Hora de comprar o voo para '+r.d)}`,'END:VALARM']).concat(['END:VEVENT']).join('\r\n')});
+ return['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Bora//pontes//PT','CALSCALE:GREGORIAN',...ev,'END:VCALENDAR'].join('\r\n')}
+$('#ics').addEventListener('click',()=>{if(!planRows().length){$('#copied').textContent='O plano está vazio.';return}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([icsPlan()],{type:'text/calendar'}));a.download=`bora-plano-${Y}.ics`;document.body.appendChild(a);a.click();a.remove();$('#copied').textContent='Arquivo da agenda baixado: abram para importar. Cada viagem vem com um lembrete 60 dias antes para comprar o voo.';setTimeout(()=>$('#copied').textContent='',6000)});
+if(navigator.share){$('#share').hidden=false;$('#share').addEventListener('click',()=>navigator.share({title:'Bora? · nosso plano '+Y,text:planText()}).catch(()=>{}))}
+function planText(){
  const rows=planRows();
- const txt=['Pontes '+Y+' em Barcelona: nosso plano',...rows.map(r=>r.ex!=null?`• ${r.w.n} (férias ${exWho(st.ex[r.ex])==='dois'?'dos dois':'só de '+WHO[exWho(st.ex[r.ex])]}): ${fmt(r.s.a)} a ${fmt(r.s.b)}, ${r.s.off} dias, ${r.s.vac} de férias`:`• ${r.w.n} (${r.v[0]}): ${fmt(r.s.a)} a ${fmt(r.s.b)}, ${r.s.off} dias, ${r.s.vac} de férias → ${r.d} (~€${r.c})`),`Voos estimados para os dois: ~€${rows.reduce((t,r)=>t+r.c,0)}.`,`Total: ${rows.reduce((t,r)=>t+r.s.off,0)} dias fora.`,...[['eu',WHO.eu,st.budget],['kiara','Chiara',st.budget2]].map(([k,n,b])=>`${n}: ${rows.filter(r=>counts(r,k)).reduce((t,r)=>t+r.s.vac,0)} de ${b} dias de férias.`)].join('\n');
+ return ['Pontes '+Y+' em Barcelona: nosso plano',...rows.map(r=>r.ex!=null?`• ${r.w.n} (férias ${exWho(st.ex[r.ex])==='dois'?'dos dois':'só de '+WHO[exWho(st.ex[r.ex])]}): ${fmt(r.s.a)} a ${fmt(r.s.b)}, ${r.s.off} dias, ${r.s.vac} de férias`:`• ${r.w.n} (${r.v[0]}): ${fmt(r.s.a)} a ${fmt(r.s.b)}, ${r.s.off} dias, ${r.s.vac} de férias → ${r.d} (~€${r.c})`),`Voos estimados para os dois: ~€${rows.reduce((t,r)=>t+r.c,0)}.`,`Total: ${rows.reduce((t,r)=>t+r.s.off,0)} dias fora.`,...[['eu',WHO.eu,st.budget],['kiara','Chiara',st.budget2]].map(([k,n,b])=>`${n}: ${rows.filter(r=>counts(r,k)).reduce((t,r)=>t+r.s.vac,0)} de ${b} dias de férias.`)].join('\n');
+ }
+$('#copy').addEventListener('click',async()=>{const txt=planText();
  try{await navigator.clipboard.writeText(txt);$('#copied').textContent='Copiado!'}catch(e){$('#copied').textContent='Não deu para copiar aqui.'}
  setTimeout(()=>$('#copied').textContent='',2500);
 });
@@ -1901,11 +1925,18 @@ renderHol();
 const TABS=['pontes','destinos','roteiros','claude','plano','diario','feriados'];
 // ordem das abas: fica neste aparelho; segurar uma aba e arrastar muda a ordem
 const TABO=()=>{const o=(st.tabo||[]).filter(t=>TABS.includes(t));return[...o,...['diario',...TABS].filter((t,i,a)=>a.indexOf(t)===i&&!o.includes(t))]};
-function applyTabs(){const n=$('.tabs');TABO().forEach(t=>{const a=n.querySelector(`[data-go="${t}"]`);if(a)n.appendChild(a)})}
+var TBAR=4;
+function applyTabs(){const n=$('.tabs'),o=TABO();o.forEach((t,i)=>{const a=n.querySelector(`[data-go="${t}"]`);if(a){n.appendChild(a);a.classList.toggle('tx',i>=TBAR)}});n.appendChild(n.querySelector('.tmore'));const cur=(location.hash||'').slice(1).split('?')[0];$('.tmore').classList.toggle('on',o.indexOf(cur)>=TBAR)}
+function moreSheet(open){const sh=$('#tsheet'),b=$('.tmore');if(open===undefined)open=sh.hidden;if(!open){sh.hidden=true;b.setAttribute('aria-expanded','false');return}
+ const o=TABO(),N={pontes:'Pontes',destinos:'Destinos',roteiros:'Roteiros',claude:'Recomendado pelo Claude',plano:'Plano',diario:'Diário',feriados:'Feriados'};
+ const ic=t=>$(`.tabs [data-go="${t}"] .ti`).textContent;
+ sh.innerHTML=o.slice(TBAR).map(t=>`<div class="tsr"><a href="#${t}" data-go="${t}" data-sheet>${ic(t)} ${N[t]}</a><button type="button" class="tsup" data-tup="${t}">pôr na barra</button></div>`).join('')+`<p class="tsh">Na barra ficam as ${TBAR} primeiras abas. Para mudar a ordem, segurem uma aba da barra e arrastem.</p>`;
+ sh.hidden=false;b.setAttribute('aria-expanded','true')}
+document.addEventListener('click',e=>{if(e.target.closest('.tmore')){moreSheet();return}const u=e.target.closest('[data-tup]');if(u){const o=TABO().filter(t=>t!==u.dataset.tup);o.splice(TBAR-1,0,u.dataset.tup);st.tabo=o;save();applyTabs();moreSheet(true);return}if(!$('#tsheet').hidden&&(e.target.closest('[data-sheet]')||!e.target.closest('#tsheet')))moreSheet(false)});
 applyTabs();
 (()=>{const n=$('.tabs');let tm=null,drag=null,sx=0,sy=0,eat=false;
  n.querySelectorAll('[data-go]').forEach(a=>{a.title='Segure e arraste para mudar a ordem das abas';a.draggable=false});n.addEventListener('dragstart',e=>e.preventDefault());
- const end=()=>{clearTimeout(tm);tm=null;if(drag){drag.classList.remove('tdrag');n.classList.remove('tdragging');st.tabo=[...n.querySelectorAll('[data-go]')].map(a=>a.dataset.go);save();drag=null;eat=true;setTimeout(()=>eat=false,350)}};
+ const end=()=>{clearTimeout(tm);tm=null;if(drag){drag.classList.remove('tdrag');n.classList.remove('tdragging');st.tabo=[...n.querySelectorAll('[data-go]')].map(a=>a.dataset.go);save();applyTabs();drag=null;eat=true;setTimeout(()=>eat=false,350)}};
  n.addEventListener('pointerdown',e=>{const a=e.target.closest('[data-go]');if(!a)return;sx=e.clientX;sy=e.clientY;clearTimeout(tm);tm=setTimeout(()=>{drag=a;a.classList.add('tdrag');n.classList.add('tdragging');if(navigator.vibrate)navigator.vibrate(15)},450)});
  n.addEventListener('pointermove',e=>{if(!drag){if(tm&&Math.hypot(e.clientX-sx,e.clientY-sy)>8){clearTimeout(tm);tm=null}return}
   e.preventDefault();const o=document.elementFromPoint(e.clientX,e.clientY),b=o&&o.closest('.tabs [data-go]');if(!b||b===drag)return;const r=b.getBoundingClientRect();n.insertBefore(drag,e.clientX<r.left+r.width/2?b:b.nextSibling)});
@@ -1913,8 +1944,11 @@ applyTabs();
  ['pointerup','pointercancel'].forEach(k=>addEventListener(k,end));
  n.addEventListener('contextmenu',e=>{if(e.target.closest('[data-go]'))e.preventDefault()});
  n.addEventListener('click',e=>{if(eat){e.preventDefault();e.stopImmediatePropagation()}},true)})();
-function show(t){if(!TABS.includes(t))t=TABO()[0];document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.setAttribute('aria-current',a.dataset.go===t?'page':'false'))}
-function go(t){show(t);try{if(location.hash!=='#'+t)history.replaceState(null,'','#'+t)}catch(e){}window.scrollTo(0,0)}
+function show(t){if(!TABS.includes(t))t=TABO()[0];CURT=t;document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const b=$('.tmore');if(b)b.classList.toggle('on',TABO().indexOf(t)>=TBAR)}
+var SCR={},CURT=null,HIGN=false;try{history.scrollRestoration='manual'}catch(e){}
+function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0)}
+addEventListener('popstate',()=>{if(HIGN){HIGN=false;return}const od=[...document.querySelectorAll('dialog')].find(x=>x.open);if(od){od.close();return}if(CURT)SCR[CURT]=scrollY;const t=location.hash.slice(1);show(t);window.scrollTo(0,SCR[CURT]||0)});
+document.querySelectorAll('dialog').forEach(d=>{const o=d.showModal.bind(d);d.showModal=()=>{o();try{history.pushState({dlg:d.id},'',location.href)}catch(e){}};d.addEventListener('close',()=>setTimeout(()=>{if(![...document.querySelectorAll('dialog')].some(x=>x.open)&&history.state&&history.state.dlg===d.id){HIGN=true;history.back()}},0))});
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(a){e.preventDefault();go(a.dataset.go);if(a.dataset.focus){const f=$('#'+a.dataset.focus);f.scrollIntoView({block:'center'});f.focus()}}});
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
 show(location.hash.slice(1));
@@ -1982,7 +2016,8 @@ function rateBlock(z){
   else h+=reveal(z,k,mine,can)});
  return h}
 const dOpen=new Set();
-var WHOA=0;
+var WHOA=0,DALL=false,AALL=false;
+document.addEventListener('click',e=>{if(e.target.closest('[data-dall]')){DALL=!DALL;renderDiary()}if(e.target.closest('[data-aall]')){AALL=!AALL;renderDiary()}});
 function noteOf(o){return(o.nif&&planIn(o.nif)?o.nx+' ':'')+(o.note||'')}
 function tripCard2(z){
  const n=tDays(z),av=avg(z),g=z.d&&GUIDE[z.d],est=estCost(z),items=[...(g?g.fazer.map(iname):[]),...(z.xi||[])],done=z.done||[];
@@ -2033,7 +2068,7 @@ function renderDiary(){
  const pts=TJ.map(tCoord).filter(Boolean),km=Math.round(pts.reduce((s,q)=>s+2*gcd(HOME,q),0)),days=TJ.reduce((s,z)=>s+tDays(z),0);
  const visC=[...vis].filter(isC),nIl=[...vis,...both,...seen].filter(c=>ILHA[c]).length,cont=new Set(visC.map(contOf).filter(Boolean));
  $('#dstats').innerHTML=[[TJ.length,TJ.length===1?'viagem juntos':'viagens juntos'],[visC.length,visC.length===1?'país':'países'],[cont.size,cont.size===1?'continente':'continentes'],[days,'dias viajando'],[km.toLocaleString('pt-BR'),'km voados'],[(km/40075).toFixed(1).replace('.',','),'voltas ao mundo']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
- $('#dmap').innerHTML=diaryMap(visM,seenM,TJm.map(tCoord).filter(Boolean),bothM,KM);$('#dlgE').textContent=pname('eu');$('#dlgK').textContent=pname('kiara');dmScale();if(DSEL||DSELZ)dPopRender();
+ $('#dmap').innerHTML=diaryMap(visM,seenM,TJm.map(tCoord).filter(Boolean),bothM,KM);$('#dlgE').textContent=pname('eu');$('#dlgK').textContent=pname('kiara');dmScale();dmFit();if(DSEL||DSELZ)dPopRender();
  $('#dpass').innerHTML=vis.size||seen.size||both.size?[...vis].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp" data-stc="${esc(c)}">${flag(c)}${esc(c)}</button>`).join('')+[...both].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp bo" data-stc="${esc(c)}" title="Os dois já conhecem, mas não foram juntos">${flag(c)}${esc(c)}</button>`).join('')+[...seen].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>{const w=[...KN.get(c)][0];return`<button type="button" class="stp sn${w==='kiara'?' sk':''}" data-stc="${esc(c)}" title="Só ${esc(pname(w))} conhece">${flag(c)}${esc(c)}</button>`}).join(''):'<span class="note">Os carimbos aparecem aqui conforme vocês registram viagens.</span>';
  $('#dwant').innerHTML=(st.want||[]).length?st.want.map(pfix).sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<span class="stp wt"><button type="button" class="lnk" data-stc="${esc(c)}">⭐ ${flag(c)}${esc(c)}</button><button type="button" class="lnk" data-wun="${esc(c)}" aria-label="Tirar ${esc(c)} da lista">×</button></span>`).join(''):'<span class="note">Nenhum ainda.</span>';
  const nB=[...both].filter(isC).length,nS=[...seen].filter(isC).length;$('#dpassn').textContent=`${visC.length} de 195 países juntos (${(visC.length/195*100).toFixed(1).replace('.',',')}% do mundo)${nB?` · ${nB} que os dois já conhecem`:''}${nS?` · ${nS} que só um conhece`:''}${nIl?` · ${nIl} ${nIl>1?'ilhas':'ilha'}`:''}`;
@@ -2052,7 +2087,7 @@ function renderDiary(){
  $('#drank').innerHTML=rk;$('#drankw').hidden=!rk;
  // linha do tempo
  const ys=[...new Set(T.map(z=>P(z.a).getFullYear()))];
- WHOA=0;$('#dlist').innerHTML=T.length?ys.map(y=>{const Z=T.filter(z=>P(z.a).getFullYear()===y);return`<h3 class="dy">${y} <span class="note">${Z.length} ${Z.length>1?'viagens':'viagem'} · ${Z.reduce((s,z)=>s+tDays(z),0)} dias</span></h3><div class="tcs">${Z.map(tripCard2).join('')}</div>`}).join(''):`<div class="rtempty">Nenhuma viagem registrada ainda. As viagens do plano entram aqui sozinhas quando acabam. Adicionem também as que já fizeram antes, de qualquer ano.</div>`;
+ WHOA=0;const TV=DALL?T:T.slice(0,3),ysv=ys.filter(y=>TV.some(z=>P(z.a).getFullYear()===y));$('#dlist').innerHTML=T.length?ysv.map(y=>{const Z=TV.filter(z=>P(z.a).getFullYear()===y);return`<h3 class="dy">${y} <span class="note">${Z.length} ${Z.length>1?'viagens':'viagem'} · ${Z.reduce((s,z)=>s+tDays(z),0)} dias</span></h3><div class="tcs">${Z.map(tripCard2).join('')}</div>`}).join('')+(T.length>3?`<p><button type="button" class="mapb" data-dall>${DALL?'Mostrar só as últimas 3':`Ver todas as ${T.length} viagens`}</button></p>`:''):`<div class="rtempty">Nenhuma viagem registrada ainda. As viagens do plano entram aqui sozinhas quando acabam. Adicionem também as que já fizeram antes, de qualquer ano.</div>`;
  $('#tdl').innerHTML=D.map(d=>`<option value="${esc(d[0])}">`).join('');
  if(typeof P2_ON!=='undefined'&&P2_ON){renderAch();renderWrapBtns()}
  document.querySelectorAll('#dlist [data-tph]').forEach(el=>photoFor(el.dataset.tph).then(u=>u&&setPh(el,u,500)));
@@ -2089,7 +2124,11 @@ const DVB0=[0,18,960,446];let DVB=DVB0.slice();
 const dmSvg=()=>$('#dmap');
 function dmSet(v){const k=Math.min(60,Math.max(1,DVB0[2]/v[2])),w=DVB0[2]/k,h=DVB0[3]/k;
  let x=Math.min(DVB0[0]+DVB0[2]-w,Math.max(DVB0[0],v[0])),y=Math.min(DVB0[1]+DVB0[3]-h,Math.max(DVB0[1],v[1]));DVB=[x,y,w,h];dmSvg().setAttribute('viewBox',DVB.join(' '));dmScale()}
-function dmScale(){const k=DVB0[2]/DVB[2],f=1/Math.pow(k,.75);document.querySelectorAll('#dmap circle').forEach(c=>{const r0=c.classList.contains('pin')?5:c.classList.contains('nk')?2.6:c.classList.contains('il')?3.5:4;c.setAttribute('r',(r0*f).toFixed(2))});document.querySelectorAll('#dmap text.wst').forEach(t=>{t.style.fontSize=(15*f).toFixed(2)+'px';t.style.strokeWidth=(1.2*f).toFixed(2)+'px'});const hm=document.querySelector('#dmap .hm');if(hm){const s=8*f,x=+hm.getAttribute('x')+(+hm.getAttribute('width'))/2,y=+hm.getAttribute('y')+(+hm.getAttribute('height'))/2;hm.setAttribute('x',x-s/2);hm.setAttribute('y',y-s/2);hm.setAttribute('width',s);hm.setAttribute('height',s)}}
+function dmScale(){const k=DVB0[2]/DVB[2],f=1/Math.pow(k,.75);document.querySelectorAll('#dmap circle').forEach(c=>{const r0=c.classList.contains('pin')?5:c.classList.contains('nk')?2.6:c.classList.contains('il')?3.5:4;c.setAttribute('r',(r0*f).toFixed(2));c.style.display=c.classList.contains('nk')&&k<3?'none':''});document.querySelectorAll('#dmap text.wst').forEach(t=>{t.style.fontSize=(15*f).toFixed(2)+'px';t.style.strokeWidth=(1.2*f).toFixed(2)+'px'});const hm=document.querySelector('#dmap .hm');if(hm){const s=8*f,x=+hm.getAttribute('x')+(+hm.getAttribute('width'))/2,y=+hm.getAttribute('y')+(+hm.getAttribute('height'))/2;hm.setAttribute('x',x-s/2);hm.setAttribute('y',y-s/2);hm.setAttribute('width',s);hm.setAttribute('height',s)}}
+var DFIT=false;
+function dmFit(force){if(DFIT&&!force)return;const P_=[...document.querySelectorAll('#dmap circle.pin')].map(c=>[+c.getAttribute('cx'),+c.getAttribute('cy')]).filter(p=>!isNaN(p[0]));if(!P_.length){if(force)dmSet(DVB0.slice());return}DFIT=true;
+ const xs=P_.map(p=>p[0]).sort((a,b)=>a-b),ys=P_.map(p=>p[1]).sort((a,b)=>a-b),q=a=>[a[Math.floor(a.length*.05)],a[Math.ceil(a.length*.95)-1]];const[x0,x1]=q(xs),[y0,y1]=q(ys);
+ let w=Math.max(180,(x1-x0)*1.35+40),h=Math.max((y1-y0)*1.35+40,w*DVB0[3]/DVB0[2]);w=Math.max(w,h*DVB0[2]/DVB0[3]);h=w*DVB0[3]/DVB0[2];if(w>=DVB0[2]*.8){dmSet(DVB0.slice());return}dmSet([(x0+x1)/2-w/2,(y0+y1)/2-h/2,w,h])}
 function dmPt(cx,cy){const r=dmSvg().getBoundingClientRect();return[DVB[0]+(cx-r.left)/r.width*DVB[2],DVB[1]+(cy-r.top)/r.height*DVB[3]]}
 function dmZoom(f,cx,cy){const r=dmSvg().getBoundingClientRect();if(cx==null){cx=r.left+r.width/2;cy=r.top+r.height/2}const[px,py]=dmPt(cx,cy),w=DVB[2]/f,h=DVB[3]/f;dmSet([px-(px-DVB[0])/f,py-(py-DVB[1])/f,w,h])}
 function dmFocus(c){const el=[...document.querySelectorAll('#dmap [data-c]')].find(e=>e.dataset.c===c);if(!el)return;const b=el.getBBox();const w=Math.max(b.width,b.height*DVB0[2]/DVB0[3])*2.6+40,h=w*DVB0[3]/DVB0[2];dmSet([b.x+b.width/2-w/2,b.y+b.height/2-h/2,w,h])}
@@ -2106,7 +2145,7 @@ function dmFocus(c){const el=[...document.querySelectorAll('#dmap [data-c]')].fi
  svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);svg.addEventListener('pointerleave',()=>{$('#dmtip').hidden=true});
  svg.addEventListener('click',e=>{if(moved){moved=0;return}
   // toque perto de uma bolinha conta como toque nela (dedo é maior que a bolinha)
-  let near=null,bd=24;svg.querySelectorAll('circle[data-c],circle[data-pz]').forEach(c=>{const b=c.getBoundingClientRect(),d=Math.hypot(b.left+b.width/2-e.clientX,b.top+b.height/2-e.clientY);if(d<bd){bd=d;near=c}});
+  let near=null,bd=e.target.matches&&e.target.matches('path[data-c]')?9:24;svg.querySelectorAll('circle[data-c],circle[data-pz]').forEach(c=>{if(c.style.display==='none')return;const b=c.getBoundingClientRect(),d=Math.hypot(b.left+b.width/2-e.clientX,b.top+b.height/2-e.clientY);if(d<bd){bd=d;near=c}});
   const T=near||e.target,pz=T.closest('[data-pz]');if(pz){DSELZ=pz.dataset.pz;DSEL=null;dPopRender(e);return}const c=T.closest('[data-c]');if(c){DSEL=c.dataset.c;DSELZ=null;dPopRender(e);return}dPopClose()});
  svg.addEventListener('dblclick',e=>{e.preventDefault();dmZoom(2,e.clientX,e.clientY)});
 }
@@ -2119,7 +2158,7 @@ function dmFs(on){const w=$('.dmapw');on=on==null?!w.classList.contains('dmfs'):
  try{if(on&&w.requestFullscreen)w.requestFullscreen().then(()=>screen.orientation&&screen.orientation.lock&&screen.orientation.lock('landscape').catch(()=>{})).catch(()=>{});else if(!on&&document.fullscreenElement)document.exitFullscreen()}catch(x){}setTimeout(dmScale,50)}
 document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&$('.dmapw').classList.contains('dmfs'))dmFs(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('.dmapw').classList.contains('dmfs')&&$('#dpop').hidden)dmFs(false)});
-document.querySelector('.dmz').addEventListener('click',e=>{if(e.target.closest('[data-fs]'))return dmFs();const b=e.target.closest('[data-dz]');if(!b)return;const f=+b.dataset.dz;f?dmZoom(f):dmSet(DVB0.slice())});
+document.querySelector('.dmz').addEventListener('click',e=>{if(e.target.closest('[data-fs]'))return dmFs();const b=e.target.closest('[data-dz]');if(!b)return;const f=+b.dataset.dz;f?dmZoom(f):dmFit(true)});
 function cTrips(c){return st.trips.filter(z=>tPl(z).includes(c)).sort((a,b)=>P(b.a)-P(a.a))}
 function dmHover(e){const tip=$('#dmtip'),t=e.target.closest('[data-c],[data-pz]');if(!t){tip.hidden=true;return}
  let txt;if(t.dataset.pz){const z=st.trips.find(x=>x.id===t.dataset.pz);if(!z){tip.hidden=true;return}const a=avg(z);txt=`${z.t} · ${P(z.a).getFullYear()}${a!=null?' · '+nf(a):''}`}
@@ -2143,12 +2182,12 @@ function dPopRender(e){const pop=$('#dpop');let h='';
  else return dPopClose();
  pop.innerHTML=`<button type="button" class="dpx" data-dpx aria-label="Fechar">×</button>`+h;pop.hidden=false;
  const box=$('.dmbox').getBoundingClientRect(),pw=pop.offsetWidth,ph=pop.offsetHeight,[x,y]=DPXY||[box.width/2,box.height/2];
- let L=x+14,Tp=y-ph/2;if(L+pw>box.width-10)L=x-pw-14;if(L<10)L=10;Tp=Math.max(10,Math.min(box.height-ph-10,Tp));pop.style.left=L+'px';pop.style.top=Tp+'px'}
+ let L=x>box.width/2?x-pw-14:x+14,Tp=y-ph/2;if(L+pw>box.width-10)L=x-pw-14;if(L<10)L=10;Tp=Math.max(10,Math.min(box.height-ph-10,Tp));pop.style.left=L+'px';pop.style.top=Tp+'px'}
 function dPopClose(){DSEL=DSELZ=null;$('#dpop').hidden=true;document.querySelectorAll('#dmap .sel').forEach(x=>x.classList.remove('sel'))}
 $('#dpop').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.dpx!==undefined)return dPopClose();
  if(b.dataset.dpgo){const el=document.querySelector(`#dlist [data-z="${b.dataset.dpgo}"]`);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}return}
- if(b.dataset.dpadd!==undefined){$('#tcn').value=DSELZ?'':DSEL;$('#tt').value=DSEL&&!DSELZ?DSEL:'';const f=$('#tf');f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>$('#tt').focus(),400);return}
+ if(b.dataset.dpadd!==undefined){$('#tcn').value=DSELZ?'':DSEL;$('#tt').value=DSEL&&!DSELZ?DSEL:'';$('#tfbox').open=true;const f=$('#tf');f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>$('#tt').focus(),400);return}
  if(b.dataset.dpseen!==undefined){const c=DSEL,w=b.dataset.dpseen,i=st.seen.map(pfix).indexOf(c),raw=i>=0?st.seen[i]:c;if(i>=0&&swho(raw)===w){st.seen.splice(i,1);if(st.seenw){st.seenw=Object.assign({},st.seenw);delete st.seenw[raw]}save();render();return}addSeen(raw,w);return}
  if(b.dataset.dpwant!==undefined){togWant(DSEL);return}
  if(b.dataset.dpdest){const n=b.dataset.dpdest;location.hash='#destinos';const t=document.querySelector('.tabs [data-go=destinos]');if(t)t.click();setTimeout(()=>openDest(n),150)}});
@@ -2201,7 +2240,7 @@ const TQ=[];let TQon=false;
 function toast(h){TQ.push(h);if(!TQon)tNext()}
 function tNext(){const h=TQ.shift();if(!h){TQon=false;return}TQon=true;const t=document.createElement('div');t.className='toast';t.innerHTML=h;document.body.appendChild(t);requestAnimationFrame(()=>requestAnimationFrame(()=>t.classList.add('in')));setTimeout(()=>{t.classList.remove('in');setTimeout(()=>{t.remove();tNext()},400)},3200)}
 function renderAch(){const c=achCtx(),L=ACH.map(([id,e,t,d,f])=>{const[v,n]=f(c);return{id,e,t,d,v:Math.min(v,n),n,ok:v>=n}}),ok=L.filter(a=>a.ok);
- $('#dach').innerHTML=L.sort((a,b)=>b.ok-a.ok||b.v/b.n-a.v/a.n).map(a=>`<div class="ach${a.ok?' ok':''}" title="${esc(a.d)}"><span class="ae">${a.e}</span><b>${esc(a.t)}</b><span class="ad">${esc(a.d)}</span>${a.ok?'':`<span class="ap"><i style="width:${a.v/a.n*100}%"></i></span><span class="ad">${a.n>=1000?Math.round(a.v).toLocaleString('pt-BR')+' de '+a.n.toLocaleString('pt-BR'):a.v+' de '+a.n}</span>`}</div>`).join('');
+ const LS=L.sort((a,b)=>b.ok-a.ok||b.v/b.n-a.v/a.n),nok=LS.filter(a=>a.ok).length;$('#dach').innerHTML=(AALL?LS:LS.slice(0,nok+3)).map(a=>`<div class="ach${a.ok?' ok':''}" title="${esc(a.d)}"><span class="ae">${a.e}</span><b>${esc(a.t)}</b><span class="ad">${esc(a.d)}</span>${a.ok?'':`<span class="ap"><i style="width:${a.v/a.n*100}%"></i></span><span class="ad">${a.n>=1000?Math.round(a.v).toLocaleString('pt-BR')+' de '+a.n.toLocaleString('pt-BR'):a.v+' de '+a.n}</span>`}</div>`).join('')+(LS.length>nok+3?`<button type="button" class="mapb" data-aall>${AALL?'Mostrar menos':`Ver todas as ${LS.length}`}</button>`:'');
  $('#dachn').textContent=`${ok.length} de ${ACH.length} desbloqueadas`;
  const ids=ok.map(a=>a.id);if(achSeen){const nw=ok.filter(a=>!achSeen.includes(a.id));nw.slice(0,3).forEach(a=>toast(`<span class="ae">${a.e}</span><div><small>Nova conquista!</small><b>${esc(a.t)}</b></div>`));if(nw.length>3)toast(`<span class="ae">🏅</span><div><small>E mais</small><b>${nw.length-3} conquistas novas no Diário</b></div>`)}
  achSeen=ids;try{localStorage.setItem('pontes_ach',JSON.stringify(ids))}catch(e){}}
@@ -2295,6 +2334,19 @@ const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,st[k]===undefine
 // estado padrão: num navegador sem nada salvo, começa pelo estado.json publicado com o site (até o login trazer o sincronizado)
 function applyShared(o){delete o._salvo;if(o.plan&&!o.plans){o.plans=Object.assign({},st.plans,{2027:o.plan});delete o.plan}Object.assign(st,o);if(!st.me||st.me==='Eu')st.me='Edu';normPlans()}
 if(!HADLOCAL)fetch('estado.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(o=>{if(!o||REMOTE_SEEN)return;applyShared(o);try{localStorage.setItem('pontes2027',JSON.stringify(st))}catch(e){}render()}).catch(()=>{});
+// merge de 3 vias: B = último estado sincronizado, L = local, Rm = remoto. Quem mudou um campo ganha nesse campo;
+// listas com id (viagens) juntam por id; listas de texto (países) juntam somando o que um adicionou e tirando o que um removeu.
+const J_=x=>JSON.stringify(x),isO=x=>x&&typeof x==='object'&&!Array.isArray(x);
+function merge3(B,L,Rm){if(J_(L)===J_(Rm))return Rm;if(B!==undefined&&J_(L)===J_(B))return Rm;if(B!==undefined&&J_(Rm)===J_(B))return L;
+ if(isO(L)&&isO(Rm)){const o={},b=isO(B)?B:undefined;new Set([...Object.keys(L),...Object.keys(Rm)]).forEach(k=>{const v=merge3(b?b[k]:undefined,L[k],Rm[k]);if(v!==undefined)o[k]=v});return o}
+ if(Array.isArray(L)&&Array.isArray(Rm)){const bA=Array.isArray(B)?B:null;
+  if([...L,...Rm].every(x=>isO(x)&&x.id!=null)){const m=a=>new Map((a||[]).map(x=>[x.id,x])),bm=m(bA),lm=m(L),rm=m(Rm),out=[];new Set([...rm.keys(),...lm.keys()]).forEach(id=>{const b=bm.get(id),l=lm.get(id),r=rm.get(id);if(l&&r)out.push(merge3(b,l,r));else if(l&&!r){if(!b||J_(b)!==J_(l)||!bA)out.push(l)}else if(r&&!l){if(!b||J_(b)!==J_(r)||!bA)out.push(r)}});return out}
+  if([...L,...Rm].every(x=>typeof x!=='object')){const add=L.filter(x=>!(bA||[]).includes(x)),rem=bA?bA.filter(x=>!L.includes(x)):[];return[...Rm.filter(x=>!rem.includes(x)),...add.filter(x=>!Rm.includes(x))]}
+  return B===undefined?Rm:(J_(L)!==J_(B)?L:Rm)}
+ if(L===undefined)return Rm;if(Rm===undefined)return B===undefined?L:(J_(L)!==J_(B)?L:undefined);
+ return B===undefined?Rm:(J_(L)!==J_(B)?L:Rm)}
+let SBASE;try{SBASE=JSON.parse(localStorage.getItem('pontes_base')||'null')||undefined}catch(e){}
+const setBase=j=>{try{SBASE=JSON.parse(j);localStorage.setItem('pontes_base',j)}catch(e){}};
 const SYT={out:'Entrar para sincronizar',loading:'Conectando…',ok:'Sincronizado',saving:'Salvando…',err:'Erro ao sincronizar'};
 function setSync(k,detail){const b=$('#sync');b.hidden=false;b.className='sync '+k;b.querySelector('span').textContent=k==='err'&&detail==='permission-denied'?'Sem permissão':SYT[k];b.title=k==='ok'?'Mudanças salvas e compartilhadas'+(detail?' · '+detail:'')+'. Toque para sair.':k==='err'?'Erro: '+(detail||'')+(detail==='permission-denied'?'. Esse e-mail não está liberado nas regras do Firestore.':''):k==='out'?'Entrem com a conta Google para ver e editar o mesmo plano nos dois celulares':''}
 (async()=>{try{
@@ -2307,7 +2359,9 @@ function setSync(k,detail){const b=$('#sync');b.hidden=false;b.className='sync '
  if(!HADLOCAL)FS.getDoc(pub).then(d=>{if(!d.exists()||REMOTE_SEEN)return;const o=JSON.parse(d.data().json||'null');if(!o)return;applyShared(o);try{localStorage.setItem('pontes2027',JSON.stringify(st))}catch(e){}render()}).catch(()=>{});
  let unsub=null,ready=false,applying=false,lastJ='',pushT=null;
  setSync('out');
- const push=()=>{if(!ready||!auth.currentUser)return;lastJ=shared();setSync('saving');FS.setDoc(ref,{json:lastJ,by:auth.currentUser.email,at:Date.now()}).then(()=>{setSync('ok',auth.currentUser?.email);pubPush(lastJ)}).catch(e=>setSync('err',e.code))};
+ const push=()=>{if(!ready||!auth.currentUser)return;setSync('saving');let outJ='';
+  FS.runTransaction(db,async tx=>{const d=await tx.get(ref),L=JSON.parse(shared()),Rm=d.exists()?JSON.parse(d.data().json||'{}'):null,M=Rm?merge3(SBASE,L,Rm):L;outJ=J_(M);tx.set(ref,{json:outJ,by:auth.currentUser.email,at:Date.now()})})
+  .then(()=>{lastJ=outJ;setBase(outJ);if(outJ!==shared()){applying=true;try{applyShared(JSON.parse(outJ));save()}finally{applying=false}render()}setSync('ok',auth.currentUser?.email);pubPush(outJ)}).catch(e=>setSync('err',e.code))};
  syncPush=()=>{if(!auth.currentUser||!ready||applying)return;clearTimeout(pushT);setSync('saving');pushT=setTimeout(push,500)};
  $('#sync').onclick=async()=>{
   if(auth.currentUser){if(confirm('Sair da conta '+auth.currentUser.email+'? O plano continua salvo neste aparelho.'))AU.signOut(auth);return}
@@ -2323,7 +2377,7 @@ function setSync(k,detail){const b=$('#sync');b.hidden=false;b.className='sync '
    ready=true;
    if(!snap.exists()){push();return}
    const j=snap.data().json||'{}';
-   REMOTE_SEEN=true;if(j!==lastJ){lastJ=j;applying=true;try{const o=JSON.parse(j);applyShared(o);save()}finally{applying=false}render()}
+   REMOTE_SEEN=true;if(j!==lastJ){lastJ=j;const L=JSON.parse(shared()),Rm=JSON.parse(j),M=merge3(SBASE,L,Rm),mj=J_(M);setBase(j);applying=true;try{applyShared(M);save()}finally{applying=false}render();if(mj!==j)syncPush()}
    setSync('ok',u.email);pubPush(j);
   },e=>setSync('err',e.code));
  });
