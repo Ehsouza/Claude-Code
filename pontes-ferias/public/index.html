@@ -1619,7 +1619,7 @@ function renderSel(){
 $('#pbox').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const pl=st.plan[st.w];if(!pl)return;
  if(b.dataset.pv!==undefined){st.v[st.w]=+b.dataset.pv;st.sel=null;save();render();return}
  if(b.dataset.prm){delete st.plan[st.w];save();render();return}
- if(b.dataset.pgo){st.v[st.w]=pl.v;st.vibe='tudo';st.sel=pl.d;save();render();go('destinos')}});
+ if(b.dataset.pgo){if(DFREE&&DFREE.on){DFREE.on=0;freeSave()}CF=null;st.v[st.w]=pl.v;st.vibe='tudo';st.sel=pl.d;save();render();go('destinos')}});
 $('#vars').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;st.v[st.w]=+b.dataset.v;st.sel=null;save();render()});
 
 $('#vibes').innerHTML=VIBES.map(([k,l])=>`<button data-k="${k}" aria-pressed="false">${l}</button>`).join('');
@@ -1694,7 +1694,7 @@ function renderRec(){
 }
 $('#recs').addEventListener('click',e=>{const b=e.target.closest('[data-r],[data-rm]');if(!b)return;const o=RECY()[+(b.dataset.r??b.dataset.rm)];
  if(b.dataset.r!==undefined){togglePlan(o.w,o.v,o.d);return}
- st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.sel=o.d;save();render();go('destinos')});
+ if(DFREE&&DFREE.on){DFREE.on=0;freeSave()}CF=null;st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.sel=o.d;save();render();go('destinos')});
 const ECL=[
  {d:'Ilhas Kerkennah',pick:1,tag:'Minha escolha',sub:'Tunísia · golfo de Gabès',tot:'5 min 42 s',hr:'~10h12',ph:[['kk1','Atef Ouni','CC BY-SA 4.0','P%C3%A9cheur_sur_son_bateau_%C3%A0_Kerkennah.jpg'],['kk2','Noomen9','CC BY-SA 4.0','Plage_de_kerkenah.jpg']],
   rows:[['Céu',3,'O mais seguro dos três: agosto no sul da Tunísia é praticamente sem nuvem.'],['Calor',2,'Máxima de ~33°, mas com brisa de mar o dia todo.'],['Mar',3,'Raso, calmo e morno, ~28°. Pescadores, palmeiras e nada de resort.'],['Chegar',1,'~7 h porta a porta: voo até Túnis, 3 h de carro ou trem até Sfax e 1 h de balsa.'],['Gente',2,'Pouquíssimos hotéis na ilha: é reservar já ou ficar em Sfax e atravessar de manhã.']],
@@ -1768,12 +1768,12 @@ function renderProps(){
 }
 function rtClick(e){const b=e.target.closest('button');if(!b)return;const D_=b.dataset;
  if(D_.rx){delete st.plan[D_.rx];save();render();return}
- if(D_.rs){const p=st.plan[D_.rs];st.w=D_.rs;st.v[D_.rs]=p.v;st.sel=p.d;save();render();go('destinos');return}
+ if(D_.rs){const p=st.plan[D_.rs];if(DFREE&&DFREE.on){DFREE.on=0;freeSave()}CF=null;st.w=D_.rs;st.v[D_.rs]=p.v;st.sel=p.d;save();render();go('destinos');return}
  if(D_.rg){openGuide(D_.rg);return}
  if(D_.rgo){go(D_.rgo);return}
  const o=PROPY()[+(D_.p??D_.m)];if(!o)return;
  if(D_.p!==undefined){togglePlan(o.w,o.v,o.d);return}
- st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.sel=o.d;save();render();go('destinos')}
+ if(DFREE&&DFREE.on){DFREE.on=0;freeSave()}CF=null;st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.sel=o.d;save();render();go('destinos')}
 $('#props').addEventListener('click',rtClick);$('#propx').addEventListener('click',rtClick);
 function addSeen(c,w){c=c.trim();if(c){const k=pfix(c);c=sKey(k)||(isC(k)||ILHA[k]?k:c)}if(c&&!st.seen.includes(c))st.seen.push(c);if(c&&w){st.seenw=Object.assign({},st.seenw);if(w==='dois')delete st.seenw[c];else st.seenw[c]=w}st.sel=null;save();render()}
 function renderSeen(){const twE=$('#twE');if(twE)twE.textContent='só '+(st.me||'Edu');$('#dhsE').textContent='esconder se o '+(st.me||'Edu')+' conhece';$('#dhs').value=hsMode();$('#dhsw').hidden=!st.seen.length;const m=hsMode(),SS=st.sshow||[];
@@ -1842,6 +1842,7 @@ $('#dbr').addEventListener('click',e=>{const b=e.target.closest('[data-bw]');if(
 $('#dvar').addEventListener('change',e=>{if(e.target.id!=='dfa'&&e.target.id!=='dfb'||!e.target.value)return;DFREE[e.target.id==='dfa'?'a':'b']=e.target.value;if(e.target.id==='dfa'&&DFREE.b<DFREE.a){const d=P(DFREE.a);d.setDate(d.getDate()+6);DFREE.b=isoD(d)}freeSave();DSHOW=24;render()});
 $('#dvar').addEventListener('click',e=>{const q=e.target.closest('[data-fq]');if(q){const d=P(DFREE.a);d.setDate(d.getDate()+(+q.dataset.fq)-1);DFREE.b=isoD(d);freeSave();DSHOW=24;render();return}});
 $('#dvar').addEventListener('click',e=>{const b=e.target.closest('[data-bv]');if(!b)return;st.v[st.w]=+b.dataset.bv;st.sel=null;save();render()});
+var CF=null;function cfIn(d,c){return ILHA[c]?d[0]===c:ctry(d).map(cfix).includes(c)}
 function renderList(){
  const w=dW(),v=w.v[vi(w)];R=rank(w,v);
  document.querySelectorAll('#vibes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===st.vibe));
@@ -1849,10 +1850,10 @@ function renderList(){
  renderBridges();
  const mh=R.mh<10?nf(R.mh).replace(',0',''):Math.round(R.mh);
  if(!st.sel||!dest(st.sel))st.sel=R.out[0]?D[R.out[0].i][0]:null;
- const QI=Q.trim()?(a=>a.length||Q.trim().length<=5?a:D.map((d,i)=>i).filter(i=>qmatch(i,Q,1)))(D.map((d,i)=>i).filter(i=>qmatch(i,Q))):null;
+ const QI=CF?D.map((d,i)=>i).filter(i=>cfIn(D[i],CF)):Q.trim()?(a=>a.length||Q.trim().length<=5?a:D.map((d,i)=>i).filter(i=>qmatch(i,Q,1)))(D.map((d,i)=>i).filter(i=>qmatch(i,Q))):null;
  const fp=+st.fp||0,base=R.out.filter(o=>!fp||o.pr<=fp),L=QI?viewSort(QI.map(i=>R.out.find(o=>o.i===i)||entryFor(i))):viewSort(base);
  $('#mapsub').textContent=`${w.n}: ${R.s.off} dias em ${MES[R.m]}, ${s_(base.length,'destino','destinos')} até ~${mh} h de voo${fp?` e até €${fp} por pessoa`:''}. A nota mistura o clima de ${MES[R.m]}, chuva, preço e distância.`;
- $('#dqh').innerHTML=QI?(L.length?`${s_(L.length,'resultado','resultados')} para “${esc(Q.trim())}”, com a nota para ${esc(w.n)} <button class="lnk2" data-qclr>limpar busca</button>`:'Nenhum destino com esse nome. Tentem o país, como Áustria ou Japão, ou um estilo, como praia ou neve.'):VMSG?`Mostrando destinos de ${esc(VMSG)} <button class="lnk2" data-vclr>mostrar todos</button>`:'';
+ $('#dqh').innerHTML=CF?`${flag(CF)}${esc(CF)}: ${s_(L.length,'destino','destinos')}, com a nota para ${esc(w.n)} <button class="lnk2" data-qclr>ver todos os destinos</button>`:QI?(L.length?`${s_(L.length,'resultado','resultados')} para “${esc(Q.trim())}”, com a nota para ${esc(w.n)} <button class="lnk2" data-qclr>limpar busca</button>`:'Nenhum destino com esse nome. Tentem o país, como Áustria ou Japão, ou um estilo, como praia ou neve.'):VMSG?`Mostrando destinos de ${esc(VMSG)} <button class="lnk2" data-vclr>mostrar todos</button>`:'';
  const shown=QI?L:L.slice(0,DSHOW);
  $('#list').innerHTML=shown.map(cardHtml).join('')||(QI?'':`<div class="rtempty">Nenhum destino com esses filtros. Tentem aumentar o preço ou o tempo de voo.</div>`);
  $('#dmore').innerHTML=!QI&&L.length>DSHOW?`<button class="mapb" data-more>Ver mais ${Math.min(24,L.length-DSHOW)} de ${L.length}</button>`:'';
@@ -1862,13 +1863,13 @@ function renderList(){
 }
 const s_=(n,a,b)=>`${n} ${n===1?a:b}`;
 var VMSG='';const SW={praia:'p',praias:'p',mar:'p',cidade:'c',cidades:'c',natureza:'n',trilha:'n',trilhas:'n',neve:'v',esqui:'v',ski:'v',inverno:'v',mergulho:'m',mergulhar:'m',snorkel:'m',snorkeling:'m','fora do obvio':'o',diferente:'o'};
-$('#dq').addEventListener('input',e=>{Q=e.target.value;VMSG='';const k=SW[norm(Q).trim()];if(k){st.vibe=k;save();Q='';e.target.value='';VMSG=(VIBES.find(x=>x[0]===k)||[,''])[1].toLowerCase();render();return}renderList();drawMap()});
+$('#dq').addEventListener('input',e=>{CF=null;Q=e.target.value;VMSG='';const k=SW[norm(Q).trim()];if(k){st.vibe=k;save();Q='';e.target.value='';VMSG=(VIBES.find(x=>x[0]===k)||[,''])[1].toLowerCase();render();return}renderList();drawMap()});
 $('#dq').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=$('#list [data-d]');if(b)openDest(b.dataset.d);e.target.blur()}});
 $('#dsort').addEventListener('change',e=>{st.dsort=e.target.value;save();renderList()});
 $('#dfh').addEventListener('change',e=>{st.fh=e.target.value;save();render()});
 $('#dfp').addEventListener('change',e=>{st.fp=e.target.value;save();renderList();drawMap()});
 $('#dmapt').addEventListener('click',()=>{const w=$('#dmw');w.classList.toggle('open');$('#dmapt').setAttribute('aria-pressed',w.classList.contains('open'));drawMap()});
-function onCardClick(e){if(e.target.closest('[data-qclr]')){Q='';$('#dq').value='';renderList();return}if(e.target.closest('[data-vclr]')){VMSG='';st.vibe='tudo';save();render();return}
+function onCardClick(e){if(e.target.closest('[data-qclr]')){CF=null;Q='';$('#dq').value='';renderList();return}if(e.target.closest('[data-vclr]')){VMSG='';st.vibe='tudo';save();render();return}
  if(e.target.closest('[data-more]')){DSHOW+=24;renderList();return}
  const c=e.target.closest('[data-cmp]');if(c){toggleCmp(c.dataset.cmp);return}
  const b=e.target.closest('[data-d]');if(b){openDest(b.dataset.d)}}
@@ -2131,7 +2132,8 @@ applyTabs();
  n.addEventListener('click',e=>{if(eat){e.preventDefault();e.stopImmediatePropagation()}},true)})();
 function show(t){if(!TABS.includes(t))t=TABO()[0];CURT=t;document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const b=$('.tmore');if(b)b.classList.toggle('on',TABO().indexOf(t)>=TBAR)}
 var SCR={},CURT=null,HIGN=false;try{history.scrollRestoration='manual'}catch(e){}
-function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0)}
+function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0);if(t==='destinos')brCenter()}
+function brCenter(){const c=$('#dbr'),on=c&&c.querySelector('[aria-pressed=true]');if(on)c.scrollLeft=on.offsetLeft-c.offsetLeft-(c.clientWidth-on.offsetWidth)/2}
 addEventListener('popstate',()=>{if(HIGN){HIGN=false;return}const od=[...document.querySelectorAll('dialog')].find(x=>x.open);if(od){od.close();return}if(CURT)SCR[CURT]=scrollY;const t=location.hash.slice(1);show(t);window.scrollTo(0,SCR[CURT]||0)});
 document.querySelectorAll('dialog').forEach(d=>{const o=d.showModal.bind(d);d.showModal=()=>{o();try{history.pushState({dlg:d.id},'',location.href)}catch(e){}};d.addEventListener('close',()=>setTimeout(()=>{if(![...document.querySelectorAll('dialog')].some(x=>x.open)&&history.state&&history.state.dlg===d.id){HIGN=true;history.back()}},0))});
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(a){e.preventDefault();go(a.dataset.go);if(a.dataset.focus){const f=$('#'+a.dataset.focus);f.scrollIntoView({block:'center'});f.focus()}}});
@@ -2363,7 +2365,7 @@ function dPopRender(e){const pop=$('#dpop');let h='';
   const st_=J.length?`Fomos juntos ${J.length>1?J.length+' vezes':'uma vez'}`:T.length?`Só ${esc(pname(T[0].who))} foi`:sn?(()=>{const w=swho(st.seen.find(x=>pfix(x)===c));return w==='dois'?'Os dois já conheciam':esc(swLbl(w))+' já conhecia'})():'Ainda não foram';
   const ga=T.map(avg).filter(v=>v!=null),dd=D.filter(d=>ILHA[c]?d[0]===c:ctry(d).map(cfix).includes(c));
   h=`<h4>${flag(c)}${esc(c)}</h4><p class="dps">${st_}${ga.length>1?` · média ${nf(ga.reduce((a,b)=>a+b,0)/ga.length)}`:''}</p>${T.map(dpTrip).join('')}
-  <div class="dpa"><button type="button" class="pri" data-dpadd>+ Registrar viagem aqui</button><button type="button" class="dpw" data-dpwant aria-pressed="${wHas(c)}">${wHas(c)?'⭐ Queremos muito conhecer':'☆ Queremos muito conhecer'}</button>${J.length?'':`<span class="dpsw">Quem já conhece:${['eu','kiara','dois'].map(w=>{const raw=st.seen.find(x=>pfix(x)===c),on=!!raw&&swho(raw)===w;return`<button type="button" data-dpseen="${w}" aria-pressed="${on}">${esc(w==='dois'?'Os dois':swLbl(w))}</button>`}).join('')}</span>`}${!T.length&&dd.length?`<button type="button" data-dpdest="${esc(dd[0][0])}">Ver ${esc(dd[0][0])} nos destinos</button>`:''}</div>`}
+  <div class="dpa"><button type="button" class="pri" data-dpadd>+ Registrar viagem aqui</button><button type="button" class="dpw" data-dpwant aria-pressed="${wHas(c)}">${wHas(c)?'⭐ Queremos muito conhecer':'☆ Queremos muito conhecer'}</button>${J.length?'':`<span class="dpsw">Quem já conhece:${['eu','kiara','dois'].map(w=>{const raw=st.seen.find(x=>pfix(x)===c),on=!!raw&&swho(raw)===w;return`<button type="button" data-dpseen="${w}" aria-pressed="${on}">${esc(w==='dois'?'Os dois':swLbl(w))}</button>`}).join('')}</span>`}${dd.length?`<button type="button" data-dpdest="${esc(c)}">${dd.length>1?`Ver os ${dd.length} destinos deste país`:`Ver ${esc(dd[0][0])} nos destinos`}</button>`:''}</div>`}
  else return dPopClose();
  pop.innerHTML=`<button type="button" class="dpx" data-dpx aria-label="Fechar">×</button>`+h;pop.hidden=false;
  const box=$('.dmbox').getBoundingClientRect(),pw=pop.offsetWidth,ph=pop.offsetHeight,[x,y]=DPXY||[box.width/2,box.height/2];
@@ -2375,7 +2377,7 @@ $('#dpop').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
  if(b.dataset.dpadd!==undefined){$('#tcn').value=DSELZ?'':DSEL;$('#tt').value=DSEL&&!DSELZ?DSEL:'';$('#tfbox').open=true;const f=$('#tf');f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>$('#tt').focus(),400);return}
  if(b.dataset.dpseen!==undefined){const c=DSEL,w=b.dataset.dpseen,i=st.seen.map(pfix).indexOf(c),raw=i>=0?st.seen[i]:c;if(i>=0&&swho(raw)===w){st.seen.splice(i,1);if(st.seenw){st.seenw=Object.assign({},st.seenw);delete st.seenw[raw]}save();render();return}addSeen(raw,w);return}
  if(b.dataset.dpwant!==undefined){togWant(DSEL);return}
- if(b.dataset.dpdest){const n=b.dataset.dpdest;location.hash='#destinos';const t=document.querySelector('.tabs [data-go=destinos]');if(t)t.click();setTimeout(()=>openDest(n),150)}});
+ if(b.dataset.dpdest){CF=b.dataset.dpdest;Q='';$('#dq').value='';dPopClose();go('destinos');renderList();drawMap()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#dpop').hidden)dPopClose()});
 $('#dpass').addEventListener('click',e=>{const b=e.target.closest('[data-stc]');if(!b)return;DSEL=b.dataset.stc;DSELZ=null;DPXY=null;const w=$('.dmapw');w.scrollIntoView({behavior:'smooth',block:'center'});dmFocus(DSEL);setTimeout(()=>{const el=[...document.querySelectorAll('#dmap [data-c]')].find(x=>x.dataset.c===DSEL),bx=$('.dmbox').getBoundingClientRect();if(el){const r=el.getBoundingClientRect();DPXY=[r.left+r.width/2-bx.left,r.top+r.height/2-bx.top]}dPopRender()},350)});
 $('#dwant').addEventListener('click',e=>{const u=e.target.closest('[data-wun]');if(u){st.want=(st.want||[]).filter(x=>pfix(x)!==u.dataset.wun);save();render();return}const b=e.target.closest('[data-stc]');if(!b)return;DSEL=b.dataset.stc;DSELZ=null;DPXY=null;$('.dmapw').scrollIntoView({behavior:'smooth',block:'center'});dmFocus(DSEL);setTimeout(()=>{const el=[...document.querySelectorAll('#dmap [data-c]')].find(x=>x.dataset.c===DSEL),bx=$('.dmbox').getBoundingClientRect();if(el){const r=el.getBoundingClientRect();DPXY=[r.left+r.width/2-bx.left,r.top+r.height/2-bx.top]}dPopRender()},350)});
