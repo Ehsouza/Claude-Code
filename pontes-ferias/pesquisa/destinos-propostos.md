@@ -79,6 +79,34 @@ Estas estavam na pesquisa e eu tinha deixado de fora para começar menor. Agora 
 
 Também ficam no grupo de destinos já existentes, sem linha própria: Nevados de Chillán (junto de Santiago), Cardrona e Mt Hutt (junto de Queenstown) e Mt Buller (junto de "Melbourne e Great Ocean Road"). China, Líbano, Índia e Cazaquistão ficam de fora, por serem de nicho ou terem aviso de viagem.
 
+## ❄️ Esqui: lista completa, além das 3–4 por país (+38 destinos e mais estações nos que já estão)
+
+> Estas saíram do que eu já sei, não da pesquisa. Todas são estações conhecidas, mas confiro área, altitude e acesso antes de entrar no app. "→ junto de" quer dizer que a estação entra num destino da lista acima, como opção a mais, sem virar uma linha nova.
+
+| País | Destinos novos | Estações a mais em destinos já na lista |
+|---|---|---|
+| França | Alpe d'Huez e Les 2 Alpes · Serre Chevalier · Portes du Soleil (Avoriaz, Morzine) · Grand Massif (Flaine) · Megève e Aravis (La Clusaz) · Pireneus catalães franceses (Font-Romeu, Les Angles) | Peyragudes e Saint-Lary → junto de Pireneus franceses; La Rosière → junto de Espace Killy |
+| Suíça | Jungfrau (Grindelwald, Wengen, Mürren) · Saas-Fee · Crans-Montana · Engelberg-Titlis · Andermatt · Gstaad e Adelboden | Arosa-Lenzerheide → junto de Laax e Davos |
+| Áustria | Ötztal (Sölden, Obergurgl) · SkiWelt Wilder Kaiser · Schladming e Obertauern · Gastein · Innsbruck e Stubai · Serfaus-Fiss-Ladis · Zell am See e Kaprun | — |
+| Itália | Livigno e Bormio · Madonna di Campiglio · Courmayeur · Monterosa Ski · Etna no inverno (curiosidade) | Kronplatz e Val di Fassa → junto de Dolomitas |
+| Espanha | Cerler e Benasque · Vall de Boí e Pallars (Boí Taüll, Port Ainé, Espot) · 🚗 La Molina e Masella (bate e volta, não para viagem) · Alto Campoo | — |
+| Alemanha | Berchtesgaden e Königssee | — |
+| Noruega | Lyngen e Narvik (esqui com fiorde + aurora) · Geilo | Oppdal → junto de Trysil e Hemsedal |
+| Suécia | Riksgränsen (esqui sob o sol da meia-noite, até junho) | Vemdalen → junto de Åre e Sälen |
+| Finlândia | Pyhä, Luosto e Saariselkä | — |
+| Kosovo | Brezovica | — |
+| Armênia | Tsaghkadzor | — |
+| EUA | Breckenridge e Keystone · Steamboat · Telluride · Sun Valley · Taos · Snowbasin (junto de Utah) · Killington · Alasca (Alyeska) | — |
+| Canadá | Interior da Colúmbia Britânica (Sun Peaks, Big White, Fernie, Kicking Horse) · Mont-Tremblant e Le Massif (junto de "Montreal e Quebec") | — |
+| Japão | Furano e Kiroro · Myoko e Shiga Kogen · Zao (os "monstros de gelo") e Appi | — |
+| Chile | Corralco e Araucanía (vulcões) | — |
+| Argentina | Cerro Bayo e La Hoya (Patagônia) · Penitentes (junto de Mendoza) | — |
+| Nova Zelândia | Ruapehu (Whakapapa, Ilha Norte) | — |
+| Austrália | Snowy Mountains (Perisher, Thredbo) · Falls Creek | — |
+| Nicho e aviso de viagem (só se você quiser) | China (Chongli, Yabuli, Jikepulin) · Líbano (Mzaar) · Índia (Gulmarg, Auli) · Cazaquistão (Shymbulak) · Irã (Dizin) · Lesoto (Afriski) | — |
+
+Com isso o esqui fica com **~95 destinos**, cobrindo umas 170 estações. Para não poluir a lista principal, ele vira um estilo com filtro próprio, igual "praia" e "cidade" já funcionam.
+
 ## 🤿 Mergulho (18)
 
 Já existem no app e só ganham o estilo mergulho: Marsa Alam, Maldivas, Palawan, Galápagos, Fernando de Noronha, Seicheles, Maurício, Bora Bora, Fiji, Lanzarote, Malta.
@@ -174,7 +202,7 @@ Foz do Iguaçu, também no Paraná, já está no app.
 
 ## Totais
 
-- 56 de esqui (29 + 27 que completam a pesquisa; 6 já existem e só ganham o estilo)
+- ~95 de esqui (29 + 27 que completam a pesquisa + ~38 da lista completa; 6 já existem e só ganham o estilo)
 - 18 de mergulho, mais 11 existentes que só ganham o estilo
 - 54 no Brasil
 
