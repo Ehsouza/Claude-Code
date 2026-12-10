@@ -1,0 +1,5798 @@
+[
+ {
+  "nome": "Baqueira Beret",
+  "neve": [
+   8,
+   8,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   6
+  ],
+  "profundidade_cm": [
+   120,
+   150,
+   160,
+   120,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   80
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov/início de dez → início/meados de abr (Páscoa)",
+  "km": 170,
+  "topo": 2610,
+  "neve_anual_cm": 450,
+  "verao": false,
+  "confianca": "media",
+  "nota": "A mais nevada dos Pirineus catalães (influência atlântica); fev–mar ótimos, abril depende da Páscoa.",
+  "fontes": [
+   "https://www.infobae.com/espana/viajes/2026/03/10/la-estacion-de-esqui-de-baqueira-beret-la-mas-grande-de-cataluna-con-170-kilometros-esquiables-y-mas-de-2500-metros-de-altura/",
+   "https://www.nevasport.com/noticias/art/70614/baqueira-beret-despide-su-temporada-de-esqui-con-una-closing-party/",
+   "https://snowstash.com/europe/spain/baqueira-beret"
+  ]
+ },
+ {
+  "nome": "Cerler e Benasque",
+  "neve": [
+   7,
+   8,
+   7,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   90,
+   110,
+   120,
+   80,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   60
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → início de abr (Páscoa)",
+  "km": 80,
+  "topo": 2630,
+  "neve_anual_cm": 350,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Estação alta com boa neve jan–mar; km oficiais variam (62–80 km conforme a fonte).",
+  "fontes": [
+   "https://www.iloveski.org/es/estaciones/cerler/",
+   "https://snowy.es/nieve/cerler",
+   "https://www.skiinfo.fr/aragon/cerler/station-de-ski"
+  ]
+ },
+ {
+  "nome": "Vall de Boí e Pallars",
+  "neve": [
+   7,
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   80,
+   100,
+   110,
+   80,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → início/meados de abr",
+  "km": 95,
+  "topo": 2751,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Boí Taüll é a mais alta do Pirineu (2751 m) e segura neve até abril; Port Ainé e Espot fecham antes.",
+  "fontes": [
+   "https://www.iloveski.org/es/estaciones/boi-taull/",
+   "https://www.j2ski.com/ski_resorts/Spain/El_Pallars_Sobira.html",
+   "https://www.visitpirineus.com/sites/default/files/fulleto/fitxer/pirineos_invierno11.pdf"
+  ]
+ },
+ {
+  "nome": "La Molina e Masella",
+  "neve": [
+   6,
+   7,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   60,
+   70,
+   70,
+   40,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → início/meados de abr (Masella)",
+  "km": 145,
+  "topo": 2537,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Pirineu oriental mais seco, depende muito de neve artificial; Masella costuma fechar depois de La Molina.",
+  "fontes": [
+   "https://pirineu365.cat/en/lamolina/resort/alp2500/",
+   "https://www.skiresort.info/ski-resort/la-molinamasella-alp2500/"
+  ]
+ },
+ {
+  "nome": "Alto Campoo",
+  "neve": [
+   5,
+   6,
+   5,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  "profundidade_cm": [
+   60,
+   80,
+   70,
+   30,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   30
+  ],
+  "temporada": [
+   1,
+   2,
+   3
+  ],
+  "periodo": "dez/jan (conforme neve) → fim de mar",
+  "km": 28,
+  "topo": 2175,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "baixa",
+  "nota": "Neve atlântica irregular e úmida; abertura em dezembro é parcial. Domínio real ~28 km, não 32.",
+  "fontes": [
+   "https://cantur.com/contenidoDinamico/NoticiasFicheros/DAC35861-2F7E-8EB5-4E85-254789F58A12.pdf",
+   "https://www.nevasport.com/estaciones/Espana/Cantabria/Alto-Campoo/",
+   "https://snowy.es/nieve/alto-campoo"
+  ]
+ },
+ {
+  "nome": "Pirineus franceses",
+  "neve": [
+   7,
+   8,
+   7,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   80,
+   100,
+   110,
+   70,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → início de abr (Peyragudes fecha fim de mar)",
+  "km": 260,
+  "topo": 2515,
+  "neve_anual_cm": 350,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Tourmalet e Saint-Lary costumam ir até a Páscoa (ex.: 6/4/2026); Peyragudes fecha no fim de março.",
+  "fontes": [
+   "https://www.saintlary.com/winter/skiing/the-ski-resort",
+   "https://anmsm.fr/en/station/grand-tourmalet",
+   "https://anmsm.fr/en/station/peyragudes",
+   "https://guide-ski.fr/?p=36"
+  ]
+ },
+ {
+  "nome": "Font-Romeu e Les Angles",
+  "neve": [
+   6,
+   6,
+   6,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   55,
+   65,
+   60,
+   30,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "início de dez → fim de mar/início de abr",
+  "km": 98,
+  "topo": 2400,
+  "neve_anual_cm": 200,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Lado mediterrâneo, ensolarado e seco; muita neve artificial. Abril raramente passa de 1 semana.",
+  "fontes": [
+   "https://www.skiinfo.fr/pyrenees/font-romeu-pyrenees-2000/station-de-ski",
+   "https://font-romeu.fr/en/hobbies/espace-de-ski-font-romeu-pyrenees-2000-altiservice"
+  ]
+ },
+ {
+  "nome": "Andorra",
+  "neve": [
+   7,
+   8,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   6
+  ],
+  "profundidade_cm": [
+   85,
+   100,
+   105,
+   70,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   60
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov/início de dez → início/meados de abr",
+  "km": 308,
+  "topo": 2640,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Grandvalira + Pal Arinsal + Arcalís somam 308 km; Arcalís é a mais nevada. Ótima neve artificial.",
+  "fontes": [
+   "https://www.ordinoarcalis.com/en/ski-pass/season/andorra-pass",
+   "https://www.idealista.com/en/news/node/924380",
+   "https://www.ordinoarcalis.com/en/resort/opening-times"
+  ]
+ },
+ {
+  "nome": "Pirineus aragoneses",
+  "neve": [
+   7,
+   8,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   90,
+   110,
+   120,
+   80,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   60
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → meados de abr",
+  "km": 280,
+  "topo": 2400,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Formigal-Panticosa (180 km) + Astún-Candanchú (~100 km); recebe frentes atlânticas, boa base fev–mar.",
+  "fontes": [
+   "https://lamaletainquieta.com/formigal-esqui/",
+   "https://www.estiber.com/blog/estaciones-esqui-huesca/",
+   "https://www.nevasport.com/reportajes/art/68713/la-batalla-blanca-superficie-esquiable-en-el-pirineo/"
+  ]
+ },
+ {
+  "nome": "Granada e Alpujarras",
+  "neve": [
+   7,
+   7,
+   7,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   5
+  ],
+  "profundidade_cm": [
+   90,
+   110,
+   120,
+   90,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   60
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → fim de abr",
+  "km": 110,
+  "topo": 3300,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Sierra Nevada: a mais alta da Espanha, muito sol e neve primavera; temporada longa até fim de abril.",
+  "fontes": [
+   "https://web.sierranevada.es/en/invierno/la-estación",
+   "https://www.guiarepsol.com/es/viajar/nos-gusta/estaciones-de-esqui-temporada-2025-2026/",
+   "https://snowy.es/nieve/sierra-nevada"
+  ]
+ },
+ {
+  "nome": "Marrakech",
+  "neve": [
+   3,
+   4,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "profundidade_cm": [
+   40,
+   50,
+   30,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "temporada": [
+   1,
+   2,
+   3
+  ],
+  "periodo": "início de jan → meados de mar (muito irregular)",
+  "km": 10,
+  "topo": 3258,
+  "neve_anual_cm": 150,
+  "verao": false,
+  "confianca": "baixa",
+  "nota": "Oukaïmeden: ~10 km, poucos teleféricos funcionando e neve muito irregular; fevereiro é a melhor aposta.",
+  "fontes": [
+   "https://www.skiresort.info/ski-resort/oukaimeden/",
+   "https://www.frommers.com/destinations/morocco/active-pursuits/skiing"
+  ]
+ },
+ {
+  "nome": "Les 3 Vallées",
+  "neve": [
+   8,
+   9,
+   8,
+   6,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   6
+  ],
+  "profundidade_cm": [
+   130,
+   155,
+   170,
+   150,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   85
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → meados de abr (Val Thorens: fim de nov → início de mai)",
+  "km": 600,
+  "topo": 3230,
+  "neve_anual_cm": 450,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Val Thorens/Orelle abrem ~22 nov e vão até ~3 mai; o domínio todo funciona de ~6 dez a ~18 abr.",
+  "fontes": [
+   "https://www.les3vallees.com/en/news/skipass-early-december-special-rates",
+   "https://www.onthesnow.co.uk/les-3-vallees/projected-openings"
+  ]
+ },
+ {
+  "nome": "Val d'Isère, Tignes e La Rosière",
+  "neve": [
+   8,
+   9,
+   9,
+   7,
+   1,
+   3,
+   2,
+   0,
+   0,
+   0,
+   2,
+   7
+  ],
+  "profundidade_cm": [
+   140,
+   165,
+   185,
+   170,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   45,
+   90
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7
+  ],
+  "periodo": "fim de nov → início de mai; geleira no verão (jun–jul)",
+  "km": 460,
+  "topo": 3456,
+  "neve_anual_cm": 500,
+  "verao": true,
+  "confianca": "alta",
+  "nota": "Abre ~22-29 nov e fecha ~4 mai. Verão: geleira Grande Motte (Tignes) ~20 jun–20 jul e Pisaillas, com poucas pistas.",
+  "fontes": [
+   "https://www.skipass-tignes.com/en/summer-skiing",
+   "https://planetski.eu/2025/04/28/the-season-in-europe-winds-down/",
+   "https://seetignes.com/lifts/dates"
+  ]
+ },
+ {
+  "nome": "Paradiski",
+  "neve": [
+   8,
+   9,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  "profundidade_cm": [
+   120,
+   150,
+   165,
+   140,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   80
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → fim de abr",
+  "km": 425,
+  "topo": 3250,
+  "neve_anual_cm": 450,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Neve confiável acima de 2.000 m; as partes baixas (Peisey, Montchavin) sofrem em abril.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Paradiski"
+  ]
+ },
+ {
+  "nome": "Alpe d'Huez e Les 2 Alpes",
+  "neve": [
+   7,
+   8,
+   8,
+   6,
+   3,
+   3,
+   1,
+   0,
+   0,
+   0,
+   1,
+   6
+  ],
+  "profundidade_cm": [
+   110,
+   135,
+   150,
+   130,
+   90,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   70
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "periodo": "início de dez → fim de abr; geleira de Les 2 Alpes mai–início de jul",
+  "km": 450,
+  "topo": 3600,
+  "neve_anual_cm": 400,
+  "verao": true,
+  "confianca": "media",
+  "nota": "Inverno dez–abr. Les 2 Alpes reabre a geleira (3.200–3.600 m) ~4 mai–5 jul, só de manhã e com poucas pistas.",
+  "fontes": [
+   "https://www.alti-mag.com/alti-actus/ski-ete-202",
+   "https://www.les2alpes.com/summer/all-the-news/les-2-alpes-a-4-season-destination/"
+  ]
+ },
+ {
+  "nome": "Serre Chevalier",
+  "neve": [
+   7,
+   8,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   80,
+   100,
+   110,
+   90,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   55
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → meados/fim de abr",
+  "km": 250,
+  "topo": 2800,
+  "neve_anual_cm": 350,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Alpes do sul: mais sol e menos neve que a Tarentaise, mas a floresta ajuda nos dias de tempestade.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Serre_Chevalier"
+  ]
+ },
+ {
+  "nome": "Portes du Soleil",
+  "neve": [
+   7,
+   8,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   110,
+   140,
+   150,
+   110,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   70
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → meados de abr (Avoriaz até fim de abr)",
+  "km": 600,
+  "topo": 2466,
+  "neve_anual_cm": 500,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Muita neve, mas baixa altitude: Morzine/Les Gets sofrem com chuva; Avoriaz é o mais seguro. Medição independente dá ~430 km.",
+  "fontes": [
+   "https://portesdusoleil.com/app/uploads/lesportesdusoleil/2024/10/PDS_DOSSIER_DE_PRESSE_HIVER_24-25_FR_BD.pdf",
+   "https://wikiwand.com/EN/Portes_du_Soleil"
+  ]
+ },
+ {
+  "nome": "Grand Massif e Flaine",
+  "neve": [
+   8,
+   8,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  "profundidade_cm": [
+   120,
+   150,
+   165,
+   130,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   75
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → fim de abr",
+  "km": 265,
+  "topo": 2500,
+  "neve_anual_cm": 550,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Flaine é um dos lugares que mais recebem neve nos Alpes franceses; os vilarejos baixos (Samoëns, Morillon) derretem antes.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Flaine",
+   "https://en.wikipedia.org/wiki/Grand_Massif"
+  ]
+ },
+ {
+  "nome": "Megève e Aravis",
+  "neve": [
+   7,
+   7,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   80,
+   100,
+   105,
+   70,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → início/meados de abr",
+  "km": 570,
+  "topo": 2600,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Altitude média baixa (1.100–2.350 m em Megève): ótimo em jan–fev, irregular no início e no fim da temporada.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/La_Clusaz",
+   "https://en.wikipedia.org/wiki/Meg%C3%A8ve"
+  ]
+ },
+ {
+  "nome": "Verbier",
+  "neve": [
+   8,
+   8,
+   8,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   6
+  ],
+  "profundidade_cm": [
+   110,
+   140,
+   160,
+   140,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   75
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → fim de abr",
+  "km": 410,
+  "topo": 3330,
+  "neve_anual_cm": 450,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Mont Fort (3.330 m) garante neve até o fim de abril; Veysonnaz e Thyon, mais baixos, fecham antes.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Verbier"
+  ]
+ },
+ {
+  "nome": "St. Moritz e Engadin",
+  "neve": [
+   8,
+   8,
+   8,
+   6,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   7
+  ],
+  "profundidade_cm": [
+   80,
+   95,
+   105,
+   95,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   65
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → meados/fim de abr (Diavolezza até início de mai)",
+  "km": 350,
+  "topo": 3303,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Seco e muito frio: neve boa e conservada. Corvatsch abre ~22 nov, Corviglia ~29 nov; Diavolezza costuma abrir em out.",
+  "fontes": [
+   "https://www.onthesnow.co.uk/engadin-st-moritz/projected-closing",
+   "https://www.bergfex.com/corvatsch-furtschellas/",
+   "https://snowbrains.com/diavolezza-delays-ski-opening-2026/"
+  ]
+ },
+ {
+  "nome": "Laax e Davos",
+  "neve": [
+   8,
+   8,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   6
+  ],
+  "profundidade_cm": [
+   100,
+   125,
+   140,
+   120,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   70
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de nov (Parsenn) → meados de abr",
+  "km": 750,
+  "topo": 3018,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Parsenn (Davos) abre em meados de nov; Laax só no fim de nov, com temporada plena a partir de ~19 dez.",
+  "fontes": [
+   "https://www.davos.ch/en/information/news/news/season-start-all-mountains-at-a-glance",
+   "https://www.laax.com/en/news/saisonstart2526?"
+  ]
+ },
+ {
+  "nome": "Grindelwald e Jungfrau",
+  "neve": [
+   7,
+   8,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   90,
+   115,
+   125,
+   90,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   60
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → meados de abr",
+  "km": 211,
+  "topo": 2970,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Pistas baixas (Grindelwald ~1.000 m) podem faltar neve; Kleine Scheidegg e Schilthorn seguram bem até abril.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Grindelwald",
+   "https://en.wikipedia.org/wiki/Jungfrau_Region"
+  ]
+ },
+ {
+  "nome": "Saas-Fee",
+  "neve": [
+   8,
+   8,
+   9,
+   7,
+   0,
+   0,
+   2,
+   2,
+   0,
+   3,
+   4,
+   6
+  ],
+  "profundidade_cm": [
+   130,
+   160,
+   190,
+   180,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   60,
+   90
+  ],
+  "temporada": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   7,
+   8
+  ],
+  "periodo": "1º nov → ~19 abr; geleira parcial em out e esqui de verão jul–ago",
+  "km": 150,
+  "topo": 3600,
+  "neve_anual_cm": 450,
+  "verao": true,
+  "confianca": "media",
+  "nota": "Temporada cheia de 1º nov a ~19 abr. Geleira do Allalin no outono e às vezes jul–ago, mas o verão foi suspenso em 2022 e 2026.",
+  "fontes": [
+   "https://www.saas-fee.ch/en/winter-in-the-saas-valley/spring-ski",
+   "https://powderguide.com/en/magazine/news/season-starts-in-the-ski-resorts-202526",
+   "https://snowbrains.com/glacier-skiing-at-saas-fee-switzerland-will-resume-from-october-3/"
+  ]
+ },
+ {
+  "nome": "Crans-Montana",
+  "neve": [
+   7,
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   80,
+   100,
+   110,
+   80,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   55
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → meados de abr",
+  "km": 140,
+  "topo": 3000,
+  "neve_anual_cm": 350,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Muito sol, encosta virada ao sul: neve primavera cedo em março; a geleira da Plaine Morte (3.000 m) ajuda.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Crans-Montana"
+  ]
+ },
+ {
+  "nome": "Engelberg-Titlis",
+  "neve": [
+   8,
+   9,
+   8,
+   6,
+   1,
+   0,
+   0,
+   0,
+   0,
+   2,
+   3,
+   6
+  ],
+  "profundidade_cm": [
+   130,
+   160,
+   190,
+   180,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   60,
+   90
+  ],
+  "temporada": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "geleira do Titlis: out → início de mai; Stand-Trübsee: fim de nov → início de mai",
+  "km": 82,
+  "topo": 3028,
+  "neve_anual_cm": 550,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Geleira abre em out e fecha ~3 mai (maio sai da temporada). Pausa de manutenção no início de nov.",
+  "fontes": [
+   "https://www.swissbankers.ch/en/blog/engelberg-ski-resort-slopes-prices-the-magic-of-the-titlis-glacier/",
+   "https://snowbrains.com/titlis-engelberg-switzerland-delays-glacier-ski-season-opening-by-2-weeks/"
+  ]
+ },
+ {
+  "nome": "Andermatt",
+  "neve": [
+   8,
+   9,
+   8,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   7
+  ],
+  "profundidade_cm": [
+   130,
+   160,
+   180,
+   160,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50,
+   90
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de nov (Gemsstock) → meados de abr",
+  "km": 180,
+  "topo": 2961,
+  "neve_anual_cm": 550,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Um dos lugares mais nevados da Suíça. Gemsstock abre ~15 nov; os 180 km incluem rotas de esqui (pistas ~120 km).",
+  "fontes": [
+   "https://news.vailresorts.com/2025-2026-Andermatt-Sedrun-Disentis-Winter-News",
+   "https://www.freizeit.ch/skigebiete/18861/andermatt-sedrun-disentis"
+  ]
+ },
+ {
+  "nome": "Gstaad e Adelboden",
+  "neve": [
+   6,
+   7,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   4
+  ],
+  "profundidade_cm": [
+   70,
+   90,
+   95,
+   60,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   45
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → fim de mar/início de abr (Glacier 3000: nov → fim de abr)",
+  "km": 385,
+  "topo": 2971,
+  "neve_anual_cm": 350,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Gstaad é baixo (dez 20 → fim mar) e sofre sem neve; Adelboden-Lenk é melhor; Glacier 3000 abre de ~8 nov a ~30 abr.",
+  "fontes": [
+   "https://www.glacier3000.ch/en/activities/ski-snowboard",
+   "https://www.gstaad.ch/en/winter/experience-enjoy/skiing-snowboarding/slope-report"
+  ]
+ },
+ {
+  "nome": "Via Lattea",
+  "neve": [
+   7,
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   70,
+   90,
+   100,
+   70,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → meados de abr",
+  "km": 400,
+  "topo": 2823,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Neve irregular: anos fartos com tempestades do Mediterrâneo e anos secos salvos pela neve artificial.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Sestriere",
+   "https://en.wikipedia.org/wiki/Via_Lattea"
+  ]
+ },
+ {
+  "nome": "Cortina d'Ampezzo",
+  "neve": [
+   7,
+   8,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   6
+  ],
+  "profundidade_cm": [
+   70,
+   90,
+   100,
+   70,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → início de abr",
+  "km": 120,
+  "topo": 2828,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Dolomitas são secas, mas a neve artificial é forte e o frio conserva; fev é o melhor mês, abril já fica fraco.",
+  "fontes": [
+   "https://www.snowtrex.co.uk/magazine/top-10/largest-ski-areas-italy",
+   "https://en.wikipedia.org/wiki/Cortina_d%27Ampezzo"
+  ]
+ },
+ {
+  "nome": "Livigno e Bormio",
+  "neve": [
+   7,
+   8,
+   8,
+   6,
+   1,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   6
+  ],
+  "profundidade_cm": [
+   80,
+   100,
+   115,
+   100,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   60
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "periodo": "fim de nov → fim de abr (Livigno até início de mai); Stelvio jun → início de nov",
+  "km": 200,
+  "topo": 3012,
+  "neve_anual_cm": 300,
+  "verao": true,
+  "confianca": "media",
+  "nota": "Livigno 115 km + Bormio 50 + Santa Caterina 35. Verão: geleira do Passo dello Stelvio (até ~3.450 m), jun → 2 nov.",
+  "fontes": [
+   "https://www.skipasslivigno.com/en/alta-valtellina-skipass",
+   "https://snowbrains.com/skiing-under-the-summer-sun-italys-summer-only-ski-resort-passo-stelvio-opens-may-31/",
+   "https://www.ilgiorno.it/sondrio/cronaca/sci-piste-stelvio-estate-evwwv4yx"
+  ]
+ },
+ {
+  "nome": "Madonna di Campiglio",
+  "neve": [
+   7,
+   8,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   6
+  ],
+  "profundidade_cm": [
+   70,
+   90,
+   100,
+   70,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → meados de abr",
+  "km": 156,
+  "topo": 2504,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Altitude modesta (topo 2.504 m), mas com muita neve artificial; jan–mar confiáveis, abril fraco.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Madonna_di_Campiglio"
+  ]
+ },
+ {
+  "nome": "Courmayeur",
+  "neve": [
+   7,
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   80,
+   100,
+   110,
+   80,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   55
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → meados/fim de abr",
+  "km": 43,
+  "topo": 2755,
+  "neve_anual_cm": 350,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Domínio pequeno (~43 km); o forte é o fora-pista do Skyway e da Vallée Blanche (3.466 m), que depende das condições.",
+  "fontes": [
+   "https://www.seechamonix.com/ski-area/about-the-courmayeur-ski-area-669278",
+   "https://www.iloveski.org/fr/stations-de-ski/courmayeur/"
+  ]
+ },
+ {
+  "nome": "Monterosa Ski",
+  "neve": [
+   7,
+   8,
+   7,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   90,
+   110,
+   125,
+   100,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   60
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → meados de abr",
+  "km": 180,
+  "topo": 3275,
+  "neve_anual_cm": 350,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Os 180 km incluem estações satélite (o turismo regional fala em +100 km). Freeride famoso em Alagna até Punta Indren.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Monterosa_Ski",
+   "https://www.italia.it/it/valle-aosta/aosta/monterosa-ski",
+   "https://monterosaski.eu/en/experiences/piste-di-risalita-sci-alpinismo-20970"
+  ]
+ },
+ {
+  "nome": "Etna no inverno",
+  "neve": [
+   4,
+   5,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  "profundidade_cm": [
+   50,
+   70,
+   60,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "temporada": [
+   1,
+   2,
+   3
+  ],
+  "periodo": "fim de dez/jan → março, só com neve natural",
+  "km": 10,
+  "topo": 2350,
+  "neve_anual_cm": 150,
+  "verao": false,
+  "confianca": "baixa",
+  "nota": "Sem neve artificial: abre só depois de nevar (ex.: 29/12/2024). Na prática só Etna Nord (Piano Provenzana) funciona.",
+  "fontes": [
+   "https://www.meteoweb.eu/2025/01/sicilia-etna-innevato-aggiornamenti-su-piste-sciovie-e-attivita-invernali/1001733747/",
+   "https://www.lasicilia.it/news/attualita/3015928/piano-provenzana-gli-impianti-tornano-operativi-tutto-quello-che-c-e-da-sapere-per-sciare-sull-etna-nel-2026.html"
+  ]
+ },
+ {
+  "nome": "Chamonix e Mont Blanc",
+  "neve": [
+   7,
+   8,
+   8,
+   6,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   110,
+   140,
+   160,
+   150,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   70
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → início de mai (Grands Montets)",
+  "km": 150,
+  "topo": 3842,
+  "neve_anual_cm": 450,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Grands Montets fecha ~3-4 mai e Brévent-Flégère em meados de abr. Vallée Blanche (3.842 m) melhor em fev–abr.",
+  "fontes": [
+   "https://www.chamonix.net/english/news/freeride-day-grands-montets-4-may-2025",
+   "https://en.chamonix.com/informations-remontees-mecaniques-en-temps-reel"
+  ]
+ },
+ {
+  "nome": "Dolomitas",
+  "neve": [
+   8,
+   8,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   6
+  ],
+  "profundidade_cm": [
+   70,
+   90,
+   100,
+   75,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → meados de abr",
+  "km": 600,
+  "topo": 3265,
+  "neve_anual_cm": 280,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Os 1.200 km são do Dolomiti Superski inteiro; os vales citados somam ~600 km. Pouca neve natural, mas a neve artificial é excelente.",
+  "fontes": [
+   "https://www.italia.it/en/italy/things-to-do/skiing-in-italy-dolomiti-superski-resort",
+   "https://www.dolomitisuperski.com/en/experiences/winteractivities/ski-circuits/sellaronda",
+   "https://www.skiresort.info/ski-resorts/sellaronda"
+  ]
+ },
+ {
+  "nome": "Garmisch e Zugspitze",
+  "neve": [
+   7,
+   8,
+   7,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   6
+  ],
+  "profundidade_cm": [
+   110,
+   150,
+   170,
+   200,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   80
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov (Zugspitze) → início de mai; Garmisch-Classic dez → fim de mar",
+  "km": 190,
+  "topo": 2720,
+  "neve_anual_cm": 450,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Zugspitze abre fim de nov e vai até ~2 mai; Garmisch-Classic e Oberstdorf só de meados de dez ao fim de março.",
+  "fontes": [
+   "https://zugspitze.de/en/Zugspitze/Winter/Ski-resort",
+   "https://www.muenchen.de/freizeit/skigebiete/skigebiet-zugspitze-und-garmisch-classic",
+   "https://www.kleinwalsertal.com/en/Activities/Winter/Skiing/Ski-Region"
+  ]
+ },
+ {
+  "nome": "Floresta Negra no inverno",
+  "neve": [
+   6,
+   6,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "profundidade_cm": [
+   55,
+   65,
+   50,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   35
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "meados de dez → fim de mar (depende muito da neve)",
+  "km": 63,
+  "topo": 1448,
+  "neve_anual_cm": 160,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Montanha média (950–1450 m): neve irregular, invernos quentes cortam a temporada; melhor jan–fev.",
+  "fontes": [
+   "https://www.echo24.de/baden-wuerttemberg/skigebiete-baden-wuerttemberg-skifahren-schwarzwald-feldberg-schnee-freudenstadt-pisten-lifte-91116785.html",
+   "https://www.bahn.de/angebot/urlaub/bahnreisen/winterrail/deutschland/feldberg-bw"
+  ]
+ },
+ {
+  "nome": "Berchtesgaden e Königssee",
+  "neve": [
+   5,
+   5,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
+  "profundidade_cm": [
+   50,
+   60,
+   45,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   30
+  ],
+  "temporada": [
+   1,
+   2,
+   3
+  ],
+  "periodo": "meados/fim de dez → meados de mar",
+  "km": 25,
+  "topo": 1550,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "baixa",
+  "nota": "Jenner sem pistas preparadas desde 24/25; Götschen e Rossfeld são baixos, abrem ~19 dez. Neve estimada.",
+  "fontes": [
+   "https://www.berchtesgaden.de/en/activities/winter/skiing",
+   "https://www.muenchen.de/freizeit/skigebiete/skigebiet-berchtesgadener-land"
+  ]
+ },
+ {
+  "nome": "Arlberg",
+  "neve": [
+   9,
+   9,
+   8,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
+  "profundidade_cm": [
+   130,
+   170,
+   180,
+   160,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   90
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → meados/fim de abr",
+  "km": 301,
+  "topo": 2811,
+  "neve_anual_cm": 380,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Um dos domínios com mais neve dos Alpes; base funda de jan a mar, abril ainda bom em cima.",
+  "fontes": [
+   "https://www.skiarlberg.at/en/tickets-season-times-winter",
+   "https://www.onthesnow.co.uk/tyrol/st-anton-am-arlberg/historical-snowfall.html",
+   "https://en.wikipedia.org/wiki/Ski_Arlberg"
+  ]
+ },
+ {
+  "nome": "Kitzbühel e Zillertal",
+  "neve": [
+   8,
+   8,
+   7,
+   5,
+   4,
+   3,
+   2,
+   2,
+   3,
+   3,
+   4,
+   7
+  ],
+  "profundidade_cm": [
+   110,
+   140,
+   150,
+   140,
+   120,
+   90,
+   60,
+   40,
+   40,
+   50,
+   70,
+   90
+  ],
+  "temporada": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "periodo": "geleira de Hintertux o ano todo; Kitzbühel e Mayrhofen início de dez → meados de abr",
+  "km": 435,
+  "topo": 3250,
+  "neve_anual_cm": 400,
+  "verao": true,
+  "confianca": "media",
+  "nota": "Hintertux abre 365 dias (verão: ~20 km na geleira). Kitzbühel e Mayrhofen só de dez a meados de abr.",
+  "fontes": [
+   "https://www.hintertuxergletscher.at/en/skiing/hintertux-glacier/",
+   "https://zillertal.at/en/winter/holidays/ski-areas/mayrhofner-bergbahnen-mountopolis.html"
+  ]
+ },
+ {
+  "nome": "Saalbach e Ischgl",
+  "neve": [
+   8,
+   8,
+   7,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
+  "profundidade_cm": [
+   100,
+   130,
+   140,
+   110,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   70
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → início de abr (Saalbach) / início de mai (Ischgl)",
+  "km": 509,
+  "topo": 2872,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Abertura no fim de nov; Ischgl segura neve até o show de fechamento no início de maio.",
+  "fontes": [
+   "https://ischgl.com/en/winter/silvretta-arena",
+   "https://www.saalbach.com/en/winter/ski-resort/ski-circuits",
+   "https://www.graubuenden.ch/en/activities/winter/skiing/ski-resorts/samnaunischgl"
+  ]
+ },
+ {
+  "nome": "Ötztal",
+  "neve": [
+   9,
+   9,
+   9,
+   8,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   6,
+   8
+  ],
+  "profundidade_cm": [
+   130,
+   160,
+   180,
+   180,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   70,
+   100
+  ],
+  "temporada": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "geleira de Sölden início de out; tudo aberto meados de nov → fim de abr",
+  "km": 254,
+  "topo": 3340,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Geleiras de Sölden abrem no início de out; Gurgl de ~19 nov a meados de abr. Sem esqui de verão.",
+  "fontes": [
+   "https://www.oetztal.com/winter/the-full-winter-variety-in-oetztal/skiing-in-oetztal.html",
+   "https://www.austria.info/en/things-to-do/skiing-and-winter/winteropenings-and-winterclosings"
+  ]
+ },
+ {
+  "nome": "SkiWelt Wilder Kaiser",
+  "neve": [
+   7,
+   7,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   70,
+   85,
+   70,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "início de dez → início de abr",
+  "km": 275,
+  "topo": 1829,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Domínio baixo (até 1829 m na Hohe Salve), muita neve artificial; fecha logo após a Páscoa.",
+  "fontes": [
+   "https://www.tyrol.com/activities/sport/skiing/ski-resorts/skiwelt-wilder-kaiser-brixental-ski-resort",
+   "https://www.kitzbueheler-alpen.com/en/hosa/wi/ski/uptime.html"
+  ]
+ },
+ {
+  "nome": "Schladming e Obertauern",
+  "neve": [
+   8,
+   8,
+   7,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   7
+  ],
+  "profundidade_cm": [
+   110,
+   140,
+   150,
+   120,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   80
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de nov (Obertauern) → início de abr Schladming / fim de abr Obertauern",
+  "km": 223,
+  "topo": 2313,
+  "neve_anual_cm": 450,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Obertauern é muito nevado e abre em meados de nov até o fim de abril; Schladming fecha no início de abril.",
+  "fontes": [
+   "https://www.schneehoehen.de/skigebiete/info/obertauern",
+   "https://www.planai.at/en/activities/skiing/4-mountain-ski-link"
+  ]
+ },
+ {
+  "nome": "Gastein",
+  "neve": [
+   8,
+   8,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  "profundidade_cm": [
+   100,
+   130,
+   140,
+   110,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   70
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → Páscoa (início/meados de abr)",
+  "km": 226,
+  "topo": 2686,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Sportgastein (até 2686 m) segura a neve; o vale fecha na segunda-feira de Páscoa.",
+  "fontes": [
+   "https://www.skiamade.com/en/Ski-resorts/Gastein/Winter-opening-times",
+   "https://www.salzburgerland.com/en/skiregion-gastein/"
+  ]
+ },
+ {
+  "nome": "Innsbruck e Stubai",
+  "neve": [
+   8,
+   8,
+   8,
+   6,
+   4,
+   0,
+   0,
+   0,
+   0,
+   4,
+   5,
+   7
+  ],
+  "profundidade_cm": [
+   120,
+   150,
+   170,
+   180,
+   170,
+   null,
+   null,
+   null,
+   null,
+   60,
+   80,
+   100
+  ],
+  "temporada": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "periodo": "geleira do Stubai início de out → meados de mai; demais estações dez → início de abr",
+  "km": 296,
+  "topo": 3210,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Geleira do Stubai de ~10 out a meados de maio (junho saiu); estações perto de Innsbruck dez–abr.",
+  "fontes": [
+   "https://www.innsbruck.info/en/skiing/skiing-and-snowboarding/ski-resorts/stubai-glacier.html",
+   "https://www.innsbruck.info/en/skiing/ski-plus-city-pass/"
+  ]
+ },
+ {
+  "nome": "Serfaus-Fiss-Ladis",
+  "neve": [
+   8,
+   8,
+   8,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
+  "profundidade_cm": [
+   90,
+   110,
+   120,
+   100,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   70
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → meados de abr",
+  "km": 214,
+  "topo": 2828,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Planalto ensolarado e alto, neve confiável; temporada 4 dez → 11 abr em 2026/27.",
+  "fontes": [
+   "https://www.austria.info/en-gb/recommendations/winter/serfaus-fiss-ladis/",
+   "https://serfaus-fiss-ladis.at/en/Service/Press/Press-releases/Serfaus-Fiss-Ladis-at-a-Glance_pr_5555369"
+  ]
+ },
+ {
+  "nome": "Zell am See e Kaprun",
+  "neve": [
+   8,
+   8,
+   8,
+   6,
+   4,
+   0,
+   0,
+   0,
+   0,
+   4,
+   5,
+   7
+  ],
+  "profundidade_cm": [
+   140,
+   170,
+   190,
+   200,
+   180,
+   null,
+   null,
+   null,
+   null,
+   60,
+   90,
+   110
+  ],
+  "temporada": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "periodo": "Kitzsteinhorn ~10 out → fim de mai; Schmittenhöhe dez → início de abr",
+  "km": 138,
+  "topo": 3029,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Geleira do Kitzsteinhorn de out a fim de mai; Schmittenhöhe (77 km) só no inverno.",
+  "fontes": [
+   "https://www.zellamsee-kaprun.com/en/sport/winter/skiing/ski-resorts",
+   "https://www.bergfex.com/kitzsteinhorn-kaprun/",
+   "https://schmitten.at/en/winter/ski-area"
+  ]
+ },
+ {
+  "nome": "Alpes Julianos no inverno",
+  "neve": [
+   6,
+   6,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "profundidade_cm": [
+   80,
+   100,
+   90,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "meados de dez → fim de mar",
+  "km": 72,
+  "topo": 1971,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "baixa",
+  "nota": "Estações pequenas e baixas; Vogel e Krvavec têm a neve mais confiável, Kranjska Gora depende de canhões.",
+  "fontes": [
+   "https://www.j2ski.com/ski_resorts/Slovenia/Kranjska_Gora.html",
+   "https://www.bergfex.com/gorenjska/",
+   "https://en.wikipedia.org/wiki/Kranjska_Gora_Ski_Resort"
+  ]
+ },
+ {
+  "nome": "Zermatt e Cervinia",
+  "neve": [
+   9,
+   9,
+   9,
+   8,
+   5,
+   3,
+   3,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "profundidade_cm": [
+   150,
+   180,
+   210,
+   230,
+   200,
+   150,
+   110,
+   90,
+   80,
+   90,
+   100,
+   120
+  ],
+  "temporada": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "periodo": "domínio todo de fim de nov → início de mai; geleira Theodul o ano todo",
+  "km": 360,
+  "topo": 3883,
+  "neve_anual_cm": 450,
+  "verao": true,
+  "confianca": "alta",
+  "nota": "Inverno top até abril; de jun a out só a geleira (~21 km, manhãs) e pode fechar em ondas de calor",
+  "fontes": [
+   "https://www.matterhornparadise.ch/en/experience/skiing/summer-ski",
+   "https://cervinia.it/en/cosa-fare/sci-estivo",
+   "https://www.snow-forecast.com/resorts/Zermatt"
+  ]
+ },
+ {
+  "nome": "Lapônia finlandesa",
+  "neve": [
+   6,
+   8,
+   9,
+   8,
+   3,
+   0,
+   0,
+   0,
+   0,
+   2,
+   4,
+   6
+  ],
+  "profundidade_cm": [
+   65,
+   80,
+   90,
+   90,
+   60,
+   null,
+   null,
+   null,
+   null,
+   30,
+   35,
+   50
+  ],
+  "temporada": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "periodo": "início de out (pistas de neve guardada) → início/meados de mai",
+  "km": 110,
+  "topo": 718,
+  "neve_anual_cm": 200,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Levi e Ruka abrem em out com poucas pistas; dez-jan escuros e muito frios; mar-abr é o auge",
+  "fontes": [
+   "https://ski.yllas.fi/en/slopes-and-lifts/slopes-at-yllas/",
+   "https://ski.fi/en/resort-news/early-skiing-in-europe-starts-in-finland-ruka-and-levi-open-in-october/",
+   "https://www.snow-online.com/largest_ski-resorts/finland"
+  ]
+ },
+ {
+  "nome": "Pyhä, Luosto e Saariselkä",
+  "neve": [
+   6,
+   8,
+   9,
+   7,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   5
+  ],
+  "profundidade_cm": [
+   60,
+   75,
+   85,
+   80,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   25,
+   45
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → fim de abr",
+  "km": 30,
+  "topo": 540,
+  "neve_anual_cm": 200,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Estações pequenas (Pyhä ~13 km); neve seca e confiável, melhor de fev a abr com mais luz",
+  "fontes": [
+   "https://www.pyha.fi/en",
+   "https://www.laplandhotels.com/en/ski-resorts/luosto-ski-resort",
+   "https://www.visitfinland.com/en/articles/best-ski-resorts-in-finland/"
+  ]
+ },
+ {
+  "nome": "Trysil e Hemsedal",
+  "neve": [
+   7,
+   8,
+   9,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   6
+  ],
+  "profundidade_cm": [
+   70,
+   85,
+   100,
+   90,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   30,
+   50
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de nov → Páscoa/meados de abr",
+  "km": 220,
+  "topo": 1450,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Trysil ~78 km, Hemsedal ~43, Hafjell ~44, Oppdal ~56; fecham logo após a Páscoa",
+  "fontes": [
+   "https://www.skistar.com/en/ski-destinations/trysil/winter-in-trysil/ski-area/",
+   "https://www.snow-online.com/largest_ski-resorts/norway",
+   "https://www.hdsports.org/running/ski-norway-resorts-holiday"
+  ]
+ },
+ {
+  "nome": "Lyngen e Narvik",
+  "neve": [
+   5,
+   7,
+   9,
+   9,
+   7,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "profundidade_cm": [
+   70,
+   100,
+   130,
+   150,
+   120,
+   60,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "periodo": "dez (noite polar) → fim de mai; travessia em Lyngen de fim de fev a mai",
+  "km": 10,
+  "topo": 1003,
+  "neve_anual_cm": 350,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Narvikfjellet só 10 km; o forte é travessia em Lyngen, melhor de meados de mar a início de mai",
+  "fontes": [
+   "https://www.narvikfjellet.no/en/experienceNarvikfjellet",
+   "https://visit-lyngenfjord.com/activities/ski-touring-lyngen/best-time-to-go",
+   "https://www.explore-share.com/blog/best-time-ski-Norway-Lyngen-Alps/"
+  ]
+ },
+ {
+  "nome": "Geilo",
+  "neve": [
+   7,
+   8,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   5
+  ],
+  "profundidade_cm": [
+   50,
+   65,
+   75,
+   60,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   35
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → meados de abr",
+  "km": 34,
+  "topo": 1178,
+  "neve_anual_cm": 200,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Vestlia abre ~28/11, o resto em dez; fecha ~meados de abr. Neve fria e estável de jan a mar",
+  "fontes": [
+   "https://www.skigeilo.no/en/ski-resort/opening-hours-in-the-ski-resort",
+   "https://www.skiresort.info/ski-resort/geilo/"
+  ]
+ },
+ {
+  "nome": "Åre e Sälen",
+  "neve": [
+   6,
+   8,
+   9,
+   7,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   5
+  ],
+  "profundidade_cm": [
+   60,
+   75,
+   90,
+   85,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → início de mai",
+  "km": 287,
+  "topo": 1274,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Åre abre ~11/12 e fecha ~2-3/5 (maio não entra); Åre 91 km, Sälen ~140, Vemdalen 54",
+  "fontes": [
+   "https://www.skistar.com/en/ski-destinations/are/winter-in-are/weather-and-slopes/opening-hours-lifts/",
+   "https://www.skiresort.info/ski-resorts/sweden/sorted/slope-length/",
+   "https://www.skiresort.info/best-ski-resorts/saelen/sorted/ski-resort-size"
+  ]
+ },
+ {
+  "nome": "Riksgränsen",
+  "neve": [
+   0,
+   2,
+   8,
+   9,
+   8,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   100,
+   130,
+   150,
+   140,
+   80,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "temporada": [
+   3,
+   4,
+   5
+  ],
+  "periodo": "~20 de fev → fim de mai (+ fim de semana de solstício em jun)",
+  "km": 21,
+  "topo": 909,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Abre só ~20/2; maio tem esqui sob sol da meia-noite. Em junho só abre no solstício, se houver neve",
+  "fontes": [
+   "https://kirunalapland.se/en/event/ski-premiere-riksgransen",
+   "https://en.wikipedia.org/wiki/Riksgr%C3%A4nsen",
+   "https://www.skiinfo.fr/comte-de-norrbottens/riksgransen/forfaits-de-ski-saison.html"
+  ]
+ },
+ {
+  "nome": "Highlands no inverno",
+  "neve": [
+   5,
+   6,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  "profundidade_cm": [
+   40,
+   60,
+   70,
+   50,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   15
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "dez → abr, conforme a neve; mais confiável de jan a mar",
+  "km": 90,
+  "topo": 1221,
+  "neve_anual_cm": 200,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Neve muito irregular, vento e gelo; fev-mar é o mais confiável. Glenshee ~40 km, Cairngorm ~30",
+  "fontes": [
+   "https://www.visitscotland.com/see-do/active/skiing-snowsports/",
+   "https://www.skyscanner.net/destinations/advice/skiing-in-scotland"
+  ]
+ },
+ {
+  "nome": "Tatras eslovacos",
+  "neve": [
+   7,
+   8,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   70,
+   90,
+   110,
+   90,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → fim de abr",
+  "km": 63,
+  "topo": 2190,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Jasná ~51 km + Lomnica ~12 km; jan-mar é o melhor, Chopok norte segura neve até abril",
+  "fontes": [
+   "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry",
+   "https://en.wikipedia.org/wiki/Jasn%C3%A1_Low_Tatras"
+  ]
+ },
+ {
+  "nome": "Zakopane",
+  "neve": [
+   6,
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "profundidade_cm": [
+   70,
+   90,
+   110,
+   100,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → abr (Kasprowy até fim de abr)",
+  "km": 60,
+  "topo": 1987,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Szczyrk ~37 km, Kotelnica ~20 km e Kasprowy curto mas alto; abril só em Kasprowy",
+  "fontes": [
+   "https://www.snowtrex.co.uk/magazine/top-10/biggest-ski-resorts-poland/",
+   "https://www.pkl.pl/post/kasprowy-wierch/news-kasprowy/an-unforgettable-winter-holiday-on-kasprowy-wierch.html"
+  ]
+ },
+ {
+  "nome": "Montes Krkonoše",
+  "neve": [
+   6,
+   7,
+   6,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "profundidade_cm": [
+   60,
+   80,
+   80,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   30
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "início de dez → fim de mar/início de abr",
+  "km": 75,
+  "topo": 1310,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Baixa altitude, depende de neve artificial; fev é o auge. Klínovec fica nos Montes Metálicos",
+  "fontes": [
+   "https://www.mestospindleruvmlyn.cz/en/cable-cars-and-ski-slopes",
+   "https://www.snowtrex.co.uk/magazine/top-10/biggest-ski-resorts-czech-republic/"
+  ]
+ },
+ {
+  "nome": "Bansko e Borovets",
+  "neve": [
+   8,
+   8,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   90,
+   120,
+   130,
+   90,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → meados de abr",
+  "km": 170,
+  "topo": 2600,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Bansko 75 km, Borovets 58, Pamporovo 37; melhor de jan a meados de mar",
+  "fontes": [
+   "https://www.lonelyplanet.com/articles/guide-to-skiing-in-bulgaria",
+   "https://www.ridestore.com/mag/best-time-to-go-skiing-snowboarding-in-bulgaria/"
+  ]
+ },
+ {
+  "nome": "Poiana Brașov e Sinaia",
+  "neve": [
+   6,
+   7,
+   6,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "profundidade_cm": [
+   55,
+   70,
+   70,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   30
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "início/meados de dez → fim de mar",
+  "km": 44,
+  "topo": 2050,
+  "neve_anual_cm": 200,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Poiana ~24 km (até 1.783 m), Sinaia ~20 km até ~2.050 m e segura mais neve",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Poiana_Bra%C8%99ov",
+   "https://www.romania-insider.com/biggest-ski-resorts-romania/"
+  ]
+ },
+ {
+  "nome": "Sarajevo e Jahorina",
+  "neve": [
+   7,
+   7,
+   5,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "profundidade_cm": [
+   80,
+   100,
+   80,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "meados de dez → fim de mar",
+  "km": 65,
+  "topo": 2067,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Jahorina ~52 km, Bjelašnica ~13 km; jan-fev são os meses fortes, março já instável",
+  "fontes": [
+   "https://www.skiresort.info/ski-resort/jahorina/slope-offering/",
+   "https://sarajevo.travel/en/text/ski-centers-around-sarajevo/974",
+   "https://www.snow-forecast.com/resorts/Bjelasnica"
+  ]
+ },
+ {
+  "nome": "Kopaonik",
+  "neve": [
+   7,
+   8,
+   6,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   70,
+   90,
+   80,
+   40,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "início de dez → início de abr",
+  "km": 55,
+  "topo": 2017,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "media",
+  "nota": "55 km com ~98% de neve artificial; jan-fev é o melhor, fecha no início de abril",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Kopaonik_ski_resort",
+   "https://www.snow-forecast.com/resorts/Kopaonik"
+  ]
+ },
+ {
+  "nome": "Popova Šapka e Mavrovo",
+  "neve": [
+   6,
+   7,
+   6,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
+  "profundidade_cm": [
+   70,
+   90,
+   90,
+   50,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   30
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "meados de dez → início de abr",
+  "km": 34,
+  "topo": 2510,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "baixa",
+  "nota": "Popova Šapka ~18 km e Mavrovo ~15 km; abertura e infraestrutura irregulares",
+  "fontes": [
+   "https://www.skiresort.info/ski-resort/popova-sapka",
+   "https://www.skiresort.info/ski-resort/mavrovo-zare-lazareski/",
+   "https://www.snow-forecast.com/resorts/PopovaShapka"
+  ]
+ },
+ {
+  "nome": "Kolašin",
+  "neve": [
+   7,
+   7,
+   6,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "profundidade_cm": [
+   90,
+   120,
+   110,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "meados de dez → início de abr",
+  "km": 45,
+  "topo": 2072,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Kolašin 1450 e 1600 interligados (~45 km); muita neve em jan-fev",
+  "fontes": [
+   "https://www.skiresort.info/ski-resort/kolasin-1450-kolasin-1600/",
+   "https://en.wikipedia.org/wiki/Kolasin_Valleys_(ski_resort)"
+  ]
+ },
+ {
+  "nome": "Brezovica",
+  "neve": [
+   5,
+   6,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  "profundidade_cm": [
+   60,
+   80,
+   80,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "temporada": [
+   1,
+   2,
+   3
+  ],
+  "periodo": "fim de dez → fim de mar",
+  "km": 6,
+  "topo": 2200,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "baixa",
+  "nota": "Só ~3 teleféricos funcionando (~6 km); boa neve mas operação instável, vale mais para travessia",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Brezovica_ski_resort",
+   "https://www.powderhounds.com/europe/kosovo/brezovica.aspx",
+   "https://www.snow-forecast.com/resorts/Brezovica"
+  ]
+ },
+ {
+  "nome": "Gudauri e Svaneti",
+  "neve": [
+   7,
+   8,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   100,
+   130,
+   150,
+   120,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   60
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados/fim de dez → meados de abr",
+  "km": 75,
+  "topo": 3276,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Gudauri ~55 km até 3.276 m; Tetnuldi ~15 km (jan-abr). Muito freeride; fev-mar é o auge",
+  "fontes": [
+   "https://georgia.travel/winter-resorts-in-georgia",
+   "https://www.snow-forecast.com/resorts/Gudauri",
+   "https://www.powderhounds.com/europe/georgia/tetnuldi.aspx"
+  ]
+ },
+ {
+  "nome": "Tsaghkadzor",
+  "neve": [
+   6,
+   7,
+   6,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
+  "profundidade_cm": [
+   60,
+   80,
+   70,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   30
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "meados de dez → fim de mar",
+  "km": 30,
+  "topo": 2819,
+  "neve_anual_cm": 200,
+  "verao": false,
+  "confianca": "media",
+  "nota": "~30 km; de meados de dez a março, topo às vezes até abril em anos bons",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Tsaghkadzor_ski_resort",
+   "https://www.snow-forecast.com/resorts/Tsakhkadzor"
+  ]
+ },
+ {
+  "nome": "Erciyes e Kayseri",
+  "neve": [
+   7,
+   8,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "profundidade_cm": [
+   80,
+   110,
+   110,
+   70,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → meados de abr",
+  "km": 160,
+  "topo": 3400,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Erciyes até ~3.400 m; Palandöken segura neve até abril. km oficiais inflados (Erciyes 112)",
+  "fontes": [
+   "https://www.euronews.com/2023/03/27/follow-those-in-the-know-and-hit-the-slopes-of-turkiyes-best-ski-resorts",
+   "https://www.dailysabah.com/turkey/turkiyes-ski-resorts-brace-for-new-season/news"
+  ]
+ },
+ {
+  "nome": "Parnassos e Kalavryta",
+  "neve": [
+   6,
+   7,
+   6,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  "profundidade_cm": [
+   70,
+   100,
+   90,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   30
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "meados de dez → fim de mar (varia muito)",
+  "km": 35,
+  "topo": 2340,
+  "neve_anual_cm": 200,
+  "verao": false,
+  "confianca": "baixa",
+  "nota": "Temporada muito irregular; jan-fev são os meses seguros. Parnassos ~23-34 km, Kalavryta ~12 km",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Parnassos_Ski_Centre",
+   "https://gtp.gr/Kalavryta-Ski"
+  ]
+ },
+ {
+  "nome": "Mzaar e Beirute",
+  "neve": [
+   7,
+   8,
+   6,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "profundidade_cm": [
+   100,
+   140,
+   130,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "meados de dez → início de abr",
+  "km": 40,
+  "topo": 2465,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Neve pesada mas farta em jan-fev; os 80 km oficiais são exagero, ~40 km de pista",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Mzaar_Kfardebian",
+   "https://www.skiresort.info/ski-resort/mzaar-kfardebian/"
+  ]
+ },
+ {
+  "nome": "Dizin e Shemshak",
+  "neve": [
+   7,
+   8,
+   8,
+   6,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
+  "profundidade_cm": [
+   90,
+   120,
+   140,
+   120,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de dez → fim de abr (Dizin às vezes até mai)",
+  "km": 33,
+  "topo": 3600,
+  "neve_anual_cm": 350,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Dizin (~18 km, até 3.600 m) tem neve seca e temporada longa; Shemshak ~15 km",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Dizin",
+   "https://en.wikipedia.org/wiki/Shemshak_(ski_resort)",
+   "https://www.snow-forecast.com/resorts/Dizin"
+  ]
+ },
+ {
+  "nome": "Lapônia sueca",
+  "neve": [
+   0,
+   6,
+   8,
+   8,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "profundidade_cm": [
+   null,
+   80,
+   100,
+   110,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "temporada": [
+   2,
+   3,
+   4
+  ],
+  "periodo": "início/meados de fev → início de mai",
+  "km": 15,
+  "topo": 958,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Björkliden abre em fev e fecha no início de maio; em dez só uma pista de neve guardada",
+  "fontes": [
+   "https://bjorkliden.com/en/skidakning",
+   "https://www.powderhounds.com/europe/sweden/bjorkliden.aspx",
+   "https://bjorkliden.com/en/produkt/teknikbacken-pre-opens-dec-4-feb-5"
+  ]
+ },
+ {
+  "nome": "Whistler",
+  "neve": [
+   7,
+   8,
+   8,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   6
+  ],
+  "profundidade_cm": [
+   160,
+   210,
+   255,
+   235,
+   150,
+   null,
+   null,
+   null,
+   null,
+   null,
+   70,
+   90
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "periodo": "fim de nov → meados de abr (Blackcomb até fim de mai)",
+  "km": 230,
+  "topo": 2284,
+  "neve_anual_cm": 1000,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Base mais funda em mar; Whistler fecha em meados de abr, Blackcomb segue até ~fim de mai. Chuva na base é risco.",
+  "fontes": [
+   "https://www.onthesnow.com/british-columbia/whistler-blackcomb/historical-snowfall",
+   "https://www.whistlerblackcomb.com/explore-the-resort/about-the-resort/whistler-in-winter/when-to-visit.aspx"
+  ]
+ },
+ {
+  "nome": "Interior da Colúmbia Britânica",
+  "neve": [
+   8,
+   8,
+   7,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   6
+  ],
+  "profundidade_cm": [
+   100,
+   120,
+   130,
+   125,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   45,
+   80
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → início/meados de abr",
+  "km": 440,
+  "topo": 2450,
+  "neve_anual_cm": 700,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Neve seca ('champagne powder'); Sun Peaks e Big White abrem no fim de nov; km somados das 4 estações (aprox.).",
+  "fontes": [
+   "https://www.onthesnow.com/british-columbia/sun-peaks/historical-snowfall.html?y=0",
+   "https://www.onthesnow.com/british-columbia/fernie-alpine/historical-snowfall.html?y=0",
+   "https://www.onthesnow.com/canada/kicking-horse/historical-snowfall"
+  ]
+ },
+ {
+  "nome": "Revelstoke",
+  "neve": [
+   9,
+   9,
+   8,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   7
+  ],
+  "profundidade_cm": [
+   145,
+   157,
+   178,
+   208,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   80,
+   120
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → meados de abr",
+  "km": 65,
+  "topo": 2225,
+  "neve_anual_cm": 1000,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Neve muito abundante e frequente; jan–fev com pó profundo, mar com a base mais funda.",
+  "fontes": [
+   "https://onthesnow.com/british-columbia/revelstoke-mountain/historical-snowfall",
+   "https://revelstokemountainresort.com/mountain/conditions/historical-snowfall-tracker"
+  ]
+ },
+ {
+  "nome": "Mont-Tremblant e Le Massif",
+  "neve": [
+   6,
+   7,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   4
+  ],
+  "profundidade_cm": [
+   104,
+   117,
+   127,
+   100,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   66
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → meados de abr",
+  "km": 115,
+  "topo": 875,
+  "neve_anual_cm": 450,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Frio intenso e neve artificial; jan–fev melhores, gelo frequente. Abril só a 1ª quinzena.",
+  "fontes": [
+   "https://www.onthesnow.com/quebec/tremblant/historical-snowfall"
+  ]
+ },
+ {
+  "nome": "Utah",
+  "neve": [
+   8,
+   9,
+   9,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   6
+  ],
+  "profundidade_cm": [
+   190,
+   244,
+   280,
+   292,
+   260,
+   null,
+   null,
+   null,
+   null,
+   null,
+   75,
+   120
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "periodo": "fim de nov → meados/fim de abr (Snowbird até mai)",
+  "km": 520,
+  "topo": 3353,
+  "neve_anual_cm": 1000,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Pó seco e frequente em Alta/Snowbird; Snowbird costuma ir até maio. Nov só abertura parcial.",
+  "fontes": [
+   "https://www.onthesnow.com/utah/snowbird/historical-snowfall",
+   "https://www.onthesnow.com/utah/alta-ski-area/historical-snowfall.html",
+   "https://www.onthesnow.com/utah/park-city-mountain-resort/historical-snowfall.html"
+  ]
+ },
+ {
+  "nome": "Vail e Aspen",
+  "neve": [
+   7,
+   8,
+   8,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   5
+  ],
+  "profundidade_cm": [
+   112,
+   140,
+   155,
+   147,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   53,
+   76
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de nov (Vail) → meados de abr",
+  "km": 430,
+  "topo": 3813,
+  "neve_anual_cm": 700,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Vail abre em meados de nov com pouco terreno; melhor fev–mar. Aspen Mountain fecha no início/meados de abr.",
+  "fontes": [
+   "https://OnTheSnow.com/colorado/vail/historical-snowfall",
+   "https://www.onthesnow.com/aspen/aspen-snowmass/historical-snowfall"
+  ]
+ },
+ {
+  "nome": "Breckenridge e Keystone",
+  "neve": [
+   7,
+   8,
+   8,
+   7,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   5
+  ],
+  "profundidade_cm": [
+   109,
+   147,
+   175,
+   183,
+   160,
+   null,
+   null,
+   null,
+   null,
+   null,
+   53,
+   76
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "periodo": "início de nov → fim de mai (Breck)",
+  "km": 210,
+  "topo": 3914,
+  "neve_anual_cm": 750,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Keystone abre cedo (fim out/nov); Breck costuma ir até fim de maio com neve primavera. Altitude alta.",
+  "fontes": [
+   "https://www.onthesnow.com/colorado/breckenridge/historical-snowfall.html"
+  ]
+ },
+ {
+  "nome": "Steamboat",
+  "neve": [
+   8,
+   8,
+   7,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   6
+  ],
+  "profundidade_cm": [
+   114,
+   150,
+   160,
+   150,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   74
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → meados de abr",
+  "km": 150,
+  "topo": 3221,
+  "neve_anual_cm": 830,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Famosa pelo 'champagne powder'; jan–fev melhores, abril com neve primavera.",
+  "fontes": [
+   "https://www.onthesnow.com/colorado/steamboat/historical-snowfall.html?y=0"
+  ]
+ },
+ {
+  "nome": "Telluride",
+  "neve": [
+   7,
+   8,
+   8,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   5
+  ],
+  "profundidade_cm": [
+   99,
+   127,
+   155,
+   160,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   53,
+   71
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "fim de nov → início de abr",
+  "km": 80,
+  "topo": 3831,
+  "neve_anual_cm": 520,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Fecha no início de abr (abril sai da temporada). Topo com teleférico 3831 m (Revelation); fev–mar melhores.",
+  "fontes": [
+   "https://www.onthesnow.com/colorado/telluride/historical-snowfall"
+  ]
+ },
+ {
+  "nome": "Jackson Hole",
+  "neve": [
+   8,
+   9,
+   8,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   6
+  ],
+  "profundidade_cm": [
+   130,
+   165,
+   190,
+   185,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   90
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → início/meados de abr",
+  "km": 115,
+  "topo": 3185,
+  "neve_anual_cm": 1150,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Muita neve (≈11 m/ano) e terreno íngreme; fecha por volta da 1ª/2ª semana de abril.",
+  "fontes": [
+   "https://www.onthesnow.com/wyoming/jackson-hole/historical-snowfall"
+  ]
+ },
+ {
+  "nome": "Big Sky",
+  "neve": [
+   7,
+   8,
+   8,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   5
+  ],
+  "profundidade_cm": [
+   89,
+   119,
+   135,
+   137,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   46,
+   64
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → meados/fim de abr",
+  "km": 250,
+  "topo": 3403,
+  "neve_anual_cm": 750,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Neve seca e fria; base cresce até mar–abr. Lone Peak (3403 m) garante abril bom.",
+  "fontes": [
+   "https://www.onthesnow.com/montana/big-sky-resort/historical-snowfall"
+  ]
+ },
+ {
+  "nome": "Lake Tahoe e Mammoth",
+  "neve": [
+   7,
+   8,
+   8,
+   7,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   3,
+   6
+  ],
+  "profundidade_cm": [
+   163,
+   211,
+   249,
+   221,
+   137,
+   null,
+   null,
+   null,
+   null,
+   null,
+   43,
+   94
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "periodo": "meados de nov → fim de mai (Mammoth às vezes jun)",
+  "km": 285,
+  "topo": 3369,
+  "neve_anual_cm": 950,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Nevascas grandes mas neve pesada ('Sierra cement'); Mammoth costuma ir até fim de mai/jun.",
+  "fontes": [
+   "https://www.onthesnow.com/california/mammoth-mountain-ski-area/historical-snowfall.html",
+   "https://www.onthesnow.com/california/palisades-tahoe/historical-snowfall",
+   "https://www.mammothmountain.com/on-the-mountain/snowfall-history"
+  ]
+ },
+ {
+  "nome": "Sun Valley",
+  "neve": [
+   7,
+   7,
+   6,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   5
+  ],
+  "profundidade_cm": [
+   112,
+   142,
+   137,
+   114,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   46,
+   69
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → meados de abr",
+  "km": 80,
+  "topo": 2789,
+  "neve_anual_cm": 450,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Pouca neve natural mas muita produção de neve e pistas impecáveis; melhor jan–fev.",
+  "fontes": [
+   "https://www.onthesnow.com/idaho/sun-valley/historical-snowfall",
+   "https://sunvalley.com/mountain-snow-report"
+  ]
+ },
+ {
+  "nome": "Taos",
+  "neve": [
+   7,
+   7,
+   7,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   5
+  ],
+  "profundidade_cm": [
+   112,
+   142,
+   160,
+   170,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   56,
+   79
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "fim de nov → início de abr",
+  "km": 55,
+  "topo": 3804,
+  "neve_anual_cm": 700,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Fecha no início de abril (abril sai). Neve seca de altitude; fev–mar melhores.",
+  "fontes": [
+   "https://www.onthesnow.com/new-mexico/taos-ski-valley/historical-snowfall?y=2016"
+  ]
+ },
+ {
+  "nome": "Vermont",
+  "neve": [
+   6,
+   7,
+   7,
+   5,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   5
+  ],
+  "profundidade_cm": [
+   51,
+   66,
+   74,
+   56,
+   30,
+   null,
+   null,
+   null,
+   null,
+   null,
+   38,
+   43
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "periodo": "início/meados de nov (Killington) → abr (Killington até mai)",
+  "km": 180,
+  "topo": 1339,
+  "neve_anual_cm": 550,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Killington abre no início de nov e vai até maio com neve artificial; frio e gelo; melhor fev–mar.",
+  "fontes": [
+   "https://www.onthesnow.com/vermont/killington-resort/historical-snowfall.html",
+   "https://www.onthesnow.com/vermont/stowe-mountain-resort/historical-snowfall.html?y=2015"
+  ]
+ },
+ {
+  "nome": "Alasca no inverno",
+  "neve": [
+   6,
+   6,
+   7,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   4
+  ],
+  "profundidade_cm": [
+   80,
+   100,
+   120,
+   120,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   20,
+   50
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov/início de dez → fim de abr",
+  "km": 40,
+  "topo": 840,
+  "neve_anual_cm": 1100,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Muita neve no alto (16 m/ano no topo) mas base baixa e maritima; dias curtos em dez–jan; mar–abr melhores.",
+  "fontes": [
+   "https://www.onthesnow.com/alaska/alyeska-resort/historical-snowfall.html",
+   "https://www.alyeskaresort.com/wp-content/uploads/2025/10/alyeska-resort-winter-mountain-facts.pdf"
+  ]
+ },
+ {
+  "nome": "Banff e Rochosas canadenses",
+  "neve": [
+   7,
+   7,
+   8,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   6
+  ],
+  "profundidade_cm": [
+   132,
+   145,
+   178,
+   188,
+   170,
+   null,
+   null,
+   null,
+   null,
+   null,
+   79,
+   109
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "periodo": "início de nov → fim de mai (Sunshine)",
+  "km": 230,
+  "topo": 2730,
+  "neve_anual_cm": 600,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Temporada longa: Sunshine e Lake Louise abrem no início de nov; Sunshine vai até ~fim de mai. Jan muito frio.",
+  "fontes": [
+   "https://www.onthesnow.com/alberta/sunshine-village/historical-snowfall.html",
+   "https://opensnow.com/news/post/skibig3-snow-is-all-about-quality-consistency"
+  ]
+ },
+ {
+  "nome": "Almaty e Shymbulak",
+  "neve": [
+   7,
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   5
+  ],
+  "profundidade_cm": [
+   80,
+   100,
+   110,
+   80,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   20,
+   60
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → meados de abr",
+  "km": 20,
+  "topo": 3200,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Neve seca e fria a 3200 m, mas pouca queda; melhor jan–mar. Abre no fim de novembro com neve artificial.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Shymbulak",
+   "https://peakvisor.com/ski/kazakhstan/almaty-province/shymbulak/live",
+   "https://eurasia.travel/kazakhstan/almaty/shymbulak-ski-resort/"
+  ]
+ },
+ {
+  "nome": "Gulmarg",
+  "neve": [
+   9,
+   9,
+   7,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   180,
+   220,
+   180,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   80
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "meados de dez → meados/fim de mar",
+  "km": 25,
+  "topo": 3980,
+  "neve_anual_cm": 1100,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Pó profundo no Apharwat em jan–fev; dezembro pode ser magro e em março a parte baixa fica falhada. Pouca pista marcada.",
+  "fontes": [
+   "https://www.powderhounds.com/other/india/gulmarg/ski-resort.aspx",
+   "https://opensnow.com/news/post/trip-report-skiing-gulmarg-kashmir",
+   "https://krdo.com/news/2024/02/20/after-a-slow-start-to-the-season-asias-highest-ski-resort-is-covered-in-snow-heres-what-awaits-visitors/"
+  ]
+ },
+ {
+  "nome": "Auli",
+  "neve": [
+   4,
+   5,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "profundidade_cm": [
+   40,
+   60,
+   40,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "temporada": [
+   1,
+   2,
+   3
+  ],
+  "periodo": "jan → início de mar (instável)",
+  "km": 3,
+  "topo": 3050,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "baixa",
+  "nota": "Uma pista de ~3 km; neve irregular e sensível a chuva/calor. Melhor fim de jan a fev.",
+  "fontes": [
+   "https://trekgo.in/blog/skiing-in-auli-uttarakhand-complete-guide",
+   "https://www.freeride.com/ski-resorts/auli/",
+   "https://www.trawell.in/uttarakhand/auli/auli-ski-resort"
+  ]
+ },
+ {
+  "nome": "Harbin e Yabuli",
+  "neve": [
+   6,
+   6,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   5
+  ],
+  "profundidade_cm": [
+   60,
+   60,
+   50,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   30,
+   50
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "meados de nov → fim de mar",
+  "km": 35,
+  "topo": 1375,
+  "neve_anual_cm": 100,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Frio extremo e pouca neve natural: base quase toda artificial, firme. Domínio médio (~35 km).",
+  "fontes": [
+   "https://www.chinahighlights.com/harbin/attraction/yabuli-skiing-center.htm",
+   "https://en.people.cn/n3/2025/1111/c90000-20388979.html",
+   "https://skiresort.info/ski-resort/yabuli"
+  ]
+ },
+ {
+  "nome": "Altay e Hemu",
+  "neve": [
+   9,
+   9,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   8
+  ],
+  "profundidade_cm": [
+   130,
+   150,
+   160,
+   130,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   60,
+   100
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de nov → meados de abr",
+  "km": 70,
+  "topo": 2779,
+  "neve_anual_cm": 500,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Provavelmente a estação com mais neve da China: pó seco e frio de dez a mar. Além das pistas, 38 km de rotas.",
+  "fontes": [
+   "https://www.powderhounds.com/other/xinjiang/jikepulin/skiing.aspx",
+   "https://www.skiresort.info/ski-resort/jikepulin-hemu",
+   "https://unofficialnetworks.com/2026/01/07/chinese-ski-resort-powder-destination/"
+  ]
+ },
+ {
+  "nome": "Niseko e Rusutsu",
+  "neve": [
+   10,
+   10,
+   8,
+   5,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   7
+  ],
+  "profundidade_cm": [
+   250,
+   300,
+   320,
+   250,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   150
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → início de mai (Hirafu/Annupuri)",
+  "km": 93,
+  "topo": 1188,
+  "neve_anual_cm": 1500,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Pó lendário jan–fev, ~15 m de neve por ano. Hanazono e Village fecham em abril; Hirafu/Annupuri seguem até o início de maio.",
+  "fontes": [
+   "https://snowstash.com/japan/hokkaido/niseko",
+   "https://japanskiexperience.com/blog/niseko-united-opening-dates/",
+   "https://www.skiresort.info/ski-resort/niseko-united-annupuri-grand-hirafu-hanazono-niseko-village/"
+  ]
+ },
+ {
+  "nome": "Hakuba e Nozawa Onsen",
+  "neve": [
+   9,
+   9,
+   7,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  "profundidade_cm": [
+   200,
+   260,
+   260,
+   180,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   100
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → início de mai (Happo-One)",
+  "km": 175,
+  "topo": 1831,
+  "neve_anual_cm": 1100,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Neve pesada e abundante jan–fev; março ainda bom em cima. Em abril sobra neve de primavera nas partes altas.",
+  "fontes": [
+   "https://www.onthesnow.com/nagano/hakuba-valley/ski-resort",
+   "https://snowstash.com/japan/chubu/happo-one",
+   "https://www.hakubavalley.com/info_en/6277/"
+  ]
+ },
+ {
+  "nome": "Furano e Kiroro",
+  "neve": [
+   10,
+   10,
+   8,
+   5,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
+  "profundidade_cm": [
+   200,
+   260,
+   280,
+   220,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   120
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "fim de nov → início de mai",
+  "km": 52,
+  "topo": 1209,
+  "neve_anual_cm": 1100,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Pó muito seco em Furano (~7,5 m/ano) e muito fundo em Kiroro (~15 m/ano). Ótimo de jan a mar; os dois vão até o início de maio.",
+  "fontes": [
+   "https://www.japan-guide.com/e/e6830.html",
+   "https://www.onthesnow.com/hokkaido/kiroro/ski-resort",
+   "https://www.onthesnow.com/hokkaido/furano-ski-resort/ski-resort"
+  ]
+ },
+ {
+  "nome": "Myoko e Shiga Kogen",
+  "neve": [
+   9,
+   10,
+   8,
+   5,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  "profundidade_cm": [
+   220,
+   300,
+   300,
+   200,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   100
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "meados de dez → início de mai (Shiga)",
+  "km": 140,
+  "topo": 2307,
+  "neve_anual_cm": 1300,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Myoko leva ~14 m de neve por ano (pó pesado). Shiga é alto (2307 m), tem ~80 km e neve seca até o início de maio.",
+  "fontes": [
+   "https://www.powderhounds.com/japan/honshu/shiga-kogen/ski-resort.aspx",
+   "https://www.powderhounds.com/japan/honshu/myoko-kogen/ski-resort.aspx",
+   "https://www.japan.travel/en/sports/snow/top-recommendations/shiga-kogen/?language=en-eu"
+  ]
+ },
+ {
+  "nome": "Zao e Appi",
+  "neve": [
+   8,
+   9,
+   7,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "profundidade_cm": [
+   150,
+   200,
+   200,
+   120,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   70
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "periodo": "início de dez → início de mai (Zao)",
+  "km": 93,
+  "topo": 1661,
+  "neve_anual_cm": 900,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Zao (~50 km, monstros de gelo em fev) e Appi (~43 km) somam ~93 km. Neve boa de jan a mar; Appi às vezes fecha no fim de março.",
+  "fontes": [
+   "https://www.zao-spa.or.jp/english/ski",
+   "https://www.skiresort.info/ski-resort/zao-onsen",
+   "https://www.skiresort.info/ski-resort/appi-kogen/slope-offering"
+  ]
+ },
+ {
+  "nome": "Pyeongchang e Jeongseon",
+  "neve": [
+   6,
+   6,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   4
+  ],
+  "profundidade_cm": [
+   60,
+   70,
+   50,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   40
+  ],
+  "temporada": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "fim de nov → fim de mar",
+  "km": 58,
+  "topo": 1458,
+  "neve_anual_cm": 250,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Inverno seco: neve quase toda artificial, firme e gelada. Yongpyong ~29 km + High1 ~29 km. Melhor jan–fev.",
+  "fontes": [
+   "https://www.yongpyong.co.kr/eng/skiNboard/overview.do",
+   "https://www.skiresort.info/ski-resort/high1-resort/test-result/slope-offering/",
+   "https://korea.stripes.com/travel/korea-ski-resorts.html"
+  ]
+ },
+ {
+  "nome": "Santiago do Chile e Valle Nevado",
+  "neve": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   7,
+   8,
+   6,
+   2,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   60,
+   120,
+   150,
+   130,
+   60,
+   null,
+   null
+  ],
+  "temporada": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "periodo": "meados de jun → fim de set",
+  "km": 140,
+  "topo": 3670,
+  "neve_anual_cm": 450,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Tres Valles + Portillo: neve seca e sol forte; a melhor fase é jul–ago. Varia muito de ano para ano. Valle Nevado às vezes chega a outubro.",
+  "fontes": [
+   "https://chile.travel/en/blog/snow-season-begins-in-chile-when-the-ski-resorts-near-santiago-open/",
+   "https://www.onthesnow.com/chile/projected-closing",
+   "https://www.skiresort.info/ski-resort/valle-nevado/snow-report"
+  ]
+ },
+ {
+  "nome": "Corralco e Araucanía",
+  "neve": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   8,
+   9,
+   8,
+   4,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   80,
+   150,
+   220,
+   220,
+   150,
+   null,
+   null
+  ],
+  "temporada": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "periodo": "meados de jun → meados de out",
+  "km": 60,
+  "topo": 2500,
+  "neve_anual_cm": 800,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Vulcões no sul do Chile com muita neve; ago–set é o auge. Corralco costuma ir até meados de outubro, Chillán fecha antes.",
+  "fontes": [
+   "https://www.skiresort.info/ski-resort/corralco",
+   "https://powderquest.com/ski-resorts/corralco",
+   "https://www.onthesnow.com/chile/nevados-de-chillan/ski-resort"
+  ]
+ },
+ {
+  "nome": "Bariloche e San Martín de los Andes",
+  "neve": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   7,
+   8,
+   6,
+   2,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   100,
+   140,
+   120,
+   60,
+   null,
+   null
+  ],
+  "temporada": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "periodo": "fim de jun → fim de set",
+  "km": 140,
+  "topo": 2100,
+  "neve_anual_cm": 500,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Catedral é grande (~100–120 km), mas a base é baixa (1030 m) e a neve embaixo é úmida. Melhor jul–ago.",
+  "fontes": [
+   "https://www.welcomeargentina.com/catedral/pistas.html",
+   "https://onthesnow.com/argentina/cerro-catedral-alta-patagonia/ski-resort",
+   "https://www.onthesnow.com/argentina/chapelco/resort-photos-id529618--cerro-chapelco.html"
+  ]
+ },
+ {
+  "nome": "Las Leñas e Mendoza",
+  "neve": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   7,
+   8,
+   6,
+   1,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   50,
+   110,
+   150,
+   130,
+   null,
+   null,
+   null
+  ],
+  "temporada": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "periodo": "meados de jun → fim de set",
+  "km": 70,
+  "topo": 3430,
+  "neve_anual_cm": 500,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Las Leñas tem neve seca e grande desnível, mas varia muito de ano para ano. Penitentes ficou fechado ~7 anos e só reabriu em 2026.",
+  "fontes": [
+   "https://www.welcomeargentina.com/laslenas/pistas.html",
+   "https://www.losandes.com.ar/sociedad/tras-7-anos-reabre-los-penitentes-un-dia-medios-gratis-mendocinos-donde-retirar-los-pases-n6000969",
+   "https://www.skiinfo.fr/argentine/las-lenas/station-de-ski"
+  ]
+ },
+ {
+  "nome": "Cerro Bayo e La Hoya",
+  "neve": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   6,
+   7,
+   6,
+   2,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   30,
+   80,
+   120,
+   110,
+   50,
+   null,
+   null
+  ],
+  "temporada": [
+   7,
+   8,
+   9
+  ],
+  "periodo": "início de jul → fim de set",
+  "km": 34,
+  "topo": 2075,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "baixa",
+  "nota": "Estações pequenas: Cerro Bayo ~12 km, topo 1730 m; La Hoya ~22 km. Junho e outubro dependem do ano.",
+  "fontes": [
+   "https://www.welcomeargentina.com/lahoya/pistas.html",
+   "https://skiresort.info/ski-resort/cerro-bayo",
+   "https://www.freeride.com/ski-resorts/la-hoya/"
+  ]
+ },
+ {
+  "nome": "Ushuaia no inverno",
+  "neve": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   7,
+   8,
+   7,
+   3,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   50,
+   90,
+   120,
+   120,
+   80,
+   null,
+   null
+  ],
+  "temporada": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "periodo": "fim de jun → início de out",
+  "km": 35,
+  "topo": 1057,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Cerro Castor tem neve fria e seca por causa da latitude, além de 12 km com neve artificial. Melhor ago–set; fecha no início de outubro.",
+  "fontes": [
+   "https://skiresort.info/ski-resort/cerro-castor",
+   "https://www.welcomeargentina.com/castor/index.html",
+   "https://www.lanacion.com.ar/lifestyle/cerro-castor-claves-para-planificar-las-vacaciones-de-invierno-perfectas-nid30062023/"
+  ]
+ },
+ {
+  "nome": "Ruapehu e Tongariro",
+  "neve": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   6,
+   7,
+   8,
+   6,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   100,
+   150,
+   200,
+   200,
+   null,
+   null
+  ],
+  "temporada": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "periodo": "meados de jun → fim de out (Tūroa)",
+  "km": 45,
+  "topo": 2322,
+  "neve_anual_cm": 400,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Vulcão com temporada longa: set–out costuma ter a base mais funda, com neve de primavera. Muito vento e neblina.",
+  "fontes": [
+   "https://www.pureturoa.nz/news-articles/turoa-opening-dates-2026",
+   "https://help.whakapapa.com/portal/en/kb/articles/when-is-the-winter-2026-season",
+   "https://www.onthesnow.com/new-zealand/turoa/season-passes.html"
+  ]
+ },
+ {
+  "nome": "Snowy Mountains",
+  "neve": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   6,
+   7,
+   6,
+   2,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   35,
+   75,
+   120,
+   130,
+   100,
+   null,
+   null
+  ],
+  "temporada": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "periodo": "início/meados de jun → início de out",
+  "km": 117,
+  "topo": 2037,
+  "neve_anual_cm": 200,
+  "verao": false,
+  "confianca": "alta",
+  "nota": "Perisher (~65 km) + Thredbo (~52 km). A base é mais funda em ago–set; junho depende de neve artificial.",
+  "fontes": [
+   "https://www.onthesnow.com/australia/perisher/historical-snowfall",
+   "https://www.onthesnow.com/australia/thredbo-alpine-resort/historical-snowfall.html",
+   "https://snowbrains.com/australian-ski-resorts-compared/"
+  ]
+ },
+ {
+  "nome": "Falls Creek e Mt Buller",
+  "neve": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   5,
+   6,
+   5,
+   1,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   25,
+   60,
+   100,
+   100,
+   null,
+   null,
+   null
+  ],
+  "temporada": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "periodo": "início/meados de jun → fim de set",
+  "km": 80,
+  "topo": 1805,
+  "neve_anual_cm": 150,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Montanha baixa (topo ~1800 m) com pouca neve natural; ago é o auge. Fora disso depende muito de neve artificial.",
+  "fontes": [
+   "https://EN.wikipedia.com/wiki/Falls_Creek,_Victoria",
+   "https://www.onthesnow.com/australia/mt-buller/season-passes.html",
+   "https://www.onthesnow.com/australia/falls-creek-alpine-resort/ski-resort.html"
+  ]
+ },
+ {
+  "nome": "Afriski e Montanhas Maluti",
+  "neve": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   0,
+   0,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   30,
+   50,
+   40,
+   null,
+   null,
+   null,
+   null
+  ],
+  "temporada": [
+   6,
+   7,
+   8
+  ],
+  "periodo": "meados de jun → fim de ago",
+  "km": 2,
+  "topo": 3222,
+  "neve_anual_cm": 50,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Só ~1,8 km de pista, quase tudo neve artificial. Experiência curiosa, mas pouco esqui.",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Afriski",
+   "https://www.skiresort.info/ski-resort/afriski-mountain-resort",
+   "https://snowbrains.com/afriski-lesotho-to-open-for-2026-winter/"
+  ]
+ },
+ {
+  "nome": "Pequim e Xangai",
+  "neve": [
+   6,
+   6,
+   5,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   5
+  ],
+  "profundidade_cm": [
+   60,
+   70,
+   60,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   30,
+   50
+  ],
+  "temporada": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "periodo": "início/meados de nov → fim de mar",
+  "km": 90,
+  "topo": 2160,
+  "neve_anual_cm": 100,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Chongli (Wanlong ~37 km, Thaiwoo ~30, Genting ~16) é frio e seco, com neve quase toda artificial. Melhor jan–fev.",
+  "fontes": [
+   "https://skiasia.com/guides/ski-resorts-near-beijing/",
+   "https://skiresort.info/ski-resort/genting-resort-secret-garden",
+   "https://english.beijing.gov.cn/consuminginbeijing/onlyinbeijing/iceandsnow/updatesoficeandsnow/202411/t20241119_3944968.html"
+  ]
+ },
+ {
+  "nome": "Queenstown e Ilha Sul",
+  "neve": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   6,
+   8,
+   7,
+   3,
+   0,
+   0
+  ],
+  "profundidade_cm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   40,
+   80,
+   120,
+   130,
+   100,
+   null,
+   null
+  ],
+  "temporada": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "periodo": "meados de jun → início/meados de out",
+  "km": 120,
+  "topo": 2086,
+  "neve_anual_cm": 300,
+  "verao": false,
+  "confianca": "media",
+  "nota": "Melhor em ago–set. Treble Cone depende mais de neve natural e abre por último; Remarkables e Mt Hutt vão até ~10 de outubro.",
+  "fontes": [
+   "https://www.queenstownnz.co.nz/stories/post/your-guide-to-the-2026-queenstown-ski-season/",
+   "https://cardrona-treblecone.com/blog/new-zealand-ski-season",
+   "https://au.j2ski.com/australasian_ski_resorts/New_Zealand/ski_area_opening_dates.html"
+  ]
+ }
+]
