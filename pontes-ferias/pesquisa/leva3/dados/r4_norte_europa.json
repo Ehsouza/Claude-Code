@@ -1,0 +1,695 @@
+[
+ {
+  "name": "Heidelberg e Rota Romântica",
+  "country": "Alemanha",
+  "lat": 49.6,
+  "lon": 9.6,
+  "fh": 2.1,
+  "tags": "cn",
+  "hi": [
+   5,
+   7,
+   12,
+   16,
+   20,
+   24,
+   26,
+   26,
+   21,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   9,
+   11,
+   11,
+   11,
+   10,
+   8,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Castelo em ruínas sobre o Neckar e as cidades muradas de Rothenburg e Dinkelsbühl pela Rota Romântica.",
+  "risk": [],
+  "iata": "FRA",
+  "price": 90,
+  "eclipse": [
+   "p",
+   48,
+   0,
+   "11:08",
+   47
+  ],
+  "alias": "heidelberg romantische strasse romantic road rothenburg wurzburg",
+  "guide": {
+   "sobre": "Heidelberg é a cidade universitária mais antiga da Alemanha, com um castelo vermelho em ruínas sobre o rio Neckar. A Rota Romântica liga Würzburg a Füssen passando por vilas medievais intactas como Rothenburg ob der Tauber, Dinkelsbühl e Nördlingen.",
+   "fazer": [
+    "Castelo de Heidelberg: ruínas renascentistas e o barril gigante de vinho",
+    "Caminho dos Filósofos: trilha na margem norte com a vista clássica da cidade",
+    "Residência de Würzburg: palácio barroco com afresco de Tiepolo, UNESCO",
+    "Rothenburg ob der Tauber: volta completa pela muralha e ronda do vigia noturno",
+    "Nördlingen: cidade circular dentro de uma cratera de meteorito, suba à torre Daniel"
+   ],
+   "comer": [
+    "Schneeball: bola de massa frita com açúcar, típica de Rothenburg",
+    "Schäufele: paleta de porco assada com pele crocante, da Francônia",
+    "Vinho da Francônia: Silvaner servido na garrafa achatada Bocksbeutel"
+   ],
+   "dias": "5 a 6 dias: 2 em Heidelberg, 1 em Würzburg e 2 ou 3 descendo a rota por Rothenburg, Dinkelsbühl e Nördlingen.",
+   "base": "Altstadt de Heidelberg e uma noite dentro das muralhas de Rothenburg.",
+   "mover": "Carro alugado em Frankfurt é o ideal para a rota; Heidelberg e Würzburg têm trem direto.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Durmam dentro das muralhas de Rothenburg: depois das 17h os ônibus de excursão vão embora e a cidade fica vazia. Em dezembro os mercados de Natal são lindos.",
+   "wiki": [
+    "Heidelberg",
+    "Rothenburg ob der Tauber",
+    "Würzburg"
+   ]
+  }
+ },
+ {
+  "name": "Nuremberg e Bamberg",
+  "country": "Alemanha",
+  "lat": 49.6,
+  "lon": 11.0,
+  "fh": 2.2,
+  "tags": "c",
+  "hi": [
+   3,
+   5,
+   10,
+   15,
+   19,
+   23,
+   25,
+   25,
+   20,
+   14,
+   8,
+   4
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   9,
+   11,
+   11,
+   11,
+   10,
+   8,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Castelo imperial, mercado de Natal famoso e a cerveja defumada da Bamberg medieval, a 45 min de trem.",
+  "risk": [],
+  "iata": "NUE",
+  "price": 100,
+  "eclipse": [
+   "p",
+   46,
+   0,
+   "11:10",
+   49
+  ],
+  "alias": "nurnberg nuremberga nuernberg bamberg franconia",
+  "guide": {
+   "sobre": "Nuremberg foi cidade imperial do Sacro Império, com castelo, muralhas e igrejas góticas, e também palco dos comícios nazistas e do tribunal do pós-guerra. Bamberg, a 45 min, é uma cidade medieval quase intacta, patrimônio da UNESCO, com cervejarias que fazem a Rauchbier defumada.",
+   "fazer": [
+    "Kaiserburg: castelo imperial no alto da cidade velha",
+    "Centro de Documentação: museu no antigo campo de comícios nazistas",
+    "Sala 600: tribunal dos Julgamentos de Nuremberg",
+    "Altes Rathaus de Bamberg: prefeitura pintada no meio do rio Regnitz",
+    "Schlenkerla: taverna histórica da cerveja defumada em Bamberg"
+   ],
+   "comer": [
+    "Nürnberger Rostbratwurst: linguicinhas grelhadas servidas de seis em seis",
+    "Lebkuchen: pão de mel de Nuremberg, sobretudo no Natal",
+    "Rauchbier: cerveja defumada de Bamberg, com Schäufele"
+   ],
+   "dias": "3 a 4 dias: 2 em Nuremberg e 1 ou 2 em Bamberg, com tarde em alguma cervejaria de vila da Francônia.",
+   "base": "Cidade velha de Nuremberg, perto da Hauptmarkt; em Bamberg, a Inselstadt.",
+   "mover": "A pé nas cidades velhas; trem regional Nuremberg–Bamberg a cada 30 min.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Christkindlesmarkt de Nuremberg vai do fim de novembro ao Natal e lota nos fins de semana: prefiram ir num dia de semana. O Bayern-Ticket cobre um dia de trem regional para até 5 pessoas.",
+   "wiki": [
+    "Nuremberga",
+    "Bamberg"
+   ]
+  }
+ },
+ {
+  "name": "Lago de Constança",
+  "country": "Alemanha",
+  "lat": 47.6,
+  "lon": 9.4,
+  "fh": 1.8,
+  "tags": "cn",
+  "hi": [
+   4,
+   6,
+   11,
+   15,
+   19,
+   23,
+   25,
+   25,
+   20,
+   14,
+   8,
+   4
+  ],
+  "rain": [
+   10,
+   9,
+   11,
+   11,
+   13,
+   13,
+   13,
+   12,
+   10,
+   10,
+   10,
+   11
+  ],
+  "blurb": "Lago entre Alemanha, Áustria e Suíça: Lindau numa ilha, a ilha-jardim de Mainau e vista dos Alpes.",
+  "risk": [],
+  "iata": "ZRH",
+  "price": 110,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "11:08",
+   49
+  ],
+  "alias": "bodensee lake constance konstanz lindau meersburg",
+  "guide": {
+   "sobre": "O Bodensee é um lago enorme na fronteira de três países, com cidades antigas na margem, vinhedos e os Alpes ao fundo. É um destino de barco, bicicleta e banho de lago no verão, com Konstanz, Lindau e Meersburg como bases.",
+   "fazer": [
+    "Lindau: cidade velha numa ilha com o farol e o leão do porto",
+    "Ilha de Mainau: jardins de flores e palmeiras, com borboletário",
+    "Meersburg: castelo medieval habitado e vinhedos sobre o lago",
+    "Palafitas de Unteruhldingen: aldeias pré-históricas reconstruídas, UNESCO",
+    "Zeppelin Museum em Friedrichshafen: dirigíveis, com voo de zepelim opcional"
+   ],
+   "comer": [
+    "Felchen: peixe branco do lago, grelhado ou na manteiga",
+    "Käsespätzle: massinha caseira com queijo e cebola frita",
+    "Vinho de Meersburg: Müller-Thurgau e Spätburgunder locais"
+   ],
+   "dias": "4 a 5 dias: Konstanz e Mainau, Meersburg de ferry, Lindau e um dia na margem suíça ou em Bregenz.",
+   "base": "Konstanz (maior e com trem de Zurique) ou Lindau.",
+   "mover": "Trem de Zurique a Konstanz em 1h15; ferries ligam todas as cidades do lago e o Bodensee-Ticket cobre barcos e trens.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A ciclovia de 260 km em volta do lago é plana e bem sinalizada: dá para fazer trechos e voltar de barco. Os barcos têm horário reduzido de novembro a março.",
+   "wiki": [
+    "Lago de Constança",
+    "Lindau",
+    "Konstanz"
+   ]
+  }
+ },
+ {
+  "name": "Leipzig",
+  "country": "Alemanha",
+  "lat": 51.34,
+  "lon": 12.37,
+  "fh": 2.6,
+  "tags": "co",
+  "hi": [
+   3,
+   5,
+   10,
+   15,
+   19,
+   23,
+   25,
+   25,
+   20,
+   14,
+   8,
+   4
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   8,
+   9,
+   9,
+   10,
+   9,
+   8,
+   8,
+   9,
+   10
+  ],
+  "blurb": "Cidade de Bach e da revolução pacífica de 1989, com galerias, fábricas viradas ateliês e lagos novos.",
+  "risk": [],
+  "iata": "LEJ",
+  "price": 120,
+  "eclipse": [
+   "p",
+   38,
+   0,
+   "11:13",
+   48
+  ],
+  "alias": "leipzig lipsia saxony",
+  "guide": {
+   "sobre": "Leipzig é a cidade mais dinâmica do leste alemão: berço da Revolução Pacífica que derrubou o Muro, casa de Bach e de Mendelssohn e hoje cheia de artistas em antigas fábricas. É mais barata e menos turística que Berlim, com passagens comerciais cobertas e lagos para nadar no verão.",
+   "fazer": [
+    "Thomaskirche: igreja onde Bach foi cantor e está enterrado, com o coro de meninos",
+    "Nikolaikirche: ponto de partida das manifestações de segunda-feira de 1989",
+    "Spinnerei: antiga fiação de algodão com dezenas de galerias e ateliês",
+    "Monumento da Batalha das Nações: mausoléu gigante com mirante",
+    "Mädlerpassage e Auerbachs Keller: galeria e taverna citada no Fausto de Goethe"
+   ],
+   "comer": [
+    "Leipziger Allerlei: legumes da primavera com lagostins",
+    "Leipziger Lerche: docinho de marzipã e geleia",
+    "Gose: cerveja ácida e salgada típica da cidade"
+   ],
+   "dias": "3 dias: centro e museus, Plagwitz com a Spinnerei e os canais, e um dia de lago ou bate-volta a Dresden.",
+   "base": "Centro (Zentrum) ou Südvorstadt, com bares e cafés.",
+   "mover": "Bonde e S-Bahn; o centro faz-se a pé. Dresden e Berlim a 1h10 de trem.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Se não houver voo direto, voem a Berlim e peguem o ICE (1h15). O Gewandhaus e a Ópera vendem ingressos baratos de última hora para estudantes e no dia.",
+   "wiki": [
+    "Leipzig"
+   ]
+  }
+ },
+ {
+  "name": "Vale do Mosela",
+  "country": "Alemanha",
+  "lat": 49.97,
+  "lon": 7.1,
+  "fh": 1.9,
+  "tags": "cno",
+  "hi": [
+   4,
+   6,
+   11,
+   15,
+   19,
+   22,
+   24,
+   24,
+   20,
+   14,
+   8,
+   5
+  ],
+  "rain": [
+   11,
+   10,
+   10,
+   9,
+   10,
+   10,
+   10,
+   9,
+   9,
+   10,
+   11,
+   12
+  ],
+  "blurb": "Rio em curvas entre vinhedos íngremes de Riesling, vilas de enxaimel, o castelo de Cochem e a romana Trier.",
+  "risk": [],
+  "iata": "LUX",
+  "price": 110,
+  "eclipse": [
+   "p",
+   46,
+   0,
+   "11:06",
+   46
+  ],
+  "alias": "mosel moselle cochem bernkastel trier treveris",
+  "guide": {
+   "sobre": "O Mosela serpenteia entre encostas de vinhedos de Riesling, as mais íngremes da Europa, com vilas de casas enxaimel e castelos. Trier, a cidade mais antiga da Alemanha, tem a Porta Nigra e termas romanas.",
+   "fazer": [
+    "Cochem: Reichsburg no alto e cidade velha à beira do rio",
+    "Bernkastel-Kues: praça de enxaimel e degustação no Vinothek",
+    "Calmont Klettersteig: trilha com escadas e cabos no vinhedo mais íngreme da Europa",
+    "Trier: Porta Nigra, basílica de Constantino e termas imperiais",
+    "Traben-Trarbach: art nouveau e adegas subterrâneas"
+   ],
+   "comer": [
+    "Riesling do Mosela: branco leve e mineral, do seco ao doce",
+    "Flammkuchen ou Zwiebelkuchen: torta de cebola com o vinho novo no outono",
+    "Viez: sidra de maçã da região de Trier"
+   ],
+   "dias": "4 a 5 dias: Trier, depois subir o rio com noites em Bernkastel e Cochem, combinando barco, bicicleta e trilha.",
+   "base": "Bernkastel-Kues ou Cochem, em pousada de vinicultor (Weingut).",
+   "mover": "Carro dá liberdade; sem carro, trem até Cochem e Trier, barcos turísticos de abril a outubro e ônibus nas vilas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Setembro e outubro são época de vindima e festas do vinho em quase toda vila. A ciclovia do Mosela é plana e dá para mandar a bagagem de pousada em pousada.",
+   "wiki": [
+    "Rio Mosela",
+    "Cochem",
+    "Tréveris"
+   ]
+  }
+ },
+ {
+  "name": "Rügen e Báltico",
+  "country": "Alemanha",
+  "lat": 54.43,
+  "lon": 13.55,
+  "fh": 2.5,
+  "tags": "pno",
+  "hi": [
+   2,
+   3,
+   6,
+   11,
+   15,
+   19,
+   22,
+   22,
+   18,
+   13,
+   7,
+   4
+  ],
+  "rain": [
+   10,
+   8,
+   9,
+   7,
+   8,
+   8,
+   10,
+   9,
+   9,
+   10,
+   10,
+   10
+  ],
+  "blurb": "Falésias de giz brancas, faias antigas e balneários de vilas brancas na maior ilha alemã, mais Stralsund.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "BER",
+  "price": 70,
+  "eclipse": [
+   "p",
+   28,
+   0,
+   "11:14",
+   47
+  ],
+  "alias": "rugen ruegen baltic ostsee stralsund binz",
+  "guide": {
+   "sobre": "Rügen é a maior ilha da Alemanha, no mar Báltico, com falésias de giz e florestas de faias pintadas por Caspar David Friedrich. Os balneários de Binz e Sellin têm casas brancas do século XIX e longas praias de areia fina.",
+   "fazer": [
+    "Parque Nacional Jasmund: Königsstuhl e falésias de giz com faias antigas, UNESCO",
+    "Binz: calçadão e vilas brancas da arquitetura balneária",
+    "Sellin: píer histórico com restaurante sobre o mar",
+    "Kap Arkona: faróis e vilarejo de pescadores de Vitt",
+    "Stralsund: cidade hanseática de tijolo e aquário Ozeaneum"
+   ],
+   "comer": [
+    "Fischbrötchen: pão com arenque ou cavala defumada",
+    "Sanddorn: espinheiro-marítimo em suco, geleia e licor",
+    "Rügener Fischsuppe: sopa de peixe do Báltico"
+   ],
+   "dias": "4 a 5 dias: 1 em Stralsund e 3 ou 4 em Rügen entre Binz, Jasmund e Kap Arkona.",
+   "base": "Binz ou Sellin.",
+   "mover": "Trem de Berlim a Binz em 3h30; na ilha, carro ou bicicleta e o trem a vapor Rasender Roland.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A água do Báltico só passa de 18 °C em julho e agosto, que é quando a ilha lota de alemães. Junho e setembro têm dias longos e mais sossego.",
+   "wiki": [
+    "Rügen",
+    "Stralsund"
+   ]
+  }
+ },
+ {
+  "name": "Weimar e Erfurt",
+  "country": "Alemanha",
+  "lat": 50.98,
+  "lon": 11.2,
+  "fh": 2.5,
+  "tags": "co",
+  "hi": [
+   2,
+   4,
+   9,
+   14,
+   18,
+   22,
+   24,
+   24,
+   19,
+   13,
+   7,
+   3
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   8,
+   9,
+   10,
+   10,
+   9,
+   8,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A Weimar de Goethe e da Bauhaus e a medieval Erfurt, com ponte habitada, no coração da Turíngia.",
+  "risk": [],
+  "iata": "BER",
+  "price": 70,
+  "eclipse": [
+   "p",
+   40,
+   0,
+   "11:12",
+   48
+  ],
+  "alias": "weimar erfurt thuringia thuringen wartburg",
+  "guide": {
+   "sobre": "Weimar foi a capital cultural da Alemanha: casas de Goethe e Schiller, a biblioteca rococó e o nascimento da Bauhaus. Erfurt, a 15 min de trem, tem catedral no alto de uma escadaria e a Krämerbrücke, ponte coberta de casas.",
+   "fazer": [
+    "Casa de Goethe: onde o poeta viveu 50 anos, com o museu ao lado",
+    "Biblioteca Duquesa Anna Amalia: salão rococó (ingressos limitados)",
+    "Museu Bauhaus: escola de design que nasceu em Weimar",
+    "Krämerbrücke: ponte medieval com lojas e casas em Erfurt",
+    "Castelo de Wartburg: onde Lutero traduziu a Bíblia, em Eisenach"
+   ],
+   "comer": [
+    "Thüringer Rostbratwurst: linguiça grelhada no carvão com mostarda",
+    "Thüringer Klöße: bolinhos de batata com assado e molho",
+    "Zwiebelmarkt: mercado da cebola de outubro em Weimar"
+   ],
+   "dias": "3 a 4 dias: 2 em Weimar com Buchenwald, 1 em Erfurt e 1 em Eisenach e Wartburg.",
+   "base": "Centro de Weimar ou Altstadt de Erfurt.",
+   "mover": "Trens rápidos: Erfurt fica a 2h de Berlim e 45 min de Leipzig por ICE; Weimar e Eisenach na mesma linha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Reservem online os ingressos da Biblioteca Anna Amalia, que tem cota diária. O memorial do campo de Buchenwald, a 20 min de ônibus, merece meio dia.",
+   "wiki": [
+    "Weimar",
+    "Erfurt"
+   ]
+  }
+ },
+ {
+  "name": "Sylt e Frísia do Norte",
+  "country": "Alemanha",
+  "lat": 54.9,
+  "lon": 8.31,
+  "fh": 2.4,
+  "tags": "pno",
+  "hi": [
+   4,
+   4,
+   6,
+   10,
+   14,
+   17,
+   20,
+   20,
+   17,
+   13,
+   8,
+   5
+  ],
+  "rain": [
+   12,
+   9,
+   10,
+   8,
+   8,
+   9,
+   10,
+   12,
+   12,
+   13,
+   13,
+   13
+  ],
+  "blurb": "Dunas, praias de 40 km, casas de telhado de palha e ostras na ilha mais chique do mar do Norte.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "HAM",
+  "price": 90,
+  "eclipse": [
+   "p",
+   28,
+   0,
+   "11:08",
+   43
+  ],
+  "alias": "sylt westerland kampen list north frisian",
+  "guide": {
+   "sobre": "Sylt é uma ilha longa e estreita no mar do Norte, ligada ao continente só por trem, com dunas altas e praias de areia branca de ponta a ponta. Mistura vilas frísias de telhado de palha, natureza do Mar de Wadden e uma cena gastronômica cara.",
+   "fazer": [
+    "Rotes Kliff em Kampen: falésia vermelha sobre a praia",
+    "Dunas de List: maior duna migratória da Alemanha e porto das ostras",
+    "Keitum: vila frísia com casas de capitães e telhados de palha",
+    "Mar de Wadden: caminhada guiada no leito do mar na maré baixa, UNESCO",
+    "Ellenbogen: ponta norte com faróis e praias quase vazias"
+   ],
+   "comer": [
+    "Ostras de Sylt: criadas em List, provadas no porto",
+    "Fischbrötchen da Gosch: o quiosque de peixe mais famoso da ilha",
+    "Friesentorte: torta de massa folhada com ameixa e creme"
+   ],
+   "dias": "3 a 4 dias: um de bicicleta pelas dunas do norte, um em Keitum e no Wadden, um de praia e sauna.",
+   "base": "Westerland (mais barato) ou Keitum.",
+   "mover": "Trem de Hamburgo a Westerland em 3h pela barragem Hindenburgdamm; na ilha, bicicleta e ônibus.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Mesmo no verão a água fica perto de 17 °C e venta muito: levem corta-vento. As cestas de praia (Strandkorb) se alugam por dia e salvam do vento.",
+   "wiki": [
+    "Sylt"
+   ]
+  }
+ },
+ {
+  "name": "Harz e Quedlinburg",
+  "country": "Alemanha",
+  "lat": 51.8,
+  "lon": 10.75,
+  "fh": 2.5,
+  "tags": "cno",
+  "hi": [
+   2,
+   4,
+   8,
+   13,
+   17,
+   21,
+   23,
+   23,
+   18,
+   13,
+   7,
+   3
+  ],
+  "rain": [
+   11,
+   9,
+   10,
+   9,
+   10,
+   10,
+   10,
+   10,
+   9,
+   9,
+   11,
+   12
+  ],
+  "blurb": "Montanhas de lendas de bruxas, trem a vapor até o Brocken e as 2.000 casas enxaimel de Quedlinburg.",
+  "risk": [],
+  "iata": "BER",
+  "price": 70,
+  "eclipse": [
+   "p",
+   37,
+   0,
+   "11:11",
+   47
+  ],
+  "alias": "harz brocken quedlinburg wernigerode goslar",
+  "guide": {
+   "sobre": "O Harz é a serra mais setentrional da Alemanha, com florestas, minas antigas e o pico Brocken, cenário da noite das bruxas no Fausto. Em volta ficam cidades de enxaimel como Quedlinburg, Wernigerode e Goslar, todas com centro histórico intacto.",
+   "fazer": [
+    "Quedlinburg: mais de 2.000 casas enxaimel e a colegiada, UNESCO",
+    "Brockenbahn: trem a vapor de Wernigerode ao topo do Brocken",
+    "Goslar: cidade imperial e mina de Rammelsberg, UNESCO",
+    "Wernigerode: castelo de contos de fada sobre a cidade",
+    "Bodetal: trilha pelo cânion do rio Bode entre Thale e Treseburg"
+   ],
+   "comer": [
+    "Harzer Käse: queijo pequeno e forte de leite azedo",
+    "Wild: carne de caça de outono com repolho roxo",
+    "Baumkuchen de Salzwedel: bolo em camadas assado no espeto"
+   ],
+   "dias": "4 a 5 dias: 2 em Quedlinburg e Thale, 2 em Wernigerode com o Brocken, e Goslar.",
+   "base": "Quedlinburg ou Wernigerode.",
+   "mover": "Carro é melhor; dá para fazer de trem regional e o trem a vapor HSB liga as cidades.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Na noite de 30 de abril (Walpurgisnacht) as vilas fazem festas de bruxas e lotam. No inverno o Brocken costuma ter neve e o trem a vapor sobe entre árvores brancas.",
+   "wiki": [
+    "Harz",
+    "Quedlinburg"
+   ]
+  }
+ }
+]

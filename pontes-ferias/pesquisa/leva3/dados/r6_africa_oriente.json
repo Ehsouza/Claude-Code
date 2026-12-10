@@ -1,0 +1,690 @@
+[
+ {
+  "name": "Casablanca e Rabat",
+  "country": "Marrocos",
+  "lat": 33.8,
+  "lon": -7.2,
+  "fh": 2.0,
+  "tags": "c",
+  "hi": [
+   18,
+   19,
+   20,
+   21,
+   23,
+   25,
+   27,
+   27,
+   26,
+   24,
+   21,
+   19
+  ],
+  "rain": [
+   7,
+   7,
+   6,
+   6,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   7,
+   8
+  ],
+  "blurb": "Mesquita Hassan II sobre o mar, art déco em Casablanca e a medina e a Kasbah dos Oudayas em Rabat.",
+  "risk": [],
+  "iata": "CMN",
+  "price": 100,
+  "eclipse": [
+   "p",
+   94,
+   0,
+   "09:45",
+   36
+  ],
+  "alias": "casa casablanca rabat dar el beida",
+  "guide": {
+   "sobre": "Casablanca é a metrópole moderna do Marrocos, com uma das maiores mesquitas do mundo sobre o Atlântico e muitos prédios art déco. Rabat, a capital a 1h de trem rápido, é tranquila, limpa e cheia de monumentos à beira do rio Bou Regreg.",
+   "fazer": [
+    "Mesquita Hassan II: visita guiada ao interior e minarete de 210 m sobre o mar",
+    "Boulevard Mohammed V: prédios art déco e o Mercado Central de Casablanca",
+    "Corniche de Ain Diab: orla com praias e pôr do sol",
+    "Kasbah dos Oudayas: vielas azuis e brancas e o Jardim Andaluz em Rabat",
+    "Torre Hassan e Mausoléu Mohammed V: o minarete inacabado do século XII"
+   ],
+   "comer": [
+    "Peixe grelhado do porto: escolhido no balcão e grelhado na hora",
+    "Harira: sopa de tomate, grão e lentilha",
+    "Rfissa: frango com lentilhas e massa folhada desfiada"
+   ],
+   "dias": "4 dias: 2 em Casablanca e 2 em Rabat, com bate-volta a Salé.",
+   "base": "Casablanca no centro (perto do Mercado Central ou Gauthier); Rabat no riad da medina ou no bairro Hassan.",
+   "mover": "Trem Al Boraq ou TNR entre as cidades (1h); bonde nas duas cidades e petit taxi.",
+   "moeda": "Dirham marroquino (MAD)",
+   "lingua": "Árabe e francês; inglês razoável em hotéis.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A Mesquita Hassan II só abre a não muçulmanos em visitas guiadas com horário fixo: chegue cedo. Em Casablanca, exija o taxímetro nos petits taxis vermelhos.",
+   "wiki": [
+    "Casablanca",
+    "Rabat"
+   ]
+  }
+ },
+ {
+  "name": "Ouarzazate e Alto Atlas",
+  "country": "Marrocos",
+  "lat": 31.1,
+  "lon": -7.3,
+  "fh": 2.3,
+  "tags": "no",
+  "hi": [
+   17,
+   19,
+   23,
+   26,
+   30,
+   35,
+   39,
+   38,
+   32,
+   26,
+   21,
+   17
+  ],
+  "rain": [
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   0,
+   1,
+   1,
+   2,
+   2,
+   2
+  ],
+  "blurb": "Kasbahs de barro, Aït Benhaddou, o vale do Dadès e trilhas berberes no Toubkal.",
+  "risk": [],
+  "iata": "RAK",
+  "price": 70,
+  "eclipse": [
+   "p",
+   88,
+   0,
+   "09:47",
+   40
+  ],
+  "alias": "ouarzazate ait benhaddou toubkal imlil dades",
+  "guide": {
+   "sobre": "O Alto Atlas separa Marrakech do deserto, com vilas berberes, o pico Toubkal (4.167 m) e a estrada de Tizi n'Tichka. Do outro lado ficam Ouarzazate, o ksar de Aït Benhaddou e os vales de kasbahs do Dadès e do Todra.",
+   "fazer": [
+    "Aït Benhaddou: ksar de barro patrimônio da Unesco, cenário de Gladiador",
+    "Imlil e vale de Imlil: trilhas entre vilas berberes ao pé do Toubkal",
+    "Gargantas do Todra: paredões de 300 m perto de Tinghir",
+    "Vale do Dadès: estrada em zigue-zague e kasbahs",
+    "Atlas Studios: estúdio de cinema em Ouarzazate"
+   ],
+   "comer": [
+    "Tagine berbere: legumes e carne cozidos no barro",
+    "Medfouna: pão recheado de carne assado na areia",
+    "Chá de menta com amêndoas do Atlas"
+   ],
+   "dias": "5 a 6 dias: 2 em Imlil, 1 em Aït Benhaddou, 2 nos vales do Dadès e Todra.",
+   "base": "Gîte ou kasbah em Imlil, kasbah em Aït Benhaddou e hotel de kasbah no Dadès.",
+   "mover": "Carro alugado em Marrakech ou motorista particular; estrada Tizi n'Tichka com curvas.",
+   "moeda": "Dirham marroquino (MAD)",
+   "lingua": "Árabe, berbere e francês; inglês básico.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "No inverno o Atlas tem neve e o Tizi n'Tichka pode fechar algumas horas: confira antes de sair. Para o Toubkal, guia de montanha é obrigatório.",
+   "wiki": [
+    "Ouarzazate",
+    "Aït Benhaddou",
+    "Toubkal"
+   ]
+  }
+ },
+ {
+  "name": "Dakhla",
+  "country": "Marrocos",
+  "lat": 23.7,
+  "lon": -15.95,
+  "fh": 5.0,
+  "tags": "pno",
+  "hi": [
+   24,
+   25,
+   25,
+   25,
+   26,
+   26,
+   27,
+   28,
+   29,
+   28,
+   26,
+   25
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  "blurb": "Laguna de kitesurf entre o Saara e o Atlântico, ostras e dunas brancas sem gente.",
+  "risk": [],
+  "iata": "VIL",
+  "price": 250,
+  "eclipse": [
+   "p",
+   68,
+   0,
+   "09:35",
+   25
+  ],
+  "alias": "dakhla ad dakhla villa cisneros",
+  "guide": {
+   "sobre": "Dakhla é uma península no Saara Ocidental com uma laguna rasa de 40 km e vento quase todo dia, um dos melhores lugares do mundo para kitesurf. Fora o vento, há dunas brancas, ostras baratíssimas e um ritmo de fim de mundo.",
+   "fazer": [
+    "Laguna de Dakhla: aulas de kitesurf e wingfoil em água rasa",
+    "Duna Branca: banco de areia na laguna na maré baixa",
+    "Ponta de Dragon: piscina natural e spot de kite de onda",
+    "Fontes termais de Asmaa: banho quente no deserto",
+    "Passeio de barco: flamingos e golfinhos na laguna"
+   ],
+   "comer": [
+    "Ostras de Dakhla: de criação na laguna, a preço de banana",
+    "Peixe grelhado do porto de Dakhla",
+    "Chá saharaui: três copos, cada um mais doce"
+   ],
+   "dias": "5 a 7 dias num kite camp, com 1 dia de passeio pela laguna.",
+   "base": "Kite camps à beira da laguna (Dakhla Attitude, Westpoint) a 20 a 30 km da cidade.",
+   "mover": "Traslado do camp e táxis; não há transporte público útil.",
+   "moeda": "Dirham marroquino (MAD)",
+   "lingua": "Árabe hassaniya e francês; inglês nos kite camps.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O território é disputado (Saara Ocidental) mas é calmo para turistas; voos via Casablanca. Vento mais constante de abril a setembro, e a água é fria (18 a 21°C): leve neoprene.",
+   "wiki": [
+    "Dakhla"
+   ]
+  }
+ },
+ {
+  "name": "Ifrane e Médio Atlas",
+  "country": "Marrocos",
+  "lat": 33.53,
+  "lon": -5.11,
+  "fh": 1.8,
+  "tags": "no",
+  "hi": [
+   9,
+   10,
+   13,
+   16,
+   20,
+   26,
+   31,
+   31,
+   25,
+   19,
+   13,
+   10
+  ],
+  "rain": [
+   9,
+   9,
+   9,
+   9,
+   7,
+   3,
+   1,
+   1,
+   3,
+   6,
+   9,
+   9
+  ],
+  "blurb": "A Suíça marroquina: cedros com macacos, lagos, neve no inverno e Meknès e Volubilis a 1h.",
+  "risk": [],
+  "iata": "FEZ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   97,
+   0,
+   "09:48",
+   39
+  ],
+  "alias": "ifrane azrou meknes volubilis",
+  "guide": {
+   "sobre": "Ifrane é uma cidade de chalés de telhado inclinado a 1.650 m no Médio Atlas, com neve no inverno e florestas de cedros onde vivem macacos-de-gibraltar. A região combina com a cidade imperial de Meknès e as ruínas romanas de Volubilis.",
+   "fazer": [
+    "Floresta de cedros de Azrou: cedro Gouraud e macacos-de-gibraltar",
+    "Lagos Dayet Aoua e Afenourir: trilhas e aves aquáticas",
+    "Volubilis: mosaicos romanos patrimônio da Unesco",
+    "Meknès: portão Bab Mansour e celeiros de Moulay Ismail",
+    "Moulay Idriss Zerhoun: cidade santa na encosta, com mirante"
+   ],
+   "comer": [
+    "Truta do Médio Atlas: grelhada nos restaurantes de lago",
+    "Mechoui: cordeiro assado inteiro",
+    "Mel e azeite de Meknès"
+   ],
+   "dias": "4 dias: 2 em Ifrane e Azrou, 2 em Meknès com Volubilis e Moulay Idriss.",
+   "base": "Hotel em Ifrane e riad na medina de Meknès.",
+   "mover": "Carro alugado em Fez; grand taxis entre as cidades.",
+   "moeda": "Dirham marroquino (MAD)",
+   "lingua": "Árabe, berbere e francês; inglês básico.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "De dezembro a fevereiro costuma nevar em Ifrane e na estação de Michlifen: leve casaco de verdade. Não alimente os macacos com qualquer coisa vendida na estrada.",
+   "wiki": [
+    "Ifrane",
+    "Volubilis",
+    "Meknès"
+   ]
+  }
+ },
+ {
+  "name": "Asilah e Larache",
+  "country": "Marrocos",
+  "lat": 35.47,
+  "lon": -6.03,
+  "fh": 1.8,
+  "tags": "pco",
+  "hi": [
+   17,
+   17,
+   19,
+   20,
+   22,
+   25,
+   27,
+   28,
+   27,
+   24,
+   20,
+   18
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   7,
+   4,
+   1,
+   0,
+   0,
+   2,
+   6,
+   9,
+   10
+  ],
+  "blurb": "Medina branca com murais sobre o Atlântico, praias de Paradise Beach e a antiga Lixus em Larache.",
+  "risk": [],
+  "iata": "TNG",
+  "price": 110,
+  "eclipse": [
+   "t",
+   100,
+   230,
+   "09:47",
+   37
+  ],
+  "alias": "asilah arzila assilah larache lixus",
+  "guide": {
+   "sobre": "Asilah é uma pequena medina branca e azul cercada de muralhas portuguesas, com murais pintados por artistas e praias longas. Larache, a 40 min, tem ar espanhol, mercado de peixe e as ruínas fenícias e romanas de Lixus.",
+   "fazer": [
+    "Medina de Asilah: muralhas portuguesas e murais do festival de agosto",
+    "Paradise Beach (Rmilat): praia selvagem a 30 min de carroça ou 4x4",
+    "Krikia: bastião sobre o mar para o pôr do sol",
+    "Lixus: ruínas fenícias e romanas na colina sobre o rio Loukkos",
+    "Larache: Praça da Libertação e cemitério de Jean Genet"
+   ],
+   "comer": [
+    "Peixe e frutos do mar fritos: no porto de Asilah",
+    "Paella marroquina: herança espanhola em Larache",
+    "Bocadillos e tapas: em bares antigos de Larache"
+   ],
+   "dias": "3 a 4 dias em Asilah, com bate-volta a Larache e Lixus.",
+   "base": "Riad ou casa dentro da medina de Asilah.",
+   "mover": "Trem de Tânger a Asilah (40 min) ou carro; grand taxi até Larache.",
+   "moeda": "Dirham marroquino (MAD)",
+   "lingua": "Árabe, espanhol e francês; inglês básico.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Asilah fica dentro da faixa de totalidade do eclipse de 2 de agosto de 2027: reserve cedo. Em agosto lota com marroquinos e o festival de murais.",
+   "wiki": [
+    "Arzila",
+    "Larache",
+    "Lixus"
+   ]
+  }
+ },
+ {
+  "name": "El Jadida e Oualidia",
+  "country": "Marrocos",
+  "lat": 32.9,
+  "lon": -8.7,
+  "fh": 2.0,
+  "tags": "pno",
+  "hi": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   26,
+   26,
+   26,
+   24,
+   21,
+   19
+  ],
+  "rain": [
+   7,
+   7,
+   6,
+   5,
+   2,
+   0,
+   0,
+   0,
+   1,
+   4,
+   7,
+   7
+  ],
+  "blurb": "Cisterna portuguesa de El Jadida e a laguna de Oualidia, capital das ostras do Marrocos.",
+  "risk": [],
+  "iata": "CMN",
+  "price": 100,
+  "eclipse": [
+   "p",
+   92,
+   0,
+   "09:43",
+   34
+  ],
+  "alias": "el jadida mazagan oualidia",
+  "guide": {
+   "sobre": "El Jadida guarda a antiga Mazagão portuguesa, com muralhas e uma cisterna gótica que parece submersa. Oualidia, 75 km ao sul, é uma laguna calma com praias, flamingos e ostras de criação comidas na beira d'água.",
+   "fazer": [
+    "Cisterna portuguesa: salão de colunas refletido na água",
+    "Cidade portuguesa de Mazagão: muralhas e bastiões",
+    "Laguna de Oualidia: banho em água calma e caiaque",
+    "Parque de ostras de Oualidia: degustação direto do produtor",
+    "Praia de Sidi Bouzid: surf e pôr do sol perto de El Jadida"
+   ],
+   "comer": [
+    "Ostras de Oualidia: com limão, no parque de ostras",
+    "Peixe à chermoula: marinado em coentro e cominho",
+    "Tagine de peixe com batata"
+   ],
+   "dias": "3 a 4 dias: 1 em El Jadida e 2 a 3 em Oualidia.",
+   "base": "Hotel na laguna de Oualidia; riad na cidade portuguesa de El Jadida.",
+   "mover": "Carro desde Casablanca (1h30 até El Jadida); ônibus CTM até El Jadida.",
+   "moeda": "Dirham marroquino (MAD)",
+   "lingua": "Árabe e francês; inglês básico.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Fora do verão Oualidia é quase vazia e barata. A cisterna fecha cedo: vá de manhã.",
+   "wiki": [
+    "El Jadida",
+    "Oualidia"
+   ]
+  }
+ },
+ {
+  "name": "Argel e Tipasa",
+  "country": "Argélia",
+  "lat": 36.75,
+  "lon": 3.06,
+  "fh": 1.3,
+  "tags": "co",
+  "hi": [
+   17,
+   17,
+   19,
+   21,
+   24,
+   28,
+   31,
+   32,
+   29,
+   26,
+   21,
+   18
+  ],
+  "rain": [
+   11,
+   9,
+   9,
+   7,
+   5,
+   2,
+   1,
+   1,
+   4,
+   7,
+   10,
+   12
+  ],
+  "blurb": "Casbá branca sobre a baía, arquitetura colonial francesa e as ruínas romanas de Tipasa no mar.",
+  "risk": [],
+  "iata": "ALG",
+  "price": 150,
+  "eclipse": [
+   "p",
+   99,
+   0,
+   "10:00",
+   50
+  ],
+  "alias": "algiers alger tipaza tipasa",
+  "guide": {
+   "sobre": "Argel desce em anfiteatro até o Mediterrâneo, com a Casbá otomana, bulevares franceses e quase nenhum turista estrangeiro. A 70 km, Tipasa tem ruínas romanas entre pinheiros e pedras à beira do mar.",
+   "fazer": [
+    "Casbá de Argel: vielas, palácios otomanos como Dar Mustapha Pacha",
+    "Notre-Dame d'Afrique: basílica com vista para a baía",
+    "Jardim de Ensaio do Hamma: jardim botânico do século XIX",
+    "Memorial do Mártir (Maqam Echahid) e Museu do Exército",
+    "Tipasa: ruínas romanas sobre o mar e o Mausoléu Real da Mauritânia"
+   ],
+   "comer": [
+    "Couscous argelino: com cordeiro e legumes",
+    "Chorba frik: sopa de trigo verde",
+    "Zlabia e makrout: doces de mel e sêmola"
+   ],
+   "dias": "4 a 5 dias: 3 em Argel e 1 a 2 em Tipasa e Cherchell.",
+   "base": "Centro de Argel (Didouche Mourad ou Hydra).",
+   "mover": "Metrô e bonde em Argel; carro com motorista ou táxi para Tipasa.",
+   "moeda": "Dinar argelino (DZD)",
+   "lingua": "Árabe argelino e francês; inglês fraco.",
+   "fuso": -0.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Precisa de visto, pedido no consulado com antecedência, e a taxa de câmbio informal é bem melhor que a oficial: leve euros em espécie. Evite o sul e as fronteiras.",
+   "wiki": [
+    "Argel",
+    "Tipasa"
+   ]
+  }
+ },
+ {
+  "name": "Tozeur e oásis de montanha",
+  "country": "Tunísia",
+  "lat": 33.92,
+  "lon": 8.13,
+  "fh": 4.0,
+  "tags": "no",
+  "hi": [
+   16,
+   19,
+   23,
+   27,
+   32,
+   37,
+   41,
+   40,
+   35,
+   29,
+   22,
+   17
+  ],
+  "rain": [
+   2,
+   2,
+   2,
+   2,
+   1,
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2
+  ],
+  "blurb": "Palmeiral de Tozeur, cidades de tijolo, oásis de montanha de Chebika e o lago salgado Chott el Jerid.",
+  "risk": [],
+  "iata": "TOE",
+  "price": 250,
+  "eclipse": [
+   "t",
+   100,
+   230,
+   "10:07",
+   54
+  ],
+  "alias": "tozeur nefta chebika tamerza chott el jerid",
+  "guide": {
+   "sobre": "Tozeur é um oásis de 400 mil palmeiras com bairro antigo de tijolos geométricos, porta do Saara tunisiano. Em volta ficam os oásis de montanha de Chebika e Tamerza, o lago salgado Chott el Jerid e cenários de Star Wars.",
+   "fazer": [
+    "Medina Ouled el Hadef: muros de tijolo com desenhos geométricos",
+    "Chebika, Tamerza e Midès: oásis de montanha e cânions",
+    "Chott el Jerid: lago salgado e miragens ao amanhecer",
+    "Ong Jemel e Mos Espa: cenários de Star Wars nas dunas",
+    "Nefta: corbeille, um vale de palmeiras e sufismo"
+   ],
+   "comer": [
+    "Tâmaras deglet nour: as mais famosas da Tunísia",
+    "Mloukhia: cozido verde escuro de corchorus",
+    "Pão de areia: cozido sob a brasa no deserto"
+   ],
+   "dias": "4 dias: Tozeur, oásis de montanha, Chott el Jerid e Nefta.",
+   "base": "Hotel ou casa de hóspedes no palmeiral de Tozeur.",
+   "mover": "4x4 com motorista para oásis e dunas; voos limitados, muitos vão de Túnis de carro (6h).",
+   "moeda": "Dinar tunisiano (TND)",
+   "lingua": "Árabe e francês; inglês básico.",
+   "fuso": -0.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Fica na faixa de totalidade do eclipse de 2027, mas em agosto faz 40°C. Melhor época: outubro a abril.",
+   "wiki": [
+    "Tozeur",
+    "Nefta",
+    "Chott el Djerid"
+   ]
+  }
+ },
+ {
+  "name": "Kairouan e El Jem",
+  "country": "Tunísia",
+  "lat": 35.68,
+  "lon": 10.1,
+  "fh": 1.8,
+  "tags": "co",
+  "hi": [
+   16,
+   17,
+   19,
+   22,
+   26,
+   31,
+   34,
+   34,
+   31,
+   26,
+   21,
+   17
+  ],
+  "rain": [
+   5,
+   5,
+   5,
+   4,
+   3,
+   1,
+   0,
+   1,
+   3,
+   4,
+   4,
+   5
+  ],
+  "blurb": "Grande Mesquita de Kairouan, o Coliseu de El Jem e os mosaicos de Sousse e Monastir.",
+  "risk": [],
+  "iata": "MIR",
+  "price": 150,
+  "eclipse": [
+   "p",
+   99,
+   0,
+   "10:10",
+   55
+  ],
+  "alias": "kairouan qayrawan el jem el djem thysdrus sousse",
+  "guide": {
+   "sobre": "Kairouan é a cidade santa mais antiga do Magreb, com uma mesquita do século IX e uma medina pouco turística. El Jem tem o terceiro maior anfiteatro romano do mundo, mais inteiro que o de Roma.",
+   "fazer": [
+    "Grande Mesquita de Kairouan: pátio e minarete do século IX",
+    "Bacias dos Aglábidas: reservatórios de água medievais",
+    "Anfiteatro de El Jem: corredores e arquibancadas intactos",
+    "Museu de Sousse: mosaicos romanos na kasbah",
+    "Medina de Sousse e Ribat de Monastir: fortalezas sobre o mar"
+   ],
+   "comer": [
+    "Makroudh: doce de sêmola e tâmara de Kairouan",
+    "Brik: massa crocante com ovo e atum",
+    "Couscous de peixe: no litoral de Mahdia"
+   ],
+   "dias": "4 dias: 1 em Kairouan, 1 em El Jem e Mahdia, 2 em Sousse e Monastir.",
+   "base": "Sousse ou Mahdia, com praia, e bate-voltas.",
+   "mover": "Louages (vans coletivas) e trem até El Jem; carro facilita.",
+   "moeda": "Dinar tunisiano (TND)",
+   "lingua": "Árabe e francês; inglês básico.",
+   "fuso": -0.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Na Grande Mesquita, não muçulmanos só visitam o pátio, de manhã e fora da sexta. Voo para Monastir ou Enfidha, ou Túnis + 2h.",
+   "wiki": [
+    "Cairuão",
+    "El Djem",
+    "Susa (Tunísia)"
+   ]
+  }
+ }
+]

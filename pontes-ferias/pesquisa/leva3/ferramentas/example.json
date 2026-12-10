@@ -1,0 +1,76 @@
+{
+ "name": "Fez e Chefchaouen",
+ "country": "Marrocos",
+ "lat": 34.06,
+ "lon": -4.98,
+ "fh": 1.8,
+ "tags": "cno",
+ "hi": [
+  16,
+  18,
+  20,
+  22,
+  26,
+  31,
+  35,
+  35,
+  31,
+  26,
+  20,
+  17
+ ],
+ "rain": [
+  9,
+  9,
+  8,
+  8,
+  5,
+  2,
+  1,
+  1,
+  3,
+  6,
+  8,
+  9
+ ],
+ "blurb": "Medina medieval de Fez e as ruas azuis de Chefchaouen nas montanhas do Rif.",
+ "risk": [],
+ "iata": "FEZ",
+ "price": 70,
+ "eclipse": [
+  "p",
+  98,
+  0,
+  "09:47",
+  39
+ ],
+ "alias": "fes fez chaouen",
+ "guide": {
+  "sobre": "Fez el-Bali é uma medina medieval com milhares de vielas, curtumes e madraças, e ainda funciona como cidade viva. Chefchaouen, a cerca de 4h, é uma cidade azul nas montanhas do Rif com ritmo bem mais calmo.",
+  "fazer": [
+   "Curtume Chouara: tanques de tingir couro vistos dos terraços",
+   "Madraça Bou Inania: azulejos e madeira entalhada do século XIV",
+   "Bab Bou Jeloud: portão azul de entrada da medina",
+   "Medina de Chefchaouen: ruas azuis e praça Outa el Hammam",
+   "Mesquita Espanhola: mirante do pôr do sol sobre Chefchaouen"
+  ],
+  "comer": [
+   "Tagine: cozido lento de carne ou frango com legumes",
+   "Pastilla de pombo: especialidade folhada e doce de Fez",
+   "Queijo de cabra do Rif: fresco, de Chefchaouen"
+  ],
+  "dias": "5 a 6 dias: 3 em Fez com guia na medina, viagem ao Rif e 2 em Chefchaouen.",
+  "base": "Riad dentro da medina em Fez e na medina de Chefchaouen.",
+  "mover": "Ônibus CTM entre as cidades e a pé nas medinas; carro desnecessário.",
+  "moeda": "Dirham marroquino (MAD)",
+  "lingua": "Árabe e francês; inglês razoável no turismo.",
+  "fuso": -1,
+  "custo": 1,
+  "schengen": false,
+  "dica": "Contrate um guia oficial pelo riad para a primeira manhã em Fez: evita falsos guias e lojas de comissão. Recuse quem diz que uma rua está fechada e oferece levar vocês.",
+  "wiki": [
+   "Fez (Marrocos)",
+   "Chefchaouen"
+  ]
+ }
+}

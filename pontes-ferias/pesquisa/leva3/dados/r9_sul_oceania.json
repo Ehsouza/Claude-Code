@@ -1,0 +1,1096 @@
+[
+ {
+  "name": "Bogotá e Eixo Cafeeiro",
+  "country": "Colômbia",
+  "lat": 4.9,
+  "lon": -75.0,
+  "fh": 10.5,
+  "tags": "cn",
+  "hi": [
+   20,
+   20,
+   20,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19
+  ],
+  "rain": [
+   6,
+   8,
+   12,
+   16,
+   15,
+   10,
+   9,
+   9,
+   11,
+   16,
+   15,
+   9
+  ],
+  "blurb": "Museu do Ouro e La Candelaria em Bogotá, depois fazendas de café, Salento e as palmeiras do vale de Cocora.",
+  "risk": [],
+  "iata": "BOG",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bogota eje cafetero salento filandia",
+  "guide": {
+   "sobre": "Bogotá é uma capital andina a 2.600 m, com centro colonial grafitado, ótimos museus e uma cena gastronômica forte. A uma hora de voo, o Eixo Cafeeiro tem vilas coloridas, fazendas de café para visitar e as palmeiras de cera mais altas do mundo.",
+   "fazer": [
+    "La Candelaria: centro colonial, Plaza de Bolívar e grafites",
+    "Museu do Ouro: milhares de peças de ourivesaria pré-colombiana",
+    "Monserrate: teleférico até o santuário a 3.150 m com vista da cidade",
+    "Vale de Cocora: trilha entre palmeiras de cera saindo de Salento",
+    "Filandia e fazendas de café: degustação e colheita perto de Salento"
+   ],
+   "comer": [
+    "Ajiaco: sopa de frango com três batatas, milho e alcaparras",
+    "Tamal tolimense: massa de milho com carnes em folha de bananeira",
+    "Trucha com patacón: truta do Quindío com banana-verde frita"
+   ],
+   "dias": "6 a 8 dias: 3 em Bogotá, voo a Pereira ou Armenia e 3 a 4 no Eixo entre Salento e uma fazenda.",
+   "base": "Chapinero ou La Candelaria em Bogotá; Salento ou uma finca cafeeira no Quindío.",
+   "mover": "Uber e TransMilenio em Bogotá; voo curto a Pereira ou Armenia; jipes Willys entre Salento e Cocora.",
+   "moeda": "Peso colombiano (COP)",
+   "lingua": "Espanhol; inglês limitado fora de hotéis e agências.",
+   "fuso": -6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Leve casaco: Bogotá tem 19° de dia e 7° à noite. Em Bogotá use apps de táxi em vez de parar carro na rua, sobretudo à noite.",
+   "wiki": [
+    "Bogotá",
+    "Paisagem Cultural Cafeeira da Colômbia",
+    "Salento"
+   ]
+  }
+ },
+ {
+  "name": "Santa Marta e Tayrona",
+  "country": "Colômbia",
+  "lat": 11.24,
+  "lon": -74.2,
+  "fh": 13.0,
+  "tags": "pn",
+  "hi": [
+   32,
+   32,
+   32,
+   33,
+   33,
+   33,
+   33,
+   33,
+   33,
+   32,
+   32,
+   32
+  ],
+  "rain": [
+   0,
+   0,
+   1,
+   3,
+   7,
+   6,
+   5,
+   7,
+   9,
+   12,
+   7,
+   2
+  ],
+  "blurb": "Praias selvagens do Parque Tayrona entre selva e pedras, Minca nas montanhas e a vila de Palomino.",
+  "risk": [],
+  "iata": "SMR",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "tayrona minca palomino ciudad perdida",
+  "guide": {
+   "sobre": "Santa Marta é a cidade mais antiga da Colômbia e porta de entrada do Parque Nacional Tayrona, onde a selva da Sierra Nevada desce até praias de areia dourada e pedras gigantes. Em volta ficam Minca, com cafezais e cachoeiras, e a trilha de 4 dias até a Ciudad Perdida.",
+   "fazer": [
+    "Parque Tayrona: trilha até Cabo San Juan e La Piscina",
+    "Minca: cachoeiras de Pozo Azul e fazenda La Victoria",
+    "Palomino: praia com descida de rio em boia",
+    "Ciudad Perdida: trekking de 4 dias até a cidade tayrona na selva",
+    "Taganga: vila de pescadores e mergulho barato ao lado de Santa Marta"
+   ],
+   "comer": [
+    "Pescado frito com arroz de coco: prato padrão da costa",
+    "Arepa de huevo: arepa frita com ovo dentro",
+    "Jugo de corozo: suco de fruta de palmeira típico do Caribe"
+   ],
+   "dias": "5 a 7 dias: 1 em Santa Marta, 2 no Tayrona, 1 a 2 em Minca e 1 a 2 em Palomino.",
+   "base": "Centro histórico de Santa Marta; ecohabs ou cabanas perto do Tayrona; Minca na serra.",
+   "mover": "Ônibus locais e táxis; no Tayrona só a pé ou a cavalo.",
+   "moeda": "Peso colombiano (COP)",
+   "lingua": "Espanhol; inglês limitado fora de hotéis e agências.",
+   "fuso": -6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O Tayrona fecha alguns períodos por ano para descanso indígena (em geral 1 a 15 de fevereiro, parte de junho e de outubro): confira antes. Várias praias têm correnteza forte e nado proibido.",
+   "wiki": [
+    "Santa Marta (Colômbia)",
+    "Parque Nacional Natural Tayrona"
+   ]
+  }
+ },
+ {
+  "name": "San Andrés e Providencia",
+  "country": "Colômbia",
+  "lat": 12.58,
+  "lon": -81.7,
+  "fh": 13.5,
+  "tags": "pmo",
+  "hi": [
+   29,
+   29,
+   30,
+   30,
+   31,
+   31,
+   30,
+   30,
+   31,
+   30,
+   30,
+   29
+  ],
+  "rain": [
+   6,
+   3,
+   2,
+   3,
+   10,
+   14,
+   14,
+   14,
+   15,
+   20,
+   18,
+   11
+  ],
+  "blurb": "O mar de sete cores do Caribe colombiano, recifes e a Providencia tranquila, de cultura raizal.",
+  "risk": [],
+  "iata": "ADZ",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "san andres providencia old providence",
+  "guide": {
+   "sobre": "San Andrés é uma ilha caribenha colombiana mais perto da Nicarágua do que de Bogotá, cercada por uma barreira de coral com água em muitos tons de azul. Providencia, a 20 minutos de avião, é mais selvagem e tem um dos maiores recifes do Caribe.",
+   "fazer": [
+    "Johnny Cay: ilhota de areia branca a 15 minutos de barco",
+    "Acuario e Haynes Cay: snorkel com raias em água rasa",
+    "West View e La Piscinita: snorkel saindo das pedras",
+    "Crab Cay em Providencia: subida e snorkel no parque McBean Lagoon",
+    "Volta da ilha de mula: carrinho de golfe pela estrada circular de San Andrés"
+   ],
+   "comer": [
+    "Rondón: ensopado de coco com peixe, caramujo e banana",
+    "Crab back: casquinha de caranguejo de Providencia",
+    "Pan de coco: pão doce de coco da cultura raizal"
+   ],
+   "dias": "5 a 7 dias: 3 a 4 em San Andrés e 2 a 3 em Providencia.",
+   "base": "San Luis ou o norte de San Andrés; posadas em Aguadulce em Providencia.",
+   "mover": "Carrinho de golfe ou moto alugados; avião ou catamarã até Providencia.",
+   "moeda": "Peso colombiano (COP)",
+   "lingua": "Espanhol; inglês limitado fora de hotéis e agências.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Paga-se um cartão de turismo na chegada (cerca de 35 USD). Em Providencia, desde o furacão Iota de 2020 a hospedagem é limitada: reserve com antecedência.",
+   "wiki": [
+    "San Andrés (Colômbia)",
+    "Providencia (Colômbia)"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Blue Wall e Nirvana em San Andrés, barreira de Providencia; tartarugas, raias, tubarões-lixa",
+   "agua": 27
+  }
+ },
+ {
+  "name": "Leticia e Amazônia colombiana",
+  "country": "Colômbia",
+  "lat": -4.2,
+  "lon": -69.94,
+  "fh": 14.0,
+  "tags": "no",
+  "hi": [
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   32,
+   33,
+   33,
+   32,
+   31
+  ],
+  "rain": [
+   19,
+   18,
+   20,
+   18,
+   16,
+   12,
+   10,
+   10,
+   12,
+   15,
+   16,
+   18
+  ],
+  "blurb": "Selva na tríplice fronteira com Brasil e Peru, botos rosados, lagos de vitória-régia e comunidades ticuna.",
+  "risk": [],
+  "iata": "LET",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "leticia amazonas puerto narino",
+  "guide": {
+   "sobre": "Leticia fica na ponta sul da Colômbia, colada em Tabatinga (Brasil) e de frente para o Peru, no rio Amazonas. Daqui se sobe o rio até Puerto Nariño, vila sem carros, e reservas com lagos, macacos e botos.",
+   "fazer": [
+    "Puerto Nariño: vila ecológica sem carros e mirante Naipata",
+    "Lagos de Tarapoto: botos rosados e cinzentos de canoa",
+    "Ilha dos Micos: macacos-de-cheiro em volta dos barcos",
+    "Parque Amacayacu: trilhas noturnas e comunidades ticuna",
+    "Tríplice fronteira: atravessar a pé para Tabatinga e de barco a Santa Rosa"
+   ],
+   "comer": [
+    "Pirarucu: peixe gigante grelhado ou em cubos",
+    "Patarashca: peixe assado em folha de bijao",
+    "Suco de copoazú e camu camu: frutas amazônicas ácidas"
+   ],
+   "dias": "5 a 6 dias: 1 em Leticia, 2 a 3 em Puerto Nariño e 2 em lodge na selva.",
+   "base": "Leticia na chegada; Puerto Nariño ou um lodge na Reserva Tanimboca.",
+   "mover": "Lanchas rápidas pelo Amazonas; a pé e de canoa nas reservas.",
+   "moeda": "Peso colombiano (COP)",
+   "lingua": "Espanhol; inglês limitado fora de hotéis e agências.",
+   "fuso": -6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Vacina de febre amarela é exigida na entrada. Na seca (julho a outubro) há praias de rio; na cheia (março a maio) se navega dentro da floresta alagada.",
+   "wiki": [
+    "Letícia",
+    "Puerto Nariño"
+   ]
+  }
+ },
+ {
+  "name": "Quito e Andes equatorianos",
+  "country": "Equador",
+  "lat": -0.6,
+  "lon": -78.5,
+  "fh": 13.0,
+  "tags": "cn",
+  "hi": [
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   20,
+   20,
+   19,
+   19,
+   19
+  ],
+  "rain": [
+   14,
+   15,
+   19,
+   20,
+   15,
+   7,
+   4,
+   4,
+   9,
+   16,
+   14,
+   14
+  ],
+  "blurb": "Centro colonial de Quito, o vulcão Cotopaxi, a lagoa do Quilotoa e o mercado indígena de Otavalo.",
+  "risk": [],
+  "iata": "UIO",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "quito cotopaxi quilotoa otavalo banos",
+  "guide": {
+   "sobre": "Quito tem um dos centros coloniais mais bem conservados da América, a 2.850 m, cercado de vulcões. A Avenida dos Vulcões leva ao Cotopaxi, à cratera turquesa do Quilotoa e a Baños, cidade de cachoeiras e termas.",
+   "fazer": [
+    "Centro histórico de Quito: igreja da Companhia de Jesus e Basílica do Voto Nacional",
+    "Mitad del Mundo: museu Intiñan sobre a linha do Equador",
+    "Parque Nacional Cotopaxi: subida ao refúgio José Ribas a 4.800 m",
+    "Quilotoa: lagoa de cratera e descida até a água",
+    "Otavalo e Baños: mercado indígena de sábado e rota das cachoeiras"
+   ],
+   "comer": [
+    "Locro de papa: sopa de batata com queijo e abacate",
+    "Hornado: porco assado servido com llapingachos",
+    "Canelazo: bebida quente de canela e aguardente"
+   ],
+   "dias": "7 a 8 dias: 3 em Quito com Otavalo, 2 no Cotopaxi e Quilotoa e 2 em Baños.",
+   "base": "Centro histórico ou La Floresta em Quito; haciendas perto do Cotopaxi.",
+   "mover": "Uber em Quito; carro com motorista ou ônibus pela Avenida dos Vulcões.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Espanhol e quíchua; inglês limitado fora do turismo.",
+   "fuso": -6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Combine com Galápagos, a 2 h de voo. Suba devagar: dê um dia em Quito antes de ir aos 4.000 m do Cotopaxi e Quilotoa.",
+   "wiki": [
+    "Quito",
+    "Cotopaxi",
+    "Quilotoa"
+   ]
+  }
+ },
+ {
+  "name": "Cuenca e Sul do Equador",
+  "country": "Equador",
+  "lat": -2.9,
+  "lon": -79.0,
+  "fh": 15.0,
+  "tags": "cno",
+  "hi": [
+   21,
+   21,
+   21,
+   21,
+   21,
+   20,
+   19,
+   20,
+   21,
+   22,
+   22,
+   21
+  ],
+  "rain": [
+   13,
+   14,
+   17,
+   17,
+   13,
+   9,
+   9,
+   8,
+   10,
+   13,
+   12,
+   13
+  ],
+  "blurb": "Cidade colonial tranquila de cúpulas azuis, chapéus-panamá, o parque Cajas e as ruínas incas de Ingapirca.",
+  "risk": [],
+  "iata": "CUE",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "cuenca cajas ingapirca vilcabamba",
+  "guide": {
+   "sobre": "Cuenca é a cidade colonial mais charmosa do Equador, com igrejas, rios e oficinas onde se tece o verdadeiro chapéu-panamá. Em volta ficam o páramo de lagoas do Parque Cajas, as maiores ruínas incas do país e o vale de Vilcabamba.",
+   "fazer": [
+    "Catedral Nova: cúpulas azuis e vista do terraço",
+    "Homero Ortega: oficina e museu do chapéu de toquilla",
+    "Parque Nacional Cajas: trilha entre centenas de lagoas a 4.000 m",
+    "Ingapirca: templo do sol inca e cañari",
+    "Museo Pumapungo: ruínas incas e etnografia no centro"
+   ],
+   "comer": [
+    "Cuy asado: porquinho-da-índia assado, prato de festa andino",
+    "Mote pillo: milho cozido com ovo e cebolinha",
+    "Chocolate equatoriano: barras de cacau fino de aroma"
+   ],
+   "dias": "5 a 6 dias: 3 em Cuenca, 1 no Cajas e 1 em Ingapirca; mais 2 para Vilcabamba.",
+   "base": "Centro histórico de Cuenca, perto do rio Tomebamba.",
+   "mover": "A pé em Cuenca e bonde; ônibus ou motorista para Cajas e Ingapirca.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Espanhol; inglês razoável pela comunidade de aposentados americanos.",
+   "fuso": -6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Cuenca fica a 2.550 m: noites frescas. Para chegar, voo de Quito ou Guayaquil, ou estrada de 4 h desde Guayaquil passando pelo Cajas.",
+   "wiki": [
+    "Cuenca (Equador)",
+    "Parque Nacional Cajas",
+    "Ingapirca"
+   ]
+  }
+ },
+ {
+  "name": "Amazônia equatoriana",
+  "country": "Equador",
+  "lat": -0.45,
+  "lon": -76.4,
+  "fh": 15.0,
+  "tags": "no",
+  "hi": [
+   31,
+   31,
+   31,
+   31,
+   30,
+   30,
+   29,
+   30,
+   31,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   17,
+   18,
+   22,
+   23,
+   23,
+   21,
+   19,
+   17,
+   17,
+   20,
+   20,
+   19
+  ],
+  "blurb": "Lodges em Yasuní e Cuyabeno: barreiros de papagaios, ariranhas, macacos e lagoas de águas pretas.",
+  "risk": [],
+  "iata": "OCC",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "yasuni cuyabeno coca napo amazon",
+  "guide": {
+   "sobre": "O Parque Nacional Yasuní é um dos lugares de maior biodiversidade do planeta, e Cuyabeno é uma reserva de lagoas alagadas. Chega-se em 30 minutos de voo de Quito e depois em canoa até lodges isolados.",
+   "fazer": [
+    "Barreiros de argila do Yasuní: centenas de papagaios ao amanhecer",
+    "Torre de observação: dossel da floresta acima das árvores",
+    "Lagoa Grande de Cuyabeno: botos e pôr do sol de canoa",
+    "Caminhadas noturnas: sapos, tarântulas e caimões",
+    "Comunidade kichwa: roça de mandioca e preparo de chicha"
+   ],
+   "comer": [
+    "Maito: peixe assado em folha de bijao",
+    "Chontacuro: larva de palmeira grelhada, para os corajosos",
+    "Guayusa: chá amazônico que substitui o café"
+   ],
+   "dias": "4 a 5 dias em um lodge com pacote fechado, saindo de Quito.",
+   "base": "Lodges como Napo Wildlife Center, Sacha ou Sani no Yasuní; lodges de Cuyabeno.",
+   "mover": "Voo Quito–Coca e lancha pelo rio Napo; tudo incluído no pacote do lodge.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Espanhol e kichwa; guias bilíngues nos lodges.",
+   "fuso": -6.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Os bons lodges do Yasuní são caros mas incluem tudo; Cuyabeno é mais barato. Leve botas de borracha (ou use as do lodge) e roupa de manga longa.",
+   "wiki": [
+    "Parque Nacional Yasuní",
+    "Reserva de Produção Faunística Cuyabeno"
+   ]
+  }
+ },
+ {
+  "name": "Arequipa e Colca",
+  "country": "Peru",
+  "lat": -15.9,
+  "lon": -71.9,
+  "fh": 16.0,
+  "tags": "cno",
+  "hi": [
+   22,
+   21,
+   22,
+   22,
+   22,
+   22,
+   22,
+   22,
+   23,
+   23,
+   23,
+   23
+  ],
+  "rain": [
+   6,
+   8,
+   5,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  "blurb": "A cidade branca de pedra vulcânica, o mosteiro de Santa Catalina e os condores do Cânion do Colca.",
+  "risk": [],
+  "iata": "AQP",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "arequipa colca chivay cruz del condor",
+  "guide": {
+   "sobre": "Arequipa é a segunda cidade do Peru, construída em sillar branco aos pés do vulcão Misti, com sol quase o ano todo. A 3 h fica o Cânion do Colca, duas vezes mais profundo que o Grand Canyon, com terraços pré-incas e condores.",
+   "fazer": [
+    "Mosteiro de Santa Catalina: cidade-convento colorida dentro da cidade",
+    "Plaza de Armas: catedral e arcadas com o Misti ao fundo",
+    "Museu Santuários Andinos: a múmia inca Juanita",
+    "Cruz del Condor: condores planando no cânion às 8 h",
+    "Chivay e Yanque: termas de La Calera e danças nas vilas do Colca"
+   ],
+   "comer": [
+    "Rocoto relleno: pimenta recheada de carne e queijo",
+    "Chupe de camarones: sopa cremosa de camarão de rio",
+    "Queso helado: sorvete de canela e coco de Arequipa"
+   ],
+   "dias": "5 a 6 dias: 2 a 3 em Arequipa e 2 a 3 no Colca, dormindo em Chivay ou Yanque.",
+   "base": "Centro histórico de Arequipa; lodge em Yanque ou Chivay no Colca.",
+   "mover": "A pé no centro; tour ou carro com motorista para o Colca pela Reserva Salinas y Aguada Blanca.",
+   "moeda": "Sol peruano (PEN)",
+   "lingua": "Espanhol e quíchua; inglês razoável no turismo.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O caminho para o Colca passa de 4.900 m em Patapampa: vá depois de dias em Arequipa ou combine com Cusco e Titicaca. As picanterías abrem no almoço, não à noite.",
+   "wiki": [
+    "Arequipa",
+    "Vale do Colca"
+   ]
+  }
+ },
+ {
+  "name": "Lago Titicaca",
+  "country": "Peru e Bolívia",
+  "lat": -15.8,
+  "lon": -69.6,
+  "fh": 17.0,
+  "tags": "cno",
+  "hi": [
+   15,
+   15,
+   15,
+   15,
+   15,
+   14,
+   14,
+   15,
+   16,
+   17,
+   17,
+   16
+  ],
+  "rain": [
+   17,
+   15,
+   13,
+   6,
+   2,
+   1,
+   1,
+   2,
+   4,
+   6,
+   8,
+   12
+  ],
+  "blurb": "O lago navegável mais alto do mundo: ilhas flutuantes dos uros, Taquile, Copacabana e a Ilha do Sol.",
+  "risk": [],
+  "iata": "JUL",
+  "price": 1050,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "titicaca puno copacabana isla del sol uros",
+  "guide": {
+   "sobre": "O Titicaca fica a 3.800 m entre Peru e Bolívia, com água azul-escura e a Cordilheira Real ao fundo. Do lado peruano, Puno leva às ilhas de junco dos uros e a Taquile; do boliviano, Copacabana é a base para a Ilha do Sol, berço mítico dos incas.",
+   "fazer": [
+    "Ilhas dos uros: ilhas flutuantes de totora perto de Puno",
+    "Taquile: tecelões e caminhada com vista do lago",
+    "Amantaní: noite em casa de família na ilha",
+    "Copacabana: basílica e pôr do sol no Cerro Calvario",
+    "Ilha do Sol: trilha entre ruínas incas e praias de altitude"
+   ],
+   "comer": [
+    "Trucha frita: truta do lago com batata e arroz",
+    "Quinoa: sopa e pratos de quinoa do altiplano",
+    "Chairo: sopa aimará de carne seca e chuño"
+   ],
+   "dias": "4 a 5 dias: 2 em Puno com as ilhas, travessia a Copacabana e 2 entre a Ilha do Sol e Copacabana.",
+   "base": "Puno à beira do lago; hospedagens na Ilha do Sol ou em Copacabana.",
+   "mover": "Voo a Juliaca; ônibus Puno–Copacabana com a fronteira em Kasani; barcos às ilhas.",
+   "moeda": "Sol peruano (PEN) e boliviano (BOB)",
+   "lingua": "Espanhol, aimará e quíchua; inglês limitado.",
+   "fuso": -6,
+   "custo": 1,
+   "schengen": false,
+   "dica": "As noites são geladas o ano todo. Combine com Cusco no trem Titicaca ou ônibus turístico, e siga a La Paz em 3 h desde Copacabana.",
+   "wiki": [
+    "Lago Titicaca",
+    "Puno",
+    "Copacabana (Bolívia)"
+   ]
+  }
+ },
+ {
+  "name": "Paracas e Huacachina",
+  "country": "Peru",
+  "lat": -14.0,
+  "lon": -76.0,
+  "fh": 13.0,
+  "tags": "pno",
+  "hi": [
+   28,
+   29,
+   28,
+   26,
+   24,
+   22,
+   21,
+   21,
+   22,
+   23,
+   25,
+   27
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blurb": "Leões-marinhos das Ilhas Ballestas, deserto de Paracas, oásis de dunas em Huacachina e as Linhas de Nazca.",
+  "risk": [],
+  "iata": "LIM",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "paracas huacachina ica nazca ballestas",
+  "guide": {
+   "sobre": "Ao sul de Lima, o deserto encontra o Pacífico na Reserva de Paracas, com falésias vermelhas e ilhas cheias de leões-marinhos e pinguins. Huacachina é um oásis entre dunas gigantes, ao lado das vinícolas de pisco de Ica, e Nazca fica a 2 h.",
+   "fazer": [
+    "Ilhas Ballestas: barco entre leões-marinhos, pinguins-de-humboldt e o candelabro",
+    "Reserva de Paracas: praia vermelha e falésias de La Catedral",
+    "Huacachina: buggy e sandboard nas dunas ao pôr do sol",
+    "Bodegas de Ica: degustação de pisco na Tacama ou El Catador",
+    "Linhas de Nazca: sobrevoo das figuras no deserto"
+   ],
+   "comer": [
+    "Ceviche: peixe cru marinado no limão, fresco da baía",
+    "Tejas: doces de Ica recheados de manjar",
+    "Pisco sour: coquetel de pisco, limão e clara"
+   ],
+   "dias": "4 a 5 dias: 2 em Paracas, 2 em Huacachina e Ica e 1 para Nazca.",
+   "base": "Hotel na baía de Paracas; hostal ou hotel no oásis de Huacachina.",
+   "mover": "Ônibus Cruz del Sur ou PeruHop de Lima (3,5 h); tours locais.",
+   "moeda": "Sol peruano (PEN)",
+   "lingua": "Espanhol e quíchua; inglês razoável no turismo.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Faça as Ballestas de manhã: à tarde o vento cancela barcos. Escolha operadoras de sobrevoo de Nazca com boa avaliação de segurança.",
+   "wiki": [
+    "Paracas",
+    "Huacachina",
+    "Linhas de Nazca"
+   ]
+  }
+ },
+ {
+  "name": "Tambopata",
+  "country": "Peru",
+  "lat": -12.6,
+  "lon": -69.2,
+  "fh": 16.0,
+  "tags": "no",
+  "hi": [
+   31,
+   31,
+   31,
+   31,
+   30,
+   29,
+   30,
+   32,
+   33,
+   33,
+   32,
+   31
+  ],
+  "rain": [
+   19,
+   18,
+   18,
+   13,
+   10,
+   6,
+   5,
+   5,
+   8,
+   12,
+   14,
+   17
+  ],
+  "blurb": "Selva amazônica a 1 h de voo de Cusco: barreiros de araras, ariranhas no lago Sandoval e lodges no rio.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "PEM",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "tambopata puerto maldonado manu sandoval",
+  "guide": {
+   "sobre": "A Reserva Nacional Tambopata é a porta mais fácil para a Amazônia peruana, a um voo curto de Cusco. Lodges ao longo do rio levam a barreiros de argila onde centenas de araras se juntam e a lagos com ariranhas.",
+   "fazer": [
+    "Barreiro Chuncho: araras e papagaios lambendo argila ao amanhecer",
+    "Lago Sandoval: canoa entre ariranhas e cigana",
+    "Torre de dossel: vista sobre a floresta a 30 m",
+    "Trilha noturna: insetos, sapos e jacarés",
+    "Lago Tres Chimbadas: pesca de piranha e ariranhas"
+   ],
+   "comer": [
+    "Juane: arroz com frango envolto em folha de bijao",
+    "Tacacho con cecina: banana-verde amassada e carne seca",
+    "Brazil nut: castanha-do-pará da região de Madre de Dios"
+   ],
+   "dias": "4 dias num lodge, de preferência saindo de Cusco antes ou depois de Machu Picchu.",
+   "base": "Lodges como Posada Amazonas, Refugio Amazonas ou Tambopata Research Center.",
+   "mover": "Voo Cusco ou Lima–Puerto Maldonado e barco do lodge pelo rio Tambopata.",
+   "moeda": "Sol peruano (PEN)",
+   "lingua": "Espanhol e quíchua; inglês razoável no turismo.",
+   "fuso": -6.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Quanto mais longe do rio Madre de Dios, mais fauna: o Tambopata Research Center fica ao lado do maior barreiro. A seca (maio a outubro) é melhor para trilhas.",
+   "wiki": [
+    "Reserva Nacional Tambopata",
+    "Puerto Maldonado"
+   ]
+  }
+ },
+ {
+  "name": "Huaraz e Cordilheira Branca",
+  "country": "Peru",
+  "lat": -9.53,
+  "lon": -77.53,
+  "fh": 13.0,
+  "tags": "no",
+  "hi": [
+   21,
+   21,
+   21,
+   22,
+   22,
+   23,
+   23,
+   23,
+   23,
+   22,
+   22,
+   22
+  ],
+  "rain": [
+   17,
+   17,
+   19,
+   12,
+   4,
+   1,
+   1,
+   1,
+   4,
+   10,
+   11,
+   15
+  ],
+  "blurb": "A maior cordilheira tropical do mundo: lagoa 69, Laguna Parón, Santa Cruz e picos nevados acima de 6.000 m.",
+  "risk": [
+   1,
+   2,
+   3
+  ],
+  "iata": "LIM",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "huaraz cordillera blanca huascaran laguna 69 santa cruz",
+  "guide": {
+   "sobre": "Huaraz é a capital do trekking no Peru, ao pé da Cordilheira Branca, com dezenas de montanhas acima de 6.000 m e lagoas turquesa sob geleiras. É menos cheia que Cusco e tem algumas das trilhas mais bonitas dos Andes.",
+   "fazer": [
+    "Laguna 69: trilha de dia inteiro até a lagoa sob o Chacraraju",
+    "Laguna Parón: lago turquesa com o Artesonraju, o pico da Paramount",
+    "Trilha Santa Cruz: travessia clássica de 4 dias",
+    "Huascarán: o ponto mais alto do Peru e as lagoas Llanganuco",
+    "Chavín de Huántar: templo de 3.000 anos com galerias subterrâneas"
+   ],
+   "comer": [
+    "Pachamanca: carnes e batatas cozidas sob pedras quentes",
+    "Picante de cuy: porquinho-da-índia com molho de pimenta",
+    "Llunca: sopa de trigo com galinha"
+   ],
+   "dias": "6 a 8 dias: 2 de aclimatação com trilhas leves, Laguna 69, Parón e 4 dias de Santa Cruz.",
+   "base": "Centro de Huaraz, perto da Plaza de Armas, ou lodges no Callejón de Huaylas.",
+   "mover": "Ônibus noturno de Lima (8 h); vans e tours para as trilhas.",
+   "moeda": "Sol peruano (PEN)",
+   "lingua": "Espanhol e quíchua; inglês razoável no turismo.",
+   "fuso": -6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Huaraz fica a 3.050 m e as trilhas passam de 4.600 m: aclimate antes da Laguna 69. A melhor época é de maio a setembro; de janeiro a março chove quase todo dia.",
+   "wiki": [
+    "Huaraz",
+    "Cordilheira Branca",
+    "Parque Nacional Huascarán"
+   ]
+  }
+ },
+ {
+  "name": "La Paz e Yungas",
+  "country": "Bolívia",
+  "lat": -16.5,
+  "lon": -68.15,
+  "fh": 15.0,
+  "tags": "cno",
+  "hi": [
+   15,
+   15,
+   15,
+   15,
+   14,
+   13,
+   13,
+   14,
+   15,
+   16,
+   17,
+   16
+  ],
+  "rain": [
+   21,
+   18,
+   15,
+   8,
+   3,
+   2,
+   2,
+   4,
+   6,
+   9,
+   11,
+   17
+  ],
+  "blurb": "A capital mais alta do mundo com teleféricos, o Vale da Lua, a Estrada da Morte de bike e o calor dos Yungas.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "LPB",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "la paz el alto yungas coroico death road tiwanaku",
+  "guide": {
+   "sobre": "La Paz ocupa um cânion a 3.600 m sob o nevado Illimani, com mercados aimarás e uma rede de teleféricos como transporte público. Dali se desce de bicicleta a Estrada da Morte até Coroico, nas florestas subtropicais dos Yungas.",
+   "fazer": [
+    "Mi Teleférico: linhas Vermelha e Amarela sobre a cidade",
+    "Mercado das Bruxas: amuletos e fetos de lhama em Sagárnaga",
+    "Vale da Lua: formações de argila a 30 minutos",
+    "Estrada da Morte: descida de bicicleta de 64 km até Yungas",
+    "Tiwanaku: ruínas pré-incas e Porta do Sol"
+   ],
+   "comer": [
+    "Salteña: empanada suculenta do café da manhã",
+    "Api con pastel: bebida de milho roxo com pastel frito",
+    "Sajta de pollo: frango com pimenta amarela e chuño"
+   ],
+   "dias": "5 a 6 dias: 3 em La Paz com Tiwanaku, a Estrada da Morte e 2 em Coroico.",
+   "base": "Sopocachi ou o centro em La Paz; pousadas em Coroico.",
+   "mover": "Teleféricos e táxis por app em La Paz; operadora com bicicleta e van de volta para os Yungas.",
+   "moeda": "Boliviano (BOB)",
+   "lingua": "Espanhol, aimará e quíchua; inglês limitado.",
+   "fuso": -5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "El Alto, onde fica o aeroporto, está a 4.000 m: descanse no primeiro dia. Use operadora séria na Estrada da Morte, como Gravity, com bicicletas boas.",
+   "wiki": [
+    "La Paz",
+    "Yungas",
+    "Tiahuanaco"
+   ]
+  }
+ },
+ {
+  "name": "Sucre e Potosí",
+  "country": "Bolívia",
+  "lat": -19.05,
+  "lon": -65.26,
+  "fh": 17.0,
+  "tags": "co",
+  "hi": [
+   21,
+   21,
+   21,
+   21,
+   20,
+   19,
+   19,
+   20,
+   21,
+   22,
+   22,
+   22
+  ],
+  "rain": [
+   16,
+   14,
+   12,
+   4,
+   1,
+   1,
+   1,
+   1,
+   3,
+   6,
+   9,
+   14
+  ],
+  "blurb": "Sucre, a capital branca colonial, e Potosí, a cidade da prata aos pés do Cerro Rico, a 4.000 m.",
+  "risk": [],
+  "iata": "SRE",
+  "price": 1100,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "sucre potosi cerro rico",
+  "guide": {
+   "sobre": "Sucre é a capital constitucional da Bolívia, uma cidade colonial branca e tranquila com clima ameno e escolas de espanhol baratas. Potosí, a 3 h, foi uma das cidades mais ricas do mundo graças à prata do Cerro Rico, ainda explorada.",
+   "fazer": [
+    "Casa da Liberdade: onde se assinou a independência boliviana",
+    "Mirador La Recoleta: vista dos telhados de Sucre",
+    "Parque Cretácico: paredão com milhares de pegadas de dinossauros",
+    "Casa da Moeda de Potosí: cunhagem colonial de prata",
+    "Minas do Cerro Rico: visita guiada às galerias dos mineiros"
+   ],
+   "comer": [
+    "Chorizo chuquisaqueño: linguiça picante de Sucre",
+    "Chocolates Para Ti: chocolate tradicional de Sucre",
+    "Kalapurka: sopa de milho servida com pedra quente em Potosí"
+   ],
+   "dias": "5 a 6 dias: 3 em Sucre, 2 em Potosí; daqui se segue a Uyuni.",
+   "base": "Centro histórico de Sucre; centro de Potosí.",
+   "mover": "A pé nas cidades; ônibus ou táxi compartilhado Sucre–Potosí (3 h).",
+   "moeda": "Boliviano (BOB)",
+   "lingua": "Espanhol, aimará e quíchua; inglês limitado.",
+   "fuso": -5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Potosí fica a 4.090 m: vá depois de Sucre. A visita às minas é dura e perturbadora; escolha agências de ex-mineiros e leve presentes para os trabalhadores.",
+   "wiki": [
+    "Sucre",
+    "Potosí",
+    "Cerro Rico"
+   ]
+  }
+ }
+]

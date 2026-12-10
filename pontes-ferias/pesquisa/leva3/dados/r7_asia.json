@@ -1,0 +1,862 @@
+[
+ {
+  "name": "Osaka e Nara",
+  "country": "Japão",
+  "lat": 34.69,
+  "lon": 135.5,
+  "fh": 14.5,
+  "tags": "c",
+  "hi": [
+   9,
+   10,
+   14,
+   20,
+   25,
+   28,
+   32,
+   34,
+   29,
+   23,
+   17,
+   12
+  ],
+  "rain": [
+   5,
+   6,
+   9,
+   9,
+   9,
+   12,
+   10,
+   7,
+   10,
+   8,
+   6,
+   5
+  ],
+  "blurb": "Comida de rua em Dotonbori, castelo de Osaka e os cervos e templos gigantes de Nara.",
+  "risk": [],
+  "iata": "KIX",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "osaka nara kansai",
+  "guide": {
+   "sobre": "Osaka é a capital da comida do Japão, barulhenta e informal, com bairros de neon e mercados. Nara, a 45 min de trem, foi a primeira capital e guarda templos do século VIII num parque com cervos soltos.",
+   "fazer": [
+    "Dotonbori: canal de neon com takoyaki e okonomiyaki à noite",
+    "Castelo de Osaka: torre reconstruída e parque com fosso",
+    "Kuromon Ichiba: mercado de peixe e frutos do mar para comer de pé",
+    "Todai-ji em Nara: buda de bronze gigante no maior salão de madeira antigo",
+    "Kasuga Taisha e parque de Nara: santuário de lanternas e cervos que se curvam"
+   ],
+   "comer": [
+    "Takoyaki: bolinhos de polvo grelhados na hora",
+    "Okonomiyaki: panqueca de repolho e carne feita na chapa",
+    "Kushikatsu: espetos empanados de Shinsekai, sem molhar duas vezes"
+   ],
+   "dias": "4 a 5 dias: 3 em Osaka (um deles em Shinsekai e Umeda) e 1 ou 2 em Nara.",
+   "base": "Namba ou Shinsaibashi em Osaka; perto da estação Kintetsu-Nara se dormir em Nara.",
+   "mover": "Metrô e trens JR e Kintetsu com cartão ICOCA; Nara se faz a pé.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado fora de hotéis e estações, mas sinalização bilíngue.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Voe para KIX e volte de Tóquio se combinar com outra viagem. Compre comida para os cervos (shika senbei) só no parque e guarde mapas de papel: eles mordem.",
+   "wiki": [
+    "Osaka",
+    "Nara (Nara)"
+   ]
+  }
+ },
+ {
+  "name": "Hiroshima e Miyajima",
+  "country": "Japão",
+  "lat": 34.39,
+  "lon": 132.46,
+  "fh": 15.5,
+  "tags": "cn",
+  "hi": [
+   10,
+   11,
+   15,
+   21,
+   25,
+   28,
+   32,
+   33,
+   29,
+   24,
+   18,
+   12
+  ],
+  "rain": [
+   6,
+   7,
+   10,
+   10,
+   10,
+   13,
+   11,
+   7,
+   9,
+   6,
+   6,
+   6
+  ],
+  "blurb": "Memorial da Paz em Hiroshima e o portal flutuante de Itsukushima na ilha sagrada de Miyajima.",
+  "risk": [],
+  "iata": "HIJ",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "hiroshima miyajima itsukushima",
+  "guide": {
+   "sobre": "Hiroshima foi reconstruída depois da bomba de 1945 e hoje é uma cidade arborizada, com um memorial muito bem feito. Miyajima, a 1 h de trem e balsa, tem o torii vermelho que parece flutuar na maré alta e trilhas até o Monte Misen.",
+   "fazer": [
+    "Parque e Museu Memorial da Paz: Cúpula da Bomba Atômica e o museu",
+    "Jardim Shukkeien: jardim paisagístico do século XVII",
+    "Santuário de Itsukushima: torii no mar, ver na maré alta e na baixa",
+    "Monte Misen: teleférico e trilha até o topo com vista do Mar Interior",
+    "Onomichi: cidade de templos em encosta e início da ciclovia Shimanami Kaido"
+   ],
+   "comer": [
+    "Okonomiyaki de Hiroshima: em camadas, com macarrão",
+    "Ostras de Miyajima: grelhadas na rua Omotesando",
+    "Momiji manju: bolinho em forma de folha de bordo"
+   ],
+   "dias": "3 a 4 dias: 2 em Hiroshima, 1 dormindo em Miyajima e 1 em Onomichi.",
+   "base": "Perto da estação de Hiroshima ou um ryokan em Miyajima para ver a ilha sem os grupos.",
+   "mover": "Shinkansen desde Osaka (1h30); bonde em Hiroshima; trem JR e balsa para Miyajima (balsa JR coberta pelo JR Pass).",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado fora de hotéis e estações, mas sinalização bilíngue.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Confira a tabela de marés antes: o torii só parece flutuar na maré alta, e na baixa dá para andar até ele. Pague a taxa de visitante de Miyajima (100 ienes) na balsa.",
+   "wiki": [
+    "Hiroshima",
+    "Itsukushima"
+   ]
+  }
+ },
+ {
+  "name": "Takayama e Kanazawa",
+  "country": "Japão",
+  "lat": 36.39,
+  "lon": 136.9,
+  "fh": 15.5,
+  "tags": "cn",
+  "hi": [
+   7,
+   8,
+   12,
+   18,
+   23,
+   26,
+   30,
+   32,
+   27,
+   22,
+   16,
+   10
+  ],
+  "rain": [
+   22,
+   18,
+   16,
+   12,
+   11,
+   12,
+   13,
+   9,
+   12,
+   13,
+   17,
+   22
+  ],
+  "blurb": "Vilas de madeira dos Alpes japoneses, casas de telhado de palha de Shirakawa-go e o jardim Kenroku-en.",
+  "risk": [],
+  "iata": "KIX",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "takayama kanazawa shirakawago shirakawa-go japan alps",
+  "guide": {
+   "sobre": "Takayama é uma cidade de comerciantes nas montanhas, com ruas de madeira escura e destilarias de saquê. Kanazawa tem um dos três grandes jardins do Japão e bairros de gueixas, e entre as duas fica Shirakawa-go, vila de casas gassho com telhados de palha que ficam lindas na neve.",
+   "fazer": [
+    "Sanmachi Suji em Takayama: ruas de madeira e degustação de saquê",
+    "Mercado matinal de Miyagawa: barracas à beira do rio",
+    "Shirakawa-go: casas gassho-zukuri e mirante de Shiroyama",
+    "Kenroku-en: jardim clássico ao lado do castelo de Kanazawa",
+    "Higashi Chaya: bairro de casas de chá de gueixas em Kanazawa"
+   ],
+   "comer": [
+    "Carne Hida: wagyu grelhado ou em sushi no espeto",
+    "Kaisendon de Kanazawa: tigela de peixe do mar do Japão no mercado Omicho",
+    "Hoba miso: missô grelhado numa folha de magnólia"
+   ],
+   "dias": "5 a 6 dias: 2 em Takayama, 1 noite em Shirakawa-go ou Kamikochi no verão e 2 em Kanazawa.",
+   "base": "Ryokan em Takayama; perto da estação ou de Higashi Chaya em Kanazawa.",
+   "mover": "Trem Hida desde Nagoya; ônibus Nohi entre Takayama, Shirakawa-go e Kanazawa (reserve); Shinkansen Hokuriku para Tóquio.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado fora de hotéis e estações, mas sinalização bilíngue.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Reserve o ônibus de Shirakawa-go com antecedência, sobretudo nas iluminações de inverno (janeiro e fevereiro). Kamikochi só abre de abril a novembro.",
+   "wiki": [
+    "Takayama",
+    "Kanazawa",
+    "Shirakawa-go"
+   ]
+  }
+ },
+ {
+  "name": "Okinawa",
+  "country": "Japão",
+  "lat": 26.21,
+  "lon": 127.68,
+  "fh": 17.0,
+  "tags": "pm",
+  "hi": [
+   19,
+   19,
+   21,
+   24,
+   27,
+   30,
+   32,
+   31,
+   30,
+   27,
+   24,
+   21
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   9,
+   10,
+   11,
+   8,
+   10,
+   10,
+   7,
+   7,
+   8
+  ],
+  "blurb": "Praias subtropicais, ilhas Kerama de água transparente e a cultura do antigo reino Ryukyu.",
+  "risk": [
+   8,
+   9
+  ],
+  "iata": "OKA",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "okinawa naha kerama ryukyu",
+  "guide": {
+   "sobre": "Okinawa é o arquipélago tropical do Japão, com cultura, comida e música próprias do reino Ryukyu. As ilhas Kerama, a 1 h de barco de Naha, têm alguns dos mares mais claros do país, com tartarugas e corais.",
+   "fazer": [
+    "Ilhas Kerama: snorkel e mergulho em Tokashiki e Zamami, com tartarugas",
+    "Castelo Shuri em Naha: sede do reino Ryukyu, em reconstrução",
+    "Aquário Churaumi: tubarões-baleia num tanque gigante",
+    "Cabo Manzamo e praias do norte: falésias e enseadas no oeste da ilha",
+    "Kokusai Dori e mercado Makishi: compras e peixe para cozinharem no andar de cima"
+   ],
+   "comer": [
+    "Goya champuru: refogado de melão amargo, tofu e ovo",
+    "Okinawa soba: macarrão de trigo com costela de porco",
+    "Umibudo: uva-do-mar, alga que estoura na boca"
+   ],
+   "dias": "6 a 8 dias: 2 em Naha, 2 ou 3 nas Kerama e 2 no norte de carro.",
+   "base": "Naha para começar; pousadas em Zamami ou Tokashiki; resorts na costa oeste (Onna).",
+   "mover": "Carro alugado na ilha principal (mão inglesa, carteira internacional); balsa rápida do porto de Tomari para as Kerama.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês razoável por causa das bases americanas.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Agosto e setembro são temporada de tufões, que cancelam barcos por dias: deixe folga. Maio a junho tem a estação das chuvas; abril, julho e outubro são os melhores meses.",
+   "wiki": [
+    "Okinawa (prefeitura)",
+    "Ilhas Kerama"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Ilhas Kerama (Zamami, Tokashiki), Gruta Azul do cabo Maeda; tartarugas-verdes, corais duros, raias-manta em Ishigaki",
+   "agua": 29
+  }
+ },
+ {
+  "name": "Hokkaido no verão",
+  "country": "Japão",
+  "lat": 43.06,
+  "lon": 141.35,
+  "fh": 17.0,
+  "tags": "no",
+  "hi": [
+   -1,
+   0,
+   4,
+   11,
+   17,
+   21,
+   25,
+   26,
+   22,
+   16,
+   8,
+   2
+  ],
+  "rain": [
+   17,
+   14,
+   12,
+   8,
+   8,
+   7,
+   8,
+   9,
+   10,
+   11,
+   14,
+   16
+  ],
+  "blurb": "Campos de lavanda de Furano, colinas de Biei, lagos vulcânicos e ursos em Shiretoko, fugindo do calor japonês.",
+  "risk": [],
+  "iata": "CTS",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "hokkaido sapporo furano biei shiretoko",
+  "guide": {
+   "sobre": "No verão, Hokkaido é o Japão fresco e espaçoso, com fazendas, vulcões e parques nacionais quase selvagens. Julho tem a lavanda de Furano e a melhor época para Shiretoko, Patrimônio Mundial no extremo leste.",
+   "fazer": [
+    "Farm Tomita em Furano: campos de lavanda e flores em faixas (julho)",
+    "Biei: Lago Azul (Aoiike) e estradas entre colinas plantadas",
+    "Shiretoko: cinco lagos e barco pela costa para ver ursos",
+    "Lago Akan e Mashu: lagos de cratera e onsen ao ar livre",
+    "Otaru: canal antigo e oficinas de vidro perto de Sapporo"
+   ],
+   "comer": [
+    "Genghis Khan: carneiro grelhado na chapa de Sapporo",
+    "Kaisendon: ouriço, ikura e caranguejo sobre arroz",
+    "Sopa curry de Sapporo: caldo de curry com legumes grandes"
+   ],
+   "dias": "7 a 9 dias: 2 em Sapporo e Otaru, 2 em Furano e Biei, 3 entre Akan e Shiretoko.",
+   "base": "Sapporo; pousadas em Furano; onsen em Utoro (Shiretoko) e Akanko.",
+   "mover": "Carro é quase obrigatório fora de Sapporo (estradas vazias); voos internos baratos voltam de Memanbetsu ou Kushiro.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado fora de hotéis e estações, mas sinalização bilíngue.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A lavanda floresce de meados de julho ao começo de agosto; reserve hospedagem em Furano cedo. Em Shiretoko, siga as regras de ursos e faça a trilha dos lagos com guia de maio a julho.",
+   "wiki": [
+    "Hokkaido",
+    "Furano",
+    "Península de Shiretoko"
+   ]
+  }
+ },
+ {
+  "name": "Kyushu",
+  "country": "Japão",
+  "lat": 33.59,
+  "lon": 130.4,
+  "fh": 16.0,
+  "tags": "cno",
+  "hi": [
+   10,
+   11,
+   15,
+   20,
+   24,
+   27,
+   31,
+   32,
+   28,
+   23,
+   18,
+   12
+  ],
+  "rain": [
+   9,
+   9,
+   11,
+   10,
+   9,
+   13,
+   11,
+   9,
+   9,
+   6,
+   8,
+   8
+  ],
+  "blurb": "Lámen de Fukuoka, fontes termais de Beppu, o vulcão Aso e a história de Nagasaki no sul do Japão.",
+  "risk": [],
+  "iata": "FUK",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "kyushu fukuoka beppu nagasaki aso yufuin",
+  "guide": {
+   "sobre": "Kyushu é a ilha mais ao sul das quatro principais, cheia de vulcões e fontes termais, com menos turistas que Kyoto. Fukuoka tem a melhor comida de rua do país, Beppu e Yufuin são capitais dos onsen e Nagasaki mistura história portuguesa e a memória da bomba.",
+   "fazer": [
+    "Yatai de Nakasu em Fukuoka: barracas de lámen à beira do rio à noite",
+    "Infernos de Beppu: fontes termais coloridas e banho de areia quente",
+    "Yufuin: vila de ryokan com onsen ao ar livre e o lago Kinrin",
+    "Monte Aso: cratera ativa e pastos na maior caldeira do Japão",
+    "Nagasaki: Ilha Dejima, Parque da Paz e vista noturna do Monte Inasa"
+   ],
+   "comer": [
+    "Lámen tonkotsu de Hakata: caldo de osso de porco cremoso",
+    "Mentaiko: ovas de bacalhau picantes de Fukuoka",
+    "Champon de Nagasaki: macarrão com frutos do mar e legumes"
+   ],
+   "dias": "6 a 8 dias: 2 em Fukuoka, 2 em Beppu e Yufuin, 1 em Aso e 2 em Nagasaki.",
+   "base": "Hakata ou Tenjin em Fukuoka; ryokan com onsen em Yufuin ou Beppu.",
+   "mover": "Shinkansen Fukuoka-Nagasaki e Kumamoto; trens Sonic e Yufuin no Mori para o leste; carro ajuda em Aso.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado fora de hotéis e estações, mas sinalização bilíngue.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O JR Kyushu Pass compensa se for rodar a ilha. Nos onsen, tatuagens podem ser recusadas: procure banhos privativos (kashikiri).",
+   "wiki": [
+    "Kyushu",
+    "Fukuoka",
+    "Beppu"
+   ]
+  }
+ },
+ {
+  "name": "Shikoku",
+  "country": "Japão",
+  "lat": 33.84,
+  "lon": 132.77,
+  "fh": 17.0,
+  "tags": "cno",
+  "hi": [
+   10,
+   11,
+   14,
+   20,
+   24,
+   27,
+   31,
+   32,
+   28,
+   23,
+   18,
+   12
+  ],
+  "rain": [
+   6,
+   7,
+   10,
+   10,
+   9,
+   12,
+   10,
+   7,
+   9,
+   6,
+   6,
+   6
+  ],
+  "blurb": "Ilha da peregrinação dos 88 templos, do onsen de Dogo, do vale de Iya e da ciclovia Shimanami sobre o mar.",
+  "risk": [],
+  "iata": "MYJ",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "shikoku matsuyama iya takamatsu naoshima shimanami",
+  "guide": {
+   "sobre": "Shikoku é a menor e mais rural das grandes ilhas japonesas, conhecida pela peregrinação de 88 templos. Tem vales profundos com pontes de cipó, a ilha de arte de Naoshima e a travessia de bicicleta mais bonita do Japão.",
+   "fazer": [
+    "Shimanami Kaido: 70 km de bicicleta por pontes entre ilhas até Onomichi",
+    "Dogo Onsen em Matsuyama: casa de banhos de 1894 que inspirou A Viagem de Chihiro",
+    "Vale de Iya: pontes de cipó (kazurabashi) e garganta de Oboke",
+    "Ritsurin Koen em Takamatsu: jardim de pinheiros esculpidos",
+    "Naoshima: museus de Tadao Ando e a abóbora de Kusama"
+   ],
+   "comer": [
+    "Sanuki udon: macarrão grosso de Kagawa, barato e firme",
+    "Katsuo no tataki: bonito selado na palha em Kochi",
+    "Tai meshi: arroz com pargo de Ehime"
+   ],
+   "dias": "6 a 7 dias: 2 em Takamatsu com Naoshima, 2 no vale de Iya e 2 em Matsuyama terminando na Shimanami.",
+   "base": "Takamatsu, ryokan no vale de Iya e o bairro de Dogo em Matsuyama.",
+   "mover": "Trens JR entre as cidades; carro para o vale de Iya; bicicletas para alugar nas pontas da Shimanami com devolução em outra estação.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado fora de hotéis e estações, mas sinalização bilíngue.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A Shimanami pode ser feita em 1 dia puxado ou 2 com noite em Omishima. Naoshima fecha boa parte dos museus às segundas.",
+   "wiki": [
+    "Shikoku",
+    "Matsuyama",
+    "Naoshima"
+   ]
+  }
+ },
+ {
+  "name": "Hakone e Nikko",
+  "country": "Japão",
+  "lat": 35.23,
+  "lon": 139.11,
+  "fh": 14.0,
+  "tags": "no",
+  "hi": [
+   7,
+   8,
+   11,
+   16,
+   20,
+   23,
+   26,
+   27,
+   24,
+   19,
+   14,
+   9
+  ],
+  "rain": [
+   6,
+   7,
+   11,
+   11,
+   11,
+   14,
+   13,
+   10,
+   13,
+   10,
+   7,
+   5
+  ],
+  "blurb": "Onsen com vista do Fuji em Hakone e os santuários dourados entre cedros de Nikko, perto de Tóquio.",
+  "risk": [],
+  "iata": "HND",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "hakone nikko fuji kawaguchiko",
+  "guide": {
+   "sobre": "Hakone e Nikko são as duas escapadas de montanha clássicas de Tóquio, cada uma a cerca de 2 h de trem. Hakone tem ryokans com onsen, um lago vulcânico e vista do Monte Fuji; Nikko tem santuários xintoístas ornamentados num bosque de cedros e cachoeiras.",
+   "fazer": [
+    "Circuito de Hakone: trem de montanha, teleférico sobre Owakudani e barco no lago Ashi",
+    "Museu ao Ar Livre de Hakone: esculturas e um pavilhão Picasso",
+    "Toshogu em Nikko: santuário dourado do xogum Tokugawa",
+    "Cachoeira Kegon e lago Chuzenji: no alto da estrada de curvas Irohazaka",
+    "Kawaguchiko: pagoda Chureito com o Fuji ao fundo"
+   ],
+   "comer": [
+    "Kaiseki de ryokan: jantar em vários pratos servido no quarto",
+    "Yuba de Nikko: pele de tofu fresca ou em sopa",
+    "Ovos pretos de Owakudani: cozidos nas fontes sulfurosas"
+   ],
+   "dias": "4 a 5 dias: 2 em Hakone com noite em ryokan, 1 em Kawaguchiko e 2 em Nikko.",
+   "base": "Ryokan com onsen em Gora ou Hakone-Yumoto; Nikko perto da estação Tobu ou do lago Chuzenji.",
+   "mover": "Romancecar da Odakyu e Hakone Free Pass; trem Tobu desde Asakusa para Nikko; ônibus locais.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado fora de hotéis e estações, mas sinalização bilíngue.",
+   "fuso": 7.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O Fuji se esconde em nuvens a maior parte do verão: as chances são bem maiores de novembro a fevereiro, de manhã cedo. Outono (fim de outubro em Nikko, novembro em Hakone) é o auge das cores.",
+   "wiki": [
+    "Hakone",
+    "Nikko"
+   ]
+  }
+ },
+ {
+  "name": "Kumano Kodo",
+  "country": "Japão",
+  "lat": 33.84,
+  "lon": 135.77,
+  "fh": 15.0,
+  "tags": "no",
+  "hi": [
+   11,
+   12,
+   15,
+   20,
+   24,
+   26,
+   30,
+   31,
+   28,
+   23,
+   18,
+   13
+  ],
+  "rain": [
+   7,
+   8,
+   11,
+   11,
+   11,
+   14,
+   12,
+   10,
+   12,
+   9,
+   7,
+   6
+  ],
+  "blurb": "Caminhos de peregrinação milenares por florestas de cedro na península de Kii, dormindo em pousadas com onsen.",
+  "risk": [
+   9
+  ],
+  "iata": "KIX",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "kumano kodo kii koyasan nachi",
+  "guide": {
+   "sobre": "O Kumano Kodo é uma rede de trilhas de peregrinação de mais de mil anos que liga três grandes santuários nas montanhas da península de Kii. Anda-se por florestas de cedro e vilas, dormindo em minshukus com jantar caseiro e banho termal.",
+   "fazer": [
+    "Rota Nakahechi: 3 ou 4 dias de Takijiri a Kumano Hongu Taisha",
+    "Kumano Hongu Taisha e Oyunohara: santuário principal e o maior torii do Japão",
+    "Nachi Taisha: pagoda vermelha diante da cachoeira de 133 m",
+    "Yunomine Onsen: banho em Tsuboyu, fonte termal minúscula Patrimônio Mundial",
+    "Koyasan: noite num templo budista com refeição vegetariana de monges"
+   ],
+   "comer": [
+    "Shojin ryori: cozinha vegetariana dos templos de Koyasan",
+    "Mehari-zushi: bolinho de arroz enrolado em folha de mostarda",
+    "Ume de Kishu: ameixa em conserva famosa da região"
+   ],
+   "dias": "5 a 6 dias: 1 em Koyasan, 3 a 4 na Nakahechi até Hongu e Nachi.",
+   "base": "Minshukus ao longo da trilha (Chikatsuyu, Takahara), Yunomine Onsen e um shukubo em Koyasan.",
+   "mover": "Trem até Kii-Tanabe, ônibus para o início da trilha; serviço de levar a mala entre pousadas.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês básico nas pousadas acostumadas com caminhantes.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Reserve as pousadas pelo site da Tanabe City Kumano Tourism Bureau, que esgota na primavera e no outono. Leve dinheiro vivo: poucas aceitam cartão.",
+   "wiki": [
+    "Kumano Kodo",
+    "Koyasan"
+   ]
+  }
+ },
+ {
+  "name": "Busan e Jeju",
+  "country": "Coreia do Sul",
+  "lat": 35.18,
+  "lon": 129.08,
+  "fh": 15.5,
+  "tags": "cp",
+  "hi": [
+   10,
+   11,
+   15,
+   19,
+   23,
+   25,
+   28,
+   30,
+   27,
+   23,
+   17,
+   12
+  ],
+  "rain": [
+   4,
+   5,
+   8,
+   9,
+   9,
+   11,
+   13,
+   11,
+   9,
+   5,
+   5,
+   3
+  ],
+  "blurb": "Praias e mercados de peixe de Busan e a ilha vulcânica de Jeju, com o monte Hallasan e cones à beira-mar.",
+  "risk": [],
+  "iata": "PUS",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "busan pusan jeju jejudo",
+  "guide": {
+   "sobre": "Busan é a segunda cidade coreana, um porto de montanhas e praias urbanas com o maior mercado de peixe do país. Jeju, a 1 h de voo, é a ilha vulcânica onde os coreanos passam férias, com trilhas costeiras, cones e as mergulhadoras haenyeo.",
+   "fazer": [
+    "Mercado Jagalchi: escolher o peixe no térreo e comer no andar de cima",
+    "Vila Gamcheon: casas coloridas em degraus sobre o porto",
+    "Haeundae e templo Haedong Yonggungsa: praia urbana e templo sobre as rochas",
+    "Seongsan Ilchulbong em Jeju: cone vulcânico para ver o nascer do sol",
+    "Hallasan e trilhas Olle: subida ao ponto mais alto da Coreia e caminhadas pela costa"
+   ],
+   "comer": [
+    "Dwaeji gukbap: sopa de porco com arroz, prato de Busan",
+    "Hoe: peixe cru fatiado do mercado com molho picante",
+    "Porco preto de Jeju: churrasco coreano na mesa"
+   ],
+   "dias": "6 a 7 dias: 3 em Busan e 3 a 4 em Jeju.",
+   "base": "Haeundae ou Seomyeon em Busan; Seogwipo ou a costa leste de Jeju.",
+   "mover": "Metrô e T-money em Busan; KTX para Seul (2h30); carro alugado em Jeju (ônibus funcionam mas são lentos).",
+   "moeda": "Won sul-coreano (KRW)",
+   "lingua": "Coreano; inglês limitado, use apps Naver Map e Papago.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Google Maps funciona mal na Coreia: baixe o Naver Map ou KakaoMap. Faça a K-ETA ou confirme a isenção para seu passaporte antes de embarcar.",
+   "wiki": [
+    "Busan",
+    "Jeju (ilha)"
+   ]
+  }
+ },
+ {
+  "name": "Gyeongju",
+  "country": "Coreia do Sul",
+  "lat": 35.84,
+  "lon": 129.21,
+  "fh": 15.5,
+  "tags": "co",
+  "hi": [
+   6,
+   8,
+   13,
+   20,
+   25,
+   28,
+   30,
+   31,
+   26,
+   21,
+   14,
+   8
+  ],
+  "rain": [
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   14,
+   13,
+   9,
+   5,
+   5,
+   3
+  ],
+  "blurb": "Antiga capital do reino de Silla, com túmulos em colinas, o templo Bulguksa e vilas tradicionais de hanok.",
+  "risk": [],
+  "iata": "PUS",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "gyeongju kyongju andong silla",
+  "guide": {
+   "sobre": "Gyeongju foi a capital do reino de Silla por quase mil anos e é chamada de museu sem paredes, com túmulos reais em forma de colina no meio da cidade. É pequena, plana e boa de bicicleta, e Andong, perto, tem a vila tradicional de Hahoe.",
+   "fazer": [
+    "Bulguksa: templo budista do século VIII Patrimônio Mundial",
+    "Gruta de Seokguram: buda de granito olhando o mar do Leste",
+    "Daereungwon: parque de túmulos reais e o túmulo Cheonmachong por dentro",
+    "Lagoa Donggung e Wolji: palácio refletido na água, iluminado à noite",
+    "Vila de Hahoe em Andong: casas de hanok e máscaras tradicionais"
+   ],
+   "comer": [
+    "Ssambap: arroz com muitos acompanhamentos e folhas para enrolar",
+    "Gyeongju bread: pãozinho de feijão-vermelho",
+    "Andong jjimdak: frango refogado com macarrão de batata-doce"
+   ],
+   "dias": "3 a 4 dias: 2 em Gyeongju de bicicleta, 1 em Andong e Hahoe.",
+   "base": "Hanok guesthouse no bairro de Hwangridan-gil, perto dos túmulos.",
+   "mover": "KTX desde Seul (2h) ou ônibus desde Busan (1h); bicicleta ou ônibus 10 e 11 na cidade.",
+   "moeda": "Won sul-coreano (KRW)",
+   "lingua": "Coreano; pouco inglês, use Papago.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Abril (cerejeiras no lago Bomun) e fim de outubro são os melhores meses. Combina bem com Busan, a 1 h.",
+   "wiki": [
+    "Gyeongju",
+    "Bulguksa"
+   ]
+  }
+ }
+]

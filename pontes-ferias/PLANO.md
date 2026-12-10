@@ -139,3 +139,11 @@ Relatório completo em `REVISAO-RESULTADO.md`.
 - 117 destinos com ficha de esqui (estações, km de pista, altitude máxima, temporada, acesso) e 35 com ficha de mergulho (época, nível, água, destaques). 56 no Brasil.
 - Novo estilo "Mergulho". Fora da temporada, a parte "clima" da nota cai para 10% no esqui e para metade no mergulho.
 - Sobreposições conhecidas: Grindelwald e Zermatt × Alpes suíços; Floresta Negra no inverno × Alsácia e Floresta Negra. Muitos km e climas são estimativas.
+
+## Leva 3 de destinos e filtros (em andamento, 10/12/2026)
+
+- **Meta:** ~410 destinos novos em 9 regiões (lista base em `pesquisa/destinos-propostos-2.md`). As pesquisas foram interrompidas pelo fim da sessão: o que ficou pronto está em `pesquisa/leva3/dados/r*.json`.
+- **Para retomar:** as instruções estão em `pesquisa/leva3/ferramentas/BRIEF3.md` (que manda ler `BRIEF.md` e `BRIEF2.md`). Os caminhos de arquivo nelas apontam para uma pasta temporária antiga: troque para `pesquisa/leva3/`. Relance uma pesquisa por região pedindo para **continuar o arquivo existente** até a meta, sem repetir nomes. Valide com `validate.py` (atualize `ref.json → existing` com os destinos do app). Junte com `merge3.py` (ajuste os caminhos; ele recalcula o eclipse com `ecl/`).
+- **Metas por região:** r1 Espanha 48, r2 Portugal e França 45, r3 Itália, Alpes e Malta 45, r4 Norte da Europa 45, r5 Leste, Bálcãs, Grécia e Turquia 50, r6 África e Oriente Médio 42, r7 Ásia 50, r8 América do Norte e Caribe 45, r9 América do Sul e Oceania 40.
+- **Filtros e pesos:** proposta em `FILTROS-PROPOSTA.md` (objetivo da viagem no lugar dos chips, faixas de dois pontos, variedade por país na exibição, "Por que N" que soma exato). Decidir com o Edu depois que os destinos entrarem.
+- **Neve real das estações:** `pesquisa/leva3/ferramentas/calc.py`, `apply.py` e `map.json` (destino → estações do snow-forecast.com, `hindcast_history/<slug>.json`).

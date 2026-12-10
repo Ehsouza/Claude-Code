@@ -1,0 +1,521 @@
+{
+ "Baqueira Beret": [
+  "Baqueira-Beret"
+ ],
+ "Cerler e Benasque": [
+  "Cerler"
+ ],
+ "Vall de Boí e Pallars": [
+  "Boi-Taull",
+  "PortAine"
+ ],
+ "La Molina e Masella": [
+  "La-Molina",
+  "Masella"
+ ],
+ "Alto Campoo": [
+  "Altocampoo"
+ ],
+ "Les 3 Vallées": [
+  "Courchevel",
+  "Meribel",
+  "Val-Thorens",
+  "Les-Menuires",
+  "La-Tania",
+  "Orelle"
+ ],
+ "Val d'Isère, Tignes e La Rosière": [
+  "Val-d-Isere",
+  "Tignes",
+  "La-Rosiere",
+  "La-Thuile"
+ ],
+ "Paradiski": [
+  "Les-Arcs",
+  "La-Plagne",
+  "Peisey-Vallandry"
+ ],
+ "Alpe d'Huez e Les 2 Alpes": [
+  "Alpe-d-Huez",
+  "Les-Deux-Alpes"
+ ],
+ "Serre Chevalier": [
+  "Serre-Chevalier",
+  "Briancon"
+ ],
+ "Portes du Soleil": [
+  "Avoriaz",
+  "Morzine",
+  "Les-Gets",
+  "Chatel",
+  "Champery",
+  "Morgins"
+ ],
+ "Grand Massif e Flaine": [
+  "Flaine",
+  "Samoens",
+  "Les-Carroz",
+  "Morillon"
+ ],
+ "Megève e Aravis": [
+  "Megeve",
+  "La-Clusaz"
+ ],
+ "Pirineus franceses": [
+  "Bareges",
+  "Peyragudes",
+  "SaintLarySoulan"
+ ],
+ "Font-Romeu e Les Angles": [
+  "FontRomeu",
+  "Les-Angles"
+ ],
+ "Verbier": [
+  "Verbier",
+  "Nendaz",
+  "Veysonnaz-Printze",
+  "Thyon-Printze",
+  "LaTzoumaz"
+ ],
+ "Zermatt e Cervinia": [
+  "Zermatt",
+  "Cervinia"
+ ],
+ "St. Moritz e Engadin": [
+  "Corviglia-Marguns",
+  "Corvatsch-Furtschellas",
+  "Diavolezza-Lagalb"
+ ],
+ "Laax e Davos": [
+  "Flims-Laax",
+  "Davos",
+  "Arosa"
+ ],
+ "Grindelwald e Jungfrau": [
+  "Grindelwald",
+  "Murren"
+ ],
+ "Saas-Fee": [
+  "Saas-Fee",
+  "SaasGrund",
+  "SaasAlmagell"
+ ],
+ "Crans-Montana": [
+  "Crans-Montana"
+ ],
+ "Engelberg-Titlis": [
+  "Engelberg"
+ ],
+ "Andermatt": [
+  "Andermatt",
+  "SedrunOberalp",
+  "Disentis"
+ ],
+ "Gstaad e Adelboden": [
+  "Gstaad",
+  "Adelboden"
+ ],
+ "Garmisch e Zugspitze": [
+  "Garmisch-Classic",
+  "Oberstdorf"
+ ],
+ "Floresta Negra no inverno": [
+  "Feldberg",
+  "Todtnauberg",
+  "Muggenbrunn"
+ ],
+ "Berchtesgaden e Königssee": [
+  "Jenner",
+  "Ramsau-Hochschwarzeck"
+ ],
+ "Arlberg": [
+  "St-Anton",
+  "St-Chrisptoph",
+  "StubenamArlberg",
+  "Lech",
+  "Zurs",
+  "Warth-Schroecken"
+ ],
+ "Kitzbühel e Zillertal": [
+  "Kitzbuhel",
+  "Kirchberg",
+  "Mayrhofen",
+  "Hintertux",
+  "Finkenberg"
+ ],
+ "Saalbach e Ischgl": [
+  "Saalbach",
+  "Leogang",
+  "Fieberbrunn",
+  "Ischgl",
+  "Samnaun"
+ ],
+ "Ötztal": [
+  "Solden",
+  "Obergurgl"
+ ],
+ "SkiWelt Wilder Kaiser": [
+  "Ellmau",
+  "Going",
+  "Scheffau",
+  "Soll",
+  "Itter",
+  "Hopfgarten",
+  "Westendorf",
+  "BrixenimThale"
+ ],
+ "Schladming e Obertauern": [
+  "Schladming",
+  "Hochwurzen",
+  "Obertauern"
+ ],
+ "Gastein": [
+  "Bad-Hofgastein",
+  "Badgastein",
+  "Sportgastein",
+  "GrossarlDorfgastein"
+ ],
+ "Innsbruck e Stubai": [
+  "Stubai-Glacier",
+  "Patscherkofel",
+  "Axamer",
+  "Glungezer",
+  "Kuhtai"
+ ],
+ "Serfaus-Fiss-Ladis": [
+  "Serfaus",
+  "Fiss"
+ ],
+ "Zell am See e Kaprun": [
+  "Schmittenhohe",
+  "Kaprun"
+ ],
+ "Via Lattea": [
+  "Sestriere",
+  "Sauze-d-Oulx",
+  "San-Sicario",
+  "Cesana",
+  "Claviere",
+  "Montgenevre"
+ ],
+ "Cortina d'Ampezzo": [
+  "Cortina"
+ ],
+ "Livigno e Bormio": [
+  "Livigno",
+  "Bormio",
+  "Santa-Caterina"
+ ],
+ "Madonna di Campiglio": [
+  "Madonna-di-Campiglio",
+  "Pinzolo",
+  "Folgarida"
+ ],
+ "Courmayeur": [
+  "Courmayeur"
+ ],
+ "Monterosa Ski": [
+  "Champoluc",
+  "Gressoney",
+  "Alagna",
+  "Antagnod"
+ ],
+ "Etna no inverno": [
+  "Mount-Etna",
+  "Mount-Etna-Linguaglossa"
+ ],
+ "Lapônia finlandesa": [
+  "Levi",
+  "Yllas",
+  "Ruka"
+ ],
+ "Pyhä, Luosto e Saariselkä": [
+  "Pyha",
+  "Luosto",
+  "Saariselka"
+ ],
+ "Trysil e Hemsedal": [
+  "Trysill",
+  "Hemsedal",
+  "Hafjell",
+  "Oppdal"
+ ],
+ "Lyngen e Narvik": [
+  "Narvik"
+ ],
+ "Geilo": [
+  "Geilo"
+ ],
+ "Åre e Sälen": [
+  "Are-Duved",
+  "Salen",
+  "Vemdalen"
+ ],
+ "Riksgränsen": [
+  "Riksgransen"
+ ],
+ "Highlands no inverno": [
+  "Glenshee",
+  "Cairngorm",
+  "Nevis-Range"
+ ],
+ "Alpes Julianos no inverno": [
+  "Kranjska-Gora",
+  "Vogel",
+  "Krvavec"
+ ],
+ "Tatras eslovacos": [
+  "Jasna-Chopok",
+  "TatranskaLomnica-Jamy"
+ ],
+ "Zakopane": [
+  "Zakopane",
+  "Szczyrk"
+ ],
+ "Montes Krkonoše": [
+  "SpindleruvMlyn",
+  "PecpodSnezkou",
+  "Harrachov",
+  "Klinovec"
+ ],
+ "Bansko e Borovets": [
+  "Bansko",
+  "Borovets",
+  "Pamporovo"
+ ],
+ "Poiana Brașov e Sinaia": [
+  "Poiana-Brasov",
+  "Sinaia"
+ ],
+ "Sarajevo e Jahorina": [
+  "Jahorina",
+  "Bjelasnica"
+ ],
+ "Kopaonik": [
+  "Kopaonik"
+ ],
+ "Popova Šapka e Mavrovo": [
+  "PopovaShapka",
+  "Zare-Lazarevski"
+ ],
+ "Kolašin": [],
+ "Brezovica": [
+  "Brezovica"
+ ],
+ "Gudauri e Svaneti": [
+  "Gudauri",
+  "Tetnuldi"
+ ],
+ "Tsaghkadzor": [
+  "Tsakhkadzor"
+ ],
+ "Erciyes e Kayseri": [
+  "Mt-Erciyes",
+  "Mt-Palandoken",
+  "Uludag"
+ ],
+ "Parnassos e Kalavryta": [
+  "Fterolaka",
+  "Kelaria"
+ ],
+ "Mzaar e Beirute": [
+  "Faraya"
+ ],
+ "Dizin e Shemshak": [
+  "Dizin",
+  "Shemshak"
+ ],
+ "Almaty e Shymbulak": [
+  "Chimbulak"
+ ],
+ "Gulmarg": [
+  "Gulmarg"
+ ],
+ "Auli": [
+  "Auli"
+ ],
+ "Harbin e Yabuli": [
+  "Yabuli"
+ ],
+ "Altay e Hemu": [],
+ "Whistler": [
+  "Whistler-Blackcomb"
+ ],
+ "Interior da Colúmbia Britânica": [
+  "Sun-Peaks",
+  "Big-White",
+  "Fernie",
+  "Kicking-Horse"
+ ],
+ "Revelstoke": [
+  "Revelstoke"
+ ],
+ "Mont-Tremblant e Le Massif": [
+  "Tremblant",
+  "Le-Massif-Ski-Area"
+ ],
+ "Utah": [
+  "Park-City",
+  "Deer-Valley",
+  "Alta",
+  "Snowbird",
+  "Snow-Basin"
+ ],
+ "Vail e Aspen": [
+  "Vail",
+  "Aspen-Mountain",
+  "Aspen-Highlands",
+  "Buttermilk",
+  "Snowmass"
+ ],
+ "Breckenridge e Keystone": [
+  "Breckenridge",
+  "Keystone-Resort"
+ ],
+ "Steamboat": [
+  "Steamboat-Ski"
+ ],
+ "Telluride": [
+  "Telluride"
+ ],
+ "Jackson Hole": [
+  "Jackson-Hole"
+ ],
+ "Big Sky": [
+  "Big-Sky"
+ ],
+ "Lake Tahoe e Mammoth": [
+  "Squaw-Valley-USA",
+  "Mammoth-Mountain"
+ ],
+ "Sun Valley": [
+  "Sun-Valley"
+ ],
+ "Taos": [
+  "Taos"
+ ],
+ "Vermont": [
+  "Stowe",
+  "Killington"
+ ],
+ "Alasca no inverno": [
+  "Alyeska-Resort"
+ ],
+ "Niseko e Rusutsu": [
+  "Niseko",
+  "RusutsuResort"
+ ],
+ "Hakuba e Nozawa Onsen": [
+  "Happo-One",
+  "Hakuba47",
+  "Cortina",
+  "Jigatake",
+  "TsugaikeKogen",
+  "Nozawa-Onsen"
+ ],
+ "Furano e Kiroro": [
+  "Furano",
+  "KiroroSnowWorld"
+ ],
+ "Myoko e Shiga Kogen": [
+  "Akakura-Kumado",
+  "MyokoIkenotaira",
+  "MyokoSuginohara",
+  "ShigaKogenGiant"
+ ],
+ "Zao e Appi": [
+  "Yamagata-Zao-Onsen",
+  "Appi-Kogen"
+ ],
+ "Pyeongchang e Jeongseon": [
+  "Yongpyong-Ski-Resort",
+  "High1-Ski-Resort"
+ ],
+ "Santiago do Chile e Valle Nevado": [
+  "Valle-Nevado",
+  "La-Parva",
+  "El-Colorado",
+  "Portillo"
+ ],
+ "Corralco e Araucanía": [
+  "Lonquimay",
+  "Chillan"
+ ],
+ "Bariloche e San Martín de los Andes": [
+  "Catedral",
+  "Chapelco"
+ ],
+ "Las Leñas e Mendoza": [
+  "Las-Lenas",
+  "Los-Penitentes"
+ ],
+ "Cerro Bayo e La Hoya": [
+  "Cerro-Bayo",
+  "La-Hoya"
+ ],
+ "Ushuaia no inverno": [
+  "Cerro-Castor"
+ ],
+ "Ruapehu e Tongariro": [
+  "Whakapapa",
+  "Turoa"
+ ],
+ "Snowy Mountains": [
+  "Perisher-Blue",
+  "Thredbo"
+ ],
+ "Falls Creek e Mt Buller": [
+  "Falls-Creek",
+  "Mount-Buller"
+ ],
+ "Afriski e Montanhas Maluti": [
+  "AfriSki"
+ ],
+ "Andorra": [
+  "GrandvaliraElTarter",
+  "Arinsal",
+  "Ordino-Arcalis"
+ ],
+ "Chamonix e Mont Blanc": [
+  "Chamonix",
+  "Argentiere",
+  "Brevent-Flegere",
+  "Les-Houches"
+ ],
+ "Pirineus aragoneses": [
+  "Formigal",
+  "Candanchu",
+  "Astun"
+ ],
+ "Granada e Alpujarras": [
+  "Sierra-Nevada"
+ ],
+ "Dolomitas": [
+  "Selva-Gardena",
+  "Corvara",
+  "Arabba",
+  "Canazei",
+  "KronplatzPlandeCorones"
+ ],
+ "Lapônia sueca": [
+  "Bjorkliden"
+ ],
+ "Pequim e Xangai": [
+  "Thaiwoo-Ski-Resort",
+  "Wanlong"
+ ],
+ "Banff e Rochosas canadenses": [
+  "Sunshine",
+  "Lake-Louise"
+ ],
+ "Queenstown e Ilha Sul": [
+  "Remarkables",
+  "Coronet-Peak",
+  "Cardrona",
+  "Treble-Cone",
+  "Mount-Hutt"
+ ],
+ "Marrakech": [
+  "Oukaimeden"
+ ]
+}

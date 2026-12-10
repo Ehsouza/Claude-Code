@@ -1,0 +1,697 @@
+[
+ {
+  "name": "Girona e Garrotxa",
+  "country": "Espanha",
+  "lat": 42.05,
+  "lon": 2.67,
+  "fh": 0.6,
+  "tags": "cn",
+  "hi": [
+   14,
+   15,
+   18,
+   20,
+   24,
+   28,
+   31,
+   31,
+   27,
+   23,
+   17,
+   14
+  ],
+  "rain": [
+   5,
+   4,
+   5,
+   7,
+   7,
+   5,
+   3,
+   5,
+   6,
+   7,
+   6,
+   6
+  ],
+  "blurb": "Bairro judeu e muralhas de Girona, vulcões e faias da Garrotxa e a vila suspensa de Castellfollit.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 30,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "10:58",
+   45
+  ],
+  "alias": "gerona olot besalu",
+  "guide": {
+   "sobre": "Girona tem um dos centros medievais mais bem cuidados da Catalunha, com casas coloridas sobre o rio Onyar e um bairro judeu labiríntico. A uma hora, a Garrotxa é uma zona vulcânica verde, com crateras cobertas de floresta e vilas de pedra como Besalú.",
+   "fazer": [
+    "Força Vella de Girona: Call jueu, catedral e passeio pelas muralhas",
+    "Besalú: ponte românica fortificada e o miqvé medieval",
+    "Volcà de Santa Margarida: trilha até a cratera com ermida no fundo",
+    "Fageda d'en Jordà: bosque de faias sobre lava, lindo no outono",
+    "Castellfollit de la Roca: vila na beira de um penhasco de basalto"
+   ],
+   "comer": [
+    "Arròs a la cassola: arroz caldoso típico do Empordà e Girona",
+    "Cuina volcànica: batata de Olot recheada e feijão de Santa Pau",
+    "Xuixo: doce frito recheado de creme, invenção de Girona"
+   ],
+   "dias": "3 a 4 dias: 1 a 2 em Girona e 2 na Garrotxa entre Olot, Santa Pau e Besalú.",
+   "base": "Centro histórico de Girona e uma casa rural perto de Olot ou Santa Pau.",
+   "mover": "Trem regional ou AVE até Girona (40 min); carro para a Garrotxa, onde ônibus são raros.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Catalão e espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em maio acontece o Temps de Flors, com pátios floridos em Girona: ótimo, mas lotado e com hotel caro. Na Garrotxa, os vulcões têm estacionamento pago e trilhas curtas bem sinalizadas.",
+   "wiki": [
+    "Girona",
+    "Olot",
+    "Besalú",
+    "Castellfollit de la Roca"
+   ]
+  }
+ },
+ {
+  "name": "Tarragona e Delta do Ebro",
+  "country": "Espanha",
+  "lat": 40.95,
+  "lon": 0.95,
+  "fh": 0.8,
+  "tags": "cpn",
+  "hi": [
+   14,
+   15,
+   17,
+   19,
+   22,
+   26,
+   29,
+   29,
+   27,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   4,
+   3,
+   4,
+   5,
+   5,
+   3,
+   1,
+   3,
+   5,
+   6,
+   5,
+   4
+  ],
+  "blurb": "Anfiteatro romano sobre o mar em Tarragona e arrozais, flamingos e praias de areia no Delta do Ebro.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 30,
+  "eclipse": [
+   "p",
+   87,
+   0,
+   "10:56",
+   45
+  ],
+  "alias": "tarraco delta del ebre deltebre",
+  "guide": {
+   "sobre": "Tarragona foi Tarraco, capital romana da Hispânia, e guarda anfiteatro, circo e muralhas no meio da cidade. Mais ao sul, o Delta do Ebro é uma planície de arrozais e lagoas com flamingos, praias enormes e pouca gente.",
+   "fazer": [
+    "Anfiteatro de Tarragona: arena romana com o Mediterrâneo ao fundo",
+    "Passeig Arqueològic e Circ Romà: muralhas e túneis do circo",
+    "Pont del Diable: aqueduto romano a 4 km do centro",
+    "Deltebre e Riumar: passeio de barco até a foz do Ebro",
+    "Platja del Trabucador e Punta de la Banya: faixa de areia entre mar e baía, com flamingos"
+   ],
+   "comer": [
+    "Arròs del Delta: arroz negro ou com enguia, plantado ali mesmo",
+    "Ostras e mexilhões da baía dels Alfacs, em Sant Carles de la Ràpita",
+    "Romesco: molho de pimentão e amêndoa de Tarragona, com peixe ou calçots"
+   ],
+   "dias": "3 a 4 dias: 1 a 2 em Tarragona e 2 no Delta pedalando entre os arrozais.",
+   "base": "Parte Alta de Tarragona e casa rural ou hotel em Deltebre ou Amposta.",
+   "mover": "Trem até Tarragona (1 h) e L'Aldea-Amposta; no Delta, carro ou bicicleta alugada.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Catalão e espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Os arrozais ficam alagados e espelhados de maio a julho e dourados em setembro. Levem repelente no verão: o Delta tem muitos mosquitos ao entardecer.",
+   "wiki": [
+    "Tarragona",
+    "Delta do Ebro",
+    "Tarraco"
+   ]
+  }
+ },
+ {
+  "name": "Priorat e Montsant",
+  "country": "Espanha",
+  "lat": 41.2,
+  "lon": 0.79,
+  "fh": 1.0,
+  "tags": "no",
+  "hi": [
+   11,
+   13,
+   16,
+   18,
+   23,
+   27,
+   31,
+   30,
+   26,
+   21,
+   15,
+   12
+  ],
+  "rain": [
+   4,
+   3,
+   4,
+   6,
+   6,
+   4,
+   2,
+   4,
+   5,
+   6,
+   5,
+   4
+  ],
+  "blurb": "Vinhedos em encostas de ardósia, a cartuxa de Escaladei e as falésias da serra do Montsant.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 30,
+  "eclipse": [
+   "p",
+   85,
+   0,
+   "10:56",
+   45
+  ],
+  "alias": "priorato siurana escaladei",
+  "guide": {
+   "sobre": "O Priorat é uma comarca pequena e montanhosa que produz alguns dos vinhos tintos mais famosos da Espanha, em terraços de ardósia negra. Acima dele, a serra do Montsant e a vila de Siurana são paraísos de trilha e escalada, com quase nenhum turista estrangeiro.",
+   "fazer": [
+    "Cartoixa d'Escaladei: ruínas da primeira cartuxa da península",
+    "Siurana: vila sobre um penhasco com vista para o lago",
+    "Serra del Montsant: trilhas pelo congost de Fraguerau e ermitas",
+    "Gratallops e Porrera: visitas e provas em adegas DOQ Priorat",
+    "Falset: cooperativa modernista de Cèsar Martinell, a 'catedral do vinho'"
+   ],
+   "comer": [
+    "Vinho DOQ Priorat: garnacha e cariñena intensos de ardósia",
+    "Azeite DOP Siurana: arbequina suave e frutado",
+    "Coca de recapte: pão chato com escalivada e anchova"
+   ],
+   "dias": "2 a 4 dias: 1 dia de trilha no Montsant, 1 em Siurana e 1 a 2 em adegas.",
+   "base": "Casa rural ou hotel de vinícola em Falset, Gratallops ou Cornudella.",
+   "mover": "Carro é indispensável; estradas estreitas e com curvas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Catalão e espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Reservem visitas às adegas com antecedência: muitas são familiares e só abrem com hora marcada. Na vindima (setembro) a paisagem é linda, mas algumas fecham para visitas.",
+   "wiki": [
+    "Priorat",
+    "Serra de Montsant",
+    "Siurana"
+   ]
+  }
+ },
+ {
+  "name": "Vall d'Aran e Aigüestortes",
+  "country": "Espanha",
+  "lat": 42.65,
+  "lon": 0.9,
+  "fh": 2.0,
+  "tags": "no",
+  "hi": [
+   6,
+   8,
+   11,
+   13,
+   17,
+   22,
+   25,
+   25,
+   21,
+   16,
+   10,
+   7
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   11,
+   12,
+   9,
+   6,
+   7,
+   7,
+   9,
+   9,
+   8
+  ],
+  "blurb": "No verão: lagos de alta montanha, igrejas românicas e o único parque nacional da Catalunha.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 50,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "10:57",
+   44
+  ],
+  "alias": "val d'aran vielha aiguestortes sant maurici",
+  "guide": {
+   "sobre": "No verão o Pirineu de Lleida troca o esqui por centenas de lagos glaciais, prados e aldeias de pedra. A Vall d'Aran, voltada para o Atlântico, é verde e tem língua própria (aranês); do outro lado do túnel, o parque de Aigüestortes e o Estany de Sant Maurici são o melhor trekking da Catalunha.",
+   "fazer": [
+    "Estany de Sant Maurici: lago aos pés dos Encantats, saindo de Espot",
+    "Aigüestortes: planície de riachos sinuosos a partir de Boí",
+    "Igrejas românicas da Vall de Boí: Sant Climent de Taüll, patrimônio da UNESCO",
+    "Pla de Beret e Montgarri: nascente do Garona e santuário isolado",
+    "Circ de Colomèrs: rota de lagos no alto da Vall d'Aran"
+   ],
+   "comer": [
+    "Olla aranesa: cozido de feijão, carnes e embutidos",
+    "Truta e embutidos de montanha do Pallars",
+    "Queijos e patês de pato do Aran, com influência francesa"
+   ],
+   "dias": "4 a 6 dias: 2 a 3 na Vall d'Aran e 2 a 3 entre Boí e Espot para o parque.",
+   "base": "Vielha, Arties ou Salardú no Aran; Taüll ou Espot para o parque.",
+   "mover": "Carro desde Barcelona (4 h); dentro do parque só entram táxis 4x4 oficiais de Boí e Espot.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Catalão, aranês e espanhol; inglês limitado.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A melhor janela é de meados de junho a setembro; em julho e agosto, comprem o táxi 4x4 cedo. Tempestades de tarde são comuns: comecem as trilhas cedo.",
+   "wiki": [
+    "Vale de Arán",
+    "Parque Nacional de Aigüestortes e Estany de Sant Maurici",
+    "Vall de Boí"
+   ]
+  }
+ },
+ {
+  "name": "Perpignan e Collioure",
+  "country": "França",
+  "lat": 42.6,
+  "lon": 3.0,
+  "fh": 0.9,
+  "tags": "cp",
+  "hi": [
+   13,
+   14,
+   17,
+   19,
+   23,
+   27,
+   30,
+   29,
+   26,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   5,
+   4,
+   4,
+   6,
+   5,
+   4,
+   2,
+   3,
+   4,
+   6,
+   5,
+   5
+  ],
+  "blurb": "Catalunha francesa: o porto de pintores de Collioure, vinhedos de Banyuls e o palácio dos reis de Maiorca.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 50,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "10:58",
+   45
+  ],
+  "alias": "perpinya perpinyan colliure banyuls",
+  "guide": {
+   "sobre": "Perpignan foi capital do Reino de Maiorca e ainda é catalã no sotaque, na comida e nas festas. A meia hora, Collioure é uma vila de pescadores com igreja-farol e castelo à beira d'água que encantou Matisse e Derain, ao lado das encostas de vinho de Banyuls.",
+   "fazer": [
+    "Palais des Rois de Majorque: palácio gótico no alto de Perpignan",
+    "Le Castillet e centro antigo de Perpignan: ruas e mercados",
+    "Collioure: igreja de Notre-Dame-des-Anges, castelo real e Chemin du Fauvisme",
+    "Banyuls-sur-Mer: adegas de vinho doce e a reserva marinha de Cerbère-Banyuls com trilha subaquática",
+    "Fort Saint-Elme e a Côte Vermeille: mirantes e trilha costeira até Port-Vendres"
+   ],
+   "comer": [
+    "Anchovas de Collioure: salgadas artesanalmente desde a Idade Média",
+    "Banyuls: vinho doce natural, ótimo com chocolate",
+    "Rousquilles: biscoito em anel com glacê, típico do Roussillon"
+   ],
+   "dias": "3 a 4 dias: 1 a 2 em Perpignan e 2 em Collioure com passeio a Banyuls.",
+   "base": "Collioure para o charme (caro no verão) ou Perpignan pelo preço e pelo trem.",
+   "mover": "TGV/AVE de Barcelona a Perpignan (1h20) e trem regional TER até Collioure e Banyuls; ou carro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês, com algum catalão; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em julho e agosto Collioure lota e estacionar é quase impossível: vão de trem. Primavera e setembro são a melhor época.",
+   "wiki": [
+    "Perpinhã",
+    "Collioure",
+    "Banyuls-sur-Mer"
+   ]
+  }
+ },
+ {
+  "name": "Matarranya e Terra Alta",
+  "country": "Espanha",
+  "lat": 40.87,
+  "lon": 0.15,
+  "fh": 1.3,
+  "tags": "no",
+  "hi": [
+   11,
+   13,
+   16,
+   18,
+   23,
+   27,
+   31,
+   30,
+   26,
+   21,
+   15,
+   12
+  ],
+  "rain": [
+   4,
+   3,
+   4,
+   6,
+   6,
+   4,
+   2,
+   3,
+   4,
+   5,
+   5,
+   4
+  ],
+  "blurb": "A 'Toscana aragonesa': vilas medievais como Valderrobres, poços de rio e azeite, entre Aragão e Catalunha.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 40,
+  "eclipse": [
+   "p",
+   86,
+   0,
+   "10:55",
+   44
+  ],
+  "alias": "matarrana valderrobres horta de sant joan",
+  "guide": {
+   "sobre": "O Matarranya é uma comarca de Teruel colada na Catalunha, com vilas de pedra no alto de colinas, oliveiras e rios de água turquesa. Do lado catalão, Horta de Sant Joan inspirou Picasso e os Ports são uma serra selvagem de cabras-montesas.",
+   "fazer": [
+    "Valderrobres: ponte gótica, castelo e prefeitura renascentista",
+    "Beceite e o Parrizal: passarelas de madeira num cânion de rio",
+    "La Pesquera: poços naturais para nadar no verão",
+    "Horta de Sant Joan: centro Picasso e as rochas de Santa Bàrbara",
+    "Calaceite e La Fresneda: praças porticadas e casarões"
+   ],
+   "comer": [
+    "Azeite do Bajo Aragón: de oliva empeltre, suave e dourado",
+    "Jamón de Teruel DOP: presunto curado nas serras",
+    "Vinho da Terra Alta: garnacha branca, a especialidade local"
+   ],
+   "dias": "3 dias: 1 entre Valderrobres e Calaceite, 1 no Parrizal e La Pesquera, 1 em Horta e Gandesa.",
+   "base": "Casa rural ou hotel boutique em Valderrobres ou Beceite.",
+   "mover": "Carro desde Barcelona (2h30); não há transporte público útil.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e catalão; inglês limitado.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Parrizal exige reserva online e tem cota diária no verão e feriados. As piscinas naturais de La Pesquera também cobram acesso por carro na alta temporada.",
+   "wiki": [
+    "Matarraña",
+    "Valderrobres",
+    "Horta de Sant Joan"
+   ]
+  }
+ },
+ {
+  "name": "Sitges e Penedès",
+  "country": "Espanha",
+  "lat": 41.24,
+  "lon": 1.81,
+  "fh": 0.5,
+  "tags": "cpo",
+  "hi": [
+   14,
+   15,
+   17,
+   19,
+   22,
+   26,
+   29,
+   29,
+   26,
+   22,
+   18,
+   15
+  ],
+  "rain": [
+   4,
+   4,
+   4,
+   6,
+   5,
+   4,
+   2,
+   4,
+   5,
+   6,
+   5,
+   5
+  ],
+  "blurb": "Praias e casas de indianos em Sitges e as adegas de cava do Penedès, a 40 min de Barcelona.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 30,
+  "eclipse": [
+   "p",
+   84,
+   0,
+   "10:57",
+   45
+  ],
+  "alias": "sitges vilafranca sant sadurni cava",
+  "guide": {
+   "sobre": "Sitges é uma vila de praia elegante, com igreja sobre o mar, museus modernistas e vida noturna animada. Logo atrás, o Penedès é a região do cava, com adegas modernistas e vinhedos para passear de bicicleta.",
+   "fazer": [
+    "Sitges: igreja de Sant Bartomeu, Cau Ferrat e praias urbanas",
+    "Codorníu em Sant Sadurní: caves modernistas de Puig i Cadafalch",
+    "Vilafranca del Penedès: Vinseum, museu do vinho, e mercado de sábado",
+    "Garraf: calas e mosteiro budista no maciço",
+    "Bicicleta entre vinhedos do Penedès: rotas sinalizadas entre adegas"
+   ],
+   "comer": [
+    "Xató: salada de escarola com bacalhau e molho tipo romesco",
+    "Cava Penedès: brut nature para o aperitivo",
+    "Galo do Penedès: frango de raça local, assado no Natal"
+   ],
+   "dias": "2 a 3 dias: 1 a 2 em Sitges e 1 nas adegas do Penedès.",
+   "base": "Sitges, perto da praia e do centro, ou hotel rural entre vinhedos.",
+   "mover": "Trem R2 Sud até Sitges e R4 até Sant Sadurní e Vilafranca; carro ajuda nas adegas pequenas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Catalão e espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "No Carnaval e no festival de cinema fantástico (outubro) Sitges lota. Para as adegas, reservem a visita e escolham um motorista ou tour.",
+   "wiki": [
+    "Sitges",
+    "Penedès",
+    "Sant Sadurní d'Anoia"
+   ]
+  }
+ },
+ {
+  "name": "Berguedà e Pedraforca",
+  "country": "Espanha",
+  "lat": 42.24,
+  "lon": 1.79,
+  "fh": 0.8,
+  "tags": "no",
+  "hi": [
+   10,
+   12,
+   15,
+   16,
+   20,
+   25,
+   28,
+   27,
+   23,
+   18,
+   13,
+   10
+  ],
+  "rain": [
+   4,
+   4,
+   5,
+   8,
+   9,
+   7,
+   5,
+   6,
+   6,
+   7,
+   5,
+   5
+  ],
+  "blurb": "A montanha-símbolo dos catalães, cascatas, o santuário de Queralt e minas de carvão no pré-Pirineu.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 30,
+  "eclipse": [
+   "p",
+   79,
+   0,
+   "10:57",
+   45
+  ],
+  "alias": "pedraforca berga bergueda gosol",
+  "guide": {
+   "sobre": "O Berguedà é o pré-Pirineu a 1h30 de Barcelona, dominado pela dupla agulha do Pedraforca. Tem gargantas, nascentes como as Fonts del Llobregat, vilas de montanha e um patrimônio industrial curioso, quase só frequentado por catalães.",
+   "fazer": [
+    "Pedraforca: subida ao topo ou trilha ao Mirador de Gresolet",
+    "Fonts del Llobregat em Castellar de n'Hug: nascentes em cascata",
+    "Gósol: vila onde Picasso passou o verão de 1906",
+    "Santuari de Queralt: mirante sobre Berga",
+    "Museu de les Mines de Cercs e Jardins Artigas de Gaudí em La Pobla de Lillet"
+   ],
+   "comer": [
+    "Trinxat: purê de batata e repolho com toucinho",
+    "Escudella i carn d'olla: cozido catalão de montanha com pilota",
+    "Queijos de cabra e embutidos artesanais do Berguedà"
+   ],
+   "dias": "2 a 3 dias: 1 no Pedraforca, 1 nas fontes e jardins de Gaudí, 1 em Berga e Queralt.",
+   "base": "Saldes, Gósol ou Bagà, em casa rural.",
+   "mover": "Carro desde Barcelona (1h30); ônibus só até Berga.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Catalão e espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A subida ao Pedraforca é exigente e tem trechos de pedra solta: só com tempo firme. Em junho, a festa de La Patum de Berga é patrimônio da UNESCO e vale a viagem.",
+   "wiki": [
+    "Pedraforca",
+    "Berga",
+    "Gósol"
+   ]
+  }
+ },
+ {
+  "name": "Cerdanya e Vall de Núria",
+  "country": "Espanha",
+  "lat": 42.4,
+  "lon": 1.93,
+  "fh": 1.0,
+  "tags": "no",
+  "hi": [
+   7,
+   8,
+   11,
+   13,
+   17,
+   21,
+   25,
+   24,
+   20,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   4,
+   4,
+   5,
+   8,
+   10,
+   8,
+   6,
+   7,
+   6,
+   7,
+   5,
+   5
+  ],
+  "blurb": "Vale de montanha ensolarado, o enclave de Llívia e o trem de cremalheira até o santuário de Núria.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 30,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "10:57",
+   45
+  ],
+  "alias": "cerdanya puigcerda llivia nuria ribes",
+  "guide": {
+   "sobre": "A Cerdanya é um vale largo e ensolarado a 1.100 m, dividido entre Espanha e França, com aldeias de pedra e prados. Ao lado, o trem cremalheira de Ribes sobe até o vale de Núria, um santuário a 2.000 m sem estradas, cercado de picos de quase 3.000 m.",
+   "fazer": [
+    "Cremallera de Núria: trem de cremalheira desde Ribes de Freser",
+    "Vall de Núria: lago, santuário e trilha ao Puigmal",
+    "Llívia: enclave espanhol na França com a farmácia mais antiga da Europa",
+    "Puigcerdà: lago e centro com mirante sobre o vale",
+    "Lles e Aransa: aldeias e lagos de alta montanha no verão"
+   ],
+   "comer": [
+    "Trinxat de la Cerdanya: repolho, batata e toucinho",
+    "Pera de Puigcerdà: festa e doces com pera em agosto",
+    "Ternera e cordeiro de pasto do vale"
+   ],
+   "dias": "3 a 4 dias: 1 em Núria, 2 na Cerdanya entre Puigcerdà, Llívia e aldeias.",
+   "base": "Puigcerdà, Bellver de Cerdanya ou o hotel dentro do vale de Núria.",
+   "mover": "Trem R3 até Ribes (cremalheira) e Puigcerdà; carro facilita as aldeias.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Catalão e espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "No inverno há neve e esqui (La Molina, Masella); no verão é refúgio do calor. Comprem o bilhete combinado trem R3 + cremalheira para economizar.",
+   "wiki": [
+    "Cerdanya",
+    "Vall de Núria",
+    "Llívia",
+    "Puigcerdà"
+   ]
+  }
+ }
+]

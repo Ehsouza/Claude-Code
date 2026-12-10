@@ -1,0 +1,851 @@
+[
+ {
+  "name": "Český Krumlov",
+  "country": "Tchéquia",
+  "lat": 48.81,
+  "lon": 14.32,
+  "fh": 2.3,
+  "tags": "cn",
+  "hi": [
+   1,
+   3,
+   9,
+   15,
+   20,
+   23,
+   25,
+   25,
+   20,
+   14,
+   7,
+   2
+  ],
+  "rain": [
+   7,
+   7,
+   8,
+   8,
+   10,
+   11,
+   11,
+   10,
+   8,
+   7,
+   8,
+   8
+  ],
+  "blurb": "Castelo renascentista sobre a curva do Vltava, ruelas medievais e caiaque no rio pela Boêmia do Sul.",
+  "risk": [],
+  "iata": "PRG",
+  "price": 90,
+  "eclipse": [
+   "p",
+   45,
+   0,
+   "11:13",
+   51
+  ],
+  "alias": "cesky krumlov krummau",
+  "guide": {
+   "sobre": "Cidade medieval da Boêmia do Sul cercada por uma curva do rio Vltava, dominada por um castelo com torre pintada e teatro barroco original. A região em volta tem lagos de pesca, České Budějovice e a cervejaria Budweiser Budvar.",
+   "fazer": [
+    "Castelo de Český Krumlov: torre pintada, pátios e Ponte do Manto",
+    "Teatro barroco do castelo: maquinaria do século XVIII em visita guiada",
+    "Vltava de caiaque ou bote: descida de 2 a 3 h saindo da cidade",
+    "Mosteiro de Zlatá Koruna: abadia cisterciense a 10 km rio abaixo",
+    "České Budějovice: praça Přemysl Otakar II e cervejaria Budvar"
+   ],
+   "comer": [
+    "Svíčková: carne em molho de creme com knedlíky",
+    "Pstruh: truta grelhada dos lagos da Boêmia do Sul",
+    "Cerveja Eggenberg: feita na cervejaria histórica da cidade"
+   ],
+   "dias": "3 dias: um no castelo e centro, um no rio e Zlatá Koruna, um em České Budějovice ou Hluboká.",
+   "base": "Pensões dentro do centro histórico (Latrán ou a ilha do centro).",
+   "mover": "Ônibus Student Agency/RegioJet de Praga em 3 h; centro todo a pé; carro ajuda para Hluboká e lagos.",
+   "moeda": "Coroa tcheca (CZK)",
+   "lingua": "Tcheco; inglês e alemão bons no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Durma pelo menos uma noite: os ônibus de excursão de Praga e Viena lotam a cidade das 11 h às 16 h. O teatro barroco abre só de maio a outubro e esgota.",
+   "wiki": [
+    "Český Krumlov",
+    "České Budějovice"
+   ]
+  }
+ },
+ {
+  "name": "Brno e Morávia",
+  "country": "Tchéquia",
+  "lat": 49.19,
+  "lon": 16.61,
+  "fh": 2.4,
+  "tags": "cno",
+  "hi": [
+   2,
+   5,
+   10,
+   16,
+   21,
+   24,
+   27,
+   26,
+   21,
+   15,
+   8,
+   3
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   6,
+   8,
+   9,
+   9,
+   8,
+   7,
+   6,
+   7,
+   7
+  ],
+  "blurb": "Vila Tugendhat de Mies, bares de Brno, vinícolas da Morávia do Sul e o castelo de Lednice.",
+  "risk": [],
+  "iata": "VIE",
+  "price": 90,
+  "eclipse": [
+   "p",
+   44,
+   0,
+   "11:16",
+   52
+  ],
+  "alias": "brno moravia olomouc",
+  "guide": {
+   "sobre": "Brno é a segunda cidade tcheca, universitária, com arquitetura modernista e ótimos bares de coquetel. Ao sul ficam as vinícolas da Morávia e o conjunto de Lednice-Valtice, e ao norte Olomouc, uma Praga sem turistas.",
+   "fazer": [
+    "Vila Tugendhat: casa de Mies van der Rohe, patrimônio da UNESCO",
+    "Castelo Špilberk e ossuário de São Tiago: Brno do alto e do subsolo",
+    "Lednice e Valtice: castelos e parque com minarete entre vinhedos",
+    "Mikulov: cidade com castelo e adegas de Pálava",
+    "Olomouc: Coluna da Santíssima Trindade e praças barrocas"
+   ],
+   "comer": [
+    "Vinho moravo: Grüner Veltliner e Pálava direto nas adegas",
+    "Olomoucké tvarůžky: queijo curado de cheiro forte",
+    "Koláč: bolo redondo com requeijão e ameixa"
+   ],
+   "dias": "4 a 5 dias: 2 em Brno, 1 em Mikulov e Lednice, 1 em Olomouc.",
+   "base": "Centro de Brno; uma noite em Mikulov numa pensão de vinícola.",
+   "mover": "Voo a Viena e trem a Brno em 1h30; trens regionais para Olomouc e Břeclav; carro para as adegas.",
+   "moeda": "Coroa tcheca (CZK)",
+   "lingua": "Tcheco; inglês bom entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Ingressos da Vila Tugendhat esgotam semanas antes: compre no site oficial. Setembro tem festas da vindima (burčák) em Mikulov e Znojmo.",
+   "wiki": [
+    "Brno",
+    "Morávia",
+    "Olomouc"
+   ]
+  }
+ },
+ {
+  "name": "Wrocław",
+  "country": "Polônia",
+  "lat": 51.11,
+  "lon": 17.03,
+  "fh": 2.7,
+  "tags": "c",
+  "hi": [
+   2,
+   4,
+   9,
+   15,
+   20,
+   23,
+   25,
+   25,
+   20,
+   14,
+   8,
+   3
+  ],
+  "rain": [
+   7,
+   6,
+   7,
+   7,
+   9,
+   9,
+   10,
+   8,
+   7,
+   6,
+   7,
+   8
+  ],
+  "blurb": "Praça do Mercado colorida, ilhas do Oder, centenas de anões de bronze e uma noite barata e animada.",
+  "risk": [],
+  "iata": "WRO",
+  "price": 90,
+  "eclipse": [
+   "p",
+   36,
+   0,
+   "11:16",
+   50
+  ],
+  "alias": "wroclaw breslau breslavia",
+  "guide": {
+   "sobre": "Wrocław é a cidade mais bonita da Silésia: praça medieval enorme, ilhas e pontes sobre o Oder e a ilha da catedral iluminada por lampiões a gás. É universitária, cheia de bares e bem menos cheia que Cracóvia.",
+   "fazer": [
+    "Rynek: praça do mercado e prefeitura gótica",
+    "Ostrów Tumski: catedral e acendedor de lampiões ao anoitecer",
+    "Panorama de Racławice: pintura circular de 114 m",
+    "Salão do Centenário: concreto modernista da UNESCO e fonte multimídia",
+    "Caça aos anões: mais de 600 estatuetas espalhadas pelo centro"
+   ],
+   "comer": [
+    "Pierogi: pastéis cozidos recheados",
+    "Żurek: sopa azeda servida no pão",
+    "Cerveja artesanal: Browar Stu Mostów e bares da Rynek"
+   ],
+   "dias": "3 dias: centro e Ostrów Tumski, Salão do Centenário e zoológico, bate-volta ao castelo de Książ.",
+   "base": "Stare Miasto, perto da Rynek, para fazer tudo a pé.",
+   "mover": "A pé e de bonde; trens rápidos para Poznań e Cracóvia.",
+   "moeda": "Złoty polonês (PLN)",
+   "lingua": "Polonês; inglês bom entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Pegue um mapa dos anões no centro de informações da Rynek. O mercado de Natal em dezembro é um dos melhores da Polônia.",
+   "wiki": [
+    "Breslávia"
+   ]
+  }
+ },
+ {
+  "name": "Lago Balaton",
+  "country": "Hungria",
+  "lat": 46.83,
+  "lon": 17.73,
+  "fh": 2.6,
+  "tags": "pnc",
+  "hi": [
+   2,
+   5,
+   11,
+   17,
+   22,
+   26,
+   28,
+   28,
+   22,
+   16,
+   9,
+   3
+  ],
+  "rain": [
+   6,
+   6,
+   6,
+   6,
+   8,
+   8,
+   7,
+   7,
+   6,
+   6,
+   8,
+   8
+  ],
+  "blurb": "Maior lago da Europa Central: praias de água morna, vinhos vulcânicos, a península de Tihany e a termal de Hévíz.",
+  "risk": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "iata": "BUD",
+  "price": 90,
+  "eclipse": [
+   "p",
+   51,
+   0,
+   "11:18",
+   56
+  ],
+  "alias": "balaton heviz tihany",
+  "guide": {
+   "sobre": "O 'mar húngaro' tem 77 km de comprimento, água rasa e morna no verão e uma margem norte de colinas vulcânicas cobertas de vinhedos. Fora da estação vale pelo lago termal de Hévíz, onde se nada até no inverno.",
+   "fazer": [
+    "Tihany: abadia beneditina e vista para os dois lados do lago",
+    "Lago termal de Hévíz: nadar a 33 °C entre nenúfares",
+    "Monte Badacsony: trilha e vinícolas em encosta de basalto",
+    "Keszthely: Palácio Festetics e praia urbana",
+    "Siófok ou Balatonfüred: praias e passeio na orla"
+   ],
+   "comer": [
+    "Hekk: merluza frita vendida nas praias",
+    "Lángos: pão frito com creme azedo e queijo",
+    "Vinho Olaszrizling de Badacsony"
+   ],
+   "dias": "4 dias: Balatonfüred e Tihany, Badacsony, Keszthely e Hévíz.",
+   "base": "Balatonfüred para a margem norte ou Hévíz para termas.",
+   "mover": "Carro alugado em Budapeste (1h30); trens e ferries cruzam o lago no verão.",
+   "moeda": "Florim húngaro (HUF)",
+   "lingua": "Húngaro; inglês e alemão no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Julho e agosto lotam com festivais (Balaton Sound em Zamárdi); junho e setembro têm água boa e preços menores. Muitos restaurantes de praia fecham de outubro a abril.",
+   "wiki": [
+    "Lago Balaton",
+    "Hévíz",
+    "Tihany"
+   ]
+  }
+ },
+ {
+  "name": "Karlovy Vary e Mariánské Lázně",
+  "country": "Tchéquia",
+  "lat": 50.23,
+  "lon": 12.87,
+  "fh": 2.3,
+  "tags": "co",
+  "hi": [
+   1,
+   2,
+   6,
+   12,
+   17,
+   20,
+   22,
+   22,
+   17,
+   12,
+   6,
+   2
+  ],
+  "rain": [
+   10,
+   9,
+   9,
+   8,
+   9,
+   10,
+   10,
+   9,
+   8,
+   8,
+   10,
+   10
+  ],
+  "blurb": "Cidades termais da Belle Époque: colunatas com fontes quentes, hotéis de bolo de noiva e florestas da Boêmia.",
+  "risk": [],
+  "iata": "PRG",
+  "price": 80,
+  "eclipse": [
+   "p",
+   40,
+   0,
+   "11:12",
+   49
+  ],
+  "alias": "karlsbad marienbad",
+  "guide": {
+   "sobre": "O triângulo termal da Boêmia ocidental reúne Karlovy Vary, Mariánské Lázně e Františkovy Lázně, patrimônio da UNESCO. Bebe-se água quente nas colunatas com canecas de porcelana e passeia-se por florestas e cafés imperiais.",
+   "fazer": [
+    "Colunata do Mlýn: fontes termais de Karlovy Vary",
+    "Gêiser Vřídlo: jato de água a 73 °C",
+    "Mirante Diana: funicular e vista sobre o vale do Teplá",
+    "Colunata Cantante: fonte com música em Mariánské Lázně",
+    "Castelo de Loket: castelo sobre o rio Ohře"
+   ],
+   "comer": [
+    "Becherovka: licor de ervas inventado em Karlovy Vary",
+    "Oplatky: bolachas finas termais",
+    "Cerveja Pilsner Urquell: fábrica em Plzeň no caminho"
+   ],
+   "dias": "3 dias: 2 em Karlovy Vary com Loket, 1 em Mariánské Lázně; parada em Plzeň.",
+   "base": "Hotel termal na zona das colunatas em Karlovy Vary.",
+   "mover": "Ônibus de Praga em 2h15; trens regionais entre as termas.",
+   "moeda": "Coroa tcheca (CZK)",
+   "lingua": "Tcheco; alemão e inglês em hotéis.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Compre a caneca de beber (lázeňský pohárek) e prove as fontes de temperaturas diferentes, mas pouco: a água é laxante. Festival de Cinema de Karlovy Vary em julho lota os hotéis.",
+   "wiki": [
+    "Karlovy Vary",
+    "Mariánské Lázně"
+   ]
+  }
+ },
+ {
+  "name": "Suíça Boêmia",
+  "country": "Tchéquia",
+  "lat": 50.88,
+  "lon": 14.29,
+  "fh": 2.3,
+  "tags": "no",
+  "hi": [
+   1,
+   2,
+   6,
+   12,
+   17,
+   20,
+   22,
+   22,
+   17,
+   12,
+   6,
+   2
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   8,
+   9,
+   10,
+   11,
+   9,
+   8,
+   8,
+   10,
+   10
+  ],
+  "blurb": "Arco de arenito de Pravčická brána, gargantas de barco e torres rochosas na fronteira com a Saxônia.",
+  "risk": [],
+  "iata": "PRG",
+  "price": 80,
+  "eclipse": [
+   "p",
+   38,
+   0,
+   "11:13",
+   49
+  ],
+  "alias": "bohemian switzerland ceske svycarsko saxon switzerland",
+  "guide": {
+   "sobre": "Parque nacional de arenito entre Praga e Dresden, com o maior arco natural da Europa, gargantas navegáveis e mirantes sobre florestas. Do lado alemão continua na Suíça Saxônica, com a ponte de Bastei.",
+   "fazer": [
+    "Pravčická brána: arco de 26 m e trilha desde Hřensko",
+    "Garganta do Kamenice: barco a remo entre paredões",
+    "Mirante de Belvedér: terraço do século XVIII sobre o Elba",
+    "Bastei: ponte de pedra entre torres na Saxônia",
+    "Děčín: castelo e escalada urbana nas falésias"
+   ],
+   "comer": [
+    "Knedlíky: bolinhos de pão para acompanhar carnes",
+    "Guláš tcheco: ensopado de carne com cerveja",
+    "Trdelník: rolo doce assado no espeto"
+   ],
+   "dias": "3 dias: Pravčická brána e gargantas, Bastei no lado alemão, Děčín.",
+   "base": "Hřensko ou Jetřichovice, vilas dentro do parque.",
+   "mover": "Carro ou trem de Praga a Děčín (1h30) e ônibus locais; trilhas bem marcadas.",
+   "moeda": "Coroa tcheca (CZK)",
+   "lingua": "Tcheco e alemão; inglês razoável.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "As gargantas de barco funcionam de abril a outubro. Chegue cedo a Pravčická brána nos fins de semana de verão; o estacionamento de Hřensko enche.",
+   "wiki": [
+    "Parque Nacional da Suíça Boêmia",
+    "Pravčická brána"
+   ]
+  }
+ },
+ {
+  "name": "Toruń e Poznań",
+  "country": "Polônia",
+  "lat": 52.7,
+  "lon": 17.8,
+  "fh": 2.7,
+  "tags": "co",
+  "hi": [
+   1,
+   3,
+   8,
+   14,
+   19,
+   22,
+   24,
+   24,
+   19,
+   13,
+   7,
+   2
+  ],
+  "rain": [
+   8,
+   7,
+   7,
+   6,
+   8,
+   8,
+   9,
+   8,
+   7,
+   7,
+   8,
+   8
+  ],
+  "blurb": "Toruń gótica e terra do pão de mel de Copérnico, e a praça renascentista com bodes mecânicos de Poznań.",
+  "risk": [],
+  "iata": "POZ",
+  "price": 100,
+  "eclipse": [
+   "p",
+   28,
+   0,
+   "11:17",
+   49
+  ],
+  "alias": "torun poznan posen thorn",
+  "guide": {
+   "sobre": "Toruń tem um centro gótico de tijolo intacto, patrimônio da UNESCO, onde nasceu Copérnico. Poznań, a 2h, é uma cidade universitária com praça renascentista colorida e a ilha onde a Polônia foi batizada.",
+   "fazer": [
+    "Cidade velha de Toruń: prefeitura, casas góticas e Torre Inclinada",
+    "Museu do Pão de Mel em Toruń: oficina de piernik",
+    "Stary Rynek de Poznań: bodes da prefeitura ao meio-dia",
+    "Ostrów Tumski de Poznań: catedral mais antiga da Polônia",
+    "Palácio Imperial de Poznań: centro cultural Zamek"
+   ],
+   "comer": [
+    "Piernik: pão de mel de Toruń",
+    "Rogal świętomarciński: croissant de São Martinho de Poznań",
+    "Pyry z gzikiem: batata com requeijão de cebolinha"
+   ],
+   "dias": "4 dias: 2 em Toruń, 2 em Poznań.",
+   "base": "Cidade velha nas duas cidades.",
+   "mover": "Trem entre as cidades em 1h30 a 2h; centros a pé.",
+   "moeda": "Złoty polonês (PLN)",
+   "lingua": "Polonês; inglês bom entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Os bodes da prefeitura de Poznań saem ao meio-dia em ponto: chegue antes. Toruń é ótima em dias de semana, sem excursões.",
+   "wiki": [
+    "Toruń",
+    "Poznań"
+   ]
+  }
+ },
+ {
+  "name": "Masúria",
+  "country": "Polônia",
+  "lat": 53.8,
+  "lon": 21.6,
+  "fh": 2.9,
+  "tags": "no",
+  "hi": [
+   -1,
+   1,
+   5,
+   12,
+   18,
+   21,
+   23,
+   23,
+   17,
+   11,
+   5,
+   0
+  ],
+  "rain": [
+   8,
+   7,
+   7,
+   6,
+   8,
+   8,
+   9,
+   8,
+   8,
+   7,
+   9,
+   9
+  ],
+  "blurb": "Terra dos mil lagos: veleiro, caiaque no Krutynia, castelos teutônicos e a Toca do Lobo de Hitler.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "WAW",
+  "price": 100,
+  "eclipse": [
+   "p",
+   24,
+   0,
+   "11:22",
+   49
+  ],
+  "alias": "masuria mazury mikolajki",
+  "guide": {
+   "sobre": "Região do nordeste polonês com mais de 2 mil lagos ligados por canais, florestas e vilas de veraneio. É o lugar onde os poloneses velejam e remam no verão, com bom contraste com as cidades.",
+   "fazer": [
+    "Mikołajki: porto de veleiros e cruzeiro pelos grandes lagos",
+    "Rio Krutynia: caiaque por floresta, trecho de um dia",
+    "Wolfsschanze: bunkers do quartel-general de Hitler",
+    "Santa Lipka: santuário barroco com órgão animado",
+    "Castelo de Malbork no caminho: maior castelo de tijolo do mundo"
+   ],
+   "comer": [
+    "Peixe defumado dos lagos: sielawa e enguia",
+    "Kartacze: bolinhos de batata recheados de carne",
+    "Sękacz: bolo de camadas assado no espeto"
+   ],
+   "dias": "4 a 5 dias: Mikołajki como base, um dia de caiaque, um de veleiro e castelos.",
+   "base": "Mikołajki ou Giżycko.",
+   "mover": "Carro de Varsóvia (3h) é quase indispensável; ferries Żegluga Mazurska no verão.",
+   "moeda": "Złoty polonês (PLN)",
+   "lingua": "Polonês; inglês limitado fora dos hotéis.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Melhor de junho a agosto; alugar veleiro com skipper é comum e barato. Traga repelente: mosquitos nos lagos.",
+   "wiki": [
+    "Masúria",
+    "Mikołajki"
+   ]
+  }
+ },
+ {
+  "name": "Paraíso Eslovaco e Spiš",
+  "country": "Eslováquia",
+  "lat": 48.95,
+  "lon": 20.4,
+  "fh": 2.6,
+  "tags": "no",
+  "hi": [
+   -1,
+   1,
+   6,
+   12,
+   17,
+   20,
+   22,
+   22,
+   17,
+   12,
+   5,
+   0
+  ],
+  "rain": [
+   8,
+   8,
+   8,
+   9,
+   11,
+   12,
+   12,
+   10,
+   8,
+   7,
+   9,
+   9
+  ],
+  "blurb": "Gargantas com escadas e pontes metálicas sobre cachoeiras, e o enorme castelo de Spiš em ruínas.",
+  "risk": [],
+  "iata": "KRK",
+  "price": 90,
+  "eclipse": [
+   "p",
+   41,
+   0,
+   "11:22",
+   54
+  ],
+  "alias": "slovensky raj spissky hrad levoca",
+  "guide": {
+   "sobre": "Parque nacional de gargantas estreitas que se sobem por escadas e correntes sobre cachoeiras, aos pés dos Tatras. Ao lado fica a região de Spiš, com um dos maiores castelos da Europa e a cidade de Levoča, patrimônio da UNESCO.",
+   "fazer": [
+    "Suchá Belá: garganta com escadas sobre cachoeiras",
+    "Tomášovský výhľad: mirante de rocha sobre o vale do Hornád",
+    "Castelo de Spiš: ruína de 4 hectares sobre uma colina",
+    "Levoča: altar gótico de madeira mais alto do mundo",
+    "Caverna de gelo de Dobšiná: gelo o ano todo"
+   ],
+   "comer": [
+    "Bryndzové halušky: nhoque de batata com queijo de ovelha e bacon",
+    "Kapustnica: sopa de chucrute com linguiça",
+    "Žinčica: soro de leite de ovelha"
+   ],
+   "dias": "4 dias: 2 de trilhas no Paraíso Eslovaco, um em Spiš e Levoča, um nos Tatras.",
+   "base": "Podlesok ou Hrabušice, na entrada do parque.",
+   "mover": "Carro de Cracóvia (3h) ou Košice; trens até Spišská Nová Ves.",
+   "moeda": "Euro (€)",
+   "lingua": "Eslovaco; inglês razoável entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "As trilhas de gargantas são de mão única (só subida): planeje o circuito. De novembro a junho algumas ficam fechadas por gelo.",
+   "wiki": [
+    "Paraíso Eslovaco",
+    "Castelo de Spiš",
+    "Levoča"
+   ]
+  }
+ },
+ {
+  "name": "Eger e Tokaj",
+  "country": "Hungria",
+  "lat": 47.9,
+  "lon": 20.38,
+  "fh": 2.6,
+  "tags": "co",
+  "hi": [
+   1,
+   4,
+   10,
+   16,
+   22,
+   25,
+   27,
+   27,
+   22,
+   16,
+   8,
+   2
+  ],
+  "rain": [
+   6,
+   6,
+   6,
+   7,
+   8,
+   8,
+   7,
+   6,
+   6,
+   6,
+   8,
+   7
+  ],
+  "blurb": "Vale das Belas Mulheres com adegas de Bikavér, termas turcas e vinho doce Tokaji nas colinas do nordeste.",
+  "risk": [],
+  "iata": "BUD",
+  "price": 90,
+  "eclipse": [
+   "p",
+   45,
+   0,
+   "11:21",
+   56
+  ],
+  "alias": "eger tokaj tokay",
+  "guide": {
+   "sobre": "Eger é uma cidade barroca com castelo e minarete otomano, famosa pelo tinto Egri Bikavér servido em adegas escavadas na rocha. Tokaj, a 1h30, produz o vinho doce Tokaji Aszú em adegas cobertas de mofo nobre.",
+   "fazer": [
+    "Szépasszony-völgy: dezenas de adegas abertas para degustar",
+    "Castelo de Eger: fortaleza que resistiu aos otomanos",
+    "Minarete de Eger: o mais setentrional do antigo império",
+    "Banhos Turcos de Eger: termas do século XVII",
+    "Adegas de Tokaj: Rákóczi e Disznókő com Aszú"
+   ],
+   "comer": [
+    "Egri Bikavér: 'sangue de touro', corte tinto de Eger",
+    "Tokaji Aszú: vinho doce de uvas botritizadas",
+    "Gulyás: sopa de carne com páprica"
+   ],
+   "dias": "4 dias: 2 em Eger, 2 em Tokaj e Sárospatak.",
+   "base": "Centro de Eger e uma vinícola-hotel em Tokaj ou Mád.",
+   "mover": "Trem de Budapeste a Eger em 2h; carro facilita entre as vinícolas de Tokaj.",
+   "moeda": "Florim húngaro (HUF)",
+   "lingua": "Húngaro; inglês e alemão básicos.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Leve motorista ou use trem: as degustações são generosas. A vindima e festas do vinho acontecem em setembro e outubro.",
+   "wiki": [
+    "Eger",
+    "Tokaj"
+   ]
+  }
+ },
+ {
+  "name": "Pécs e Villány",
+  "country": "Hungria",
+  "lat": 46.07,
+  "lon": 18.23,
+  "fh": 2.6,
+  "tags": "co",
+  "hi": [
+   3,
+   6,
+   12,
+   17,
+   22,
+   26,
+   28,
+   28,
+   23,
+   17,
+   10,
+   4
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   7,
+   9,
+   8,
+   7,
+   6,
+   6,
+   7,
+   8,
+   8
+  ],
+  "blurb": "Mesquita-igreja otomana, necrópole cristã da UNESCO, cerâmica Zsolnay e tintos encorpados de Villány.",
+  "risk": [],
+  "iata": "BUD",
+  "price": 90,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "11:18",
+   57
+  ],
+  "alias": "pecs villany funfkirchen",
+  "guide": {
+   "sobre": "Pécs é a cidade mais mediterrânea da Hungria, com herança romana, otomana e art nouveau. A 40 min fica Villány, uma rua de adegas onde se fazem os melhores tintos do país.",
+   "fazer": [
+    "Mesquita de Gázi Kászim Pasa: igreja com cúpula otomana na praça Széchenyi",
+    "Necrópole paleocristã: câmaras funerárias romanas da UNESCO",
+    "Bairro Cultural Zsolnay: fábrica de cerâmica convertida",
+    "Catedral de Pécs: quatro torres sobre a cidade velha",
+    "Villány: adegas de Bock, Gere e Sauska na rua principal"
+   ],
+   "comer": [
+    "Villányi Franc: cabernet franc local",
+    "Halászlé: sopa de peixe com páprica",
+    "Rétes: strudel de cereja ou requeijão"
+   ],
+   "dias": "3 a 4 dias: 2 em Pécs, 1 a 2 em Villány.",
+   "base": "Centro de Pécs e uma pensão-adega em Villány.",
+   "mover": "Trem ou ônibus de Budapeste em 3h; carro para as adegas.",
+   "moeda": "Florim húngaro (HUF)",
+   "lingua": "Húngaro; inglês básico.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Villány tem festival de vinho tinto em setembro. Combine com o Balaton no caminho, a 2h.",
+   "wiki": [
+    "Pécs",
+    "Villány"
+   ]
+  }
+ }
+]

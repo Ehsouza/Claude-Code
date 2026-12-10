@@ -1,0 +1,769 @@
+[
+ {
+  "name": "Turim e Langhe",
+  "country": "Itália",
+  "lat": 44.9,
+  "lon": 7.85,
+  "fh": 1.4,
+  "tags": "cn",
+  "hi": [
+   8,
+   10,
+   15,
+   18,
+   22,
+   27,
+   29,
+   29,
+   24,
+   18,
+   12,
+   8
+  ],
+  "rain": [
+   5,
+   5,
+   6,
+   9,
+   11,
+   8,
+   5,
+   7,
+   6,
+   8,
+   8,
+   5
+  ],
+  "blurb": "Cafés e museus de Turim, e as colinas do Barolo e das trufas brancas de Alba a 1h de carro.",
+  "risk": [],
+  "iata": "TRN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   64,
+   0,
+   "11:06",
+   50
+  ],
+  "alias": "turin torino langhe alba barolo",
+  "guide": {
+   "sobre": "Turim foi a primeira capital da Itália e tem arcadas, cafés históricos e o maior museu egípcio fora do Cairo. As Langhe, ao sul, são colinas de vinhedos patrimônio da Unesco, com vilas no topo, Barolo, Barbaresco e as trufas brancas de Alba no outono.",
+   "fazer": [
+    "Museu Egípcio: múmias e estátuas da coleção mais antiga do mundo",
+    "Mole Antonelliana: Museu do Cinema e elevador de vidro até o mirante",
+    "Piazza San Carlo e Via Po: arcadas e cafés como o Caffè Al Bicerin",
+    "Barolo e La Morra: degustação nas cantinas e o mirante sobre os vinhedos",
+    "Alba: feira internacional da trufa branca em outubro e novembro"
+   ],
+   "comer": [
+    "Bicerin: café, chocolate e creme em camadas, invenção de Turim",
+    "Vitello tonnato: vitela fria com molho de atum",
+    "Tajarin ao tartufo: massa fina de gema com trufa branca ralada"
+   ],
+   "dias": "4 a 5 dias: 2 em Turim e 2 ou 3 nas Langhe com carro.",
+   "base": "Centro de Turim (Quadrilatero ou Piazza Castello) e um agriturismo entre La Morra e Barolo.",
+   "mover": "Turim a pé, bonde e metrô; nas Langhe, carro alugado ou motorista para as degustações.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Outubro e novembro são a temporada das trufas e da vindima: reservem as cantinas com antecedência, muitas só recebem com hora marcada.",
+   "wiki": [
+    "Turim",
+    "Langhe",
+    "Alba (Itália)"
+   ]
+  }
+ },
+ {
+  "name": "Gênova e Portofino",
+  "country": "Itália",
+  "lat": 44.41,
+  "lon": 8.93,
+  "fh": 1.3,
+  "tags": "cp",
+  "hi": [
+   12,
+   13,
+   15,
+   18,
+   21,
+   25,
+   28,
+   28,
+   25,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   8,
+   7,
+   4,
+   2,
+   4,
+   6,
+   9,
+   9,
+   8
+  ],
+  "blurb": "Becos do maior centro medieval da Europa, pesto de verdade e o porto colorido de Portofino.",
+  "risk": [],
+  "iata": "GOA",
+  "price": 70,
+  "eclipse": [
+   "p",
+   65,
+   0,
+   "11:07",
+   50
+  ],
+  "alias": "genoa genova portofino camogli",
+  "guide": {
+   "sobre": "Gênova é uma cidade portuária vertical e pouco turística, com palácios renascentistas, becos escuros (os caruggi) e a melhor comida de rua da Ligúria. A leste, Camogli, San Fruttuoso e Portofino formam um trecho de costa lindo e caminhável.",
+   "fazer": [
+    "Via Garibaldi e Palazzi dei Rolli: palácios renascentistas patrimônio da Unesco",
+    "Caruggi e Cattedrale di San Lorenzo: o labirinto medieval do centro",
+    "Boccadasse: vila de pescadores colorida dentro da cidade",
+    "San Fruttuoso: abadia numa enseada, de barco ou a pé desde Camogli",
+    "Portofino: porto, Castello Brown e o farol"
+   ],
+   "comer": [
+    "Pesto alla genovese: com trofie ou trenette, manjericão de Prà",
+    "Focaccia genovese: oleosa e salgada, molhada no cappuccino de manhã",
+    "Farinata: panqueca fina de grão de bico assada em forno a lenha"
+   ],
+   "dias": "3 a 4 dias: 2 em Gênova e 1 ou 2 na costa (Camogli, San Fruttuoso, Portofino).",
+   "base": "Centro histórico de Gênova perto da Via Garibaldi, ou Camogli para a parte de praia.",
+   "mover": "Trem regional de Gênova a Camogli e Santa Margherita em 30 a 40 min, depois barco ou ônibus a Portofino; carro atrapalha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Portofino é caro e cheio ao meio-dia: durmam em Camogli ou Santa Margherita e cheguem cedo. A trilha Camogli-San Fruttuoso leva 2h30 e tem trechos com correntes.",
+   "wiki": [
+    "Gênova",
+    "Portofino",
+    "Camogli"
+   ]
+  }
+ },
+ {
+  "name": "Lago Maggiore",
+  "country": "Itália",
+  "lat": 45.89,
+  "lon": 8.53,
+  "fh": 1.5,
+  "tags": "nc",
+  "hi": [
+   7,
+   9,
+   14,
+   17,
+   21,
+   25,
+   28,
+   27,
+   23,
+   17,
+   11,
+   7
+  ],
+  "rain": [
+   6,
+   5,
+   7,
+   11,
+   13,
+   10,
+   7,
+   8,
+   7,
+   9,
+   9,
+   6
+  ],
+  "blurb": "Ilhas Borromeas com palácio e jardins barrocos, Stresa clássica e o pequeno Lago d'Orta ao lado.",
+  "risk": [],
+  "iata": "MXP",
+  "price": 60,
+  "eclipse": [
+   "p",
+   62,
+   0,
+   "11:07",
+   50
+  ],
+  "alias": "maggiore stresa isole borromee orta",
+  "guide": {
+   "sobre": "O Lago Maggiore tem o charme da Belle Époque em Stresa, ilhas com palácios e jardins botânicos, e montanhas em volta. A meia hora fica o Lago d'Orta, menor, mais calmo e com a ilha de San Giulio diante de Orta San Giulio.",
+   "fazer": [
+    "Isola Bella: Palazzo Borromeo e o jardim barroco em terraços com pavões brancos",
+    "Isola dei Pescatori: vila de pescadores para almoçar peixe do lago",
+    "Mottarone: teleférico de Stresa com vista de sete lagos",
+    "Villa Taranto: jardim botânico em Pallanza",
+    "Orta San Giulio: praça na beira da água e barco à Isola San Giulio"
+   ],
+   "comer": [
+    "Risotto al pesce persico: risoto com filé de perca do lago",
+    "Brasato al Barolo: carne cozida no vinho, comum no lado piemontês",
+    "Margheritine di Stresa: biscoitos amanteigados locais"
+   ],
+   "dias": "3 a 4 dias: 2 no Maggiore com as ilhas e 1 ou 2 em Orta.",
+   "base": "Stresa ou Verbania, e Orta San Giulio para uma noite tranquila.",
+   "mover": "Barcos da Navigazione Laghi entre as ilhas e as margens; carro útil para ir a Orta e aos vales.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Comprem o passe de barco diário para as ilhas e cheguem à Isola Bella na abertura. De outubro a março os palácios fecham e boa parte dos barcos para.",
+   "wiki": [
+    "Lago Maggiore",
+    "Ilhas Borromeas",
+    "Lago d'Orta"
+   ]
+  }
+ },
+ {
+  "name": "Parma e Modena",
+  "country": "Itália",
+  "lat": 44.73,
+  "lon": 10.6,
+  "fh": 1.7,
+  "tags": "c",
+  "hi": [
+   6,
+   9,
+   14,
+   18,
+   23,
+   28,
+   30,
+   30,
+   25,
+   18,
+   11,
+   6
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   9,
+   8,
+   6,
+   4,
+   5,
+   6,
+   8,
+   8,
+   7
+  ],
+  "blurb": "Roteiro de comer: presunto e parmesão em Parma, aceto balsâmico e a Ferrari em Modena.",
+  "risk": [],
+  "iata": "BLQ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   64,
+   0,
+   "11:09",
+   51
+  ],
+  "alias": "parma modena maranello emilia",
+  "guide": {
+   "sobre": "A Emília é a despensa da Itália: Parma tem o presunto e o Parmigiano Reggiano, Modena tem o aceto balsâmico tradicional, o restaurante Osteria Francescana e os museus da Ferrari. As duas cidades são pequenas, elegantes e ficam a 30 min de trem uma da outra.",
+   "fazer": [
+    "Queijaria de Parmigiano Reggiano: visita de manhã cedo para ver o queijo sendo feito",
+    "Duomo e Batistério de Parma: afrescos de Correggio e mármore rosa",
+    "Acetaia em Modena: degustação de balsâmico envelhecido 12 e 25 anos",
+    "Piazza Grande e Duomo de Modena: românico patrimônio da Unesco",
+    "Museu Ferrari em Maranello e Casa Enzo Ferrari em Modena"
+   ],
+   "comer": [
+    "Prosciutto di Parma e culatello: provem lado a lado",
+    "Tortellini in brodo: massa recheada em caldo de carne",
+    "Gnocco fritto e tigelle: pão frito e discos de pão com frios"
+   ],
+   "dias": "3 a 4 dias: 1 ou 2 em Parma, 2 em Modena com Maranello.",
+   "base": "Centro de Modena ou de Parma, perto da estação.",
+   "mover": "Trem entre Bolonha, Modena e Parma; carro ou tour para queijarias e acetaias no campo.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "As queijarias só mostram a produção de manhã, entre 8h e 10h: reservem pelo consórcio ou com tour. A Osteria Francescana abre reservas meses antes.",
+   "wiki": [
+    "Parma",
+    "Módena"
+   ]
+  }
+ },
+ {
+  "name": "Lucca e Pisa",
+  "country": "Itália",
+  "lat": 43.84,
+  "lon": 10.5,
+  "fh": 1.5,
+  "tags": "c",
+  "hi": [
+   12,
+   13,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   22,
+   16,
+   12
+  ],
+  "rain": [
+   8,
+   7,
+   7,
+   8,
+   6,
+   4,
+   2,
+   3,
+   6,
+   9,
+   10,
+   9
+  ],
+  "blurb": "Muralhas de Lucca para pedalar por cima e a Torre de Pisa a 30 min, com voo direto.",
+  "risk": [],
+  "iata": "PSA",
+  "price": 60,
+  "eclipse": [
+   "p",
+   67,
+   0,
+   "11:08",
+   51
+  ],
+  "alias": "lucca pisa",
+  "guide": {
+   "sobre": "Lucca é uma cidade toscana inteira cercada por muralhas do século XVI, onde se pedala por cima delas entre árvores, com torres e igrejas românicas dentro. Pisa, a 30 min, tem a Piazza dei Miracoli e uma vida universitária animada à noite.",
+   "fazer": [
+    "Muralhas de Lucca: 4 km de bicicleta no topo, em volta da cidade",
+    "Piazza dell'Anfiteatro: praça oval sobre o antigo anfiteatro romano",
+    "Torre Guinigi: torre com carvalhos no telhado",
+    "Piazza dei Miracoli: Torre Inclinada, Duomo e Batistério de Pisa",
+    "Garfagnana: vila de Barga e a Ponte della Maddalena ao norte de Lucca"
+   ],
+   "comer": [
+    "Tordelli lucchesi: massa recheada com ragù de carne",
+    "Buccellato: pão doce com passas e erva-doce de Lucca",
+    "Cecina: torta fina de grão de bico vendida em Pisa"
+   ],
+   "dias": "3 dias: 2 em Lucca com bicicleta e Garfagnana, meio dia em Pisa.",
+   "base": "Dentro das muralhas de Lucca.",
+   "mover": "Trem Pisa-Lucca em 30 min; bicicleta dentro de Lucca; carro só para Garfagnana.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Reservem a subida à Torre de Pisa com horário marcado pelo site oficial. No fim de outubro o Lucca Comics lota a cidade, e em julho o Summer Festival traz shows grandes junto às muralhas.",
+   "wiki": [
+    "Lucca",
+    "Pisa"
+   ]
+  }
+ },
+ {
+  "name": "Val d'Orcia e Siena",
+  "country": "Itália",
+  "lat": 43.06,
+  "lon": 11.62,
+  "fh": 1.6,
+  "tags": "nc",
+  "hi": [
+   10,
+   11,
+   15,
+   18,
+   23,
+   28,
+   31,
+   31,
+   26,
+   20,
+   14,
+   10
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   8,
+   7,
+   4,
+   2,
+   3,
+   5,
+   8,
+   9,
+   8
+  ],
+  "blurb": "Ciprestes e colinas de cartão-postal, Pienza e Montepulciano, termas de Bagno Vignoni e o Palio de Siena.",
+  "risk": [],
+  "iata": "FLR",
+  "price": 80,
+  "eclipse": [
+   "p",
+   70,
+   0,
+   "11:10",
+   52
+  ],
+  "alias": "orcia pienza montalcino montepulciano siena",
+  "guide": {
+   "sobre": "O Val d'Orcia é a Toscana das fotos: colinas onduladas, estradas de ciprestes e vilas renascentistas no topo dos morros, patrimônio da Unesco. Siena, a 1h, tem uma das praças mais bonitas da Itália e completa a viagem.",
+   "fazer": [
+    "Pienza: vila ideal do Renascimento e queijo pecorino",
+    "Montalcino: fortaleza e degustação de Brunello",
+    "Montepulciano: adegas subterrâneas do Vino Nobile",
+    "Bagno Vignoni e Bagni San Filippo: piscina termal no centro da vila e cascatas brancas de cálcio",
+    "Siena: Piazza del Campo, Duomo e subida na Torre del Mangia"
+   ],
+   "comer": [
+    "Pici all'aglione: massa grossa feita à mão com molho de tomate e alho",
+    "Pecorino di Pienza: queijo de ovelha, fresco ou curado",
+    "Panforte e ricciarelli: doces de amêndoa de Siena"
+   ],
+   "dias": "4 a 5 dias: 1 ou 2 em Siena e 3 num agriturismo no Val d'Orcia.",
+   "base": "Agriturismo perto de Pienza ou San Quirico d'Orcia, e o centro de Siena.",
+   "mover": "Carro é indispensável no Val d'Orcia; Siena a pé, carro fora da ZTL.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Cuidado com as ZTL: entrar de carro nos centros históricos gera multa automática pelo correio. O Palio de Siena é em 2 de julho e 16 de agosto.",
+   "wiki": [
+    "Val d'Orcia",
+    "Siena",
+    "Pienza"
+   ]
+  }
+ },
+ {
+  "name": "Ilha de Elba",
+  "country": "Itália",
+  "lat": 42.78,
+  "lon": 10.28,
+  "fh": 1.5,
+  "tags": "pn",
+  "hi": [
+   13,
+   13,
+   15,
+   18,
+   22,
+   26,
+   29,
+   29,
+   26,
+   22,
+   17,
+   14
+  ],
+  "rain": [
+   8,
+   7,
+   7,
+   6,
+   5,
+   3,
+   1,
+   2,
+   5,
+   8,
+   9,
+   9
+  ],
+  "blurb": "Ilha toscana de praias claras e trilhas, com a casa de exílio de Napoleão e ferry de 1h.",
+  "risk": [],
+  "iata": "PSA",
+  "price": 70,
+  "eclipse": [
+   "p",
+   68,
+   0,
+   "11:08",
+   51
+  ],
+  "alias": "elba isola d'elba portoferraio",
+  "guide": {
+   "sobre": "Elba é a maior ilha da Toscana: montanha verde, dezenas de praias de areia ou seixo e vilas como Capoliveri e Marciana Marina. Napoleão passou ali seu primeiro exílio, e a ilha tem trilhas, vinho e água muito limpa.",
+   "fazer": [
+    "Spiaggia di Fetovaia e Sansone: praias de água turquesa",
+    "Monte Capanne: teleférico de cesta até 1.019 m com vista da Córsega",
+    "Portoferraio: fortalezas dos Medici e Villa dei Mulini de Napoleão",
+    "Capoliveri: vila no alto com vista e jantar",
+    "Snorkel em Pomonte: naufrágio raso do Elviscot perto da praia"
+   ],
+   "comer": [
+    "Gurguglione: ensopado de legumes de verão",
+    "Cacciucco: sopa de peixes da costa toscana",
+    "Schiaccia briaca: bolo de passas e Aleatico, o vinho doce da ilha"
+   ],
+   "dias": "4 a 6 dias com carro ou scooter, mudando de praia todo dia.",
+   "base": "Portoferraio, Marina di Campo ou Capoliveri.",
+   "mover": "Trem de Pisa a Piombino e ferry de 1h a Portoferraio; na ilha, carro ou scooter.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em agosto os ferries com carro esgotam e os preços dobram: junho e setembro são melhores. Reservem o ferry com antecedência na Moby ou Toremar.",
+   "wiki": [
+    "Ilha de Elba",
+    "Portoferraio"
+   ]
+  }
+ },
+ {
+  "name": "Úmbria",
+  "country": "Itália",
+  "lat": 43.11,
+  "lon": 12.39,
+  "fh": 1.8,
+  "tags": "cn",
+  "hi": [
+   9,
+   10,
+   14,
+   17,
+   22,
+   27,
+   30,
+   30,
+   25,
+   19,
+   13,
+   9
+  ],
+  "rain": [
+   7,
+   7,
+   8,
+   9,
+   8,
+   5,
+   3,
+   4,
+   6,
+   8,
+   9,
+   8
+  ],
+  "blurb": "Perugia, a basílica de Assis e vilas medievais como Spello e Gubbio, sem a multidão da Toscana.",
+  "risk": [],
+  "iata": "FCO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "11:11",
+   53
+  ],
+  "alias": "umbria perugia assisi assis spello gubbio todi",
+  "guide": {
+   "sobre": "A Úmbria é o coração verde da Itália: colinas, oliveiras e vilas de pedra medievais quase intactas. Assis tem a basílica de São Francisco com afrescos de Giotto, e Perugia é uma cidade universitária animada com chocolate e jazz.",
+   "fazer": [
+    "Basílica de São Francisco em Assis: afrescos de Giotto e a cripta do santo",
+    "Perugia: Corso Vannucci, Rocca Paolina subterrânea e a Galleria Nazionale",
+    "Spello: vila de flores e afrescos de Pinturicchio",
+    "Gubbio: Palazzo dei Consoli e o teleférico de gaiola ao Monte Ingino",
+    "Cascata delle Marmore: cascata romana com hora marcada para abrir a água"
+   ],
+   "comer": [
+    "Torta al testo: pão achatado recheado com frios ou verduras",
+    "Strangozzi al tartufo nero: massa com trufa negra de Norcia",
+    "Porchetta: porco assado com ervas, no sanduíche"
+   ],
+   "dias": "4 a 5 dias: 2 em Perugia e Assis, 2 ou 3 nas vilas com carro.",
+   "base": "Perugia, Assis ou Spello; um agriturismo também funciona.",
+   "mover": "Trem de Roma a Perugia e Assis; carro para as vilas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Umbria Jazz em julho lota Perugia; o Eurochocolate é em outubro. Visitem Assis cedo ou no fim da tarde, quando os ônibus de excursão já foram.",
+   "wiki": [
+    "Úmbria",
+    "Perúgia",
+    "Assis"
+   ]
+  }
+ },
+ {
+  "name": "Urbino e Conero",
+  "country": "Itália",
+  "lat": 43.55,
+  "lon": 13.6,
+  "fh": 1.7,
+  "tags": "cpo",
+  "hi": [
+   10,
+   11,
+   14,
+   18,
+   22,
+   27,
+   30,
+   30,
+   25,
+   20,
+   15,
+   11
+  ],
+  "rain": [
+   7,
+   6,
+   7,
+   7,
+   6,
+   5,
+   3,
+   4,
+   6,
+   7,
+   8,
+   8
+  ],
+  "blurb": "Palácio renascentista de Urbino e as enseadas brancas do Monte Conero no Adriático.",
+  "risk": [],
+  "iata": "BLQ",
+  "price": 80,
+  "eclipse": [
+   "p",
+   70,
+   0,
+   "11:11",
+   52
+  ],
+  "alias": "marche urbino conero sirolo numana ancona",
+  "guide": {
+   "sobre": "As Marche ficam entre os Apeninos e o Adriático e quase não aparecem nos roteiros. Urbino é uma joia renascentista intacta, e o Monte Conero cai sobre o mar com praias de seixo branco e água verde.",
+   "fazer": [
+    "Palazzo Ducale de Urbino: Galleria Nazionale delle Marche e o studiolo de Federico",
+    "Spiaggia delle Due Sorelle: praia acessível só de barco desde Numana",
+    "Sirolo: vila sobre o mar e praia de San Michele",
+    "Grotte di Frasassi: cavernas enormes com estalactites",
+    "Recanati e Loreto: terra de Leopardi e o santuário"
+   ],
+   "comer": [
+    "Olive all'ascolana: azeitonas recheadas e fritas",
+    "Brodetto all'anconetana: sopa de peixe de Ancona",
+    "Crescia: pão achatado de Urbino com frios"
+   ],
+   "dias": "4 a 5 dias: 1 ou 2 em Urbino e 3 no Conero com as cavernas.",
+   "base": "Urbino e Sirolo ou Numana.",
+   "mover": "Carro alugado desde Bolonha (2h a Urbino); barcos para as praias do Conero.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "As praias do Conero lotam em agosto e o barco para Due Sorelle esgota: reservem na véspera. Junho e setembro são ideais.",
+   "wiki": [
+    "Urbino",
+    "Marche",
+    "Sirolo"
+   ]
+  }
+ },
+ {
+  "name": "Abruzzo",
+  "country": "Itália",
+  "lat": 42.05,
+  "lon": 13.93,
+  "fh": 1.8,
+  "tags": "no",
+  "hi": [
+   8,
+   10,
+   14,
+   17,
+   22,
+   27,
+   30,
+   30,
+   25,
+   19,
+   13,
+   9
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   9,
+   7,
+   5,
+   3,
+   3,
+   6,
+   8,
+   9,
+   9
+  ],
+  "blurb": "Montanhas selvagens com ursos e lobos, vilas de pedra como Scanno e a costa dos trabocchi.",
+  "risk": [],
+  "iata": "FCO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "11:12",
+   53
+  ],
+  "alias": "abruzzo gran sasso majella sulmona scanno",
+  "guide": {
+   "sobre": "O Abruzzo tem um terço do território protegido em parques, com o Gran Sasso, a Majella e o Parque Nacional onde ainda vivem ursos marsicanos. É um lado da Itália pouco visitado, de vilas medievais, pastores e cozinha forte, com uma costa de praias no Adriático.",
+   "fazer": [
+    "Campo Imperatore: planalto do Gran Sasso, o 'pequeno Tibete'",
+    "Rocca Calascio: castelo em ruínas a 1.460 m",
+    "Scanno e o lago em forma de coração",
+    "Parque Nacional do Abruzzo: trilhas em Pescasseroli e Civitella Alfedena com chance de ver cervos e ursos",
+    "Costa dei Trabocchi: plataformas de pesca de madeira que viraram restaurantes"
+   ],
+   "comer": [
+    "Arrosticini: espetinhos de carneiro grelhados",
+    "Confetti de Sulmona: amêndoas confeitadas",
+    "Pecorino e scrippelle 'mbusse: crepes em caldo de Teramo"
+   ],
+   "dias": "5 a 6 dias: Sulmona como base para montanha e 1 ou 2 noites na costa dos trabocchi.",
+   "base": "Sulmona, Santo Stefano di Sessanio (albergo diffuso) e San Vito Chietino.",
+   "mover": "Carro de Roma (2h); transporte público fraco nas montanhas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A estrada de Campo Imperatore fecha com neve no inverno: o verão e o outono são as melhores épocas. Jantem num trabocco com reserva.",
+   "wiki": [
+    "Abruzzo",
+    "Gran Sasso d'Italia",
+    "Sulmona"
+   ]
+  }
+ }
+]

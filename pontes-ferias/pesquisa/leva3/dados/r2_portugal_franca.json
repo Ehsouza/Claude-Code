@@ -1,0 +1,1076 @@
+[
+ {
+  "name": "Sintra e Cascais",
+  "country": "Portugal",
+  "lat": 38.75,
+  "lon": -9.4,
+  "fh": 2.0,
+  "tags": "cpn",
+  "hi": [
+   15,
+   16,
+   18,
+   19,
+   21,
+   24,
+   26,
+   27,
+   26,
+   22,
+   18,
+   15
+  ],
+  "rain": [
+   10,
+   9,
+   7,
+   8,
+   6,
+   2,
+   1,
+   1,
+   4,
+   8,
+   10,
+   11
+  ],
+  "blurb": "Palácios românticos na serra de Sintra, Cabo da Roca e a orla de Cascais com praias e passeio à beira-mar.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "alias": "sintra cascais estoril cabo da roca",
+  "guide": {
+   "sobre": "Sintra é uma vila de palácios e quintas escondidos numa serra úmida e verde, Patrimônio da Humanidade. Cascais, a 30 min, é a antiga vila de pescadores da realeza, com praias, falésias e um bom ritmo de cidade pequena.",
+   "fazer": [
+    "Palácio da Pena: palácio colorido no alto da serra, com terraços sobre o Atlântico",
+    "Quinta da Regaleira: poço iniciático, grutas e jardins simbólicos",
+    "Castelo dos Mouros: muralhas do século IX com vista até Lisboa",
+    "Cabo da Roca e Praia da Ursa: ponta mais ocidental da Europa continental e praia selvagem abaixo",
+    "Boca do Inferno e Guincho: falésias em Cascais e praia de surfe e kitesurf"
+   ],
+   "comer": [
+    "Travesseiro de Sintra: folhado de amêndoa da Piriquita",
+    "Queijada de Sintra: tortinha de queijo e canela",
+    "Peixe grelhado: robalo ou dourada nas marisqueiras de Cascais"
+   ],
+   "dias": "3 a 4 dias: 2 em Sintra (palácios cedo, antes dos ônibus) e 1 a 2 em Cascais com Guincho e Cabo da Roca.",
+   "base": "Centro histórico de Sintra para noites calmas, ou Cascais perto da estação, para praia e restaurantes.",
+   "mover": "Trem da linha de Sintra e da linha de Cascais desde Lisboa; ônibus 434 na serra e 1253/1624 entre Sintra, Cabo da Roca e Cascais.",
+   "custo": 2,
+   "dica": "Compre online os ingressos da Pena com horário marcado e chegue na primeira hora. Não suba de carro até os palácios: as vagas são poucas e a estrada é estreita.",
+   "wiki": [
+    "Sintra",
+    "Cascais",
+    "Palácio Nacional da Pena"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   90,
+   0,
+   "09:44",
+   34
+  ]
+ },
+ {
+  "name": "Coimbra e Aveiro",
+  "country": "Portugal",
+  "lat": 40.4,
+  "lon": -8.5,
+  "fh": 1.8,
+  "tags": "c",
+  "hi": [
+   14,
+   16,
+   18,
+   19,
+   22,
+   26,
+   28,
+   29,
+   27,
+   22,
+   17,
+   14
+  ],
+  "rain": [
+   12,
+   11,
+   9,
+   10,
+   8,
+   4,
+   2,
+   2,
+   5,
+   10,
+   12,
+   13
+  ],
+  "blurb": "Universidade medieval e fado estudantil em Coimbra, canais e moliceiros em Aveiro e as casas listradas da Costa Nova.",
+  "risk": [],
+  "iata": "OPO",
+  "price": 70,
+  "alias": "coimbra aveiro costa nova",
+  "guide": {
+   "sobre": "Coimbra foi capital de Portugal e tem uma das universidades mais antigas da Europa, com a Biblioteca Joanina e vida estudantil intensa. Aveiro, a 1 h, é a cidade dos canais e dos doces de ovos, com praias e salinas ao lado.",
+   "fazer": [
+    "Universidade de Coimbra: Paço das Escolas, Biblioteca Joanina e torre",
+    "Sé Velha e Baixa: subidas medievais até a alta e fado de Coimbra à noite",
+    "Mosteiro de Santa Cruz e Portugal dos Pequenitos: túmulo dos primeiros reis e parque temático",
+    "Canais de Aveiro: passeio de moliceiro entre casas art nouveau",
+    "Costa Nova e Praia da Barra: casas listradas coloridas e farol"
+   ],
+   "comer": [
+    "Leitão à Bairrada: leitão assado com pele crocante, na Mealhada",
+    "Ovos moles: doce de gema em hóstias com forma de concha, de Aveiro",
+    "Chanfana: cabrito cozido no vinho tinto, típico de Coimbra"
+   ],
+   "dias": "3 a 4 dias: 2 em Coimbra, 1 em Aveiro com Costa Nova e paragem na Mealhada para o leitão.",
+   "base": "Baixa de Coimbra perto do rio, e o centro de Aveiro junto aos canais.",
+   "mover": "Trem Alfa Pendular desde Porto e Lisboa (Coimbra-B e Aveiro); a pé dentro das cidades, ônibus até a Costa Nova.",
+   "custo": 1,
+   "dica": "A Biblioteca Joanina tem entradas por horário e esgota em alta temporada: reservem o bilhete da universidade online. A Queima das Fitas, em maio, enche Coimbra de estudantes.",
+   "wiki": [
+    "Coimbra",
+    "Aveiro",
+    "Universidade de Coimbra"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   85,
+   0,
+   "09:46",
+   35
+  ]
+ },
+ {
+  "name": "Óbidos e Nazaré",
+  "country": "Portugal",
+  "lat": 39.5,
+  "lon": -9.1,
+  "fh": 2.0,
+  "tags": "cp",
+  "hi": [
+   15,
+   16,
+   17,
+   18,
+   20,
+   22,
+   23,
+   24,
+   23,
+   21,
+   18,
+   15
+  ],
+  "rain": [
+   11,
+   10,
+   8,
+   9,
+   7,
+   3,
+   2,
+   2,
+   5,
+   9,
+   11,
+   12
+  ],
+  "blurb": "Vila murada de Óbidos, ondas gigantes da Nazaré e os mosteiros góticos de Alcobaça e Batalha.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "alias": "obidos nazare alcobaca batalha",
+  "guide": {
+   "sobre": "Óbidos é uma vila branca inteira dentro de muralhas medievais, a 1 h de Lisboa. A Nazaré mistura praia de pescadores com as maiores ondas surfadas do mundo, e no caminho ficam dois mosteiros Patrimônio da Humanidade.",
+   "fazer": [
+    "Muralhas de Óbidos: volta completa no alto das muralhas e ginjinha no copo de chocolate",
+    "Forte de São Miguel Arcanjo: farol e mirante das ondas gigantes na Praia do Norte",
+    "Sítio da Nazaré: funicular até o mirante sobre a praia e as mulheres de sete saias",
+    "Mosteiro de Alcobaça: túmulos de Pedro e Inês e a cozinha monumental",
+    "Mosteiro da Batalha: gótico manuelino e as Capelas Imperfeitas"
+   ],
+   "comer": [
+    "Ginjinha de Óbidos: licor de ginja servido em copinho de chocolate",
+    "Caldeirada da Nazaré: ensopado de peixes variados",
+    "Peixe seco: carapau seco ao sol na praia da Nazaré"
+   ],
+   "dias": "3 dias: 1 em Óbidos, 1 na Nazaré e 1 para Alcobaça e Batalha; com carro dá para juntar a Peniche.",
+   "base": "Dentro das muralhas de Óbidos ou na Nazaré, perto da praia.",
+   "mover": "Carro alugado em Lisboa é o mais prático; há ônibus Rede Expressos de Lisboa para Óbidos e Nazaré.",
+   "custo": 2,
+   "dica": "As ondas gigantes da Praia do Norte aparecem de outubro a março, com swell grande: acompanhem as previsões e vão ao forte cedo. O Festival do Chocolate em Óbidos lota a vila na primavera.",
+   "wiki": [
+    "Óbidos",
+    "Nazaré (Portugal)",
+    "Mosteiro de Alcobaça"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   88,
+   0,
+   "09:45",
+   35
+  ]
+ },
+ {
+  "name": "Comporta e Costa Vicentina",
+  "country": "Portugal",
+  "lat": 37.9,
+  "lon": -8.79,
+  "fh": 2.0,
+  "tags": "pno",
+  "hi": [
+   16,
+   17,
+   19,
+   20,
+   22,
+   25,
+   27,
+   27,
+   26,
+   23,
+   19,
+   17
+  ],
+  "rain": [
+   8,
+   7,
+   6,
+   6,
+   4,
+   1,
+   0,
+   0,
+   3,
+   7,
+   8,
+   9
+  ],
+  "blurb": "Arrozais e dunas da Comporta e a costa selvagem do Alentejo: falésias, Rota Vicentina e praias vazias.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "alias": "comporta costa vicentina zambujeira vila nova de milfontes alentejo litoral",
+  "guide": {
+   "sobre": "A Comporta é uma faixa de praias imensas, arrozais e casas de palha, refúgio discreto a 1 h de Lisboa. Mais ao sul, a Costa Vicentina é um parque natural de falésias e enseadas quase sem construção, com a Rota Vicentina a pé.",
+   "fazer": [
+    "Praia da Comporta e Carvalhal: areia sem fim e restaurantes de praia",
+    "Cais Palafítico da Carrasqueira: cais de madeira sobre estacas dos pescadores",
+    "Vila Nova de Milfontes: foz do rio Mira e praias de rio e de mar",
+    "Trilho dos Pescadores: trecho da Rota Vicentina entre Almograve e Zambujeira",
+    "Odeceixe: praia na foz do rio entre o Alentejo e o Algarve"
+   ],
+   "comer": [
+    "Arroz de lingueirão: arroz malandro de mariscos da região",
+    "Percebes: cracas do Atlântico apanhadas nas rochas da Costa Vicentina",
+    "Polvo assado: de Odemira, com batata a murro"
+   ],
+   "dias": "5 a 6 dias: 2 na Comporta e 3 a 4 descendo a costa, com base em Milfontes e Zambujeira.",
+   "base": "Casas de campo na Comporta; Vila Nova de Milfontes ou Zambujeira do Mar no sul.",
+   "mover": "Carro é essencial: a região tem pouco transporte e as praias ficam no fim de estradas de terra.",
+   "custo": 2,
+   "dica": "O mar é frio e de ondas fortes mesmo no verão: respeitem as bandeiras. Em julho e agosto a Comporta enche de lisboetas; junho e setembro são ideais.",
+   "wiki": [
+    "Comporta",
+    "Parque Natural do Sudoeste Alentejano e Costa Vicentina",
+    "Vila Nova de Milfontes"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   95,
+   0,
+   "09:44",
+   35
+  ]
+ },
+ {
+  "name": "Minho e Gerês",
+  "country": "Portugal",
+  "lat": 41.6,
+  "lon": -8.3,
+  "fh": 1.8,
+  "tags": "cno",
+  "hi": [
+   13,
+   15,
+   17,
+   18,
+   21,
+   25,
+   27,
+   28,
+   25,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   15,
+   13,
+   11,
+   12,
+   10,
+   5,
+   3,
+   3,
+   7,
+   12,
+   14,
+   16
+  ],
+  "blurb": "Braga e Guimarães, berço de Portugal, e as cascatas e aldeias de granito do Parque Nacional da Peneda-Gerês.",
+  "risk": [],
+  "iata": "OPO",
+  "price": 70,
+  "alias": "braga guimaraes geres peneda minho",
+  "guide": {
+   "sobre": "O Minho é o norte verde de Portugal: Guimarães, onde o país nasceu, e Braga, a cidade dos santuários barrocos. A 1 h, o Gerês é o único parque nacional do país, com cascatas, lagoas para nadar e aldeias comunitárias.",
+   "fazer": [
+    "Bom Jesus do Monte: escadaria barroca e elevador a água em Braga",
+    "Centro histórico de Guimarães: castelo, Paço dos Duques e Largo da Oliveira",
+    "Cascata do Arado e Poço Azul: banhos em piscinas naturais no Gerês",
+    "Soajo e Lindoso: aldeias de granito com espigueiros",
+    "Ponte de Lima: vila mais antiga do país e ecovia junto ao rio Lima"
+   ],
+   "comer": [
+    "Vinho verde: alvarinho de Monção e Melgaço, gelado",
+    "Bacalhau à Braga: frito com cebola e batata",
+    "Arroz de sarrabulho: arroz de porco com rojões, do Minho"
+   ],
+   "dias": "5 dias: 2 em Braga e Guimarães, 3 no Gerês e Ponte de Lima.",
+   "base": "Braga centro para as cidades; Campo do Gerês ou Vilarinho das Furnas no parque.",
+   "mover": "Carro alugado no Porto; Braga e Guimarães têm trem e ônibus do Porto, mas o parque exige carro.",
+   "custo": 1,
+   "dica": "No verão as cascatas mais conhecidas lotam e algumas estradas do parque têm controle de acesso: cheguem cedo. Primavera e outono dão cascatas cheias e trilhas vazias.",
+   "wiki": [
+    "Braga",
+    "Guimarães",
+    "Parque Nacional da Peneda-Gerês"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   81,
+   0,
+   "09:47",
+   36
+  ]
+ },
+ {
+  "name": "Serra da Estrela",
+  "country": "Portugal",
+  "lat": 40.32,
+  "lon": -7.61,
+  "fh": 1.8,
+  "tags": "no",
+  "hi": [
+   8,
+   9,
+   12,
+   13,
+   17,
+   22,
+   26,
+   26,
+   22,
+   16,
+   11,
+   8
+  ],
+  "rain": [
+   14,
+   12,
+   10,
+   11,
+   9,
+   4,
+   2,
+   2,
+   6,
+   11,
+   13,
+   14
+  ],
+  "blurb": "Ponto mais alto de Portugal continental: vales glaciares, queijo amanteigado e neve no inverno sem cara de estação.",
+  "risk": [],
+  "iata": "OPO",
+  "price": 70,
+  "alias": "serra da estrela manteigas covilha torre",
+  "guide": {
+   "sobre": "A Serra da Estrela é a maior montanha de Portugal continental, com vales glaciares, lagoas e aldeias de pastores. No inverno costuma nevar no planalto da Torre, e no resto do ano é destino de trilhas e de queijo.",
+   "fazer": [
+    "Vale Glaciar do Zêzere: vale em U entre Manteigas e o Covão da Ametade",
+    "Torre: ponto mais alto, a 1.993 m, com neve no inverno",
+    "Poço do Inferno: cascata em meio a pinhais perto de Manteigas",
+    "Lagoa Comprida e Rota das Lagoas: trilha pelo planalto",
+    "Linhares da Beira e Sortelha: aldeias históricas de granito"
+   ],
+   "comer": [
+    "Queijo Serra da Estrela: amanteigado de ovelha, comido à colher",
+    "Requeijão com doce de abóbora",
+    "Cabrito assado: com batata e grelos"
+   ],
+   "dias": "3 a 4 dias: base em Manteigas, um dia na Torre e lagoas e outro nas aldeias históricas.",
+   "base": "Manteigas no centro do parque, ou a Covilhã para mais serviços.",
+   "mover": "Carro é essencial; do Porto são 2h30, de Lisboa 3 h.",
+   "custo": 1,
+   "dica": "A estrada da Torre fecha com neve forte: confiram a situação antes. O queijo é melhor entre dezembro e abril; comprem direto nas queijarias certificadas.",
+   "wiki": [
+    "Serra da Estrela",
+    "Manteigas",
+    "Torre (Serra da Estrela)"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   88,
+   0,
+   "09:46",
+   36
+  ]
+ },
+ {
+  "name": "Setúbal e Arrábida",
+  "country": "Portugal",
+  "lat": 38.48,
+  "lon": -8.98,
+  "fh": 2.0,
+  "tags": "pno",
+  "hi": [
+   15,
+   16,
+   19,
+   20,
+   23,
+   27,
+   29,
+   30,
+   28,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   9,
+   8,
+   7,
+   8,
+   6,
+   2,
+   1,
+   1,
+   4,
+   8,
+   9,
+   10
+  ],
+  "blurb": "Serra verde caindo no mar turquesa, praias da Arrábida, golfinhos no Sado e choco frito em Setúbal.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "alias": "setubal arrabida sesimbra troia",
+  "guide": {
+   "sobre": "A Serra da Arrábida é uma serra calcária coberta de mato mediterrânico que cai direto num mar azul-claro, a 45 min de Lisboa. Setúbal, ao lado, é uma cidade de pescadores com golfinhos no estuário do Sado.",
+   "fazer": [
+    "Praia de Galapinhos e Portinho da Arrábida: água transparente ao pé da serra",
+    "Estrada da Arrábida (N379-1): mirantes sobre o mar e o Convento da Arrábida",
+    "Estuário do Sado: passeio de barco para ver golfinhos-roaz residentes",
+    "Sesimbra e Cabo Espichel: vila de pescadores e santuário na falésia com pegadas de dinossauro",
+    "Troia: ferry de Setúbal até a península de areia e ruínas romanas"
+   ],
+   "comer": [
+    "Choco frito: tiras de choco empanadas, o prato de Setúbal",
+    "Moscatel de Setúbal: vinho doce da península",
+    "Queijo de Azeitão: amanteigado de ovelha com cardo"
+   ],
+   "dias": "3 dias: 1 em Setúbal com golfinhos, 1 nas praias da Arrábida e 1 em Sesimbra e Espichel.",
+   "base": "Centro de Setúbal ou Sesimbra para ficar perto da praia.",
+   "mover": "Carro é o mais prático; há trem Fertagus e ônibus de Lisboa para Setúbal, mas no verão o acesso às praias é por ônibus especial.",
+   "custo": 2,
+   "dica": "Em julho e agosto o carro é proibido na estrada para as praias da Arrábida: usem o ônibus de Setúbal. Vão em junho ou setembro para praias mais calmas.",
+   "wiki": [
+    "Setúbal",
+    "Serra da Arrábida",
+    "Sesimbra"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   92,
+   0,
+   "09:44",
+   35
+  ]
+ },
+ {
+  "name": "Porto Santo",
+  "country": "Portugal",
+  "lat": 33.07,
+  "lon": -16.34,
+  "fh": 4.5,
+  "tags": "po",
+  "hi": [
+   19,
+   19,
+   19,
+   20,
+   21,
+   22,
+   24,
+   25,
+   25,
+   24,
+   22,
+   20
+  ],
+  "rain": [
+   7,
+   6,
+   6,
+   4,
+   2,
+   1,
+   0,
+   0,
+   2,
+   5,
+   7,
+   8
+  ],
+  "blurb": "Ilha de 9 km de areia dourada a 2h30 de barco da Madeira, mar calmo e morno e quase nenhum turista estrangeiro.",
+  "risk": [],
+  "iata": "PXO",
+  "price": 250,
+  "alias": "porto santo madeira",
+  "guide": {
+   "sobre": "Porto Santo é a ilha seca do arquipélago da Madeira, com uma praia contínua de 9 km de areia fina e mar calmo. É o oposto da Madeira verde e íngreme: plana, tranquila e feita para praia, com miradouros nos picos vulcânicos.",
+   "fazer": [
+    "Praia do Porto Santo: 9 km de areia dourada da Vila Baleira à Ponta da Calheta",
+    "Pico do Castelo e Pico Ana Ferreira: mirantes e colunas de basalto",
+    "Ponta da Calheta: pôr do sol de frente para o Ilhéu de Baixo",
+    "Casa Colombo: casa onde viveu Cristóvão Colombo na Vila Baleira",
+    "Fonte da Areia: falésias de areia esculpidas pelo vento"
+   ],
+   "comer": [
+    "Bolo do caco: pão chato com manteiga de alho",
+    "Espetada madeirense: carne no espeto de louro",
+    "Lapas grelhadas: com manteiga de alho e limão"
+   ],
+   "dias": "4 a 5 dias de praia; dá para juntar com 3 dias na Madeira chegando de ferry.",
+   "base": "Vila Baleira, perto da praia e dos restaurantes.",
+   "mover": "Voo via Lisboa ou Funchal, ou ferry Lobo Marinho do Funchal (2h30); na ilha, bicicleta, scooter ou carro pequeno.",
+   "custo": 2,
+   "dica": "Não há voo direto de Barcelona: combinem com a Madeira e façam a ida de ferry e a volta de avião. A melhor época vai de junho a outubro, com a água a 22 a 23°.",
+   "wiki": [
+    "Ilha do Porto Santo",
+    "Vila Baleira"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   97,
+   0,
+   "09:35",
+   27
+  ]
+ },
+ {
+  "name": "Ericeira e Mafra",
+  "country": "Portugal",
+  "lat": 38.96,
+  "lon": -9.42,
+  "fh": 2.0,
+  "tags": "cp",
+  "hi": [
+   15,
+   15,
+   17,
+   18,
+   20,
+   22,
+   24,
+   24,
+   24,
+   21,
+   18,
+   15
+  ],
+  "rain": [
+   11,
+   10,
+   8,
+   9,
+   7,
+   3,
+   1,
+   1,
+   4,
+   9,
+   11,
+   12
+  ],
+  "blurb": "Reserva mundial de surfe a 45 min de Lisboa, vila branca e azul de pescadores e o palácio barroco de Mafra.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "alias": "ericeira mafra surf",
+  "guide": {
+   "sobre": "A Ericeira é uma vila de pescadores branca e azul sobre falésias, primeira Reserva Mundial de Surfe da Europa. A 15 min fica o Palácio de Mafra, um dos maiores edifícios barrocos do mundo, com biblioteca e morcegos.",
+   "fazer": [
+    "Ribeira d'Ilhas: onda de etapa do circuito mundial e escolas de surfe",
+    "Praia dos Pescadores e Furnas: praia da vila e piscina de maré",
+    "Palácio Nacional de Mafra: biblioteca de 36 mil livros e carrilhões",
+    "Tapada Nacional de Mafra: floresta murada com veados e trilhas",
+    "Praia de São Lourenço e Coxos: ondas fortes e mirantes ao pôr do sol"
+   ],
+   "comer": [
+    "Ouriços do mar: servidos crus ou em omelete na Ericeira",
+    "Arroz de marisco: nas marisqueiras da vila",
+    "Pão de Mafra: pão de massa mãe cozido em forno a lenha"
+   ],
+   "dias": "3 dias: 2 na Ericeira com aula de surfe e 1 para Mafra; dá para juntar a Sintra.",
+   "base": "Centro da Ericeira, perto da Praia dos Pescadores.",
+   "mover": "Ônibus Mafrense de Lisboa (Campo Grande) em 50 min; carro ajuda para as praias mais ao norte.",
+   "custo": 2,
+   "dica": "Iniciantes devem surfar em Foz do Lizandro ou na Praia do Sul; as ondas de Ribeira d'Ilhas e Coxos são para quem já sabe. Neblina de verão é comum de manhã.",
+   "wiki": [
+    "Ericeira",
+    "Palácio Nacional de Mafra"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   89,
+   0,
+   "09:44",
+   34
+  ]
+ },
+ {
+  "name": "Peniche e Berlengas",
+  "country": "Portugal",
+  "lat": 39.36,
+  "lon": -9.38,
+  "fh": 2.0,
+  "tags": "pno",
+  "hi": [
+   15,
+   15,
+   17,
+   17,
+   19,
+   21,
+   22,
+   23,
+   23,
+   21,
+   18,
+   15
+  ],
+  "rain": [
+   11,
+   10,
+   8,
+   8,
+   6,
+   3,
+   2,
+   2,
+   4,
+   9,
+   11,
+   12
+  ],
+  "blurb": "Cidade de surfe de Supertubos e a reserva das Berlengas: ilha de granito, grutas e água clara a 40 min de barco.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "alias": "peniche berlengas baleal supertubos",
+  "guide": {
+   "sobre": "Peniche é uma península de pescadores e surfistas, com a onda tubular de Supertubos e o Baleal. Ao largo, as Berlengas são uma reserva da biosfera com forte do século XVII, grutas marinhas e aves.",
+   "fazer": [
+    "Ilha da Berlenga: Forte de São João Baptista e trilha até o farol",
+    "Grutas da Berlenga: passeio de barco ou caiaque pelas cavernas e Furado Grande",
+    "Supertubos e Baleal: surfe para todos os níveis",
+    "Cabo Carvoeiro e Nau dos Corvos: falésias e rochedo isolado",
+    "Fortaleza de Peniche: antiga prisão política, hoje Museu da Resistência"
+   ],
+   "comer": [
+    "Caldeirada de Peniche: peixes da lota em camadas com batata",
+    "Sardinha assada: no porto, no verão",
+    "Pastéis de Peniche: doce de amêndoa e ovos"
+   ],
+   "dias": "3 dias: 1 nas Berlengas, 1 de surfe no Baleal e 1 para Óbidos, a 20 min.",
+   "base": "Baleal para surfe e praia, ou o centro de Peniche perto do porto.",
+   "mover": "Ônibus Rede Expressos de Lisboa (1h30); barco para a Berlenga de maio a setembro.",
+   "custo": 2,
+   "dica": "O acesso à Berlenga tem limite diário de visitantes e licença online: reservem barco e licença com antecedência. O mar até a ilha costuma ser agitado: levem algo para enjoo.",
+   "wiki": [
+    "Peniche",
+    "Berlengas"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   87,
+   0,
+   "09:44",
+   34
+  ]
+ },
+ {
+  "name": "Tomar e Fátima",
+  "country": "Portugal",
+  "lat": 39.6,
+  "lon": -8.41,
+  "fh": 2.0,
+  "tags": "co",
+  "hi": [
+   14,
+   16,
+   18,
+   20,
+   23,
+   28,
+   31,
+   31,
+   28,
+   23,
+   17,
+   14
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   9,
+   7,
+   3,
+   1,
+   1,
+   4,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Castelo e convento dos Templários em Tomar, santuário de Fátima e as grutas de Mira de Aire.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "alias": "tomar fatima templarios convento de cristo",
+  "guide": {
+   "sobre": "Tomar foi a sede da Ordem dos Templários em Portugal, e o Convento de Cristo é um dos monumentos mais ricos do país. Fátima, a 30 min, é um dos maiores santuários marianos do mundo.",
+   "fazer": [
+    "Convento de Cristo: charola templária e a janela manuelina",
+    "Centro de Tomar: Praça da República, sinagoga do século XV e rio Nabão",
+    "Santuário de Fátima: basílicas e procissão das velas à noite",
+    "Grutas de Mira de Aire: maior gruta visitável de Portugal",
+    "Castelo de Almourol: castelo templário numa ilha do rio Tejo"
+   ],
+   "comer": [
+    "Fatias de Tomar: doce de gemas cozido em banho-maria",
+    "Queijo do Rabaçal: de cabra e ovelha",
+    "Cabrito assado: com batata no forno a lenha"
+   ],
+   "dias": "2 a 3 dias: 1 em Tomar, 1 entre Fátima e as grutas, e Almourol no caminho.",
+   "base": "Centro de Tomar, mais calmo que Fátima.",
+   "mover": "Trem de Lisboa até Tomar (2 h); para Fátima, grutas e Almourol, carro.",
+   "custo": 1,
+   "dica": "A Festa dos Tabuleiros acontece em Tomar a cada quatro anos, em julho. Evitem Fátima em 12 e 13 de maio e outubro se não forem para a peregrinação: tudo lota.",
+   "wiki": [
+    "Tomar",
+    "Convento de Cristo",
+    "Santuário de Fátima"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   89,
+   0,
+   "09:45",
+   35
+  ]
+ },
+ {
+  "name": "Aldeias do Xisto e Piódão",
+  "country": "Portugal",
+  "lat": 40.23,
+  "lon": -7.83,
+  "fh": 2.0,
+  "tags": "no",
+  "hi": [
+   11,
+   13,
+   16,
+   17,
+   21,
+   26,
+   29,
+   29,
+   26,
+   20,
+   15,
+   12
+  ],
+  "rain": [
+   13,
+   12,
+   10,
+   10,
+   8,
+   4,
+   2,
+   2,
+   6,
+   11,
+   13,
+   13
+  ],
+  "blurb": "Aldeias de pedra escura encaixadas na Serra do Açor e da Lousã, praias fluviais e silêncio.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "alias": "piodao aldeias do xisto lousa serra do acor",
+  "guide": {
+   "sobre": "As Aldeias do Xisto são 27 povoados de casas de pedra escura no interior centro de Portugal, muitas recuperadas como casas de turismo. Piódão, em anfiteatro na Serra do Açor, é a mais famosa; no verão as praias fluviais são o programa.",
+   "fazer": [
+    "Piódão: aldeia em anfiteatro e trilha até Foz d'Égua",
+    "Foz d'Égua: pontes de pedra e piscina natural",
+    "Talasnal e Candal: aldeias da Serra da Lousã com trilhas entre elas",
+    "Fraga da Pena: cascata na Mata da Margaraça",
+    "Praia fluvial de Loriga ou Benfeita: banho de rio no verão"
+   ],
+   "comer": [
+    "Chanfana: cabrito no vinho em caçoila de barro",
+    "Maranhos: enchido de cabrito e arroz",
+    "Mel e licor de medronho: da serra"
+   ],
+   "dias": "3 a 4 dias: 2 entre Piódão e Foz d'Égua, 1 a 2 nas aldeias da Lousã.",
+   "base": "Casas de xisto no Piódão ou no Talasnal.",
+   "mover": "Carro é essencial; as estradas são estreitas e com curvas, contem com tempo.",
+   "custo": 1,
+   "dica": "As aldeias são muito pequenas e quase sem restaurantes: reservem jantar ou levem compras. Primavera e outono são ideais para trilhas; no verão há risco de incêndio florestal.",
+   "wiki": [
+    "Piódão",
+    "Aldeias do Xisto"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   88,
+   0,
+   "09:46",
+   36
+  ]
+ },
+ {
+  "name": "Marvão e Castelo de Vide",
+  "country": "Portugal",
+  "lat": 39.39,
+  "lon": -7.38,
+  "fh": 2.5,
+  "tags": "cno",
+  "hi": [
+   12,
+   14,
+   17,
+   18,
+   22,
+   27,
+   31,
+   31,
+   27,
+   21,
+   15,
+   12
+  ],
+  "rain": [
+   9,
+   8,
+   7,
+   8,
+   6,
+   2,
+   1,
+   1,
+   3,
+   8,
+   9,
+   10
+  ],
+  "blurb": "Vila-fortaleza no alto de um penhasco, vista sobre a Espanha e a judiaria de Castelo de Vide no Alto Alentejo.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "alias": "marvao castelo de vide portalegre sao mamede",
+  "guide": {
+   "sobre": "Marvão é uma vila inteira dentro de muralhas no topo de uma crista de granito, a 860 m, com vista de dezenas de quilômetros. Castelo de Vide, ao lado, tem uma judiaria medieval e fontes; as duas ficam no Parque Natural da Serra de São Mamede.",
+   "fazer": [
+    "Castelo de Marvão: muralhas e cisterna com vista até a Serra de Gata",
+    "Judiaria de Castelo de Vide: ruas medievais e sinagoga",
+    "Fonte da Vila: fonte renascentista de Castelo de Vide",
+    "Ammaia: ruínas de cidade romana no vale",
+    "Serra de São Mamede: trilhas entre castanheiros e o Monte Pico"
+   ],
+   "comer": [
+    "Migas alentejanas: pão com carne de porco",
+    "Castanhas e licor de castanha: da Festa da Castanha de Marvão",
+    "Boleima: bolo de maçã e canela de Castelo de Vide"
+   ],
+   "dias": "3 dias: 1 em Marvão com pôr do sol, 1 em Castelo de Vide e 1 para Portalegre ou Elvas.",
+   "base": "Dentro das muralhas de Marvão.",
+   "mover": "Carro é essencial; de Lisboa são 2h30.",
+   "custo": 1,
+   "dica": "Durmam em Marvão: depois que os visitantes do dia vão embora, a vila fica vazia e o pôr do sol é o melhor da região. A Feira da Castanha é em novembro.",
+   "wiki": [
+    "Marvão",
+    "Castelo de Vide",
+    "Parque Natural da Serra de São Mamede"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   92,
+   0,
+   "09:46",
+   36
+  ]
+ },
+ {
+  "name": "Bragança e Montesinho",
+  "country": "Portugal",
+  "lat": 41.8,
+  "lon": -6.76,
+  "fh": 2.5,
+  "tags": "cno",
+  "hi": [
+   9,
+   11,
+   15,
+   16,
+   20,
+   25,
+   29,
+   29,
+   25,
+   18,
+   12,
+   9
+  ],
+  "rain": [
+   11,
+   10,
+   8,
+   10,
+   9,
+   5,
+   2,
+   2,
+   5,
+   10,
+   11,
+   11
+  ],
+  "blurb": "Cidadela medieval de Bragança e aldeias comunitárias do Parque de Montesinho, no canto mais remoto de Portugal.",
+  "risk": [],
+  "iata": "OPO",
+  "price": 70,
+  "alias": "braganca montesinho tras os montes rio de onor",
+  "guide": {
+   "sobre": "Bragança é a capital de Trás-os-Montes, com uma cidadela murada intacta e um castelo do século XV. Ao norte, o Parque Natural de Montesinho tem aldeias de xisto onde a vida comunitária ainda existe, como Rio de Onor, dividida com a Espanha.",
+   "fazer": [
+    "Cidadela de Bragança: castelo, Domus Municipalis e muralhas",
+    "Rio de Onor: aldeia comunitária metade portuguesa, metade espanhola",
+    "Montesinho e França: aldeias e trilhas entre carvalhais",
+    "Museu Ibérico da Máscara e do Traje: os caretos do Entrudo",
+    "Miranda do Douro: arribas do Douro internacional e língua mirandesa"
+   ],
+   "comer": [
+    "Posta mirandesa: vitela grelhada na brasa",
+    "Alheira: enchido de aves e pão, nascido entre os judeus",
+    "Butelo com casulas: enchido de ossos de porco com feijão seco"
+   ],
+   "dias": "3 a 4 dias: 1 em Bragança, 2 em Montesinho e 1 em Miranda do Douro.",
+   "base": "Centro de Bragança ou casas de turismo em Montesinho.",
+   "mover": "Carro alugado no Porto (2h30 pela autoestrada).",
+   "custo": 1,
+   "dica": "O Entrudo dos caretos, no carnaval, é a melhor época cultural: máscaras e trajes de franjas em Podence e nas aldeias. O inverno é muito frio e às vezes neva.",
+   "wiki": [
+    "Bragança (Portugal)",
+    "Parque Natural de Montesinho",
+    "Rio de Onor"
+   ],
+   "moeda": "Euro (EUR)",
+   "fuso": -1,
+   "schengen": true,
+   "lingua": "Português; inglês bom no turismo, espanhol entendido."
+  },
+  "eclipse": [
+   "p",
+   84,
+   0,
+   "09:48",
+   37
+  ]
+ }
+]
