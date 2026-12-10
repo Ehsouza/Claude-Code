@@ -1504,7 +1504,7 @@ function seaTxt(t){if(!t||!t.length)return'—';const M=['jan','fev','mar','abr'
 function inSea(o,m){return!o.temporada||o.temporada.includes(m+1)}
 function dtags(d){return(SKI[d[0]]?'k':'')+d[5].replace('o','')}
 function neveOK(d,m){const h=d[6][m];return(!SKI[d[0]]||d[5].includes('c'))&&(h<=2||d[5].includes('v')&&h<=8)}
-function SF(d,k,m,h){if(k==='k'){const o=SKI[d[0]];return o&&inSea(o,m)?Math.max(TF.v(h),.75):0}const f=TF[k](h);if(k==='m'&&DIVE[d[0]])return inSea(DIVE[d[0]],m)?f:f*.5;return f}
+function SF(d,k,m,h){if(k==='k'){const o=SKI[d[0]];if(!o||!inSea(o,m))return 0;const q=clamp(Math.log(Math.max(o.km||10,10)/10)/Math.log(40));return(.6+.4*q)*(d[5].includes('v')?1:.55)*(/incert/i.test(o.acesso||'')?.85:1)}const f=TF[k](h);if(k==='m'&&DIVE[d[0]])return inSea(DIVE[d[0]],m)?f:f*.5;return f}
 const TF={m:h=>h<21?0:h<=28?clamp((h-21)/6):clamp(1-(h-34)/6),p:h=>h<22?0:h<=33?clamp((h-22)/6):clamp(1-(h-33)/5),c:h=>clamp(1-Math.abs(h-21)/13),n:h=>clamp(1-Math.abs(h-19)/11),v:h=>h<=3?1:clamp(1-(h-3)/7)};
 function maxH(off){return off<=3?2.7:off<=5?4.7:off<=6?6.6:off<=8?9:off<=9?12.5:18}
 let UBI=null,UBK='';
