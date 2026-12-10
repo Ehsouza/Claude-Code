@@ -39,6 +39,7 @@ button{cursor:pointer}
 #ysel{font:inherit;font-weight:600;border:0;background:var(--tint);color:var(--acc);border-radius:8px;padding:2px 4px;cursor:pointer}
 .ctx{flex:1 1 220px;font-size:14px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:32px;line-height:32px}
 .ctx b{color:var(--ink);font-weight:500}
+[hidden]{display:none!important}
 .sync[hidden]{display:none!important}
 .sync{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;border:1px solid var(--bd);background:var(--bg);border-radius:999px;padding:5px 12px;white-space:nowrap}
 .sync i{width:7px;height:7px;border-radius:50%;background:var(--mid)}
@@ -59,7 +60,7 @@ html{scroll-padding-top:120px}
 .cta,.add,.copy,.seenin button,.bf button{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:var(--on);font-weight:500;font-size:15px;padding:0 16px;text-decoration:none}
 .cta{margin-top:16px}
 .add{margin-top:14px;width:100%}
-.add.off{background:var(--tint);color:var(--acc);border-color:transparent}
+.inpl{display:inline-flex;align-items:center;font-weight:600;color:var(--acc);padding:0 6px;min-height:38px}.tir{border:0;background:none;color:var(--mut);text-decoration:underline;font-size:13px;padding:8px 6px;min-height:0;width:auto;margin:0;cursor:pointer}.wsel{font:inherit;font-size:13px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 10px;margin-left:8px;align-self:center}.who-mini{font-size:13px;color:var(--mut);margin:6px 0}.add.off{background:var(--tint);color:var(--acc);border-color:transparent}
 .cta:hover,.add:hover,.copy:hover{filter:brightness(1.08)}
 .mapb{margin-top:14px;min-height:44px;border-radius:10px;border:1px solid var(--bd);background:transparent;padding:0 16px;font-weight:500;font-size:15px}
 .copy{display:inline-flex}
@@ -766,7 +767,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .foot a{color:var(--ink)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px}
 @media(max-width:900px){.props{grid-template-columns:minmax(0,1fr)}.mg{grid-template-columns:minmax(0,1fr)}.mapbox{position:relative;top:0}.sel{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.stack td .al{justify-content:end}.topbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}.tabs .lg{display:none}.tabs .sm{display:inline}.tabs{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--bd);padding:0 0 env(safe-area-inset-bottom,0px);gap:0;z-index:30;overflow:visible}.tabs a{flex:1;text-align:center;font-size:11px;letter-spacing:-.01em;padding:14px 1px;border-bottom:0;border-top:2px solid transparent}.tabs a[aria-current=page]{border-top-color:var(--acc);color:var(--acc)}body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}html{scroll-padding-top:90px}.topbar .in{padding-bottom:10px}.ctx{flex-basis:100%;order:3;font-size:13px;min-height:0;line-height:1.3}[data-tab=pontes] .top h1{display:none}[data-tab=pontes] .top .lede{margin-top:0}.days li{grid-template-columns:minmax(0,1fr);gap:0}.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.chip span{white-space:normal}table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--bd)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}}
+@media(max-width:600px){.sc10{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.sc10 button{min-height:44px;font-size:16px}.stb button{font-size:28px;padding:4px 3px}.stp [data-wun],.stp [data-sun]{min-width:36px;min-height:36px}.stack td .al{justify-content:end}.topbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}.tabs .lg{display:none}.tabs .sm{display:inline}.tabs{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--bd);padding:0 0 env(safe-area-inset-bottom,0px);gap:0;z-index:30;overflow:visible}.tabs a{flex:1;text-align:center;font-size:11px;letter-spacing:-.01em;padding:14px 1px;border-bottom:0;border-top:2px solid transparent}.tabs a[aria-current=page]{border-top-color:var(--acc);color:var(--acc)}body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}html{scroll-padding-top:90px}.topbar .in{padding-bottom:10px}.ctx{flex-basis:100%;order:3;font-size:13px;min-height:0;line-height:1.3}[data-tab=pontes] .top h1{font-size:24px;margin-bottom:4px}[data-tab=pontes] .top .lede{margin-top:0}.days li{grid-template-columns:minmax(0,1fr);gap:0}.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.chip span{white-space:normal}table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--bd)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}}
 @media(max-width:600px){.cal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:-16px;padding:0 16px 8px;scroll-padding-inline:16px}.mo{flex:0 0 calc(50% - 8px);scroll-snap-align:start}.cal.one .mo{flex-basis:100%}.calbar{flex-wrap:nowrap}.calbar .lab{display:none}.calbar button{flex:1;padding:0 8px;font-size:13px;min-height:38px}.cal.one .d{font-size:14px}.calhint{display:block}.cal .d{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.meter i,.chip{transition:none}}
 </style>
@@ -789,7 +790,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <section class="band top">
  <div class="wrap">
   <h1>Pontes de <span class="yr">2027</span> em Barcelona</h1>
-  <p class="lede"><span id="ynote"></span>Os <span id="hcount">14</span> feriados da cidade e quanto cada ponte custa em dias de férias. Toquem numa ponte para ver os detalhes e os destinos.</p>
+  <p class="lede"><b>Ponte</b> = feriado colado no fim de semana, mais poucos dias de férias para emendar. <span id="ynote"></span>Os <span id="hcount">14</span> feriados da cidade e quanto cada ponte custa em dias de férias. Toquem numa ponte para ver os detalhes e os destinos.</p>
   <div class="calbar vars" id="calv" role="group" aria-label="Como ver o calendário"><span class="lab">Calendário</span><button data-cv="ano">Ano todo</button><button data-cv="ponte">Só a ponte</button><button data-cv="off">Esconder</button></div>
   <div id="calw">
   <p class="rleg"><span><i class="on"></i>ponte escolhida: dia livre</span><span><i class="vac"></i>dia de férias</span><span><i class="hol"></i>feriado</span><span><i class="brg"></i>outras pontes</span><span><i class="pln"></i>com destino no plano</span><span><i class="exl"></i>férias já marcadas</span><span><i class="hz"></i>data ocupada</span></p>
@@ -905,7 +906,6 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   </div>
   <div class="how"><b>Como criar o alerta</b><p>Toquem em Google Flights ou Skyscanner na viagem: a busca já abre com as datas e 2 adultos. No Google Flights, entrem na conta do Google e liguem “Acompanhar preços”, que fica logo acima dos resultados. No Skyscanner, entrem na conta e toquem no sino de alerta de preço. Os dois mandam e-mail quando o preço sobe ou cai. Para Seul e Tóquio, que chega por um país e volta pelo outro, criem um alerta para a ida e outro para a volta.</p></div>
   <p style="margin-top:16px"><button class="copy" id="copy">Copiar plano</button> <span id="copied" class="note" aria-live="polite"></span></p>
-  <div class="how"><b>Estado padrão para navegador novo</b><p>Quem abrir o app num navegador sem nada salvo começa por este estado e, depois do login, recebe o sincronizado. Para atualizar: <button type="button" class="copy" id="dlstate">Baixar estado.json</button>, salvem em <code>public\estado.json</code> e rodem <code>firebase deploy</code>. O arquivo fica público para quem tiver o link do site.</p></div>
  </div>
 </section>
 </div>
@@ -936,7 +936,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <div class="exbox">
    <h3>Registrar uma viagem</h3>
    <p class="note">De qualquer ano. Escolham um destino da lista ou escrevam qualquer lugar.</p>
-   <form id="tf" class="bf"><input id="tt" list="tdl" placeholder="Para onde foram (ex.: Lisboa)" aria-label="Destino" required autocomplete="off"><input id="ta" type="date" aria-label="De" required><input id="tb" type="date" aria-label="Até"><select id="tw" aria-label="Quem foi"><option value="dois">os dois</option><option value="eu">só eu</option><option value="kiara">só Chiara</option></select><input id="tcn" list="cdl" placeholder="Países, separados por vírgula" aria-label="Países" autocomplete="off"><button>Adicionar ao diário</button></form>
+   <form id="tf" class="bf"><input id="tt" list="tdl" placeholder="Para onde foram (ex.: Lisboa)" aria-label="Destino" required autocomplete="off"><input id="ta" type="date" aria-label="De" required><input id="tb" type="date" aria-label="Até"><select id="tw" aria-label="Quem foi"><option value="dois">os dois</option><option value="eu" id="twE">só Edu</option><option value="kiara">só Chiara</option></select><input id="tcn" list="cdl" placeholder="Países, separados por vírgula" aria-label="Países" autocomplete="off"><button>Adicionar ao diário</button></form>
    <p class="note" id="tfm" aria-live="polite"></p>
    <datalist id="tdl"></datalist><datalist id="cdl"></datalist>
   </div>
@@ -1298,7 +1298,7 @@ function seenWho(d){const cs=places(d);if(!cs.every(sKey))return null;const ws=c
  return ws.every(w=>w==='dois')?'dois':ws.every(w=>w!=='kiara')?'eu':ws.every(w=>w!=='eu')?'kiara':'um'}
 // filtro: 'nao' mostra todos, 'dois' esconde os que os dois conhecem, 'um' esconde se pelo menos um conhece; st.sshow = países mostrados mesmo assim
 const hsMode=()=>st.hs===false?'nao':st.hs===true||st.hs==null?'dois':st.hs;
-const seenHide=d=>{const w=seenWho(d),m=hsMode();if(!w||m==='nao'||isWant(d))return false;if(m==='dois'&&w!=='dois')return false;if(m==='eu'&&w!=='dois'&&w!=='eu')return false;if(m==='kiara'&&w!=='dois'&&w!=='kiara')return false;return!places(d).some(c=>(st.sshow||[]).some(x=>pfix(x)===c))};
+const seenHide=d=>{const w=seenWho(d),m=hsMode();if(!w||m==='nao'||isWant(d)||planIn(d[0]))return false;if(m==='dois'&&w!=='dois')return false;if(m==='eu'&&w!=='dois'&&w!=='eu')return false;if(m==='kiara'&&w!=='dois'&&w!=='kiara')return false;return!places(d).some(c=>(st.sshow||[]).some(x=>pfix(x)===c))};
 const seenPill=w=>w?`<span class="pill">${w==='dois'?'já conhecem':w==='um'?'cada um conhece uma parte':esc(swLbl(w))+' já conhece'}</span>`:'';
 const vi=w=>Math.min(st.v[w.id]??st.plan[w.id]?.v??w.d,w.v.length-1);
 // datas livres: a aba Destinos pode usar qualquer intervalo, não só as pontes (fica só neste aparelho)
@@ -1327,10 +1327,11 @@ function eTxt(n){const e=ECLX[n];if(!e||e[0]==='n'||e[1]<1)return'O eclipse de 2
  return e[0]==='t'?`Eclipse total: ${mmss(e[2])} de escuridão, com pico às ${hh(e[3])} (hora local) e o Sol a ${e[4]}° de altura.`
  :`Eclipse só parcial: ${e[1]}% do Sol coberto, pico às ${hh(e[3])} (hora local).${e[1]>=90?' Chega perto, mas sem totalidade o céu não escurece de verdade.':' O céu não escurece; é preciso óculos de eclipse o tempo todo.'}`}
 function taste(){const t={},n={},v={},lk={};(st.trips||[]).forEach(z=>{const R_=z.who==='dois'?['eu','kiara']:[z.who],g=R_.map(k=>((z.r||{})[k]||{}).g).filter(x=>x!=null);if(!g.length||g.length<R_.length)return;
- const a=g.reduce((x,y)=>x+y,0)/g.length,d=z.d&&D.find(x=>x[0]===z.d);if(!d)return;v[d[0]]=a;d[5].split('').forEach(k=>{t[k]=(t[k]||0)+Math.max(-1,Math.min(1,(a-6.5)/3.5));n[k]=(n[k]||0)+1;if(a>=8&&(!lk[k]||a>lk[k].g))lk[k]={t:z.t,g:a}})});
+ const a=g.reduce((x,y)=>x+y,0)/g.length,d=z.d&&D.find(x=>x[0]===z.d);if(!d)return;v[d[0]]=a;d[5].split('').forEach(k=>{t[k]=(t[k]||0)+Math.max(-1,Math.min(1,(a-6.5)/3.5));n[k]=(n[k]||0)+1;if(a>=8&&(!lk[k]||a>lk[k].g))lk[k]={t:z.t,g:a,s:d[5]}})});
  Object.keys(t).forEach(k=>t[k]/=n[k]);return{t,v,lk}}
+function lkTxt(l){const N={p:'praia',c:'cidade',n:'natureza',v:'neve'};return`♥ curtiram ${l.sh.map(k=>N[k]).join(' e ')} (${esc(l.t)}, ${nf(l.g)})`}
 function tasteAdj(TS,d){const tg=d[5].split('').filter(k=>TS.t[k]!=null);let b=tg.length?.8*tg.reduce((x,k)=>x+TS.t[k],0)/tg.length:0,x={};
- const best=tg.map(k=>TS.lk[k]).filter(Boolean).sort((p,q)=>q.g-p.g)[0];if(b>.15&&best&&best.t!==d[0])x.lk=best;
+ const best=tg.map(k=>TS.lk[k]).filter(Boolean).sort((p,q)=>q.g-p.g)[0];if(b>.15&&best&&best.t!==d[0]){const sh=d[5].split('').filter(k=>k!=='o'&&best.s.includes(k));x.lk={...best,sh}}
  if(TS.v[d[0]]!=null){x.been=TS.v[d[0]];b+=TS.v[d[0]]<5?-2:-.4}
  return{b,x}}
 function rank(w,v,raw){
@@ -1404,7 +1405,7 @@ $('#cal').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b
 function pickW(id){st.w=id;st.sel=null;save();render();if(innerWidth<900)$('#wname').scrollIntoView({behavior:'smooth',block:'start'})}
 
 function renderChips(){
- $('#chips').innerHTML=WIN.map(w=>{const s=stats(w.v[vi(w)]);return`<button class="chip" data-w="${w.id}" aria-pressed="${w.id===st.w}"><b>${esc(w.n)}${(c=>c.length?`<span class="tag bad">${c.some(x=>x.who==='dois')?'ocupada':'só um de vocês'}</span>`:'')(conf(w.v[vi(w)]))}${w.rec?'<span class="tag cl">Claude</span>':''}</b><span>${s.a.getDate()} ${MES[s.a.getMonth()]} – ${s.b.getDate()} ${MES[s.b.getMonth()]} · ${s.off} dias por ${s.vac}</span>${st.plan[w.id]?`<i class="pd">→ ${esc(st.plan[w.id].d)}</i>`:''}</button>`}).join('');
+ $('#chips').innerHTML=WIN.map(w=>{const s=stats(w.v[vi(w)]);return`<button class="chip" data-w="${w.id}" aria-pressed="${w.id===st.w}"><b>${esc(w.n)}${(c=>c.length?`<span class="tag bad">${c.some(x=>x.who==='dois')?'ocupada':'só um de vocês'}</span>`:'')(conf(w.v[vi(w)]))}${w.rec?'<span class="tag cl">Claude</span>':''}</b><span>${s.a.getDate()} ${MES[s.a.getMonth()]} – ${s.b.getDate()} ${MES[s.b.getMonth()]} · ${s.off} dias livres · ${vt(s.vac)}</span>${st.plan[w.id]?`<i class="pd">→ ${esc(st.plan[w.id].d)}</i>`:''}</button>`}).join('');
 }
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b)pickW(b.dataset.w)});
 
@@ -1413,10 +1414,10 @@ function renderSel(){
  $('#wname').textContent=w.n+': '+v[0].toLowerCase();
  $('#wdates').textContent=fmt(s.a)+' → '+fmt(s.b)+(s.b.getFullYear()>Y?' de '+(Y+1):'');
  $('#vars').innerHTML=w.v.map((x,i)=>{const t=stats(x);return`<button data-v="${i}" aria-pressed="${i===k}">${esc(x[0])} · ${t.off}d</button>`}).join('');
- $('#hctx').innerHTML=`<b>${esc(w.n)}</b> · ${s.a.getDate()} ${MES[s.a.getMonth()]} → ${s.b.getDate()} ${MES[s.b.getMonth()]} · ${s.off} dias por ${s.vac} de férias${st.plan[w.id]?` · <b class="cd">→ ${esc(st.plan[w.id].d)}</b>`:''}`;
+ $('#hctx').innerHTML=`<b>${esc(w.n)}</b> · ${s.a.getDate()} ${MES[s.a.getMonth()]} → ${s.b.getDate()} ${MES[s.b.getMonth()]} · ${s.off} dias livres · ${vt(s.vac)}${st.plan[w.id]?` · <b class="cd">→ ${esc(st.plan[w.id].d)}</b>`:''}`;
  const pl=st.plan[w.id];
  if(pl){const pv=w.v[Math.min(pl.v,w.v.length-1)],ps=stats(pv),same=pl.v===k;
-  $('#pbox').innerHTML=`<div><span class="pl">No plano</span><b>${esc(pl.d)}</b><span class="ps">${esc(pv[0])} · ${fmt(ps.a)} → ${fmt(ps.b)} · ${ps.off} dias por ${ps.vac} de férias</span>${same?'':`<span class="ps">Vocês estão vendo outra versão da ponte. <button class="lnk" data-pv="${pl.v}">Voltar para a do plano</button></span>`}</div><div class="pbb"><button class="mapb" data-pgo="1">Ver destino</button><button class="mapb" data-prm="1">Tirar do plano</button></div>`;
+  $('#pbox').innerHTML=`<div><span class="pl">No plano</span><b>${esc(pl.d)}</b><span class="ps">${esc(pv[0])} · ${fmt(ps.a)} → ${fmt(ps.b)} · ${ps.off} dias livres · ${vt(ps.vac)}</span>${same?'':`<span class="ps">Vocês estão vendo outra versão da ponte. <button class="lnk" data-pv="${pl.v}">Voltar para a do plano</button></span>`}</div><div class="pbb"><button class="mapb" data-pgo="1">Ver destino</button><button class="mapb" data-prm="1">Tirar do plano</button></div>`;
   $('#pbox').className='pbox on'}
  else{$('#pbox').innerHTML=`<div><span class="pl">No plano</span><span class="ps">Ainda sem destino para essa ponte.</span></div><div class="pbb"><a class="mapb" href="#destinos" data-go="destinos">Escolher destino</a></div>`;$('#pbox').className='pbox'}
  $('#wnote').textContent=w.t;
@@ -1434,14 +1435,14 @@ $('#pbox').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
 $('#vars').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;st.v[st.w]=+b.dataset.v;st.sel=null;save();render()});
 
 $('#vibes').innerHTML=VIBES.map(([k,l])=>`<button data-k="${k}" aria-pressed="false">${l}</button>`).join('');
-$('#vibes').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;st.vibe=b.dataset.k;st.sel=null;save();render()});
+$('#vibes').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;VMSG='';st.vibe=b.dataset.k;st.sel=null;save();render()});
 
 let R=null;
 function inPlanQ(w,v,d){const p=st.plan[w];return!!p&&p.v===v&&p.d===d}
 function togglePlan(w,v,d){if(inPlanQ(w,v,d))delete st.plan[w];else st.plan[w]={v,d};save();render()}
 const dest=n=>D.find(x=>x[0]===n);
 const PROP=[
- {w:'joan',v:0,d:'Viena e Bratislava',t:'Viena e Bratislava no começo do verão',why:'Dezembro saiu por causa do casamento em Nápoles. A ponte de Sant Joan custa só 1 dia de férias (sex 25), fica longe de todos os casamentos e pega Viena com uns 25°, quando o barco pelo Danúbio está funcionando. Curtam a Revetlla na noite de 23 em Barcelona e voem no dia 24.',
+ {w:'joan',v:0,d:'Viena e Bratislava',t:'Viena e Bratislava no começo do verão',why:'A ponte de Sant Joan custa só 1 dia de férias (sex 25) e pega Viena com uns 25°, quando o barco pelo Danúbio está funcionando. Curtam a Revetlla na noite de 23 em Barcelona e voem no dia 24.',
   days:[['2027-06-24','Barcelona → Viena','Voo da manhã, cerca de 2h20 direto. Stephansdom, Ringstrasse e fim de tarde no Prater, com a roda-gigante.'],
    ['2027-06-25','Schönbrunn e Belvedere','Palácio e jardins de Schönbrunn cedo, almoço no Naschmarkt e O Beijo de Klimt no Belvedere. Noite num Heuriger, as tavernas de vinho novo.'],
    ['2027-06-26','Viena → Bratislava de barco','Twin City Liner pelo Danúbio, cerca de 1h15. Castelo, centro antigo e pôr do sol no mirante da ponte UFO. Dormir em Bratislava.'],
@@ -1482,7 +1483,7 @@ $('#busy').addEventListener('click',e=>{const b=e.target.closest('[data-bx]');if
 $('#busyf').addEventListener('submit',e=>{e.preventDefault();const a=$('#ba').value,b=$('#bb').value||a,t=$('#bt').value.trim()||'Compromisso';if(!a)return;st.busy.push({t,a:a<b?a:b,b:a<b?b:a,who:$('#bw').value});$('#bt').value='';save();render()});
 const REC27=[
  {w:'carnaval',v:0,d:'Veneza',t:'Carnaval de Veneza',why:'O último fim de semana do Carnevale, com máscaras pelas ruas e bailes em palazzos, a 1h45 de voo. Fora do carnaval, fevereiro é dos meses mais baratos do ano para voar.',note:'Hotéis em Veneza esgotam nesse fim de semana: dá para dormir em Mestre, a 10 min de trem. Esticando até a terça gorda (9 fev) custa 3 dias de férias.'},
- {w:'santa',v:3,d:'Tóquio e Kyoto',t:'Cerejeiras no Japão',why:'A Semana Santa de 2027 cai em cima do pico das cerejeiras em Tóquio e Kyoto, que costuma ir do fim de março ao começo de abril. São 16 dias fora: Tóquio, Hakone, Kyoto, Nara e Osaka no momento mais bonito do ano.',note:'Vocês já têm Coreia e Japão em novembro. Uma troca possível: Japão aqui, com as cerejeiras, e novembro só Coreia, ou Coreia e Taiwan. É a época mais disputada do Japão, reservem cedo.'},
+ {w:'santa',v:3,d:'Tóquio e Kyoto',t:'Cerejeiras no Japão',why:'A Semana Santa de 2027 cai em cima do pico das cerejeiras em Tóquio e Kyoto, que costuma ir do fim de março ao começo de abril. São 16 dias fora: Tóquio, Hakone, Kyoto, Nara e Osaka no momento mais bonito do ano.',note:'É a época mais disputada do Japão: reservem cedo.',nif:'Seul e Tóquio',nx:'Vocês já têm Coreia e Japão em novembro. Uma troca possível: Japão aqui, com as cerejeiras, e novembro só Coreia, ou Coreia e Taiwan.'},
  {w:'joan',v:0,d:'Estocolmo e arquipélago',t:'Midsommar na Suécia',why:'Em 2027 a véspera de Midsommar cai na sexta 25, colada no Sant Joan: mastro de flores, arenque, morangos e dança nas ilhas de Estocolmo, com noites quase sem escuro. Custa só 1 dia de férias.',note:'Hoje essa ponte tem Viena e Bratislava no plano. Se trocarem, Viena funciona bem na Mercè (24 a 26 set) ou na Semana Santa.'},
  {w:'eclipse',v:0,d:'Ilhas Kerkennah',t:'O eclipse total do século',top:1,why:'Na segunda 2 de agosto a Lua cobre o Sol por 5 min e 42 s nas ilhas Kerkennah, na Tunísia, às 10h da manhã: o céu escurece, aparecem estrelas e a coroa do Sol. Agosto ali quase não tem nuvem, com 33° e brisa de mar, longe dos 41° de Luxor.',note:'Fora da faixa total o eclipse é só parcial e o céu não escurece: Túnis e Malta ficam em 97%, a Grécia em 80%. Mais abaixo tem o comparativo de Kerkennah, Tânger e Martil.'},
  {w:'merce',v:0,d:'Munique',t:'Oktoberfest na ponte da Mercè',why:'A Oktoberfest de 2027 vai de 18 de setembro a 3 de outubro, e a Mercè cai bem no meio. São 3 dias em Munique sem gastar nenhum dia de férias, com Neuschwanstein ou o lago Tegernsee no domingo.',note:'As mesas nas tendas se reservam meses antes, e os hotéis de Munique ficam bem mais caros nessas semanas: Augsburg fica a 30 min de trem.'},
@@ -1499,9 +1500,9 @@ function renderRec(){
   return`<article class="rec${o.top?' top1':''}"><div class="rd"><span class="num">${s.a.getDate()} ${MES[s.a.getMonth()]}</span><span>${fmt(s.a)} → ${fmt(s.b)}${s.b.getFullYear()>Y?' de '+(Y+1):''}</span>${o.top?'<em>o mais raro</em>':''}</div>
   <div class="rb"><h3>${esc(o.t)}</h3><p class="rw">${esc(o.why)}</p>
   <div class="facts"><div><b>${s.off} dias</b>livres</div><div><b>${s.vac}</b>dias de férias</div><div><b>~€${fl.toLocaleString('pt-BR')}</b>voos, os dois</div></div>
-  <p class="note">${esc(dd?dd[0]+': máxima de '+dd[6][m]+'° em '+MES[m]+'. ':'')}${esc(o.note)}</p>
+  <p class="note">${esc(dd?dd[0]+': máxima de '+dd[6][m]+'° em '+MES[m]+'. ':'')}${esc(noteOf(o))}</p>
   ${cs.length?`<p class="warn">Choca com: ${esc(cTxt(cs))}.</p>`:''}${cur&&!on?`<p class="warn">Substitui ${esc(cur.d)} (${esc(w.n)}) no plano.</p>`:''}
-  <div class="pa"><button class="add ${on?'off':''}" data-r="${k}">${on?'No plano: toque para tirar':'Pôr no nosso plano'}</button><button class="mapb" data-rm="${k}">Ver no mapa</button></div></div></article>`}).join('');
+  <div class="pa">${on?`<span class="inpl">✓ No plano</span><button class="tir" data-r="${k}">tirar do plano</button>`:`<button class="add" data-r="${k}">Pôr no plano</button>`}<button class="mapb" data-rm="${k}">Ver no mapa</button></div></div></article>`}).join('');
 }
 $('#recs').addEventListener('click',e=>{const b=e.target.closest('[data-r],[data-rm]');if(!b)return;const o=RECY()[+(b.dataset.r??b.dataset.rm)];
  if(b.dataset.r!==undefined){togglePlan(o.w,o.v,o.d);return}
@@ -1530,7 +1531,7 @@ function renderEcl(){
   <ul class="erows">${o.rows.map(r=>`<li><span>${r[0]}</span><span><i class="g${r[1]}" aria-label="${['','fraco','ok','ótimo'][r[1]]}">${'●'.repeat(r[1])}${'○'.repeat(3-r[1])}</i>${esc(r[2])}</span></li>`).join('')}</ul>
   <div class="ecost"><table><tbody>${cs.map(c=>`<tr><td>${esc(c[0])}</td><td class="n">~€${c[1].toLocaleString('pt-BR')}</td></tr>`).join('')}<tr class="tot"><td>Total estimado, os dois</td><td class="n">~€${tot.toLocaleString('pt-BR')}</td></tr></tbody></table></div>
   <div class="ev"><p>${esc(o.v)}</p><p class="note">${esc(o.x)}</p></div>
-  <div class="ea"><button class="add ${on?'off':''}" data-e="${k}">${on?'Escolhido: toque para tirar':'Escolher para o eclipse'}</button>${cur&&!on?`<p class="note" style="margin-top:6px">Substitui ${esc(cur.d)} no plano.</p>`:''}<div class="links">${alertLinks(o.d,s)}</div></div></article>`}).join('')
+  <div class="ea">${on?`<span class="inpl">✓ No plano</span><button class="tir" data-e="${k}">tirar do plano</button>`:`<button class="add" data-e="${k}">Pôr no plano</button>`}${cur&&!on?`<p class="note" style="margin-top:6px">Substitui ${esc(cur.d)} no plano.</p>`:''}<div class="links">${alertLinks(o.d,s)}</div></div></article>`}).join('')
  +`<p class="credits" style="grid-column:1/-1">Fotos do Wikimedia Commons: ${ECL.flatMap(o=>o.ph).map(p=>`<a href="https://commons.wikimedia.org/wiki/File:${p[3]}">${esc(p[1])}</a> (${p[2]})`).join(', ')}. Duração da totalidade calculada para o centro de cada lugar; muda alguns segundos conforme a praia.</p>`;
 }
 $('#ecl').addEventListener('click',e=>{const g=e.target.closest('[data-gn]');if(g){const el=g.previousElementSibling,w=el.clientWidth;el.scrollTo({left:el.scrollLeft+w>=el.scrollWidth-2?0:el.scrollLeft+w,behavior:'smooth'});return}const b=e.target.closest('[data-e]');if(b)togglePlan('eclipse',0,ECL[+b.dataset.e].d)});
@@ -1562,13 +1563,13 @@ function autoTrip(w,pv,dn){
 }
 function tripCard(o,k,pl){const w=win(o.w),v=w.v[Math.min(o.v,w.v.length-1)],s=stats(v),dd=dest(o.d);
  const cs=o.cost.map(c=>[c[0],c[1]==='fl'?price(dd,w)*2:c[1]]),tot=cs.reduce((t,c)=>t+c[1],0);
- return`<article class="prop"><header><span class="rtk ${o.auto?'':'c'}">${o.auto?'Montado a partir do guia':'Montado pelo Claude'}</span><h3>${esc(o.t)}</h3><p>${esc(w.n)} · ${fmt(s.a)} → ${fmt(s.b)} · <b>${s.off} dias</b> por ${s.vac} de férias</p></header>
+ return`<article class="prop"><header><span class="rtk ${o.auto?'':'c'}">${o.auto?'Montado a partir do guia':'Montado pelo Claude'}</span><h3>${esc(o.t)}</h3><p>${esc(w.n)} · ${fmt(s.a)} → ${fmt(s.b)} · <b>${s.off} dias livres</b> · ${vt(s.vac)}</p></header>
   <p class="why">${esc(o.why)}</p>
   <ol class="days">${o.days.map(x=>`<li${x[4]?` class="${x[4]}"`:''}><span class="dd">${x[3]?`${P(x[0]).getDate()}–${x[3].getDate()} ${MES[x[3].getMonth()]}`:fmt(P(x[0]))}</span><div><b>${esc(x[1])}</b><p>${esc(x[2])}</p></div></li>`).join('')}</ol>
   <table class="cost"><tbody>${cs.map(c=>`<tr><td>${esc(c[0])}</td><td class="n">~€${c[1].toLocaleString('pt-BR')}</td></tr>`).join('')}<tr class="tot"><td>Total estimado, sem comida e passeios</td><td class="n">~€${tot.toLocaleString('pt-BR')}</td></tr></tbody></table>
   <p class="links">${o.links.map(l=>`<a href="${l[1]}">${esc(l[0])}</a>`).join(' · ')}</p>
-  ${o.note?`<p class="note">${esc(o.note)}</p>`:''}
-  <div class="pa">${pl?`<button class="add off" data-rx="${o.w}">No plano: toque para tirar</button><button class="mapb" data-rs="${o.w}">Trocar destino</button>${GUIDE[o.d]?`<button class="mapb" data-rg="${esc(o.d)}">Guia completo</button>`:''}`:`<button class="add" data-p="${k}">Pôr no nosso plano</button><button class="mapb" data-m="${k}">Ver no mapa</button>`}</div></article>`}
+  ${noteOf(o)?`<p class="note">${esc(noteOf(o))}</p>`:''}
+  <div class="pa">${pl?`<span class="inpl">✓ No plano</span><button class="tir" data-rx="${o.w}">tirar do plano</button><button class="mapb" data-rs="${o.w}">Trocar destino</button>${GUIDE[o.d]?`<button class="mapb" data-rg="${esc(o.d)}">Guia completo</button>`:''}`:`<button class="add" data-p="${k}">Pôr no plano</button><button class="mapb" data-m="${k}">Ver no mapa</button>`}</div></article>`}
 function renderProps(){
  const T=WIN.filter(w=>st.plan[w.id]&&dest(st.plan[w.id].d)).map(w=>{const p=st.plan[w.id];return PROPY().find(o=>o.w===w.id&&o.d===p.d&&o.v===Math.min(p.v,w.v.length-1))||autoTrip(w,p.v,p.d)}).sort((a,b)=>P(a.days[0][0])-P(b.days[0][0]));
  $('#props').innerHTML=T.length?T.map(o=>tripCard(o,-1,1)).join(''):`<div class="rtempty">Nenhuma viagem no plano ainda. Escolham uma ponte e um destino, e o roteiro aparece aqui.<br><button class="add" data-rgo="destinos">Escolher um destino</button></div>`;
@@ -1587,7 +1588,7 @@ function rtClick(e){const b=e.target.closest('button');if(!b)return;const D_=b.d
  st.w=o.w;st.v[o.w]=o.v;st.vibe='tudo';st.sel=o.d;save();render();go('destinos')}
 $('#props').addEventListener('click',rtClick);$('#propx').addEventListener('click',rtClick);
 function addSeen(c,w){c=c.trim();if(c){const k=pfix(c);c=sKey(k)||(isC(k)||ILHA[k]?k:c)}if(c&&!st.seen.includes(c))st.seen.push(c);if(c&&w){st.seenw=Object.assign({},st.seenw);if(w==='dois')delete st.seenw[c];else st.seenw[c]=w}st.sel=null;save();render()}
-function renderSeen(){$('#dhsE').textContent='esconder se o '+(st.me||'Edu')+' conhece';$('#dhs').value=hsMode();$('#dhsw').hidden=!st.seen.length;const m=hsMode(),SS=st.sshow||[];
+function renderSeen(){const twE=$('#twE');if(twE)twE.textContent='só '+(st.me||'Edu');$('#dhsE').textContent='esconder se o '+(st.me||'Edu')+' conhece';$('#dhs').value=hsMode();$('#dhsw').hidden=!st.seen.length;const m=hsMode(),SS=st.sshow||[];
  {const L=st.seen.map(c=>swho(c)==='dois'?c:`${c} (${swLbl(swho(c))})`).join(', '),n=st.seen.length;$('#seenc').textContent=`Já conhecemos: ${n} ${n===1?'lugar':'lugares'}`;$('#seenc').title=L}
  $('#seen').innerHTML=st.seen.map(c=>`<span class="sch"><b>${esc(c)}</b><button type="button" data-sw="${esc(c)}" title="Trocar quem conhece">${esc(swLbl(swho(c)))} ▾</button>${m!=='nao'&&(m==='um'||swho(c)==='dois'||swho(c)===m)?`<button type="button" data-ss="${esc(c)}" class="ss${SS.includes(c)?' on':''}" aria-pressed="${SS.includes(c)}" title="${SS.includes(c)?'Aparece nos destinos mesmo assim. Clique para esconder':'Escondido dos destinos. Clique para mostrar mesmo assim'}">${SS.includes(c)?'👁 mostrando':'🙈 escondido'}</button>`:''}<button type="button" data-un="${esc(c)}" aria-label="Tirar ${esc(c)} da lista">×</button></span>`).join('')||'<span class="note">ninguém ainda</span>';
 }
@@ -1614,7 +1615,7 @@ function entryFor(i){
  return{i,sc,hi,rn,risk,pr,other:false,x:{far:d[4]>mh,used,seen:seenWho(d),mh}};
 }
 const getE=n=>{const i=D.findIndex(d=>d[0]===n);if(i<0)return null;return(R&&R.out.find(o=>o.i===i))||entryFor(i)};
-const xPills=o=>(isMatch(D[o.i][0])?' · <span class="pill lk">💘 match</span>':'')+(o.x?(o.x.lk?` · <span class="pill lk">♥ como ${esc(o.x.lk.t)}</span>`:'')+(o.x.been!=null?` · <span class="pill">já foram · nota ${nf(o.x.been)}</span>`:'')+(o.x.used?` · <span class="pill bad">no plano em ${esc(win(o.x.used).n)}</span>`:'')+(o.x.far?` · <span class="pill">longe para ${R.s.off} dias</span>`:'')+(o.x.seen?` · ${seenPill(o.x.seen)}`:''):'');
+const xPills=o=>(isMatch(D[o.i][0])?' · <span class="pill lk">💘 match</span>':'')+(o.x?(o.x.lk&&o.x.lk.sh.length>=2?` · <span class="pill lk">${lkTxt(o.x.lk)}</span>`:'')+(o.x.been!=null?` · <span class="pill">já foram · nota ${nf(o.x.been)}</span>`:'')+(o.x.used?` · <span class="pill bad">no plano em ${esc(win(o.x.used).n)}</span>`:'')+(o.x.far?` · <span class="pill">longe para ${R.s.off} dias</span>`:'')+(o.x.seen?` · ${seenPill(o.x.seen)}`:''):'');
 function isMatch(n){const mv=st.mv||{},k=Y+':'+st.w;return((mv.eu||{})[k]||{})[n]===1&&((mv.kiara||{})[k]||{})[n]===1}
 let DSHOW=24,CMP=[];
 const TAGN={p:'praia',c:'cidade',n:'natureza',v:'neve'};
@@ -1625,7 +1626,7 @@ function dPills(o,full){const d=D[o.i],x=o.x||{},p=[];
  if(isWant(d))p.push('<span class="pill wt">⭐ queremos muito</span>');
  if(isMatch(d[0]))p.push('<span class="pill lk">💘 match</span>');
  const pk=planIn(d[0]);if(pk)p.push(`<span class="pill pl">${pk===st.w?'✓ no plano':'no plano em '+esc(win(pk).n)}</span>`);
- if(x.lk)p.push(`<span class="pill lk">♥ como ${esc(x.lk.t)}</span>`);
+ if(x.lk&&x.lk.sh.length>=2)p.push(`<span class="pill lk">${lkTxt(x.lk)}</span>`);
  if(x.been!=null)p.push(`<span class="pill">já foram · ${nf(x.been)}</span>`);
  if(st.w==='eclipse')p.push(eTag(d[0]));
  if(d[5].includes('o'))p.push('<span class="pill">fora do óbvio</span>');
@@ -1643,7 +1644,7 @@ function cardHtml(o,j){const d=D[o.i],g=GUIDE[d[0]];
  <button class="dcmp" data-cmp="${esc(d[0])}" aria-pressed="${CMP.includes(d[0])}" title="Comparar">⇄</button></article>`}
 function viewSort(a){const s=st.dsort||'nota',f={nota:(x,y)=>y.sc-x.sc,preco:(x,y)=>x.pr-y.pr||y.sc-x.sc,perto:(x,y)=>D[x.i][4]-D[y.i][4]||y.sc-x.sc,quente:(x,y)=>y.hi-x.hi||y.sc-x.sc,seco:(x,y)=>x.rn-y.rn||y.sc-x.sc}[s]||((x,y)=>y.sc-x.sc);return a.slice().sort(f)}
 function renderBridges(){const fw=dW(),cur=fw.free?fw:win(st.w);
- $('#dbr').innerHTML=`<button data-bw="livre" class="dbfree" aria-pressed="${!!fw.free}"><b>📅 Qualquer data</b><small>${fw.free?esc(fw.n):'escolham ida e volta'}</small></button>`+WIN.map(w=>{const s=stats(w.v[vi(w)]),p=st.plan[w.id];return`<button data-bw="${w.id}" aria-pressed="${!fw.free&&w.id===st.w}"><b>${esc(w.n)}</b><small>${s.a.getDate()} ${MES[s.a.getMonth()]} · ${s.off}d · ${s.vac} férias</small>${p?`<em>${esc(p.d)}</em>`:''}</button>`}).join('');
+ $('#dbr').innerHTML=`<button data-bw="livre" class="dbfree" aria-pressed="${!!fw.free}"><b>📅 Qualquer data</b><small>${fw.free?esc(fw.n):'escolham ida e volta'}</small></button>`+WIN.map(w=>{const s=stats(w.v[vi(w)]),p=st.plan[w.id];return`<button data-bw="${w.id}" aria-pressed="${!fw.free&&w.id===st.w}"><b>${esc(w.n)}</b><small>${s.a.getDate()} ${MES[s.a.getMonth()]} · ${s.off}d · ${vt(s.vac)}</small>${p?`<em>${esc(p.d)}</em>`:''}</button>`}).join('');
  if(fw.free){const s=stats(fw.v[0]),ae=document.activeElement&&document.activeElement.id;$('#dvar').innerHTML=`<div class="dfree"><label>Ida<input type="date" id="dfa" value="${DFREE.a}"></label><label>Volta<input type="date" id="dfb" value="${DFREE.b}"></label><span class="dfs">${s.off} ${s.off>1?'dias':'dia'} · ${s.vac} de férias</span><span class="dfq">${[[3,'Fim de semana'],[7,'1 semana'],[10,'10 dias'],[15,'2 semanas']].map(([k,l])=>`<button type="button" data-fq="${k}">${l}</button>`).join('')}</span></div>`;if(ae==='dfa'||ae==='dfb')$('#'+ae).focus()}
  else $('#dvar').innerHTML=cur.v.length>1?cur.v.map((x,i)=>{const t=stats(x);return`<button data-bv="${i}" aria-pressed="${i===vi(cur)}">${esc(x[0])}<small>${t.off} dias · ${t.vac} férias</small></button>`}).join(''):'';
  const on=$('#dbr [aria-pressed=true]');if(on&&!renderBridges.done){on.scrollIntoView({block:'nearest',inline:'center'});renderBridges.done=1}}
@@ -1660,10 +1661,10 @@ function renderList(){
  renderBridges();
  const mh=R.mh<10?nf(R.mh).replace(',0',''):Math.round(R.mh);
  if(!st.sel||!dest(st.sel))st.sel=R.out[0]?D[R.out[0].i][0]:null;
- const QI=Q.trim()?(a=>a.length?a:D.map((d,i)=>i).filter(i=>qmatch(i,Q,1)))(D.map((d,i)=>i).filter(i=>qmatch(i,Q))):null;
+ const QI=Q.trim()?(a=>a.length||Q.trim().length<=5?a:D.map((d,i)=>i).filter(i=>qmatch(i,Q,1)))(D.map((d,i)=>i).filter(i=>qmatch(i,Q))):null;
  const fp=+st.fp||0,base=R.out.filter(o=>!fp||o.pr<=fp),L=QI?viewSort(QI.map(i=>R.out.find(o=>o.i===i)||entryFor(i))):viewSort(base);
  $('#mapsub').textContent=`${w.n}: ${R.s.off} dias em ${MES[R.m]}, ${s_(base.length,'destino','destinos')} até ~${mh} h de voo${fp?` e até €${fp} por pessoa`:''}. A nota mistura o clima de ${MES[R.m]}, chuva, preço e distância.`;
- $('#dqh').innerHTML=QI?(L.length?`${s_(L.length,'resultado','resultados')} para “${esc(Q.trim())}”, com a nota para ${esc(w.n)} <button class="lnk2" data-qclr>limpar busca</button>`:'Nenhum destino com esse nome. Tentem o país, como Áustria ou Japão.'):'';
+ $('#dqh').innerHTML=QI?(L.length?`${s_(L.length,'resultado','resultados')} para “${esc(Q.trim())}”, com a nota para ${esc(w.n)} <button class="lnk2" data-qclr>limpar busca</button>`:'Nenhum destino com esse nome. Tentem o país, como Áustria ou Japão, ou um estilo, como praia ou neve.'):VMSG?`Mostrando destinos de ${esc(VMSG)} <button class="lnk2" data-vclr>mostrar todos</button>`:'';
  const shown=QI?L:L.slice(0,DSHOW);
  $('#list').innerHTML=shown.map(cardHtml).join('')||(QI?'':`<div class="rtempty">Nenhum destino com esses filtros. Tentem aumentar o preço ou o tempo de voo.</div>`);
  $('#dmore').innerHTML=!QI&&L.length>DSHOW?`<button class="mapb" data-more>Ver mais ${Math.min(24,L.length-DSHOW)} de ${L.length}</button>`:'';
@@ -1672,13 +1673,14 @@ function renderList(){
  photoObs();renderCmp();
 }
 const s_=(n,a,b)=>`${n} ${n===1?a:b}`;
-$('#dq').addEventListener('input',e=>{Q=e.target.value;renderList();drawMap()});
+var VMSG='';const SW={praia:'p',praias:'p',mar:'p',cidade:'c',cidades:'c',natureza:'n',trilha:'n',trilhas:'n',neve:'v',esqui:'v',ski:'v',inverno:'v','fora do obvio':'o',diferente:'o'};
+$('#dq').addEventListener('input',e=>{Q=e.target.value;VMSG='';const k=SW[norm(Q).trim()];if(k){st.vibe=k;save();Q='';e.target.value='';VMSG=(VIBES.find(x=>x[0]===k)||[,''])[1].toLowerCase();render();return}renderList();drawMap()});
 $('#dq').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=$('#list [data-d]');if(b)openDest(b.dataset.d);e.target.blur()}});
 $('#dsort').addEventListener('change',e=>{st.dsort=e.target.value;save();renderList()});
 $('#dfh').addEventListener('change',e=>{st.fh=e.target.value;save();render()});
 $('#dfp').addEventListener('change',e=>{st.fp=e.target.value;save();renderList();drawMap()});
 $('#dmapt').addEventListener('click',()=>{const w=$('#dmw');w.classList.toggle('open');$('#dmapt').setAttribute('aria-pressed',w.classList.contains('open'));drawMap()});
-function onCardClick(e){if(e.target.closest('[data-qclr]')){Q='';$('#dq').value='';renderList();return}
+function onCardClick(e){if(e.target.closest('[data-qclr]')){Q='';$('#dq').value='';renderList();return}if(e.target.closest('[data-vclr]')){VMSG='';st.vibe='tudo';save();render();return}
  if(e.target.closest('[data-more]')){DSHOW+=24;renderList();return}
  const c=e.target.closest('[data-cmp]');if(c){toggleCmp(c.dataset.cmp);return}
  const b=e.target.closest('[data-d]');if(b){openDest(b.dataset.d)}}
@@ -1717,12 +1719,12 @@ function photoObs(){if(PO)PO.disconnect();const load=el=>{const n=el.dataset.ph;
 // por que essa nota
 function scoreParts(n){const w=dW(),v=w.v[vi(w)],s=stats(v),m=s.mid.getMonth(),mh=st.fh?+st.fh:(w.mh||maxH(s.off)),d=dest(n),o=getE(n);
  const tags=d[5].replace('o','').split(''),hi=d[6][m],rn=d[7][m],tf=Math.max(...tags.map(k=>TF[k](hi))),pr=price(d,w),pf=clamp(1-Math.log(pr/50)/Math.log(30));
- const P=[['Clima',4.5*tf,4.5,`${hi}° em ${MES[m]} ${tf>.8?'é ideal':tf>.5?'é bom':tf>.2?'é meio fora':'não combina'} para ${tags.map(k=>TAGN[k]).join(' e ')}`],
+ const P=[['Clima',4.5*tf,4.5,(()=>{const kb=tags.reduce((a,k)=>TF[k](hi)>TF[a](hi)?k:a,tags[0]),bad=tags.filter(k=>k!==kb&&TF[k](hi)<=.5);return`${hi}° em ${MES[m]} ${tf>.8?'é ideal':tf>.5?'é bom':tf>.2?'é meio fora':'não combina'} para ${TAGN[kb]}`+(bad.length?` (${bad.map(k=>(k==='v'?'quente':hi>30?'quente':'frio')+' para '+TAGN[k]).join(', ')})`:'')})()],
   ['Chuva',2.5*(1-Math.min(rn,20)/20),2.5,`${s_(rn,'dia','dias')} com chuva em ${MES[m]}`],
   ['Preço',1.5*pf,1.5,`~€${pr} por pessoa, ida e volta, nessa época`],
   ['Distância',1.5*(1-.6*Math.min(d[4],mh*1.6)/mh),1.5,`${hrs(d[4])} h de voo para ${s.off} dias fora`]];
  const base=P.reduce((a,p)=>a+p[1],0),x=o.x||{},why=[];
- if(o.risk)why.push('temporada de tempestades (−2)');if(d[5].includes('o'))why.push('fora do óbvio (+0,5)');if(x.lk)why.push(`gosto de vocês, como ${x.lk.t}`);if(x.been!=null)why.push('vocês já foram');if(x.used)why.push(`já está no plano em ${win(x.used).n} (−1,5)`);if(isWant(d))why.push('vocês querem muito conhecer (+1)');
+ if(o.risk)why.push('temporada de tempestades (−2)');if(d[5].includes('o'))why.push('fora do óbvio (+0,5)');if(x.lk)why.push(`vocês dão notas altas a ${x.lk.sh.map(k=>TAGN[k]).join(' e ')||'esse estilo'} (${x.lk.t}, ${nf(x.lk.g)})`);if(x.been!=null)why.push('vocês já foram');if(x.used)why.push(`já está no plano em ${win(x.used).n} (−1,5)`);if(isWant(d))why.push('vocês querem muito conhecer (+1)');
  const ecl=st.w==='eclipse'||st.w==='eclau';
  return{P,adj:o.sc-base,why,sc:o.sc,ecl}}
 const mScore=(d,m)=>{const tags=d[5].replace('o','').split('');return Math.max(...tags.map(k=>TF[k](d[6][m])))*.65+(1-Math.min(d[7][m],20)/20)*.35};
@@ -1762,11 +1764,11 @@ function ddRender(){const n=DDN,d=dest(n),o=getE(n),g=GUIDE[n]||{},w=dW(),v=w.v[
   ${g.fazer?`<section><h4>O que fazer</h4><ul class="gl">${li(g.fazer)}</ul></section>`:''}
   ${g.comer?`<section><h4>O que comer</h4><ul class="gl food">${li(g.comer)}</ul></section>`:''}
   ${g.dias?`<div class="g2"><section><h4>Quantos dias</h4><p>${esc(g.dias)}</p></section><section><h4>Onde ficar</h4><p>${esc(g.base)}</p></section></div><section><h4>Como circular</h4><p>${esc(g.mover)}</p></section>`:''}
-  ${g.moeda?`<section><h4>Na prática</h4><div class="gp"><div>Moeda<b>${esc(g.moeda)}</b></div><div>Língua<b>${esc(g.lingua)}</b></div><div>Fuso<b>${fusoTxt(+g.fuso||0)}</b></div><div>Fronteira<b>${g.schengen?'Schengen, sem controle':'Fora do Schengen'}</b></div><div>Dia a dia<b>${custoTxt(g.custo)} que Barcelona</b></div></div></section>`:''}
+  ${g.moeda?`<section><h4>Na prática</h4><div class="gp"><div>Moeda<b>${esc(g.moeda)}</b></div><div>Língua<b>${esc(g.lingua)}</b></div><div>Fuso<b>${fusoTxt(+g.fuso||0)}</b></div><div>Fronteira<b>${g.schengen?'Schengen, sem controle':'Fora do Schengen'}</b></div><div>Dia a dia<b>${custoTxt(g.custo)}</b></div></div></section>`:''}
   ${g.dica?`<section><h4>Dica</h4><p class="gtip">${esc(g.dica)}</p></section>`:''}
   <section><p class="src" id="ddw"></p></section>
  </div>
- <footer class="ddf">${w.free?(()=>{const sv=st.ex.some(x=>x.t===n&&x.a===v[1]&&x.b===v[2]);return`<button class="add ${sv?'off':''}" data-ddfree>${sv?'✓ Salvo no plano: tirar':'Salvar no plano nessas datas'}</button>`})():`<button class="add ${inPlan?'off':''}" data-ddadd>${inPlan?'✓ No plano: tirar':pl?'Trocar no plano por '+esc(n):'Adicionar ao plano'}</button>`}<button class="ddv ${mine===1?'on':''}" data-ddv title="Voto no match desta ponte">${mine===1?'💘 Quero!':'♡ Quero'}</button><button class="ddc" data-ddcmp aria-pressed="${CMP.includes(n)}">⇄ ${CMP.includes(n)?'Comparando':'Comparar'}</button></footer>`;
+ <footer class="ddf">${w.free?(()=>{const sv=st.ex.some(x=>x.t===n&&x.a===v[1]&&x.b===v[2]);return`${sv?'<span class="inpl">✓ No plano</span><button class="tir" data-ddfree>tirar do plano</button>':'<button class="add" data-ddfree>Pôr no plano nessas datas</button>'}`})():`${inPlan?'<span class="inpl">✓ No plano</span><button class="tir" data-ddadd>tirar do plano</button>':'<button class="add" data-ddadd>'+(pl?'Trocar por '+esc(n):'Pôr no plano')+'</button>'}`}<button class="ddv ${mine===1?'on':''}" data-ddv title="Voto no match desta ponte">${mine===1?'💘 Quero!':'♡ Quero'}</button><button class="ddc" data-ddcmp aria-pressed="${CMP.includes(n)}">⇄ ${CMP.includes(n)?'Comparando':'Comparar'}</button></footer>`;
  if(GAL[n])fillGal(GAL[n]);else photoFor(n).then(u=>{const sg=$('#ddg');if(DDN===n&&u&&sg&&!sg.querySelector('.ddi')){sg.innerHTML='<div class="ddi"></div>';setPh(sg.firstChild,u,960)}});
  if(WX[n])fillWx(WX[n])}
 $('#dd').addEventListener('click',e=>{if(e.target.id==='dd'){e.target.close();return}const b=e.target.closest('button');if(!b)return;const n=DDN;
@@ -1810,7 +1812,7 @@ const wsum=t=>fetch(WP+'api/rest_v1/page/summary/'+encodeURIComponent(t.replace(
 function wiki(t){if(WK[t])return WK[t];return WK[t]=wsum(t).then(r=>r||fetch(WP+'w/rest.php/v1/search/title?limit=1&q='+encodeURIComponent(t.replace(/\s*\(.*\)/,''))).then(x=>x.ok?x.json():null).then(j=>j&&j.pages&&j.pages[0]?wsum(j.pages[0].key):null).catch(()=>null))}
 const wtitles=d=>(GUIDE[d[0]]&&GUIDE[d[0]].wiki)||[d[0]];
 const fusoTxt=f=>f===0?'Mesmo horário':(f>0?'+':'−')+String(Math.abs(f)).replace('.',',')+' h';
-const custoTxt=c=>['','Mais barato','Parecido','Mais caro'][c]||'—';
+const custoTxt=c=>['','Mais barato que Barcelona','Parecido com Barcelona','Mais caro que Barcelona'][c]||'—';function vt(v){return v?v+(v===1?' dia':' dias')+' de férias':'sem gastar férias'}
 const hotelUrl=(d,s)=>`https://www.booking.com/searchresults.html?ss=${encodeURIComponent(wtitles(d)[0])}&checkin=${key(s.a)}&checkout=${key(s.b)}&group_adults=2&no_rooms=1`;
 $('#gd').addEventListener('click',e=>{if(e.target.id==='gd')e.target.close()});
 function renderDet(){}
@@ -1878,8 +1880,8 @@ function renderPlan(){
  if(document.activeElement!==$('#mename'))$('#mename').value=me;
  document.querySelectorAll('#ew option[value=eu],#bw option[value=eu]').forEach(o=>o.textContent=me);
  const hb=$('#hbud');hb.textContent=P2.map(p=>`${p.n} ${p.used}/${p.b}`).join(' · ');hb.title='Dias de férias usados de cada um';hb.classList.toggle('over',P2.some(p=>p.used>p.b));
- $('#plansum').textContent=rows.length?`${rows.length} ${rows.length>1?'viagens':'viagem'}, ${off} dias fora. ${P2.map(p=>`${p.n} gasta ${p.used}`).join(', ')} dias de férias. Uns €${rows.reduce((t,r)=>t+r.c,0)} em voos para os dois (estimativa).`:'Escolham uma ponte e um destino e toquem em "Adicionar ao nosso plano", ou adicionem férias já marcadas.';
- $('#plan').innerHTML=rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>Viagem</th><th>Datas</th><th>Destino</th><th class="n">Dias livres</th><th class="n">Férias</th><th class="n">Voos (2)</th><th>Alerta de preço</th><th></th></tr></thead><tbody>${rows.map(r=>r.ex!=null?exRow(r):`<tr><td><b>${esc(r.w.n)}</b><br><span class="pill">${esc(r.v[0])}</span></td><td class="nw">${fmt(r.s.a)} → ${fmt(r.s.b)}</td><td>${esc(r.d)}${conf(r.v).length?`<br><span class="pill bad">choca com ${esc(conf(r.v).map(x=>x.t).join(', '))}</span>`:''}</td><td class="n">${r.s.off}</td><td class="n">${r.s.vac}</td><td class="n">~€${r.c}</td><td>${alertLinks(r.d,r.s)}</td><td><button class="x" data-x="${r.w.id}" aria-label="Tirar ${esc(r.w.n)} do plano">×</button></td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">O plano está vazio. Escolham uma ponte e um destino lá em cima, ou ponham uma das viagens montadas.</p>';
+ $('#plansum').textContent=rows.length?`${rows.length} ${rows.length>1?'viagens':'viagem'}, ${off} dias fora. ${P2.map(p=>`${p.n} gasta ${p.used}`).join(', ')} dias de férias. Uns €${rows.reduce((t,r)=>t+r.c,0)} em voos para os dois (estimativa).`:'';
+ $('#plan').innerHTML=rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>Viagem</th><th>Datas</th><th>Destino</th><th class="n">Dias livres</th><th class="n">Férias</th><th class="n">Voos (2)</th><th>Alerta de preço</th><th></th></tr></thead><tbody>${rows.map(r=>r.ex!=null?exRow(r):`<tr><td><b>${esc(r.w.n)}</b><br><span class="pill">${esc(r.v[0])}</span></td><td class="nw">${fmt(r.s.a)} → ${fmt(r.s.b)}</td><td>${esc(r.d)}${conf(r.v).length?`<br><span class="pill bad">choca com ${esc(conf(r.v).map(x=>x.t).join(', '))}</span>`:''}</td><td class="n">${r.s.off}</td><td class="n">${r.s.vac}</td><td class="n">~€${r.c}</td><td>${alertLinks(r.d,r.s)}</td><td><button class="x" data-x="${r.w.id}" aria-label="Tirar ${esc(r.w.n)} do plano">×</button></td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">O plano está vazio. Escolham uma ponte em <a href="#pontes">Pontes</a>, um destino em <a href="#destinos">Destinos</a> e toquem em "Pôr no plano". Também dá para pôr uma viagem de <a href="#roteiros">Roteiros</a> ou adicionar férias já marcadas.</p>';
 }
 $('#plan').addEventListener('click',e=>{const b=e.target.closest('[data-x]');if(b){delete st.plan[b.dataset.x];save();render();return}const x=e.target.closest('[data-ex]');if(x){st.ex.splice(+x.dataset.ex,1);save();render()}});
 $('#exf').addEventListener('submit',e=>{e.preventDefault();const a=$('#ea').value,b=$('#eb').value||a,t=$('#et').value.trim()||'Férias';if(!a)return;st.ex.push({t,a:a<b?a:b,b:a<b?b:a,who:$('#ew').value});$('#et').value='';$('#ea').value='';$('#eb').value='';save();render()});
@@ -1968,7 +1970,7 @@ function reveal(z,k,mine,can){const o=rOf(z,k);let m='';
  return`<div class="rt-o rv"><b>${esc(pname(k))}: ${o.g}</b>${m}<div class="rvc">${CATS.filter(([c])=>o[c]).map(([c,l])=>`<span>${l} ${stars(o[c],'sm')}</span>`).join('')}${o.vo?`<span>Voltaria: <b>${VO[o.vo]}</b></span>`:''}</div></div>`}
 function rateBlock(z){
  const R_=raters(z);
- if(!me)return`<div class="who-ask">Quem está usando este aparelho? É para saber de quem é a nota. <span><button data-me="eu">${esc(pname('eu'))}</button><button data-me="kiara">Chiara</button></span></div>`;
+ if(!me&&WHOA++)return'<p class="who-mini">Para dar a nota, escolham de quem é este aparelho no topo do Diário.</p>';if(!me)return`<div class="who-ask">Quem está usando este aparelho? É para saber de quem é a nota. <span><button data-me="eu">${esc(pname('eu'))}</button><button data-me="kiara">Chiara</button></span></div>`;
  const can=R_.includes(me),mine=rOf(z,me),oo=R_.find(k=>k!==me);let h='';
  if(can){h+=`<div class="rt-me"><div class="rl">Sua nota${oo?` <span class="note">· ${esc(pname(oo))} só vê depois de dar a ${oo==='kiara'?'dela':'dele'}</span>`:''}</div>
   <div class="sc10" role="group" aria-label="Nota geral de 1 a 10">${Array.from({length:10},(_,i)=>i+1).map(n=>`<button data-rg="${n}" aria-pressed="${mine.g===n}">${n}</button>`).join('')}</div>
@@ -1980,6 +1982,8 @@ function rateBlock(z){
   else h+=reveal(z,k,mine,can)});
  return h}
 const dOpen=new Set();
+var WHOA=0;
+function noteOf(o){return(o.nif&&planIn(o.nif)?o.nx+' ':'')+(o.note||'')}
 function tripCard2(z){
  const n=tDays(z),av=avg(z),g=z.d&&GUIDE[z.d],est=estCost(z),items=[...(g?g.fazer.map(iname):[]),...(z.xi||[])],done=z.done||[];
  const al=/^https?:\/\//.test(z.al||'')?z.al:'';
@@ -2014,7 +2018,7 @@ function renderDiary(){
  autoHist();
  const t=TODAY(),T=st.trips.slice().sort((a,b)=>P(b.a)-P(a.a));
  // próxima viagem
- const nx=planRows().filter(r=>r.s.a>=t).map(r=>({n:r.ex!=null?st.ex[r.ex].t:r.d,a:r.ex!=null?P(st.ex[r.ex].a):r.s.a,w:r.ex!=null?'':r.w.n}))[0];
+ const nx=Object.keys(YEARS).flatMap(y=>YEARS[y].WIN.filter(w=>(st.plans[y]||{})[w.id]).map(w=>{const p=st.plans[y][w.id],v=w.v[Math.min(p.v,w.v.length-1)];return{n:p.d,a:P(v[1]),w:w.n}})).concat(st.ex.map(x=>({n:x.t,a:P(x.a),w:''}))).filter(r=>r.a>=t).sort((a,b)=>a.a-b.a)[0];
  const dd=nx?Math.round((nx.a-t)/864e5):0;
  $('#dnext').innerHTML=nx?`<div class="cdn"><span class="cdk">Próxima viagem</span><b>${esc(nx.n)}</b><span>${dd===0?'é hoje! ✈️':dd===1?'amanhã!':`em <b class="cdd">${dd}</b> dias`} · ${fmt(nx.a)}${nx.w?' · '+esc(nx.w):''}</span></div>`:'';
  // números
@@ -2048,7 +2052,7 @@ function renderDiary(){
  $('#drank').innerHTML=rk;$('#drankw').hidden=!rk;
  // linha do tempo
  const ys=[...new Set(T.map(z=>P(z.a).getFullYear()))];
- $('#dlist').innerHTML=T.length?ys.map(y=>{const Z=T.filter(z=>P(z.a).getFullYear()===y);return`<h3 class="dy">${y} <span class="note">${Z.length} ${Z.length>1?'viagens':'viagem'} · ${Z.reduce((s,z)=>s+tDays(z),0)} dias</span></h3><div class="tcs">${Z.map(tripCard2).join('')}</div>`}).join(''):`<div class="rtempty">Nenhuma viagem registrada ainda. As viagens do plano entram aqui sozinhas quando acabam. Adicionem também as que já fizeram antes, de qualquer ano.</div>`;
+ WHOA=0;$('#dlist').innerHTML=T.length?ys.map(y=>{const Z=T.filter(z=>P(z.a).getFullYear()===y);return`<h3 class="dy">${y} <span class="note">${Z.length} ${Z.length>1?'viagens':'viagem'} · ${Z.reduce((s,z)=>s+tDays(z),0)} dias</span></h3><div class="tcs">${Z.map(tripCard2).join('')}</div>`}).join(''):`<div class="rtempty">Nenhuma viagem registrada ainda. As viagens do plano entram aqui sozinhas quando acabam. Adicionem também as que já fizeram antes, de qualquer ano.</div>`;
  $('#tdl').innerHTML=D.map(d=>`<option value="${esc(d[0])}">`).join('');
  if(typeof P2_ON!=='undefined'&&P2_ON){renderAch();renderWrapBtns()}
  document.querySelectorAll('#dlist [data-tph]').forEach(el=>photoFor(el.dataset.tph).then(u=>u&&setPh(el,u,500)));
@@ -2071,9 +2075,11 @@ $('#dlist').addEventListener('change',e=>{const z=zOf(e);if(!z)return;const t=e.
 $('#dlist').addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.dataset.addck===undefined)return;e.preventDefault();const z=zOf(e),v=e.target.value.trim();if(!z||!v)return;z.xi=[...(z.xi||[]),v];z.done=[...(z.done||[]),v];save();renderDiary();const el=document.querySelector(`[data-z="${z.id}"] [data-addck]`);if(el)el.focus()});
 $('#tt').addEventListener('change',()=>{const v=$('#tt').value.trim(),d=dest(v);if(d&&!$('#tcn').value)$('#tcn').value=ctry(d).map(cfix).join(', ');else if(!$('#tcn').value&&CTN.has(cfix(v)))$('#tcn').value=cfix(v)});
 $('#tf').addEventListener('submit',e=>{e.preventDefault();const t=$('#tt').value.trim(),a=$('#ta').value,b=$('#tb').value||a;if(!t||!a)return;
- const d=dest(t)?t:null,c=$('#tcn').value.split(',').map(s=>s.trim()).filter(Boolean).map(cfix);
- st.trips.push({id:tid(),t,d,a:a<=b?a:b,b:a<=b?b:a,who:$('#tw').value,c:c.length?c:d?ctry(dest(d)).map(cfix):[],r:{}});save();$('#tf').reset();renderDiary();
- $('#tfm').textContent=`${t} entrou no diário.`;setTimeout(()=>$('#tfm').textContent='',3000)});
+ const d=guessD(t),c0=$('#tcn').value.split(',').map(s=>s.trim()).filter(Boolean).map(cfix),tc=cfix(t),isCt=CT.some(x=>x[0]===tc);
+ const c=c0.length?c0:d?ctry(dest(d)).map(cfix):isCt?[tc]:[];
+ st.trips.push({id:tid(),t,d,a:a<=b?a:b,b:a<=b?b:a,who:$('#tw').value,c,r:{}});save();$('#tf').reset();renderDiary();
+ $('#tfm').textContent=c.length?`${t} entrou no diário`+(d&&d!==t?` (como ${d})`:'')+`: ${c.join(', ')} no mapa.`:`${t} entrou no diário, mas não achamos o país. Escrevam em "Países" para entrar no mapa e na contagem.`;setTimeout(()=>$('#tfm').textContent='',c.length?4000:9000)});
+function guessD(t){if(dest(t))return t;const n=norm(t).trim();if(n.length<3)return null;const W=x=>norm(x).split(/[^a-z0-9]+/).filter(w=>w.length>2&&w!=='das'&&w!=='dos');const tw=W(t);let best=null,bs=0;D.forEach(x=>{const nw=W(x[0]),aw=ALIAS[x[0]]?W(ALIAS[x[0]]):[];let sc=0;if(norm(x[0])===n)sc=9;else if(tw.length&&tw.every(w=>nw.includes(w)))sc=5;else if(tw.length&&tw.every(w=>aw.includes(w)))sc=4;else if(n.length>=5&&norm(x[0]).startsWith(n))sc=3;if(sc>bs){bs=sc;best=x[0]}});return best}
 $('#cdl').innerHTML=CT.map(c=>`<option value="${esc(c[0])}">`).join('');
 $('#clist').innerHTML=[...new Set([...CT.map(c=>c[0]).filter(n=>!/^(Ilha Bouvet|Ilhas Heard|Ilhas Menores|Território Britânico|Territórios Franceses|Ilhas Geórgia do Sul)/.test(n)),...D.flatMap(ctry).map(cfix),...Object.keys(ILHA)])].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<option value="${esc(c)}"${ILHA[c]?` label="ilha · ${esc(ILHA[c])}"`:c==='Cidade do Vaticano'?' label="Vaticano"':''}>`).join('');
 function renderMe(){$('#dme').innerHTML=`Este aparelho é de: ${['eu','kiara'].map(k=>`<button data-me2="${k}" aria-pressed="${me===k}">${esc(pname(k))}</button>`).join('')}`}
@@ -2237,8 +2243,8 @@ $('#wrap').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
  if(b.dataset.wp!==undefined&&WI>0){WI--;wShow()}});
 $('#wrap').addEventListener('close',()=>clearTimeout(WT));
 document.addEventListener('keydown',e=>{if(!$('#wrap').open)return;if(e.key==='ArrowRight'){e.preventDefault();$('#wrap [data-wn]').click()}if(e.key==='ArrowLeft'){e.preventDefault();$('#wrap [data-wp]').click()}});
-function renderWrapBtns(){const ys=wrapYears();$('#dwrap').innerHTML=ys.map(y=>`<button class="wbtn" data-wy="${y}"><span>▶</span>${wrapItems(y).some(z=>z.planned)?'Prévia de':'Retrospectiva'} ${y}</button>`).join('')}
-$('#dwrap').addEventListener('click',e=>{const b=e.target.closest('[data-wy]');if(b)openWrap(+b.dataset.wy)});
+function renderWrapBtns(){const ys=wrapYears(),lb=y=>(wrapItems(y).some(z=>z.planned)?'Prévia de ':'Retrospectiva ')+y,m=ys.find(y=>!wrapItems(y).some(z=>z.planned))??ys[0],o=ys.filter(y=>y!==m);$('#dwrap').innerHTML=m==null?'':`<button class="wbtn" data-wy="${m}"><span>▶</span>${lb(m)}</button>`+(o.length?`<select class="wsel" aria-label="Outros anos"><option value="">outros anos ▾</option>${o.map(y=>`<option value="${y}">${lb(y)}</option>`).join('')}</select>`:'')}
+$('#dwrap').addEventListener('click',e=>{const b=e.target.closest('[data-wy]');if(b)openWrap(+b.dataset.wy)});$('#dwrap').addEventListener('change',e=>{if(e.target.matches('.wsel')&&e.target.value){openWrap(+e.target.value);e.target.value=''}});
 // match
 const mkey=()=>Y+':'+st.w;
 function allMatches(){const mv=st.mv||{},a=mv.eu||{},b=mv.kiara||{},o=[];Object.keys(a).forEach(k=>{Object.keys(a[k]||{}).forEach(d=>{if(a[k][d]===1&&(b[k]||{})[d]===1)o.push([k,d])})});return o}
@@ -2289,7 +2295,6 @@ const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,st[k]===undefine
 // estado padrão: num navegador sem nada salvo, começa pelo estado.json publicado com o site (até o login trazer o sincronizado)
 function applyShared(o){delete o._salvo;if(o.plan&&!o.plans){o.plans=Object.assign({},st.plans,{2027:o.plan});delete o.plan}Object.assign(st,o);if(!st.me||st.me==='Eu')st.me='Edu';normPlans()}
 if(!HADLOCAL)fetch('estado.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(o=>{if(!o||REMOTE_SEEN)return;applyShared(o);try{localStorage.setItem('pontes2027',JSON.stringify(st))}catch(e){}render()}).catch(()=>{});
-$('#dlstate').addEventListener('click',()=>{const o=JSON.parse(shared());o._salvo=new Date().toISOString();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(o)],{type:'application/json'}));a.download='estado.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)});
 const SYT={out:'Entrar para sincronizar',loading:'Conectando…',ok:'Sincronizado',saving:'Salvando…',err:'Erro ao sincronizar'};
 function setSync(k,detail){const b=$('#sync');b.hidden=false;b.className='sync '+k;b.querySelector('span').textContent=k==='err'&&detail==='permission-denied'?'Sem permissão':SYT[k];b.title=k==='ok'?'Mudanças salvas e compartilhadas'+(detail?' · '+detail:'')+'. Toque para sair.':k==='err'?'Erro: '+(detail||'')+(detail==='permission-denied'?'. Esse e-mail não está liberado nas regras do Firestore.':''):k==='out'?'Entrem com a conta Google para ver e editar o mesmo plano nos dois celulares':''}
 (async()=>{try{
