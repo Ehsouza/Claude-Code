@@ -68,7 +68,7 @@ Já existem no app e só ganham o estilo mergulho: Marsa Alam, Maldivas, Palawan
 | 46 | Fakarava e Rangiroa | ano todo | Pode entrar junto de Bora Bora |
 | 47 | Ningaloo e Grande Barreira | abr–nov | Tubarão-baleia |
 
-## 🇧🇷 Brasil (50)
+## 🇧🇷 Brasil (54)
 
 Já existem: Rio de Janeiro, Fernando de Noronha, Foz do Iguaçu, Lençóis Maranhenses, Salvador e Chapada Diamantina.
 
@@ -87,17 +87,23 @@ Já existem: Rio de Janeiro, Fernando de Noronha, Foz do Iguaçu, Lençóis Mara
 59. Brotas e Socorro (aventura)
 60. Laje de Santos e Guarujá 🤿
 
-**Sul (10)**
+**Sul (14), com o Paraná em destaque**
 61. ⭐ Florianópolis
 62. ⭐ Gramado e Canela
 63. Serra Gaúcha e Bento Gonçalves (vinho)
 64. Cânions (Aparados da Serra, Cambará do Sul)
-65. Curitiba e Morretes
-66. Ilha do Mel
+65. ⭐ Curitiba e Morretes (Trem da Serra do Mar, barreado)
+66. ⭐ Ilha do Mel
 67. Balneário Camboriú e Bombinhas
 68. Garopaba e Praia do Rosa (baleias)
 69. Urubici e Serra Catarinense (onde às vezes neva)
 70. Porto Alegre
+70a. Vila Velha e Campos Gerais (Ponta Grossa, Buraco do Padre)
+70b. Cânion Guartelá e Tibagi
+70c. Superagui e Guaraqueçaba (Lagamar)
+70d. Litoral paranaense (Guaratuba, Matinhos, Antonina)
+
+Foz do Iguaçu, também no Paraná, já está no app.
 
 **Nordeste (15)**
 71. ⭐ Jericoacoara
@@ -134,7 +140,7 @@ Já existem: Rio de Janeiro, Fernando de Noronha, Foz do Iguaçu, Lençóis Mara
 
 - 29 de esqui (6 já existem e só ganham o estilo)
 - 18 de mergulho, mais 11 existentes que só ganham o estilo
-- 50 no Brasil
+- 54 no Brasil
 
 São uns 90 destinos realmente novos. Com eles o app chega a ~330, perto da meta de 350–400; o resto (Ásia, Américas, Europa do Leste) entra numa segunda leva.
 
