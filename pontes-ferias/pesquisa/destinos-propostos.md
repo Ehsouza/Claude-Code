@@ -77,7 +77,7 @@ Estas estavam na pesquisa e eu tinha deixado de fora para começar menor. Agora 
 | 29z | Coreia no inverno | Yongpyong, High1 | dez–fev |
 | 29aa | Ushuaia no inverno | Cerro Castor | jul–set |
 
-Também ficam no grupo de destinos já existentes, sem linha própria: Nevados de Chillán (junto de Santiago), Cardrona e Mt Hutt (junto de Queenstown) e Mt Buller (junto de "Melbourne e Great Ocean Road"). China, Líbano, Índia e Cazaquistão ficam de fora, por serem de nicho ou terem aviso de viagem.
+Também ficam no grupo de destinos já existentes, sem linha própria: Nevados de Chillán (junto de Santiago), Cardrona e Mt Hutt (junto de Queenstown) e Mt Buller (junto de "Melbourne e Great Ocean Road"). China, Líbano, Índia e Cazaquistão entram na lista completa abaixo.
 
 ## ❄️ Esqui: lista completa, além das 3–4 por país (+38 destinos e mais estações nos que já estão)
 
@@ -103,9 +103,14 @@ Também ficam no grupo de destinos já existentes, sem linha própria: Nevados d
 | Argentina | Cerro Bayo e La Hoya (Patagônia) · Penitentes (junto de Mendoza) | — |
 | Nova Zelândia | Ruapehu (Whakapapa, Ilha Norte) | — |
 | Austrália | Snowy Mountains (Perisher, Thredbo) · Falls Creek | — |
-| Nicho e aviso de viagem (só se você quiser) | China (Chongli, Yabuli, Jikepulin) · Líbano (Mzaar) · Índia (Gulmarg, Auli) · Cazaquistão (Shymbulak) · Irã (Dizin) · Lesoto (Afriski) | — |
+| China | Chongli (Thaiwoo, Wanlong; junto de "Pequim e Xangai") · Harbin e Yabuli (festival de gelo) · Altay (Jikepulin) | — |
+| Líbano | Mzaar Kfardebian e Beirute | — |
+| Índia | Gulmarg (Caxemira) · Auli | — |
+| Cazaquistão | Almaty e Shymbulak | — |
+| Irã | Dizin e Shemshak (Teerã) | — |
+| Lesoto | Afriski (junto de uma viagem à África do Sul) | — |
 
-Com isso o esqui fica com **~95 destinos**, cobrindo umas 170 estações. Para não poluir a lista principal, ele vira um estilo com filtro próprio, igual "praia" e "cidade" já funcionam.
+Com isso o esqui fica com **~105 destinos**, cobrindo umas 180 estações. Nos países com aviso de viagem (Líbano, Caxemira, Irã), o app mostra um alerta no card. Para não poluir a lista principal, ele vira um estilo com filtro próprio, igual "praia" e "cidade" já funcionam.
 
 ## 🤿 Mergulho (18)
 
@@ -202,7 +207,7 @@ Foz do Iguaçu, também no Paraná, já está no app.
 
 ## Totais
 
-- ~95 de esqui (29 + 27 que completam a pesquisa + ~38 da lista completa; 6 já existem e só ganham o estilo)
+- ~105 de esqui (29 + 27 que completam a pesquisa + ~48 da lista completa; 6 já existem e só ganham o estilo)
 - 18 de mergulho, mais 11 existentes que só ganham o estilo
 - 54 no Brasil
 
