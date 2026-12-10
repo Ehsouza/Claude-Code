@@ -137,5 +137,5 @@ Relatório completo em `REVISAO-RESULTADO.md`.
 
 - 178 destinos novos e 21 existentes atualizados (lista em `pesquisa/destinos-propostos.md`). Total: 383.
 - 117 destinos com ficha de esqui (estações, km de pista, altitude máxima, temporada, acesso) e 35 com ficha de mergulho (época, nível, água, destaques). 56 no Brasil.
-- Novo estilo "Mergulho". Fora da temporada, a nota de esqui cai para 10% e a de mergulho para metade.
+- Novo estilo "Mergulho". Fora da temporada, a parte "clima" da nota cai para 10% no esqui e para metade no mergulho.
 - Sobreposições conhecidas: Grindelwald e Zermatt × Alpes suíços; Floresta Negra no inverno × Alsácia e Floresta Negra. Muitos km e climas são estimativas.
