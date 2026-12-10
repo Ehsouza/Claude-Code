@@ -45,6 +45,8 @@ Extras: eclipse total de 12/08/2027 (a Espanha está na faixa da totalidade; há
 
 ## 4. O que já está planejado (não precisa sugerir de novo, mas pode opinar)
 
+> O plano completo, com monetização, afiliados, limites do Firebase, feriados do Brasil e pesquisas em andamento, está em **`pontes-ferias/PLANO.md`**. Leia antes de sugerir, para não repetir o que já está decidido. As pesquisas ficam em `pontes-ferias/pesquisa/`.
+
 1. **Estilos novos, Esqui e Mergulho,** com nota pela **temporada** (e não pela temperatura). A pesquisa das melhores estações de esqui e pontos de mergulho por país já está em andamento.
 2. **Uma grande leva de destinos,** de ~205 para ~350–400, com muitos no Brasil.
 3. **Seção "Reservar" com várias opções:** voo (Skyscanner, Google Flights, Kiwi), trem e ônibus (Trainline, Omio, ClickBus), hospedagem (Booking, Hotels.com, Vrbo, Hostelworld), carro, passeios (GetYourGuide, Civitatis, Viator), seguro, chip (eSIM). Com **links de afiliado** e contagem de cliques.

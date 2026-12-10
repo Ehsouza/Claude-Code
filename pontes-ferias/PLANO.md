@@ -1,0 +1,118 @@
+# Bora?: plano, ideias e o que está em andamento
+
+> Documento vivo com tudo o que foi conversado sobre o futuro do app. Atualizado em 10/12/2026.
+> Para o que o app faz hoje e como funciona por dentro, veja `REVISAO.md`.
+
+## Em andamento agora
+
+- **Pesquisa de esqui:**
+  - Europa: rodando (as 3–4 melhores áreas de cada país, com temporada, aeroporto e quais dão para um fim de semana saindo de Barcelona);
+  - fora da Europa: pronta, em `pesquisa/esqui-fora-da-europa.md`, falta conferir os números.
+- **Pesquisa de mergulho:** rodando (os melhores pontos de cada país, com meses bons e nível, e o Brasil em detalhe).
+- **Revisão de experiência:** vai ser feita numa outra janela, a partir de `REVISAO.md`, e entrega só uma lista de sugestões, sem mexer no código. A lista volta para cá para cruzar com este plano.
+
+Depois das pesquisas: juntar tudo numa lista única e revisada e **aprovar com o Edu antes** de colocar no app.
+
+## Ordem combinada
+
+1. **Estilos novos, Esqui e Mergulho, e a seção "Reservar".**
+   - A nota de esqui e de mergulho segue a **temporada**: esqui de dez a abr no norte e de jun a set na América do Sul; mergulho nos meses de água e visibilidade boas. A temperatura não entra.
+   - A seção "Reservar", no painel do destino, fica agrupada por tipo e mostra só o que faz sentido para cada lugar.
+2. **Grande leva de destinos:** de ~205 para ~350–400.
+   - **Esqui:** as melhores estações de cada país, a partir da pesquisa. Nada de estação fraca quando há uma melhor do lado (ex.: La Molina, com Andorra ali perto).
+   - **Mergulho:** os melhores pontos do mundo, e os perto de Barcelona (Illes Medes, Cabo de Palos).
+   - **Brasil, ~50:** Jericoacoara, Lençóis, Bonito, Pantanal, Chapadas (Veadeiros, Guimarães, Diamantina), Jalapão, Gramado, Florianópolis, Ilhabela, Paraty, Ilha Grande, Arraial do Cabo, Búzios, Ouro Preto, Inhotim, Porto de Galinhas, Maragogi, Pipa, Milagres, Morro de São Paulo, Itacaré, Trancoso, Abrolhos, Alter do Chão, Manaus, Belém…
+   - Mesmo pacote de sempre: clima mês a mês, guia, eclipse e nomes alternativos. Vários agentes em paralelo, um por região, com um script de validação antes de juntar.
+3. **Feriados e pontes para qualquer lugar.**
+   - Feriados gerados pela biblioteca Python **`holidays`** (o Brasil tem os 27 estados; a Espanha tem a Catalunha), de 2027 a 2030, num arquivo que vai junto com o app, sem depender de API externa.
+   - Começar por **nacional + estadual** no Brasil.
+   - **Pontos facultativos** (Carnaval, Quarta de Cinzas, Corpus Christi) vêm marcados à parte, e o usuário escolhe se costuma folgar.
+   - Conferir alguns estados contra as listas oficiais.
+   - **Pontes calculadas automaticamente** a partir dos feriados (hoje as de Barcelona estão escritas à mão).
+   - **"De onde vocês saem?"**: cidade e aeroporto. Horas de voo pela distância; preço estimado pela distância e época, ou real via Travelpayouts.
+   - **Feriados de 2027 já conferidos:**
+     - Confraternização: sex 1/1.
+     - Carnaval: seg 8 e ter 9/2.
+     - Sexta-feira Santa: 26/3.
+     - Tiradentes: qua 21/4.
+     - Dia do Trabalho: sáb 1/5.
+     - Corpus Christi: qui 27/5.
+     - Independência: ter 7/9.
+     - Aparecida: ter 12/10.
+     - Finados: ter 2/11.
+     - República: seg 15/11.
+     - Consciência Negra: sáb 20/11.
+     - Natal: sáb 25/12.
+4. **Remodelada leve para amigos testarem** (uma ou duas sessões):
+   - nomes editáveis (hoje "Chiara" é fixo);
+   - **grupo por link secreto** (`?g=código`): dados separados no Firestore, os dois entram com o Google pelo link, no estilo "qualquer pessoa com o link pode editar";
+   - cópia pública só do grupo de vocês (quem chega de fora começa do zero);
+   - contagem de cliques nos links de reserva.
+   - Os primeiros testadores podem ser de qualquer lugar depois do passo 3. Antes dele, só amigos de Barcelona ou da Espanha.
+5. **Validar:** 3 a 5 casais ou grupos usando por algumas semanas. Ver se voltam, o que usam e se clicam nos links.
+6. **Se pegar, a reforma de verdade:**
+   - grupos de N pessoas, com "quem conhece", notas e match funcionando para 3, 4, 6 pessoas;
+   - convites de verdade;
+   - idiomas (pt/es/en);
+   - código organizado em módulos, com testes;
+   - parte legal;
+   - página de apresentação.
+
+## Monetização (afiliados)
+
+**Modelo:** app grátis, com receita dos links de reserva com código de afiliado. É o modelo mais natural para app de viagem. Valores aproximados, conferir em cada programa:
+
+- **Voos:** pagam muito pouco, de centavos a uns poucos euros por reserva. Atraem, mas não rendem.
+- **Hotéis:** é onde está o dinheiro. O afiliado recebe parte da comissão do site, algo como ~4% do valor (uma estadia de €400 rende ~€15).
+- **Passeios** (GetYourGuide, Civitatis, Viator): ~8%, e combinam com o "o que fazer" do app.
+- **Seguro viagem e eSIM:** pagam bem e servem para qualquer viagem.
+- **Conta realista:** 1.000 usuários ativos × 5% reservando um hotel por ano ≈ 50 reservas ≈ €750/ano. **Só vira renda séria com dezenas de milhares de usuários.** No começo, paga as contas e valida o produto.
+
+**Provedores da seção "Reservar":**
+
+| Tipo | Opções |
+|---|---|
+| Voo | Skyscanner, Google Flights, Kiwi |
+| Trem e ônibus | Trainline, Omio (Europa); ClickBus, BlaBlaCar (Brasil) |
+| Hospedagem | Booking, Hotels.com, Vrbo, Hostelworld (Airbnb só como link comum: fechou o programa de afiliados) |
+| Carro | DiscoverCars, Rentalcars |
+| Passeios | GetYourGuide, Civitatis, Viator |
+| Seguro | IATI, Heymondo (saindo da Espanha); Seguros Promo (saindo do Brasil) |
+| eSIM | Airalo, Holafly |
+| Esqui e mergulho | Passes e pacotes de esqui; PADI Travel e operadoras locais |
+
+**Como fazer, sem esperar a burocracia:**
+1. O app conta os cliques desde já, sem código de afiliado. É isso que valida o interesse.
+2. Os códigos ficam **num lugar só** do código: quando a conta for aprovada, é só preencher.
+3. O Edu se cadastra com calma, em paralelo: primeiro o **Travelpayouts** (rápido, reúne vários programas e oferece dados de preço de voo), depois **Booking** e **GetYourGuide**. Alguns programas pedem site no ar, política de privacidade e algum movimento antes de aprovar, e testar com amigos ajuda nisso.
+
+**Outras receitas possíveis depois:**
+- plano pago opcional (mais grupos, alertas de preço para os destinos com ⭐, exportar para a agenda);
+- destino patrocinado, claramente marcado.
+
+**Obrigações:**
+- aviso de que os links são de afiliado;
+- GDPR (política de privacidade, apagar a conta, banner de cookies se houver estatísticas);
+- a cópia pública do plano tem que sair quando abrir para outras pessoas.
+- Receita de afiliado na Espanha precisa ser declarada e, dependendo do valor, pode exigir se registrar como autônomo: perguntar a um gestor quando começar a entrar dinheiro.
+
+## Firebase gratuito: até onde vai
+
+| Recurso | Limite aproximado do plano gratuito | Na prática |
+|---|---|---|
+| Firestore | ~50 mil leituras e ~20 mil gravações por dia | Alguns milhares de usuários por dia (um documento por grupo) |
+| Hospedagem | ~360 MB/dia de transferência | O app tem ~256 KB compactado: ~1.400 aberturas "do zero" por dia. **É o primeiro limite a estourar** |
+| Login | Grátis até um volume alto | Sem problema |
+| Cloud Functions | **Só no plano Blaze** | Necessárias para convites seguros, alertas de preço e consulta de preços |
+
+O plano **Blaze** é pago por uso, mas inclui a mesma faixa grátis. Até ter bastante gente, sai a zero ou poucos euros. Colocar um alerta de orçamento. **O Firebase não é o gargalo; o trabalho maior é transformar o app de "nosso" em "de qualquer grupo".**
+
+## Posicionamento
+
+Apps de planejar viagem existem muitos (Wanderlog, TripIt, o "explorar" do Skyscanner). O diferencial do Bora? é **aproveitar as pontes de feriado do ano decidindo em grupo** (match, diário, mapa de quem conhece). Os "puentes" são parte da cultura na Espanha, e os feriadões também no Brasil. Se for crescer, o foco é esse nicho.
+
+## Pendências pequenas e ideias soltas
+
+- Testar com o dedo de verdade: arrastar as abas no iPhone e tocar nas bolinhas do mapa.
+- O "Baixar estado.json" na aba Plano ficou redundante depois da cópia pública automática: pode sair.
+- O nome **Bora?** foi escolhido. Conferir se ninguém usa a marca antes de abrir ao público.
