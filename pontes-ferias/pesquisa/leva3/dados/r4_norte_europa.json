@@ -2910,5 +2910,549 @@
     "Bornholm"
    ]
   }
+ },
+ {
+  "name": "Turku e arquipélago",
+  "country": "Finlândia e Ilhas Aland",
+  "lat": 60.3,
+  "lon": 21.5,
+  "fh": 4.0,
+  "tags": "cno",
+  "hi": [
+   -2,
+   -3,
+   1,
+   8,
+   15,
+   19,
+   22,
+   20,
+   15,
+   8,
+   3,
+   0
+  ],
+  "rain": [
+   11,
+   9,
+   8,
+   7,
+   7,
+   8,
+   9,
+   10,
+   10,
+   11,
+   12,
+   12
+  ],
+  "blurb": "A antiga capital da Finlândia e milhares de ilhas de granito com pontes e balsas grátis até Åland.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "HEL",
+  "price": 180,
+  "eclipse": [
+   "p",
+   9,
+   0,
+   "12:22",
+   46
+  ],
+  "alias": "turku abo archipelago saaristo aland ahvenanmaa naantali",
+  "guide": {
+   "sobre": "Turku é a cidade mais antiga da Finlândia, com castelo, catedral e vida à beira do rio Aura. Dali começa o maior arquipélago do mundo em número de ilhas, com 20 mil ilhotas de granito ligadas por pontes e balsas, até as ilhas autônomas de Åland, de língua sueca.",
+   "fazer": [
+    "Castelo de Turku: fortaleza medieval na boca do rio",
+    "Rio Aura: barcos-restaurante e a margem de cafés",
+    "Rota do Arquipélago: circuito de 250 km de carro ou bicicleta com balsas gratuitas",
+    "Naantali: vila de madeira e a casa dos Moomins",
+    "Åland: Mariehamn, castelo de Kastelholm e ilhas de bicicleta"
+   ],
+   "comer": [
+    "Saaristolaisleipä: pão escuro e doce do arquipélago com salmão",
+    "Ålandspannkaka: pudim de semolina de Åland com geleia de ameixa",
+    "Peixe defumado: lúcio e perca nas defumadoras das ilhas"
+   ],
+   "dias": "5 dias: 2 em Turku com Naantali, 2 ou 3 na Rota do Arquipélago e Åland.",
+   "base": "Centro de Turku e uma pousada nas ilhas (Nagu ou Korpo).",
+   "mover": "Trem ou ônibus de Helsinki a Turku em 2h; carro ou bicicleta pela rota, com balsas grátis.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Finlandês e sueco; inglês excelente.",
+   "fuso": 1,
+   "custo": 3,
+   "schengen": true,
+   "dica": "As balsas menores do arquipélago só operam com horário pleno de junho a agosto: confiram antes. Åland tem regime fiscal próprio, mas é UE e usa euro.",
+   "wiki": [
+    "Turku",
+    "Ilhas Åland"
+   ]
+  }
+ },
+ {
+  "name": "Lagos Saimaa",
+  "country": "Finlândia",
+  "lat": 61.87,
+  "lon": 28.88,
+  "fh": 4.0,
+  "tags": "no",
+  "hi": [
+   -6,
+   -6,
+   -1,
+   6,
+   14,
+   19,
+   22,
+   20,
+   14,
+   7,
+   1,
+   -3
+  ],
+  "rain": [
+   10,
+   8,
+   8,
+   7,
+   7,
+   8,
+   9,
+   10,
+   9,
+   10,
+   11,
+   11
+  ],
+  "blurb": "O maior lago da Finlândia: castelo de Olavinlinna, focas raras, cabanas com sauna e lagos congelados no inverno.",
+  "risk": [],
+  "iata": "HEL",
+  "price": 180,
+  "eclipse": [
+   "p",
+   6,
+   0,
+   "12:28",
+   46
+  ],
+  "alias": "saimaa savonlinna olavinlinna finnish lakeland",
+  "guide": {
+   "sobre": "O Saimaa é um labirinto de lagos e ilhas florestadas no leste da Finlândia, onde vive uma foca de água doce que só existe ali. É o lugar clássico da cabana finlandesa com sauna à beira d'água, e Savonlinna tem um castelo medieval no meio do lago.",
+   "fazer": [
+    "Olavinlinna: castelo de 1475 numa ilhota, palco do festival de ópera",
+    "Linnansaari: parque nacional de canoa e foca anelada do Saimaa",
+    "Punkaharju: crista de areia com pinheiros entre dois lagos",
+    "Cabana com sauna de fumaça e mergulho no lago",
+    "Inverno: patinação e esqui de fundo sobre o lago gelado"
+   ],
+   "comer": [
+    "Muikku: peixinhos do lago fritos, vendidos no mercado",
+    "Lörtsy: pastel frito de Savonlinna com carne ou maçã",
+    "Karjalanpiirakka: pastel careliano de arroz com manteiga de ovo"
+   ],
+   "dias": "5 dias: 2 em Savonlinna, 3 numa cabana do lago com canoa e sauna.",
+   "base": "Savonlinna ou cabana alugada perto de Punkaharju.",
+   "mover": "Trem de Helsinki a Savonlinna (4h30, com conexão) ou carro alugado; barcos de linha no verão.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Finlandês e sueco; inglês excelente.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O festival de ópera de Olavinlinna acontece em julho e esgota cedo. No inverno os lagos congelam e viram pistas de patinação de dezenas de quilômetros.",
+   "wiki": [
+    "Saimaa",
+    "Savonlinna"
+   ]
+  }
+ },
+ {
+  "name": "Saaremaa",
+  "country": "Estônia",
+  "lat": 58.3,
+  "lon": 22.5,
+  "fh": 4.0,
+  "tags": "no",
+  "hi": [
+   -1,
+   -1,
+   2,
+   8,
+   14,
+   18,
+   21,
+   20,
+   16,
+   10,
+   5,
+   1
+  ],
+  "rain": [
+   11,
+   8,
+   8,
+   6,
+   6,
+   7,
+   8,
+   10,
+   10,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Ilha estoniana de moinhos de vento, cratera de meteorito, castelo episcopal e cerveja caseira, a 3h de Tallinn.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "TLL",
+  "price": 180,
+  "eclipse": [
+   "p",
+   13,
+   0,
+   "12:22",
+   47
+  ],
+  "alias": "saaremaa kuressaare muhu angla kaali",
+  "guide": {
+   "sobre": "Saaremaa é a maior ilha da Estônia, rural e silenciosa, com zimbros, moinhos de vento e vilas de telhado de palha. Kuressaare tem o castelo medieval mais bem preservado do Báltico e spas, e a ilha vizinha de Muhu tem uma das melhores cozinhas do país.",
+   "fazer": [
+    "Castelo de Kuressaare: fortaleza episcopal intacta com museu",
+    "Moinhos de Angla: cinco moinhos de vento em fila",
+    "Cratera de Kaali: lago redondo deixado por um meteorito",
+    "Falésias de Panga: costa de calcário sobre o Báltico",
+    "Muhu: vila de Koguva e restaurante de Pädaste Manor"
+   ],
+   "comer": [
+    "Pão preto de Saaremaa (leib): pão de centeio adocicado",
+    "Koduõlu: cerveja caseira da ilha, turva e forte",
+    "Peixe defumado: arenque báltico e linguado da costa"
+   ],
+   "dias": "4 dias: 2 em Kuressaare com spa, 1 no oeste e Panga, 1 em Muhu.",
+   "base": "Kuressaare ou uma fazenda-pousada em Muhu.",
+   "mover": "Ônibus ou carro de Tallinn até o ferry de Virtsu (30 min de travessia); carro ou bicicleta na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Estoniano; inglês bom entre jovens.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Muitas pousadas abrem só de maio a setembro. Em junho, a noite de São João (Jaanipäev) tem fogueiras em toda vila.",
+   "wiki": [
+    "Saaremaa",
+    "Kuressaare"
+   ]
+  }
+ },
+ {
+  "name": "Istmo da Curlândia",
+  "country": "Lituânia",
+  "lat": 55.5,
+  "lon": 21.1,
+  "fh": 3.5,
+  "tags": "pno",
+  "hi": [
+   1,
+   1,
+   4,
+   10,
+   15,
+   19,
+   21,
+   21,
+   17,
+   12,
+   6,
+   2
+  ],
+  "rain": [
+   12,
+   10,
+   9,
+   7,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14,
+   13
+  ],
+  "blurb": "Faixa de areia de 98 km entre o Báltico e uma lagoa, com as dunas mais altas da Europa e vilas de pescadores.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "VNO",
+  "price": 120,
+  "eclipse": [
+   "p",
+   22,
+   0,
+   "12:20",
+   49
+  ],
+  "alias": "curonian spit kursiu nerija neringa nida klaipeda",
+  "guide": {
+   "sobre": "O Istmo da Curlândia é uma língua de areia e pinheiros de 98 km, metade lituana, com dunas de 50 m entre o mar Báltico e uma lagoa calma. Nida tem casas de pescadores azuis e marrons e a casa de verão de Thomas Mann, e Klaipėda é o porto de entrada.",
+   "fazer": [
+    "Duna de Parnidis: duna alta com relógio solar e vista da lagoa",
+    "Nida: casas de madeira coloridas e a casa de Thomas Mann",
+    "Colina das Bruxas em Juodkrantė: trilha com esculturas de madeira",
+    "Praia do Báltico: quilômetros de areia branca e pinheiros",
+    "Klaipėda: cidade velha de enxaimel e o museu marítimo com golfinhos"
+   ],
+   "comer": [
+    "Peixe defumado (rūkyta žuvis): enguia, brema e arenque nos defumadores de Nida",
+    "Cepelinai: bolinhos de batata recheados com carne",
+    "Šaltibarščiai: sopa fria rosa de beterraba"
+   ],
+   "dias": "4 dias: 1 em Klaipėda e 3 em Nida com bicicleta pelo istmo.",
+   "base": "Nida, ou Juodkrantė mais tranquila.",
+   "mover": "Ônibus ou trem de Vilnius a Klaipėda (4h), ferry curto para o istmo e ônibus a Nida; bicicleta no istmo.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Lituano; inglês bom entre jovens.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Paga-se taxa ecológica para entrar no istmo de carro. A metade sul é território russo (Kaliningrado): não passem da fronteira ao sul de Nida.",
+   "wiki": [
+    "Istmo da Curlândia",
+    "Nida (Lituânia)"
+   ]
+  }
+ },
+ {
+  "name": "Sigulda e Gauja",
+  "country": "Letônia",
+  "lat": 57.15,
+  "lon": 24.85,
+  "fh": 3.5,
+  "tags": "no",
+  "hi": [
+   -2,
+   -1,
+   3,
+   11,
+   17,
+   20,
+   23,
+   22,
+   16,
+   10,
+   4,
+   0
+  ],
+  "rain": [
+   10,
+   8,
+   8,
+   7,
+   7,
+   9,
+   10,
+   10,
+   10,
+   11,
+   11,
+   11
+  ],
+  "blurb": "Vale de arenito vermelho com castelos, teleférico sobre o rio e o palácio de Rundāle, perto de Riga.",
+  "risk": [],
+  "iata": "RIX",
+  "price": 120,
+  "eclipse": [
+   "p",
+   15,
+   0,
+   "12:24",
+   49
+  ],
+  "alias": "sigulda gauja turaida cesis rundale latvia",
+  "guide": {
+   "sobre": "O Parque Nacional de Gauja é um vale de rio entre falésias de arenito vermelho e florestas, a 1h de Riga. Tem castelos medievais em Sigulda, Turaida e Cēsis, canoagem e bobsled, e no outono vira um mar de folhas amarelas.",
+   "fazer": [
+    "Castelo de Turaida: torre de tijolo sobre o vale do Gauja",
+    "Teleférico de Sigulda: cabine sobre o rio entre as duas margens",
+    "Gruta de Gūtmaņala: maior caverna do Báltico, com inscrições",
+    "Cēsis: castelo da Ordem Livoniana com visita à luz de lanternas",
+    "Canoa no Gauja: descida de Valmiera a Sigulda"
+   ],
+   "comer": [
+    "Pelēkie zirņi: ervilhas cinzas com bacon",
+    "Pão de centeio letão (rupjmaize) e sobremesa de pão com creme",
+    "Riga Black Balsam: licor de ervas preto"
+   ],
+   "dias": "3 a 4 dias: 2 em Sigulda e Turaida, 1 em Cēsis e meio dia no palácio de Rundāle a caminho de Riga.",
+   "base": "Sigulda ou Cēsis.",
+   "mover": "Trem de Riga a Sigulda e Cēsis (1h a 1h40); bicicleta ou carro para as atrações espalhadas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Letão; inglês bom entre jovens, russo comum.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Venham no fim de setembro ou início de outubro para o outono dourado. O palácio de Rundāle, o Versalhes letão, fica no sul e dá para combinar em um dia de carro.",
+   "wiki": [
+    "Parque Nacional de Gauja",
+    "Sigulda"
+   ]
+  }
+ },
+ {
+  "name": "Akureyri e Mývatn",
+  "country": "Islândia",
+  "lat": 65.68,
+  "lon": -17.5,
+  "fh": 4.5,
+  "tags": "no",
+  "hi": [
+   1,
+   1,
+   2,
+   5,
+   10,
+   13,
+   15,
+   14,
+   10,
+   5,
+   2,
+   1
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   5,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   8,
+   9
+  ],
+  "blurb": "O norte da Islândia: crateras e fumarolas de Mývatn, cachoeira Dettifoss, baleias em Húsavík e auroras.",
+  "risk": [],
+  "iata": "KEF",
+  "price": 220,
+  "eclipse": [
+   "p",
+   3,
+   0,
+   "09:02",
+   25
+  ],
+  "alias": "akureyri myvatn husavik dettifoss godafoss north iceland",
+  "guide": {
+   "sobre": "O norte da Islândia é mais seco e menos lotado que o sul, com Akureyri como capital simpática à beira do fiorde. Em volta ficam o lago Mývatn, com crateras, lava e fumarolas, as cachoeiras Goðafoss e Dettifoss e a vila baleeira de Húsavík.",
+   "fazer": [
+    "Mývatn: pseudocrateras de Skútustaðir, lava de Dimmuborgir e Hverir",
+    "Goðafoss: cachoeira dos deuses entre Akureyri e Mývatn",
+    "Dettifoss: cachoeira mais potente da Europa no cânion de Jökulsárgljúfur",
+    "Húsavík: saídas para ver jubartes e baleias-azuis",
+    "Mývatn Nature Baths e Forest Lagoon: banhos termais"
+   ],
+   "comer": [
+    "Hverabrauð: pão de centeio assado no calor da terra em Mývatn",
+    "Plokkfiskur: picadinho de peixe com batata",
+    "Skyr: laticínio islandês grosso com frutas silvestres"
+   ],
+   "dias": "5 a 6 dias: 1 em Akureyri, 2 em Mývatn, 1 em Dettifoss e Ásbyrgi, 1 em Húsavík.",
+   "base": "Akureyri e Reynihlíð, em Mývatn.",
+   "mover": "Voo doméstico de Reykjavík a Akureyri ou 5h de carro pela Ring Road; carro indispensável.",
+   "moeda": "Coroa islandesa (ISK)",
+   "lingua": "Islandês; inglês excelente.",
+   "fuso": -1.5,
+   "custo": 3,
+   "schengen": true,
+   "dica": "No inverno peguem carro 4x4 e confiram road.is e o tempo todos os dias; a estrada a Dettifoss oeste fecha com neve. De outubro a março, Mývatn é ótimo para auroras.",
+   "wiki": [
+    "Akureyri",
+    "Mývatn"
+   ]
+  }
+ },
+ {
+  "name": "Jökulsárlón e Skaftafell",
+  "country": "Islândia",
+  "lat": 64.05,
+  "lon": -16.5,
+  "fh": 4.5,
+  "tags": "n",
+  "hi": [
+   2,
+   2,
+   3,
+   6,
+   9,
+   12,
+   13,
+   13,
+   11,
+   7,
+   4,
+   2
+  ],
+  "rain": [
+   15,
+   13,
+   14,
+   12,
+   11,
+   11,
+   12,
+   13,
+   15,
+   16,
+   14,
+   15
+  ],
+  "blurb": "Lagoa de icebergs, praia de diamantes, geleiras de Vatnajökull com cavernas de gelo e o cânion Fjaðrárgljúfur.",
+  "risk": [],
+  "iata": "KEF",
+  "price": 220,
+  "eclipse": [
+   "p",
+   7,
+   0,
+   "09:04",
+   27
+  ],
+  "alias": "jokulsarlon skaftafell vatnajokull diamond beach vik south iceland",
+  "guide": {
+   "sobre": "O sudeste da Islândia é o trecho mais espetacular da Ring Road: geleiras do Vatnajökull descem até a planície e soltam icebergs na lagoa de Jökulsárlón. Tem trilhas em Skaftafell, caminhada sobre geleira e, no inverno, cavernas de gelo azul.",
+   "fazer": [
+    "Jökulsárlón: lagoa de icebergs com focas e barco anfíbio",
+    "Diamond Beach: blocos de gelo na areia preta",
+    "Skaftafell: trilha à cachoeira Svartifoss de colunas de basalto",
+    "Caminhada na geleira Falljökull ou caverna de gelo (nov a mar), com guia",
+    "Fjaðrárgljúfur: cânion musgoso perto de Kirkjubæjarklaustur"
+   ],
+   "comer": [
+    "Lagosta de Höfn: humarsúpa e pizza de lagostim na capital da lagosta",
+    "Cordeiro islandês: ensopado kjötsúpa",
+    "Arctic char: peixe de água fria grelhado"
+   ],
+   "dias": "4 a 5 dias: 1 de estrada desde Reykjavík via Vík, 2 entre Skaftafell e Jökulsárlón, 1 em Höfn e volta.",
+   "base": "Skaftafell, Hof ou Höfn (poucas opções, reservem cedo).",
+   "mover": "Carro alugado em Keflavík: 5h de estrada até Jökulsárlón; tours de vários dias saindo de Reykjavík.",
+   "moeda": "Coroa islandesa (ISK)",
+   "lingua": "Islandês; inglês excelente.",
+   "fuso": -1.5,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Cavernas de gelo só com guia e só de novembro a março. Hospedagem na região é escassa: reservem meses antes no verão.",
+   "wiki": [
+    "Jökulsárlón",
+    "Vatnajökull"
+   ]
+  }
  }
 ]

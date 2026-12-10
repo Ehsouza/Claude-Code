@@ -2121,5 +2121,1477 @@
     "Parque Nacional e Reserva Denali"
    ]
   }
+ },
+ {
+  "name": "Yukon",
+  "country": "Canadá",
+  "lat": 60.72,
+  "lon": -135.05,
+  "fh": 15.0,
+  "tags": "no",
+  "hi": [
+   -11,
+   -7,
+   0,
+   7,
+   14,
+   19,
+   21,
+   19,
+   12,
+   4,
+   -5,
+   -10
+  ],
+  "rain": [
+   9,
+   7,
+   5,
+   3,
+   5,
+   8,
+   10,
+   10,
+   9,
+   9,
+   9,
+   10
+  ],
+  "blurb": "Aurora boreal no inverno, canoa pelo rio Yukon no verão e a cidade da corrida do ouro de Dawson.",
+  "risk": [],
+  "iata": "YXY",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "yukon whitehorse dawson city kluane klondike aurora",
+  "guide": {
+   "sobre": "Território do noroeste do Canadá, maior que a Espanha e com 45 mil habitantes, quase todos em Whitehorse. No inverno é um dos melhores lugares do mundo para aurora boreal; no verão tem sol da meia-noite, rios e montanhas sem ninguém.",
+   "fazer": [
+    "Aurora boreal em Whitehorse: noites em cabanas fora da cidade, de setembro a março",
+    "Takhini Hot Springs: banho quente ao ar livre a -30 °C",
+    "Dawson City: ruas de terra da corrida do ouro do Klondike e o cabaré Diamond Tooth Gerties",
+    "Kluane National Park: voo sobre o maior campo de gelo fora dos polos",
+    "Rio Yukon: canoa de vários dias saindo de Whitehorse no verão"
+   ],
+   "comer": [
+    "Sourtoe Cocktail: dose com um dedo do pé mumificado, ritual do Downtown Hotel em Dawson",
+    "Char do ártico: peixe de água gelada, grelhado",
+    "Sourdough pancakes: panquecas de fermento natural dos garimpeiros"
+   ],
+   "dias": "6 a 8 dias: 4 em Whitehorse para aurora ou rio, 2 a 3 em Dawson City ou Kluane.",
+   "base": "Whitehorse; lodges de aurora fora da cidade; Dawson City.",
+   "mover": "Voo via Vancouver; carro alugado (Klondike Highway até Dawson, 6h) ou tours.",
+   "moeda": "Dólar canadense (CAD)",
+   "lingua": "Inglês e francês; inglês nativo.",
+   "fuso": -8.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "eTA canadense obrigatória antes do voo (CAD 7). Para aurora, fique pelo menos 3 noites entre setembro e março; lojas e lodges alugam roupas para -30 °C.",
+   "wiki": [
+    "Yukon",
+    "Whitehorse"
+   ]
+  }
+ },
+ {
+  "name": "Terra Nova",
+  "country": "Canadá",
+  "lat": 47.56,
+  "lon": -52.71,
+  "fh": 10.0,
+  "tags": "no",
+  "hi": [
+   -1,
+   -1,
+   1,
+   6,
+   11,
+   16,
+   20,
+   20,
+   16,
+   10,
+   5,
+   1
+  ],
+  "rain": [
+   17,
+   15,
+   15,
+   14,
+   13,
+   12,
+   12,
+   12,
+   13,
+   15,
+   16,
+   17
+  ],
+  "blurb": "Icebergs passando pela costa, baleias, papagaios-do-mar, casas coloridas de St. John's e os fiordes de Gros Morne.",
+  "risk": [],
+  "iata": "YYT",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "newfoundland terra nova st johns gros morne twillingate",
+  "guide": {
+   "sobre": "Ilha no extremo leste da América do Norte, com uma cultura própria de origem irlandesa e inglesa, sotaque forte e música nos pubs. Na primavera, icebergs da Groenlândia passam pela costa, e no verão chegam as baleias.",
+   "fazer": [
+    "St. John's: Jellybean Row, Signal Hill e música irlandesa na George Street",
+    "Cape Spear: ponto mais oriental da América do Norte",
+    "Twillingate: icebergs de maio a junho, vistos da costa ou de barco",
+    "Witless Bay: barcos para ver baleias-jubarte e milhares de papagaios-do-mar",
+    "Gros Morne: fiorde de Western Brook Pond e o planalto alaranjado das Tablelands"
+   ],
+   "comer": [
+    "Fish and brewis: bacalhau com biscoito duro amolecido e torresmo",
+    "Cod tongues: 'línguas' de bacalhau fritas",
+    "Toutons: massa de pão frita com melaço"
+   ],
+   "dias": "7 a 9 dias: 3 em St. John's e arredores, 2 em Twillingate ou Fogo Island, 3 em Gros Morne.",
+   "base": "Centro de St. John's; Twillingate; Rocky Harbour ou Woody Point em Gros Morne.",
+   "mover": "Carro alugado: a ilha é grande, voe a St. John's e volte por Deer Lake.",
+   "moeda": "Dólar canadense (CAD)",
+   "lingua": "Inglês com sotaque próprio.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "eTA canadense obrigatória antes do voo (CAD 7). Junho e julho juntam icebergs e baleias; o 'screech-in' num pub de St. John's (rum e beijo num bacalhau) é o rito de quem visita.",
+   "wiki": [
+    "Terra Nova (ilha)",
+    "Parque Nacional Gros Morne"
+   ]
+  }
+ },
+ {
+  "name": "Puerto Vallarta e Sayulita",
+  "country": "México",
+  "lat": 20.65,
+  "lon": -105.23,
+  "fh": 14.0,
+  "tags": "pc",
+  "hi": [
+   27,
+   27,
+   27,
+   28,
+   30,
+   32,
+   33,
+   33,
+   33,
+   32,
+   30,
+   28
+  ],
+  "rain": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   10,
+   17,
+   17,
+   17,
+   6,
+   1,
+   1
+  ],
+  "blurb": "Malecón e cidade de ruas de pedra entre selva e mar, surfe em Sayulita e baleias-jubarte no inverno.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "PVR",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "puerto vallarta sayulita banderas bay riviera nayarit",
+  "guide": {
+   "sobre": "Cidade de praia do Pacífico mexicano, com centro de ruas de pedra e casas brancas entre a serra verde e a baía de Banderas. Ao norte ficam vilas de surfe como Sayulita e San Pancho.",
+   "fazer": [
+    "Malecón e Zona Romántica: calçadão com esculturas e bares da cidade velha",
+    "Sayulita: vila de surfe com ondas para iniciantes",
+    "Yelapa: vila sem carros com cachoeira, só de barco",
+    "Islas Marietas: a Playa Escondida dentro de uma cratera, com cota diária",
+    "Baía de Banderas: baleias-jubarte de dezembro a março"
+   ],
+   "comer": [
+    "Pescado zarandeado: peixe aberto na brasa com tempero de chile",
+    "Raicilla: destilado de agave da serra de Jalisco",
+    "Tacos de marlin ahumado: marlin defumado, especialidade da costa"
+   ],
+   "dias": "6 a 7 dias: 3 em Puerto Vallarta e 3 a 4 em Sayulita ou San Pancho.",
+   "base": "Zona Romántica em Puerto Vallarta; Sayulita ou San Pancho.",
+   "mover": "Ônibus locais e táxis; barcos saindo de Boca de Tomatlán para Yelapa.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês bom.",
+   "fuso": -7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A Playa Escondida das Marietas tem acesso limitado por dia: compre com operadora autorizada. A melhor época é de novembro a abril, seca e com baleias.",
+   "wiki": [
+    "Puerto Vallarta",
+    "Sayulita"
+   ]
+  }
+ },
+ {
+  "name": "Guanajuato e San Miguel de Allende",
+  "country": "México",
+  "lat": 21.0,
+  "lon": -101.0,
+  "fh": 14.0,
+  "tags": "c",
+  "hi": [
+   22,
+   24,
+   27,
+   29,
+   30,
+   28,
+   26,
+   26,
+   25,
+   24,
+   24,
+   22
+  ],
+  "rain": [
+   2,
+   1,
+   1,
+   2,
+   4,
+   11,
+   15,
+   14,
+   11,
+   5,
+   2,
+   2
+  ],
+  "blurb": "Duas das cidades coloniais mais bonitas do México: becos e túneis coloridos e a igreja rosa de San Miguel.",
+  "risk": [],
+  "iata": "BJX",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "guanajuato san miguel de allende bajio",
+  "guide": {
+   "sobre": "Guanajuato é uma cidade de minas de prata espremida num vale, com casas coloridas, becos e ruas que passam por túneis. San Miguel de Allende, a 1h30, é uma cidade colonial elegante cheia de galerias, terraços e restaurantes.",
+   "fazer": [
+    "Callejón del Beso e Pípila: o beco mais estreito e o mirante sobre a cidade",
+    "Callejoneadas: estudantes vestidos de menestréis cantando pelos becos à noite",
+    "Teatro Juárez e Museu das Múmias: o teatro de 1903 e as múmias naturais",
+    "Parroquia de San Miguel Arcángel: igreja neogótica rosa no Jardín principal",
+    "Fábrica La Aurora e termas La Gruta: galerias numa fábrica têxtil e piscinas quentes"
+   ],
+   "comer": [
+    "Enchiladas mineras: enchiladas com batata, cenoura e queijo, de Guanajuato",
+    "Gorditas: massa de milho recheada, nas bancas de rua",
+    "Vinhos de Guanajuato: vinícolas novas em volta de San Miguel"
+   ],
+   "dias": "5 a 6 dias: 3 em Guanajuato e 2 a 3 em San Miguel de Allende.",
+   "base": "Centro de Guanajuato; centro de San Miguel perto do Jardín.",
+   "mover": "Ônibus Primera Plus entre as cidades; a pé nos centros.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês bom em San Miguel.",
+   "fuso": -7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O Festival Cervantino, em outubro, enche Guanajuato de teatro e música: reserve cedo. San Miguel é bem mais cara; Guanajuato é mais estudantil e barata.",
+   "wiki": [
+    "Guanajuato (cidade)",
+    "San Miguel de Allende"
+   ]
+  }
+ },
+ {
+  "name": "Puebla e Cholula",
+  "country": "México",
+  "lat": 19.04,
+  "lon": -98.2,
+  "fh": 13.0,
+  "tags": "co",
+  "hi": [
+   23,
+   25,
+   27,
+   28,
+   27,
+   25,
+   24,
+   24,
+   23,
+   23,
+   23,
+   23
+  ],
+  "rain": [
+   2,
+   2,
+   3,
+   6,
+   11,
+   17,
+   19,
+   18,
+   17,
+   9,
+   3,
+   1
+  ],
+  "blurb": "Capital do mole e da talavera, igrejas barrocas e a pirâmide de Cholula com o vulcão Popocatépetl atrás.",
+  "risk": [],
+  "iata": "MEX",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "puebla cholula popocatepetl talavera",
+  "guide": {
+   "sobre": "Puebla é uma cidade colonial de igrejas barrocas e fachadas de azulejo talavera, considerada a capital gastronômica do México. Ao lado, Cholula tem a pirâmide de maior volume do mundo, coberta de mato e com uma igreja no topo.",
+   "fazer": [
+    "Capilla del Rosario: capela barroca toda revestida de ouro, na igreja de Santo Domingo",
+    "Biblioteca Palafoxiana: primeira biblioteca pública das Américas, de 1646",
+    "Talavera Uriarte: oficina de cerâmica azul e branca do século XIX",
+    "Pirâmide de Cholula: túneis por dentro e a igreja de Los Remedios no topo",
+    "Tonantzintla: igreja com interior barroco indígena coberto de anjos e frutas"
+   ],
+   "comer": [
+    "Mole poblano: molho de chocolate, chiles e especiarias sobre peru",
+    "Chiles en nogada: chile recheado com molho de nozes e romã (agosto e setembro)",
+    "Cemita: sanduíche de pão com gergelim, milanesa e queijo de Oaxaca"
+   ],
+   "dias": "4 a 5 dias: 3 em Puebla e 1 a 2 em Cholula e Tonantzintla, ou combinar com a Cidade do México.",
+   "base": "Centro histórico de Puebla.",
+   "mover": "Ônibus ADO direto do aeroporto da Cidade do México (2h); táxi ou trem turístico até Cholula.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês limitado.",
+   "fuso": -7.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Chiles en nogada só aparecem de julho a setembro, na safra da romã. Suba a pirâmide de Cholula no fim da tarde para ver o Popocatépetl com céu limpo.",
+   "wiki": [
+    "Puebla (cidade)",
+    "Cholula"
+   ]
+  }
+ },
+ {
+  "name": "Holbox",
+  "country": "México",
+  "lat": 21.52,
+  "lon": -87.38,
+  "fh": 12.0,
+  "tags": "pnmo",
+  "hi": [
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   33,
+   33,
+   32,
+   31,
+   29,
+   28
+  ],
+  "rain": [
+   5,
+   3,
+   2,
+   2,
+   4,
+   9,
+   8,
+   9,
+   12,
+   10,
+   6,
+   5
+  ],
+  "blurb": "Ilha sem carros de ruas de areia, tubarão-baleia no verão, flamingos e bioluminescência à noite.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "CUN",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "holbox isla holbox chiquila whale shark",
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "nivel": "iniciante",
+   "destaques": "snorkel com tubarões-baleia em mar aberto (jun a set), mantas-gigantes no verão; flamingos, pelicanos e bioluminescência na lagoa",
+   "agua": 29
+  },
+  "guide": {
+   "sobre": "Ilha estreita na ponta norte do Yucatán, sem carros, com ruas de areia, casas pintadas e mar raso esverdeado. É a base para nadar com tubarões-baleia no verão e ver flamingos e pelicanos o ano inteiro.",
+   "fazer": [
+    "Nado com tubarão-baleia: barcos de junho a setembro em mar aberto",
+    "Punta Mosquito: banco de areia com flamingos, andando pela água rasa",
+    "Isla Pasión: ilhota de areia na lagoa Yalahau",
+    "Bioluminescência: caminhar na água à noite em Punta Cocos",
+    "Isla Contoy: reserva de aves marinhas com visitas limitadas"
+   ],
+   "comer": [
+    "Pizza de lagosta: invenção da ilha, no Roots ou no Edelyn",
+    "Ceviche: peixe e polvo no limão, nas barracas da praia",
+    "Tikin xic: peixe marinado no urucum e assado na folha de bananeira"
+   ],
+   "dias": "4 a 5 dias, de preferência combinados com Mérida ou a Riviera Maya.",
+   "base": "Centro da vila ou na praia a leste, a pé do centro.",
+   "mover": "Ônibus ou carro de Cancún até Chiquilá (2h30) e ferry de 25 min; carrinho de golfe e bicicleta na ilha.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês bom no turismo.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Leve dinheiro em espécie: há poucos caixas e falham muito. Escolha operadoras que respeitam o limite de duas pessoas na água por tubarão-baleia.",
+   "wiki": [
+    "Holbox"
+   ]
+  }
+ },
+ {
+  "name": "Guadalajara e Tequila",
+  "country": "México",
+  "lat": 20.67,
+  "lon": -103.35,
+  "fh": 13.0,
+  "tags": "c",
+  "hi": [
+   24,
+   26,
+   29,
+   31,
+   33,
+   31,
+   27,
+   27,
+   26,
+   26,
+   25,
+   24
+  ],
+  "rain": [
+   2,
+   1,
+   0,
+   0,
+   2,
+   12,
+   20,
+   19,
+   14,
+   5,
+   1,
+   2
+  ],
+  "blurb": "Terra do mariachi, murais de Orozco, a cidade de Tequila entre campos de agave azul e o lago Chapala.",
+  "risk": [],
+  "iata": "GDL",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "guadalajara tequila jalisco tlaquepaque chapala",
+  "guide": {
+   "sobre": "Guadalajara é a segunda cidade do México e o lugar de origem de símbolos do país como o mariachi e a tequila. A 1h30 fica a cidade de Tequila, no meio de uma paisagem de agave azul tombada pela UNESCO.",
+   "fazer": [
+    "Hospicio Cabañas: murais de José Clemente Orozco numa cúpula enorme",
+    "Centro histórico: catedral, teatro Degollado e a Plaza de los Mariachis",
+    "Tlaquepaque: vila de artesanato e mariachi no El Parián",
+    "Tequila: destilarias como La Rojeña e Fortaleza e os campos de agave",
+    "Ajijic e lago Chapala: vila de pintores à beira do maior lago do México"
+   ],
+   "comer": [
+    "Torta ahogada: pão recheado de carnitas afogado em molho de tomate e chile",
+    "Birria: cozido de cabrito ou carne com consomê",
+    "Carne en su jugo: caldo de carne com feijão e bacon"
+   ],
+   "dias": "5 a 6 dias: 3 em Guadalajara, 1 em Tlaquepaque, 1 a 2 em Tequila e Chapala.",
+   "base": "Colonia Americana ou centro histórico de Guadalajara.",
+   "mover": "Uber na cidade; trem turístico José Cuervo Express ou carro até Tequila.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês limitado.",
+   "fuso": -7.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "A destilaria Fortaleza é pequena e artesanal: reserve a visita. Lucha libre na Arena Coliseo às terças e domingos é programa local garantido.",
+   "wiki": [
+    "Guadalajara (México)",
+    "Tequila (Jalisco)"
+   ]
+  }
+ },
+ {
+  "name": "Barrancas del Cobre",
+  "country": "México",
+  "lat": 27.5,
+  "lon": -107.8,
+  "fh": 15.0,
+  "tags": "no",
+  "hi": [
+   13,
+   15,
+   18,
+   21,
+   25,
+   28,
+   25,
+   24,
+   23,
+   20,
+   16,
+   13
+  ],
+  "rain": [
+   5,
+   4,
+   3,
+   2,
+   2,
+   5,
+   15,
+   15,
+   9,
+   4,
+   3,
+   5
+  ],
+  "blurb": "Cânions maiores e mais fundos que o Grand Canyon, o trem El Chepe e a cultura rarámuri na serra.",
+  "risk": [],
+  "iata": "CUU",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "copper canyon barrancas del cobre el chepe creel divisadero",
+  "guide": {
+   "sobre": "Sistema de seis cânions na Serra Tarahumara, no norte do México, alguns mais fundos que o Grand Canyon. Uma ferrovia de 650 km atravessa a serra e liga vilas da etnia rarámuri, famosa pelos corredores de longa distância.",
+   "fazer": [
+    "El Chepe: trem entre Chihuahua e Los Mochis por pontes e túneis na serra",
+    "Divisadero: mirante sobre três cânions e teleférico do Parque de Aventura",
+    "Creel: Vale dos Monges, lago Arareko e missão de Cusárare",
+    "Batopilas: descida de 1.800 m até uma vila mineira colonial no fundo do cânion",
+    "Cascada de Basaseachi: cachoeira de 246 m no alto da serra"
+   ],
+   "comer": [
+    "Carne asada de Chihuahua: carne grelhada com tortilhas de farinha",
+    "Gorditas: tortilhas grossas recheadas, nas estações do trem",
+    "Queso menonita: queijo dos colonos menonitas da região"
+   ],
+   "dias": "5 a 6 dias: 1 em Chihuahua, trem até Creel, 2 em Creel e 2 em Divisadero.",
+   "base": "Creel; hotéis na borda do cânion em Divisadero.",
+   "mover": "Trem Chepe Express (turístico) ou Chepe Regional; carro ou tours a partir de Creel.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol e rarámuri; pouco inglês.",
+   "fuso": -7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Reserve o Chepe Express com antecedência. De dezembro a fevereiro pode nevar em Creel; outubro e novembro, depois das chuvas, têm a serra verde e cachoeiras cheias.",
+   "wiki": [
+    "Barrancas del Cobre"
+   ]
+  }
+ },
+ {
+  "name": "Trinidad e Viñales",
+  "country": "Cuba",
+  "lat": 21.8,
+  "lon": -80.0,
+  "fh": 10.0,
+  "tags": "cno",
+  "hi": [
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   32,
+   32,
+   31,
+   30,
+   29,
+   27
+  ],
+  "rain": [
+   4,
+   4,
+   4,
+   5,
+   10,
+   14,
+   13,
+   15,
+   15,
+   12,
+   6,
+   4
+  ],
+  "blurb": "A cidade colonial parada no tempo de Trinidad, o vale dos engenhos e os mogotes e plantações de tabaco de Viñales.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "HAV",
+  "price": 600,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "trinidad cuba vinales valle de los ingenios cienfuegos",
+  "guide": {
+   "sobre": "Trinidad é uma cidade colonial de ruas de pedra e casas pastel, quase intacta desde a era do açúcar, com música ao vivo toda noite. Viñales, no oeste, é um vale de morros arredondados e plantações de tabaco cuidadas a cavalo e boi.",
+   "fazer": [
+    "Plaza Mayor de Trinidad: palacetes coloniais e a torre do convento de San Francisco",
+    "Casa de la Música: escadaria com salsa ao vivo ao ar livre",
+    "Valle de los Ingenios: torre Manaca Iznaga e ruínas dos engenhos de açúcar",
+    "Topes de Collantes: trilha até a cachoeira e piscina natural El Nicho",
+    "Viñales: passeio a cavalo pelos mogotes e visita a uma fazenda de tabaco"
+   ],
+   "comer": [
+    "Ropa vieja: carne desfiada no molho de tomate com arroz e feijão",
+    "Canchánchara: drinque de rum, mel e limão servido em pote de barro em Trinidad",
+    "Lechón asado: porco assado inteiro, nas casas particulares"
+   ],
+   "dias": "7 a 8 dias: 1 em Havana na chegada, 3 em Trinidad com Cienfuegos de passagem e 3 em Viñales.",
+   "base": "Casas particulares no centro de Trinidad e em Viñales.",
+   "mover": "Ônibus Viazul ou táxi compartilhado entre cidades; a pé e de bicitáxi.",
+   "moeda": "Peso cubano (CUP)",
+   "lingua": "Espanhol; inglês limitado.",
+   "fuso": -6,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Leve euros em espécie em notas pequenas: cartões europeus quase não funcionam e o câmbio informal é bem melhor. Apagões são frequentes: casas particulares com gerador valem a pena.",
+   "wiki": [
+    "Trinidad (Cuba)",
+    "Viñales"
+   ]
+  }
+ },
+ {
+  "name": "Ilhas Virgens Britânicas",
+  "country": "Ilhas Virgens Britânicas",
+  "lat": 18.43,
+  "lon": -64.62,
+  "fh": 12.0,
+  "tags": "pmo",
+  "hi": [
+   28,
+   28,
+   29,
+   29,
+   30,
+   31,
+   31,
+   32,
+   32,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   9,
+   7,
+   7,
+   7,
+   9,
+   8,
+   10,
+   11,
+   11,
+   12,
+   12,
+   10
+  ],
+  "blurb": "O melhor lugar do Caribe para velejar: baías calmas, as rochas gigantes de The Baths e o naufrágio RMS Rhone.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "EIS",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bvi british virgin islands tortola virgin gorda jost van dyke anegada",
+  "dive": {
+   "temporada": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "naufrágio RMS Rhone; The Indians e as cavernas de Norman Island; The Baths; tartarugas, raias-águia, barracudas e cardumes",
+   "agua": 28
+  },
+  "guide": {
+   "sobre": "Arquipélago de cerca de 60 ilhas próximas entre si, com baías abrigadas e vento constante, o que o torna o paraíso da vela no Caribe. Tem bares de praia lendários, poucos hotéis grandes e um mar ótimo para snorkel.",
+   "fazer": [
+    "The Baths (Virgin Gorda): passar entre rochas de granito gigantes até a praia Devil's Bay",
+    "RMS Rhone: naufrágio de 1867 em águas rasas, de mergulho ou snorkel",
+    "Norman Island: snorkel nas cavernas e o bar flutuante Willy T",
+    "Jost Van Dyke: White Bay e o Painkiller no Soggy Dollar Bar, chegando a nado",
+    "Anegada: ilha plana de coral com flamingos e lagosta na brasa"
+   ],
+   "comer": [
+    "Lagosta de Anegada: grelhada na praia em tambor de óleo",
+    "Conch fritters: bolinhos fritos de caramujo-rainha",
+    "Painkiller: rum, abacaxi, laranja, coco e noz-moscada"
+   ],
+   "dias": "7 a 8 dias num catamarã com skipper, ou dividindo entre Tortola e Virgin Gorda.",
+   "base": "A bordo de um veleiro; Cane Garden Bay em Tortola; Virgin Gorda.",
+   "mover": "Voo via San Juan ou Antígua; ferries entre ilhas ou veleiro alugado.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -5.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Alugar barco sem skipper exige certificação de vela; com skipper e cozinheiro sai mais caro, mas é a melhor forma de conhecer. Dezembro a abril tem o vento ideal.",
+   "wiki": [
+    "Ilhas Virgens Britânicas"
+   ]
+  }
+ },
+ {
+  "name": "Santa Lúcia",
+  "country": "Santa Lúcia",
+  "lat": 13.9,
+  "lon": -60.97,
+  "fh": 11.0,
+  "tags": "pn",
+  "hi": [
+   29,
+   29,
+   30,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   12,
+   9,
+   8,
+   7,
+   9,
+   14,
+   17,
+   17,
+   16,
+   16,
+   17,
+   15
+  ],
+  "blurb": "Os picos gêmeos dos Pitons sobre o mar, floresta tropical, um vulcão de lama e hotéis com vista espetacular.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "UVF",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "st lucia saint lucia pitons soufriere",
+  "guide": {
+   "sobre": "Ilha montanhosa das Antilhas Menores, coberta de floresta tropical, com os dois Pitons, picos vulcânicos que saem direto do mar. Mistura influência inglesa e francesa, plantações de cacau e baías profundas.",
+   "fazer": [
+    "Gros Piton: trilha íngreme de 4 h ida e volta até o topo",
+    "Sugar Beach: praia entre os dois Pitons, com snorkel no recife",
+    "Sulphur Springs: o 'vulcão drive-in' e banho de lama quente",
+    "Diamond Falls e jardins botânicos: cachoeira colorida por minerais em Soufrière",
+    "Pigeon Island e Marigot Bay: forte inglês no norte e baía de veleiros"
+   ],
+   "comer": [
+    "Green fig and saltfish: banana verde cozida com bacalhau, prato nacional",
+    "Chocolate: cacau da fazenda Rabot Estate, do Hotel Chocolat",
+    "Bouyon: sopa grossa de carne, legumes e dumplings"
+   ],
+   "dias": "6 a 7 dias: 4 em Soufrière perto dos Pitons e 2 a 3 no norte, em Rodney Bay.",
+   "base": "Soufrière para os Pitons; Rodney Bay ou Marigot Bay.",
+   "mover": "Voo via Londres; táxi ou carro alugado (mão inglesa e estradas sinuosas); barco-táxi entre baías.",
+   "moeda": "Dólar do Caribe Oriental (XCD)",
+   "lingua": "Inglês e crioulo francês (kwéyòl).",
+   "fuso": -5.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O aeroporto internacional (Hewanorra) fica no sul: a 45 min de Soufrière e a 1h30 de Rodney Bay. Dezembro a maio é seco; a festa de rua de sexta em Gros Islet é imperdível.",
+   "wiki": [
+    "Santa Lúcia"
+   ]
+  }
+ },
+ {
+  "name": "Barbados",
+  "country": "Barbados",
+  "lat": 13.1,
+  "lon": -59.6,
+  "fh": 10.5,
+  "tags": "p",
+  "hi": [
+   29,
+   29,
+   30,
+   30,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   11,
+   7,
+   6,
+   6,
+   7,
+   12,
+   14,
+   14,
+   14,
+   14,
+   14,
+   12
+  ],
+  "blurb": "Praias calmas da costa oeste, ondas na costa atlântica, a fritura de peixe de Oistins e o berço do rum.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "BGI",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "barbados bridgetown bathsheba oistins",
+  "guide": {
+   "sobre": "Ilha plana e mais a leste do Caribe, antiga colônia inglesa com críquete, igrejas anglicanas e a destilaria de rum mais antiga do mundo. Tem praias de mar calmo no oeste e uma costa atlântica selvagem.",
+   "fazer": [
+    "Carlisle Bay: snorkel sobre naufrágios rasos com tartarugas",
+    "Bathsheba: rochas gigantes no mar e a onda Soup Bowl, na costa leste",
+    "Harrison's Cave: caverna de calcário visitada de trenzinho",
+    "Oistins Fish Fry: festa de peixe frito e música na sexta à noite",
+    "Mount Gay Visitor Centre: degustação na destilaria de rum de 1703"
+   ],
+   "comer": [
+    "Flying fish e cou-cou: peixe-voador no molho com polenta de quiabo, prato nacional",
+    "Fish cakes: bolinhos de peixe salgado com pimenta",
+    "Rum punch: rum, limão, açúcar e noz-moscada"
+   ],
+   "dias": "6 a 7 dias: praia na costa oeste ou sul e passeios de um dia à costa leste e ao interior.",
+   "base": "Costa oeste (Holetown, Speightstown) ou costa sul (St. Lawrence Gap).",
+   "mover": "Ônibus públicos e vans ZR baratos; carro alugado (mão inglesa).",
+   "moeda": "Dólar barbadiano (BBD)",
+   "lingua": "Inglês e bajan.",
+   "fuso": -5.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Voos diretos de Londres (BA e Virgin) facilitam a conexão. Não nade na costa leste: as correntes são fortes. Crop Over, no fim de julho e início de agosto, é o carnaval da ilha.",
+   "wiki": [
+    "Barbados"
+   ]
+  }
+ },
+ {
+  "name": "Granada (Caribe)",
+  "country": "Granada",
+  "lat": 12.05,
+  "lon": -61.75,
+  "fh": 12.0,
+  "tags": "pmo",
+  "hi": [
+   30,
+   30,
+   31,
+   31,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   30
+  ],
+  "rain": [
+   13,
+   9,
+   8,
+   7,
+   9,
+   15,
+   18,
+   17,
+   15,
+   15,
+   17,
+   15
+  ],
+  "blurb": "A ilha das especiarias: noz-moscada e cacau, a praia de Grand Anse e um museu de esculturas debaixo d'água.",
+  "risk": [],
+  "iata": "GND",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "grenada granada spice island grand anse carriacou",
+  "dive": {
+   "temporada": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Parque de esculturas subaquáticas de Molinere; naufrágio Bianca C; recifes de Carriacou e Sandy Island; tartarugas, raias e cavalos-marinhos",
+   "agua": 28
+  },
+  "guide": {
+   "sobre": "Ilha pequena no sul do Caribe, verde e montanhosa, grande produtora de noz-moscada e cacau. É menos turística que as vizinhas e tem praias calmas, cachoeiras e bons mergulhos.",
+   "fazer": [
+    "Grand Anse Beach: 3 km de areia branca em frente à capital",
+    "Parque de esculturas subaquáticas de Molinere: estátuas cobertas de coral, de snorkel",
+    "Naufrágio Bianca C: o 'Titanic do Caribe', navio de cruzeiro de 180 m",
+    "Grand Etang e Seven Sisters Falls: lago na cratera e trilha a cachoeiras",
+    "Belmont Estate e River Antoine: chocolate da fazenda e rum feito com roda d'água"
+   ],
+   "comer": [
+    "Oil down: cozido de fruta-pão, carne salgada e leite de coco, prato nacional",
+    "Sorvete de noz-moscada: sobremesa da ilha das especiarias",
+    "Chocolate de Granada: barras feitas na ilha, do cacau ao tablete"
+   ],
+   "dias": "6 a 8 dias: 5 em Grand Anse com mergulhos e passeios, 2 a 3 em Carriacou.",
+   "base": "Grand Anse ou Morne Rouge; Carriacou para algo mais isolado.",
+   "mover": "Ônibus-van e táxis; ferry Osprey até Carriacou (2h).",
+   "moeda": "Dólar do Caribe Oriental (XCD)",
+   "lingua": "Inglês e crioulo inglês.",
+   "fuso": -5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Fica no sul do cinturão de furacões, mas não está imune: o Beryl atingiu Carriacou em 2024. O rum River Antoine passa de 70% e não pode ir no avião.",
+   "wiki": [
+    "Granada (país)"
+   ]
+  }
+ },
+ {
+  "name": "Dominica",
+  "country": "Dominica",
+  "lat": 15.41,
+  "lon": -61.37,
+  "fh": 13.0,
+  "tags": "nmo",
+  "hi": [
+   29,
+   29,
+   30,
+   31,
+   31,
+   32,
+   32,
+   32,
+   32,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   15,
+   11,
+   12,
+   11,
+   13,
+   17,
+   20,
+   20,
+   17,
+   18,
+   18,
+   17
+  ],
+  "blurb": "A ilha mais selvagem do Caribe: floresta, cachoeiras, o Boiling Lake, bolhas vulcânicas no mar e cachalotes.",
+  "risk": [
+   8,
+   9,
+   10
+  ],
+  "iata": "DOM",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "dominica roseau boiling lake champagne reef",
+  "dive": {
+   "temporada": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Champagne Reef com bolhas vulcânicas; reserva de Scotts Head e Soufrière Pinnacle; cachalotes residentes, cavalos-marinhos e peixes-sapo",
+   "agua": 28
+  },
+  "guide": {
+   "sobre": "Ilha vulcânica coberta de floresta tropical, com poucas praias e quase nenhum turismo de resort. Vale pelas trilhas, cachoeiras, rios termais e por uma das poucas populações residentes de cachalotes do mundo.",
+   "fazer": [
+    "Boiling Lake: trilha de 6 h até um lago fervente numa cratera",
+    "Trafalgar Falls e Titou Gorge: cachoeiras gêmeas e nado num cânion estreito",
+    "Champagne Reef: snorkel entre bolhas vulcânicas que sobem do fundo",
+    "Observação de cachalotes: saídas de barco de Roseau, o ano inteiro",
+    "Território Kalinago: a última comunidade indígena caribe do Caribe"
+   ],
+   "comer": [
+    "Callaloo: sopa de folhas de taioba com coco",
+    "Bakes e saltfish: pãozinho frito com bacalhau",
+    "Suco de fruta-da-paixão e cacau: tudo cultivado na ilha"
+   ],
+   "dias": "6 a 8 dias: 4 perto de Roseau para trilhas e mar, 2 a 3 no norte em Portsmouth.",
+   "base": "Roseau ou eco-lodges nas montanhas; Portsmouth no norte.",
+   "mover": "Voos via Antígua, Barbados ou Guadalupe, ou ferry L'Express des Îles de Guadalupe ou Martinica; carro alugado ou motorista.",
+   "moeda": "Dólar do Caribe Oriental (XCD)",
+   "lingua": "Inglês e crioulo francês.",
+   "fuso": -5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Nado com cachalotes só com operadoras licenciadas, que têm licença limitada. Chove muito na floresta: leve roupa de secagem rápida; fevereiro a abril é o período mais seco.",
+   "wiki": [
+    "Dominica"
+   ]
+  }
+ },
+ {
+  "name": "Turks e Caicos",
+  "country": "Ilhas Turcas e Caicos",
+  "lat": 21.79,
+  "lon": -72.2,
+  "fh": 10.5,
+  "tags": "pm",
+  "hi": [
+   27,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   32,
+   32,
+   31,
+   29,
+   28
+  ],
+  "rain": [
+   6,
+   4,
+   4,
+   4,
+   5,
+   5,
+   5,
+   6,
+   8,
+   9,
+   8,
+   6
+  ],
+  "blurb": "Grace Bay, uma das praias mais bonitas do mundo, recifes de snorkel saindo da areia e paredões de 2.000 m.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "PLS",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "turks and caicos providenciales grace bay grand turk",
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "paredões de Grand Turk e West Caicos; Smith's Reef e Bight Reef de snorkel; tubarões-de-recife, raias-águia, golfinhos e baleias-jubarte (jan a abr)",
+   "agua": 28
+  },
+  "guide": {
+   "sobre": "Arquipélago britânico ao sul das Bahamas, com praias de areia muito branca e água rasa turquesa protegida por uma barreira de corais. Providenciales concentra hotéis; as ilhas de fora são quase desertas.",
+   "fazer": [
+    "Grace Bay: 19 km de areia branca e mar calmo",
+    "Smith's Reef e Bight Reef: snorkel com tartarugas saindo da praia",
+    "Chalk Sound: lagoa de água azul leitosa com ilhotas",
+    "Grand Turk: mergulho no paredão a poucos metros da costa",
+    "Middle Caicos: cavernas de Conch Bar e a praia de Mudjin Harbor"
+   ],
+   "comer": [
+    "Conch: caramujo-rainha em salada, fritters ou curry, no Da Conch Shack",
+    "Lagosta: grelhada, na temporada de agosto a março",
+    "Peas and rice: arroz com feijão-guandu"
+   ],
+   "dias": "6 a 7 dias em Providenciales com um dia de barco e outro em Grand Turk ou Middle Caicos.",
+   "base": "Grace Bay em Providenciales.",
+   "mover": "Voo direto de Londres (BA) ou via Miami; carro alugado em Providenciales (mão inglesa).",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "É um dos destinos mais caros do Caribe: compre no supermercado e prefira hotéis com cozinha. Baleias-jubarte passam por Salt Cay e Grand Turk de janeiro a abril.",
+   "wiki": [
+    "Turks e Caicos"
+   ]
+  }
+ },
+ {
+  "name": "Ilhas Cayman",
+  "country": "Ilhas Cayman",
+  "lat": 19.3,
+  "lon": -81.38,
+  "fh": 11.0,
+  "tags": "pm",
+  "hi": [
+   28,
+   28,
+   29,
+   30,
+   31,
+   31,
+   32,
+   32,
+   32,
+   30,
+   29,
+   28
+  ],
+  "rain": [
+   6,
+   4,
+   3,
+   3,
+   7,
+   11,
+   10,
+   10,
+   13,
+   13,
+   9,
+   7
+  ],
+  "blurb": "Raias mansas em Stingray City, a Seven Mile Beach e o paredão de Bloody Bay em Little Cayman.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "GCM",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "cayman islands grand cayman little cayman stingray city",
+  "dive": {
+   "temporada": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Stingray City com raias; USS Kittiwake; Bloody Bay Wall em Little Cayman; Devil's Grotto e Eden Rock; tartarugas, tubarões-de-recife e garoupas",
+   "agua": 28
+  },
+  "guide": {
+   "sobre": "Três ilhas britânicas no meio do Caribe, rodeadas de paredões de coral que caem a milhares de metros a poucos metros da praia. Grand Cayman tem praia, restaurantes e estrutura; Little Cayman é um paraíso de mergulho quase sem gente.",
+   "fazer": [
+    "Stingray City: banco de areia onde dezenas de raias nadam em volta dos visitantes",
+    "Seven Mile Beach: praia longa e calma com snorkel no recife",
+    "USS Kittiwake: navio afundado como recife artificial, ótimo de snorkel",
+    "Bloody Bay Wall (Little Cayman): paredão que começa a 6 m e cai ao abismo",
+    "Starfish Point e Rum Point: estrelas-do-mar na água rasa e baía tranquila"
+   ],
+   "comer": [
+    "Peixe à moda Cayman: peixe cozido com tomate, cebola e pimenta",
+    "Rum cake Tortuga: bolo de rum, o souvenir da ilha",
+    "Conch fritters: bolinhos de caramujo-rainha"
+   ],
+   "dias": "6 a 7 dias: 4 em Grand Cayman e 2 a 3 em Little Cayman para mergulhar.",
+   "base": "Seven Mile Beach ou East End em Grand Cayman; resorts de mergulho em Little Cayman.",
+   "mover": "Voo via Miami ou Londres; carro alugado ou ônibus em Grand Cayman; voo de 30 min a Little Cayman.",
+   "moeda": "Dólar das Ilhas Cayman (KYD)",
+   "lingua": "Inglês.",
+   "fuso": -6.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Little Cayman tem poucos quartos e pacotes de mergulho: reserve cedo. Visibilidade passa de 30 m de abril a setembro, mas a temporada de furacões começa em junho.",
+   "wiki": [
+    "Ilhas Cayman"
+   ]
+  }
+ },
+ {
+  "name": "El Salvador",
+  "country": "El Salvador",
+  "lat": 13.69,
+  "lon": -89.19,
+  "fh": 14.0,
+  "tags": "pco",
+  "hi": [
+   30,
+   31,
+   32,
+   32,
+   31,
+   30,
+   31,
+   31,
+   30,
+   29,
+   29,
+   30
+  ],
+  "rain": [
+   1,
+   1,
+   2,
+   5,
+   13,
+   20,
+   19,
+   20,
+   21,
+   14,
+   4,
+   1
+  ],
+  "blurb": "Ondas de surfe o ano inteiro, vulcões com lagoas na cratera, a Ruta de las Flores e as melhores pupusas.",
+  "risk": [],
+  "iata": "SAL",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "el salvador el tunco el zonte surf city santa ana ruta de las flores",
+  "guide": {
+   "sobre": "Menor país da América Central, cheio de vulcões e com uma costa de ondas famosas no mundo do surfe. Ficou bem mais seguro nos últimos anos e começa a receber viajantes atrás de natureza, café e vilas coloniais.",
+   "fazer": [
+    "El Tunco e El Zonte: vilas de surfe com pôr do sol nas rochas",
+    "Vulcão de Santa Ana: trilha até a cratera com lagoa verde-turquesa",
+    "Lago de Coatepeque: lago numa caldeira vulcânica, com caiaque e mergulho",
+    "Ruta de las Flores: vilas coloridas e a feira gastronômica de Juayúa no fim de semana",
+    "Joya de Cerén e Suchitoto: aldeia maia soterrada por cinzas e cidade colonial no lago"
+   ],
+   "comer": [
+    "Pupusas: tortilha grossa recheada de queijo, feijão e torresmo, com curtido",
+    "Yuca frita com chicharrón: mandioca frita com torresmo",
+    "Café de altura: cultivado nas encostas dos vulcões"
+   ],
+   "dias": "7 a 8 dias: 3 na costa em El Tunco ou El Zonte, 2 na Ruta de las Flores, 2 em Santa Ana e Coatepeque.",
+   "base": "El Tunco ou El Zonte; Juayúa ou Ataco; Lago de Coatepeque.",
+   "mover": "Voo via Madri (Iberia direto); carro alugado ou motorista; ônibus locais baratos.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Espanhol; inglês nas vilas de surfe.",
+   "fuso": -7.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O país vive em estado de exceção desde 2022: leve passaporte sempre e respeite blitzes. Novembro a abril é seco e o melhor para trilhas; as maiores ondas vêm de março a outubro.",
+   "wiki": [
+    "El Salvador"
+   ]
+  }
+ },
+ {
+  "name": "Big Island do Havaí",
+  "country": "Estados Unidos",
+  "lat": 19.6,
+  "lon": -155.5,
+  "fh": 21.0,
+  "tags": "pnm",
+  "hi": [
+   27,
+   27,
+   27,
+   28,
+   28,
+   29,
+   29,
+   30,
+   30,
+   29,
+   28,
+   27
+  ],
+  "rain": [
+   4,
+   4,
+   6,
+   6,
+   6,
+   5,
+   6,
+   6,
+   6,
+   6,
+   5,
+   4
+  ],
+  "blurb": "Lava do Kīlauea, estrelas no Mauna Kea, praia de areia preta com tartarugas e mergulho noturno com mantas.",
+  "risk": [],
+  "iata": "KOA",
+  "price": 1100,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "big island hawaii kona hilo kilauea mauna kea",
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "mergulho noturno com mantas em Keauhou e Garden Eel Cove; blackwater dive em Kona; Two Step e Kealakekua Bay de snorkel; tartarugas-verdes e golfinhos-rotadores",
+   "agua": 26
+  },
+  "guide": {
+   "sobre": "A maior e mais nova ilha do Havaí, com vulcões ativos, desertos de lava, florestas e a montanha mais alta do Pacífico. Tem quase todos os climas do planeta em poucas horas de carro e menos turismo de massa que Oahu e Maui.",
+   "fazer": [
+    "Hawai'i Volcanoes National Park: cratera do Kīlauea brilhando à noite e o túnel de lava Thurston",
+    "Mauna Kea: pôr do sol acima das nuvens a 4.200 m e estrelas no centro de visitantes",
+    "Mergulho noturno com mantas: em Keauhou ou Garden Eel Cove, também de snorkel",
+    "Kealakekua Bay: snorkel no monumento ao Capitão Cook, com golfinhos-rotadores",
+    "Punalu'u e Waipi'o: praia de areia preta com tartarugas e o vale sagrado visto do mirante"
+   ],
+   "comer": [
+    "Poke: cubos de atum cru temperado com shoyu e gergelim",
+    "Loco moco: arroz, hambúrguer, ovo frito e molho, nascido em Hilo",
+    "Café Kona: cultivado nas encostas de Kona, com visita às fazendas"
+   ],
+   "dias": "7 a 9 dias: 4 em Kona na costa oeste e 3 a 4 em Hilo ou Volcano para o parque.",
+   "base": "Kailua-Kona; Volcano Village ou Hilo.",
+   "mover": "Carro alugado obrigatório (4x4 para o topo do Mauna Kea); voo via Los Angeles ou São Francisco.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês e havaiano.",
+   "fuso": -11.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Para o topo do Mauna Kea, só com 4x4 ou tour, e pare no centro de visitantes para aclimatar. Confira no site do parque se há erupção ativa: a lava muda de lugar.",
+   "wiki": [
+    "Havaí (ilha)"
+   ]
+  }
  }
 ]

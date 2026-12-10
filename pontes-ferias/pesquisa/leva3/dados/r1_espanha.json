@@ -2778,5 +2778,945 @@
     "Santo André de Teixido"
    ]
   }
+ },
+ {
+  "name": "Almería e Cabo de Gata",
+  "country": "Espanha",
+  "lat": 36.8,
+  "lon": -2.2,
+  "fh": 1.2,
+  "tags": "cpnm",
+  "hi": [
+   17,
+   17,
+   19,
+   21,
+   23,
+   27,
+   30,
+   30,
+   28,
+   24,
+   20,
+   17
+  ],
+  "rain": [
+   3,
+   3,
+   2,
+   3,
+   2,
+   1,
+   0,
+   0,
+   1,
+   3,
+   3,
+   3
+  ],
+  "blurb": "Calas vulcânicas de água transparente no Cabo de Gata, a Alcazaba de Almería e o deserto de Tabernas.",
+  "risk": [],
+  "iata": "LEI",
+  "price": 70,
+  "eclipse": [
+   "p",
+   97,
+   0,
+   "10:53",
+   43
+  ],
+  "alias": "almeria cabo de gata nijar san jose tabernas",
+  "guide": {
+   "sobre": "Almería é o canto mais seco da Europa, com uma alcazaba árabe enorme sobre a cidade e o deserto de Tabernas, onde se filmaram westerns. O Parque Natural de Cabo de Gata-Níjar tem a costa mais selvagem do Mediterrâneo espanhol: calas de areia escura, aldeias brancas e água muito limpa.",
+   "fazer": [
+    "Playa de Mónsul e Los Genoveses: calas sem construções, com dunas",
+    "Cala de San Pedro: só a pé ou de barco desde Las Negras",
+    "Snorkel na Isleta del Moro e Cala del Plomo: pradarias de posidônia",
+    "Alcazaba de Almería: fortaleza árabe com vista da cidade",
+    "Desierto de Tabernas: Fort Bravo e cenários de faroeste"
+   ],
+   "comer": [
+    "Gurullos: massa caseira com coelho ou caracol",
+    "Tapas grátis de Almería: cada bebida vem com tapa à escolha",
+    "Tomate RAF e gambas rojas de Garrucha"
+   ],
+   "dias": "4 a 5 dias: 1 em Almería e Tabernas, 3 a 4 entre San José, Las Negras e Agua Amarga.",
+   "base": "San José ou Agua Amarga para as praias; centro de Almería.",
+   "mover": "Voo direto a Almería (1h15) e carro; no verão, ônibus-lançadeira obrigatória para Mónsul e Genoveses.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol com sotaque andaluz forte; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em julho e agosto o acesso de carro a Mónsul e Genoveses é limitado: cheguem cedo ou usem o ônibus. Não há sombra nas praias: levem guarda-sol e água.",
+   "wiki": [
+    "Almeria",
+    "Parque Natural de Cabo de Gata-Níjar",
+    "Deserto de Tabernas"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "nivel": "iniciante a intermediário",
+   "destaques": "Isleta del Moro, Cala de San Pedro, Los Escullos, Arrecife de las Sirenas; posidônia, meros, polvos, cavalas e formações vulcânicas",
+   "agua": 24
+  }
+ },
+ {
+  "name": "La Palma",
+  "country": "Espanha",
+  "lat": 28.68,
+  "lon": -17.86,
+  "fh": 4.0,
+  "tags": "no",
+  "hi": [
+   21,
+   21,
+   22,
+   22,
+   23,
+   24,
+   26,
+   27,
+   27,
+   26,
+   24,
+   22
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   3,
+   2,
+   1,
+   0,
+   0,
+   2,
+   4,
+   6,
+   7
+  ],
+  "blurb": "A 'ilha bonita': a Caldera de Taburiente, florestas de louro, vulcões recentes e um dos melhores céus estrelados do mundo.",
+  "risk": [],
+  "iata": "SPC",
+  "price": 180,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "09:32",
+   25
+  ],
+  "alias": "la palma isla bonita santa cruz de la palma",
+  "guide": {
+   "sobre": "La Palma é a ilha mais verde e íngreme das Canárias, com uma caldeira vulcânica gigante, florestas de laurissilva e vulcões que entraram em erupção em 2021. É reserva Starlight, com os grandes telescópios do Roque de los Muchachos, e quase não tem turismo de massa.",
+   "fazer": [
+    "Caldera de Taburiente: trilha desde Los Brecitos até a Playa de Taburiente",
+    "Roque de los Muchachos: mirante a 2.426 m e observatórios",
+    "Ruta de los Volcanes e vulcão Tajogaite de 2021",
+    "Los Tilos: floresta de louro e cascatas",
+    "Santa Cruz de La Palma: varandas de madeira coloniais"
+   ],
+   "comer": [
+    "Papas arrugadas com mojo verde e vermelho",
+    "Queijo palmero defumado",
+    "Bienmesabe e vinho malvasía de Fuencaliente"
+   ],
+   "dias": "5 a 7 dias: base no leste ou oeste, alternando trilhas e costa.",
+   "base": "Los Llanos de Aridane no oeste (mais sol) ou Santa Cruz.",
+   "mover": "Voo via Madri ou Tenerife (cerca de 4 h no total); carro indispensável.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol com sotaque canário; inglês bom no turismo.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Há poucos voos diretos de Barcelona: em geral a conexão é via Madri ou Tenerife Norte. Façam a astronomia em noite sem lua, com guia certificado Starlight.",
+   "wiki": [
+    "La Palma",
+    "Parque Nacional da Caldeira de Taburiente",
+    "Observatório Roque de los Muchachos"
+   ]
+  }
+ },
+ {
+  "name": "La Gomera",
+  "country": "Espanha",
+  "lat": 28.1,
+  "lon": -17.2,
+  "fh": 3.0,
+  "tags": "no",
+  "hi": [
+   21,
+   21,
+   22,
+   22,
+   23,
+   25,
+   27,
+   28,
+   27,
+   26,
+   24,
+   22
+  ],
+  "rain": [
+   4,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "blurb": "Floresta de neblina pré-histórica de Garajonay, vales de palmeiras e a língua assobiada, a 50 min de ferry de Tenerife.",
+  "risk": [],
+  "iata": "TFS",
+  "price": 130,
+  "eclipse": [
+   "p",
+   79,
+   0,
+   "09:33",
+   26
+  ],
+  "alias": "gomera garajonay valle gran rey",
+  "guide": {
+   "sobre": "La Gomera é uma ilha redonda e montanhosa cortada por barrancos profundos, com o Parque Nacional de Garajonay no centro, uma floresta de laurissilva coberta de musgo. Ritmo lento, aldeias de terraços e o silbo gomero, linguagem assobiada patrimônio da UNESCO.",
+   "fazer": [
+    "Garajonay: trilha ao Alto de Garajonay e El Cedro",
+    "Valle Gran Rey: vale de palmeiras e terraços até o mar",
+    "Los Órganos: colunas de basalto vistas de barco",
+    "Agulo e Hermigua: vilas no norte e o Mirador de Abrante de vidro",
+    "Roque de Agando: agulha vulcânica sobre a estrada central"
+   ],
+   "comer": [
+    "Almogrote: pasta de queijo curado, pimenta e alho",
+    "Miel de palma: xarope de seiva de palmeira",
+    "Potaje de berros: sopa de agrião"
+   ],
+   "dias": "5 a 6 dias: base em Valle Gran Rey ou Hermigua, com dias de trilha.",
+   "base": "Valle Gran Rey para sol e mar; Hermigua ou Agulo para o norte verde.",
+   "mover": "Voo a Tenerife Sul e ferry Fred. Olsen ou Armas de Los Cristianos (50 min); carro na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol com sotaque canário; inglês bom no turismo.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O preço é do voo até Tenerife; somem cerca de 70 € de ferry ida e volta por pessoa. Estradas de muitas curvas: calculem o dobro do tempo do GPS.",
+   "wiki": [
+    "Gomera",
+    "Parque Nacional de Garajonay",
+    "Silbo gomero"
+   ]
+  }
+ },
+ {
+  "name": "Ronda e Pueblos Blancos",
+  "country": "Espanha",
+  "lat": 36.74,
+  "lon": -5.17,
+  "fh": 1.5,
+  "tags": "cn",
+  "hi": [
+   12,
+   14,
+   17,
+   19,
+   23,
+   28,
+   32,
+   32,
+   28,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   7,
+   6,
+   5,
+   6,
+   4,
+   1,
+   0,
+   0,
+   2,
+   5,
+   7,
+   8
+  ],
+  "blurb": "A Puente Nuevo sobre o Tajo de Ronda, aldeias brancas como Grazalema e Zahara e a serra de pinsapos.",
+  "risk": [],
+  "iata": "AGP",
+  "price": 60,
+  "eclipse": [
+   "t",
+   100,
+   140,
+   "10:47",
+   38
+  ],
+  "alias": "ronda grazalema zahara setenil pueblos blancos",
+  "guide": {
+   "sobre": "Ronda fica sobre um desfiladeiro de 100 m dividido pela Puente Nuevo, com uma das praças de touros mais antigas da Espanha. Ao redor, os Pueblos Blancos são aldeias caiadas penduradas nas serras de Cádiz e Málaga, como Grazalema, Zahara de la Sierra e Setenil, com casas sob a rocha.",
+   "fazer": [
+    "Puente Nuevo e trilha ao fundo do Tajo",
+    "Plaza de Toros de Ronda e Baños Árabes",
+    "Setenil de las Bodegas: ruas sob a rocha",
+    "Zahara de la Sierra e Garganta Verde: lago turquesa e cânion",
+    "Grazalema e o Pinsapar: trilha por abetos raros (com permissão)"
+   ],
+   "comer": [
+    "Rabo de toro: rabo de touro cozido em vinho",
+    "Queijo payoyo de cabra, de Grazalema",
+    "Chacinas da Serranía e vinho de Ronda"
+   ],
+   "dias": "4 dias: 2 em Ronda, 2 pelas aldeias com uma noite em Grazalema ou Zahara.",
+   "base": "Ronda perto da Puente Nuevo; Grazalema para a serra.",
+   "mover": "Voo a Málaga (1h30) e 1h45 de carro; trem existe até Ronda, mas para as aldeias precisa de carro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol com sotaque andaluz forte; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Ronda fica dentro da faixa de totalidade do eclipse de 2 de agosto de 2027: reservem já. Garganta Verde e Pinsapar exigem permissão gratuita do parque.",
+   "wiki": [
+    "Ronda",
+    "Grazalema",
+    "Zahara de la Sierra",
+    "Setenil de las Bodegas"
+   ]
+  }
+ },
+ {
+  "name": "Úbeda e Baeza",
+  "country": "Espanha",
+  "lat": 38.01,
+  "lon": -3.37,
+  "fh": 1.4,
+  "tags": "co",
+  "hi": [
+   12,
+   14,
+   17,
+   20,
+   24,
+   30,
+   34,
+   34,
+   29,
+   22,
+   16,
+   12
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   6,
+   5,
+   2,
+   0,
+   1,
+   3,
+   5,
+   6,
+   7
+  ],
+  "blurb": "Duas joias renascentistas da UNESCO num mar de oliveiras, com o melhor azeite da Espanha.",
+  "risk": [],
+  "iata": "GRX",
+  "price": 60,
+  "eclipse": [
+   "p",
+   96,
+   0,
+   "10:51",
+   41
+  ],
+  "alias": "ubeda baeza jaen",
+  "guide": {
+   "sobre": "Úbeda e Baeza, a 9 km uma da outra, são o melhor conjunto renascentista da Espanha, com palácios e igrejas de Vandelvira. Ficam no meio da província de Jaén, a maior produtora de azeite do mundo, e quase não recebem turismo internacional.",
+   "fazer": [
+    "Plaza Vázquez de Molina em Úbeda: Sacra Capilla del Salvador",
+    "Sinagoga del Agua e Palacio de las Cadenas",
+    "Catedral de Baeza e a Universidade onde Machado lecionou",
+    "Paseo de las Murallas de Baeza: vista do vale do Guadalquivir",
+    "Almazara (lagar) de azeite: visita e degustação"
+   ],
+   "comer": [
+    "Andrajos: guisado de massa e bacalhau",
+    "Pipirrana: salada de tomate, pimentão e azeite",
+    "Azeite virgem extra picual em degustação"
+   ],
+   "dias": "2 a 3 dias, combinando bem com Cazorla.",
+   "base": "Centro de Úbeda (Parador no palácio).",
+   "mover": "Voo a Granada ou Madri e 1h30 a 3h de carro; ônibus para Úbeda; carro facilita as almazaras.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol com sotaque andaluz forte; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Na colheita da azeitona (novembro a janeiro) dá para ver as almazaras moendo e provar o azeite novo. Verão muito quente.",
+   "wiki": [
+    "Úbeda",
+    "Baeza",
+    "Conjuntos monumentais renascentistas de Úbeda e Baeza"
+   ]
+  }
+ },
+ {
+  "name": "Sierra de Cazorla",
+  "country": "Espanha",
+  "lat": 37.9,
+  "lon": -2.9,
+  "fh": 1.6,
+  "tags": "no",
+  "hi": [
+   11,
+   13,
+   16,
+   18,
+   23,
+   29,
+   33,
+   33,
+   28,
+   21,
+   15,
+   12
+  ],
+  "rain": [
+   7,
+   6,
+   6,
+   7,
+   6,
+   2,
+   1,
+   1,
+   3,
+   6,
+   7,
+   8
+  ],
+  "blurb": "Maior parque natural da Espanha: nascente do Guadalquivir, cabras-montesas, veados e trilhas em gargantas.",
+  "risk": [],
+  "iata": "GRX",
+  "price": 60,
+  "eclipse": [
+   "p",
+   96,
+   0,
+   "10:52",
+   42
+  ],
+  "alias": "cazorla segura las villas guadalquivir",
+  "guide": {
+   "sobre": "O Parque Natural das Sierras de Cazorla, Segura y Las Villas é o maior espaço protegido da Espanha, coberto de pinheiros, com cachoeiras e muita fauna. A vila de Cazorla, sob um castelo, é a porta de entrada, e Segura de la Sierra é uma aldeia mudéjar no alto de um morro.",
+   "fazer": [
+    "Ruta del Río Borosa: 11 km por pontes e túneis até lagos de montanha",
+    "Nacimiento del Guadalquivir: nascente do grande rio andaluz",
+    "Cazorla: Castillo de la Yedra e ruínas de Santa María",
+    "Segura de la Sierra: castelo e banhos árabes",
+    "Embalse del Tranco: caiaque e veados ao entardecer"
+   ],
+   "comer": [
+    "Gachas e ajoatao: pratos de pastor",
+    "Carne de caça: javali e veado",
+    "Rin-ran: bacalhau com batata e pimentão"
+   ],
+   "dias": "3 a 4 dias: 1 em Cazorla, 2 no parque e 1 em Segura.",
+   "base": "Vila de Cazorla ou hotel dentro do parque em Arroyo Frío.",
+   "mover": "Voo a Granada e 2h30 de carro; carro indispensável.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol com sotaque andaluz forte; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "No outono acontece a brama dos veados, ótima ao entardecer. A Ruta del Río Borosa lota nos fins de semana: comecem às 8h.",
+   "wiki": [
+    "Parque Natural das Serras de Cazorla, Segura e Las Villas",
+    "Cazorla",
+    "Segura de la Sierra"
+   ]
+  }
+ },
+ {
+  "name": "Alicante e Costa Blanca",
+  "country": "Espanha",
+  "lat": 38.5,
+  "lon": -0.2,
+  "fh": 1.1,
+  "tags": "cp",
+  "hi": [
+   17,
+   18,
+   20,
+   22,
+   25,
+   28,
+   31,
+   31,
+   29,
+   25,
+   20,
+   17
+  ],
+  "rain": [
+   3,
+   3,
+   3,
+   4,
+   3,
+   1,
+   0,
+   1,
+   3,
+   4,
+   3,
+   3
+  ],
+  "blurb": "Castelo de Santa Bárbara sobre a praia, Altea branca, o rochedo de Calp e calas em Xàbia.",
+  "risk": [],
+  "iata": "ALC",
+  "price": 50,
+  "eclipse": [
+   "p",
+   94,
+   0,
+   "10:55",
+   44
+  ],
+  "alias": "alicante alacant altea calpe calp javea xabia guadalest",
+  "guide": {
+   "sobre": "Alicante é uma cidade de praia descontraída, com castelo no morro, calçadão de palmeiras e muita tapa. Ao norte, a Costa Blanca alterna vilas brancas como Altea, o Peñón de Ifach em Calp, a aldeia de Guadalest e as calas de água transparente de Xàbia.",
+   "fazer": [
+    "Castillo de Santa Bárbara e bairro de Santa Cruz",
+    "Explanada e praia do Postiguet",
+    "Altea: centro branco e igreja de cúpula azul",
+    "Peñón de Ifach em Calp e calas de Xàbia (La Granadella, Portitxol)",
+    "Guadalest e Fonts de l'Algar: aldeia-castelo e cascatas"
+   ],
+   "comer": [
+    "Arroz a banda e arroz con costra",
+    "Turrón de Jijona e Alicante",
+    "Coca amb tonyina e salazones"
+   ],
+   "dias": "4 a 5 dias: 2 em Alicante e 2 a 3 entre Altea e Xàbia.",
+   "base": "Centro de Alicante; Altea ou Xàbia para o litoral norte.",
+   "mover": "Voo a Alicante (1h10) ou trem; bonde TRAM até Altea e Dénia, carro para as calas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e valenciano; inglês bom no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em julho e agosto a Costa Blanca enche: prefiram maio, junho ou setembro. As Hogueras de San Juan (20 a 24 de junho) queimam monumentos como as Fallas.",
+   "wiki": [
+    "Alicante",
+    "Altea",
+    "Calp",
+    "Xàbia"
+   ]
+  }
+ },
+ {
+  "name": "Peñíscola e Castelló",
+  "country": "Espanha",
+  "lat": 40.36,
+  "lon": 0.4,
+  "fh": 1.3,
+  "tags": "cpo",
+  "hi": [
+   15,
+   16,
+   18,
+   20,
+   23,
+   27,
+   30,
+   30,
+   27,
+   23,
+   19,
+   16
+  ],
+  "rain": [
+   4,
+   3,
+   4,
+   5,
+   4,
+   2,
+   1,
+   2,
+   4,
+   5,
+   4,
+   4
+  ],
+  "blurb": "Castelo templário numa península sobre o mar, a Serra d'Irta sem prédios e vilas medievais como Morella.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 40,
+  "eclipse": [
+   "p",
+   88,
+   0,
+   "10:55",
+   44
+  ],
+  "alias": "peniscola castellon castello morella irta columbretes",
+  "guide": {
+   "sobre": "Peñíscola é uma cidade murada numa rocha ligada à terra por um istmo, com o castelo do Papa Luna e praias dos dois lados. A província de Castelló esconde ainda a costa virgem da Serra d'Irta, a vila medieval de Morella no interior e as ilhas vulcânicas das Columbretes.",
+   "fazer": [
+    "Castillo del Papa Luna e muralhas de Peñíscola",
+    "Serra d'Irta: trilha costeira e calas sem urbanização",
+    "Morella: vila amuralhada no alto de um morro",
+    "Islas Columbretes: reserva marinha vulcânica, de barco",
+    "Benicàssim e o Desierto de las Palmas"
+   ],
+   "comer": [
+    "Arroz a banda e langostinos de Vinaròs",
+    "Croquetas e flaó de Morella",
+    "Trufa negra de Els Ports, no inverno"
+   ],
+   "dias": "3 a 4 dias: 2 em Peñíscola, 1 em Morella, 1 em Irta ou Columbretes.",
+   "base": "Peñíscola dentro das muralhas ou no calçadão.",
+   "mover": "Carro (2h30) ou trem Euromed a Benicarló-Peñíscola; carro para Morella.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e valenciano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O passeio às Columbretes depende do mar e sai de Castelló ou Peñíscola; mergulho ali só com operadora autorizada. Peñíscola serviu de cenário em Game of Thrones.",
+   "wiki": [
+    "Peníscola",
+    "Castelló de la Plana",
+    "Morella",
+    "Ilhas Columbretes"
+   ]
+  }
+ },
+ {
+  "name": "Doñana e Huelva",
+  "country": "Espanha",
+  "lat": 37.0,
+  "lon": -6.45,
+  "fh": 1.5,
+  "tags": "pno",
+  "hi": [
+   16,
+   18,
+   21,
+   23,
+   26,
+   30,
+   33,
+   33,
+   30,
+   25,
+   20,
+   17
+  ],
+  "rain": [
+   6,
+   5,
+   4,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   6,
+   7
+  ],
+  "blurb": "Pântanos e dunas de Doñana com flamingos e linces, a aldeia de El Rocío e as praias de areia infinita de Huelva.",
+  "risk": [],
+  "iata": "SVQ",
+  "price": 60,
+  "eclipse": [
+   "p",
+   99,
+   0,
+   "10:46",
+   37
+  ],
+  "alias": "donana doñana el rocio huelva mazagon matalascanas aracena",
+  "guide": {
+   "sobre": "Doñana é o maior parque nacional da Espanha, uma marisma de aves migratórias, dunas e pinhais onde vive o lince-ibérico. Em volta ficam El Rocío, aldeia de ruas de areia que parece do faroeste, as praias de Mazagón e o porto de Palos, de onde saiu Colombo.",
+   "fazer": [
+    "Visita guiada de 4x4 a Doñana desde El Acebuche ou Sanlúcar",
+    "El Rocío: ermida e aves na marisma ao amanhecer",
+    "Praias de Mazagón e Cuesta Maneli: dunas e pinheiros sobre o mar",
+    "Muelle de las Carabelas e Mosteiro de La Rábida em Palos",
+    "Sierra de Aracena e Gruta das Maravilhas: presunto de Jabugo"
+   ],
+   "comer": [
+    "Gambas blancas de Huelva",
+    "Jamón de Jabugo DOP",
+    "Coquinas e choco frito"
+   ],
+   "dias": "4 dias: 2 em Doñana e El Rocío, 1 nas praias e Palos, 1 em Aracena.",
+   "base": "El Rocío, Mazagón ou Matalascañas.",
+   "mover": "Voo a Sevilha (1h30) e 1h de carro; o interior do parque só com visita autorizada.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol com sotaque andaluz forte; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "As visitas de 4x4 têm vagas limitadas: reservem. Evitem a semana da Romaria de El Rocío (Pentecostes) se não forem pela festa.",
+   "wiki": [
+    "Parque Nacional de Doñana",
+    "El Rocío",
+    "Huelva"
+   ]
+  }
+ },
+ {
+  "name": "Nerja e Frigiliana",
+  "country": "Espanha",
+  "lat": 36.75,
+  "lon": -3.87,
+  "fh": 1.5,
+  "tags": "pc",
+  "hi": [
+   17,
+   17,
+   19,
+   21,
+   24,
+   27,
+   30,
+   30,
+   28,
+   24,
+   20,
+   18
+  ],
+  "rain": [
+   5,
+   5,
+   4,
+   4,
+   2,
+   1,
+   0,
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "blurb": "Mirante Balcón de Europa, a Cueva de Nerja, a aldeia mourisca de Frigiliana e o rio Chíllar a pé na água.",
+  "risk": [],
+  "iata": "AGP",
+  "price": 60,
+  "eclipse": [
+   "p",
+   99,
+   0,
+   "10:50",
+   40
+  ],
+  "alias": "nerja frigiliana axarquia maro",
+  "guide": {
+   "sobre": "Nerja é uma cidade branca sobre falésias, mais tranquila que o resto da Costa del Sol, com calas e uma caverna enorme. Frigiliana, a 7 km, é uma das aldeias mais bonitas da Andaluzia, e a Axarquia tem trilhas de rio e falésias de Maro-Cerro Gordo.",
+   "fazer": [
+    "Balcón de Europa e praia de Burriana",
+    "Cueva de Nerja: salões com a maior coluna de estalactite conhecida",
+    "Frigiliana: bairro mourisco de ruas brancas e escadas",
+    "Río Chíllar: trilha caminhando dentro do rio entre paredões",
+    "Acantilados de Maro-Cerro Gordo: caiaque até cascatas no mar"
+   ],
+   "comer": [
+    "Espetos de sardinha na brasa",
+    "Ajoblanco: sopa fria de amêndoa e alho",
+    "Miel de caña de Frigiliana e vinho moscatel da Axarquia"
+   ],
+   "dias": "3 a 4 dias em Nerja com dias em Frigiliana, Chíllar e Maro.",
+   "base": "Centro de Nerja perto do Balcón de Europa.",
+   "mover": "Voo a Málaga e 1h de ônibus ALSA ou carro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol com sotaque andaluz forte; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Río Chíllar é ótimo no verão com sandália fechada, mas fechado em alerta de chuva. Málaga fica no limite da totalidade do eclipse de 2027: Nerja deve ficar muito perto ou dentro.",
+   "wiki": [
+    "Nerja",
+    "Frigiliana",
+    "Gruta de Nerja"
+   ]
+  }
+ },
+ {
+  "name": "Antequera e Caminito del Rey",
+  "country": "Espanha",
+  "lat": 36.95,
+  "lon": -4.6,
+  "fh": 1.5,
+  "tags": "cno",
+  "hi": [
+   14,
+   15,
+   18,
+   20,
+   24,
+   29,
+   33,
+   33,
+   29,
+   23,
+   17,
+   14
+  ],
+  "rain": [
+   6,
+   6,
+   5,
+   5,
+   4,
+   1,
+   0,
+   0,
+   2,
+   5,
+   6,
+   7
+  ],
+  "blurb": "Passarelas sobre o Desfiladero de los Gaitanes, rochas do Torcal e dólmens da UNESCO.",
+  "risk": [],
+  "iata": "AGP",
+  "price": 60,
+  "eclipse": [
+   "p",
+   99,
+   0,
+   "10:49",
+   39
+  ],
+  "alias": "antequera caminito del rey torcal ardales",
+  "guide": {
+   "sobre": "O Caminito del Rey é uma passarela presa ao paredão de um desfiladeiro a 100 m de altura, reaberta com segurança e hoje uma das trilhas mais famosas da Espanha. Antequera, ali perto, tem dólmens de 5.000 anos e a paisagem cárstica do Torcal, além de uma alcazaba.",
+   "fazer": [
+    "Caminito del Rey: 7,7 km pelo Desfiladero de los Gaitanes",
+    "El Torcal de Antequera: labirinto de rochas empilhadas",
+    "Dólmenes de Menga e Viera: sítio megalítico da UNESCO",
+    "Alcazaba e Colegiata de Santa María em Antequera",
+    "Embalses de Ardales: lagos turquesa para nadar e caiaque"
+   ],
+   "comer": [
+    "Porra antequerana: gazpacho grosso com presunto e ovo",
+    "Mollete de Antequera: pão macio com azeite e manteiga de porco",
+    "Bienmesabe antequerano: doce de amêndoa"
+   ],
+   "dias": "2 a 3 dias: 1 no Caminito, 1 em Antequera e Torcal.",
+   "base": "Centro de Antequera ou El Chorro.",
+   "mover": "Voo a Málaga; trem a El Chorro ou Antequera e carro para o Torcal.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol com sotaque andaluz forte; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Caminito del Rey precisa de ingresso com hora marcada, que esgota semanas antes. Fecha com vento forte e não é recomendado para quem tem vertigem.",
+   "wiki": [
+    "Caminito del Rey",
+    "Antequera",
+    "Torcal de Antequera",
+    "Sítio dos Dólmens de Antequera"
+   ]
+  }
+ },
+ {
+  "name": "Guadix e Gorafe",
+  "country": "Espanha",
+  "lat": 37.3,
+  "lon": -3.14,
+  "fh": 1.3,
+  "tags": "cno",
+  "hi": [
+   11,
+   13,
+   16,
+   18,
+   23,
+   29,
+   33,
+   32,
+   27,
+   21,
+   15,
+   12
+  ],
+  "rain": [
+   4,
+   4,
+   4,
+   5,
+   4,
+   2,
+   0,
+   1,
+   2,
+   4,
+   5,
+   5
+  ],
+  "blurb": "Dormir numa casa-caverna em Guadix, o deserto de Gorafe com 200 dólmens e o castelo de La Calahorra.",
+  "risk": [],
+  "iata": "GRX",
+  "price": 60,
+  "eclipse": [
+   "p",
+   98,
+   0,
+   "10:51",
+   41
+  ],
+  "alias": "guadix gorafe calahorra baza geoparque",
+  "guide": {
+   "sobre": "Guadix tem o maior bairro de casas-caverna da Europa, ainda habitadas, escavadas em morros de argila. Ao redor, o Geoparque de Granada tem o deserto de badlands de Gorafe, com dólmens espalhados, e o castelo renascentista de La Calahorra sob a Sierra Nevada.",
+   "fazer": [
+    "Barrio de las Cuevas de Guadix e Centro de Interpretación Cuevas",
+    "Catedral de Guadix: barroca sobre mesquita",
+    "Desierto de Gorafe: mirante e Parque Megalítico",
+    "Castillo de La Calahorra: fachada sóbria e pátio renascentista italiano",
+    "Baños de Zújar: termas sobre o lago do Negratín"
+   ],
+   "comer": [
+    "Plato alpujarreño e choto (cabrito) al ajillo",
+    "Remojón: salada de laranja e bacalhau",
+    "Tortas de Guadix"
+   ],
+   "dias": "2 a 3 dias: 1 em Guadix, 1 em Gorafe, 1 em La Calahorra ou termas; combina com Granada.",
+   "base": "Hotel-caverna em Guadix ou Gorafe.",
+   "mover": "Voo a Granada e 50 min de carro; carro indispensável.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol com sotaque andaluz forte; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "As cavernas mantêm 18 a 20°C o ano todo, frescas no verão. Gorafe tem pistas de terra: carro comum passa nas principais com tempo seco.",
+   "wiki": [
+    "Guadix",
+    "Gorafe",
+    "Geoparque de Granada"
+   ]
+  }
  }
 ]

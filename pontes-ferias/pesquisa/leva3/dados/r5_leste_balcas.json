@@ -3360,5 +3360,554 @@
     "Skopelos"
    ]
   }
+ },
+ {
+  "name": "Bodrum",
+  "country": "Turquia",
+  "lat": 37.03,
+  "lon": 27.43,
+  "fh": 4.5,
+  "tags": "pc",
+  "hi": [
+   15,
+   16,
+   18,
+   21,
+   26,
+   31,
+   34,
+   34,
+   30,
+   25,
+   20,
+   16
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   3,
+   1,
+   0,
+   0,
+   1,
+   4,
+   8,
+   11
+  ],
+  "blurb": "Castelo dos Cavaleiros sobre a marina, vilas brancas da península, gulets e noite animada no Egeu turco.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "BJV",
+  "price": 180,
+  "eclipse": [
+   "p",
+   79,
+   0,
+   "12:40",
+   69
+  ],
+  "alias": "bodrum halicarnassus yalikavak gumusluk",
+  "guide": {
+   "sobre": "Bodrum é a Saint-Tropez turca, com um castelo cruzado na entrada do porto e uma península cheia de enseadas e vilas brancas. Antiga Halicarnasso, guarda as ruínas do Mausoléu, uma das sete maravilhas.",
+   "fazer": [
+    "Castelo de São Pedro: Museu de Arqueologia Subaquática",
+    "Mausoléu de Halicarnasso: ruínas da maravilha antiga",
+    "Gümüşlük: jantar de peixe com pôr do sol e ruínas submersas",
+    "Yalıkavak: marina e beach clubs",
+    "Passeio de gulet: dia de barco pelas baías da península"
+   ],
+   "comer": [
+    "Çökertme kebabı: carne com batata palha e iogurte",
+    "Meze de peixe: polvo, ervas e lula",
+    "Mandalina de Bodrum: tangerina local em sucos e doces"
+   ],
+   "dias": "5 dias: 2 em Bodrum, 1 de gulet, 2 em Gümüşlük ou Yalıkavak.",
+   "base": "Bodrum centro ou Gümüşlük para tranquilidade.",
+   "mover": "Dolmuş (micro-ônibus) entre as vilas; táxi caro; carro ajuda.",
+   "moeda": "Lira turca (TRY)",
+   "lingua": "Turco; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Combine com Éfeso (3h) ou um ferry a Kos. Julho e agosto são lotados e caros; maio, junho e setembro são melhores.",
+   "wiki": [
+    "Bodrum",
+    "Mausoléu de Halicarnasso"
+   ]
+  }
+ },
+ {
+  "name": "Éfeso e Pamukkale",
+  "country": "Turquia",
+  "lat": 37.94,
+  "lon": 27.34,
+  "fh": 5.0,
+  "tags": "cn",
+  "hi": [
+   13,
+   15,
+   18,
+   22,
+   27,
+   32,
+   35,
+   35,
+   31,
+   25,
+   19,
+   14
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   6,
+   4,
+   1,
+   0,
+   0,
+   1,
+   4,
+   8,
+   11
+  ],
+  "blurb": "Biblioteca de Celso e rua de mármore de Éfeso, e as piscinas de travertino branco de Pamukkale sobre Hierápolis.",
+  "risk": [],
+  "iata": "ADB",
+  "price": 180,
+  "eclipse": [
+   "p",
+   74,
+   0,
+   "12:39",
+   68
+  ],
+  "alias": "ephesus efes pamukkale hierapolis selcuk sirince",
+  "guide": {
+   "sobre": "Éfeso é a cidade greco-romana mais completa do Mediterrâneo oriental, com teatro para 25 mil pessoas e casas com mosaicos. A 3h, Pamukkale tem terraços de calcário branco com água termal e as ruínas de Hierápolis por cima.",
+   "fazer": [
+    "Éfeso: Biblioteca de Celso, Rua dos Curetes e Grande Teatro",
+    "Casas em Terraço: mosaicos e afrescos cobertos",
+    "Şirince: aldeia nas colinas com vinho de frutas",
+    "Terraços de travertino de Pamukkale: andar descalço na água morna",
+    "Piscina de Cleópatra e teatro de Hierápolis"
+   ],
+   "comer": [
+    "Çöp şiş: espetinhos pequenos de cordeiro de Selçuk",
+    "Gözleme: crepe recheado feito na hora",
+    "Vinho de frutas de Şirince"
+   ],
+   "dias": "4 dias: 2 em Selçuk com Éfeso e Şirince, 2 em Pamukkale.",
+   "base": "Selçuk e a vila de Pamukkale.",
+   "mover": "Voo a Izmir via Istambul; trem a Selçuk; ônibus ou carro a Pamukkale.",
+   "moeda": "Lira turca (TRY)",
+   "lingua": "Turco; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Entre em Éfeso pela porta de cima (Magnésia) e desça; chegue às 8 h para fugir do calor e dos cruzeiros. Em Pamukkale, vá ao entardecer.",
+   "wiki": [
+    "Éfeso",
+    "Pamukkale",
+    "Hierápolis"
+   ]
+  }
+ },
+ {
+  "name": "Izmir e Alaçatı",
+  "country": "Turquia",
+  "lat": 38.35,
+  "lon": 26.6,
+  "fh": 5.0,
+  "tags": "pco",
+  "hi": [
+   13,
+   14,
+   17,
+   21,
+   26,
+   31,
+   33,
+   33,
+   29,
+   24,
+   18,
+   14
+  ],
+  "rain": [
+   12,
+   10,
+   8,
+   6,
+   4,
+   1,
+   0,
+   0,
+   1,
+   5,
+   8,
+   12
+  ],
+  "blurb": "Bazar Kemeraltı e orla de Izmir, casas de pedra e windsurf em Alaçatı e praias de areia de Çeşme.",
+  "risk": [],
+  "iata": "ADB",
+  "price": 180,
+  "eclipse": [
+   "p",
+   74,
+   0,
+   "12:38",
+   68
+  ],
+  "alias": "izmir smyrna alacati cesme",
+  "guide": {
+   "sobre": "Izmir é a cidade mais liberal e mediterrânea da Turquia, com um bazar enorme e uma orla para o pôr do sol. A península de Çeşme tem Alaçatı, vila de casas de pedra e moinhos que virou o lugar da moda, com vento perfeito para windsurf.",
+   "fazer": [
+    "Kemeraltı: bazar otomano e Kızlarağası Han",
+    "Kordon: orla de Izmir ao pôr do sol",
+    "Elevador Asansör: vista do bairro judeu",
+    "Alaçatı: ruas de pedra, butiques e moinhos",
+    "Praia Ilıca e Altınkum em Çeşme"
+   ],
+   "comer": [
+    "Boyoz: folhado sefardita de Izmir",
+    "Kumru: sanduíche de linguiça e queijo de Çeşme",
+    "Sakızlı muhallebi: pudim de leite com aroeira"
+   ],
+   "dias": "5 dias: 2 em Izmir, 3 em Alaçatı e Çeşme.",
+   "base": "Alsancak em Izmir; casas de pedra em Alaçatı.",
+   "mover": "Metrô e ferry em Izmir; ônibus Havaş para Çeşme (1h).",
+   "moeda": "Lira turca (TRY)",
+   "lingua": "Turco; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Alaçatı fica mais cara e cheia em julho e agosto; o festival de ervas em abril é uma boa época. Combine com Éfeso a 1h de Izmir.",
+   "wiki": [
+    "Esmirna",
+    "Alaçatı",
+    "Çeşme"
+   ]
+  }
+ },
+ {
+  "name": "Mardin e Göbekli Tepe",
+  "country": "Turquia",
+  "lat": 37.3,
+  "lon": 39.5,
+  "fh": 6.5,
+  "tags": "cno",
+  "hi": [
+   8,
+   10,
+   14,
+   19,
+   26,
+   33,
+   38,
+   37,
+   32,
+   24,
+   16,
+   10
+  ],
+  "rain": [
+   10,
+   10,
+   10,
+   8,
+   5,
+   1,
+   0,
+   0,
+   1,
+   4,
+   7,
+   10
+  ],
+  "blurb": "Templo mais antigo do mundo em Göbekli Tepe, lagos sagrados de Urfa e a cidade de pedra dourada de Mardin.",
+  "risk": [
+   7,
+   8
+  ],
+  "iata": "GNY",
+  "price": 280,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "12:58",
+   67
+  ],
+  "alias": "mardin sanliurfa urfa gobekli tepe midyat",
+  "guide": {
+   "sobre": "O sudeste da Turquia é a Alta Mesopotâmia: Şanlıurfa tem os lagos de carpas de Abraão e Göbekli Tepe, templo de 11 mil anos. Mardin é uma cidade de pedra cor de mel olhando a planície síria, com mosteiros siríacos ao redor.",
+   "fazer": [
+    "Göbekli Tepe: pilares em T de 11 mil anos",
+    "Balıklıgöl: lagos de peixes sagrados de Şanlıurfa",
+    "Museu de Arqueologia de Şanlıurfa: mosaicos e estátua de Urfa",
+    "Mardin velha: medreses, bazar e terraços sobre a Mesopotâmia",
+    "Mosteiro de Deyrulzafaran e Midyat: cristianismo siríaco"
+   ],
+   "comer": [
+    "Urfa kebabı: kebab de carne picada com pimenta isot",
+    "Çiğ köfte: bolinhos de trigo e pimenta",
+    "Kaburga dolması: costela de cordeiro recheada de Mardin"
+   ],
+   "dias": "5 dias: 2 em Şanlıurfa com Göbekli Tepe e Harran, 3 em Mardin com Midyat.",
+   "base": "Hotéis em casas antigas em Mardin velha e perto de Balıklıgöl em Urfa.",
+   "mover": "Voo a Şanlıurfa e volta por Mardin via Istambul; carro ou motorista entre as cidades.",
+   "moeda": "Lira turca (TRY)",
+   "lingua": "Turco, curdo e árabe; inglês limitado.",
+   "fuso": 1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Julho e agosto passam de 40 °C: prefira abril, maio e outubro. Vista roupa discreta; a região é conservadora e muito hospitaleira.",
+   "wiki": [
+    "Mardin",
+    "Göbekli Tepe",
+    "Şanlıurfa"
+   ]
+  }
+ },
+ {
+  "name": "Trabzon e Kaçkar",
+  "country": "Turquia",
+  "lat": 40.95,
+  "lon": 40.5,
+  "fh": 6.0,
+  "tags": "no",
+  "hi": [
+   11,
+   11,
+   13,
+   16,
+   20,
+   24,
+   27,
+   28,
+   24,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   13,
+   12,
+   13,
+   11,
+   10,
+   8,
+   6,
+   6,
+   9,
+   12,
+   12,
+   13
+  ],
+  "blurb": "Mosteiro de Sumela na falésia, chás de Rize e planaltos (yayla) com névoa nos montes Kaçkar.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "TZX",
+  "price": 250,
+  "eclipse": [
+   "p",
+   46,
+   0,
+   "12:53",
+   64
+  ],
+  "alias": "trabzon trebizond sumela kackar uzungol ayder",
+  "guide": {
+   "sobre": "A costa turca do Mar Negro é verde, chuvosa e coberta de plantações de chá, um contraste com o resto do país. Trabzon tem o mosteiro de Sumela pendurado num penhasco, e os montes Kaçkar têm vilas de madeira e trilhas alpinas.",
+   "fazer": [
+    "Mosteiro de Sumela: igreja bizantina na rocha",
+    "Hagia Sophia de Trabzon: afrescos do século XIII",
+    "Uzungöl: lago entre montanhas e casas de madeira",
+    "Ayder: yayla com termas e trilhas nos Kaçkar",
+    "Plantações de chá de Rize e Museu do Chá"
+   ],
+   "comer": [
+    "Hamsi: anchova frita do Mar Negro",
+    "Kuymak: fondue de milho e queijo",
+    "Laz böreği: folhado doce com creme"
+   ],
+   "dias": "5 dias: 2 em Trabzon com Sumela, 1 em Uzungöl, 2 em Ayder.",
+   "base": "Trabzon centro e pensões de madeira em Ayder.",
+   "mover": "Voo a Trabzon via Istambul; carro alugado para as yaylas.",
+   "moeda": "Lira turca (TRY)",
+   "lingua": "Turco; inglês limitado.",
+   "fuso": 1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Os yaylas abrem de junho a setembro; leve capa de chuva o ano todo. Sumela exige reserva em temporada alta.",
+   "wiki": [
+    "Trebizonda",
+    "Mosteiro de Sumela",
+    "Montes Kaçkar"
+   ]
+  }
+ },
+ {
+  "name": "Sheki e Cáucaso azeri",
+  "country": "Azerbaijão",
+  "lat": 41.2,
+  "lon": 47.17,
+  "fh": 7.5,
+  "tags": "cno",
+  "hi": [
+   5,
+   7,
+   11,
+   17,
+   22,
+   27,
+   30,
+   29,
+   24,
+   18,
+   12,
+   7
+  ],
+  "rain": [
+   5,
+   6,
+   8,
+   9,
+   10,
+   8,
+   5,
+   4,
+   6,
+   7,
+   7,
+   5
+  ],
+  "blurb": "Palácio do Cã com vitrais, caravançará da Rota da Seda e aldeias de montanha como Lahij e Khinalug.",
+  "risk": [],
+  "iata": "GYD",
+  "price": 350,
+  "eclipse": [
+   "p",
+   30,
+   0,
+   "14:08",
+   62
+  ],
+  "alias": "sheki shaki lahij khinalug gabala",
+  "guide": {
+   "sobre": "Sheki é uma cidade da Rota da Seda nas encostas do Grande Cáucaso, com um palácio do século XVIII decorado com vitrais shebeke. A região tem aldeias de montanha isoladas, florestas e uma cozinha própria, longe do Baku moderno.",
+   "fazer": [
+    "Palácio do Cã de Sheki: afrescos e vitrais sem pregos",
+    "Caravançará superior: dormir numa estalagem da Rota da Seda",
+    "Kish: igreja albanesa caucasiana do século I",
+    "Lahij: aldeia de caldeireiros no alto do Girdimanchay",
+    "Khinalug: uma das aldeias mais altas da Europa"
+   ],
+   "comer": [
+    "Piti de Sheki: sopa de cordeiro e grão-de-bico em pote",
+    "Halva de Sheki: doce de arroz e mel em camadas",
+    "Plov azeri: arroz com açafrão e carne"
+   ],
+   "dias": "5 dias: Baku, 2 em Sheki com Kish, 1 em Lahij ou Gabala, 1 em Khinalug.",
+   "base": "Sheki, numa casa de hóspedes ou no caravançará.",
+   "mover": "Motorista ou ônibus de Baku (5h); carro com tração para Khinalug.",
+   "moeda": "Manat azeri (AZN)",
+   "lingua": "Azeri e russo; inglês limitado.",
+   "fuso": 2.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Faça o visto eletrônico ASAN antes da viagem. Dá para seguir de Sheki para Tbilisi pela fronteira de Lagodekhi.",
+   "wiki": [
+    "Şəki",
+    "Lahıc"
+   ]
+  }
+ },
+ {
+  "name": "Batumi e Adjara",
+  "country": "Geórgia",
+  "lat": 41.64,
+  "lon": 41.64,
+  "fh": 5.5,
+  "tags": "pcn",
+  "hi": [
+   11,
+   11,
+   13,
+   16,
+   20,
+   24,
+   27,
+   28,
+   25,
+   21,
+   16,
+   12
+  ],
+  "rain": [
+   15,
+   14,
+   14,
+   11,
+   10,
+   11,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15
+  ],
+  "blurb": "Orla de arranha-céus excêntricos no Mar Negro, jardim botânico subtropical e cascatas e vinho nas montanhas da Adjara.",
+  "risk": [],
+  "iata": "BUS",
+  "price": 250,
+  "eclipse": [
+   "p",
+   42,
+   0,
+   "13:58",
+   65
+  ],
+  "alias": "batumi adjara ajara",
+  "guide": {
+   "sobre": "Batumi é a cidade de praia da Geórgia, com um bulevar de 7 km, arquitetura extravagante e cassinos. Ao fundo, a Adjara montanhosa tem cascatas, pontes de pedra medievais e a culinária do famoso khachapuri adjaruli.",
+   "fazer": [
+    "Bulevar de Batumi: estátua Ali e Nino e Torre do Alfabeto",
+    "Jardim Botânico de Batumi: plantas subtropicais sobre o mar",
+    "Cascata de Makhuntseti e ponte da rainha Tamar",
+    "Fortaleza de Gonio: forte romano na costa",
+    "Mtirala: parque nacional de floresta úmida"
+   ],
+   "comer": [
+    "Khachapuri adjaruli: pão em barco com queijo, ovo e manteiga",
+    "Borano: queijo derretido na manteiga",
+    "Chacha: aguardente de uva georgiana"
+   ],
+   "dias": "4 a 5 dias: 2 em Batumi, 2 nas montanhas da Adjara.",
+   "base": "Cidade velha de Batumi, perto da Praça Europa.",
+   "mover": "Voo a Batumi via Istambul; táxi Bolt barato; marshrutka para as montanhas.",
+   "moeda": "Lari georgiano (GEL)",
+   "lingua": "Georgiano; russo e inglês entre jovens.",
+   "fuso": 2.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Batumi é a cidade mais chuvosa da Geórgia: a melhor época é de junho a setembro. Brasileiros e europeus entram sem visto.",
+   "wiki": [
+    "Batumi",
+    "Adjara"
+   ]
+  }
  }
 ]

@@ -3019,5 +3019,967 @@
    "destaques": "Tokong Laut, Sugar Wreck, Temple of the Sea, Shark Point; tubarões-de-pontas-negras, tartarugas, peixes-papagaio",
    "agua": 30
   }
+ },
+ {
+  "name": "Goa",
+  "country": "Índia",
+  "lat": 15.5,
+  "lon": 73.83,
+  "fh": 11.0,
+  "tags": "pc",
+  "hi": [
+   32,
+   32,
+   32,
+   33,
+   33,
+   31,
+   29,
+   29,
+   30,
+   32,
+   33,
+   33
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   1,
+   3,
+   22,
+   27,
+   24,
+   13,
+   5,
+   2,
+   0
+  ],
+  "blurb": "Praias com palmeiras, igrejas barrocas portuguesas de Velha Goa e casas coloridas de Fontainhas.",
+  "risk": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "iata": "GOI",
+  "price": 600,
+  "eclipse": [
+   "p",
+   38,
+   0,
+   "16:45",
+   30
+  ],
+  "alias": "goa panjim panaji palolem anjuna",
+  "guide": {
+   "sobre": "Goa foi colônia portuguesa por mais de 450 anos e é a Índia mais relaxada, com praias, igrejas católicas e casas coloniais. O norte é animado e o sul tem as praias mais bonitas e calmas, como Palolem e Agonda.",
+   "fazer": [
+    "Velha Goa: Basílica do Bom Jesus com o corpo de São Francisco Xavier e a Sé",
+    "Fontainhas em Panjim: bairro latino de casas coloridas e azulejos",
+    "Palolem e Agonda: praias em meia-lua com cabanas no sul",
+    "Mercado de Anjuna e Arpora: mercados noturnos e de quarta-feira no norte",
+    "Cachoeira Dudhsagar: queda de 310 m na floresta, depois da monção"
+   ],
+   "comer": [
+    "Vindalho: o vinha-d'alhos português que virou curry picante",
+    "Xacuti: curry de frango com coco torrado",
+    "Bebinca: bolo em camadas de coco e ovos"
+   ],
+   "dias": "6 a 8 dias: 2 em Panjim e Velha Goa, 4 a 6 no sul.",
+   "base": "Pousadas portuguesas em Fontainhas; Palolem, Agonda ou Patnem no sul.",
+   "mover": "Scooter alugada ou táxis (combine o preço antes); o aeroporto novo de Mopa (GOX) atende o norte.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Konkani, inglês e um pouco de português entre os mais velhos.",
+   "fuso": 4,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Faça o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. De junho a setembro a monção fecha boa parte das cabanas de praia.",
+   "wiki": [
+    "Goa",
+    "Velha Goa"
+   ]
+  }
+ },
+ {
+  "name": "Ladakh",
+  "country": "Índia",
+  "lat": 34.15,
+  "lon": 77.58,
+  "fh": 13.0,
+  "tags": "no",
+  "hi": [
+   -3,
+   1,
+   7,
+   13,
+   17,
+   22,
+   25,
+   24,
+   21,
+   14,
+   7,
+   1
+  ],
+  "rain": [
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   3,
+   3,
+   1,
+   0,
+   0,
+   1
+  ],
+  "blurb": "Mosteiros budistas no deserto de altitude, o lago Pangong e o vale de Nubra a mais de 3.500 metros no Himalaia.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "IXL",
+  "price": 700,
+  "eclipse": [
+   "p",
+   6,
+   0,
+   "16:25",
+   38
+  ],
+  "alias": "ladakh leh nubra pangong",
+  "guide": {
+   "sobre": "Ladakh é o pequeno Tibete indiano, um deserto de montanha entre o Himalaia e o Karakoram, com mosteiros budistas pendurados nas encostas. Leh é a base, e as estradas sobem a passos de mais de 5.000 m até lagos e vales de dunas.",
+   "fazer": [
+    "Leh: palácio, Shanti Stupa e mercado da cidade velha",
+    "Mosteiros de Thiksey e Hemis: puja da manhã com os monges",
+    "Vale de Nubra: dunas com camelos bactrianos depois do passo Khardung La",
+    "Lago Pangong: lago azul de 134 km na fronteira com o Tibete",
+    "Vale de Sham: trekking fácil entre vilas com homestays"
+   ],
+   "comer": [
+    "Momos: pastéis tibetanos no vapor",
+    "Thukpa: sopa de macarrão tibetana",
+    "Chá de manteiga e skyu: massa caseira com legumes"
+   ],
+   "dias": "8 a 9 dias: 3 em Leh para aclimatar, 2 em Nubra, 2 no Pangong e 1 de folga.",
+   "base": "Guesthouses em Leh (Changspa); acampamentos em Nubra e no Pangong.",
+   "mover": "Voo para Leh desde Delhi; carro com motorista para os vales.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Ladakhi e hindi; inglês bom no turismo.",
+   "fuso": 4,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Faça o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. Estrangeiros precisam de Protected Area Permit para Nubra e Pangong, feito por agência em Leh. Descanse 2 dias inteiros antes de subir mais.",
+   "wiki": [
+    "Ladakh",
+    "Leh"
+   ]
+  }
+ },
+ {
+  "name": "Varanasi",
+  "country": "Índia",
+  "lat": 25.32,
+  "lon": 83.01,
+  "fh": 12.0,
+  "tags": "c",
+  "hi": [
+   23,
+   27,
+   33,
+   39,
+   40,
+   38,
+   33,
+   32,
+   32,
+   32,
+   28,
+   24
+  ],
+  "rain": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   6,
+   15,
+   14,
+   10,
+   2,
+   0,
+   1
+  ],
+  "blurb": "A cidade sagrada do Ganges, com ghats de banho, cremações ao ar livre e a cerimônia Ganga Aarti ao anoitecer.",
+  "risk": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "iata": "VNS",
+  "price": 650,
+  "eclipse": [
+   "p",
+   7,
+   0,
+   "16:40",
+   28
+  ],
+  "alias": "varanasi benares kashi sarnath",
+  "guide": {
+   "sobre": "Varanasi é uma das cidades habitadas mais antigas do mundo e a mais sagrada do hinduísmo, onde peregrinos se banham e os mortos são cremados à beira do Ganges. É intensa e inesquecível, e Sarnath, onde o Buda pregou, fica a meia hora.",
+   "fazer": [
+    "Ganga Aarti no Dashashwamedh Ghat: cerimônia de fogo ao anoitecer",
+    "Barco no Ganges ao amanhecer: os ghats acordando",
+    "Manikarnika Ghat: o principal crematório, observado com respeito",
+    "Cidade velha: vielas, templo Kashi Vishwanath e lojas de seda",
+    "Sarnath: stupa Dhamek e o parque dos cervos"
+   ],
+   "comer": [
+    "Kachori sabzi: pão frito com curry de batata, café da manhã",
+    "Lassi de Blue Lassi: iogurte batido com frutas",
+    "Banarasi paan: folha de bétele recheada, para depois do jantar"
+   ],
+   "dias": "3 dias: 2 nos ghats e na cidade velha, meio dia em Sarnath.",
+   "base": "Hotéis-havelis sobre os ghats (Assi a Dashashwamedh).",
+   "mover": "A pé nos ghats e vielas; barco entre ghats; riquixá elétrico; trem noturno ou voo para Delhi e Agra.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Hindi; inglês bom em hotéis e entre os mais jovens.",
+   "fuso": 4,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Faça o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. Não fotografe as cremações e desconfie de quem oferece guiar no Manikarnika pedindo doação para lenha.",
+   "wiki": [
+    "Varanasi"
+   ]
+  }
+ },
+ {
+  "name": "Mumbai",
+  "country": "Índia",
+  "lat": 19.08,
+  "lon": 72.88,
+  "fh": 9.5,
+  "tags": "c",
+  "hi": [
+   31,
+   31,
+   32,
+   33,
+   33,
+   32,
+   30,
+   30,
+   31,
+   33,
+   34,
+   32
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   14,
+   22,
+   20,
+   12,
+   3,
+   1,
+   0
+  ],
+  "blurb": "Arquitetura colonial gótica, a orla de Marine Drive, Bollywood, comida de rua e as cavernas de Elephanta.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "BOM",
+  "price": 550,
+  "eclipse": [
+   "p",
+   30,
+   0,
+   "16:40",
+   33
+  ],
+  "alias": "mumbai bombay bombaim",
+  "guide": {
+   "sobre": "Mumbai é a capital financeira e do cinema da Índia, uma metrópole de 20 milhões à beira do mar. Tem a melhor arquitetura colonial do país, prédios art déco, mercados enormes e uma vida noturna e gastronômica que nenhuma outra cidade indiana iguala.",
+   "fazer": [
+    "Gateway of India e Taj Mahal Palace: o porto e o hotel histórico",
+    "Chhatrapati Shivaji Terminus: estação vitoriana gótica Patrimônio Mundial",
+    "Marine Drive e Chowpatty: orla ao pôr do sol",
+    "Cavernas de Elephanta: templos de Shiva na rocha, de barco",
+    "Dharavi e Dhobi Ghat: tour com guia local e a lavanderia a céu aberto"
+   ],
+   "comer": [
+    "Vada pav: hambúrguer de batata frita, o lanche de Mumbai",
+    "Pav bhaji: purê de legumes picante com pão na manteiga",
+    "Peixe pomfret: frito ou em curry nos restaurantes costeiros"
+   ],
+   "dias": "3 a 4 dias: 2 no sul (Colaba e Fort), 1 em Elephanta e 1 em Bandra.",
+   "base": "Colaba ou Fort; Bandra para bares e restaurantes.",
+   "mover": "Uber e Ola; trens suburbanos fora do pico; táxis pretos e amarelos com taxímetro.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Marathi e hindi; inglês muito comum.",
+   "fuso": 4,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Faça o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. Combine com Goa (voo de 1 h ou trem Konkan) ou com as cavernas de Ajanta e Ellora.",
+   "wiki": [
+    "Mumbai",
+    "Ilha de Elefanta"
+   ]
+  }
+ },
+ {
+  "name": "Delhi e Agra",
+  "country": "Índia",
+  "lat": 28.61,
+  "lon": 77.21,
+  "fh": 9.5,
+  "tags": "c",
+  "hi": [
+   21,
+   24,
+   30,
+   36,
+   40,
+   39,
+   35,
+   34,
+   34,
+   33,
+   28,
+   23
+  ],
+  "rain": [
+   2,
+   3,
+   2,
+   2,
+   3,
+   6,
+   13,
+   13,
+   6,
+   1,
+   0,
+   1
+  ],
+  "blurb": "O Taj Mahal e o Forte de Agra, a mesquita e os bazares da Velha Delhi e os túmulos mogóis.",
+  "risk": [
+   5,
+   6
+  ],
+  "iata": "DEL",
+  "price": 550,
+  "eclipse": [
+   "p",
+   12,
+   0,
+   "16:30",
+   35
+  ],
+  "alias": "delhi new delhi agra taj mahal fatehpur sikri",
+  "guide": {
+   "sobre": "Delhi junta a Velha Delhi mogol, caótica e cheia de bazares, à Nova Delhi britânica de avenidas largas. Agra, a 2 h de trem rápido, tem o Taj Mahal e o forte vermelho, e Fatehpur Sikri, uma cidade imperial abandonada, fica no caminho.",
+   "fazer": [
+    "Taj Mahal: ao nascer do sol, com a luz rosada no mármore",
+    "Forte de Agra e Mehtab Bagh: o forte e a vista do Taj do outro lado do rio",
+    "Fatehpur Sikri: capital mogol abandonada de arenito vermelho",
+    "Jama Masjid e Chandni Chowk: mesquita e bazares da Velha Delhi de riquixá",
+    "Túmulo de Humayun e Qutub Minar: os monumentos que inspiraram o Taj"
+   ],
+   "comer": [
+    "Butter chicken: frango no molho de tomate e manteiga, criado em Delhi",
+    "Paratha de Paranthe Wali Gali: pão recheado frito na Velha Delhi",
+    "Petha de Agra: doce translúcido de abóbora"
+   ],
+   "dias": "4 a 5 dias: 2 a 3 em Delhi e 2 em Agra com Fatehpur Sikri.",
+   "base": "Connaught Place ou Paharganj para orçamento em Delhi; perto do portão leste do Taj em Agra.",
+   "mover": "Metrô de Delhi; trem Gatimaan ou Vande Bharat para Agra (1h40); Uber nas duas.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Hindi; inglês bom em hotéis e entre os mais jovens.",
+   "fuso": 4,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Faça o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. O Taj fecha às sextas. Novembro a fevereiro tem neblina e poluição forte em Delhi; outubro e março são os melhores meses.",
+   "wiki": [
+    "Délhi",
+    "Agra",
+    "Taj Mahal"
+   ]
+  }
+ },
+ {
+  "name": "Rishikesh e Haridwar",
+  "country": "Índia",
+  "lat": 30.09,
+  "lon": 78.27,
+  "fh": 12.0,
+  "tags": "no",
+  "hi": [
+   20,
+   23,
+   28,
+   34,
+   37,
+   37,
+   33,
+   32,
+   32,
+   30,
+   26,
+   22
+  ],
+  "rain": [
+   3,
+   4,
+   3,
+   2,
+   4,
+   9,
+   20,
+   20,
+   10,
+   2,
+   1,
+   1
+  ],
+  "blurb": "Capital mundial da ioga às margens do Ganges, rafting nas corredeiras e a cerimônia de Har Ki Pauri em Haridwar.",
+  "risk": [
+   7,
+   8
+  ],
+  "iata": "DED",
+  "price": 650,
+  "eclipse": [
+   "p",
+   9,
+   0,
+   "16:30",
+   34
+  ],
+  "alias": "rishikesh haridwar beatles ashram",
+  "guide": {
+   "sobre": "Rishikesh é a cidade dos ashrams e da ioga nos pés do Himalaia, onde os Beatles passaram 1968, com o Ganges ainda verde e rápido. Haridwar, a 30 min, é uma das cidades mais sagradas, com uma cerimônia noturna no rio inesquecível.",
+   "fazer": [
+    "Laxman Jhula e Ram Jhula: pontes suspensas sobre o Ganges e templos",
+    "Beatles Ashram: ruínas do ashram de Maharishi com grafites",
+    "Rafting no Ganges: corredeiras de Shivpuri a Rishikesh",
+    "Ganga Aarti em Parmarth Niketan e Har Ki Pauri em Haridwar",
+    "Cachoeira Neer Garh: trilha curta na floresta"
+   ],
+   "comer": [
+    "Thali vegetariano: a cidade é vegetariana e sem álcool",
+    "Aloo puri: batata com pão frito dos ghats de Haridwar",
+    "Chai e lassi de beira de rio"
+   ],
+   "dias": "4 a 5 dias: 3 a 4 em Rishikesh com aulas de ioga e 1 em Haridwar.",
+   "base": "Tapovan ou perto do Laxman Jhula, num ashram ou hotel com vista do rio.",
+   "mover": "Voo para Dehradun ou trem de Delhi a Haridwar; riquixá e a pé.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Hindi; inglês bom em hotéis e entre os mais jovens.",
+   "fuso": 4,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Faça o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. Rishikesh é estritamente vegetariana e sem álcool. Março, abril e de outubro a novembro são os melhores meses; o rafting para na monção.",
+   "wiki": [
+    "Rishikesh",
+    "Haridwar"
+   ]
+  }
+ },
+ {
+  "name": "Darjeeling e Sikkim",
+  "country": "Índia",
+  "lat": 27.04,
+  "lon": 88.26,
+  "fh": 13.0,
+  "tags": "no",
+  "hi": [
+   9,
+   11,
+   15,
+   18,
+   19,
+   20,
+   20,
+   20,
+   20,
+   18,
+   15,
+   12
+  ],
+  "rain": [
+   2,
+   3,
+   5,
+   9,
+   16,
+   23,
+   28,
+   27,
+   20,
+   6,
+   1,
+   1
+  ],
+  "blurb": "Plantações de chá com vista do Kanchenjunga, o trem de brinquedo de Darjeeling e mosteiros budistas de Sikkim.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "IXB",
+  "price": 700,
+  "eclipse": [
+   "p",
+   3,
+   0,
+   "16:50",
+   22
+  ],
+  "alias": "darjeeling sikkim gangtok pelling kanchenjunga",
+  "guide": {
+   "sobre": "Darjeeling é a cidade de montanha britânica do chá mais famoso do mundo, de frente para o Kanchenjunga, a terceira montanha mais alta do planeta. Sikkim, ao lado, é um pequeno estado budista e organizado, com mosteiros, lagos de altitude e vilas nas encostas.",
+   "fazer": [
+    "Tiger Hill: nascer do sol sobre o Kanchenjunga e o Everest ao longe",
+    "Trem de Brinquedo de Darjeeling: trem a vapor Patrimônio Mundial",
+    "Happy Valley ou Glenburn: visita e degustação em plantação de chá",
+    "Mosteiro de Rumtek e Gangtok: o maior mosteiro de Sikkim e a capital",
+    "Pelling e lago Tsomgo: mosteiro de Pemayangtse e lago a 3.700 m"
+   ],
+   "comer": [
+    "Momos: o lanche de todo o Himalaia oriental",
+    "Thukpa e thenthuk: sopas de macarrão tibetanas",
+    "Chá de Darjeeling first flush: a colheita de primavera"
+   ],
+   "dias": "7 a 8 dias: 3 em Darjeeling, 3 em Gangtok com Tsomgo e 2 em Pelling.",
+   "base": "Perto do Mall em Darjeeling; MG Marg em Gangtok.",
+   "mover": "Voo para Bagdogra; jipes compartilhados ou carro com motorista nas estradas de montanha.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Nepali, hindi e inglês bom.",
+   "fuso": 4,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Faça o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. Sikkim exige Restricted Area Permit gratuito, emitido na chegada em Rangpo ou online. Outubro, novembro e abril têm o céu mais limpo para ver as montanhas.",
+   "wiki": [
+    "Darjeeling",
+    "Siquim"
+   ]
+  }
+ },
+ {
+  "name": "Hampi",
+  "country": "Índia",
+  "lat": 15.34,
+  "lon": 76.46,
+  "fh": 12.0,
+  "tags": "cno",
+  "hi": [
+   30,
+   33,
+   36,
+   38,
+   37,
+   33,
+   30,
+   30,
+   31,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   0,
+   0,
+   1,
+   2,
+   5,
+   6,
+   7,
+   7,
+   9,
+   7,
+   2,
+   0
+  ],
+  "blurb": "Ruínas da capital do império Vijayanagara espalhadas entre pedras gigantes, arrozais e o rio Tungabhadra.",
+  "risk": [],
+  "iata": "BLR",
+  "price": 600,
+  "eclipse": [
+   "p",
+   38,
+   0,
+   "16:48",
+   28
+  ],
+  "alias": "hampi vijayanagara hospet",
+  "guide": {
+   "sobre": "Hampi foi a capital de um dos maiores impérios da Índia medieval e hoje é uma paisagem surreal de templos e palácios em ruínas entre montanhas de pedras redondas. É calma, barata e ótima de bicicleta ou riquixá.",
+   "fazer": [
+    "Templo Vittala: a carruagem de pedra e as colunas musicais",
+    "Templo Virupaksha: templo vivo com a elefanta Lakshmi",
+    "Recinto Real e Lotus Mahal: palácios, estábulos dos elefantes e banhos",
+    "Morro Matanga: nascer do sol sobre as ruínas",
+    "Hanuman Temple em Anegundi: 575 degraus e pôr do sol do outro lado do rio"
+   ],
+   "comer": [
+    "Thali do sul da Índia: arroz e curries numa folha de bananeira",
+    "Dosa: crepe de arroz fermentado com chutney",
+    "Filter coffee: café coado com leite do sul da Índia"
+   ],
+   "dias": "3 a 4 dias: 2 no lado dos templos e 1 ou 2 em Hampi Island e Anegundi.",
+   "base": "Hampi Bazaar ou Hampi Island (Virupapur Gadde), do outro lado do rio.",
+   "mover": "Trem noturno de Bangalore ou Goa até Hospet; riquixá e bicicleta entre as ruínas.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Canarês; inglês básico.",
+   "fuso": 4,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Faça o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. Novembro a fevereiro é a época; de abril a junho passa dos 38 °C. O barco para Hampi Island para no auge da monção.",
+   "wiki": [
+    "Hampi"
+   ]
+  }
+ },
+ {
+  "name": "Ilhas Andamã",
+  "country": "Índia",
+  "lat": 11.99,
+  "lon": 92.96,
+  "fh": 14.0,
+  "tags": "pmo",
+  "hi": [
+   30,
+   31,
+   32,
+   33,
+   32,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30
+  ],
+  "rain": [
+   4,
+   2,
+   2,
+   3,
+   16,
+   22,
+   22,
+   22,
+   21,
+   16,
+   12,
+   6
+  ],
+  "blurb": "Praia de Radhanagar, mergulho em corais pouco visitados e floresta tropical nas ilhas indianas do golfo de Bengala.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "IXZ",
+  "price": 800,
+  "eclipse": [
+   "p",
+   20,
+   0,
+   "17:15",
+   12
+  ],
+  "alias": "andaman andaman islands havelock swaraj dweep neil port blair",
+  "guide": {
+   "sobre": "As Andamã são ilhas indianas isoladas no golfo de Bengala, com praias de areia branca cercadas de floresta e mergulho em recifes pouco frequentados. Havelock (Swaraj Dweep) é a base, com Neil e Port Blair perto.",
+   "fazer": [
+    "Praia de Radhanagar em Havelock: uma das mais bonitas da Ásia, ao pôr do sol",
+    "Dixon's Pinnacle e Johnny's Gorge: os melhores mergulhos de Havelock",
+    "Elephant Beach: snorkel raso em corais",
+    "Ilha Neil (Shaheed Dweep): ponte natural de rocha e vila tranquila",
+    "Cellular Jail em Port Blair: antiga prisão colonial com espetáculo de luz"
+   ],
+   "comer": [
+    "Peixe ao curry de coco: estilo bengali e do sul",
+    "Lagosta e caranguejo grelhados: frutos do mar baratos",
+    "Fish thali: prato completo de arroz com peixe"
+   ],
+   "dias": "7 a 8 dias: 1 em Port Blair, 5 em Havelock e 1 a 2 em Neil.",
+   "base": "Resorts na praia de Radhanagar ou Vijaynagar em Havelock.",
+   "mover": "Voo via Chennai, Calcutá ou Delhi; ferries Makruzz ou Nautika entre ilhas (reserve).",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Hindi e bengali; inglês bom no turismo.",
+   "fuso": 4,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Faça o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. A melhor época é de novembro a abril; na monção os ferries cancelam. As ilhas tribais (Sentinela do Norte, Jarawa) são proibidas.",
+   "wiki": [
+    "Ilhas Andamão e Nicobar",
+    "Swaraj Dweep"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Dixon's Pinnacle, Johnny's Gorge, The Wall, Lighthouse em Havelock; raias-manta, tartarugas, tubarões-de-pontas-brancas, corais moles",
+   "agua": 29
+  }
+ },
+ {
+  "name": "Quirguistão",
+  "country": "Quirguistão",
+  "lat": 42.49,
+  "lon": 78.39,
+  "fh": 8.0,
+  "tags": "no",
+  "hi": [
+   -3,
+   0,
+   7,
+   15,
+   19,
+   23,
+   26,
+   26,
+   21,
+   14,
+   6,
+   0
+  ],
+  "rain": [
+   3,
+   3,
+   6,
+   8,
+   11,
+   11,
+   10,
+   8,
+   5,
+   5,
+   3,
+   3
+  ],
+  "blurb": "Montanhas Tian Shan, lagos alpinos como Issyk-Kul e Song-Kul, e noites em iurtas com pastores nômades.",
+  "risk": [],
+  "iata": "FRU",
+  "price": 550,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "kyrgyzstan bishkek karakol issyk kul song kol tian shan",
+  "guide": {
+   "sobre": "O Quirguistão é quase todo montanha, com picos de mais de 7.000 m, pastos de altitude e uma cultura nômade viva. É um dos melhores países do mundo para trekking acessível, dormindo em iurtas e guesthouses.",
+   "fazer": [
+    "Lago Song-Kul: noite em iurta a 3.000 m com cavalos e pastores",
+    "Karakol e trilha do Ala-Kul: trekking de 3 dias até um lago turquesa",
+    "Vale de Jeti-Oguz: penhascos vermelhos e pastos",
+    "Lago Issyk-Kul: o segundo maior lago alpino do mundo, com praias",
+    "Bishkek e Osh Bazaar: capital soviética e mercado central"
+   ],
+   "comer": [
+    "Beshbarmak: massa com carne de carneiro ou cavalo",
+    "Plov: arroz com carne e cenoura da Ásia Central",
+    "Kumis: leite de égua fermentado das iurtas"
+   ],
+   "dias": "8 a 10 dias: 1 em Bishkek, 4 em Karakol com o trekking, 2 em Song-Kul e 1 em Issyk-Kul.",
+   "base": "Guesthouses em Karakol; iurtas em Song-Kul e Jeti-Oguz.",
+   "mover": "Marshrutkas e táxis compartilhados; carro com motorista via CBT (Community Based Tourism) para lugares remotos.",
+   "moeda": "Som quirguiz (KGS)",
+   "lingua": "Quirguiz e russo; pouco inglês fora dos jovens.",
+   "fuso": 4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Espanhóis e brasileiros entram sem visto (confirme o prazo). Song-Kul e as trilhas altas só funcionam de junho a setembro.",
+   "wiki": [
+    "Quirguistão",
+    "Lago Issyk-Kul"
+   ]
+  }
+ },
+ {
+  "name": "Pamir",
+  "country": "Tadjiquistão",
+  "lat": 37.49,
+  "lon": 71.55,
+  "fh": 9.0,
+  "tags": "no",
+  "hi": [
+   0,
+   2,
+   9,
+   17,
+   22,
+   27,
+   31,
+   31,
+   26,
+   18,
+   9,
+   3
+  ],
+  "rain": [
+   3,
+   4,
+   6,
+   7,
+   8,
+   3,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3
+  ],
+  "blurb": "A Rodovia do Pamir pelo teto do mundo, o vale do Wakhan na fronteira afegã e lagos azuis a 4 mil metros.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "DYU",
+  "price": 600,
+  "eclipse": [
+   "p",
+   4,
+   0,
+   "15:40",
+   45
+  ],
+  "alias": "pamir tajikistan wakhan khorog pamir highway m41",
+  "guide": {
+   "sobre": "O Pamir, no leste do Tadjiquistão, é um planalto de montanhas de mais de 7.000 m atravessado pela Rodovia M41, uma das grandes viagens de estrada do mundo. O vale do Wakhan corre ao lado do Afeganistão, com fortalezas, fontes termais e vilas pamiri.",
+   "fazer": [
+    "Rodovia do Pamir: Dushanbe a Khorog e Murghab de 4x4",
+    "Vale do Wakhan: fortaleza de Yamchun e o Hindu Kush do outro lado do rio",
+    "Fontes termais de Bibi Fatima: banho quente a 3.000 m",
+    "Lago Karakul: lago de altitude a 3.900 m perto da fronteira quirguiz",
+    "Montes Fann: lagos de Iskanderkul e Sete Lagos, perto de Dushanbe"
+   ],
+   "comer": [
+    "Qurutob: pão em migalhas com iogurte salgado e cebola",
+    "Plov: arroz com carne de carneiro",
+    "Shirchoy: chá com leite e manteiga dos pamiri"
+   ],
+   "dias": "10 a 12 dias: 1 em Dushanbe, 8 a 9 de 4x4 pelo Pamir e o Wakhan, saída por Osh no Quirguistão.",
+   "base": "Homestays pamiri ao longo da estrada; hotel em Khorog.",
+   "mover": "Jipe 4x4 com motorista, contratado por agência em Dushanbe ou Khorog.",
+   "moeda": "Somoni (TJS)",
+   "lingua": "Tadjique, pamiri e russo; pouco inglês.",
+   "fuso": 3.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Peça o e-visa com a permissão GBAO (obrigatória para o Pamir) no mesmo formulário. Vá de junho a setembro; leve dinheiro em dólares novos.",
+   "wiki": [
+    "Pamir",
+    "Vale de Wakhan"
+   ]
+  }
+ },
+ {
+  "name": "Charyn e Kolsai",
+  "country": "Cazaquistão",
+  "lat": 43.35,
+  "lon": 79.08,
+  "fh": 8.0,
+  "tags": "no",
+  "hi": [
+   0,
+   2,
+   9,
+   18,
+   23,
+   28,
+   31,
+   30,
+   25,
+   17,
+   8,
+   2
+  ],
+  "rain": [
+   5,
+   6,
+   9,
+   11,
+   12,
+   8,
+   6,
+   4,
+   4,
+   6,
+   7,
+   6
+  ],
+  "blurb": "O cânion de Charyn, os lagos Kolsai entre pinheiros e o lago submerso de Kaindy, perto de Almaty.",
+  "risk": [],
+  "iata": "ALA",
+  "price": 550,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "charyn kolsay kolsai kaindy almaty big almaty lake",
+  "guide": {
+   "sobre": "A leste de Almaty, as estepes do Cazaquistão terminam nas montanhas Tian Shan com paisagens enormes e quase vazias. O cânion de Charyn tem paredes vermelhas esculpidas, os lagos Kolsai ficam entre pinheiros e o Kaindy tem troncos de abetos saindo da água.",
+   "fazer": [
+    "Vale dos Castelos em Charyn: trilha entre paredes vermelhas até o rio",
+    "Lagos Kolsai: trilha do primeiro ao segundo lago em floresta",
+    "Lago Kaindy: floresta afogada de abetos em água turquesa",
+    "Grande Lago de Almaty: lago glacial a 1h30 da cidade",
+    "Almaty: mercado Zelyony, Catedral de Zenkov e teleférico de Kok Tobe"
+   ],
+   "comer": [
+    "Beshbarmak: macarrão com carne cozida, prato nacional",
+    "Baursak: pãezinhos fritos servidos com chá",
+    "Lagman: macarrão uigur puxado à mão com carne e legumes"
+   ],
+   "dias": "5 a 6 dias: 2 em Almaty com o Grande Lago e 3 de carro para Charyn, Kolsai e Kaindy.",
+   "base": "Almaty; guesthouses em Saty, a vila perto dos lagos.",
+   "mover": "Carro alugado ou tour de 2 a 3 dias saindo de Almaty; trechos de estrada de terra para Kaindy.",
+   "moeda": "Tenge (KZT)",
+   "lingua": "Cazaque e russo; pouco inglês fora de Almaty.",
+   "fuso": 3.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Espanhóis e brasileiros não precisam de visto para estadias curtas. Maio a junho e setembro têm o melhor tempo; o Grande Lago de Almaty pode ter restrição de acesso, confira antes.",
+   "wiki": [
+    "Cânion Charyn",
+    "Lagos Kolsai"
+   ]
+  }
  }
 ]
