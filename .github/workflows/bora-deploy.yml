@@ -3,6 +3,7 @@
 # - Push na main que mexe em pontes-ferias/public -> site OFICIAL (no ar).
 # - Também dá para rodar à mão (workflow_dispatch).
 # Publica só o hosting: as regras do Firestore continuam manuais.
+# Secret: FIREBASE_SERVICE_ACCOUNT_PONTES_FERIAS (criado com firebase init hosting:github).
 name: Bora deploy
 
 on:
