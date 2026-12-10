@@ -124,3 +124,11 @@ Apps de planejar viagem existem muitos (Wanderlog, TripIt, o "explorar" do Skysc
 - Push na `main` publica no site oficial: https://pontes-ferias.web.app
 - Workflow: `.github/workflows/bora-deploy.yml`. Secret: `FIREBASE_SERVICE_ACCOUNT_PONTES_FERIAS`. Publica só o hosting; as regras do Firestore continuam manuais.
 - O site de teste usa os mesmos dados do Firestore que o oficial.
+
+## Revisão de UX (10/12/2026)
+
+Relatório completo em `REVISAO-RESULTADO.md`.
+- **Bloco A (15 correções rápidas):** feito (commit e3d782a), no site de teste.
+- **Bloco B (9 melhorias maiores):** feito (commit f468488), no site de teste. Inclui barra do celular com "Mais", botão voltar, Diário reorganizado, mapa enquadrado, modo sem internet, sync com merge, agenda .ics, pontes livres no Plano e filtro de já conhecidos por destino.
+- **Fica para as etapas certas:** dados pessoais para quem chega de fora, primeira tela e onboarding (etapa "abrir para amigos"); nota de neve por temporada (etapa esqui); links de reserva (afiliados); fotos, clima real, preço real, Retrospectiva como imagem (ideias para depois).
+- **Falta validar no iPhone de verdade:** barra "Mais", arrastar abas, voltar por gesto, modo sem internet com o app instalado.
