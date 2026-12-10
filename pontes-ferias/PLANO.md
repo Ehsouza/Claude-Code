@@ -132,3 +132,10 @@ Relatório completo em `REVISAO-RESULTADO.md`.
 - **Bloco B (9 melhorias maiores):** feito (commit f468488), no site de teste. Inclui barra do celular com "Mais", botão voltar, Diário reorganizado, mapa enquadrado, modo sem internet, sync com merge, agenda .ics, pontes livres no Plano e filtro de já conhecidos por destino.
 - **Fica para as etapas certas:** dados pessoais para quem chega de fora, primeira tela e onboarding (etapa "abrir para amigos"); nota de neve por temporada (etapa esqui); links de reserva (afiliados); fotos, clima real, preço real, Retrospectiva como imagem (ideias para depois).
 - **Falta validar no iPhone de verdade:** barra "Mais", arrastar abas, voltar por gesto, modo sem internet com o app instalado.
+
+## Esqui, mergulho e Brasil (10/12/2026)
+
+- 178 destinos novos e 21 existentes atualizados (lista em `pesquisa/destinos-propostos.md`). Total: 383.
+- 117 destinos com ficha de esqui (estações, km de pista, altitude máxima, temporada, acesso) e 35 com ficha de mergulho (época, nível, água, destaques). 56 no Brasil.
+- Novo estilo "Mergulho". Fora da temporada, a nota de esqui cai para 10% e a de mergulho para metade.
+- Sobreposições conhecidas: Grindelwald e Zermatt × Alpes suíços; Floresta Negra no inverno × Alsácia e Floresta Negra. Muitos km e climas são estimativas.
