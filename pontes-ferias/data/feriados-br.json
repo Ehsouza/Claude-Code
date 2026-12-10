@@ -1,0 +1,981 @@
+{
+ "fonte": "python holidays 0.110",
+ "anos": [
+  2027,
+  2028,
+  2029,
+  2030
+ ],
+ "nota": "tipo=optional: ponto facultativo (Carnaval, Quarta de Cinzas, Corpus Christi etc.)",
+ "nacional": {
+  "2027-01-01": {
+   "nome": "Confraternização Universal",
+   "tipo": "public"
+  },
+  "2027-03-26": {
+   "nome": "Sexta-feira Santa",
+   "tipo": "public"
+  },
+  "2027-04-21": {
+   "nome": "Tiradentes",
+   "tipo": "public"
+  },
+  "2027-05-01": {
+   "nome": "Dia do Trabalhador",
+   "tipo": "public"
+  },
+  "2027-09-07": {
+   "nome": "Independência do Brasil",
+   "tipo": "public"
+  },
+  "2027-10-12": {
+   "nome": "Nossa Senhora Aparecida",
+   "tipo": "public"
+  },
+  "2027-11-02": {
+   "nome": "Finados",
+   "tipo": "public"
+  },
+  "2027-11-15": {
+   "nome": "Proclamação da República",
+   "tipo": "public"
+  },
+  "2027-11-20": {
+   "nome": "Dia Nacional de Zumbi e da Consciência Negra",
+   "tipo": "public"
+  },
+  "2027-12-25": {
+   "nome": "Natal",
+   "tipo": "public"
+  },
+  "2028-01-01": {
+   "nome": "Confraternização Universal",
+   "tipo": "public"
+  },
+  "2028-04-14": {
+   "nome": "Sexta-feira Santa",
+   "tipo": "public"
+  },
+  "2028-04-21": {
+   "nome": "Tiradentes",
+   "tipo": "public"
+  },
+  "2028-05-01": {
+   "nome": "Dia do Trabalhador",
+   "tipo": "public"
+  },
+  "2028-09-07": {
+   "nome": "Independência do Brasil",
+   "tipo": "public"
+  },
+  "2028-10-12": {
+   "nome": "Nossa Senhora Aparecida",
+   "tipo": "public"
+  },
+  "2028-11-02": {
+   "nome": "Finados",
+   "tipo": "public"
+  },
+  "2028-11-15": {
+   "nome": "Proclamação da República",
+   "tipo": "public"
+  },
+  "2028-11-20": {
+   "nome": "Dia Nacional de Zumbi e da Consciência Negra",
+   "tipo": "public"
+  },
+  "2028-12-25": {
+   "nome": "Natal",
+   "tipo": "public"
+  },
+  "2029-01-01": {
+   "nome": "Confraternização Universal",
+   "tipo": "public"
+  },
+  "2029-03-30": {
+   "nome": "Sexta-feira Santa",
+   "tipo": "public"
+  },
+  "2029-04-21": {
+   "nome": "Tiradentes",
+   "tipo": "public"
+  },
+  "2029-05-01": {
+   "nome": "Dia do Trabalhador",
+   "tipo": "public"
+  },
+  "2029-09-07": {
+   "nome": "Independência do Brasil",
+   "tipo": "public"
+  },
+  "2029-10-12": {
+   "nome": "Nossa Senhora Aparecida",
+   "tipo": "public"
+  },
+  "2029-11-02": {
+   "nome": "Finados",
+   "tipo": "public"
+  },
+  "2029-11-15": {
+   "nome": "Proclamação da República",
+   "tipo": "public"
+  },
+  "2029-11-20": {
+   "nome": "Dia Nacional de Zumbi e da Consciência Negra",
+   "tipo": "public"
+  },
+  "2029-12-25": {
+   "nome": "Natal",
+   "tipo": "public"
+  },
+  "2030-01-01": {
+   "nome": "Confraternização Universal",
+   "tipo": "public"
+  },
+  "2030-04-19": {
+   "nome": "Sexta-feira Santa",
+   "tipo": "public"
+  },
+  "2030-04-21": {
+   "nome": "Tiradentes",
+   "tipo": "public"
+  },
+  "2030-05-01": {
+   "nome": "Dia do Trabalhador",
+   "tipo": "public"
+  },
+  "2030-09-07": {
+   "nome": "Independência do Brasil",
+   "tipo": "public"
+  },
+  "2030-10-12": {
+   "nome": "Nossa Senhora Aparecida",
+   "tipo": "public"
+  },
+  "2030-11-02": {
+   "nome": "Finados",
+   "tipo": "public"
+  },
+  "2030-11-15": {
+   "nome": "Proclamação da República",
+   "tipo": "public"
+  },
+  "2030-11-20": {
+   "nome": "Dia Nacional de Zumbi e da Consciência Negra",
+   "tipo": "public"
+  },
+  "2030-12-25": {
+   "nome": "Natal",
+   "tipo": "public"
+  },
+  "2027-02-08": {
+   "nome": "Carnaval",
+   "tipo": "optional"
+  },
+  "2027-02-09": {
+   "nome": "Carnaval",
+   "tipo": "optional"
+  },
+  "2027-02-10": {
+   "nome": "Quarta-feira de Cinzas",
+   "tipo": "optional"
+  },
+  "2027-05-27": {
+   "nome": "Corpus Christi",
+   "tipo": "optional"
+  },
+  "2027-10-28": {
+   "nome": "Dia do Servidor Público",
+   "tipo": "optional"
+  },
+  "2027-12-24": {
+   "nome": "Véspera de Natal",
+   "tipo": "optional"
+  },
+  "2027-12-31": {
+   "nome": "Véspera de Ano-Novo",
+   "tipo": "optional"
+  },
+  "2028-02-28": {
+   "nome": "Carnaval",
+   "tipo": "optional"
+  },
+  "2028-02-29": {
+   "nome": "Carnaval",
+   "tipo": "optional"
+  },
+  "2028-03-01": {
+   "nome": "Quarta-feira de Cinzas",
+   "tipo": "optional"
+  },
+  "2028-06-15": {
+   "nome": "Corpus Christi",
+   "tipo": "optional"
+  },
+  "2028-10-28": {
+   "nome": "Dia do Servidor Público",
+   "tipo": "optional"
+  },
+  "2028-12-24": {
+   "nome": "Véspera de Natal",
+   "tipo": "optional"
+  },
+  "2028-12-31": {
+   "nome": "Véspera de Ano-Novo",
+   "tipo": "optional"
+  },
+  "2029-02-12": {
+   "nome": "Carnaval",
+   "tipo": "optional"
+  },
+  "2029-02-13": {
+   "nome": "Carnaval",
+   "tipo": "optional"
+  },
+  "2029-02-14": {
+   "nome": "Quarta-feira de Cinzas",
+   "tipo": "optional"
+  },
+  "2029-05-31": {
+   "nome": "Corpus Christi",
+   "tipo": "optional"
+  },
+  "2029-10-28": {
+   "nome": "Dia do Servidor Público",
+   "tipo": "optional"
+  },
+  "2029-12-24": {
+   "nome": "Véspera de Natal",
+   "tipo": "optional"
+  },
+  "2029-12-31": {
+   "nome": "Véspera de Ano-Novo",
+   "tipo": "optional"
+  },
+  "2030-03-04": {
+   "nome": "Carnaval",
+   "tipo": "optional"
+  },
+  "2030-03-05": {
+   "nome": "Carnaval",
+   "tipo": "optional"
+  },
+  "2030-03-06": {
+   "nome": "Quarta-feira de Cinzas",
+   "tipo": "optional"
+  },
+  "2030-06-20": {
+   "nome": "Corpus Christi",
+   "tipo": "optional"
+  },
+  "2030-10-28": {
+   "nome": "Dia do Servidor Público",
+   "tipo": "optional"
+  },
+  "2030-12-24": {
+   "nome": "Véspera de Natal",
+   "tipo": "optional"
+  },
+  "2030-12-31": {
+   "nome": "Véspera de Ano-Novo",
+   "tipo": "optional"
+  }
+ },
+ "estados": {
+  "AC": {
+   "2027-01-23": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2027-03-08": {
+    "nome": "Dia Internacional da Mulher",
+    "tipo": "public"
+   },
+   "2027-06-15": {
+    "nome": "Aniversário do Acre",
+    "tipo": "public"
+   },
+   "2027-09-05": {
+    "nome": "Dia da Amazônia",
+    "tipo": "public"
+   },
+   "2027-11-19": {
+    "nome": "Assinatura do Tratado de Petrópolis",
+    "tipo": "public"
+   },
+   "2028-01-23": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2028-03-10": {
+    "nome": "Dia Internacional da Mulher",
+    "tipo": "public"
+   },
+   "2028-09-08": {
+    "nome": "Dia da Amazônia",
+    "tipo": "public"
+   },
+   "2028-11-17": {
+    "nome": "Assinatura do Tratado de Petrópolis",
+    "tipo": "public"
+   },
+   "2029-01-26": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2029-03-09": {
+    "nome": "Dia Internacional da Mulher",
+    "tipo": "public"
+   },
+   "2029-06-15": {
+    "nome": "Aniversário do Acre",
+    "tipo": "public"
+   },
+   "2029-11-17": {
+    "nome": "Assinatura do Tratado de Petrópolis",
+    "tipo": "public"
+   },
+   "2030-01-25": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2030-03-08": {
+    "nome": "Dia Internacional da Mulher",
+    "tipo": "public"
+   },
+   "2030-06-15": {
+    "nome": "Aniversário do Acre",
+    "tipo": "public"
+   },
+   "2030-09-06": {
+    "nome": "Dia da Amazônia",
+    "tipo": "public"
+   },
+   "2030-11-17": {
+    "nome": "Assinatura do Tratado de Petrópolis",
+    "tipo": "public"
+   }
+  },
+  "AL": {
+   "2027-06-24": {
+    "nome": "São João",
+    "tipo": "public"
+   },
+   "2027-06-29": {
+    "nome": "São Pedro",
+    "tipo": "public"
+   },
+   "2027-09-16": {
+    "nome": "Emancipação Política de Alagoas",
+    "tipo": "public"
+   },
+   "2027-11-30": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2028-06-24": {
+    "nome": "São João",
+    "tipo": "public"
+   },
+   "2028-06-29": {
+    "nome": "São Pedro",
+    "tipo": "public"
+   },
+   "2028-09-16": {
+    "nome": "Emancipação Política de Alagoas",
+    "tipo": "public"
+   },
+   "2028-11-30": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2029-06-24": {
+    "nome": "São João",
+    "tipo": "public"
+   },
+   "2029-06-29": {
+    "nome": "São Pedro",
+    "tipo": "public"
+   },
+   "2029-09-16": {
+    "nome": "Emancipação Política de Alagoas",
+    "tipo": "public"
+   },
+   "2029-11-30": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2030-06-24": {
+    "nome": "São João",
+    "tipo": "public"
+   },
+   "2030-06-29": {
+    "nome": "São Pedro",
+    "tipo": "public"
+   },
+   "2030-09-16": {
+    "nome": "Emancipação Política de Alagoas",
+    "tipo": "public"
+   },
+   "2030-11-30": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   }
+  },
+  "AM": {
+   "2027-09-05": {
+    "nome": "Elevação do Amazonas à categoria de província",
+    "tipo": "public"
+   },
+   "2028-09-05": {
+    "nome": "Elevação do Amazonas à categoria de província",
+    "tipo": "public"
+   },
+   "2029-09-05": {
+    "nome": "Elevação do Amazonas à categoria de província",
+    "tipo": "public"
+   },
+   "2030-09-05": {
+    "nome": "Elevação do Amazonas à categoria de província",
+    "tipo": "public"
+   }
+  },
+  "AP": {
+   "2027-03-19": {
+    "nome": "São José",
+    "tipo": "public"
+   },
+   "2027-07-25": {
+    "nome": "São Tiago",
+    "tipo": "public"
+   },
+   "2027-09-13": {
+    "nome": "Criação do Território Federal",
+    "tipo": "public"
+   },
+   "2028-03-19": {
+    "nome": "São José",
+    "tipo": "public"
+   },
+   "2028-07-25": {
+    "nome": "São Tiago",
+    "tipo": "public"
+   },
+   "2028-09-13": {
+    "nome": "Criação do Território Federal",
+    "tipo": "public"
+   },
+   "2029-03-19": {
+    "nome": "São José",
+    "tipo": "public"
+   },
+   "2029-07-25": {
+    "nome": "São Tiago",
+    "tipo": "public"
+   },
+   "2029-09-13": {
+    "nome": "Criação do Território Federal",
+    "tipo": "public"
+   },
+   "2030-03-19": {
+    "nome": "São José",
+    "tipo": "public"
+   },
+   "2030-07-25": {
+    "nome": "São Tiago",
+    "tipo": "public"
+   },
+   "2030-09-13": {
+    "nome": "Criação do Território Federal",
+    "tipo": "public"
+   }
+  },
+  "BA": {
+   "2027-07-02": {
+    "nome": "Independência da Bahia",
+    "tipo": "public"
+   },
+   "2028-07-02": {
+    "nome": "Independência da Bahia",
+    "tipo": "public"
+   },
+   "2029-07-02": {
+    "nome": "Independência da Bahia",
+    "tipo": "public"
+   },
+   "2030-07-02": {
+    "nome": "Independência da Bahia",
+    "tipo": "public"
+   }
+  },
+  "CE": {
+   "2027-03-19": {
+    "nome": "São José",
+    "tipo": "public"
+   },
+   "2027-03-25": {
+    "nome": "Abolição da escravidão no Ceará",
+    "tipo": "public"
+   },
+   "2027-08-15": {
+    "nome": "Nossa Senhora da Assunção",
+    "tipo": "public"
+   },
+   "2028-03-19": {
+    "nome": "São José",
+    "tipo": "public"
+   },
+   "2028-03-25": {
+    "nome": "Abolição da escravidão no Ceará",
+    "tipo": "public"
+   },
+   "2028-08-15": {
+    "nome": "Nossa Senhora da Assunção",
+    "tipo": "public"
+   },
+   "2029-03-19": {
+    "nome": "São José",
+    "tipo": "public"
+   },
+   "2029-03-25": {
+    "nome": "Abolição da escravidão no Ceará",
+    "tipo": "public"
+   },
+   "2029-08-15": {
+    "nome": "Nossa Senhora da Assunção",
+    "tipo": "public"
+   },
+   "2030-03-19": {
+    "nome": "São José",
+    "tipo": "public"
+   },
+   "2030-03-25": {
+    "nome": "Abolição da escravidão no Ceará",
+    "tipo": "public"
+   },
+   "2030-08-15": {
+    "nome": "Nossa Senhora da Assunção",
+    "tipo": "public"
+   }
+  },
+  "DF": {
+   "2027-11-30": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2028-11-30": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2029-11-30": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2030-11-30": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   }
+  },
+  "ES": {
+   "2027-04-05": {
+    "nome": "Nossa Senhora da Penha",
+    "tipo": "public"
+   },
+   "2028-04-24": {
+    "nome": "Nossa Senhora da Penha",
+    "tipo": "public"
+   },
+   "2029-04-09": {
+    "nome": "Nossa Senhora da Penha",
+    "tipo": "public"
+   },
+   "2030-04-29": {
+    "nome": "Nossa Senhora da Penha",
+    "tipo": "public"
+   }
+  },
+  "GO": {
+   "2027-07-26": {
+    "nome": "Fundação da cidade de Goiás",
+    "tipo": "public"
+   },
+   "2027-10-24": {
+    "nome": "Pedra fundamental de Goiânia",
+    "tipo": "public"
+   },
+   "2028-07-26": {
+    "nome": "Fundação da cidade de Goiás",
+    "tipo": "public"
+   },
+   "2028-10-24": {
+    "nome": "Pedra fundamental de Goiânia",
+    "tipo": "public"
+   },
+   "2029-07-26": {
+    "nome": "Fundação da cidade de Goiás",
+    "tipo": "public"
+   },
+   "2029-10-24": {
+    "nome": "Pedra fundamental de Goiânia",
+    "tipo": "public"
+   },
+   "2030-07-26": {
+    "nome": "Fundação da cidade de Goiás",
+    "tipo": "public"
+   },
+   "2030-10-24": {
+    "nome": "Pedra fundamental de Goiânia",
+    "tipo": "public"
+   }
+  },
+  "MA": {
+   "2027-07-28": {
+    "nome": "Adesão do Maranhão à independência do Brasil",
+    "tipo": "public"
+   },
+   "2028-07-28": {
+    "nome": "Adesão do Maranhão à independência do Brasil",
+    "tipo": "public"
+   },
+   "2029-07-28": {
+    "nome": "Adesão do Maranhão à independência do Brasil",
+    "tipo": "public"
+   },
+   "2030-07-28": {
+    "nome": "Adesão do Maranhão à independência do Brasil",
+    "tipo": "public"
+   }
+  },
+  "MG": {},
+  "MS": {
+   "2027-10-11": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2028-10-11": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2029-10-11": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2030-10-11": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   }
+  },
+  "MT": {},
+  "PA": {
+   "2027-08-15": {
+    "nome": "Adesão do Grão-Pará à independência do Brasil",
+    "tipo": "public"
+   },
+   "2028-08-15": {
+    "nome": "Adesão do Grão-Pará à independência do Brasil",
+    "tipo": "public"
+   },
+   "2029-08-15": {
+    "nome": "Adesão do Grão-Pará à independência do Brasil",
+    "tipo": "public"
+   },
+   "2030-08-15": {
+    "nome": "Adesão do Grão-Pará à independência do Brasil",
+    "tipo": "public"
+   }
+  },
+  "PB": {
+   "2027-08-05": {
+    "nome": "Fundação do Estado",
+    "tipo": "public"
+   },
+   "2028-08-05": {
+    "nome": "Fundação do Estado",
+    "tipo": "public"
+   },
+   "2029-08-05": {
+    "nome": "Fundação do Estado",
+    "tipo": "public"
+   },
+   "2030-08-05": {
+    "nome": "Fundação do Estado",
+    "tipo": "public"
+   }
+  },
+  "PE": {
+   "2027-03-06": {
+    "nome": "Revolução Pernambucana de 1817",
+    "tipo": "public"
+   },
+   "2028-03-06": {
+    "nome": "Revolução Pernambucana de 1817",
+    "tipo": "public"
+   },
+   "2029-03-06": {
+    "nome": "Revolução Pernambucana de 1817",
+    "tipo": "public"
+   }
+  },
+  "PI": {
+   "2027-10-19": {
+    "nome": "Dia do Piauí",
+    "tipo": "public"
+   },
+   "2028-10-19": {
+    "nome": "Dia do Piauí",
+    "tipo": "public"
+   },
+   "2029-10-19": {
+    "nome": "Dia do Piauí",
+    "tipo": "public"
+   },
+   "2030-10-19": {
+    "nome": "Dia do Piauí",
+    "tipo": "public"
+   }
+  },
+  "PR": {},
+  "RJ": {
+   "2027-04-23": {
+    "nome": "São Jorge",
+    "tipo": "public"
+   },
+   "2028-04-23": {
+    "nome": "São Jorge",
+    "tipo": "public"
+   },
+   "2029-04-23": {
+    "nome": "São Jorge",
+    "tipo": "public"
+   },
+   "2030-04-23": {
+    "nome": "São Jorge",
+    "tipo": "public"
+   }
+  },
+  "RN": {
+   "2027-08-07": {
+    "nome": "Dia do Rio Grande do Norte",
+    "tipo": "public"
+   },
+   "2027-10-03": {
+    "nome": "Mártires de Cunhaú e Uruaçu",
+    "tipo": "public"
+   },
+   "2028-08-07": {
+    "nome": "Dia do Rio Grande do Norte",
+    "tipo": "public"
+   },
+   "2028-10-03": {
+    "nome": "Mártires de Cunhaú e Uruaçu",
+    "tipo": "public"
+   },
+   "2029-08-07": {
+    "nome": "Dia do Rio Grande do Norte",
+    "tipo": "public"
+   },
+   "2029-10-03": {
+    "nome": "Mártires de Cunhaú e Uruaçu",
+    "tipo": "public"
+   },
+   "2030-08-07": {
+    "nome": "Dia do Rio Grande do Norte",
+    "tipo": "public"
+   },
+   "2030-10-03": {
+    "nome": "Mártires de Cunhaú e Uruaçu",
+    "tipo": "public"
+   }
+  },
+  "RO": {
+   "2027-01-04": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2027-06-18": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2028-01-04": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2028-06-18": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2029-01-04": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2029-06-18": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   },
+   "2030-01-04": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2030-06-18": {
+    "nome": "Dia do Evangélico",
+    "tipo": "public"
+   }
+  },
+  "RR": {
+   "2027-10-05": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2028-10-05": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2029-10-05": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2030-10-05": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   }
+  },
+  "RS": {
+   "2027-09-20": {
+    "nome": "Dia do Gaúcho",
+    "tipo": "public"
+   },
+   "2028-09-20": {
+    "nome": "Dia do Gaúcho",
+    "tipo": "public"
+   },
+   "2029-09-20": {
+    "nome": "Dia do Gaúcho",
+    "tipo": "public"
+   },
+   "2030-09-20": {
+    "nome": "Dia do Gaúcho",
+    "tipo": "public"
+   }
+  },
+  "SC": {
+   "2027-08-15": {
+    "nome": "Dia do Estado de Santa Catarina",
+    "tipo": "public"
+   },
+   "2027-11-28": {
+    "nome": "Dia de Santa Catarina de Alexandria",
+    "tipo": "public"
+   },
+   "2028-08-13": {
+    "nome": "Dia do Estado de Santa Catarina",
+    "tipo": "public"
+   },
+   "2028-11-26": {
+    "nome": "Dia de Santa Catarina de Alexandria",
+    "tipo": "public"
+   },
+   "2029-08-12": {
+    "nome": "Dia do Estado de Santa Catarina",
+    "tipo": "public"
+   },
+   "2029-11-25": {
+    "nome": "Dia de Santa Catarina de Alexandria",
+    "tipo": "public"
+   },
+   "2030-08-11": {
+    "nome": "Dia do Estado de Santa Catarina",
+    "tipo": "public"
+   },
+   "2030-12-01": {
+    "nome": "Dia de Santa Catarina de Alexandria",
+    "tipo": "public"
+   }
+  },
+  "SE": {
+   "2027-07-08": {
+    "nome": "Emancipação política de Sergipe",
+    "tipo": "public"
+   },
+   "2028-07-08": {
+    "nome": "Emancipação política de Sergipe",
+    "tipo": "public"
+   },
+   "2029-07-08": {
+    "nome": "Emancipação política de Sergipe",
+    "tipo": "public"
+   },
+   "2030-07-08": {
+    "nome": "Emancipação política de Sergipe",
+    "tipo": "public"
+   }
+  },
+  "SP": {
+   "2027-07-09": {
+    "nome": "Revolução Constitucionalista",
+    "tipo": "public"
+   },
+   "2028-07-09": {
+    "nome": "Revolução Constitucionalista",
+    "tipo": "public"
+   },
+   "2029-07-09": {
+    "nome": "Revolução Constitucionalista",
+    "tipo": "public"
+   },
+   "2030-07-09": {
+    "nome": "Revolução Constitucionalista",
+    "tipo": "public"
+   }
+  },
+  "TO": {
+   "2027-03-18": {
+    "nome": "Dia da Autonomia",
+    "tipo": "public"
+   },
+   "2027-09-08": {
+    "nome": "Nossa Senhora da Natividade",
+    "tipo": "public"
+   },
+   "2027-10-05": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2028-03-18": {
+    "nome": "Dia da Autonomia",
+    "tipo": "public"
+   },
+   "2028-09-08": {
+    "nome": "Nossa Senhora da Natividade",
+    "tipo": "public"
+   },
+   "2028-10-05": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2029-03-18": {
+    "nome": "Dia da Autonomia",
+    "tipo": "public"
+   },
+   "2029-09-08": {
+    "nome": "Nossa Senhora da Natividade",
+    "tipo": "public"
+   },
+   "2029-10-05": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   },
+   "2030-03-18": {
+    "nome": "Dia da Autonomia",
+    "tipo": "public"
+   },
+   "2030-09-08": {
+    "nome": "Nossa Senhora da Natividade",
+    "tipo": "public"
+   },
+   "2030-10-05": {
+    "nome": "Criação do Estado",
+    "tipo": "public"
+   }
+  }
+ }
+}
