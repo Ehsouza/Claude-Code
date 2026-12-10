@@ -77,7 +77,7 @@ Estas estavam na pesquisa e eu tinha deixado de fora para começar menor. Agora 
 | 29z | Coreia no inverno | Yongpyong, High1 | dez–fev |
 | 29aa | Ushuaia no inverno | Cerro Castor | jul–set |
 
-Também ficam no grupo de destinos já existentes, sem linha própria: Nevados de Chillán (junto de Santiago), Cardrona e Mt Hutt (junto de Queenstown) e Perisher/Thredbo (junto de "Melbourne e Great Ocean Road"). China, Líbano, Índia e Cazaquistão ficam de fora, por serem de nicho ou terem aviso de viagem.
+Também ficam no grupo de destinos já existentes, sem linha própria: Nevados de Chillán (junto de Santiago), Cardrona e Mt Hutt (junto de Queenstown) e Mt Buller (junto de "Melbourne e Great Ocean Road"). China, Líbano, Índia e Cazaquistão ficam de fora, por serem de nicho ou terem aviso de viagem.
 
 ## 🤿 Mergulho (18)
 
