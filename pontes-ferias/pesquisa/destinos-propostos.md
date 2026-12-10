@@ -43,6 +43,42 @@ Legenda: ⭐ = recomendo muito · 🚗 = dá para ir de carro saindo de Barcelon
 | 28 | Queenstown no inverno | já existe | jul–set | Só ganha o estilo esqui |
 | 29 | Marrakech e Oukaïmeden | Oukaïmeden | jan–mar | Curiosidade; neve incerta |
 
+## ❄️ Esqui: estações que completam a pesquisa (27)
+
+Estas estavam na pesquisa e eu tinha deixado de fora para começar menor. Agora entram, para cobrir de 3 a 4 estações por país.
+
+| # | Destino | Estações | Melhor época |
+|---|---|---|---|
+| 29a | Cortina d'Ampezzo | Cortina | dez–abr |
+| 29b | Saalbach e Ischgl | Skicircus Saalbach, Silvretta Arena | dez–abr |
+| 29c | Pireneus franceses | Grand Tourmalet, La Mongie | dez–mar |
+| 29d | Garmisch e Zugspitze | Garmisch-Classic, Zugspitze, Oberstdorf | dez–mar |
+| 29e | Floresta Negra no inverno | Feldberg | jan–fev |
+| 29f | Noruega: Trysil e Hemsedal | Trysil, Hemsedal, Hafjell | dez–abr |
+| 29g | Suécia: Åre e Sälen | Åre, Sälen | dez–abr |
+| 29h | Eslovênia: Alpes Julianos | Kranjska Gora, Vogel, Krvavec | dez–mar |
+| 29i | Bansko e Borovets | Bansko, Borovets, Pamporovo | dez–mar |
+| 29j | Cárpatos romenos | Poiana Brașov, Sinaia | dez–mar |
+| 29k | Tatras eslovacos | Jasná, Tatranská Lomnica | dez–mar |
+| 29l | Zakopane | Kasprowy Wierch, Szczyrk | dez–mar |
+| 29m | Montes Krkonoše | Špindlerův Mlýn, Klínovec | dez–mar |
+| 29n | Sarajevo e Jahorina | Jahorina, Bjelašnica | dez–mar |
+| 29o | Kopaonik | Kopaonik | dez–mar |
+| 29p | Macedônia do Norte no inverno | Popova Šapka, Mavrovo | dez–mar |
+| 29q | Kolašin | Kolašin 1450/K1600 (pode juntar com "Durmitor e Montenegro interior") | dez–mar |
+| 29r | ⭐ Gudauri e Svaneti | Gudauri, Tetnuldi/Mestia | dez–abr |
+| 29s | Erciyes e Capadócia | Erciyes, Palandöken, Uludağ | dez–mar |
+| 29t | Grécia no inverno | Parnassos, Kalavryta | jan–mar |
+| 29u | Highlands no inverno | Glenshee, Cairngorm, Nevis Range | jan–mar |
+| 29v | Big Sky e Yellowstone | Big Sky | dez–mar |
+| 29w | Lake Tahoe e Mammoth | Palisades Tahoe, Mammoth | dez–abr |
+| 29x | Vermont | Stowe | dez–mar |
+| 29y | Revelstoke | Revelstoke | dez–abr |
+| 29z | Coreia no inverno | Yongpyong, High1 | dez–fev |
+| 29aa | Ushuaia no inverno | Cerro Castor | jul–set |
+
+Também ficam no grupo de destinos já existentes, sem linha própria: Nevados de Chillán (junto de Santiago), Cardrona e Mt Hutt (junto de Queenstown) e Perisher/Thredbo (junto de "Melbourne e Great Ocean Road"). China, Líbano, Índia e Cazaquistão ficam de fora, por serem de nicho ou terem aviso de viagem.
+
 ## 🤿 Mergulho (18)
 
 Já existem no app e só ganham o estilo mergulho: Marsa Alam, Maldivas, Palawan, Galápagos, Fernando de Noronha, Seicheles, Maurício, Bora Bora, Fiji, Lanzarote, Malta.
@@ -138,7 +174,7 @@ Foz do Iguaçu, também no Paraná, já está no app.
 
 ## Totais
 
-- 29 de esqui (6 já existem e só ganham o estilo)
+- 56 de esqui (29 + 27 que completam a pesquisa; 6 já existem e só ganham o estilo)
 - 18 de mergulho, mais 11 existentes que só ganham o estilo
 - 54 no Brasil
 
