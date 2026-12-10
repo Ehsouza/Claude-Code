@@ -1,0 +1,38 @@
+# Deploy do app "Bora?" (pontes-ferias) no Firebase Hosting.
+# - Push em branch claude/** que mexe em pontes-ferias/public -> site de TESTE (canal "teste").
+# - Rodar manualmente (workflow_dispatch) com destino "no-ar" -> site OFICIAL.
+# Publica só o hosting: as regras do Firestore continuam manuais.
+name: Bora deploy
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["pontes-ferias/public/**"]
+  workflow_dispatch:
+    inputs:
+      destino:
+        description: "teste ou no-ar"
+        required: true
+        default: "teste"
+        type: choice
+        options: ["teste", "no-ar"]
+
+concurrency:
+  group: bora-deploy-${{ github.event.inputs.destino || 'teste' }}
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_PONTES_FERIAS }}
+          projectId: pontes-ferias
+          entryPoint: pontes-ferias
+          channelId: ${{ github.event.inputs.destino == 'no-ar' && 'live' || 'teste' }}
+          expires: 30d
