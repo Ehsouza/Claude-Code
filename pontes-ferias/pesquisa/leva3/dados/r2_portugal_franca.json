@@ -38,6 +38,13 @@
   "risk": [],
   "iata": "LIS",
   "price": 80,
+  "eclipse": [
+   "p",
+   90,
+   0,
+   "09:44",
+   34
+  ],
   "alias": "sintra cascais estoril cabo da roca",
   "guide": {
    "sobre": "Sintra é uma vila de palácios e quintas escondidos numa serra úmida e verde, Patrimônio da Humanidade. Cascais, a 30 min, é a antiga vila de pescadores da realeza, com praias, falésias e um bom ritmo de cidade pequena.",
@@ -56,25 +63,18 @@
    "dias": "3 a 4 dias: 2 em Sintra (palácios cedo, antes dos ônibus) e 1 a 2 em Cascais com Guincho e Cabo da Roca.",
    "base": "Centro histórico de Sintra para noites calmas, ou Cascais perto da estação, para praia e restaurantes.",
    "mover": "Trem da linha de Sintra e da linha de Cascais desde Lisboa; ônibus 434 na serra e 1253/1624 entre Sintra, Cabo da Roca e Cascais.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 2,
+   "schengen": true,
    "dica": "Compre online os ingressos da Pena com horário marcado e chegue na primeira hora. Não suba de carro até os palácios: as vagas são poucas e a estrada é estreita.",
    "wiki": [
     "Sintra",
     "Cascais",
     "Palácio Nacional da Pena"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   90,
-   0,
-   "09:44",
-   34
-  ]
+   ]
+  }
  },
  {
   "name": "Coimbra e Aveiro",
@@ -115,6 +115,13 @@
   "risk": [],
   "iata": "OPO",
   "price": 70,
+  "eclipse": [
+   "p",
+   85,
+   0,
+   "09:46",
+   35
+  ],
   "alias": "coimbra aveiro costa nova",
   "guide": {
    "sobre": "Coimbra foi capital de Portugal e tem uma das universidades mais antigas da Europa, com a Biblioteca Joanina e vida estudantil intensa. Aveiro, a 1 h, é a cidade dos canais e dos doces de ovos, com praias e salinas ao lado.",
@@ -133,25 +140,18 @@
    "dias": "3 a 4 dias: 2 em Coimbra, 1 em Aveiro com Costa Nova e paragem na Mealhada para o leitão.",
    "base": "Baixa de Coimbra perto do rio, e o centro de Aveiro junto aos canais.",
    "mover": "Trem Alfa Pendular desde Porto e Lisboa (Coimbra-B e Aveiro); a pé dentro das cidades, ônibus até a Costa Nova.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 1,
+   "schengen": true,
    "dica": "A Biblioteca Joanina tem entradas por horário e esgota em alta temporada: reservem o bilhete da universidade online. A Queima das Fitas, em maio, enche Coimbra de estudantes.",
    "wiki": [
     "Coimbra",
     "Aveiro",
     "Universidade de Coimbra"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   85,
-   0,
-   "09:46",
-   35
-  ]
+   ]
+  }
  },
  {
   "name": "Óbidos e Nazaré",
@@ -192,6 +192,13 @@
   "risk": [],
   "iata": "LIS",
   "price": 80,
+  "eclipse": [
+   "p",
+   88,
+   0,
+   "09:45",
+   35
+  ],
   "alias": "obidos nazare alcobaca batalha",
   "guide": {
    "sobre": "Óbidos é uma vila branca inteira dentro de muralhas medievais, a 1 h de Lisboa. A Nazaré mistura praia de pescadores com as maiores ondas surfadas do mundo, e no caminho ficam dois mosteiros Patrimônio da Humanidade.",
@@ -210,25 +217,18 @@
    "dias": "3 dias: 1 em Óbidos, 1 na Nazaré e 1 para Alcobaça e Batalha; com carro dá para juntar a Peniche.",
    "base": "Dentro das muralhas de Óbidos ou na Nazaré, perto da praia.",
    "mover": "Carro alugado em Lisboa é o mais prático; há ônibus Rede Expressos de Lisboa para Óbidos e Nazaré.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 2,
+   "schengen": true,
    "dica": "As ondas gigantes da Praia do Norte aparecem de outubro a março, com swell grande: acompanhem as previsões e vão ao forte cedo. O Festival do Chocolate em Óbidos lota a vila na primavera.",
    "wiki": [
     "Óbidos",
     "Nazaré (Portugal)",
     "Mosteiro de Alcobaça"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   88,
-   0,
-   "09:45",
-   35
-  ]
+   ]
+  }
  },
  {
   "name": "Comporta e Costa Vicentina",
@@ -269,6 +269,13 @@
   "risk": [],
   "iata": "LIS",
   "price": 80,
+  "eclipse": [
+   "p",
+   95,
+   0,
+   "09:44",
+   35
+  ],
   "alias": "comporta costa vicentina zambujeira vila nova de milfontes alentejo litoral",
   "guide": {
    "sobre": "A Comporta é uma faixa de praias imensas, arrozais e casas de palha, refúgio discreto a 1 h de Lisboa. Mais ao sul, a Costa Vicentina é um parque natural de falésias e enseadas quase sem construção, com a Rota Vicentina a pé.",
@@ -287,25 +294,18 @@
    "dias": "5 a 6 dias: 2 na Comporta e 3 a 4 descendo a costa, com base em Milfontes e Zambujeira.",
    "base": "Casas de campo na Comporta; Vila Nova de Milfontes ou Zambujeira do Mar no sul.",
    "mover": "Carro é essencial: a região tem pouco transporte e as praias ficam no fim de estradas de terra.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 2,
+   "schengen": true,
    "dica": "O mar é frio e de ondas fortes mesmo no verão: respeitem as bandeiras. Em julho e agosto a Comporta enche de lisboetas; junho e setembro são ideais.",
    "wiki": [
     "Comporta",
     "Parque Natural do Sudoeste Alentejano e Costa Vicentina",
     "Vila Nova de Milfontes"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   95,
-   0,
-   "09:44",
-   35
-  ]
+   ]
+  }
  },
  {
   "name": "Minho e Gerês",
@@ -346,6 +346,13 @@
   "risk": [],
   "iata": "OPO",
   "price": 70,
+  "eclipse": [
+   "p",
+   81,
+   0,
+   "09:47",
+   36
+  ],
   "alias": "braga guimaraes geres peneda minho",
   "guide": {
    "sobre": "O Minho é o norte verde de Portugal: Guimarães, onde o país nasceu, e Braga, a cidade dos santuários barrocos. A 1 h, o Gerês é o único parque nacional do país, com cascatas, lagoas para nadar e aldeias comunitárias.",
@@ -364,25 +371,18 @@
    "dias": "5 dias: 2 em Braga e Guimarães, 3 no Gerês e Ponte de Lima.",
    "base": "Braga centro para as cidades; Campo do Gerês ou Vilarinho das Furnas no parque.",
    "mover": "Carro alugado no Porto; Braga e Guimarães têm trem e ônibus do Porto, mas o parque exige carro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 1,
+   "schengen": true,
    "dica": "No verão as cascatas mais conhecidas lotam e algumas estradas do parque têm controle de acesso: cheguem cedo. Primavera e outono dão cascatas cheias e trilhas vazias.",
    "wiki": [
     "Braga",
     "Guimarães",
     "Parque Nacional da Peneda-Gerês"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   81,
-   0,
-   "09:47",
-   36
-  ]
+   ]
+  }
  },
  {
   "name": "Serra da Estrela",
@@ -423,6 +423,13 @@
   "risk": [],
   "iata": "OPO",
   "price": 70,
+  "eclipse": [
+   "p",
+   88,
+   0,
+   "09:46",
+   36
+  ],
   "alias": "serra da estrela manteigas covilha torre",
   "guide": {
    "sobre": "A Serra da Estrela é a maior montanha de Portugal continental, com vales glaciares, lagoas e aldeias de pastores. No inverno costuma nevar no planalto da Torre, e no resto do ano é destino de trilhas e de queijo.",
@@ -441,25 +448,18 @@
    "dias": "3 a 4 dias: base em Manteigas, um dia na Torre e lagoas e outro nas aldeias históricas.",
    "base": "Manteigas no centro do parque, ou a Covilhã para mais serviços.",
    "mover": "Carro é essencial; do Porto são 2h30, de Lisboa 3 h.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 1,
+   "schengen": true,
    "dica": "A estrada da Torre fecha com neve forte: confiram a situação antes. O queijo é melhor entre dezembro e abril; comprem direto nas queijarias certificadas.",
    "wiki": [
     "Serra da Estrela",
     "Manteigas",
     "Torre (Serra da Estrela)"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   88,
-   0,
-   "09:46",
-   36
-  ]
+   ]
+  }
  },
  {
   "name": "Setúbal e Arrábida",
@@ -500,6 +500,13 @@
   "risk": [],
   "iata": "LIS",
   "price": 80,
+  "eclipse": [
+   "p",
+   92,
+   0,
+   "09:44",
+   35
+  ],
   "alias": "setubal arrabida sesimbra troia",
   "guide": {
    "sobre": "A Serra da Arrábida é uma serra calcária coberta de mato mediterrânico que cai direto num mar azul-claro, a 45 min de Lisboa. Setúbal, ao lado, é uma cidade de pescadores com golfinhos no estuário do Sado.",
@@ -518,25 +525,18 @@
    "dias": "3 dias: 1 em Setúbal com golfinhos, 1 nas praias da Arrábida e 1 em Sesimbra e Espichel.",
    "base": "Centro de Setúbal ou Sesimbra para ficar perto da praia.",
    "mover": "Carro é o mais prático; há trem Fertagus e ônibus de Lisboa para Setúbal, mas no verão o acesso às praias é por ônibus especial.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 2,
+   "schengen": true,
    "dica": "Em julho e agosto o carro é proibido na estrada para as praias da Arrábida: usem o ônibus de Setúbal. Vão em junho ou setembro para praias mais calmas.",
    "wiki": [
     "Setúbal",
     "Serra da Arrábida",
     "Sesimbra"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   92,
-   0,
-   "09:44",
-   35
-  ]
+   ]
+  }
  },
  {
   "name": "Porto Santo",
@@ -577,6 +577,13 @@
   "risk": [],
   "iata": "PXO",
   "price": 250,
+  "eclipse": [
+   "p",
+   97,
+   0,
+   "09:35",
+   27
+  ],
   "alias": "porto santo madeira",
   "guide": {
    "sobre": "Porto Santo é a ilha seca do arquipélago da Madeira, com uma praia contínua de 9 km de areia fina e mar calmo. É o oposto da Madeira verde e íngreme: plana, tranquila e feita para praia, com miradouros nos picos vulcânicos.",
@@ -595,24 +602,17 @@
    "dias": "4 a 5 dias de praia; dá para juntar com 3 dias na Madeira chegando de ferry.",
    "base": "Vila Baleira, perto da praia e dos restaurantes.",
    "mover": "Voo via Lisboa ou Funchal, ou ferry Lobo Marinho do Funchal (2h30); na ilha, bicicleta, scooter ou carro pequeno.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 2,
+   "schengen": true,
    "dica": "Não há voo direto de Barcelona: combinem com a Madeira e façam a ida de ferry e a volta de avião. A melhor época vai de junho a outubro, com a água a 22 a 23°.",
    "wiki": [
     "Ilha do Porto Santo",
     "Vila Baleira"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   97,
-   0,
-   "09:35",
-   27
-  ]
+   ]
+  }
  },
  {
   "name": "Ericeira e Mafra",
@@ -653,6 +653,13 @@
   "risk": [],
   "iata": "LIS",
   "price": 80,
+  "eclipse": [
+   "p",
+   89,
+   0,
+   "09:44",
+   34
+  ],
   "alias": "ericeira mafra surf",
   "guide": {
    "sobre": "A Ericeira é uma vila de pescadores branca e azul sobre falésias, primeira Reserva Mundial de Surfe da Europa. A 15 min fica o Palácio de Mafra, um dos maiores edifícios barrocos do mundo, com biblioteca e morcegos.",
@@ -671,24 +678,17 @@
    "dias": "3 dias: 2 na Ericeira com aula de surfe e 1 para Mafra; dá para juntar a Sintra.",
    "base": "Centro da Ericeira, perto da Praia dos Pescadores.",
    "mover": "Ônibus Mafrense de Lisboa (Campo Grande) em 50 min; carro ajuda para as praias mais ao norte.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 2,
+   "schengen": true,
    "dica": "Iniciantes devem surfar em Foz do Lizandro ou na Praia do Sul; as ondas de Ribeira d'Ilhas e Coxos são para quem já sabe. Neblina de verão é comum de manhã.",
    "wiki": [
     "Ericeira",
     "Palácio Nacional de Mafra"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   89,
-   0,
-   "09:44",
-   34
-  ]
+   ]
+  }
  },
  {
   "name": "Peniche e Berlengas",
@@ -729,6 +729,13 @@
   "risk": [],
   "iata": "LIS",
   "price": 80,
+  "eclipse": [
+   "p",
+   87,
+   0,
+   "09:44",
+   34
+  ],
   "alias": "peniche berlengas baleal supertubos",
   "guide": {
    "sobre": "Peniche é uma península de pescadores e surfistas, com a onda tubular de Supertubos e o Baleal. Ao largo, as Berlengas são uma reserva da biosfera com forte do século XVII, grutas marinhas e aves.",
@@ -747,24 +754,17 @@
    "dias": "3 dias: 1 nas Berlengas, 1 de surfe no Baleal e 1 para Óbidos, a 20 min.",
    "base": "Baleal para surfe e praia, ou o centro de Peniche perto do porto.",
    "mover": "Ônibus Rede Expressos de Lisboa (1h30); barco para a Berlenga de maio a setembro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 2,
+   "schengen": true,
    "dica": "O acesso à Berlenga tem limite diário de visitantes e licença online: reservem barco e licença com antecedência. O mar até a ilha costuma ser agitado: levem algo para enjoo.",
    "wiki": [
     "Peniche",
     "Berlengas"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   87,
-   0,
-   "09:44",
-   34
-  ]
+   ]
+  }
  },
  {
   "name": "Tomar e Fátima",
@@ -805,6 +805,13 @@
   "risk": [],
   "iata": "LIS",
   "price": 80,
+  "eclipse": [
+   "p",
+   89,
+   0,
+   "09:45",
+   35
+  ],
   "alias": "tomar fatima templarios convento de cristo",
   "guide": {
    "sobre": "Tomar foi a sede da Ordem dos Templários em Portugal, e o Convento de Cristo é um dos monumentos mais ricos do país. Fátima, a 30 min, é um dos maiores santuários marianos do mundo.",
@@ -823,25 +830,18 @@
    "dias": "2 a 3 dias: 1 em Tomar, 1 entre Fátima e as grutas, e Almourol no caminho.",
    "base": "Centro de Tomar, mais calmo que Fátima.",
    "mover": "Trem de Lisboa até Tomar (2 h); para Fátima, grutas e Almourol, carro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 1,
+   "schengen": true,
    "dica": "A Festa dos Tabuleiros acontece em Tomar a cada quatro anos, em julho. Evitem Fátima em 12 e 13 de maio e outubro se não forem para a peregrinação: tudo lota.",
    "wiki": [
     "Tomar",
     "Convento de Cristo",
     "Santuário de Fátima"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   89,
-   0,
-   "09:45",
-   35
-  ]
+   ]
+  }
  },
  {
   "name": "Aldeias do Xisto e Piódão",
@@ -882,6 +882,13 @@
   "risk": [],
   "iata": "LIS",
   "price": 80,
+  "eclipse": [
+   "p",
+   88,
+   0,
+   "09:46",
+   36
+  ],
   "alias": "piodao aldeias do xisto lousa serra do acor",
   "guide": {
    "sobre": "As Aldeias do Xisto são 27 povoados de casas de pedra escura no interior centro de Portugal, muitas recuperadas como casas de turismo. Piódão, em anfiteatro na Serra do Açor, é a mais famosa; no verão as praias fluviais são o programa.",
@@ -900,24 +907,17 @@
    "dias": "3 a 4 dias: 2 entre Piódão e Foz d'Égua, 1 a 2 nas aldeias da Lousã.",
    "base": "Casas de xisto no Piódão ou no Talasnal.",
    "mover": "Carro é essencial; as estradas são estreitas e com curvas, contem com tempo.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 1,
+   "schengen": true,
    "dica": "As aldeias são muito pequenas e quase sem restaurantes: reservem jantar ou levem compras. Primavera e outono são ideais para trilhas; no verão há risco de incêndio florestal.",
    "wiki": [
     "Piódão",
     "Aldeias do Xisto"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   88,
-   0,
-   "09:46",
-   36
-  ]
+   ]
+  }
  },
  {
   "name": "Marvão e Castelo de Vide",
@@ -958,6 +958,13 @@
   "risk": [],
   "iata": "LIS",
   "price": 80,
+  "eclipse": [
+   "p",
+   92,
+   0,
+   "09:46",
+   36
+  ],
   "alias": "marvao castelo de vide portalegre sao mamede",
   "guide": {
    "sobre": "Marvão é uma vila inteira dentro de muralhas no topo de uma crista de granito, a 860 m, com vista de dezenas de quilômetros. Castelo de Vide, ao lado, tem uma judiaria medieval e fontes; as duas ficam no Parque Natural da Serra de São Mamede.",
@@ -976,25 +983,18 @@
    "dias": "3 dias: 1 em Marvão com pôr do sol, 1 em Castelo de Vide e 1 para Portalegre ou Elvas.",
    "base": "Dentro das muralhas de Marvão.",
    "mover": "Carro é essencial; de Lisboa são 2h30.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 1,
+   "schengen": true,
    "dica": "Durmam em Marvão: depois que os visitantes do dia vão embora, a vila fica vazia e o pôr do sol é o melhor da região. A Feira da Castanha é em novembro.",
    "wiki": [
     "Marvão",
     "Castelo de Vide",
     "Parque Natural da Serra de São Mamede"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
-  "eclipse": [
-   "p",
-   92,
-   0,
-   "09:46",
-   36
-  ]
+   ]
+  }
  },
  {
   "name": "Bragança e Montesinho",
@@ -1035,6 +1035,13 @@
   "risk": [],
   "iata": "OPO",
   "price": 70,
+  "eclipse": [
+   "p",
+   84,
+   0,
+   "09:48",
+   37
+  ],
   "alias": "braganca montesinho tras os montes rio de onor",
   "guide": {
    "sobre": "Bragança é a capital de Trás-os-Montes, com uma cidadela murada intacta e um castelo do século XV. Ao norte, o Parque Natural de Montesinho tem aldeias de xisto onde a vida comunitária ainda existe, como Rio de Onor, dividida com a Espanha.",
@@ -1053,24 +1060,2414 @@
    "dias": "3 a 4 dias: 1 em Bragança, 2 em Montesinho e 1 em Miranda do Douro.",
    "base": "Centro de Bragança ou casas de turismo em Montesinho.",
    "mover": "Carro alugado no Porto (2h30 pela autoestrada).",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
    "custo": 1,
+   "schengen": true,
    "dica": "O Entrudo dos caretos, no carnaval, é a melhor época cultural: máscaras e trajes de franjas em Podence e nas aldeias. O inverno é muito frio e às vezes neva.",
    "wiki": [
     "Bragança (Portugal)",
     "Parque Natural de Montesinho",
     "Rio de Onor"
-   ],
-   "moeda": "Euro (EUR)",
-   "fuso": -1,
-   "schengen": true,
-   "lingua": "Português; inglês bom no turismo, espanhol entendido."
-  },
+   ]
+  }
+ },
+ {
+  "name": "Marselha e Calanques",
+  "country": "França",
+  "lat": 43.27,
+  "lon": 5.4,
+  "fh": 2.3,
+  "tags": "cpn",
+  "hi": [
+   13,
+   14,
+   17,
+   20,
+   24,
+   28,
+   31,
+   30,
+   26,
+   22,
+   16,
+   13
+  ],
+  "rain": [
+   5,
+   4,
+   4,
+   5,
+   4,
+   3,
+   1,
+   2,
+   4,
+   6,
+   6,
+   5
+  ],
+  "blurb": "Porto Velho, Le Panier e bouillabaisse em Marselha, e as enseadas turquesa das Calanques entre a cidade e Cassis.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 100,
   "eclipse": [
    "p",
-   84,
+   73,
    0,
-   "09:48",
-   37
-  ]
+   "11:02",
+   47
+  ],
+  "alias": "marseille marselha calanques cassis",
+  "guide": {
+   "sobre": "Marselha é a cidade mais antiga da França, portuária, multicultural e cheia de bairros com personalidade. Entre ela e Cassis, o Parque Nacional das Calanques tem falésias brancas e enseadas de água turquesa que se alcançam a pé ou de barco.",
+   "fazer": [
+    "Vieux-Port e Mucem: porto antigo e museu das civilizações do Mediterrâneo",
+    "Le Panier: bairro mais antigo, ruas de escadas e arte de rua",
+    "Notre-Dame de la Garde: basílica no alto com vista da cidade e das ilhas",
+    "Calanque de Sormiou e En-Vau: trilha até enseadas de água transparente",
+    "Cassis e Cap Canaille: vila de porto e as falésias mais altas da França"
+   ],
+   "comer": [
+    "Bouillabaisse: sopa de peixes de rocha com rouille, em lugar com carta da bouillabaisse",
+    "Panisse: palitos fritos de farinha de grão-de-bico",
+    "Navettes: biscoitos de flor de laranjeira do Four des Navettes"
+   ],
+   "dias": "4 dias: 2 em Marselha, 1 de trilha nas Calanques e 1 em Cassis com passeio de barco.",
+   "base": "Vieux-Port ou Cours Julien em Marselha; Cassis para dormir perto do mar.",
+   "mover": "TGV ou carro de Barcelona (4h30); metrô e ônibus na cidade; ônibus até Luminy para as trilhas e barcos do Vieux-Port.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "De junho a setembro o acesso às Calanques pode ser fechado por risco de incêndio, e Sormiou e Sugiton exigem reserva gratuita no verão: confiram o site do parque na véspera. Bouillabaisse de verdade custa €60 ou mais.",
+   "wiki": [
+    "Marselha",
+    "Parque Nacional das Calanques",
+    "Cassis"
+   ]
+  }
+ },
+ {
+  "name": "Montpellier e Camargue",
+  "country": "França",
+  "lat": 43.61,
+  "lon": 3.88,
+  "fh": 1.6,
+  "tags": "cpn",
+  "hi": [
+   13,
+   14,
+   17,
+   19,
+   23,
+   27,
+   30,
+   29,
+   26,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   5,
+   4,
+   4,
+   5,
+   4,
+   3,
+   2,
+   3,
+   4,
+   6,
+   6,
+   5
+  ],
+  "blurb": "Montpellier jovem e elegante, cavalos brancos e flamingos da Camargue e a cidade murada de Aigues-Mortes.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 70,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "11:01",
+   46
+  ],
+  "alias": "montpellier camargue aigues mortes saintes maries de la mer",
+  "guide": {
+   "sobre": "Montpellier é uma cidade universitária animada, com centro medieval de pedra clara e bairros novos de arquitetura ousada. A 40 min começa a Camargue, delta do Ródano com salinas rosadas, flamingos, touros e cavalos brancos.",
+   "fazer": [
+    "Place de la Comédie e Écusson: centro histórico e Promenade du Peyrou",
+    "Musée Fabre: um dos melhores museus de belas-artes do sul da França",
+    "Aigues-Mortes: muralhas intactas do século XIII e salinas cor-de-rosa",
+    "Parc Ornithologique du Pont de Gau: flamingos de perto na Camargue",
+    "Saintes-Maries-de-la-Mer: praia, igreja-fortaleza e passeio a cavalo"
+   ],
+   "comer": [
+    "Tielle sétoise: torta de polvo com tomate, de Sète",
+    "Taureau de Camargue: guisado de touro (gardiane) com arroz da Camargue",
+    "Ostras de Bouzigues: do lago de Thau"
+   ],
+   "dias": "4 dias: 2 em Montpellier com Sète, 2 na Camargue com Aigues-Mortes.",
+   "base": "Écusson em Montpellier; mas da Camargue em Saintes-Maries ou Aigues-Mortes.",
+   "mover": "Trem de Barcelona (3h) até Montpellier; carro para a Camargue.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Mosquitos na Camargue são muitos no verão: repelente. Flamingos ficam o ano todo, mas a primavera e o outono têm mais aves e menos calor.",
+   "wiki": [
+    "Montpellier",
+    "Camargue",
+    "Aigues-Mortes"
+   ]
+  }
+ },
+ {
+  "name": "Toulouse e Carcassonne",
+  "country": "França",
+  "lat": 43.6,
+  "lon": 1.44,
+  "fh": 1.7,
+  "tags": "c",
+  "hi": [
+   10,
+   12,
+   15,
+   18,
+   22,
+   26,
+   29,
+   29,
+   25,
+   20,
+   14,
+   11
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   10,
+   10,
+   7,
+   5,
+   6,
+   6,
+   8,
+   9,
+   9
+  ],
+  "blurb": "Toulouse, a cidade rosa da Airbus e do cassoulet, e a Cité de Carcassonne, a maior cidade murada medieval da Europa.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   73,
+   0,
+   "10:58",
+   44
+  ],
+  "alias": "toulouse carcassonne cite cassoulet",
+  "guide": {
+   "sobre": "Toulouse é a quarta maior cidade da França, de tijolos rosados, estudantes e indústria aeroespacial, com canais e boa comida. Carcassonne, a 1 h, tem a Cité, cidadela de 52 torres e muralha dupla restaurada no século XIX.",
+   "fazer": [
+    "Capitole e Basílica de Saint-Sernin: praça central e maior igreja românica da Europa",
+    "Couvent des Jacobins: palmeira gótica de pedra",
+    "Cité de l'Espace e Aeroscopia: foguetes e o Concorde",
+    "Canal du Midi: passeio de bicicleta ou barco sob os plátanos",
+    "Cité de Carcassonne: muralhas, castelo condal e a cidade de noite"
+   ],
+   "comer": [
+    "Cassoulet: feijão branco com pato confitado e linguiça de Toulouse",
+    "Violetas cristalizadas: doce de Toulouse",
+    "Foie gras e magret de pato: do sudoeste"
+   ],
+   "dias": "3 a 4 dias: 2 em Toulouse e 1 a 2 em Carcassonne, dormindo dentro ou perto da Cité.",
+   "base": "Carmes ou Saint-Étienne em Toulouse; Bastide Saint-Louis em Carcassonne.",
+   "mover": "Carro (3h30) ou trem via Narbonne; metrô e bicicletas em Toulouse; trem regional Toulouse–Carcassonne em 1 h.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Vejam a Cité de Carcassonne à noite ou bem cedo: de dia está lotada. Em 14 de julho há fogos sobre as muralhas, um dos maiores espetáculos da França.",
+   "wiki": [
+    "Toulouse",
+    "Carcassonne",
+    "Cité de Carcassonne"
+   ]
+  }
+ },
+ {
+  "name": "Biarritz e País Basco francês",
+  "country": "França",
+  "lat": 43.48,
+  "lon": -1.56,
+  "fh": 2.8,
+  "tags": "cp",
+  "hi": [
+   13,
+   13,
+   16,
+   17,
+   20,
+   22,
+   24,
+   25,
+   24,
+   20,
+   16,
+   13
+  ],
+  "rain": [
+   14,
+   11,
+   12,
+   14,
+   13,
+   10,
+   9,
+   9,
+   10,
+   12,
+   15,
+   13
+  ],
+  "blurb": "Surfe e belle époque em Biarritz, vilas bascas brancas e vermelhas, Saint-Jean-de-Luz e o trem da Rhune.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 110,
+  "eclipse": [
+   "p",
+   74,
+   0,
+   "10:54",
+   42
+  ],
+  "alias": "biarritz pays basque saint jean de luz bayonne espelette",
+  "guide": {
+   "sobre": "Biarritz foi o balneário da imperatriz Eugênia e virou a capital europeia do surfe, com hotéis antigos sobre as ondas. Em volta, o País Basco francês tem Bayonne, Saint-Jean-de-Luz e vilas de casas brancas com madeiras vermelhas.",
+   "fazer": [
+    "Grande Plage e Rocher de la Vierge: orla e passarela sobre as rochas",
+    "Côte des Basques: aula de surfe com vista dos Pirineus",
+    "Saint-Jean-de-Luz: porto, igreja do casamento de Luís XIV e praia na baía",
+    "Bayonne: Petit Bayonne, presunto e chocolate",
+    "La Rhune e Espelette: trem de cremalheira ao topo e vila das pimentas"
+   ],
+   "comer": [
+    "Jambon de Bayonne: presunto curado",
+    "Piment d'Espelette: pimenta seca usada em tudo",
+    "Gâteau basque: bolo com creme ou cereja preta"
+   ],
+   "dias": "4 dias: 2 em Biarritz, 1 em Saint-Jean-de-Luz e 1 para Bayonne, Espelette e La Rhune.",
+   "base": "Centro de Biarritz ou Saint-Jean-de-Luz.",
+   "mover": "Carro de Barcelona (5h30) ou trem via San Sebastián e Hendaye; ônibus Txik Txak entre as cidades da costa.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Dá para combinar com San Sebastián, a 40 min. O mar é bom para surfe de setembro a novembro; no verão os preços sobem muito.",
+   "wiki": [
+    "Biarritz",
+    "País Basco francês",
+    "Saint-Jean-de-Luz"
+   ]
+  }
+ },
+ {
+  "name": "Vale do Loire",
+  "country": "França",
+  "lat": 47.39,
+  "lon": 0.69,
+  "fh": 1.8,
+  "tags": "cn",
+  "hi": [
+   8,
+   9,
+   13,
+   16,
+   20,
+   23,
+   26,
+   26,
+   22,
+   17,
+   11,
+   8
+  ],
+  "rain": [
+   10,
+   9,
+   9,
+   9,
+   10,
+   7,
+   6,
+   6,
+   7,
+   10,
+   10,
+   10
+  ],
+  "blurb": "Castelos renascentistas de Chambord, Chenonceau e Amboise, vinhos brancos e jardins de Villandry, de bicicleta.",
+  "risk": [],
+  "iata": "ORY",
+  "price": 80,
+  "eclipse": [
+   "p",
+   58,
+   0,
+   "10:58",
+   42
+  ],
+  "alias": "loire chateaux tours amboise chenonceau chambord",
+  "guide": {
+   "sobre": "O Vale do Loire tem a maior concentração de castelos da França, construídos por reis e nobres no Renascimento. É uma região plana de rios, vinhedos e vilas, perfeita para pedalar entre um castelo e outro.",
+   "fazer": [
+    "Château de Chenonceau: castelo sobre o rio Cher",
+    "Château de Chambord: escada dupla atribuída a Leonardo da Vinci",
+    "Amboise e Clos Lucé: castelo real e última casa de Leonardo",
+    "Jardins de Villandry: jardins renascentistas de hortaliças e flores",
+    "Loire à Vélo: ciclovia plana entre castelos e caves de Vouvray"
+   ],
+   "comer": [
+    "Rillettes de Tours: patê de porco desfiado",
+    "Tarte Tatin: torta de maçã caramelizada, nascida em Lamotte-Beuvron",
+    "Vinhos de Vouvray e Chinon: brancos de Chenin e tintos de Cabernet Franc"
+   ],
+   "dias": "4 a 5 dias: base em Tours ou Amboise, 1 castelo grande por dia e um dia de bicicleta.",
+   "base": "Amboise (mais charmosa) ou Tours (mais trens).",
+   "mover": "Voo a Paris e TGV para Tours (1 h); carro ou bicicleta para os castelos.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Comprem ingressos de Chambord e Chenonceau online e cheguem na abertura. De maio a setembro, alugar bicicleta com entrega no hotel é a melhor forma de ver a região.",
+   "wiki": [
+    "Vale do Loire",
+    "Castelo de Chenonceau",
+    "Castelo de Chambord"
+   ]
+  }
+ },
+ {
+  "name": "Borgonha",
+  "country": "França",
+  "lat": 47.1,
+  "lon": 4.9,
+  "fh": 1.2,
+  "tags": "co",
+  "hi": [
+   6,
+   8,
+   12,
+   16,
+   20,
+   24,
+   27,
+   26,
+   22,
+   16,
+   10,
+   6
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   10,
+   11,
+   9,
+   8,
+   7,
+   8,
+   10,
+   10,
+   10
+  ],
+  "blurb": "Dijon e Beaune, os vinhedos da Côte d'Or pela Route des Grands Crus e os Hospices de telhado colorido.",
+  "risk": [],
+  "iata": "LYS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   58,
+   0,
+   "11:03",
+   46
+  ],
+  "alias": "bourgogne burgundy dijon beaune cote d or",
+  "guide": {
+   "sobre": "A Borgonha é a região dos grands crus de Pinot Noir e Chardonnay, vinhedos pequenos entre vilas de pedra. Dijon tem um centro ducal rico; Beaune, capital do vinho, tem os Hospices com telhado de telhas vitrificadas.",
+   "fazer": [
+    "Hospices de Beaune: hospital medieval com telhado colorido",
+    "Route des Grands Crus: Gevrey-Chambertin, Vougeot e Romanée-Conti",
+    "Palais des Ducs e Chouette: centro histórico de Dijon",
+    "Cité Internationale de la Gastronomie: vinho e gastronomia em Dijon",
+    "Abadia de Fontenay ou Vézelay: abadias românicas Patrimônio da Humanidade"
+   ],
+   "comer": [
+    "Boeuf bourguignon: carne cozida no vinho tinto",
+    "Escargots de Bourgogne: com manteiga de alho e salsa",
+    "Époisses e mostarda de Dijon: queijo forte e a mostarda original"
+   ],
+   "dias": "4 dias: 2 em Dijon, 2 em Beaune com dia de degustação na Côte de Nuits e Côte de Beaune.",
+   "base": "Centro de Beaune para os vinhedos; Dijon para cidade.",
+   "mover": "Voo a Lyon e trem até Beaune (1h45) ou Dijon; bicicleta pela Voie des Vignes ou carro com motorista para degustar.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Muitos domaines só recebem com hora marcada: agendem antes ou usem os caveaux de Beaune. Em novembro há o leilão de vinhos dos Hospices.",
+   "wiki": [
+    "Borgonha",
+    "Dijon",
+    "Beaune"
+   ]
+  }
+ },
+ {
+  "name": "Champagne",
+  "country": "França",
+  "lat": 49.1,
+  "lon": 4.0,
+  "fh": 1.8,
+  "tags": "c",
+  "hi": [
+   6,
+   8,
+   12,
+   16,
+   20,
+   23,
+   25,
+   25,
+   21,
+   16,
+   10,
+   7
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   9,
+   10,
+   8,
+   8,
+   8,
+   8,
+   10,
+   10,
+   11
+  ],
+  "blurb": "Caves de giz das maisons em Reims e na Avenue de Champagne de Épernay, catedral gótica e vinhedos de colina.",
+  "risk": [],
+  "iata": "CDG",
+  "price": 90,
+  "eclipse": [
+   "p",
+   50,
+   0,
+   "11:03",
+   44
+  ],
+  "alias": "champagne reims epernay",
+  "guide": {
+   "sobre": "A Champagne é a única região onde se faz champanhe, com caves escavadas no giz sob Reims e Épernay. Reims tem a catedral onde os reis da França eram coroados; em volta, as colinas da Montagne de Reims são cobertas de vinhedos.",
+   "fazer": [
+    "Catedral de Reims: fachada gótica, Anjo Sorridente e vitrais de Chagall",
+    "Caves de Reims: Taittinger, Ruinart ou Pommery nas crayères romanas",
+    "Avenue de Champagne: Moët & Chandon e Mercier em Épernay",
+    "Hautvillers: vila de Dom Pérignon entre vinhedos",
+    "Montagne de Reims: farol de Verzenay e as faias tortas de Verzy"
+   ],
+   "comer": [
+    "Biscuit rose de Reims: biscoito rosa para molhar no champanhe",
+    "Jambon de Reims: presunto em gelatina com salsa",
+    "Chaource: queijo cremoso da região"
+   ],
+   "dias": "3 dias: 1 em Reims, 1 em Épernay e 1 de carro ou bicicleta pelos vinhedos e pequenos produtores.",
+   "base": "Centro de Reims ou Épernay.",
+   "mover": "Voo a Paris e TGV direto do aeroporto CDG para Reims (35 min); trem Reims–Épernay em 25 min; carro para vilas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Reservem visitas às caves com antecedência, principalmente no fim de semana. Pequenos produtores (récoltants-manipulants) dão degustações melhores e mais baratas que as grandes maisons.",
+   "wiki": [
+    "Reims",
+    "Épernay",
+    "Champagne (região)"
+   ]
+  }
+ },
+ {
+  "name": "Annecy",
+  "country": "França",
+  "lat": 45.9,
+  "lon": 6.13,
+  "fh": 1.5,
+  "tags": "cn",
+  "hi": [
+   5,
+   7,
+   12,
+   16,
+   20,
+   24,
+   27,
+   26,
+   21,
+   16,
+   9,
+   5
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   11,
+   13,
+   11,
+   9,
+   9,
+   9,
+   11,
+   11,
+   11
+  ],
+  "blurb": "Cidade velha de canais e o lago mais limpo da Europa, com montanhas em volta, castelos e queijos da Savoia.",
+  "risk": [],
+  "iata": "GVA",
+  "price": 90,
+  "eclipse": [
+   "p",
+   62,
+   0,
+   "11:04",
+   47
+  ],
+  "alias": "annecy lac d annecy talloires",
+  "guide": {
+   "sobre": "Annecy é uma cidade medieval cortada por canais na ponta de um lago de água limpíssima, cercado por montanhas. No verão se nada, pedala e voa de parapente; no inverno é base para as estações de esqui próximas.",
+   "fazer": [
+    "Vieille Ville e Palais de l'Isle: canais e a prisão medieval no meio do rio",
+    "Volta do lago de bicicleta: ciclovia na margem oeste até Doussard",
+    "Talloires e Menthon-Saint-Bernard: vila à beira do lago e castelo de conto",
+    "Col de la Forclaz: parapente sobre o lago",
+    "Gorges du Fier: passarelas num cânion estreito"
+   ],
+   "comer": [
+    "Tartiflette: batata com reblochon e bacon",
+    "Fondue savoyarde: com beaufort e comté",
+    "Lavaret: peixe do lago na manteiga"
+   ],
+   "dias": "3 a 4 dias: 2 na cidade e no lago, 1 de bicicleta ou parapente e 1 para as Gorges du Fier.",
+   "base": "Vieille Ville ou perto do lago em Annecy.",
+   "mover": "Voo a Genebra e ônibus ou carro (45 min); bicicleta e barcos no lago.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "As praias públicas do lago são gratuitas e a água chega a 24° em agosto. No verão a cidade lota: vão em junho ou setembro.",
+   "wiki": [
+    "Annecy",
+    "Lago de Annecy"
+   ]
+  }
+ },
+ {
+  "name": "Dordogne e Périgord",
+  "country": "França",
+  "lat": 44.89,
+  "lon": 1.22,
+  "fh": 1.3,
+  "tags": "cn",
+  "hi": [
+   9,
+   11,
+   15,
+   17,
+   21,
+   25,
+   28,
+   28,
+   24,
+   19,
+   13,
+   10
+  ],
+  "rain": [
+   11,
+   9,
+   9,
+   10,
+   10,
+   8,
+   6,
+   7,
+   8,
+   10,
+   11,
+   11
+  ],
+  "blurb": "Sarlat medieval, castelos sobre o rio Dordogne, pinturas pré-históricas de Lascaux e mercados de trufas e foie gras.",
+  "risk": [],
+  "iata": "BOD",
+  "price": 80,
+  "eclipse": [
+   "p",
+   67,
+   0,
+   "10:58",
+   44
+  ],
+  "alias": "dordogne perigord sarlat lascaux",
+  "guide": {
+   "sobre": "O Périgord Noir, no vale do Dordogne, tem vilas de pedra dourada, castelos em penhascos e o maior conjunto de cavernas pré-históricas da Europa. É também a terra do pato, das nozes e das trufas negras.",
+   "fazer": [
+    "Sarlat-la-Canéda: centro medieval e mercado de sábado",
+    "Lascaux IV: réplica completa da caverna com pinturas de 17 mil anos",
+    "La Roque-Gageac e Beynac: vilas no penhasco e canoa pelo Dordogne",
+    "Jardins de Marqueyssac: buxos esculpidos e mirante sobre o vale",
+    "Font-de-Gaume: uma das últimas cavernas com pinturas originais abertas ao público"
+   ],
+   "comer": [
+    "Foie gras e confit de canard: o pato de todas as formas",
+    "Pommes sarladaises: batata frita na gordura de pato com alho",
+    "Trufa negra do Périgord: no inverno, em omeletes e massas"
+   ],
+   "dias": "4 a 5 dias: base em Sarlat, um dia de cavernas, um de canoa e castelos, um de mercados e vilas.",
+   "base": "Sarlat ou uma casa de campo no vale.",
+   "mover": "Voo a Bordeaux e carro (2h30); carro é essencial.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Font-de-Gaume aceita poucos visitantes por dia: reservem online com semanas de antecedência. Os mercados de trufas acontecem de dezembro a fevereiro.",
+   "wiki": [
+    "Dordonha (departamento)",
+    "Périgord",
+    "Sarlat-la-Canéda"
+   ]
+  }
+ },
+ {
+  "name": "Gorges du Verdon",
+  "country": "França",
+  "lat": 43.75,
+  "lon": 6.32,
+  "fh": 1.3,
+  "tags": "no",
+  "hi": [
+   9,
+   10,
+   13,
+   16,
+   20,
+   25,
+   29,
+   28,
+   24,
+   18,
+   12,
+   9
+  ],
+  "rain": [
+   6,
+   5,
+   6,
+   7,
+   7,
+   5,
+   3,
+   4,
+   5,
+   7,
+   7,
+   6
+  ],
+  "blurb": "Maior cânion da Europa, rio verde-esmeralda, caiaque no Lac de Sainte-Croix e lavanda de Valensole.",
+  "risk": [],
+  "iata": "NCE",
+  "price": 90,
+  "eclipse": [
+   "p",
+   71,
+   0,
+   "11:04",
+   48
+  ],
+  "alias": "verdon gorges moustiers sainte croix valensole",
+  "guide": {
+   "sobre": "As Gorges du Verdon são um cânion de até 700 m de profundidade com um rio de cor esmeralda no fundo, entre a Alta Provença e o Var. No verão os campos de lavanda do planalto de Valensole ficam ao lado.",
+   "fazer": [
+    "Route des Crêtes: estrada circular com mirantes sobre o cânion",
+    "Lac de Sainte-Croix: pedalinho ou caiaque entrando nas gargantas",
+    "Sentier Blanc-Martel: trilha clássica pelo fundo do cânion",
+    "Moustiers-Sainte-Marie: vila de faianças com estrela pendurada entre penhascos",
+    "Plateau de Valensole: campos de lavanda em fim de junho e julho"
+   ],
+   "comer": [
+    "Daube provençale: carne cozida no vinho com ervas",
+    "Tapenade e azeite da Provença",
+    "Mel e nougat de lavanda"
+   ],
+   "dias": "3 a 4 dias: base em Moustiers, um dia de carro pelas cristas, um de lago e um de trilha.",
+   "base": "Moustiers-Sainte-Marie ou La Palud-sur-Verdon.",
+   "mover": "Voo a Nice ou Marselha e carro (2h30); não há transporte público útil.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Aluguem o caiaque logo na abertura em julho e agosto, as filas são longas. A trilha Blanc-Martel exige lanterna para os túneis e transporte para voltar ao início.",
+   "wiki": [
+    "Gorges du Verdon",
+    "Moustiers-Sainte-Marie",
+    "Lago de Sainte-Croix"
+   ]
+  }
+ },
+ {
+  "name": "Cannes e Antibes",
+  "country": "França",
+  "lat": 43.57,
+  "lon": 7.07,
+  "fh": 1.3,
+  "tags": "cp",
+  "hi": [
+   13,
+   13,
+   15,
+   17,
+   21,
+   25,
+   28,
+   28,
+   25,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   6,
+   5,
+   6,
+   7,
+   6,
+   4,
+   2,
+   3,
+   5,
+   7,
+   8,
+   7
+  ],
+  "blurb": "La Croisette e o festival em Cannes, ilhas de Lérins, a cidade velha de Antibes e o Museu Picasso sobre o mar.",
+  "risk": [],
+  "iata": "NCE",
+  "price": 90,
+  "eclipse": [
+   "p",
+   71,
+   0,
+   "11:05",
+   49
+  ],
+  "alias": "cannes antibes juan les pins lerins cote d azur",
+  "guide": {
+   "sobre": "Cannes é a cidade do festival de cinema, com a Croisette e praias de areia, mas também uma cidade velha simples no Suquet. Antibes, a 15 min, tem muralhas sobre o mar, iates enormes e o Cap d'Antibes com trilhas.",
+   "fazer": [
+    "La Croisette e Le Suquet: orla dos hotéis e mirante na cidade velha",
+    "Île Sainte-Marguerite: forte do Homem da Máscara de Ferro e pinheiros",
+    "Museu Picasso de Antibes: no castelo Grimaldi sobre o mar",
+    "Sentier du Littoral do Cap d'Antibes: trilha costeira entre rochas",
+    "Saint-Paul-de-Vence e Fondation Maeght: vila de artistas no interior"
+   ],
+   "comer": [
+    "Socca: crepe fino de grão-de-bico",
+    "Pan bagnat: sanduíche niçoise de atum e legumes",
+    "Salade niçoise: de tomate, ovo, azeitona e anchova"
+   ],
+   "dias": "4 dias: 2 em Cannes com Lérins, 2 em Antibes com cap e Saint-Paul-de-Vence.",
+   "base": "Antibes cidade velha (mais barato e charmoso) ou Cannes perto da Croisette.",
+   "mover": "Voo a Nice e trem TER pela costa; barcos de Cannes para Lérins.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Durante o festival (maio) e o Cannes Lions (junho) os preços triplicam. Praias públicas existem entre as privadas: procurem a Plage du Midi em Cannes.",
+   "wiki": [
+    "Cannes",
+    "Antibes",
+    "Ilhas de Lérins"
+   ]
+  }
+ },
+ {
+  "name": "Lille",
+  "country": "França",
+  "lat": 50.63,
+  "lon": 3.06,
+  "fh": 1.8,
+  "tags": "co",
+  "hi": [
+   7,
+   7,
+   11,
+   14,
+   18,
+   21,
+   23,
+   24,
+   20,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   10,
+   10,
+   9,
+   8,
+   8,
+   9,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Grand Place flamenga, mercados, cervejas, o Louvre-Lens e o museu La Piscine em Roubaix.",
+  "risk": [],
+  "iata": "LIL",
+  "price": 90,
+  "eclipse": [
+   "p",
+   44,
+   0,
+   "11:02",
+   43
+  ],
+  "alias": "lille rijsel roubaix lens flandres",
+  "guide": {
+   "sobre": "Lille é a capital da Flandres francesa, com arquitetura flamenga, cervejarias e uma das maiores feiras de rua da Europa. É boa de comer e de museus, e Bruxelas está a 35 min de trem.",
+   "fazer": [
+    "Grand Place e Vieille Bourse: praça e pátio dos livreiros",
+    "Vieux-Lille: ruas de tijolo, Maison Méert e lojas",
+    "Palais des Beaux-Arts: segundo maior museu de belas-artes da França",
+    "La Piscine em Roubaix: museu numa piscina art déco",
+    "Louvre-Lens: filial do Louvre na antiga bacia mineira"
+   ],
+   "comer": [
+    "Carbonnade flamande: carne cozida na cerveja com pão de especiarias",
+    "Welsh: pão com cheddar derretido na cerveja",
+    "Gaufre da Méert: waffle recheado de baunilha"
+   ],
+   "dias": "3 dias: 2 em Lille e 1 para Roubaix ou Louvre-Lens; dá para juntar a Bruxelas ou Gante.",
+   "base": "Vieux-Lille ou perto da Grand Place.",
+   "mover": "Voo direto a Lille; metrô automático e trens regionais para Roubaix e Lens.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A Braderie de Lille, no primeiro fim de semana de setembro, é a maior feira de rua da Europa com mexilhões e batatas fritas. O tempo é cinza e chuvoso: levem casaco.",
+   "wiki": [
+    "Lille",
+    "Palácio de Belas-Artes de Lille",
+    "Louvre-Lens"
+   ]
+  }
+ },
+ {
+  "name": "Nantes",
+  "country": "França",
+  "lat": 47.22,
+  "lon": -1.55,
+  "fh": 1.6,
+  "tags": "c",
+  "hi": [
+   9,
+   10,
+   13,
+   16,
+   19,
+   23,
+   25,
+   25,
+   22,
+   17,
+   12,
+   9
+  ],
+  "rain": [
+   12,
+   10,
+   10,
+   10,
+   9,
+   7,
+   6,
+   6,
+   7,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Elefante mecânico das Machines de l'Île, castelo dos duques da Bretanha e a trilha de arte Voyage à Nantes.",
+  "risk": [],
+  "iata": "NTE",
+  "price": 90,
+  "eclipse": [
+   "p",
+   59,
+   0,
+   "10:56",
+   41
+  ],
+  "alias": "nantes machines de l ile",
+  "guide": {
+   "sobre": "Nantes é uma cidade criativa à beira do Loire, antiga capital dos duques da Bretanha, que trocou a indústria naval por arte de rua e máquinas gigantes. A linha verde pintada no chão liga as obras do Voyage à Nantes.",
+   "fazer": [
+    "Les Machines de l'Île: passeio no Grand Éléphant e o carrossel dos mundos marinhos",
+    "Château des Ducs de Bretagne: muralhas e museu da cidade",
+    "Passage Pommeraye: galeria comercial do século XIX",
+    "Estuaire: obras de arte ao longo do Loire até Saint-Nazaire",
+    "Trentemoult: vila de pescadores colorida, de navette fluvial"
+   ],
+   "comer": [
+    "Beurre blanc: molho de manteiga para o peixe do Loire",
+    "Gâteau nantais: bolo de amêndoas com rum",
+    "Muscadet e berlingots: vinho branco local e balas de Nantes"
+   ],
+   "dias": "3 dias: 2 em Nantes e 1 para Clisson ou Pornic no litoral.",
+   "base": "Centro, Bouffay ou Île de Nantes.",
+   "mover": "Voo direto a Nantes; tram e barcos Navibus na cidade.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Voyage à Nantes de verão (julho e agosto) acrescenta instalações pela cidade. Façam a reserva do Grand Éléphant no dia, logo cedo.",
+   "wiki": [
+    "Nantes",
+    "Castelo dos Duques da Bretanha"
+   ]
+  }
+ },
+ {
+  "name": "La Rochelle e Ilha de Ré",
+  "country": "França",
+  "lat": 46.16,
+  "lon": -1.15,
+  "fh": 1.6,
+  "tags": "cp",
+  "hi": [
+   9,
+   10,
+   13,
+   16,
+   19,
+   23,
+   25,
+   25,
+   23,
+   18,
+   13,
+   10
+  ],
+  "rain": [
+   12,
+   10,
+   10,
+   9,
+   8,
+   7,
+   5,
+   5,
+   7,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Porto velho com torres medievais em La Rochelle e a ilha de Ré de bicicleta: salinas, ostras e vilas brancas.",
+  "risk": [],
+  "iata": "NTE",
+  "price": 90,
+  "eclipse": [
+   "p",
+   63,
+   0,
+   "10:56",
+   41
+  ],
+  "alias": "la rochelle ile de re saint martin de re",
+  "guide": {
+   "sobre": "La Rochelle é um porto histórico com duas torres medievais na entrada e arcadas no centro, uma das cidades mais ensolaradas do oeste da França. A ponte leva à Ilha de Ré, plana e cheia de ciclovias, vilas de casas brancas com persianas verdes e salinas.",
+   "fazer": [
+    "Vieux-Port e Tours de La Chaîne e Saint-Nicolas: entrada do porto medieval",
+    "Aquarium La Rochelle: um dos maiores aquários da Europa",
+    "Saint-Martin-de-Ré: fortificações de Vauban e porto",
+    "Ciclovias da Ilha de Ré: salinas, vinhedos e o Phare des Baleines",
+    "Fort Boyard e Île d'Aix: passeio de barco saindo de La Rochelle"
+   ],
+   "comer": [
+    "Ostras de Marennes-Oléron e da Ilha de Ré",
+    "Mouclade: mexilhões ao creme com curry",
+    "Pineau des Charentes e cognac: aperitivos da região"
+   ],
+   "dias": "4 dias: 2 em La Rochelle e 2 na Ilha de Ré de bicicleta.",
+   "base": "Vieux-Port em La Rochelle; Saint-Martin-de-Ré ou Ars-en-Ré na ilha.",
+   "mover": "Voo a Nantes e trem (1h45) ou carro; na ilha, bicicleta alugada.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A ponte para a ilha tem pedágio para carro no verão: vão de ônibus ou bicicleta. As Francofolies de La Rochelle, em julho, lotam a cidade.",
+   "wiki": [
+    "La Rochelle",
+    "Ilha de Ré",
+    "Saint-Martin-de-Ré"
+   ]
+  }
+ },
+ {
+  "name": "Auvergne e vulcões",
+  "country": "França",
+  "lat": 45.77,
+  "lon": 3.08,
+  "fh": 1.2,
+  "tags": "no",
+  "hi": [
+   8,
+   10,
+   13,
+   16,
+   20,
+   24,
+   27,
+   27,
+   22,
+   17,
+   11,
+   8
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   10,
+   11,
+   10,
+   8,
+   8,
+   8,
+   9,
+   9,
+   8
+  ],
+  "blurb": "Cadeia dos Puys com 80 vulcões, Puy de Dôme, lagos de cratera, queijos e Clermont-Ferrand de pedra negra.",
+  "risk": [],
+  "iata": "LYS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   63,
+   0,
+   "11:01",
+   45
+  ],
+  "alias": "auvergne puy de dome volcans clermont ferrand salers",
+  "guide": {
+   "sobre": "A Auvergne é o centro vulcânico da França: a Chaîne des Puys, Patrimônio da Humanidade, tem dezenas de cones cobertos de grama. É região de trilhas, lagos de cratera, igrejas românicas e cinco queijos AOP.",
+   "fazer": [
+    "Puy de Dôme: subida a pé ou de trem panorâmico ao topo",
+    "Vulcania e Lemptégy: parque dos vulcões e cratera visitável por dentro",
+    "Lac Pavin: lago de cratera redondo",
+    "Puy Mary e Salers: maciço do Cantal e vila de pedra vulcânica",
+    "Catedral de Clermont-Ferrand: gótica em pedra de lava negra"
+   ],
+   "comer": [
+    "Truffade: batata com queijo tomme fresco e alho",
+    "Saint-Nectaire e Cantal: queijos da região",
+    "Potée auvergnate: cozido de porco e repolho"
+   ],
+   "dias": "4 dias: 1 em Clermont, 1 na Chaîne des Puys, 2 entre o Sancy e o Cantal.",
+   "base": "Clermont-Ferrand ou Le Mont-Dore; Salers para o Cantal.",
+   "mover": "Voo a Lyon e carro (2 h); carro é essencial.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "O Sancy e o Cantal costumam ter neve de dezembro a março, com raquetes e esqui pequeno. No verão o trem do Puy de Dôme tem filas: subam a pé pelo Chemin des Muletiers.",
+   "wiki": [
+    "Auvérnia",
+    "Puy de Dôme",
+    "Clermont-Ferrand"
+   ]
+  }
+ },
+ {
+  "name": "Avignon e Luberon",
+  "country": "França",
+  "lat": 43.85,
+  "lon": 5.2,
+  "fh": 2.1,
+  "tags": "cn",
+  "hi": [
+   11,
+   13,
+   16,
+   19,
+   24,
+   28,
+   31,
+   30,
+   26,
+   21,
+   15,
+   11
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   6,
+   6,
+   4,
+   2,
+   3,
+   5,
+   7,
+   7,
+   6
+  ],
+  "blurb": "Palácio dos Papas, festival de teatro em Avignon e as vilas de pedra do Luberon: Gordes, Roussillon e Ménerbes.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 90,
+  "eclipse": [
+   "p",
+   70,
+   0,
+   "11:02",
+   47
+  ],
+  "alias": "avignon avinhao luberon gordes roussillon isle sur la sorgue",
+  "guide": {
+   "sobre": "Avignon foi sede do papado no século XIV e ainda tem muralhas, o palácio gótico e o festival de teatro de julho. O Luberon, a 40 min, é a Provença das vilas no alto dos morros, lavanda, mercados e ocre.",
+   "fazer": [
+    "Palais des Papes e Pont Saint-Bénézet: palácio e a ponte cortada",
+    "Rocher des Doms: jardim no alto com vista do Ródano",
+    "Gordes e Abbaye de Sénanque: vila em cascata e lavanda na abadia",
+    "Roussillon e Sentier des Ocres: trilha entre falésias vermelhas e laranja",
+    "L'Isle-sur-la-Sorgue: mercado de antiguidades de domingo e rodas d'água"
+   ],
+   "comer": [
+    "Tian provençal: legumes assados em camadas",
+    "Châteauneuf-du-Pape: tinto encorpado da vila ao lado",
+    "Melão de Cavaillon e calissons"
+   ],
+   "dias": "4 dias: 2 em Avignon, 2 no Luberon com base numa vila.",
+   "base": "Intramuros de Avignon; Gordes, Bonnieux ou Ménerbes no Luberon.",
+   "mover": "Carro de Barcelona (4h) ou TGV via Montpellier; carro para o Luberon.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Festival d'Avignon em julho lota tudo: reservem cedo ou evitem. Os mercados semanais são o programa: Gordes terça, Lourmarin sexta, Apt sábado.",
+   "wiki": [
+    "Avinhão",
+    "Luberon",
+    "Gordes"
+   ]
+  }
+ },
+ {
+  "name": "Lourdes e Gavarnie",
+  "country": "França",
+  "lat": 43.0,
+  "lon": -0.05,
+  "fh": 2.5,
+  "tags": "no",
+  "hi": [
+   10,
+   11,
+   14,
+   16,
+   19,
+   23,
+   25,
+   26,
+   23,
+   19,
+   13,
+   10
+  ],
+  "rain": [
+   12,
+   11,
+   12,
+   13,
+   14,
+   11,
+   8,
+   8,
+   9,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Santuário de Lourdes e o Circo de Gavarnie, anfiteatro glaciar de 1.500 m com a maior cascata da França.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 100,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "10:56",
+   43
+  ],
+  "alias": "lourdes gavarnie pic du midi cauterets pirineus",
+  "guide": {
+   "sobre": "Lourdes é um dos maiores santuários católicos do mundo, ao pé dos Pirineus. A 1 h ao sul, o Circo de Gavarnie é um paredão glaciar Patrimônio da Humanidade, e o Pic du Midi tem observatório a 2.877 m.",
+   "fazer": [
+    "Santuário de Lourdes: gruta de Massabielle e procissão das tochas à noite",
+    "Cirque de Gavarnie: caminhada fácil até a Grande Cascata de 422 m",
+    "Pic du Midi de Bigorre: teleférico ao observatório e noite de estrelas",
+    "Pont d'Espagne em Cauterets: cascatas e Lac de Gaube",
+    "Col du Tourmalet: subida mítica do Tour de France"
+   ],
+   "comer": [
+    "Garbure: sopa de repolho, feijão e confit de pato",
+    "Cordeiro AOP Barèges-Gavarnie: de pastos de altitude",
+    "Gâteau à la broche: bolo assado no espeto"
+   ],
+   "dias": "3 a 4 dias: 1 em Lourdes, 1 em Gavarnie, 1 no Pic du Midi e 1 em Cauterets.",
+   "base": "Lourdes para preço; Gavarnie ou Luz-Saint-Sauveur para a montanha.",
+   "mover": "Carro de Barcelona (5 h) é o mais prático; trem até Lourdes via Toulouse; carro para os vales.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "No inverno Gavarnie e Cauterets têm neve e o circo vira passeio de raquetes. Reservem a noite no Pic du Midi com meses de antecedência.",
+   "wiki": [
+    "Lourdes",
+    "Circo de Gavarnie",
+    "Pic du Midi de Bigorre"
+   ]
+  }
+ },
+ {
+  "name": "Albi e Cordes-sur-Ciel",
+  "country": "França",
+  "lat": 43.93,
+  "lon": 2.15,
+  "fh": 2.0,
+  "tags": "co",
+  "hi": [
+   10,
+   11,
+   15,
+   17,
+   21,
+   25,
+   28,
+   28,
+   24,
+   19,
+   13,
+   10
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   9,
+   10,
+   7,
+   5,
+   6,
+   6,
+   8,
+   9,
+   9
+  ],
+  "blurb": "Catedral-fortaleza de tijolo e Museu Toulouse-Lautrec em Albi, e a bastide de Cordes no alto de um morro.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   71,
+   0,
+   "10:59",
+   45
+  ],
+  "alias": "albi cordes sur ciel tarn toulouse lautrec",
+  "guide": {
+   "sobre": "Albi é uma cidade de tijolo vermelho Patrimônio da Humanidade, com uma catedral gótica gigante que parece fortaleza. Cordes-sur-Ciel, a 30 min, é uma vila medieval sobre uma colina que muitas vezes fica acima da neblina.",
+   "fazer": [
+    "Catedral de Sainte-Cécile: tijolo por fora, afrescos e Juízo Final por dentro",
+    "Museu Toulouse-Lautrec: maior coleção do pintor, no Palais de la Berbie",
+    "Pont Vieux e margens do Tarn: vista da cidade episcopal",
+    "Cordes-sur-Ciel: Grand Rue e casas góticas no alto da colina",
+    "Vinhedos de Gaillac: degustação de um dos vinhedos mais antigos da França"
+   ],
+   "comer": [
+    "Cassoulet e confit: cozinha do sudoeste",
+    "Croquants de Cordes: biscoito de amêndoa",
+    "Vinho de Gaillac: incluindo o espumante pelo método ancestral"
+   ],
+   "dias": "3 dias: 2 em Albi e 1 para Cordes e Gaillac.",
+   "base": "Centro histórico de Albi.",
+   "mover": "Carro de Barcelona (4 h) ou trem via Toulouse (1 h de Toulouse a Albi); carro para Cordes.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Cordes fica vazia e mágica de manhã cedo ou ao entardecer. Combinem com Toulouse e Carcassonne numa volta de 5 a 6 dias.",
+   "wiki": [
+    "Albi",
+    "Cordes-sur-Ciel",
+    "Catedral de Albi"
+   ]
+  }
+ },
+ {
+  "name": "Nîmes e Pont du Gard",
+  "country": "França",
+  "lat": 43.84,
+  "lon": 4.36,
+  "fh": 1.7,
+  "tags": "co",
+  "hi": [
+   12,
+   13,
+   16,
+   19,
+   23,
+   28,
+   31,
+   30,
+   26,
+   21,
+   15,
+   12
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   6,
+   6,
+   4,
+   2,
+   3,
+   5,
+   7,
+   7,
+   6
+  ],
+  "blurb": "A Roma francesa: arena e Maison Carrée intactas em Nîmes e o aqueduto do Pont du Gard sobre o rio para nadar.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   71,
+   0,
+   "11:01",
+   46
+  ],
+  "alias": "nimes pont du gard uzes",
+  "guide": {
+   "sobre": "Nîmes tem os monumentos romanos mais bem conservados fora da Itália, inclusive uma arena ainda usada. A 25 min, o Pont du Gard é um aqueduto de três andares sobre o rio Gardon, e Uzès é uma vila ducal com mercado famoso.",
+   "fazer": [
+    "Arènes de Nîmes: anfiteatro romano do século I",
+    "Maison Carrée e Musée de la Romanité: templo intacto e museu em frente à arena",
+    "Jardins de la Fontaine e Tour Magne: jardim do século XVIII e torre romana",
+    "Pont du Gard: aqueduto romano e banho no rio Gardon abaixo",
+    "Uzès: Place aux Herbes e mercado de sábado"
+   ],
+   "comer": [
+    "Brandade de Nîmes: purê de bacalhau com azeite",
+    "Petit pâté nîmois: tortinha de vitela e porco",
+    "Vinhos da Costières de Nîmes"
+   ],
+   "dias": "3 dias: 2 em Nîmes e 1 entre Pont du Gard e Uzès.",
+   "base": "Écusson, o centro de Nîmes.",
+   "mover": "Carro de Barcelona (3h30) ou trem via Montpellier; carro ou ônibus para o Pont du Gard.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O passe Nîmes Romaine junta arena, Maison Carrée e Tour Magne. As Férias de Pentecostes e de setembro trazem touradas e festa de rua.",
+   "wiki": [
+    "Nîmes",
+    "Ponte do Gard",
+    "Uzès"
+   ]
+  }
+ },
+ {
+  "name": "Arles e Alpilles",
+  "country": "França",
+  "lat": 43.68,
+  "lon": 4.63,
+  "fh": 2.0,
+  "tags": "co",
+  "hi": [
+   12,
+   13,
+   16,
+   19,
+   23,
+   27,
+   31,
+   30,
+   26,
+   21,
+   15,
+   12
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   6,
+   6,
+   4,
+   2,
+   3,
+   5,
+   7,
+   7,
+   6
+  ],
+  "blurb": "Arles de Van Gogh e dos romanos, a vila-fortaleza de Les Baux, Saint-Rémy e as oliveiras das Alpilles.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 90,
+  "eclipse": [
+   "p",
+   71,
+   0,
+   "11:02",
+   47
+  ],
+  "alias": "arles alpilles les baux saint remy de provence",
+  "guide": {
+   "sobre": "Arles tem arena e teatro romanos, a fundação de arte Luma com torre de Frank Gehry e as paisagens que Van Gogh pintou. As Alpilles, a 20 min, são pequenas serras de calcário com oliveiras, Les Baux-de-Provence e Saint-Rémy.",
+   "fazer": [
+    "Arènes e Théâtre Antique: monumentos romanos de Arles",
+    "Luma Arles: torre de Gehry e exposições no parque das Ateliers",
+    "Les Baux-de-Provence: vila e castelo no rochedo",
+    "Carrières des Lumières: projeções de arte numa pedreira",
+    "Saint-Rémy-de-Provence: mosteiro Saint-Paul de Mausole, onde Van Gogh ficou internado"
+   ],
+   "comer": [
+    "Saucisson d'Arles: salame de boi e porco",
+    "Azeite AOP Vallée des Baux",
+    "Riz de Camargue: arroz vermelho da Camargue vizinha"
+   ],
+   "dias": "3 a 4 dias: 2 em Arles e 1 a 2 nas Alpilles.",
+   "base": "Centro de Arles ou Saint-Rémy.",
+   "mover": "Carro de Barcelona (4 h) ou trem até Arles; carro para as Alpilles.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Os Rencontres d'Arles, festival de fotografia, acontecem de julho a setembro. Combinem com a Camargue, logo ao sul.",
+   "wiki": [
+    "Arles",
+    "Les Baux-de-Provence",
+    "Saint-Rémy-de-Provence"
+   ]
+  }
+ },
+ {
+  "name": "Rocamadour e vale do Lot",
+  "country": "França",
+  "lat": 44.6,
+  "lon": 1.62,
+  "fh": 2.5,
+  "tags": "cno",
+  "hi": [
+   9,
+   11,
+   14,
+   17,
+   21,
+   25,
+   28,
+   28,
+   24,
+   19,
+   13,
+   10
+  ],
+  "rain": [
+   11,
+   9,
+   9,
+   10,
+   10,
+   8,
+   6,
+   7,
+   8,
+   10,
+   11,
+   11
+  ],
+  "blurb": "Santuário de Rocamadour na parede do cânion, Saint-Cirq-Lapopie sobre o Lot, Cahors e o Gouffre de Padirac.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 110,
+  "eclipse": [
+   "p",
+   68,
+   0,
+   "10:59",
+   44
+  ],
+  "alias": "rocamadour lot cahors saint cirq lapopie padirac quercy",
+  "guide": {
+   "sobre": "Rocamadour é uma vila de santuários empilhados numa falésia, etapa do Caminho de Santiago. Ao sul, o vale do Lot tem Saint-Cirq-Lapopie, Cahors com a Ponte Valentré e vinho tinto escuro de Malbec.",
+   "fazer": [
+    "Rocamadour: escadaria dos peregrinos e capelas na falésia",
+    "Gouffre de Padirac: barco num rio subterrâneo a 100 m de profundidade",
+    "Saint-Cirq-Lapopie: vila suspensa sobre o Lot",
+    "Pont Valentré em Cahors: ponte fortificada do século XIV",
+    "Grotte du Pech Merle: pinturas pré-históricas originais"
+   ],
+   "comer": [
+    "Rocamadour AOP: queijinho de cabra",
+    "Vinho de Cahors: o vinho negro de Malbec",
+    "Noz do Périgord e foie gras do Quercy"
+   ],
+   "dias": "4 dias: 1 em Rocamadour e Padirac, 2 no vale do Lot e 1 em Cahors; combina com a Dordogne.",
+   "base": "Rocamadour à noite ou Saint-Cirq-Lapopie.",
+   "mover": "Carro de Barcelona (5 h) ou voo a Bordeaux; carro é essencial.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Durmam em Rocamadour ou Saint-Cirq para vê-las sem os ônibus. Padirac e Pech Merle exigem reserva com hora no verão.",
+   "wiki": [
+    "Rocamadour",
+    "Saint-Cirq-Lapopie",
+    "Cahors"
+   ]
+  }
+ },
+ {
+  "name": "Gers e Armagnac",
+  "country": "França",
+  "lat": 43.65,
+  "lon": 0.59,
+  "fh": 2.3,
+  "tags": "cno",
+  "hi": [
+   10,
+   12,
+   15,
+   17,
+   21,
+   25,
+   28,
+   28,
+   25,
+   20,
+   14,
+   11
+  ],
+  "rain": [
+   10,
+   9,
+   9,
+   10,
+   10,
+   7,
+   5,
+   6,
+   6,
+   8,
+   10,
+   10
+  ],
+  "blurb": "Toscana francesa: colinas, bastides, armagnac e pato no Gers, com Auch e as vilas de Condom e Larressingle.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 90,
+  "eclipse": [
+   "p",
+   73,
+   0,
+   "10:57",
+   43
+  ],
+  "alias": "gers armagnac auch condom gascogne",
+  "guide": {
+   "sobre": "O Gers, no coração da Gasconha, é uma região rural de colinas suaves, girassóis e vilas fortificadas, quase sem turismo de massa. É a terra do armagnac, do foie gras e de uma das maiores longevidades da França.",
+   "fazer": [
+    "Auch: catedral de Sainte-Marie com estalas de madeira entalhada e escada monumental",
+    "Larressingle: menor vila fortificada da França",
+    "Condom e Abadia de Flaran: capital do armagnac e abadia cisterciense",
+    "Lectoure: vila no alto e termas",
+    "Domaines de armagnac: degustação e alambiques em Eauze"
+   ],
+   "comer": [
+    "Armagnac: aguardente de uva envelhecida",
+    "Croustade gasconne: torta folhada de maçã com armagnac",
+    "Magret e foie gras: do pato gascão"
+   ],
+   "dias": "4 dias: base numa casa de campo, um dia em Auch, um nas vilas e um em domaines.",
+   "base": "Casas de campo (gîtes) ou Lectoure.",
+   "mover": "Carro de Barcelona (4h30); carro é essencial.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Os mercados de foie gras de Samatan e Gimont, de novembro a março, são uma experiência. O festival de jazz de Marciac em agosto lota a região.",
+   "wiki": [
+    "Gers",
+    "Auch",
+    "Armagnac (bebida)"
+   ]
+  }
+ },
+ {
+  "name": "Porquerolles e Ilhas de Hyères",
+  "country": "França",
+  "lat": 43.0,
+  "lon": 6.2,
+  "fh": 2.7,
+  "tags": "pnmo",
+  "hi": [
+   13,
+   13,
+   15,
+   18,
+   21,
+   25,
+   28,
+   29,
+   25,
+   21,
+   17,
+   14
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   6,
+   5,
+   3,
+   1,
+   2,
+   4,
+   6,
+   7,
+   6
+  ],
+  "blurb": "Ilhas sem carros com praias de água turquesa, pinheirais, bicicleta e a trilha subaquática do parque de Port-Cros.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 110,
+  "eclipse": [
+   "p",
+   74,
+   0,
+   "11:03",
+   48
+  ],
+  "alias": "porquerolles port cros hyeres levant giens",
+  "guide": {
+   "sobre": "As Ilhas de Ouro, diante de Hyères, são o pedaço mais preservado da Côte d'Azur: Porquerolles e Port-Cros quase não têm carros e fazem parte de um parque nacional marinho. Praias de areia branca, pinheiros e mar transparente a 15 min de barco.",
+   "fazer": [
+    "Plage Notre-Dame em Porquerolles: praia de areia branca entre pinheiros, de bicicleta",
+    "Fondation Carmignac: arte contemporânea numa casa provençal da ilha",
+    "Sentier sous-marin de la Palud em Port-Cros: trilha de snorkel com placas",
+    "Presqu'île de Giens: tômbolo com salinas e flamingos",
+    "Hyères: cidade velha e Villa Noailles modernista"
+   ],
+   "comer": [
+    "Bouillabaisse de Toulon e peixe de rocha",
+    "Vinhos rosés de Côtes de Provence",
+    "Socca e panisse: petiscos de grão-de-bico"
+   ],
+   "dias": "4 dias: base em Hyères, 1 dia em Porquerolles, 1 em Port-Cros com snorkel e 1 em Giens.",
+   "base": "Hyères ou a própria Porquerolles (poucos hotéis).",
+   "mover": "Trem ou carro de Barcelona via Marselha (5h30); barcos TLV saindo da Tour Fondue em Giens.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Port-Cros e Porquerolles limitam visitantes no pico do verão: comprem o barco antes. Fumar e fazer fogo é proibido nas ilhas.",
+   "wiki": [
+    "Porquerolles",
+    "Port-Cros",
+    "Hyères"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Sentier sous-marin de la Palud, La Gabinière e Sec de la Gabinière em Port-Cros, naufrágio Donator; meros, barracudas, gorgônias vermelhas e prados de posidônia",
+   "agua": 23
+  }
+ },
+ {
+  "name": "Évian e Lago Léman",
+  "country": "França",
+  "lat": 46.4,
+  "lon": 6.59,
+  "fh": 1.5,
+  "tags": "cno",
+  "hi": [
+   4,
+   6,
+   11,
+   15,
+   19,
+   23,
+   26,
+   25,
+   20,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   10,
+   12,
+   11,
+   9,
+   10,
+   9,
+   10,
+   10,
+   10
+  ],
+  "blurb": "Margem francesa do Lago Léman: termas de Évian, a vila medieval de Yvoire e barcos a vapor até Lausanne.",
+  "risk": [],
+  "iata": "GVA",
+  "price": 90,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:05",
+   47
+  ],
+  "alias": "evian yvoire lac leman thonon chablais",
+  "guide": {
+   "sobre": "A margem sul do Lago Léman é francesa e muito mais calma que a suíça: Évian tem termas e hotéis belle époque, e Yvoire é uma vila medieval florida. Do outro lado, Lausanne e Montreux ficam a 35 min de barco.",
+   "fazer": [
+    "Yvoire: vila medieval e Jardim dos Cinco Sentidos",
+    "Évian-les-Bains: Palais Lumière, fonte Cachat e termas",
+    "Barco CGN até Lausanne ou Montreux: travessia em barco a vapor da belle époque",
+    "Château de Ripaille e Thonon: castelo, vinhedos e porto de Rives",
+    "Gorges du Pont du Diable: garganta subterrânea no Chablais"
+   ],
+   "comer": [
+    "Filets de perche: filés de perca do lago com manteiga",
+    "Reblochon e abondance: queijos da Savoia",
+    "Vinho de Crépy e Ripaille: brancos de chasselas"
+   ],
+   "dias": "3 a 4 dias: 2 em Évian, 1 em Yvoire e 1 do outro lado do lago na Suíça.",
+   "base": "Évian ou Thonon, perto do lago.",
+   "mover": "Voo a Genebra e trem Léman Express até Évian (1 h); barcos CGN no lago.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Do lado francês tudo custa bem menos que na Suíça: durmam em Évian e cruzem de barco para passear. No inverno as estações do Portes du Soleil ficam a 45 min.",
+   "wiki": [
+    "Évian-les-Bains",
+    "Lago Léman",
+    "Yvoire"
+   ]
+  }
+ },
+ {
+  "name": "Jura e Besançon",
+  "country": "França",
+  "lat": 46.9,
+  "lon": 5.9,
+  "fh": 1.5,
+  "tags": "cno",
+  "hi": [
+   4,
+   6,
+   11,
+   15,
+   19,
+   22,
+   25,
+   24,
+   20,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   12,
+   13,
+   11,
+   10,
+   10,
+   10,
+   12,
+   12,
+   12
+  ],
+  "blurb": "Cachoeiras e lagos do Jura, vinho amarelo de Arbois, queijo comté e a cidadela de Vauban em Besançon.",
+  "risk": [],
+  "iata": "GVA",
+  "price": 90,
+  "eclipse": [
+   "p",
+   58,
+   0,
+   "11:04",
+   47
+  ],
+  "alias": "jura besancon arbois baume les messieurs franche comte",
+  "guide": {
+   "sobre": "O Jura é uma região de montanhas baixas, florestas, lagos e cascatas, entre a Borgonha e a Suíça, quase desconhecida dos estrangeiros. Besançon tem uma cidadela de Vauban num meandro do Doubs, e Arbois é a capital do vinho amarelo.",
+   "fazer": [
+    "Cascades du Hérisson: sequência de cachoeiras numa trilha de 7 km",
+    "Baume-les-Messieurs: abadia num circo de falésias",
+    "Arbois e Château-Chalon: vinho amarelo, vin de paille e casa de Pasteur",
+    "Cidadela de Besançon: fortaleza de Vauban sobre o Doubs",
+    "Salina Real de Arc-et-Senans: fábrica de sal ideal do século XVIII"
+   ],
+   "comer": [
+    "Comté: queijo maturado nas fruitières da região",
+    "Morbier e Mont d'Or: queijo com linha de cinza e queijo cremoso de inverno",
+    "Vin jaune: vinho branco oxidativo, com frango aos cogumelos morilles"
+   ],
+   "dias": "4 dias: 1 em Besançon, 1 em Arbois, 2 entre lagos e cascatas.",
+   "base": "Arbois para vinho; uma casa nos lagos do Jura para natureza.",
+   "mover": "Voo a Genebra e carro (2 h) é o mais prático; trem para Besançon e Arbois.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "As fruitières de comté recebem visitas pela manhã: cheguem cedo para ver a produção. No inverno há esqui de fundo e o Mont d'Or, que só sai de setembro a maio.",
+   "wiki": [
+    "Jura (departamento)",
+    "Besançon",
+    "Arbois"
+   ]
+  }
+ },
+ {
+  "name": "Grenoble e Vercors",
+  "country": "França",
+  "lat": 45.19,
+  "lon": 5.72,
+  "fh": 1.2,
+  "tags": "cno",
+  "hi": [
+   6,
+   8,
+   13,
+   16,
+   20,
+   24,
+   27,
+   27,
+   22,
+   17,
+   10,
+   6
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   10,
+   11,
+   9,
+   7,
+   8,
+   8,
+   10,
+   10,
+   9
+  ],
+  "blurb": "Grenoble cercada de montanhas, teleférico das bolhas e o maciço do Vercors: falésias, planaltos e grutas.",
+  "risk": [],
+  "iata": "LYS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   65,
+   0,
+   "11:04",
+   47
+  ],
+  "alias": "grenoble vercors chartreuse",
+  "guide": {
+   "sobre": "Grenoble é a cidade universitária e científica dos Alpes, cercada por três maciços. O Vercors, a oeste, é um planalto-fortaleza de falésias calcárias, florestas e grutas, e a Chartreuse, ao norte, tem o mosteiro do licor verde.",
+   "fazer": [
+    "Bastille: teleférico das bolhas e vista dos Alpes",
+    "Musée de Grenoble: arte moderna e antiga",
+    "Route des Gorges de la Bourne e Pont-en-Royans: casas penduradas sobre o rio",
+    "Mont Aiguille e Combe Laval: falésias e estrada escavada na rocha",
+    "Caves de la Chartreuse em Voiron: destilaria do licor dos monges"
+   ],
+   "comer": [
+    "Gratin dauphinois: batatas ao creme e alho",
+    "Ravioles du Dauphiné: raviolinhos de queijo",
+    "Noz de Grenoble AOP: no bolo de nozes"
+   ],
+   "dias": "4 dias: 1 em Grenoble, 2 no Vercors e 1 na Chartreuse.",
+   "base": "Centro de Grenoble; Villard-de-Lans ou Pont-en-Royans no Vercors.",
+   "mover": "Voo a Lyon e trem para Grenoble (1h20); carro para os maciços.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Vercors tem esqui de fundo e raquete no inverno. As estradas escavadas na rocha às vezes fecham por quedas de pedra: confiram antes.",
+   "wiki": [
+    "Grenoble",
+    "Vercors",
+    "Chartreuse"
+   ]
+  }
+ },
+ {
+  "name": "Gorges du Tarn e Cévennes",
+  "country": "França",
+  "lat": 44.33,
+  "lon": 3.3,
+  "fh": 2.0,
+  "tags": "no",
+  "hi": [
+   7,
+   9,
+   12,
+   14,
+   18,
+   23,
+   27,
+   26,
+   22,
+   16,
+   10,
+   7
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   10,
+   10,
+   7,
+   5,
+   6,
+   7,
+   9,
+   9,
+   9
+  ],
+  "blurb": "Cânion do Tarn de caiaque, vilas de pedra como Sainte-Énimie, o viaduto de Millau e os caminhos de Stevenson.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   69,
+   0,
+   "11:00",
+   45
+  ],
+  "alias": "gorges du tarn cevennes millau sainte enimie lozere causses",
+  "guide": {
+   "sobre": "As Gorges du Tarn são um cânion de 50 km entre os planaltos calcários dos Causses, com o rio claro e vilas de pedra. As Cévennes, ao lado, são montanhas de castanheiros e Patrimônio da Humanidade pela paisagem de pastoreio.",
+   "fazer": [
+    "Descida do Tarn de canoa: de La Malène ou Sainte-Énimie ao Pas de Soucy",
+    "Sainte-Énimie: vila medieval no fundo do cânion",
+    "Viaduto de Millau: ponte estaiada mais alta do mundo",
+    "Aven Armand: caverna com floresta de estalagmites",
+    "Mont Aigoual e Caminho de Stevenson: observatório e trilha histórica"
+   ],
+   "comer": [
+    "Aligot: purê de batata com tomme que estica",
+    "Roquefort: queijo azul das caves de Roquefort, a 30 min de Millau",
+    "Pélardon: queijinho de cabra das Cévennes"
+   ],
+   "dias": "4 dias: 2 nas gargantas com canoa, 1 em Millau e Roquefort, 1 nas Cévennes.",
+   "base": "Sainte-Énimie ou La Malène.",
+   "mover": "Carro de Barcelona (4 h pela autoestrada A75); carro é essencial.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "A canoa é melhor em junho e setembro, com água suficiente e menos gente. Visitem as caves de Roquefort na volta pela A75.",
+   "wiki": [
+    "Gorges du Tarn",
+    "Cevenas",
+    "Viaduto de Millau"
+   ]
+  }
+ },
+ {
+  "name": "Ardèche",
+  "country": "França",
+  "lat": 44.4,
+  "lon": 4.4,
+  "fh": 2.3,
+  "tags": "pno",
+  "hi": [
+   8,
+   10,
+   14,
+   17,
+   21,
+   26,
+   30,
+   29,
+   24,
+   18,
+   12,
+   9
+  ],
+  "rain": [
+   7,
+   6,
+   7,
+   8,
+   9,
+   6,
+   4,
+   5,
+   7,
+   9,
+   8,
+   7
+  ],
+  "blurb": "Pont d'Arc, canoa pelas gargantas da Ardèche, a réplica da gruta Chauvet e vilas de pedra no planalto.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 90,
+  "eclipse": [
+   "p",
+   68,
+   0,
+   "11:02",
+   46
+  ],
+  "alias": "ardeche pont d arc chauvet vallon",
+  "guide": {
+   "sobre": "A Ardèche é um rio que corta um cânion calcário de 30 km, com o arco natural do Pont d'Arc na entrada e praias de cascalho para nadar. Perto fica a gruta Chauvet, com as pinturas mais antigas do mundo, reproduzidas numa réplica fiel.",
+   "fazer": [
+    "Pont d'Arc: arco natural de 54 m sobre o rio, com praia",
+    "Descida de canoa: 32 km de Vallon a Saint-Martin, com bivaque",
+    "Grotte Chauvet 2: réplica das pinturas de 36 mil anos",
+    "Route des Gorges: mirantes do alto do cânion",
+    "Balazuc e Vogüé: vilas de pedra no rio"
+   ],
+   "comer": [
+    "Crème de marrons: doce de castanha da Ardèche",
+    "Picodon: queijinho de cabra AOP",
+    "Caillette: bolinho de porco e acelga"
+   ],
+   "dias": "3 a 4 dias: 1 a 2 de canoa, 1 entre Chauvet e mirantes, 1 nas vilas.",
+   "base": "Vallon-Pont-d'Arc ou Balazuc.",
+   "mover": "Carro de Barcelona (4h30); carro é essencial.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Em julho e agosto o rio vira congestionamento de canoas: vão em junho ou setembro. Para o bivaque nas gargantas é preciso reservar com o parque.",
+   "wiki": [
+    "Ardèche (departamento)",
+    "Pont d'Arc",
+    "Gruta de Chauvet"
+   ]
+  }
+ },
+ {
+  "name": "Nancy e Metz",
+  "country": "França",
+  "lat": 48.9,
+  "lon": 6.1,
+  "fh": 1.8,
+  "tags": "co",
+  "hi": [
+   4,
+   6,
+   11,
+   15,
+   19,
+   23,
+   25,
+   25,
+   20,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   11,
+   10,
+   10,
+   9,
+   10,
+   9,
+   8,
+   8,
+   8,
+   10,
+   11,
+   12
+  ],
+  "blurb": "Praça Stanislas e art nouveau em Nancy, catedral de vitrais e Centre Pompidou em Metz, na Lorena.",
+  "risk": [],
+  "iata": "CDG",
+  "price": 90,
+  "eclipse": [
+   "p",
+   50,
+   0,
+   "11:05",
+   46
+  ],
+  "alias": "nancy metz lorraine lorena",
+  "guide": {
+   "sobre": "Nancy e Metz são as duas cidades da Lorena, a 40 min uma da outra. Nancy tem uma das praças mais bonitas da Europa e é berço do art nouveau francês; Metz tem uma catedral gótica de vitrais imensos e a filial do Pompidou.",
+   "fazer": [
+    "Place Stanislas: praça do século XVIII com portões dourados",
+    "Musée de l'École de Nancy: art nouveau de Gallé e Majorelle",
+    "Villa Majorelle: casa art nouveau restaurada",
+    "Catedral de Saint-Étienne de Metz: vitrais de oito séculos, inclusive de Chagall",
+    "Centre Pompidou-Metz: museu de arte moderna sob telhado de madeira"
+   ],
+   "comer": [
+    "Quiche lorraine: a original, com bacon e creme",
+    "Macarons de Nancy: das Sœurs Macarons",
+    "Mirabelle: ameixa amarela em tortas e aguardente"
+   ],
+   "dias": "3 dias: 2 em Nancy e 1 em Metz.",
+   "base": "Perto da Place Stanislas em Nancy.",
+   "mover": "Voo a Paris e TGV para Nancy ou Metz (1h30); trem regional entre as duas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em agosto há festa da mirabelle em Metz e em dezembro mercados de Natal com São Nicolau. Combinem com Estrasburgo, a 1h30.",
+   "wiki": [
+    "Nancy",
+    "Metz",
+    "Praça Stanislas"
+   ]
+  }
+ },
+ {
+  "name": "Baía de Somme e Amiens",
+  "country": "França",
+  "lat": 50.2,
+  "lon": 1.6,
+  "fh": 1.8,
+  "tags": "cno",
+  "hi": [
+   7,
+   7,
+   10,
+   13,
+   16,
+   19,
+   21,
+   22,
+   19,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   10,
+   10,
+   9,
+   8,
+   8,
+   9,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Focas na Baía de Somme, o trem a vapor de Saint-Valery, a catedral de Amiens e os hortillonnages de barco.",
+  "risk": [],
+  "iata": "CDG",
+  "price": 90,
+  "eclipse": [
+   "p",
+   46,
+   0,
+   "11:01",
+   42
+  ],
+  "alias": "baie de somme amiens saint valery picardie",
+  "guide": {
+   "sobre": "A Baía de Somme é um grande estuário de areia e marés no norte da França, com colônias de focas e vilas de pescadores. Amiens, a 1 h, tem a maior catedral gótica da França e jardins flutuantes cortados por canais.",
+   "fazer": [
+    "Catedral de Amiens: maior catedral gótica da França",
+    "Hortillonnages: hortas flutuantes de barco",
+    "Saint-Valery-sur-Somme: vila de muralhas e casas de marinheiros",
+    "Pointe du Hourdel: focas na maré baixa",
+    "Chemin de Fer de la Baie de Somme: trem a vapor ao redor da baía"
+   ],
+   "comer": [
+    "Ficelle picarde: crepe de presunto e cogumelos gratinado",
+    "Cordeiro de pré-salé: criado nas pradarias salgadas da baía",
+    "Macarons d'Amiens: de amêndoa e mel"
+   ],
+   "dias": "3 dias: 1 em Amiens e 2 na baía.",
+   "base": "Saint-Valery-sur-Somme.",
+   "mover": "Voo a Paris e trem para Amiens (1h10); carro ou bicicleta na baía.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Vejam as focas com guia ou de longe: não se aproximem na maré baixa. A travessia da baía a pé só com guia, por causa das marés rápidas.",
+   "wiki": [
+    "Baía de Somme",
+    "Amiens",
+    "Catedral de Amiens"
+   ]
+  }
+ },
+ {
+  "name": "Golfo do Morbihan e Carnac",
+  "country": "França",
+  "lat": 47.6,
+  "lon": -2.9,
+  "fh": 1.6,
+  "tags": "cpn",
+  "hi": [
+   9,
+   10,
+   13,
+   15,
+   18,
+   21,
+   23,
+   23,
+   21,
+   17,
+   12,
+   10
+  ],
+  "rain": [
+   13,
+   11,
+   10,
+   9,
+   9,
+   6,
+   6,
+   6,
+   8,
+   12,
+   13,
+   13
+  ],
+  "blurb": "Alinhamentos de menires de Carnac, ilhas do Golfo do Morbihan, Vannes medieval e a selvagem Belle-Île.",
+  "risk": [],
+  "iata": "NTE",
+  "price": 90,
+  "eclipse": [
+   "p",
+   58,
+   0,
+   "10:54",
+   39
+  ],
+  "alias": "morbihan carnac vannes belle ile quiberon",
+  "guide": {
+   "sobre": "O sul da Bretanha tem o Golfo do Morbihan, um mar interior com dezenas de ilhas, e Carnac, com milhares de menires alinhados há 6 mil anos. Ao largo, Belle-Île é a maior ilha bretã, com falésias e praias.",
+   "fazer": [
+    "Alinhamentos de Carnac: 3 mil menires em fileiras",
+    "Vannes: muralhas, casas de enxaimel e porto",
+    "Île-aux-Moines e Île d'Arz: ilhas do golfo de barco e bicicleta",
+    "Belle-Île-en-Mer: Aiguilles de Port-Coton pintadas por Monet",
+    "Côte Sauvage de Quiberon: trilha costeira entre rochas"
+   ],
+   "comer": [
+    "Crêpes e galettes de trigo-sarraceno com cidra",
+    "Kouign-amann: bolo de manteiga e açúcar caramelizado",
+    "Ostras do golfo e caldeirada bretã (cotriade)"
+   ],
+   "dias": "4 a 5 dias: 1 em Vannes, 1 em Carnac e Quiberon, 1 nas ilhas do golfo e 1 a 2 em Belle-Île.",
+   "base": "Vannes ou Carnac; Le Palais em Belle-Île.",
+   "mover": "Voo a Nantes e carro (1h30) ou trem para Vannes e Auray; barcos para as ilhas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A maré muda muito o golfo: planejem barcos pela tabela. Os menires só podem ser percorridos livremente de outubro a março; no verão as visitas são guiadas.",
+   "wiki": [
+    "Golfo de Morbihan",
+    "Carnac",
+    "Belle-Île-en-Mer"
+   ]
+  }
  }
 ]

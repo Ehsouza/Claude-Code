@@ -847,5 +847,2518 @@
     "Villány"
    ]
   }
+ },
+ {
+  "name": "Sibiu e Maramureș",
+  "country": "Romênia",
+  "lat": 46.9,
+  "lon": 23.9,
+  "fh": 3.3,
+  "tags": "cno",
+  "hi": [
+   1,
+   4,
+   10,
+   16,
+   21,
+   24,
+   26,
+   26,
+   21,
+   15,
+   8,
+   2
+  ],
+  "rain": [
+   7,
+   7,
+   8,
+   10,
+   12,
+   13,
+   11,
+   9,
+   8,
+   7,
+   8,
+   8
+  ],
+  "blurb": "Sibiu saxã, a estrada Transfăgărășan e as igrejas de madeira e o Cemitério Alegre do Maramureș.",
+  "risk": [],
+  "iata": "CLJ",
+  "price": 120,
+  "eclipse": [
+   "p",
+   45,
+   0,
+   "12:27",
+   59
+  ],
+  "alias": "sibiu hermannstadt maramures sapanta",
+  "guide": {
+   "sobre": "Sibiu é a cidade saxã mais elegante da Romênia, porta para a estrada de montanha Transfăgărășan. Mais ao norte, o Maramureș é uma região rural onde ainda se usam carroças, portões de madeira esculpidos e igrejas de madeira da UNESCO.",
+   "fazer": [
+    "Piața Mare e Ponte das Mentiras: centro de Sibiu",
+    "Museu Astra: aldeias tradicionais ao ar livre em Sibiu",
+    "Transfăgărășan: estrada até o lago Bâlea (julho a outubro)",
+    "Cemitério Alegre de Săpânța: cruzes azuis pintadas com humor",
+    "Igrejas de madeira de Bârsana e Ieud: torres pontiagudas da UNESCO"
+   ],
+   "comer": [
+    "Ciorbă de burtă: sopa azeda de dobradinha",
+    "Tochitură: carne de porco com polenta e ovo",
+    "Horincă: aguardente de ameixa do Maramureș"
+   ],
+   "dias": "6 a 7 dias: 2 em Sibiu com Transfăgărășan, 3 a 4 no Maramureș em casa de família.",
+   "base": "Centro de Sibiu e uma pensão rural em Breb ou Botiza.",
+   "mover": "Carro alugado em Cluj: o Maramureș fica a 3h e quase não tem transporte público útil.",
+   "moeda": "Leu romeno (RON)",
+   "lingua": "Romeno; inglês bom entre jovens, pouco nas aldeias.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "A Transfăgărășan só abre de julho a outubro. No Maramureș, vá num domingo para ver as roupas tradicionais da missa.",
+   "wiki": [
+    "Sibiu",
+    "Maramureș"
+   ]
+  }
+ },
+ {
+  "name": "Cluj e Apuseni",
+  "country": "Romênia",
+  "lat": 46.77,
+  "lon": 23.6,
+  "fh": 3.3,
+  "tags": "cno",
+  "hi": [
+   1,
+   4,
+   10,
+   16,
+   21,
+   24,
+   26,
+   26,
+   21,
+   15,
+   8,
+   2
+  ],
+  "rain": [
+   7,
+   7,
+   8,
+   10,
+   12,
+   13,
+   11,
+   9,
+   8,
+   7,
+   8,
+   8
+  ],
+  "blurb": "Capital jovem da Transilvânia, mina de sal de Turda e cavernas, cânions e geleira subterrânea nos montes Apuseni.",
+  "risk": [],
+  "iata": "CLJ",
+  "price": 120,
+  "eclipse": [
+   "p",
+   47,
+   0,
+   "12:27",
+   59
+  ],
+  "alias": "cluj-napoca apuseni turda",
+  "guide": {
+   "sobre": "Cluj-Napoca é a cidade universitária e tecnológica da Romênia, com cafés, festivais e uma praça barroca. A oeste, os montes Apuseni têm cavernas, cânions cársticos e aldeias de pastores com pouco turismo estrangeiro.",
+   "fazer": [
+    "Piața Unirii: igreja de São Miguel e centro de Cluj",
+    "Salina Turda: mina de sal com roda-gigante e lago subterrâneo",
+    "Desfiladeiro de Turda: trilha entre paredões calcários",
+    "Caverna de gelo de Scărișoara: geleira subterrânea de 3.500 anos",
+    "Caverna dos Ursos (Peștera Urșilor): estalactites e ossos de urso das cavernas"
+   ],
+   "comer": [
+    "Varză a la Cluj: repolho em camadas com carne moída",
+    "Langoș: pão frito com queijo e creme",
+    "Kürtőskalács: rolo doce assado no espeto"
+   ],
+   "dias": "5 dias: 2 em Cluj com Turda, 3 nos Apuseni.",
+   "base": "Centro de Cluj e uma casa rural em Arieșeni ou Gârda de Sus.",
+   "mover": "Carro alugado no aeroporto de Cluj para os Apuseni; ônibus para Turda.",
+   "moeda": "Leu romeno (RON)",
+   "lingua": "Romeno e húngaro; inglês bom em Cluj.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "O festival Untold (agosto) e o TIFF (junho) lotam Cluj. Nas cavernas, leve casaco: Scărișoara fica perto de 0 °C no verão.",
+   "wiki": [
+    "Cluj-Napoca",
+    "Montes Apuseni",
+    "Salina Turda"
+   ]
+  }
+ },
+ {
+  "name": "Bucovina",
+  "country": "Romênia",
+  "lat": 47.66,
+  "lon": 25.6,
+  "fh": 4.5,
+  "tags": "cno",
+  "hi": [
+   0,
+   2,
+   8,
+   15,
+   20,
+   23,
+   25,
+   25,
+   20,
+   14,
+   7,
+   1
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   9,
+   11,
+   12,
+   11,
+   9,
+   7,
+   6,
+   7,
+   7
+  ],
+  "blurb": "Mosteiros com afrescos externos do século XVI, como o azul de Voroneț, entre colinas e aldeias de madeira.",
+  "risk": [],
+  "iata": "SCV",
+  "price": 180,
+  "eclipse": [
+   "p",
+   39,
+   0,
+   "12:30",
+   58
+  ],
+  "alias": "bukovina voronet sucevita",
+  "guide": {
+   "sobre": "Região do nordeste romeno famosa por mosteiros cujas paredes externas foram inteiramente pintadas com cenas bíblicas há 500 anos. As aldeias guardam tradições de ovos pintados e máscaras, com paisagem de colinas suaves.",
+   "fazer": [
+    "Mosteiro de Voroneț: o 'azul de Voroneț' do Juízo Final",
+    "Mosteiro de Sucevița: o maior e mais bem preservado",
+    "Moldovița e Humor: afrescos do cerco de Constantinopla",
+    "Museu do Ovo Pintado em Vama: tradição local",
+    "Desfiladeiro de Bicaz e Lago Vermelho: estrada entre paredões"
+   ],
+   "comer": [
+    "Ciorbă rădăuțeană: sopa de frango com creme e alho",
+    "Sarmale: charutos de repolho com polenta",
+    "Afinată: licor de mirtilo"
+   ],
+   "dias": "4 dias: 2 nos mosteiros, 1 em Suceava, 1 em Bicaz no caminho para a Transilvânia.",
+   "base": "Pensão rural em Gura Humorului ou Sucevița.",
+   "mover": "Voo com conexão a Suceava ou Iași; carro alugado é essencial.",
+   "moeda": "Leu romeno (RON)",
+   "lingua": "Romeno; inglês pouco fora das pensões.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Cubra ombros e joelhos nos mosteiros; as freiras dão saias na entrada. Na Páscoa ortodoxa a região fica mais bonita e cheia.",
+   "wiki": [
+    "Bucovina",
+    "Mosteiro de Voroneț"
+   ]
+  }
+ },
+ {
+  "name": "Chișinău e vinícolas",
+  "country": "Moldávia",
+  "lat": 47.01,
+  "lon": 28.86,
+  "fh": 4.0,
+  "tags": "cno",
+  "hi": [
+   1,
+   3,
+   9,
+   16,
+   22,
+   26,
+   28,
+   28,
+   22,
+   16,
+   8,
+   2
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   7,
+   8,
+   9,
+   8,
+   6,
+   6,
+   6,
+   8,
+   8
+  ],
+  "blurb": "Adegas subterrâneas de Mileștii Mici e Cricova, mosteiro na rocha de Orheiul Vechi e capital soviética curiosa.",
+  "risk": [],
+  "iata": "RMO",
+  "price": 160,
+  "eclipse": [
+   "p",
+   39,
+   0,
+   "12:34",
+   59
+  ],
+  "alias": "chisinau kishinev moldova cricova",
+  "guide": {
+   "sobre": "A Moldávia é um dos países menos visitados da Europa e um dos maiores produtores de vinho, com galerias subterrâneas de mais de 100 km. Chișinău mistura parques, mercados e arquitetura soviética, e Tiraspol, na Transnístria, é uma viagem no tempo.",
+   "fazer": [
+    "Mileștii Mici: maior coleção de vinho do mundo em túneis",
+    "Cricova: cidade subterrânea de vinho percorrida de carro",
+    "Orheiul Vechi: mosteiro escavado num penhasco sobre o rio Răut",
+    "Mercado Central de Chișinău: frutas, queijos e vida local",
+    "Tiraspol: capital da Transnístria com estátuas de Lenin"
+   ],
+   "comer": [
+    "Plăcintă: torta de massa com queijo, batata ou repolho",
+    "Mămăligă: polenta com queijo e creme",
+    "Vinho Fetească Neagră: tinto nativo"
+   ],
+   "dias": "4 dias: 1 em Chișinău, 1 em Cricova e Mileștii Mici, 1 em Orheiul Vechi, 1 em Tiraspol.",
+   "base": "Centro de Chișinău, perto do Bulevar Ștefan cel Mare.",
+   "mover": "Táxi por aplicativo barato; excursões ou carro para as vinícolas; marshrutka para Tiraspol.",
+   "moeda": "Leu moldávio (MDL)",
+   "lingua": "Romeno e russo; inglês limitado.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Leve passaporte para a Transnístria (registro na fronteira, grátis) e para as adegas. Reserve Cricova e Mileștii Mici com antecedência.",
+   "wiki": [
+    "Chișinău",
+    "Cricova",
+    "Orheiul Vechi"
+   ]
+  }
+ },
+ {
+  "name": "Varna e Nessebar",
+  "country": "Bulgária",
+  "lat": 42.9,
+  "lon": 27.85,
+  "fh": 3.2,
+  "tags": "pc",
+  "hi": [
+   6,
+   7,
+   11,
+   16,
+   21,
+   26,
+   29,
+   29,
+   25,
+   19,
+   13,
+   8
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   5,
+   5,
+   5,
+   4,
+   3,
+   3,
+   4,
+   6,
+   6
+  ],
+  "blurb": "Praias do Mar Negro, a península bizantina de Nessebar e o mosteiro na rocha de Aladzha perto de Varna.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "VAR",
+  "price": 140,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "12:37",
+   63
+  ],
+  "alias": "varna nesebar nessebar sozopol black sea",
+  "guide": {
+   "sobre": "A costa búlgara do Mar Negro tem areia fina e água calma, com preços baixos para a Europa. Nessebar é uma cidade-museu numa península cheia de igrejas medievais, e Sozopol tem casas de madeira sobre o mar.",
+   "fazer": [
+    "Cidade velha de Nessebar: igrejas bizantinas em ruína e casas de madeira",
+    "Sozopol: cidade velha e praias ao sul de Burgas",
+    "Museu Arqueológico de Varna: ouro mais antigo do mundo",
+    "Mosteiro de Aladzha: celas escavadas na falésia",
+    "Cabo Kaliakra: falésias vermelhas e golfinhos"
+   ],
+   "comer": [
+    "Shkembe chorba: sopa de dobradinha",
+    "Cavala grelhada: peixe do Mar Negro",
+    "Tarator: sopa fria de iogurte e pepino"
+   ],
+   "dias": "5 a 6 dias: 2 em Varna, 2 em Nessebar e Sozopol, 1 de praia.",
+   "base": "Varna centro ou Sozopol, evitando a Sunny Beach.",
+   "mover": "Ônibus pela costa; voo a Varna ou Burgas.",
+   "moeda": "Euro (€)",
+   "lingua": "Búlgaro; inglês bom entre jovens.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Fuja da Sunny Beach se não quiser festa massiva; Sozopol e Nessebar são mais charmosos. Junho e setembro têm mar morno e menos gente.",
+   "wiki": [
+    "Varna",
+    "Nesebar",
+    "Sozopol"
+   ]
+  }
+ },
+ {
+  "name": "Veliko Tarnovo",
+  "country": "Bulgária",
+  "lat": 43.08,
+  "lon": 25.63,
+  "fh": 3.0,
+  "tags": "cno",
+  "hi": [
+   3,
+   6,
+   12,
+   18,
+   23,
+   27,
+   30,
+   30,
+   25,
+   19,
+   11,
+   5
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   8,
+   10,
+   9,
+   7,
+   5,
+   5,
+   6,
+   7,
+   7
+  ],
+  "blurb": "Fortaleza de Tsarevets sobre meandros do rio Yantra, aldeias do renascimento búlgaro e mosteiros nos Bálcãs.",
+  "risk": [],
+  "iata": "SOF",
+  "price": 100,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "12:31",
+   62
+  ],
+  "alias": "veliko tarnovo tsarevets arbanasi",
+  "guide": {
+   "sobre": "Antiga capital do Segundo Império Búlgaro, empoleirada em encostas sobre o rio Yantra, com a fortaleza de Tsarevets iluminada à noite. Em volta há aldeias do século XIX como Arbanasi e Bozhentsi e o mosteiro de Preobrazhenski.",
+   "fazer": [
+    "Fortaleza de Tsarevets: muralhas e show de luz e som",
+    "Rua Samovodska: artesãos e oficinas tradicionais",
+    "Arbanasi: casas-fortaleza e igreja da Natividade com afrescos",
+    "Mosteiro de Preobrazhenski: afrescos sobre o vale",
+    "Etar: museu etnográfico ao ar livre perto de Gabrovo"
+   ],
+   "comer": [
+    "Kavarma: ensopado de carne em pote de barro",
+    "Banitsa: torta de queijo",
+    "Kiselo mlyako: iogurte búlgaro"
+   ],
+   "dias": "3 a 4 dias: 2 em Veliko Tarnovo com Arbanasi, 1 em Etar e Shipka.",
+   "base": "Cidade velha de Veliko Tarnovo, perto da Samovodska.",
+   "mover": "Ônibus de Sofia (3h) ou Bucareste; carro para mosteiros.",
+   "moeda": "Euro (€)",
+   "lingua": "Búlgaro; inglês razoável no turismo.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Confira o calendário do show de luz e som de Tsarevets: só acontece quando há grupos pagando. Combine com Plovdiv pelo passo de Shipka.",
+   "wiki": [
+    "Veliko Tarnovo",
+    "Arbanasi"
+   ]
+  }
+ },
+ {
+  "name": "Pirin e Melnik",
+  "country": "Bulgária",
+  "lat": 41.6,
+  "lon": 23.4,
+  "fh": 3.0,
+  "tags": "no",
+  "hi": [
+   5,
+   8,
+   13,
+   18,
+   23,
+   28,
+   31,
+   31,
+   26,
+   19,
+   12,
+   6
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   7,
+   8,
+   6,
+   4,
+   3,
+   3,
+   5,
+   7,
+   7
+  ],
+  "blurb": "A menor cidade da Bulgária entre pirâmides de areia, vinho Broadleaf e lagos glaciais do Pirin em Bansko.",
+  "risk": [],
+  "iata": "SOF",
+  "price": 100,
+  "eclipse": [
+   "p",
+   66,
+   0,
+   "12:28",
+   63
+  ],
+  "alias": "melnik pirin rozhen bansko",
+  "guide": {
+   "sobre": "Melnik é uma vila de casas brancas no meio de formações de arenito, famosa pelo vinho de uva Shiroka Melnishka. Ao norte o maciço de Pirin, patrimônio da UNESCO, tem dezenas de lagos glaciais e o pico Vihren.",
+   "fazer": [
+    "Pirâmides de areia de Melnik: trilha entre as formações",
+    "Mosteiro de Rozhen: mosteiro do século XVI a 7 km",
+    "Adegas de Melnik: Kordopulova Kashta escavada na rocha",
+    "Lagos de Banderitsa e Vihren: trilha a partir de Bansko",
+    "Cidade velha de Bansko: casas de pedra e mehanas"
+   ],
+   "comer": [
+    "Shiroka Melnishka: tinto encorpado local",
+    "Kapama: cozido de carnes e repolho de Bansko",
+    "Patatnik: torta de batata dos Ródope"
+   ],
+   "dias": "4 dias: 2 em Melnik e Rozhen, 2 em Bansko e Pirin.",
+   "base": "Casa de hóspedes em Melnik e hotel em Bansko.",
+   "mover": "Carro alugado em Sofia: Melnik fica a 2h30.",
+   "moeda": "Euro (€)",
+   "lingua": "Búlgaro; inglês limitado nas vilas.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Para o Pirin, vá de julho a setembro; as trilhas altas ficam com neve até junho. Bansko no verão é barato e calmo.",
+   "wiki": [
+    "Melnik (Bulgária)",
+    "Parque Nacional de Pirin"
+   ]
+  }
+ },
+ {
+  "name": "Novi Sad",
+  "country": "Sérvia",
+  "lat": 45.25,
+  "lon": 19.85,
+  "fh": 2.7,
+  "tags": "co",
+  "hi": [
+   3,
+   6,
+   12,
+   18,
+   23,
+   27,
+   29,
+   29,
+   24,
+   18,
+   11,
+   5
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   8,
+   9,
+   10,
+   7,
+   6,
+   6,
+   6,
+   7,
+   8
+  ],
+  "blurb": "Fortaleza de Petrovaradin sobre o Danúbio, o festival EXIT, mosteiros de Fruška Gora e vinícolas de Sremski Karlovci.",
+  "risk": [],
+  "iata": "BEG",
+  "price": 120,
+  "eclipse": [
+   "p",
+   53,
+   0,
+   "11:22",
+   57
+  ],
+  "alias": "novi sad petrovaradin exit",
+  "guide": {
+   "sobre": "Novi Sad é a segunda cidade sérvia, de herança austro-húngara, relaxada e cheia de cafés. Ao lado ficam a fortaleza de Petrovaradin e as colinas de Fruška Gora com mosteiros ortodoxos e vinho.",
+   "fazer": [
+    "Fortaleza de Petrovaradin: relógio invertido e túneis",
+    "Rua Zmaj Jovina e praça da Liberdade: centro austro-húngaro",
+    "Sremski Karlovci: vinícolas e bermet, vinho de sobremesa",
+    "Mosteiros de Fruška Gora: Krušedol e Hopovo",
+    "Praia Štrand: praia no Danúbio no verão"
+   ],
+   "comer": [
+    "Pljeskavica: hambúrguer balcânico grelhado",
+    "Riblja čorba: sopa de peixe de rio com páprica",
+    "Bermet: vinho doce de Sremski Karlovci"
+   ],
+   "dias": "3 dias: 1 na cidade, 1 em Fruška Gora e Sremski Karlovci, 1 de praia ou Belgrado.",
+   "base": "Centro de Novi Sad, perto da Zmaj Jovina.",
+   "mover": "Trem rápido de Belgrado em 35 min; carro para os mosteiros.",
+   "moeda": "Dinar sérvio (RSD)",
+   "lingua": "Sérvio; inglês bom entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O EXIT (julho) acontece na fortaleza e lota a cidade; reserve meses antes ou evite a semana.",
+   "wiki": [
+    "Novi Sad",
+    "Petrovaradin"
+   ]
+  }
+ },
+ {
+  "name": "Tara e Zlatibor",
+  "country": "Sérvia",
+  "lat": 43.85,
+  "lon": 19.6,
+  "fh": 2.7,
+  "tags": "no",
+  "hi": [
+   3,
+   5,
+   9,
+   14,
+   19,
+   22,
+   25,
+   25,
+   20,
+   15,
+   9,
+   4
+  ],
+  "rain": [
+   10,
+   10,
+   11,
+   12,
+   13,
+   12,
+   9,
+   8,
+   8,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Casa no rio Drina, trem a vapor Šargan Eight, aldeia de cinema de Kusturica e mirantes do parque Tara.",
+  "risk": [],
+  "iata": "BEG",
+  "price": 120,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:22",
+   58
+  ],
+  "alias": "tara zlatibor mokra gora drvengrad",
+  "guide": {
+   "sobre": "Montanhas do oeste da Sérvia com florestas densas, o cânion do Drina e o planalto de Zlatibor, refúgio dos belgradenses. Há neve no inverno e trilhas e rafting no verão.",
+   "fazer": [
+    "Mirante Banjska stena: cânion do Drina no parque Tara",
+    "Casa no rio Drina: casinha sobre uma rocha em Bajina Bašta",
+    "Šargan Eight: trem histórico em oito pela montanha",
+    "Drvengrad: aldeia de madeira de Emir Kusturica",
+    "Sirogojno: museu de aldeia e malhas de lã"
+   ],
+   "comer": [
+    "Kajmak: creme de leite fermentado de Zlatibor",
+    "Pršuta: presunto curado de Zlatibor",
+    "Komplet lepinja: pão com ovo e kajmak"
+   ],
+   "dias": "4 dias: 2 em Tara com Drina, 2 em Zlatibor e Mokra Gora.",
+   "base": "Kaluđerske Bare no parque Tara e Zlatibor.",
+   "mover": "Carro de Belgrado (3h30); trem para Užice e ônibus.",
+   "moeda": "Dinar sérvio (RSD)",
+   "lingua": "Sérvio; inglês limitado.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O Šargan Eight roda de abril a outubro; compre ingresso na estação de Mokra Gora. No inverno Zlatibor e Tara ficam nevados e calmos.",
+   "wiki": [
+    "Parque Nacional de Tara",
+    "Zlatibor"
+   ]
+  }
+ },
+ {
+  "name": "Jajce e Una",
+  "country": "Bósnia e Herzegovina",
+  "lat": 44.6,
+  "lon": 16.4,
+  "fh": 2.3,
+  "tags": "no",
+  "hi": [
+   4,
+   7,
+   11,
+   16,
+   21,
+   25,
+   28,
+   28,
+   23,
+   17,
+   10,
+   5
+  ],
+  "rain": [
+   11,
+   10,
+   11,
+   12,
+   12,
+   11,
+   8,
+   7,
+   8,
+   10,
+   12,
+   12
+  ],
+  "blurb": "Cachoeira no meio da cidade de Jajce, moinhos de Pliva e rafting nas águas verdes do parque nacional do Una.",
+  "risk": [],
+  "iata": "ZAG",
+  "price": 130,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:19",
+   57
+  ],
+  "alias": "jajce una bihac strbacki buk",
+  "guide": {
+   "sobre": "Canto pouco visitado da Bósnia com rios de água verde-esmeralda e cascatas de travertino. Jajce foi capital real bósnia, e o rio Una corre por cânions e quedas ótimos para rafting.",
+   "fazer": [
+    "Cachoeira de Jajce: queda de 22 m no centro da cidade",
+    "Moinhos de Pliva: casinhas de madeira sobre o rio",
+    "Štrbački buk: maior cascata do parque nacional do Una",
+    "Rafting no Una: corredeiras saindo de Bihać ou Kostela",
+    "Fortaleza e catacumbas de Jajce"
+   ],
+   "comer": [
+    "Ćevapi: linguiças grelhadas no pão somun",
+    "Burek: torta folhada de carne",
+    "Truta do Una: grelhada nos restaurantes de rio"
+   ],
+   "dias": "4 dias: 2 no Una, 2 em Jajce com os lagos de Pliva.",
+   "base": "Bihać ou Kulen Vakuf para o Una; centro de Jajce.",
+   "mover": "Carro alugado em Zagreb (2h30 até Bihać); ônibus esparsos.",
+   "moeda": "Marco conversível (BAM)",
+   "lingua": "Bósnio; inglês razoável entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Rafting de maio a setembro; a água é fria. Não saia das trilhas em áreas remotas: ainda há campos minados sinalizados.",
+   "wiki": [
+    "Jajce",
+    "Parque Nacional do Una"
+   ]
+  }
+ },
+ {
+  "name": "Skopje e Matka",
+  "country": "Macedônia do Norte",
+  "lat": 42.0,
+  "lon": 21.43,
+  "fh": 3.0,
+  "tags": "cno",
+  "hi": [
+   5,
+   9,
+   14,
+   19,
+   24,
+   29,
+   32,
+   32,
+   27,
+   20,
+   12,
+   6
+  ],
+  "rain": [
+   6,
+   6,
+   6,
+   7,
+   8,
+   6,
+   4,
+   3,
+   4,
+   5,
+   7,
+   7
+  ],
+  "blurb": "Velho bazar otomano, estátuas monumentais e caiaque no cânion de Matka a 20 minutos da capital.",
+  "risk": [],
+  "iata": "SKP",
+  "price": 130,
+  "eclipse": [
+   "p",
+   66,
+   0,
+   "11:25",
+   61
+  ],
+  "alias": "skopje matka",
+  "guide": {
+   "sobre": "Skopje mistura um dos maiores bazares otomanos dos Bálcãs com o kitsch do projeto Skopje 2014, cheio de estátuas. Logo fora há o cânion de Matka e montanhas como o Vodno, para uma escapada barata e diferente.",
+   "fazer": [
+    "Čaršija: velho bazar com mesquitas e caravançarás",
+    "Fortaleza Kale: vista sobre a cidade e o Vardar",
+    "Cânion de Matka: caiaque e barco até a caverna Vrelo",
+    "Monte Vodno: teleférico até a Cruz do Milênio",
+    "Casa Memorial de Madre Teresa: ela nasceu em Skopje"
+   ],
+   "comer": [
+    "Tavče gravče: feijão assado em panela de barro",
+    "Ajvar: pasta de pimentão assado",
+    "Vinho Vranec: tinto local da região de Tikveš"
+   ],
+   "dias": "3 a 4 dias: 2 em Skopje e Matka, 1 a 2 em Tikveš ou seguir para Ohrid.",
+   "base": "Centro, entre a praça Macedônia e a Čaršija.",
+   "mover": "A pé no centro, táxi barato; ônibus para Matka.",
+   "moeda": "Denar macedônio (MKD)",
+   "lingua": "Macedônio e albanês; inglês bom entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Combine com o Lago Ohrid (3h de ônibus). Julho e agosto passam de 35 °C; prefira maio, junho e setembro.",
+   "wiki": [
+    "Escópia",
+    "Cânion de Matka"
+   ]
+  }
+ },
+ {
+  "name": "Ístria",
+  "country": "Croácia",
+  "lat": 45.1,
+  "lon": 13.7,
+  "fh": 2.2,
+  "tags": "pc",
+  "hi": [
+   10,
+   11,
+   14,
+   17,
+   22,
+   26,
+   29,
+   29,
+   24,
+   19,
+   14,
+   10
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   10,
+   9,
+   8,
+   6,
+   6,
+   8,
+   9,
+   11,
+   10
+  ],
+  "blurb": "Rovinj veneziana sobre o mar, anfiteatro romano de Pula, vilas no alto de colinas e trufas do interior.",
+  "risk": [],
+  "iata": "PUY",
+  "price": 140,
+  "eclipse": [
+   "p",
+   58,
+   0,
+   "11:13",
+   54
+  ],
+  "alias": "istria istra rovinj pula motovun",
+  "guide": {
+   "sobre": "Península entre Trieste e o Kvarner com cara de Itália: cidades venezianas na costa, vilarejos medievais no interior e cozinha de trufas, azeite e malvazia. O mar é limpo e as enseadas, de pedra.",
+   "fazer": [
+    "Rovinj: cidade velha e igreja de Santa Eufêmia sobre o mar",
+    "Anfiteatro de Pula: arena romana inteira à beira-mar",
+    "Cabo Kamenjak: falésias e enseadas para nadar",
+    "Motovun e Grožnjan: vilas no alto com vista sobre vinhedos",
+    "Basílica Eufrasiana de Poreč: mosaicos bizantinos da UNESCO"
+   ],
+   "comer": [
+    "Fuži com trufa: massa artesanal com trufa branca ou negra",
+    "Ombolo: lombo de porco curado com acelga",
+    "Malvazija istriana: branco local"
+   ],
+   "dias": "5 dias: 2 em Rovinj, 1 em Pula e Kamenjak, 2 no interior com Motovun.",
+   "base": "Rovinj para a costa e um agroturismo perto de Motovun.",
+   "mover": "Carro alugado é essencial para o interior; Trieste é alternativa de voo a 1h30.",
+   "moeda": "Euro (€)",
+   "lingua": "Croata e italiano; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Outubro e novembro são temporada de trufa branca, com feira em Livade. Julho e agosto lotam Rovinj; junho e setembro são ideais.",
+   "wiki": [
+    "Rovinj",
+    "Pula",
+    "Ístria"
+   ]
+  }
+ },
+ {
+  "name": "Zadar e Kornati",
+  "country": "Croácia",
+  "lat": 44.12,
+  "lon": 15.23,
+  "fh": 2.0,
+  "tags": "pcn",
+  "hi": [
+   11,
+   12,
+   15,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   21,
+   16,
+   12
+  ],
+  "rain": [
+   10,
+   9,
+   9,
+   9,
+   8,
+   6,
+   3,
+   4,
+   7,
+   9,
+   12,
+   12
+  ],
+  "blurb": "Órgão do Mar e pôr do sol de Zadar, barco pelas 89 ilhas nuas de Kornati e as cachoeiras de Krka perto.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "ZAD",
+  "price": 110,
+  "eclipse": [
+   "p",
+   63,
+   0,
+   "11:16",
+   56
+  ],
+  "alias": "zadar kornati dugi otok",
+  "guide": {
+   "sobre": "Zadar é uma cidade romana e veneziana numa península, com um dos pores do sol mais famosos do Adriático. Dali saem barcos para o arquipélago de Kornati, ilhas de pedra quase sem vegetação, e para a baía de Telašćica em Dugi Otok.",
+   "fazer": [
+    "Órgão do Mar e Saudação ao Sol: instalações na orla de Zadar",
+    "Fórum romano e igreja de São Donato",
+    "Parque Nacional de Kornati: passeio de barco de dia inteiro",
+    "Telašćica e Sakarun: baía, lago salgado e praia em Dugi Otok",
+    "Nin: praia de lama medicinal e a menor catedral do mundo"
+   ],
+   "comer": [
+    "Maraschino: licor de cereja marasca de Zadar",
+    "Peka: carne ou polvo cozidos sob sino de ferro",
+    "Queijo de Pag: queijo de ovelha salgado"
+   ],
+   "dias": "4 a 5 dias: 2 em Zadar, 1 em Kornati, 1 em Dugi Otok ou Krka.",
+   "base": "Península velha de Zadar ou bairro Borik.",
+   "mover": "A pé em Zadar; passeios de barco para Kornati; carro para Nin e Krka.",
+   "moeda": "Euro (€)",
+   "lingua": "Croata; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Reserve o passeio de Kornati com almoço a bordo e saída de Zadar ou Murter. O voo direto existe na temporada; no inverno muita coisa fecha.",
+   "wiki": [
+    "Zadar",
+    "Parque Nacional de Kornati"
+   ]
+  }
+ },
+ {
+  "name": "Krk e Cres",
+  "country": "Croácia",
+  "lat": 44.95,
+  "lon": 14.5,
+  "fh": 3.5,
+  "tags": "pno",
+  "hi": [
+   9,
+   10,
+   13,
+   17,
+   21,
+   25,
+   28,
+   28,
+   24,
+   18,
+   14,
+   10
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   11,
+   10,
+   9,
+   7,
+   7,
+   9,
+   11,
+   13,
+   12
+  ],
+  "blurb": "Ilhas do Kvarner com praia de Vela Plaža em Baška, cidades venezianas e abutres-grifos nas falésias de Cres.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "RJK",
+  "price": 160,
+  "eclipse": [
+   "p",
+   58,
+   0,
+   "11:14",
+   54
+  ],
+  "alias": "krk cres losinj baska kvarner",
+  "guide": {
+   "sobre": "Ilhas do golfo do Kvarner com menos multidão que a Dalmácia: Krk tem praias e vilas ligadas ao continente por ponte, e Cres é selvagem, com aldeias no alto e mar transparente. Lošinj, ao lado, é famosa pelos golfinhos.",
+   "fazer": [
+    "Baška: praia Vela Plaža e trilhas sobre a baía",
+    "Cidade de Krk: muralhas venezianas e catedral",
+    "Lubenice: aldeia de pedra a 380 m sobre o mar em Cres",
+    "Praia de Sveti Ivan em Lubenice: descida a pé de 45 min",
+    "Veli Lošinj: centro de golfinhos Blue World"
+   ],
+   "comer": [
+    "Šurlice: massa enrolada de Krk com molho de carne",
+    "Cordeiro de Cres: criado solto entre pedras e sálvia",
+    "Žlahtina: vinho branco de Vrbnik"
+   ],
+   "dias": "5 dias: 3 em Krk com Baška e Vrbnik, 2 em Cres e Lošinj.",
+   "base": "Baška ou cidade de Krk; Cres ou Valun.",
+   "mover": "Carro alugado; ferry Valbiska-Merag liga Krk a Cres.",
+   "moeda": "Euro (€)",
+   "lingua": "Croata e italiano; inglês e alemão bons.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O aeroporto de Rijeka fica dentro de Krk, mas tem poucos voos: Trieste e Zagreb são alternativas a 2h. Em agosto a fila do ferry pode passar de 2 h.",
+   "wiki": [
+    "Krk",
+    "Cres"
+   ]
+  }
+ },
+ {
+  "name": "Šibenik e Krka",
+  "country": "Croácia",
+  "lat": 43.73,
+  "lon": 15.9,
+  "fh": 2.1,
+  "tags": "pcn",
+  "hi": [
+   11,
+   12,
+   15,
+   18,
+   23,
+   28,
+   31,
+   31,
+   26,
+   21,
+   16,
+   12
+  ],
+  "rain": [
+   10,
+   9,
+   9,
+   9,
+   8,
+   6,
+   3,
+   4,
+   7,
+   9,
+   12,
+   12
+  ],
+  "blurb": "Catedral de pedra da UNESCO, fortalezas sobre o mar e as cascatas de travertino do parque nacional de Krka.",
+  "risk": [],
+  "iata": "SPU",
+  "price": 120,
+  "eclipse": [
+   "p",
+   64,
+   0,
+   "11:17",
+   57
+  ],
+  "alias": "sibenik krka primosten",
+  "guide": {
+   "sobre": "Šibenik é uma cidade de pedra dálmata menos cheia que Split, com duas catedrais e fortalezas da UNESCO. A 20 min ficam as cascatas do Krka, e perto, Primošten e as ilhas do arquipélago de Šibenik.",
+   "fazer": [
+    "Catedral de São Tiago: abóbada de pedra sem argamassa",
+    "Fortaleza de São Miguel: palco de shows sobre a cidade",
+    "Parque Nacional do Krka: Skradinski buk e passarelas",
+    "Primošten: vila numa península e vinhedos em terraços",
+    "Fortaleza de São Nicolau: forte veneziano no canal"
+   ],
+   "comer": [
+    "Babić: tinto dos vinhedos de pedra de Primošten",
+    "Peixe grelhado com blitva: acelga com batata e azeite",
+    "Skradinski rižot: risoto de vitela cozido por horas"
+   ],
+   "dias": "4 dias: 1 em Šibenik, 1 no Krka, 1 em Primošten, 1 de barco pelas ilhas.",
+   "base": "Cidade velha de Šibenik.",
+   "mover": "Voo a Split (1h de carro); ônibus para Skradin e Krka.",
+   "moeda": "Euro (€)",
+   "lingua": "Croata; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Desde 2021 não se pode nadar em Skradinski buk. Chegue ao Krka na abertura ou após as 16 h; de junho a setembro os ingressos são mais caros.",
+   "wiki": [
+    "Šibenik",
+    "Parque Nacional de Krka"
+   ]
+  }
+ },
+ {
+  "name": "Korčula e Mljet",
+  "country": "Croácia",
+  "lat": 42.85,
+  "lon": 17.3,
+  "fh": 2.3,
+  "tags": "pn",
+  "hi": [
+   12,
+   13,
+   15,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   22,
+   17,
+   13
+  ],
+  "rain": [
+   11,
+   10,
+   9,
+   9,
+   7,
+   5,
+   3,
+   3,
+   6,
+   9,
+   13,
+   13
+  ],
+  "blurb": "Cidade fortificada de Korčula em forma de espinha de peixe e os lagos salgados no meio da floresta de Mljet.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "DBV",
+  "price": 130,
+  "eclipse": [
+   "p",
+   66,
+   0,
+   "11:19",
+   58
+  ],
+  "alias": "korcula mljet peljesac",
+  "guide": {
+   "sobre": "Korčula é uma cidade medieval murada numa ponta de ilha, que diz ser terra de Marco Polo. Mljet, ao lado, é a ilha mais verde do Adriático, com um parque nacional de lagos salgados e um mosteiro numa ilhota.",
+   "fazer": [
+    "Cidade velha de Korčula: muralhas e catedral de São Marcos",
+    "Moreška: dança das espadas tradicional no verão",
+    "Lagos de Mljet: bicicleta e caiaque até a ilha de Santa Maria",
+    "Praia de Saplunara: areia no sul de Mljet",
+    "Pelješac: vinícolas de Dingač e ostras de Ston"
+   ],
+   "comer": [
+    "Pošip: branco de Korčula",
+    "Ostras de Ston: da baía de Mali Ston",
+    "Žrnovski makaruni: massa artesanal de Korčula"
+   ],
+   "dias": "5 dias: 3 em Korčula com Pelješac, 2 em Mljet.",
+   "base": "Cidade de Korčula e Pomena ou Polače em Mljet.",
+   "mover": "Catamarã de Dubrovnik ou Split; carro só para Pelješac.",
+   "moeda": "Euro (€)",
+   "lingua": "Croata; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Os catamarãs mudam de horário fora do verão; confira na Jadrolinija e TP Line. A Moreška é encenada em julho e agosto.",
+   "wiki": [
+    "Korčula",
+    "Mljet"
+   ]
+  }
+ },
+ {
+  "name": "Budva e Sveti Stefan",
+  "country": "Montenegro",
+  "lat": 42.29,
+  "lon": 18.84,
+  "fh": 4.0,
+  "tags": "pc",
+  "hi": [
+   12,
+   13,
+   15,
+   18,
+   22,
+   27,
+   30,
+   30,
+   26,
+   21,
+   17,
+   13
+  ],
+  "rain": [
+   13,
+   12,
+   12,
+   11,
+   8,
+   5,
+   3,
+   4,
+   7,
+   10,
+   14,
+   15
+  ],
+  "blurb": "Cidade velha murada de Budva, a ilha-hotel de Sveti Stefan e praias da Riviera montenegrina.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "TIV",
+  "price": 170,
+  "eclipse": [
+   "p",
+   68,
+   0,
+   "11:21",
+   59
+  ],
+  "alias": "budva sveti stefan petrovac montenegro",
+  "guide": {
+   "sobre": "A Riviera de Budva é o trecho de praias de Montenegro, com uma cidade velha veneziana e a ilha fortificada de Sveti Stefan, que virou hotel de luxo. Ao fundo, montanhas que caem direto no mar.",
+   "fazer": [
+    "Cidade velha de Budva: muralhas e cidadela",
+    "Praia de Mogren: duas enseadas ligadas por túnel",
+    "Sveti Stefan: vista e praia Kraljičina",
+    "Petrovac: vila tranquila com praia de seixos",
+    "Lago Skadar: barco entre nenúfares a 40 min"
+   ],
+   "comer": [
+    "Njeguški pršut: presunto defumado das montanhas",
+    "Crni rižot: risoto de tinta de lula",
+    "Vinho Vranac: tinto montenegrino"
+   ],
+   "dias": "5 dias: 2 em Budva, 2 em Sveti Stefan ou Petrovac, 1 no lago Skadar.",
+   "base": "Pržno ou Petrovac, mais calmos que Budva.",
+   "mover": "Voo a Tivat ou Podgorica; ônibus pela costa; carro para Skadar.",
+   "moeda": "Euro (€)",
+   "lingua": "Montenegrino; inglês bom no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A ilha de Sveti Stefan só é acessível a hóspedes do hotel; a praia em frente é pública em parte. Julho e agosto têm trânsito e festas: prefira junho ou setembro.",
+   "wiki": [
+    "Budva",
+    "Sveti Stefan"
+   ]
+  }
+ },
+ {
+  "name": "Berat e Gjirokastër",
+  "country": "Albânia",
+  "lat": 40.4,
+  "lon": 19.98,
+  "fh": 2.8,
+  "tags": "co",
+  "hi": [
+   11,
+   13,
+   16,
+   20,
+   25,
+   30,
+   33,
+   33,
+   28,
+   22,
+   16,
+   12
+  ],
+  "rain": [
+   11,
+   11,
+   11,
+   10,
+   8,
+   4,
+   2,
+   2,
+   5,
+   8,
+   13,
+   13
+  ],
+  "blurb": "Cidades otomanas da UNESCO: as mil janelas de Berat e as casas de pedra de Gjirokastër, com o Blue Eye no caminho.",
+  "risk": [],
+  "iata": "TIA",
+  "price": 140,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "11:25",
+   63
+  ],
+  "alias": "berat gjirokaster gjirokastra",
+  "guide": {
+   "sobre": "Berat e Gjirokastër são as duas cidades-museu otomanas da Albânia: Berat com casas brancas empilhadas na encosta e um castelo habitado, Gjirokastër com telhados de pedra e uma fortaleza enorme. Juntas mostram uma Albânia de montanha, barata e hospitaleira.",
+   "fazer": [
+    "Castelo de Berat: bairro ainda habitado com igrejas e ícones de Onufri",
+    "Mangalem e Gorica: os dois bairros das mil janelas",
+    "Cânion de Osumi: rafting ou mirantes perto de Berat",
+    "Fortaleza de Gjirokastër: museu de armas e festival folclórico",
+    "Casa Skenduli e Casa Zekate: casas-torre otomanas"
+   ],
+   "comer": [
+    "Qifqi: bolinhos de arroz e ervas de Gjirokastër",
+    "Tavë kosi: cordeiro com iogurte",
+    "Vinho Shesh i Zi: tinto de vinícolas de Berat"
+   ],
+   "dias": "4 dias: 2 em Berat, 2 em Gjirokastër com Syri i Kaltër.",
+   "base": "Hotéis em casas otomanas em Mangalem (Berat) e no bazar velho (Gjirokastër).",
+   "mover": "Ônibus de Tirana; carro alugado para combinar com o Blue Eye e a costa.",
+   "moeda": "Lek albanês (ALL)",
+   "lingua": "Albanês; italiano e inglês entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Use sapatos com sola boa: as ruas de pedra polida escorregam. Muitas casas de hóspedes aceitam só dinheiro.",
+   "wiki": [
+    "Berat",
+    "Gjirokastër"
+   ]
+  }
+ },
+ {
+  "name": "Alpes albaneses",
+  "country": "Albânia",
+  "lat": 42.4,
+  "lon": 19.77,
+  "fh": 2.8,
+  "tags": "no",
+  "hi": [
+   3,
+   5,
+   9,
+   13,
+   18,
+   22,
+   25,
+   25,
+   21,
+   15,
+   9,
+   4
+  ],
+  "rain": [
+   13,
+   12,
+   12,
+   12,
+   11,
+   7,
+   5,
+   5,
+   8,
+   11,
+   15,
+   15
+  ],
+  "blurb": "Trilha de Valbona a Theth entre picos dentados, Olho Azul de Theth e barco pelo lago de Koman.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "iata": "TIA",
+  "price": 140,
+  "eclipse": [
+   "p",
+   69,
+   0,
+   "11:23",
+   61
+  ],
+  "alias": "theth valbona accursed mountains bjeshket e namuna koman",
+  "guide": {
+   "sobre": "Os Alpes albaneses, ou Montanhas Malditas, são um dos cantos mais selvagens da Europa, com vales isolados e casas de hóspedes de família. A rota clássica une Valbona e Theth por uma trilha de um dia e o ferry pelo lago de Koman.",
+   "fazer": [
+    "Trilha Valbona-Theth: 7 h pelo passo de Valbona",
+    "Olho Azul de Theth: piscina natural turquesa",
+    "Torre de reclusão de Theth: kulla das vinganças de sangue",
+    "Cachoeira de Grunas: queda em cânion perto de Theth",
+    "Ferry do lago de Koman: 2h30 entre fiordes de montanha"
+   ],
+   "comer": [
+    "Fërgesë: queijo e pimentão assados",
+    "Mish qengji: cordeiro na brasa",
+    "Mel e raki de montanha: oferecidos pelos anfitriões"
+   ],
+   "dias": "5 dias: Shkodër, ferry de Koman a Valbona, trilha a Theth, volta por Shkodër.",
+   "base": "Casas de hóspedes em Valbona e Theth com meia pensão.",
+   "mover": "Furgões (furgon) de Shkodër; ferry de Koman; trilha a pé entre os vales.",
+   "moeda": "Lek albanês (ALL)",
+   "lingua": "Albanês; inglês básico com os mais jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Temporada de junho a setembro; fora disso as casas de hóspedes fecham e há neve no passo. Leve dinheiro em lek: não há caixas em Theth nem Valbona.",
+   "wiki": [
+    "Theth",
+    "Parque Nacional do Vale de Valbona"
+   ]
+  }
+ },
+ {
+  "name": "Tirana",
+  "country": "Albânia",
+  "lat": 41.33,
+  "lon": 19.82,
+  "fh": 2.8,
+  "tags": "co",
+  "hi": [
+   12,
+   14,
+   17,
+   20,
+   25,
+   29,
+   32,
+   32,
+   28,
+   23,
+   17,
+   13
+  ],
+  "rain": [
+   13,
+   12,
+   12,
+   11,
+   9,
+   5,
+   3,
+   3,
+   6,
+   10,
+   14,
+   15
+  ],
+  "blurb": "Capital colorida com bunkers-museu, café em cada esquina, o teleférico do Dajti e cozinha barata e farta.",
+  "risk": [],
+  "iata": "TIA",
+  "price": 140,
+  "eclipse": [
+   "p",
+   74,
+   0,
+   "11:24",
+   62
+  ],
+  "alias": "tirana tirane",
+  "guide": {
+   "sobre": "Tirana saiu do comunismo mais fechado da Europa e virou uma capital vibrante, de prédios pintados e bares no bairro Blloku. É ótima para dois ou três dias e base para Krujë, Durrës e Berat.",
+   "fazer": [
+    "Bunk'Art 1 e 2: bunkers do regime convertidos em museus",
+    "Praça Skanderbeg e Mesquita Et'hem Bey",
+    "Blloku: antigo bairro da elite comunista, hoje bares",
+    "Teleférico do Dajti: montanha sobre a cidade",
+    "Krujë: castelo de Skanderbeg e bazar a 40 min"
+   ],
+   "comer": [
+    "Tavë kosi: cordeiro com iogurte e ovo",
+    "Byrek: torta de massa folhada",
+    "Raki e café turco: rituais em qualquer café"
+   ],
+   "dias": "3 dias: 2 em Tirana, 1 em Krujë ou Durrës.",
+   "base": "Blloku ou perto da praça Skanderbeg.",
+   "mover": "A pé e táxi barato; ônibus para Krujë e Durrës.",
+   "moeda": "Lek albanês (ALL)",
+   "lingua": "Albanês; inglês e italiano bons entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Pode pagar em euro em muitos lugares, mas o câmbio é ruim: use lek. Combine com Berat (2h) ou a Riviera.",
+   "wiki": [
+    "Tirana",
+    "Krujë"
+   ]
+  }
+ },
+ {
+  "name": "Zakynthos e Cefalônia",
+  "country": "Grécia",
+  "lat": 37.95,
+  "lon": 20.7,
+  "fh": 4.0,
+  "tags": "pn",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   24,
+   28,
+   31,
+   31,
+   28,
+   24,
+   19,
+   16
+  ],
+  "rain": [
+   13,
+   11,
+   9,
+   7,
+   4,
+   2,
+   1,
+   1,
+   3,
+   8,
+   12,
+   14
+  ],
+  "blurb": "Praia do Naufrágio de Navagio, tartarugas Caretta, a praia de Myrtos e a caverna-lago de Melissani.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "ZTH",
+  "price": 180,
+  "eclipse": [
+   "p",
+   81,
+   0,
+   "12:27",
+   65
+  ],
+  "alias": "zakynthos zante kefalonia cephalonia",
+  "guide": {
+   "sobre": "Duas ilhas jônicas verdes com falésias brancas e mar azul-turquesa. Zakynthos tem a famosa enseada do naufrágio e uma reserva de tartarugas; Cefalônia é maior e mais calma, com montanhas, Assos e grutas.",
+   "fazer": [
+    "Navagio: mirante e passeio de barco à praia do Naufrágio",
+    "Baía de Laganas e Marathonisi: tartarugas Caretta caretta",
+    "Cavernas Azuis de Zakynthos: barco ao cabo Skinari",
+    "Praia de Myrtos e vila de Assos: o cartão-postal de Cefalônia",
+    "Caverna de Melissani: lago subterrâneo com luz natural"
+   ],
+   "comer": [
+    "Kreatopita: torta de carne de Cefalônia",
+    "Robola: vinho branco de montanha",
+    "Mandoláto: torrone de Zakynthos"
+   ],
+   "dias": "6 a 7 dias: 3 em Zakynthos, ferry Agios Nikolaos-Pessada e 3 em Cefalônia.",
+   "base": "Norte de Zakynthos (Agios Nikolaos) e Fiskardo ou Assos em Cefalônia.",
+   "mover": "Carro alugado em cada ilha; ferry de verão entre elas em 1h30.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Evite Laganas se não quiser festa; e o acesso à praia de Navagio por terra está fechado desde 2018, só barco com restrições. O ferry entre as ilhas só opera de maio a outubro.",
+   "wiki": [
+    "Zacinto",
+    "Cefalônia"
+   ]
+  }
+ },
+ {
+  "name": "Paros e Antiparos",
+  "country": "Grécia",
+  "lat": 37.08,
+  "lon": 25.15,
+  "fh": 4.5,
+  "tags": "pc",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   24,
+   28,
+   29,
+   29,
+   27,
+   23,
+   19,
+   16
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   8,
+   11
+  ],
+  "blurb": "Vilas brancas de Naoussa e Lefkes, praias de areia e vento para kitesurf, e a pequena e boêmia Antiparos.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "ATH",
+  "price": 150,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "12:35",
+   68
+  ],
+  "alias": "paros antiparos naoussa",
+  "guide": {
+   "sobre": "Paros é uma Cíclade central, bem ligada por ferry, com vilas brancas bonitas e praias para todos os gostos. Antiparos, a 10 min de barco, é pequena, tranquila e tem uma gruta enorme com estalactites.",
+   "fazer": [
+    "Naoussa: porto de pescadores e bares à beira d'água",
+    "Lefkes: vila de montanha e trilha bizantina até Prodromos",
+    "Praia de Kolymbithres: rochas de granito esculpidas",
+    "Gruta de Antiparos: descida por 400 degraus",
+    "Despotiko: ilhota com templo de Apolo e praias"
+   ],
+   "comer": [
+    "Gouna: cavala seca ao sol e grelhada",
+    "Revithada: grão-de-bico assado no forno a lenha",
+    "Souma: aguardente local"
+   ],
+   "dias": "5 a 6 dias: 3 em Paros, 2 a 3 em Antiparos com barco a Despotiko.",
+   "base": "Naoussa ou Parikia em Paros; vila de Antiparos.",
+   "mover": "Ferry de Pireu ou Rafina (3 a 4 h) ou voo curto de Atenas; quadriciclo ou ônibus na ilha.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O meltemi sopra forte em julho e agosto, ótimo para kitesurf em Pounda e ruim para enjoo no ferry. Junho e setembro são mais baratos.",
+   "wiki": [
+    "Paros",
+    "Antiparos"
+   ]
+  }
+ },
+ {
+  "name": "Halkidiki",
+  "country": "Grécia",
+  "lat": 40.1,
+  "lon": 23.75,
+  "fh": 3.0,
+  "tags": "pn",
+  "hi": [
+   11,
+   13,
+   15,
+   19,
+   24,
+   29,
+   31,
+   31,
+   27,
+   22,
+   16,
+   12
+  ],
+  "rain": [
+   7,
+   6,
+   7,
+   6,
+   6,
+   4,
+   3,
+   2,
+   4,
+   5,
+   7,
+   8
+  ],
+  "blurb": "Três penínsulas com praias de pinheiros, enseadas turquesa em Sithonia e o Monte Athos dos mosteiros.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "SKG",
+  "price": 110,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "12:30",
+   64
+  ],
+  "alias": "chalkidiki halkidiki sithonia kassandra athos",
+  "guide": {
+   "sobre": "Halkidiki são três 'dedos' de terra a 1h de Tessalônica, com pinheiros que descem até praias de areia fina. Kassandra é mais movimentada, Sithonia mais selvagem e Athos é a república de mosteiros onde só homens entram.",
+   "fazer": [
+    "Sithonia: praias de Kavourotrypes e Karydi",
+    "Vourvourou: barco até as ilhotas do Diaporos",
+    "Kassandra: Possidi e praias de águas rasas",
+    "Cruzeiro do Monte Athos: barco de Ouranoupoli ao longo dos mosteiros",
+    "Caverna de Petralona: crânio pré-histórico e estalactites"
+   ],
+   "comer": [
+    "Mexilhões de Tessalônica: cozidos no vapor com vinho",
+    "Bougatsa: folhado com creme no café da manhã",
+    "Mel de pinheiro de Halkidiki"
+   ],
+   "dias": "5 a 7 dias: base em Sithonia, um dia em Kassandra e cruzeiro do Athos.",
+   "base": "Sithonia (Vourvourou, Sarti ou Nikiti).",
+   "mover": "Carro alugado em Tessalônica: a costa de Sithonia é de estradas sinuosas.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Para entrar no Monte Athos é preciso permissão (diamonitirion) e só homens; o cruzeiro é a alternativa. Junho e setembro têm mar bom e menos gente.",
+   "wiki": [
+    "Calcídica",
+    "Monte Atos"
+   ]
+  }
+ },
+ {
+  "name": "Zagori e Epiro",
+  "country": "Grécia",
+  "lat": 39.88,
+  "lon": 20.75,
+  "fh": 3.0,
+  "tags": "no",
+  "hi": [
+   9,
+   11,
+   14,
+   18,
+   23,
+   28,
+   31,
+   31,
+   27,
+   21,
+   15,
+   10
+  ],
+  "rain": [
+   13,
+   12,
+   11,
+   10,
+   8,
+   5,
+   3,
+   3,
+   5,
+   9,
+   13,
+   14
+  ],
+  "blurb": "Aldeias de pedra, pontes em arco, a garganta de Vikos, os lagos do Dragão e a cidade de Ioannina no lago.",
+  "risk": [],
+  "iata": "SKG",
+  "price": 110,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "12:24",
+   62
+  ],
+  "alias": "zagori zagorohoria vikos ioannina epirus",
+  "guide": {
+   "sobre": "Zagori é um conjunto de 46 aldeias de pedra nas montanhas do Epiro, ligadas por trilhas de calçada e pontes otomanas, patrimônio da UNESCO. A garganta de Vikos é uma das mais profundas do mundo e Ioannina tem um castelo à beira do lago.",
+   "fazer": [
+    "Garganta de Vikos: trilha de Monodendri a Vikos",
+    "Mirante de Oxya e Beloi: a garganta do alto",
+    "Pontes de pedra de Kipi e Plakida",
+    "Papingo e piscinas naturais do Voidomatis",
+    "Ioannina: castelo de Ali Paxá e ilha do lago Pamvotida"
+   ],
+   "comer": [
+    "Pitas de Zagori: tortas de massa fina com queijo e verduras",
+    "Kontosouvli: espeto de porco na brasa",
+    "Trutas do Voidomatis"
+   ],
+   "dias": "5 dias: 1 em Ioannina, 4 em Zagori com Vikos e Papingo.",
+   "base": "Pensões de pedra em Papingo, Monodendri ou Aristi.",
+   "mover": "Carro alugado: de Tessalônica 3h pela Egnatia; trilhas a pé entre aldeias.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês bom nas pensões.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A trilha de Vikos leva 6 a 7 h e só dá para voltar de táxi; combine com a pensão. No inverno a região fica nevada e calma, ótima para lareira.",
+   "wiki": [
+    "Zagori",
+    "Garganta de Vikos",
+    "Ioannina"
+   ]
+  }
+ },
+ {
+  "name": "Hydra e Egina",
+  "country": "Grécia",
+  "lat": 37.35,
+  "lon": 23.47,
+  "fh": 3.0,
+  "tags": "pc",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   25,
+   30,
+   33,
+   33,
+   29,
+   24,
+   19,
+   15
+  ],
+  "rain": [
+   11,
+   9,
+   8,
+   6,
+   3,
+   1,
+   1,
+   1,
+   3,
+   6,
+   9,
+   11
+  ],
+  "blurb": "Hydra sem carros, com burros, casarões de capitães e mergulho nas rochas, e Egina dos pistaches e do templo de Afaia.",
+  "risk": [],
+  "iata": "ATH",
+  "price": 120,
+  "eclipse": [
+   "p",
+   79,
+   0,
+   "12:32",
+   67
+  ],
+  "alias": "hydra ydra aegina egina saronic",
+  "guide": {
+   "sobre": "Ilhas do golfo Sarônico a menos de 2h do Pireu. Hydra é chique e sem carros, com porto em anfiteatro e trilhas para enseadas; Egina é mais local, com templo dórico e pomares de pistache.",
+   "fazer": [
+    "Porto de Hydra: casarões de pedra e museu histórico",
+    "Nadar nas rochas de Spilia e Hydronetta",
+    "Trilha a Kamini e Vlychos: vila de pescadores a pé",
+    "Templo de Afaia em Egina: um dos mais bem conservados da Grécia",
+    "Agios Nektarios e Paleochora: mosteiro e vila bizantina abandonada"
+   ],
+   "comer": [
+    "Pistache de Egina: DOP, em doces e direto da árvore",
+    "Amygdalota: biscoitos de amêndoa de Hydra",
+    "Peixe grelhado no porto"
+   ],
+   "dias": "4 dias: 1 em Egina, 3 em Hydra; ou bate-voltas de Atenas.",
+   "base": "Porto de Hydra; Egina cidade ou Perdika.",
+   "mover": "Ferry e Flying Dolphin do Pireu; em Hydra só a pé, burro ou barco-táxi.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Hydra tem poucos hotéis e lota nos fins de semana de verão: reserve cedo. Funciona o ano todo, ótima em abril, maio e outubro.",
+   "wiki": [
+    "Hidra (Grécia)",
+    "Egina"
+   ]
+  }
+ },
+ {
+  "name": "Sifnos e Folegandros",
+  "country": "Grécia",
+  "lat": 36.75,
+  "lon": 24.85,
+  "fh": 5.0,
+  "tags": "pno",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   23,
+   27,
+   28,
+   28,
+   26,
+   22,
+   18,
+   15
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   2,
+   1,
+   0,
+   0,
+   2,
+   5,
+   8,
+   11
+  ],
+  "blurb": "Cíclades sem multidão: a melhor cozinha das ilhas em Sifnos e a vila no penhasco de Folegandros.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "ATH",
+  "price": 140,
+  "eclipse": [
+   "p",
+   81,
+   0,
+   "12:35",
+   68
+  ],
+  "alias": "sifnos folegandros chora",
+  "guide": {
+   "sobre": "Sifnos é conhecida como a ilha gastronômica das Cíclades, com cerâmica, trilhas sinalizadas e igrejas brancas sobre o mar. Folegandros tem uma chora à beira de uma falésia e praias acessíveis a pé ou de barco.",
+   "fazer": [
+    "Kastro de Sifnos: vila medieval sobre o mar",
+    "Igreja dos Sete Mártires: capela numa rocha no mar",
+    "Trilhas Sifnos Trails: entre Apollonia, Artemonas e mosteiros",
+    "Chora de Folegandros: praças e igreja Panagia no penhasco",
+    "Praia de Katergo: acesso de barco ou trilha"
+   ],
+   "comer": [
+    "Revithada de Sifnos: grão-de-bico cozido em pote de barro",
+    "Mastelo: cordeiro no vinho em pote de barro",
+    "Matsata: massa fresca com galo de Folegandros"
+   ],
+   "dias": "6 dias: 3 em Sifnos, 3 em Folegandros.",
+   "base": "Apollonia ou Kamares em Sifnos; Chora em Folegandros.",
+   "mover": "Ferry do Pireu (Sifnos 2h30 a 5h); ônibus e scooter nas ilhas.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Os ferries entre as ilhas são poucos fora de junho a setembro: monte a rota antes. Na baixa estação quase tudo fecha.",
+   "wiki": [
+    "Sifnos",
+    "Folegandros"
+   ]
+  }
+ },
+ {
+  "name": "Lefkada",
+  "country": "Grécia",
+  "lat": 38.72,
+  "lon": 20.65,
+  "fh": 3.5,
+  "tags": "pn",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   24,
+   28,
+   31,
+   31,
+   28,
+   23,
+   19,
+   15
+  ],
+  "rain": [
+   13,
+   11,
+   9,
+   7,
+   4,
+   2,
+   1,
+   1,
+   3,
+   8,
+   12,
+   14
+  ],
+  "blurb": "Praias de falésia de Porto Katsiki e Egremni, kitesurf em Vasiliki e barcos para Meganisi, ligada por ponte.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "PVK",
+  "price": 170,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "12:25",
+   64
+  ],
+  "alias": "lefkada lefkas porto katsiki",
+  "guide": {
+   "sobre": "Lefkada é uma ilha jônica ligada ao continente por uma ponte, com as praias de areia branca mais fotografadas da Grécia ocidental sob falésias calcárias. O lado leste é calmo e serve de base para barcos às ilhas pequenas.",
+   "fazer": [
+    "Porto Katsiki: praia sob falésia branca",
+    "Praia de Egremni: 350 degraus ou barco",
+    "Vasiliki: um dos melhores spots de windsurf da Europa",
+    "Passeio de barco a Meganisi e Kalamos",
+    "Cachoeiras de Dimosari em Nidri"
+   ],
+   "comer": [
+    "Lentilhas de Eglouvi: DOP de montanha",
+    "Salame de Lefkada: curado com alho e pimenta",
+    "Sofigadoulo: doce de gergelim e mel"
+   ],
+   "dias": "5 a 6 dias: 3 na costa oeste, 2 a 3 em Nidri ou Vasiliki com barco.",
+   "base": "Agios Nikitas na costa oeste ou Vasiliki.",
+   "mover": "Voo a Preveza (20 min de carro); carro ou scooter na ilha.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Vá às praias do oeste de manhã: à tarde venta e o mar fica bravo. O voo direto a Preveza só existe no verão; fora dele, via Atenas.",
+   "wiki": [
+    "Lefkada"
+   ]
+  }
+ },
+ {
+  "name": "Tinos e Andros",
+  "country": "Grécia",
+  "lat": 37.6,
+  "lon": 24.9,
+  "fh": 4.5,
+  "tags": "pno",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   24,
+   28,
+   29,
+   29,
+   26,
+   22,
+   18,
+   15
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   8,
+   11
+  ],
+  "blurb": "Pombais esculpidos, aldeias de mármore e boa comida em Tinos, e trilhas verdes com cachoeiras em Andros.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "ATH",
+  "price": 140,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "12:35",
+   67
+  ],
+  "alias": "tinos andros cyclades",
+  "guide": {
+   "sobre": "Tinos e Andros são as Cíclades mais perto de Atenas, saindo de Rafina, e muito procuradas pelos próprios gregos. Tinos tem 40 aldeias de escultores de mármore e uma cena gastronômica forte; Andros é verde, com a rede de trilhas Andros Routes.",
+   "fazer": [
+    "Pyrgos: aldeia de mármore e Museu de Arte em Mármore",
+    "Volax: aldeia entre rochas redondas de granito",
+    "Pombais de Tinos: centenas de torres decoradas",
+    "Andros Routes: trilhas sinalizadas entre riachos e aldeias",
+    "Praia de Achla e chora de Andros com museu de arte"
+   ],
+   "comer": [
+    "Alcachofras de Tinos: em omelete e ensopados",
+    "Louza: lombo de porco curado",
+    "Fourtalia: omelete de batata e linguiça de Andros"
+   ],
+   "dias": "6 dias: 3 em Tinos, 3 em Andros.",
+   "base": "Cidade de Tinos ou Pyrgos; Chora ou Batsi em Andros.",
+   "mover": "Ferry de Rafina (2h a Andros, 3h a Tinos); carro em cada ilha.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em 15 de agosto Tinos recebe milhares de peregrinos para a Assunção: evite ou reserve com meses. O vento é forte no verão.",
+   "wiki": [
+    "Tinos",
+    "Andros (ilha)"
+   ]
+  }
+ },
+ {
+  "name": "Patmos e Leros",
+  "country": "Grécia",
+  "lat": 37.25,
+  "lon": 26.65,
+  "fh": 4.5,
+  "tags": "pco",
+  "hi": [
+   15,
+   15,
+   17,
+   20,
+   24,
+   28,
+   30,
+   30,
+   27,
+   23,
+   19,
+   16
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   8,
+   11
+  ],
+  "blurb": "Mosteiro de São João e a Gruta do Apocalipse em Patmos, e a Leros art déco italiana fora do circuito.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "KGS",
+  "price": 190,
+  "eclipse": [
+   "p",
+   79,
+   0,
+   "12:39",
+   68
+  ],
+  "alias": "patmos leros dodecanese",
+  "guide": {
+   "sobre": "Patmos é uma ilha pequena e sofisticada do Dodecaneso, onde segundo a tradição São João escreveu o Apocalipse, com um mosteiro-fortaleza no alto da chora. Leros, ao lado, tem baías fundas, moinhos e uma cidade art déco construída pelos italianos.",
+   "fazer": [
+    "Mosteiro de São João Teólogo: fortaleza do século XI",
+    "Gruta do Apocalipse: patrimônio da UNESCO",
+    "Praias de Psili Ammos e Lambi em Patmos",
+    "Lakki: urbanismo racionalista italiano em Leros",
+    "Castelo de Panteli e moinhos de Agia Marina em Leros"
+   ],
+   "comer": [
+    "Patmiotiki pita: torta de queijo de Patmos",
+    "Peixe e polvo grelhados nas tavernas de porto",
+    "Pougakia: doces de amêndoa de Leros"
+   ],
+   "dias": "6 dias: 3 em Patmos, 3 em Leros.",
+   "base": "Skala ou Chora em Patmos; Agia Marina ou Pandeli em Leros.",
+   "mover": "Voo a Kos ou Leros (via Atenas) e ferry; scooter nas ilhas.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Na Páscoa ortodoxa Patmos tem celebrações marcantes. Ferries do Pireu levam 7 a 9 h; voar a Kos e seguir de barco é mais rápido.",
+   "wiki": [
+    "Patmos",
+    "Leros"
+   ]
+  }
+ },
+ {
+  "name": "Pelion",
+  "country": "Grécia",
+  "lat": 39.4,
+  "lon": 23.05,
+  "fh": 3.0,
+  "tags": "pno",
+  "hi": [
+   11,
+   12,
+   15,
+   19,
+   24,
+   29,
+   32,
+   31,
+   27,
+   22,
+   16,
+   12
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   6,
+   5,
+   3,
+   2,
+   2,
+   3,
+   6,
+   8,
+   9
+  ],
+  "blurb": "Península de florestas e aldeias de pedra sobre o mar, praias de seixos brancos e o trenzinho de Milies.",
+  "risk": [],
+  "iata": "SKG",
+  "price": 110,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "12:30",
+   65
+  ],
+  "alias": "pelion pilio volos",
+  "guide": {
+   "sobre": "Montanha dos centauros na mitologia, o Pelion é uma península verde entre o golfo de Volos e o Egeu, com aldeias de mansões de pedra, trilhas de calçada e praias de água clara. No inverno neva no alto e há uma pequena estação.",
+   "fazer": [
+    "Makrinitsa: 'varanda do Pelion' sobre Volos",
+    "Trem de Pelion: trenzinho a vapor de Ano Lechonia a Milies",
+    "Praias de Mylopotamos e Fakistra: seixos brancos e mar azul",
+    "Tsagarada: plátano milenar e caminhos de calçada",
+    "Volos: tsipouradika no porto"
+   ],
+   "comer": [
+    "Spetzofai: linguiça com pimentão",
+    "Tsipouro com meze: em Volos, cada dose vem com um petisco",
+    "Doces de colher: frutas em calda das aldeias"
+   ],
+   "dias": "5 dias: 2 no lado de Makrinitsa e Volos, 3 no lado do Egeu em Tsagarada.",
+   "base": "Tsagarada ou Makrinitsa em casas de pedra.",
+   "mover": "Carro alugado: de Tessalônica 2h30; estradas de montanha estreitas.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês bom em pousadas.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O trem de Pelion roda nos fins de semana de abril a outubro e diariamente no verão. Ótimo também no outono, com castanhas e folhagem.",
+   "wiki": [
+    "Pelion",
+    "Volos"
+   ]
+  }
+ },
+ {
+  "name": "Ikaria e Samos",
+  "country": "Grécia",
+  "lat": 37.65,
+  "lon": 26.5,
+  "fh": 5.0,
+  "tags": "pno",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   24,
+   28,
+   30,
+   30,
+   27,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   12,
+   10,
+   8,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   6,
+   9,
+   12
+  ],
+  "blurb": "Ikaria da longevidade e das festas panigiria, e Samos do vinho moscatel, de Pitágoras e do templo de Hera.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "SMI",
+  "price": 200,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "12:38",
+   68
+  ],
+  "alias": "ikaria icaria samos",
+  "guide": {
+   "sobre": "Ikaria é uma das 'zonas azuis' onde as pessoas vivem mais de 90 anos, com ritmo lento, praias selvagens e festas de aldeia que varam a noite. Samos, vizinha, é verde e montanhosa, com o Heraion da UNESCO e vinho doce.",
+   "fazer": [
+    "Panigiria de Ikaria: festas de santo com dança e comida (julho e agosto)",
+    "Praia de Seychelles e Nas: enseadas selvagens de Ikaria",
+    "Termas de Therma: fontes radioativas na beira do mar",
+    "Heraion e túnel de Eupalinos em Samos",
+    "Kokkari e Vathy: vilas de pescadores em Samos"
+   ],
+   "comer": [
+    "Soufiko: ratatouille ikariota",
+    "Moscatel de Samos: vinho doce",
+    "Mel de tomilho e chá de ervas da montanha"
+   ],
+   "dias": "6 dias: 3 em Samos, ferry, 3 em Ikaria.",
+   "base": "Kokkari em Samos; Armenistis ou Agios Kirykos em Ikaria.",
+   "mover": "Voo a Samos via Atenas; ferry curto a Ikaria; carro em Ikaria é indispensável.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Em Ikaria os horários são flexíveis: lojas abrem tarde e fecham quando querem. Confira o calendário de panigiria (15 de agosto em Raches é o maior).",
+   "wiki": [
+    "Icária",
+    "Samos"
+   ]
+  }
+ },
+ {
+  "name": "Skiathos e Skopelos",
+  "country": "Grécia",
+  "lat": 39.15,
+  "lon": 23.6,
+  "fh": 4.0,
+  "tags": "pn",
+  "hi": [
+   12,
+   13,
+   15,
+   19,
+   24,
+   29,
+   31,
+   31,
+   27,
+   22,
+   17,
+   13
+  ],
+  "rain": [
+   9,
+   8,
+   7,
+   5,
+   4,
+   2,
+   1,
+   1,
+   3,
+   6,
+   9,
+   10
+  ],
+  "blurb": "Ilhas verdes das Espórades: Koukounaries entre pinheiros, Lalaria de seixos e a capela de Mamma Mia em Skopelos.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "JSI",
+  "price": 180,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "12:31",
+   65
+  ],
+  "alias": "skiathos skopelos sporades alonissos",
+  "guide": {
+   "sobre": "As Espórades são ilhas cobertas de pinheiros que descem até praias claras, bem diferentes das Cíclades. Skiathos tem mais de 60 praias e vida noturna; Skopelos é mais calma, com chora branca e a igreja Agios Ioannis do filme Mamma Mia.",
+   "fazer": [
+    "Koukounaries: praia de areia com bosque de pinheiros",
+    "Lalaria e grutas: barco pelo norte de Skiathos",
+    "Agios Ioannis Kastri: capela na rocha de Skopelos",
+    "Chora de Skopelos: igrejas e casas brancas em anfiteatro",
+    "Parque Marinho de Alonissos: focas-monge e golfinhos"
+   ],
+   "comer": [
+    "Skopelitiki tiropita: torta de queijo em espiral",
+    "Ameixas de Skopelos: em doces e com carne",
+    "Peixe com limão nas tavernas do porto"
+   ],
+   "dias": "6 dias: 3 em Skiathos, 3 em Skopelos com passeio a Alonissos.",
+   "base": "Cidade de Skiathos ou Troulos; Chora de Skopelos.",
+   "mover": "Voo a Skiathos (charter no verão ou via Atenas) e ferry rápido a Skopelos.",
+   "moeda": "Euro (€)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O pouso em Skiathos sobre a praia é famoso entre spotters. De novembro a março quase tudo fecha e os ferries rareiam.",
+   "wiki": [
+    "Skiathos",
+    "Skopelos"
+   ]
+  }
  }
 ]

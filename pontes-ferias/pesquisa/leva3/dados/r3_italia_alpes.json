@@ -765,5 +765,2722 @@
     "Sulmona"
    ]
   }
+ },
+ {
+  "name": "Matera e Basilicata",
+  "country": "Itália",
+  "lat": 40.67,
+  "lon": 16.6,
+  "fh": 2.2,
+  "tags": "cno",
+  "hi": [
+   10,
+   11,
+   14,
+   18,
+   23,
+   28,
+   31,
+   31,
+   26,
+   21,
+   15,
+   11
+  ],
+  "rain": [
+   8,
+   7,
+   7,
+   7,
+   5,
+   3,
+   2,
+   2,
+   5,
+   6,
+   8,
+   8
+  ],
+  "blurb": "Os Sassi de Matera, vilas penduradas nas Dolomiti Lucane e o mar de Maratea, na região menos visitada da Itália.",
+  "risk": [],
+  "iata": "BRI",
+  "price": 90,
+  "eclipse": [
+   "p",
+   76,
+   0,
+   "11:19",
+   58
+  ],
+  "alias": "matera sassi basilicata maratea craco pietrapertosa",
+  "guide": {
+   "sobre": "Matera é uma cidade escavada na rocha, habitada há milênios, que passou de vergonha nacional a capital europeia da cultura. Em volta, a Basilicata tem vilas de montanha quase vazias, a cidade fantasma de Craco e um pedaço de costa tirrena em Maratea.",
+   "fazer": [
+    "Sassi de Matera: Sasso Caveoso e Barisano, casas-gruta e igrejas rupestres",
+    "Murgia Materana: trilha até as igrejas rupestres com vista dos Sassi",
+    "Volo dell'Angelo: tirolesa de 1,5 km entre Castelmezzano e Pietrapertosa",
+    "Craco: vila abandonada sobre um morro, visita guiada",
+    "Maratea: Cristo Redentor de 21 m e praias de pedra no Tirreno"
+   ],
+   "comer": [
+    "Pane di Matera: pão de trigo duro em forma de chapéu",
+    "Crapiata: sopa de leguminosas e grãos",
+    "Peperoni cruschi: pimentões secos e fritos, crocantes"
+   ],
+   "dias": "4 a 5 dias: 2 em Matera, 1 nas Dolomiti Lucane e Craco, 1 ou 2 em Maratea.",
+   "base": "Hotel-gruta nos Sassi de Matera; Maratea para o mar.",
+   "mover": "Ônibus ou carro de Bari a Matera (1h); carro indispensável para o resto.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Durmam ao menos uma noite nos Sassi para ver a cidade iluminada. O Volo dell'Angelo só funciona de abril a outubro e esgota em agosto.",
+   "wiki": [
+    "Matera",
+    "Basilicata",
+    "Maratea"
+   ]
+  }
+ },
+ {
+  "name": "Tropea e Calábria",
+  "country": "Itália",
+  "lat": 38.68,
+  "lon": 15.9,
+  "fh": 2.4,
+  "tags": "po",
+  "hi": [
+   15,
+   15,
+   17,
+   19,
+   23,
+   27,
+   30,
+   31,
+   28,
+   24,
+   20,
+   16
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   6,
+   4,
+   2,
+   1,
+   2,
+   5,
+   7,
+   9,
+   10
+  ],
+  "blurb": "Vila no alto de um penhasco sobre água caribenha, Capo Vaticano e as cebolas roxas da Costa degli Dei.",
+  "risk": [],
+  "iata": "SUF",
+  "price": 120,
+  "eclipse": [
+   "p",
+   83,
+   0,
+   "11:16",
+   58
+  ],
+  "alias": "tropea calabria capo vaticano scilla pizzo",
+  "guide": {
+   "sobre": "Tropea é uma vila empoleirada num penhasco sobre praias de areia branca e mar azul-turquesa, na Costa degli Dei da Calábria. A região é mais barata e menos turística que a Campânia, com a vila de pescadores de Scilla e o Aspromonte por perto.",
+   "fazer": [
+    "Santa Maria dell'Isola: santuário sobre a rocha diante da praia de Tropea",
+    "Capo Vaticano: praia de Grotticelle e mirante sobre as Eólias",
+    "Pizzo: castelo murattiano e o tartufo gelado na praça",
+    "Scilla: bairro de Chianalea com casas na água",
+    "Passeio de barco pela costa entre Tropea e Capo Vaticano: grutas e enseadas"
+   ],
+   "comer": [
+    "'Nduja: embutido de porco picante para passar no pão",
+    "Cipolla rossa di Tropea: cebola doce em geleia, frita ou crua",
+    "Tartufo di Pizzo: sorvete de chocolate e avelã com calda"
+   ],
+   "dias": "5 a 6 dias de praia com Tropea como base e passeios a Pizzo e Scilla.",
+   "base": "Centro histórico de Tropea ou Capo Vaticano.",
+   "mover": "Trem de Lamezia a Tropea (1h); carro facilita as praias de Capo Vaticano.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Voos para Lamezia (SUF) são quase todos no verão e muitas vezes com conexão: comparem com Nápoles mais trem. Em agosto as praias lotam com turismo italiano.",
+   "wiki": [
+    "Tropea",
+    "Calábria",
+    "Capo Vaticano"
+   ]
+  }
+ },
+ {
+  "name": "Ilhas Eólias",
+  "country": "Itália",
+  "lat": 38.47,
+  "lon": 14.95,
+  "fh": 2.0,
+  "tags": "pn",
+  "hi": [
+   15,
+   15,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   23,
+   19,
+   16
+  ],
+  "rain": [
+   9,
+   8,
+   7,
+   5,
+   3,
+   1,
+   1,
+   1,
+   4,
+   7,
+   8,
+   9
+  ],
+  "blurb": "Sete ilhas vulcânicas: crateras de Vulcano, o Stromboli que explode à noite e as casas brancas de Salina.",
+  "risk": [],
+  "iata": "CTA",
+  "price": 100,
+  "eclipse": [
+   "p",
+   89,
+   0,
+   "11:16",
+   58
+  ],
+  "alias": "eolie aeolian lipari salina stromboli vulcano panarea",
+  "guide": {
+   "sobre": "As Eólias são um arquipélago vulcânico ao norte da Sicília, com Stromboli em erupção constante, banhos de lama em Vulcano e ilhas verdes como Salina. É mar, trilha e vida de ilha sem carros nas menores.",
+   "fazer": [
+    "Stromboli: subida guiada ao mirante a 400 m ou barco à noite para ver as explosões",
+    "Vulcano: subida ao Gran Cratere e banho na Spiaggia delle Acque Calde",
+    "Salina: vinho Malvasia, alcaparras e a praia de Pollara",
+    "Panarea: vila chique e enseada de Cala Junco",
+    "Lipari: volta de barco às pedreiras de pedra-pomes e falésias"
+   ],
+   "comer": [
+    "Pane cunzato: pão com tomate, alcaparras, ricota e anchova",
+    "Granita de amêndoa com brioche no café da manhã",
+    "Malvasia delle Lipari: vinho doce com biscoitos"
+   ],
+   "dias": "5 a 7 dias: base em Lipari ou Salina, com 1 noite em Stromboli.",
+   "base": "Lipari (mais prática), Salina (mais calma) ou Stromboli.",
+   "mover": "Voo a Catânia, ônibus a Milazzo (2h) e hidrofólio da Liberty Lines; entre as ilhas, hidrofólios e barcos.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A subida ao cume do Stromboli depende de liberação vulcânica: confiram as regras do ano e reservem o guia. Os hidrofólios cancelam com mar grosso, deixem folga na volta.",
+   "wiki": [
+    "Ilhas Eólias",
+    "Stromboli",
+    "Salina (ilha)"
+   ]
+  }
+ },
+ {
+  "name": "Ischia e Procida",
+  "country": "Itália",
+  "lat": 40.73,
+  "lon": 13.9,
+  "fh": 2.0,
+  "tags": "pn",
+  "hi": [
+   14,
+   14,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   7,
+   5,
+   3,
+   1,
+   2,
+   5,
+   7,
+   10,
+   10
+  ],
+  "blurb": "Termas ao ar livre em Ischia e as casas coloridas de Procida, na baía de Nápoles sem a multidão de Capri.",
+  "risk": [],
+  "iata": "NAP",
+  "price": 80,
+  "eclipse": [
+   "p",
+   77,
+   0,
+   "11:15",
+   56
+  ],
+  "alias": "ischia procida marina corricella",
+  "guide": {
+   "sobre": "Ischia é uma ilha vulcânica de fontes termais, jardins e praias, onde os italianos passam férias. Procida, a 15 min de barco, é pequena e colorida, com o porto de Marina Corricella e quase nenhum turismo de massa.",
+   "fazer": [
+    "Giardini Poseidon: parque termal com 20 piscinas sobre o mar",
+    "Castello Aragonese: fortaleza numa ilhota ligada por ponte",
+    "Giardini La Mortella: jardim tropical do compositor William Walton",
+    "Baía de Sorgeto: piscina termal natural no mar, de graça",
+    "Procida: Marina Corricella, Terra Murata e praia de Chiaiolella"
+   ],
+   "comer": [
+    "Coniglio all'ischitana: coelho cozido com tomate e ervas",
+    "Limoncello e torta al limone de Procida",
+    "Spaghetti alle vongole: com mariscos da baía"
+   ],
+   "dias": "4 a 5 dias: 3 em Ischia com termas e praias, 1 ou 2 em Procida.",
+   "base": "Ischia Ponte ou Forio em Ischia, e Corricella em Procida.",
+   "mover": "Aliscafo do porto de Nápoles (Molo Beverello) em 50 min; ônibus e táxi na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Primavera e outono são ótimos para as termas, que funcionam de abril a outubro. Evitem chegar no domingo de agosto, quando os barcos de Nápoles lotam.",
+   "wiki": [
+    "Ischia",
+    "Procida"
+   ]
+  }
+ },
+ {
+  "name": "Siracusa e Val di Noto",
+  "country": "Itália",
+  "lat": 37.06,
+  "lon": 15.29,
+  "fh": 2.0,
+  "tags": "cp",
+  "hi": [
+   16,
+   16,
+   18,
+   20,
+   24,
+   28,
+   31,
+   31,
+   28,
+   25,
+   21,
+   17
+  ],
+  "rain": [
+   8,
+   6,
+   5,
+   4,
+   2,
+   1,
+   0,
+   1,
+   3,
+   6,
+   7,
+   8
+  ],
+  "blurb": "Ortigia grega sobre o mar, cidades barrocas de Noto, Modica e Ragusa e praias de Vendicari.",
+  "risk": [],
+  "iata": "CTA",
+  "price": 90,
+  "eclipse": [
+   "p",
+   90,
+   0,
+   "11:16",
+   58
+  ],
+  "alias": "siracusa syracuse ortigia noto modica ragusa",
+  "guide": {
+   "sobre": "Siracusa foi a maior cidade grega do Ocidente, e sua ilha de Ortigia tem templo grego dentro da catedral e mercado de peixe na rua. O Val di Noto, reconstruído em barroco após o terremoto de 1693, tem cidades douradas patrimônio da Unesco e praias de reserva natural.",
+   "fazer": [
+    "Ortigia: Duomo sobre o Templo de Atena e mercado da manhã",
+    "Parque Arqueológico de Neápolis: teatro grego e a Orelha de Dionísio",
+    "Noto: Corso Vittorio Emanuele e a catedral de pedra dourada",
+    "Ragusa Ibla e Modica: barroco em escadarias e chocolate frio",
+    "Reserva de Vendicari: praias selvagens e flamingos"
+   ],
+   "comer": [
+    "Granita de amêndoa com brioche: o café da manhã siciliano",
+    "Cioccolato di Modica: chocolate granuloso feito a frio",
+    "Pasta con le sarde e arancini de Catânia"
+   ],
+   "dias": "5 a 6 dias: 3 em Ortigia e 2 ou 3 no Val di Noto.",
+   "base": "Ortigia e uma masseria entre Noto e Modica.",
+   "mover": "Carro alugado em Catânia; Ortigia a pé (carro no estacionamento Talete).",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Ortigia tem ZTL: deixem o carro fora. Em julho e agosto o calor passa de 35°; maio, junho e setembro são ideais.",
+   "wiki": [
+    "Siracusa",
+    "Ortígia",
+    "Noto"
+   ]
+  }
+ },
+ {
+  "name": "Pantelleria e Lampedusa",
+  "country": "Itália",
+  "lat": 36.2,
+  "lon": 12.25,
+  "fh": 3.5,
+  "tags": "pmo",
+  "hi": [
+   16,
+   16,
+   17,
+   19,
+   22,
+   26,
+   29,
+   30,
+   28,
+   25,
+   21,
+   18
+  ],
+  "rain": [
+   7,
+   5,
+   4,
+   3,
+   1,
+   0,
+   0,
+   0,
+   2,
+   5,
+   5,
+   7
+  ],
+  "blurb": "Ilhas africanas da Itália: lagoa vulcânica e dammusi em Pantelleria, a praia dos Coelhos e tartarugas em Lampedusa.",
+  "risk": [],
+  "iata": "LMP",
+  "price": 220,
+  "eclipse": [
+   "p",
+   96,
+   0,
+   "11:15",
+   60
+  ],
+  "alias": "pantelleria lampedusa pelagie isola dei conigli",
+  "guide": {
+   "sobre": "Pantelleria e Lampedusa ficam mais perto da Tunísia que da Sicília. Pantelleria é vulcânica, de lava negra, casas de pedra chamadas dammusi e a lagoa Specchio di Venere; Lampedusa tem algumas das praias de água mais clara do Mediterrâneo e é ninho de tartarugas.",
+   "fazer": [
+    "Isola dei Conigli (Lampedusa): praia de areia branca e água rasa turquesa",
+    "Volta de barco em Lampedusa: Cala Pulcino e Tabaccara",
+    "Specchio di Venere (Pantelleria): lago termal de lama e água azul",
+    "Arco dell'Elefante e Cala Gadir: rocha em forma de elefante e banhos termais no mar",
+    "Mergulho e snorkel: paredões de lava em Pantelleria, garoupas e tartarugas em Lampedusa"
+   ],
+   "comer": [
+    "Passito di Pantelleria: vinho doce de uva zibibbo passificada",
+    "Insalata pantesca: batata, tomate, alcaparra, cebola e azeitona",
+    "Cuscus di pesce: influência tunisiana nas duas ilhas"
+   ],
+   "dias": "6 a 8 dias: escolham uma ilha (4 a 5 dias) ou façam as duas voltando por Palermo.",
+   "base": "Dammuso em Pantelleria; centro de Lampedusa perto da Via Roma.",
+   "mover": "Voo a Palermo ou Catânia e conexão até PNL ou LMP; nas ilhas, scooter ou carro pequeno.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Não há ligação direta entre as duas ilhas: combinar exige voltar à Sicília. A praia dos Coelhos tem acesso limitado e horário fechado à noite no verão, pela desova das tartarugas.",
+   "wiki": [
+    "Pantelleria",
+    "Lampedusa"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Cala Gadir, Punta Spadillo e paredões de lava em Pantelleria; Secca di Levante e Isola dei Conigli em Lampedusa; garoupas, barracudas, tartarugas-marinhas",
+   "agua": 26
+  }
+ },
+ {
+  "name": "Cilento e Paestum",
+  "country": "Itália",
+  "lat": 40.2,
+  "lon": 15.1,
+  "fh": 2.0,
+  "tags": "cpo",
+  "hi": [
+   14,
+   14,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   8,
+   5,
+   3,
+   2,
+   2,
+   6,
+   8,
+   10,
+   11
+  ],
+  "blurb": "Templos gregos de Paestum, mussarela de búfala e a costa calma de Palinuro e Marina di Camerota.",
+  "risk": [],
+  "iata": "NAP",
+  "price": 80,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "11:16",
+   57
+  ],
+  "alias": "cilento paestum palinuro camerota castellabate",
+  "guide": {
+   "sobre": "Ao sul de Salerno, o Cilento é a Campânia sem a multidão da Costa Amalfitana: parque nacional, vilas como Castellabate e enseadas acessíveis só de barco. Paestum tem três dos templos gregos mais bem conservados do mundo.",
+   "fazer": [
+    "Templos de Paestum: Templo de Netuno e o museu com a Tumba do Mergulhador",
+    "Fazenda de búfalas: degustação de mussarela recém-feita perto de Paestum",
+    "Castellabate: vila no alto e o porto de Santa Maria",
+    "Palinuro: Gruta Azul e Cala Bianca de barco",
+    "Baia degli Infreschi: enseada protegida perto de Marina di Camerota"
+   ],
+   "comer": [
+    "Mozzarella di bufala: comam no dia, ainda morna",
+    "Fusilli cilentani: massa enrolada à mão com ragù",
+    "Alici di menaica: anchovas pescadas com rede tradicional"
+   ],
+   "dias": "5 a 6 dias: 1 em Paestum, 4 ou 5 entre Castellabate e Palinuro.",
+   "base": "Santa Maria di Castellabate, Palinuro ou Marina di Camerota.",
+   "mover": "Trem de Nápoles a Paestum (1h30); carro para a costa.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A estrada é lenta e sinuosa: contem com o dobro do tempo do mapa. Junho e setembro têm mar quente e praias vazias.",
+   "wiki": [
+    "Paestum",
+    "Cilento",
+    "Palinuro"
+   ]
+  }
+ },
+ {
+  "name": "Gargano e Ilhas Tremiti",
+  "country": "Itália",
+  "lat": 41.88,
+  "lon": 16.18,
+  "fh": 2.2,
+  "tags": "pno",
+  "hi": [
+   12,
+   13,
+   15,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   21,
+   17,
+   13
+  ],
+  "rain": [
+   8,
+   7,
+   7,
+   6,
+   4,
+   3,
+   2,
+   2,
+   5,
+   6,
+   8,
+   8
+  ],
+  "blurb": "O esporão da bota: falésias brancas, Vieste, a Foresta Umbra e o arquipélago das Tremiti.",
+  "risk": [],
+  "iata": "BRI",
+  "price": 90,
+  "eclipse": [
+   "p",
+   73,
+   0,
+   "11:17",
+   57
+  ],
+  "alias": "gargano vieste peschici tremiti",
+  "guide": {
+   "sobre": "O Gargano é um promontório de calcário branco no norte da Puglia, com praias sob falésias, grutas marinhas e uma floresta de faias no interior. De Vieste e Termoli saem barcos para as Ilhas Tremiti, reserva marinha de água transparente.",
+   "fazer": [
+    "Vieste: Pizzomunno, o monólito na praia, e o centro histórico",
+    "Grutas marinhas de barco: Grotta Campana e Arco di San Felice",
+    "Baia delle Zagare: duas agulhas de rocha diante da praia",
+    "Foresta Umbra: trilhas sob faias centenárias",
+    "Ilhas Tremiti: San Domino e snorkel em Cala delle Arene"
+   ],
+   "comer": [
+    "Troccoli: massa grossa com molho de frutos do mar",
+    "Paposcia: pão achatado recheado de Vico del Gargano",
+    "Caciocavallo podolico: queijo de vaca podolica"
+   ],
+   "dias": "5 a 6 dias: Vieste como base, 1 dia de barco nas grutas e 1 nas Tremiti.",
+   "base": "Vieste ou Peschici.",
+   "mover": "Carro de Bari (2h30); barcos para as Tremiti saem de Vieste e Termoli no verão.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Os barcos para as Tremiti são diários só de junho a setembro. Fora do verão muitos hotéis de Vieste fecham.",
+   "wiki": [
+    "Gargano",
+    "Vieste",
+    "Ilhas Tremiti"
+   ]
+  }
+ },
+ {
+  "name": "Trapani e Ilhas Égadi",
+  "country": "Itália",
+  "lat": 37.98,
+  "lon": 12.33,
+  "fh": 2.0,
+  "tags": "pmo",
+  "hi": [
+   15,
+   16,
+   17,
+   20,
+   23,
+   27,
+   30,
+   31,
+   28,
+   24,
+   20,
+   17
+  ],
+  "rain": [
+   9,
+   8,
+   6,
+   5,
+   2,
+   1,
+   0,
+   1,
+   3,
+   7,
+   8,
+   9
+  ],
+  "blurb": "Salinas e moinhos de Trapani, Erice no alto do monte e as águas transparentes de Favignana e Marettimo.",
+  "risk": [],
+  "iata": "PMO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   91,
+   0,
+   "11:13",
+   57
+  ],
+  "alias": "trapani egadi favignana levanzo marettimo erice",
+  "guide": {
+   "sobre": "O extremo oeste da Sicília tem salinas com moinhos, a vila medieval de Erice e a cuscuz de peixe que veio da África. A 30 min de barco, as Égadi formam a maior reserva marinha do Mediterrâneo: Favignana de bicicleta, Levanzo pequena e Marettimo selvagem.",
+   "fazer": [
+    "Favignana: Cala Rossa e Bue Marino de bicicleta",
+    "Marettimo: volta de barco às grutas e mergulho nas paredes",
+    "Erice: teleférico, castelo e doces de amêndoa",
+    "Salinas de Trapani e Marsala: moinhos ao pôr do sol",
+    "Reserva do Zingaro: trilha costeira até enseadas perto de San Vito Lo Capo"
+   ],
+   "comer": [
+    "Cuscus di pesce: cuscuz com caldo de peixe à moda de Trapani",
+    "Busiate al pesto trapanese: com tomate, amêndoa e alho",
+    "Genovesi de Erice: doces com creme ainda mornos"
+   ],
+   "dias": "5 a 6 dias: 2 em Trapani com Erice e salinas, 3 ou 4 nas Égadi.",
+   "base": "Centro de Trapani e Favignana.",
+   "mover": "Ônibus de Palermo a Trapani (2h) ou voo direto a Trapani (TPS) quando há; hidrofólios Liberty Lines às ilhas; bicicleta em Favignana.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Favignana em agosto é lotada: prefiram junho ou setembro. Marettimo é a melhor ilha para mergulho, com grutas e água clara.",
+   "wiki": [
+    "Trapani",
+    "Ilhas Égadi",
+    "Favignana"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Grotta del Cammello e Scoglio Galera em Marettimo, Cala Rossa e Secca del Toro em Favignana; garoupas, moreias, pradarias de posidônia, corais vermelhos",
+   "agua": 25
+  }
+ },
+ {
+  "name": "Agrigento e Scala dei Turchi",
+  "country": "Itália",
+  "lat": 37.29,
+  "lon": 13.58,
+  "fh": 2.0,
+  "tags": "cp",
+  "hi": [
+   15,
+   16,
+   17,
+   20,
+   24,
+   28,
+   31,
+   31,
+   28,
+   24,
+   20,
+   17
+  ],
+  "rain": [
+   8,
+   7,
+   6,
+   4,
+   2,
+   1,
+   0,
+   1,
+   3,
+   6,
+   7,
+   8
+  ],
+  "blurb": "Vale dos Templos gregos, a falésia branca da Scala dei Turchi e a vila de Sciacca.",
+  "risk": [],
+  "iata": "PMO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   91,
+   0,
+   "11:14",
+   58
+  ],
+  "alias": "agrigento valle dei templi scala dei turchi sciacca",
+  "guide": {
+   "sobre": "O Vale dos Templos de Agrigento reúne alguns dos templos dóricos mais completos fora da Grécia, numa colina diante do mar. Perto ficam a falésia branca da Scala dei Turchi, a vila de pescadores de Sciacca e o campo siciliano de amêndoas.",
+   "fazer": [
+    "Vale dos Templos: Templo da Concórdia ao pôr do sol ou à noite",
+    "Jardim da Kolymbethra: pomar antigo de cítricos no vale",
+    "Scala dei Turchi: falésia de marga branca sobre o mar",
+    "Sciacca: porto, termas e cerâmica",
+    "Favara: Farm Cultural Park, arte contemporânea numa vila antiga"
+   ],
+   "comer": [
+    "Arancini: bolinhos de arroz recheados",
+    "Cannoli: casquinha frita com ricota de ovelha",
+    "Couscous di Sciacca e peixe grelhado do porto"
+   ],
+   "dias": "3 a 4 dias: 1 nos templos, 1 na costa e 1 em Sciacca.",
+   "base": "San Leone ou centro de Agrigento.",
+   "mover": "Carro de Palermo (2h) ou de Catânia; ônibus entre as cidades.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A Scala dei Turchi tem acesso restrito à parte de cima por erosão: vejam de baixo pela praia. Os templos abrem à noite no verão.",
+   "wiki": [
+    "Agrigento",
+    "Vale dos Templos",
+    "Scala dei Turchi"
+   ]
+  }
+ },
+ {
+  "name": "Bérgamo e Franciacorta",
+  "country": "Itália",
+  "lat": 45.7,
+  "lon": 9.67,
+  "fh": 1.5,
+  "tags": "c",
+  "hi": [
+   7,
+   10,
+   15,
+   18,
+   23,
+   27,
+   30,
+   29,
+   24,
+   18,
+   12,
+   7
+  ],
+  "rain": [
+   6,
+   5,
+   7,
+   10,
+   11,
+   9,
+   6,
+   8,
+   7,
+   8,
+   8,
+   6
+  ],
+  "blurb": "Città Alta murada sobre a planície, funicular e a Franciacorta, terra do espumante italiano.",
+  "risk": [],
+  "iata": "BGY",
+  "price": 50,
+  "eclipse": [
+   "p",
+   61,
+   0,
+   "11:08",
+   50
+  ],
+  "alias": "bergamo citta alta franciacorta iseo",
+  "guide": {
+   "sobre": "Bérgamo tem uma cidade alta veneziana dentro de muralhas da Unesco, com praças, igrejas e a melhor polenta da Lombardia. A 30 min, a Franciacorta produz espumante de método clássico entre vinhedos e o Lago d'Iseo.",
+   "fazer": [
+    "Città Alta: Piazza Vecchia, Cappella Colleoni e Santa Maria Maggiore",
+    "Funicular a San Vigilio: vista sobre a cidade e os Alpes",
+    "Accademia Carrara: Rafael, Botticelli e Bellini",
+    "Franciacorta: degustação em cantinas como Ca' del Bosco",
+    "Lago d'Iseo: Monte Isola, a maior ilha lacustre da Europa"
+   ],
+   "comer": [
+    "Casoncelli: massa recheada com manteiga, sálvia e pancetta",
+    "Polenta taragna: polenta com queijo derretido",
+    "Stracciatella: sorvete inventado em Bérgamo, na Pasticceria La Marianna"
+   ],
+   "dias": "3 a 4 dias: 2 em Bérgamo, 1 ou 2 na Franciacorta e Iseo.",
+   "base": "Città Alta de Bérgamo.",
+   "mover": "Ônibus do aeroporto à cidade em 15 min; funicular para a Città Alta; carro para as cantinas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O aeroporto de Bérgamo tem voos baratos: dá para fazer bate e volta com bagagem de mão. Reservem degustação nas cantinas com antecedência.",
+   "wiki": [
+    "Bérgamo",
+    "Franciacorta",
+    "Lago de Iseo"
+   ]
+  }
+ },
+ {
+  "name": "Mântua e Cremona",
+  "country": "Itália",
+  "lat": 45.16,
+  "lon": 10.79,
+  "fh": 1.6,
+  "tags": "co",
+  "hi": [
+   6,
+   9,
+   14,
+   18,
+   23,
+   28,
+   30,
+   30,
+   25,
+   18,
+   11,
+   6
+  ],
+  "rain": [
+   6,
+   5,
+   6,
+   8,
+   8,
+   6,
+   4,
+   5,
+   5,
+   7,
+   7,
+   6
+  ],
+  "blurb": "Palácios dos Gonzaga em Mântua cercada de lagos e os violinos de Stradivari em Cremona.",
+  "risk": [],
+  "iata": "VRN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   62,
+   0,
+   "11:09",
+   51
+  ],
+  "alias": "mantova mantua cremona sabbioneta",
+  "guide": {
+   "sobre": "Mântua é uma cidade renascentista rodeada por três lagos, com os palácios dos Gonzaga e afrescos de Mantegna. Cremona, a 1h, é a capital mundial do violino, com dezenas de oficinas de luthiers ainda ativas.",
+   "fazer": [
+    "Palazzo Ducale de Mântua: Camera degli Sposi de Mantegna",
+    "Palazzo Te: Sala dei Giganti de Giulio Romano",
+    "Sabbioneta: cidade ideal renascentista patrimônio da Unesco",
+    "Museo del Violino de Cremona: Stradivari e audições ao vivo",
+    "Torrazzo de Cremona: subida ao campanário de tijolo mais alto da Itália"
+   ],
+   "comer": [
+    "Tortelli di zucca: massa recheada de abóbora e mostarda",
+    "Risotto alla pilota: risoto com linguiça de Mântua",
+    "Torrone de Cremona: nougat de amêndoa e mel"
+   ],
+   "dias": "3 dias: 2 em Mântua e 1 em Cremona com Sabbioneta no caminho.",
+   "base": "Centro de Mântua.",
+   "mover": "Trem de Verona a Mântua (45 min); trem ou carro a Cremona.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Reservem a Camera degli Sposi com hora marcada, o acesso é limitado. Em setembro o Festivaletteratura enche a cidade.",
+   "wiki": [
+    "Mântua",
+    "Cremona",
+    "Sabbioneta"
+   ]
+  }
+ },
+ {
+  "name": "Ravena e Ferrara",
+  "country": "Itália",
+  "lat": 44.6,
+  "lon": 11.98,
+  "fh": 1.7,
+  "tags": "co",
+  "hi": [
+   7,
+   9,
+   13,
+   17,
+   22,
+   27,
+   29,
+   29,
+   25,
+   19,
+   13,
+   8
+  ],
+  "rain": [
+   6,
+   6,
+   6,
+   8,
+   7,
+   6,
+   4,
+   5,
+   6,
+   7,
+   8,
+   7
+  ],
+  "blurb": "Mosaicos bizantinos de Ravena, a cidade renascentista de bicicleta de Ferrara e o Delta do Pó.",
+  "risk": [],
+  "iata": "BLQ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   65,
+   0,
+   "11:10",
+   52
+  ],
+  "alias": "ravenna ravena ferrara delta po",
+  "guide": {
+   "sobre": "Ravena foi capital do Império do Ocidente e guarda os mosaicos bizantinos mais bonitos do mundo em oito monumentos da Unesco. Ferrara, a 1h, é a cidade dos Este, plana, murada e feita para a bicicleta, perto das lagunas do Delta do Pó.",
+   "fazer": [
+    "Basílica de San Vitale e Mausoléu de Gala Placídia: mosaicos dourados e azul-noite",
+    "Sant'Apollinare in Classe: basílica com mosaico verde da abside",
+    "Túmulo de Dante em Ravena",
+    "Castello Estense e Palazzo dei Diamanti em Ferrara",
+    "Muralhas de Ferrara e o Delta do Pó de bicicleta: Comacchio e as valli"
+   ],
+   "comer": [
+    "Piadina romagnola: pão achatado com squacquerone e rúcula",
+    "Cappellacci di zucca: massa de abóbora de Ferrara",
+    "Salama da sugo: embutido cozido servido com purê"
+   ],
+   "dias": "3 a 4 dias: 2 em Ravena e 1 ou 2 em Ferrara com o Delta.",
+   "base": "Centro de Ravena e de Ferrara.",
+   "mover": "Trem de Bolonha a Ravena e Ferrara; bicicleta nas cidades.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Comprem o bilhete combinado dos monumentos de Ravena. Ferrara aluga bicicletas em todo canto e é plana: é o melhor jeito de rodar.",
+   "wiki": [
+    "Ravena",
+    "Ferrara"
+   ]
+  }
+ },
+ {
+  "name": "Aosta e Gran Paradiso",
+  "country": "Itália",
+  "lat": 45.6,
+  "lon": 7.3,
+  "fh": 1.4,
+  "tags": "n",
+  "hi": [
+   5,
+   9,
+   14,
+   17,
+   21,
+   26,
+   29,
+   28,
+   23,
+   16,
+   9,
+   5
+  ],
+  "rain": [
+   5,
+   4,
+   5,
+   7,
+   9,
+   7,
+   5,
+   6,
+   5,
+   6,
+   6,
+   5
+  ],
+  "blurb": "Ruínas romanas de Aosta, castelos medievais e trilhas com cabras-monteses no Gran Paradiso.",
+  "risk": [],
+  "iata": "TRN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   63,
+   0,
+   "11:05",
+   49
+  ],
+  "alias": "aosta valle d'aosta gran paradiso cogne",
+  "guide": {
+   "sobre": "O Vale de Aosta no verão é um vale alpino estreito cheio de castelos, com a cidade romana de Aosta no centro e o Mont Blanc no fim. O Gran Paradiso, primeiro parque nacional da Itália, tem trilhas fáceis com íbex e camurças.",
+   "fazer": [
+    "Aosta: Arco de Augusto, teatro romano e Porta Pretoria",
+    "Forte di Bard e castelo de Fénis",
+    "Cogne e Valnontey: trilhas no Gran Paradiso com íbex",
+    "Skyway Monte Bianco: teleférico de Courmayeur a 3.466 m",
+    "Pont d'Aël: aqueduto romano sobre uma garganta"
+   ],
+   "comer": [
+    "Fontina: queijo do vale, também na fonduta",
+    "Carbonade: cozido de carne no vinho tinto",
+    "Caffè alla valdostana: café com grappa na grolla de madeira"
+   ],
+   "dias": "4 a 5 dias: 1 em Aosta, 2 em Cogne no parque, 1 em Courmayeur.",
+   "base": "Aosta e Cogne.",
+   "mover": "Carro desde Turim (1h30) ou Genebra pelo túnel do Mont Blanc.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Junho a setembro é a melhor época para trilhas; os refúgios abrem só nesses meses. O Skyway fecha com vento: olhem a previsão.",
+   "wiki": [
+    "Aosta",
+    "Vale de Aosta",
+    "Parque Nacional do Gran Paradiso"
+   ]
+  }
+ },
+ {
+  "name": "Maremma e Argentario",
+  "country": "Itália",
+  "lat": 42.43,
+  "lon": 11.2,
+  "fh": 1.8,
+  "tags": "pno",
+  "hi": [
+   12,
+   13,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   22,
+   17,
+   13
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   7,
+   5,
+   3,
+   1,
+   3,
+   5,
+   8,
+   9,
+   8
+  ],
+  "blurb": "A Toscana do mar: termas de Saturnia, vilas no tufo como Pitigliano e o promontório do Argentario.",
+  "risk": [],
+  "iata": "FCO",
+  "price": 70,
+  "eclipse": [
+   "p",
+   71,
+   0,
+   "11:10",
+   53
+  ],
+  "alias": "maremma argentario saturnia pitigliano giglio",
+  "guide": {
+   "sobre": "A Maremma é o sul selvagem da Toscana, com parque costeiro, cavalos e vaqueiros, pinheirais e praias. Tem as cascatas termais gratuitas de Saturnia, vilas sobre rochas de tufo e o Monte Argentario, com portos chiques e a ilha de Giglio a 1h de barco.",
+   "fazer": [
+    "Cascate del Mulino em Saturnia: piscinas termais naturais a 37°",
+    "Pitigliano: vila sobre um penhasco de tufo e o bairro judeu",
+    "Parco della Maremma: trilha até a praia de Cala di Forno",
+    "Monte Argentario: Porto Ercole, Porto Santo Stefano e Cala del Gesso",
+    "Giardino dei Tarocchi: jardim de esculturas de Niki de Saint Phalle"
+   ],
+   "comer": [
+    "Acquacotta: sopa camponesa de pão, legumes e ovo",
+    "Cinghiale in umido: javali cozido no vinho",
+    "Morellino di Scansano: tinto local de sangiovese"
+   ],
+   "dias": "5 a 6 dias: 2 no interior (Saturnia, Pitigliano) e 3 na costa.",
+   "base": "Agriturismo perto de Saturnia e Porto Santo Stefano ou Orbetello.",
+   "mover": "Carro de Roma (2h) ou Florença (2h30).",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Vão às cascatas de Saturnia ao amanhecer ou à noite, quando estão vazias. Agosto é caro e lotado no Argentario.",
+   "wiki": [
+    "Maremma",
+    "Monte Argentario",
+    "Pitigliano"
+   ]
+  }
+ },
+ {
+  "name": "Merano e Vale Venosta",
+  "country": "Itália",
+  "lat": 46.67,
+  "lon": 11.16,
+  "fh": 1.6,
+  "tags": "nco",
+  "hi": [
+   6,
+   10,
+   15,
+   19,
+   23,
+   27,
+   29,
+   28,
+   24,
+   18,
+   11,
+   6
+  ],
+  "rain": [
+   3,
+   3,
+   5,
+   7,
+   10,
+   10,
+   10,
+   9,
+   7,
+   7,
+   6,
+   4
+  ],
+  "blurb": "Termas e passeios de palmeiras em Merano, castelos e trilhas entre macieiras no Tirol do Sul.",
+  "risk": [],
+  "iata": "VRN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   58,
+   0,
+   "11:10",
+   51
+  ],
+  "alias": "merano meran vinschgau val venosta sudtirol",
+  "guide": {
+   "sobre": "Merano é uma cidade de termas do tempo dos Habsburgo, protegida por montanhas e com clima ameno onde crescem palmeiras e macieiras. O Vale Venosta segue para oeste com castelos, canais de irrigação (Waalwege) e o lago de Resia com o campanário submerso.",
+   "fazer": [
+    "Jardins do Castelo Trauttmansdorff: jardins botânicos em anfiteatro",
+    "Terme Merano: piscinas internas e externas no centro",
+    "Waalweg de Marlengo ou Algund: trilhas planas pelos canais antigos",
+    "Castel Tirolo: castelo que deu nome ao Tirol",
+    "Lago di Resia: campanário saindo da água"
+   ],
+   "comer": [
+    "Speck: presunto defumado do Tirol do Sul",
+    "Knödel: bolinhos de pão com speck ou espinafre",
+    "Strudel de maçã do Vale Venosta"
+   ],
+   "dias": "4 a 5 dias: 2 ou 3 em Merano e 2 no Vale Venosta.",
+   "base": "Merano centro ou um hotel de spa em Schenna/Scena.",
+   "mover": "Trem de Bolzano a Merano e Malles; cartão de transporte de hóspede incluso em muitos hotéis.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão e italiano; inglês bom no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Lá se fala alemão e italiano, e as placas são bilíngues. Setembro e outubro têm colheita de maçã e Törggelen, a festa do vinho novo.",
+   "wiki": [
+    "Merano",
+    "Val Venosta",
+    "Castelo Trauttmansdorff"
+   ]
+  }
+ },
+ {
+  "name": "Pádua e Vicenza",
+  "country": "Itália",
+  "lat": 45.48,
+  "lon": 11.71,
+  "fh": 1.7,
+  "tags": "c",
+  "hi": [
+   7,
+   9,
+   14,
+   18,
+   23,
+   27,
+   30,
+   29,
+   25,
+   19,
+   12,
+   7
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   9,
+   9,
+   8,
+   6,
+   6,
+   6,
+   7,
+   8,
+   6
+  ],
+  "blurb": "Capela Scrovegni de Giotto em Pádua, as vilas de Palladio em Vicenza e as termas de Abano.",
+  "risk": [],
+  "iata": "VCE",
+  "price": 70,
+  "eclipse": [
+   "p",
+   61,
+   0,
+   "11:11",
+   52
+  ],
+  "alias": "padova padua vicenza palladio",
+  "guide": {
+   "sobre": "Pádua tem a Capela Scrovegni, com o ciclo de afrescos de Giotto que mudou a pintura ocidental, e uma das universidades mais antigas do mundo. Vicenza, a 20 min de trem, é a cidade de Andrea Palladio, com teatro, basílica e vilas que viraram modelo para a arquitetura do mundo todo.",
+   "fazer": [
+    "Capela Scrovegni: afrescos de Giotto, visita de 15 min com hora marcada",
+    "Palazzo della Ragione e as praças dos mercados de Pádua",
+    "Basílica de Santo Antônio e Orto Botanico de Pádua",
+    "Teatro Olimpico de Vicenza: cenário fixo em perspectiva",
+    "Villa La Rotonda e Villa Valmarana ai Nani com afrescos de Tiepolo"
+   ],
+   "comer": [
+    "Bigoli in salsa: massa grossa com molho de anchova e cebola",
+    "Baccalà alla vicentina: bacalhau cozido no leite com polenta",
+    "Spritz: nasceu no Vêneto, peçam com Select ou Aperol"
+   ],
+   "dias": "3 dias: 2 em Pádua e 1 em Vicenza, com as vilas no caminho.",
+   "base": "Centro de Pádua.",
+   "mover": "Trem de Veneza a Pádua (30 min) e Vicenza (45 min); carro só para as vilas no campo.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A Capela Scrovegni esgota: reservem com dias de antecedência. Pádua é base mais barata que Veneza e fica a meia hora de trem dela.",
+   "wiki": [
+    "Pádua",
+    "Vicenza",
+    "Capela Scrovegni"
+   ]
+  }
+ },
+ {
+  "name": "Colinas do Prosecco",
+  "country": "Itália",
+  "lat": 45.9,
+  "lon": 12.0,
+  "fh": 1.7,
+  "tags": "no",
+  "hi": [
+   7,
+   9,
+   14,
+   18,
+   23,
+   27,
+   29,
+   29,
+   24,
+   18,
+   12,
+   7
+  ],
+  "rain": [
+   7,
+   6,
+   8,
+   11,
+   11,
+   10,
+   8,
+   8,
+   7,
+   9,
+   9,
+   7
+  ],
+  "blurb": "Colinas íngremes de vinhedos da Unesco entre Valdobbiadene e Conegliano, com osterias e Asolo.",
+  "risk": [],
+  "iata": "VCE",
+  "price": 70,
+  "eclipse": [
+   "p",
+   59,
+   0,
+   "11:11",
+   52
+  ],
+  "alias": "prosecco valdobbiadene conegliano asolo treviso",
+  "guide": {
+   "sobre": "As colinas de Conegliano e Valdobbiadene, ao pé das Dolomitas, são patrimônio da Unesco por seus vinhedos em encostas muito íngremes. É uma Itália de vilas, osterias com vista e pequenas cantinas, a 1h de Veneza.",
+   "fazer": [
+    "Strada del Prosecco: estrada do vinho entre Conegliano e Valdobbiadene",
+    "Cartizze: colina do Prosecco mais valorizado, com a Osteria senz'Oste",
+    "Asolo: vila medieval chamada 'cidade dos cem horizontes'",
+    "Possagno: Gipsoteca de Canova",
+    "Treviso: canais, o Tiramisù original e o mercado de peixe"
+   ],
+   "comer": [
+    "Tiramisù: nasceu em Treviso",
+    "Spiedo: espeto de carnes assado por horas",
+    "Sopressa e radicchio de Treviso"
+   ],
+   "dias": "3 a 4 dias com carro, dormindo nas colinas.",
+   "base": "Agriturismo perto de Valdobbiadene ou Follina.",
+   "mover": "Carro desde Veneza ou Treviso; bicicleta elétrica para as colinas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Muitas cantinas pequenas pedem reserva e fecham no domingo. Setembro é a vindima e as colinas estão mais bonitas.",
+   "wiki": [
+    "Valdobbiadene",
+    "Conegliano",
+    "Asolo"
+   ]
+  }
+ },
+ {
+  "name": "Viterbo e Civita di Bagnoregio",
+  "country": "Itália",
+  "lat": 42.6,
+  "lon": 12.1,
+  "fh": 1.8,
+  "tags": "cno",
+  "hi": [
+   11,
+   12,
+   15,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   21,
+   15,
+   11
+  ],
+  "rain": [
+   8,
+   7,
+   7,
+   8,
+   6,
+   4,
+   2,
+   3,
+   5,
+   8,
+   9,
+   9
+  ],
+  "blurb": "A vila que morre sobre um penhasco, o bairro medieval de Viterbo, termas e o Duomo de Orvieto.",
+  "risk": [],
+  "iata": "FCO",
+  "price": 70,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "11:11",
+   53
+  ],
+  "alias": "viterbo civita bagnoregio tuscia orvieto bolsena bomarzo",
+  "guide": {
+   "sobre": "A Tuscia, ao norte de Roma, é terra etrusca de lagos vulcânicos, vilas sobre tufo e termas quentes, pouco conhecida de estrangeiros. Civita di Bagnoregio fica isolada no alto de um penhasco que se desfaz, ligada só por uma ponte de pedestres.",
+   "fazer": [
+    "Civita di Bagnoregio: ponte de pedestres e a vila no penhasco",
+    "Viterbo: bairro San Pellegrino e Palazzo dei Papi",
+    "Parque dos Monstros de Bomarzo: esculturas gigantes de pedra do século XVI",
+    "Lago di Bolsena: vilas, praias de lago e o barco à ilha Bisentina",
+    "Orvieto: fachada do Duomo e a cidade subterrânea"
+   ],
+   "comer": [
+    "Acquacotta e lombrichelli: massa grossa caseira",
+    "Coregone do lago de Bolsena grelhado",
+    "Vinho Est! Est!! Est!!! de Montefiascone"
+   ],
+   "dias": "3 a 4 dias: base em Viterbo, um dia em Civita e Bomarzo, um em Bolsena e Orvieto.",
+   "base": "Viterbo ou um agriturismo no lago de Bolsena.",
+   "mover": "Carro de Roma (1h30); trem Roma-Orvieto para quem não dirige.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Vão a Civita cedo ou ao entardecer, quando os grupos saem; o ingresso da ponte é pago. As Terme dei Papi em Viterbo e as piscinas livres do Bullicame são boas no inverno.",
+   "wiki": [
+    "Viterbo",
+    "Civita di Bagnoregio",
+    "Orvieto"
+   ]
+  }
+ },
+ {
+  "name": "Ponza e Circeo",
+  "country": "Itália",
+  "lat": 40.9,
+  "lon": 12.96,
+  "fh": 1.8,
+  "tags": "pno",
+  "hi": [
+   13,
+   14,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   23,
+   18,
+   14
+  ],
+  "rain": [
+   8,
+   8,
+   7,
+   7,
+   5,
+   3,
+   1,
+   2,
+   5,
+   7,
+   9,
+   9
+  ],
+  "blurb": "Ilha de falésias e enseadas de barco que os romanos guardam para si, e as praias do Monte Circeo.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "FCO",
+  "price": 70,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "11:13",
+   55
+  ],
+  "alias": "ponza circeo sabaudia ventotene palmarola",
+  "guide": {
+   "sobre": "Ponza é uma ilha do Lácio de falésias brancas e amarelas, porto colorido e enseadas que se visitam de barco, quase sem turismo estrangeiro. No continente, o Monte Circeo e as dunas de Sabaudia completam a viagem com praias longas e parque nacional.",
+   "fazer": [
+    "Volta de barco em Ponza: Chiaia di Luna, piscinas naturais e grotões",
+    "Palmarola: ilha vizinha desabitada de rocha vulcânica",
+    "Ventotene: ilha pequena com porto romano escavado na rocha",
+    "Sabaudia: dunas e praia diante do lago",
+    "Monte Circeo: trilha ao topo e a Gruta da Maga Circe"
+   ],
+   "comer": [
+    "Spaghetti con i ricci: com ouriço-do-mar",
+    "Totani ripieni: lulas recheadas de Ponza",
+    "Mozzarella de búfala de Fondi e Latina"
+   ],
+   "dias": "4 a 5 dias: 3 em Ponza com barco, 1 ou 2 em Sabaudia ou San Felice Circeo.",
+   "base": "Porto de Ponza e San Felice Circeo.",
+   "mover": "Trem ou carro de Roma a Terracina ou Formia (1h30) e ferry a Ponza; na ilha, scooter e barco.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo, fraco no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Aluguem um gommone (bote) sem habilitação para rodar a ilha. Em agosto Ponza lota com romanos; fora do verão quase tudo fecha.",
+   "wiki": [
+    "Ponza",
+    "Monte Circeo",
+    "Sabaudia"
+   ]
+  }
+ },
+ {
+  "name": "Genebra e Lausanne",
+  "country": "Suíça",
+  "lat": 46.35,
+  "lon": 6.4,
+  "fh": 1.3,
+  "tags": "cn",
+  "hi": [
+   5,
+   7,
+   12,
+   16,
+   20,
+   24,
+   27,
+   26,
+   21,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   10,
+   12,
+   10,
+   8,
+   9,
+   8,
+   10,
+   10,
+   10
+  ],
+  "blurb": "Jet d'Eau e cidade velha de Genebra, Lausanne em ladeiras e os vinhedos em terraços de Lavaux sobre o lago.",
+  "risk": [],
+  "iata": "GVA",
+  "price": 80,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:05",
+   47
+  ],
+  "alias": "geneva geneve lausanne lavaux montreux chillon",
+  "guide": {
+   "sobre": "Genebra é cidade internacional, com a ONU, a Cruz Vermelha e uma cidade velha no alto sobre o Lago Léman. Seguindo a margem, Lausanne sobe em ladeiras até a catedral, e Lavaux e Montreux têm vinhedos em terraços da Unesco e o Castelo de Chillon na água.",
+   "fazer": [
+    "Jet d'Eau e Bains des Pâquis: o jato de 140 m e banho de lago com fondue no inverno",
+    "Cidade velha de Genebra: Catedral de São Pedro e o Muro dos Reformadores",
+    "CERN: centro de visitantes e exposição gratuita",
+    "Lavaux: trilha entre Lutry e Saint-Saphorin com degustação de chasselas",
+    "Castelo de Chillon e o cais de Montreux com a estátua de Freddie Mercury"
+   ],
+   "comer": [
+    "Fondue moitié-moitié: gruyère e vacherin fribourgeois",
+    "Filets de perche: filés de perca do lago com fritas",
+    "Malakoff: bolinho de queijo frito do Vaud"
+   ],
+   "dias": "4 dias: 2 em Genebra, 1 em Lausanne, 1 em Lavaux e Montreux.",
+   "base": "Pâquis ou cidade velha em Genebra, ou Ouchy em Lausanne.",
+   "mover": "Trens frequentes ao longo do lago (Genebra-Lausanne 40 min) e barcos CGN de pás.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Francês; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Hotéis em Genebra e Lausanne dão cartão de transporte grátis: peçam no check-in. Suíça é cara: almoço de menu do dia e supermercados Coop e Migros ajudam.",
+   "wiki": [
+    "Genebra",
+    "Lausana",
+    "Lavaux"
+   ]
+  }
+ },
+ {
+  "name": "Berna e Interlaken",
+  "country": "Suíça",
+  "lat": 46.82,
+  "lon": 7.65,
+  "fh": 1.6,
+  "tags": "cn",
+  "hi": [
+   3,
+   5,
+   10,
+   14,
+   18,
+   22,
+   24,
+   24,
+   19,
+   14,
+   8,
+   4
+  ],
+  "rain": [
+   10,
+   10,
+   11,
+   12,
+   13,
+   12,
+   12,
+   11,
+   9,
+   10,
+   10,
+   10
+  ],
+  "blurb": "Capital medieval de arcadas e rio verde para nadar, e Interlaken entre dois lagos turquesa sob a Jungfrau.",
+  "risk": [],
+  "iata": "ZRH",
+  "price": 100,
+  "eclipse": [
+   "p",
+   57,
+   0,
+   "11:06",
+   48
+  ],
+  "alias": "bern berne interlaken thun brienz iseltwald",
+  "guide": {
+   "sobre": "Berna é uma capital pequena, com 6 km de arcadas medievais da Unesco e o rio Aare onde os moradores nadam no verão. Interlaken, a 50 min, fica entre os lagos de Thun e Brienz e é a porta para os Alpes do Oberland bernês.",
+   "fazer": [
+    "Altstadt de Berna: Zytglogge, arcadas e o Münster",
+    "Nadar no Aare: entrar no Marzili e deixar a correnteza levar",
+    "Barco no Lago de Brienz: Iseltwald e as Cataratas de Giessbach",
+    "Harder Kulm: funicular de Interlaken com vista para Eiger, Mönch e Jungfrau",
+    "Schynige Platte: trem de cremalheira antigo e jardim alpino"
+   ],
+   "comer": [
+    "Berner Platte: travessa de carnes e linguiças com chucrute",
+    "Rösti: batata ralada dourada",
+    "Meringues de Meiringen com chantilly"
+   ],
+   "dias": "4 a 5 dias: 2 em Berna e 2 ou 3 em Interlaken.",
+   "base": "Cidade velha de Berna e Interlaken ou Iseltwald.",
+   "mover": "Trem SBB; o Swiss Travel Pass ou o Half Fare Card compensam com vários passeios.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Alemão suíço; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Nadar no Aare só para quem nada bem: saiam nas escadas marcadas. Junho a setembro é a época, com barcos dos lagos em operação completa.",
+   "wiki": [
+    "Berna",
+    "Interlaken",
+    "Lago de Brienz"
+   ]
+  }
+ },
+ {
+  "name": "Basileia",
+  "country": "Suíça",
+  "lat": 47.56,
+  "lon": 7.59,
+  "fh": 1.5,
+  "tags": "co",
+  "hi": [
+   5,
+   7,
+   12,
+   16,
+   20,
+   24,
+   26,
+   25,
+   21,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   10,
+   11,
+   10,
+   10,
+   9,
+   8,
+   9,
+   9,
+   10
+  ],
+  "blurb": "Cidade de museus de arte e arquitetura, nado no Reno com bolsa-peixe e três países num dia.",
+  "risk": [],
+  "iata": "BSL",
+  "price": 80,
+  "eclipse": [
+   "p",
+   54,
+   0,
+   "11:06",
+   47
+  ],
+  "alias": "basel bale basle vitra",
+  "guide": {
+   "sobre": "Basileia tem a maior densidade de museus da Suíça, com a Fondation Beyeler e o Kunstmuseum, e arquitetura de Herzog e de Meuron e Zaha Hadid no Vitra Campus. No verão, a cidade inteira desce o Reno boiando com a Wickelfisch, a bolsa impermeável em forma de peixe.",
+   "fazer": [
+    "Rheinschwimmen: boiar no Reno do Museu Tinguely até a Johanniterbrücke",
+    "Fondation Beyeler: Monet, Giacometti e o parque de Renzo Piano",
+    "Kunstmuseum Basel: Holbein a Picasso",
+    "Vitra Campus em Weil am Rhein: design e arquitetura, já na Alemanha",
+    "Cidade velha: Rathaus vermelho, Münster e a balsa de corda no Reno"
+   ],
+   "comer": [
+    "Basler Läckerli: biscoito de mel e especiarias",
+    "Mehlsuppe: sopa de farinha tostada do Carnaval",
+    "Salsicha grelhada no quiosque da beira do Reno"
+   ],
+   "dias": "2 a 3 dias, com um dia no Vitra e Colmar se quiserem.",
+   "base": "Grossbasel perto do Münster ou Kleinbasel na beira do rio.",
+   "mover": "Bonde com o BaselCard gratuito dado pelo hotel; tudo a pé ou de bicicleta.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Alemão suíço; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "A Art Basel, em junho, triplica os preços dos hotéis. O Fasnacht, o carnaval de Basileia, começa às 4h da segunda após a Quarta-feira de Cinzas.",
+   "wiki": [
+    "Basileia",
+    "Fondation Beyeler"
+   ]
+  }
+ },
+ {
+  "name": "Appenzell e St. Gallen",
+  "country": "Suíça",
+  "lat": 47.33,
+  "lon": 9.41,
+  "fh": 1.6,
+  "tags": "no",
+  "hi": [
+   2,
+   4,
+   8,
+   12,
+   17,
+   20,
+   22,
+   22,
+   18,
+   13,
+   7,
+   3
+  ],
+  "rain": [
+   11,
+   10,
+   12,
+   12,
+   14,
+   14,
+   14,
+   13,
+   10,
+   10,
+   11,
+   11
+  ],
+  "blurb": "Biblioteca barroca de St. Gallen, vilas pintadas e trilhas ao Seealpsee e ao Äscher no Alpstein.",
+  "risk": [],
+  "iata": "ZRH",
+  "price": 100,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "11:08",
+   49
+  ],
+  "alias": "appenzell st gallen sankt gallen ebenalp aescher alpstein",
+  "guide": {
+   "sobre": "A Suíça mais tradicional: Appenzell tem casas de fachada pintada, queijo forte e pastores de trajes coloridos. As montanhas do Alpstein guardam o restaurante Äscher colado no penhasco, e St. Gallen tem uma das bibliotecas mais bonitas do mundo.",
+   "fazer": [
+    "Biblioteca da Abadia de St. Gallen: sala barroca de pantufas, patrimônio da Unesco",
+    "Vila de Appenzell: Hauptgasse de fachadas pintadas",
+    "Ebenalp e Wildkirchli: teleférico, cavernas e o Berggasthaus Äscher",
+    "Seealpsee: lago alpino e trilha a partir de Wasserauen",
+    "Säntis: teleférico ao pico de 2.502 m com vista de seis países"
+   ],
+   "comer": [
+    "Appenzeller: queijo curado com salmoura de ervas secreta",
+    "Chäshörnli: massa com queijo e cebola frita",
+    "Siedwurst e Bratwurst de St. Gallen, sem mostarda"
+   ],
+   "dias": "3 a 4 dias: 1 em St. Gallen, 2 ou 3 em Appenzell com trilhas.",
+   "base": "Vila de Appenzell ou Weissbad.",
+   "mover": "Trem de Zurique a St. Gallen (1h) e trem da Appenzeller Bahnen; teleféricos.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Alemão suíço; inglês razoável.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "As trilhas do Alpstein e o Äscher funcionam de maio a outubro. A Landsgemeinde, votação a céu aberto, é no último domingo de abril.",
+   "wiki": [
+    "Appenzell",
+    "São Galo (Suíça)",
+    "Säntis"
+   ]
+  }
+ },
+ {
+  "name": "Vale Verzasca e Maggia",
+  "country": "Suíça",
+  "lat": 46.25,
+  "lon": 8.75,
+  "fh": 1.5,
+  "tags": "no",
+  "hi": [
+   8,
+   10,
+   14,
+   17,
+   21,
+   25,
+   28,
+   27,
+   23,
+   17,
+   12,
+   8
+  ],
+  "rain": [
+   5,
+   5,
+   7,
+   10,
+   13,
+   11,
+   9,
+   10,
+   8,
+   9,
+   8,
+   6
+  ],
+  "blurb": "A Suíça italiana: rios verde-esmeralda para nadar, pontes de pedra e vilas de granito acima de Locarno.",
+  "risk": [],
+  "iata": "MXP",
+  "price": 60,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:07",
+   49
+  ],
+  "alias": "ticino verzasca maggia locarno lavertezzo foroglio",
+  "guide": {
+   "sobre": "No Ticino, os vales acima de Locarno têm rios de água verde-esmeralda sobre granito polido, vilas de pedra (rustici) e cachoeiras. É uma Suíça mediterrânea, onde se fala italiano e se come polenta em grotti à sombra de castanheiras.",
+   "fazer": [
+    "Lavertezzo: Ponte dei Salti e piscinas naturais no Verzasca",
+    "Barragem do Verzasca: o salto de bungee do filme 007 GoldenEye",
+    "Foroglio: cachoeira de 110 m sobre a vila no Val Bavona",
+    "Chiesa di San Giovanni Battista em Mogno, de Mario Botta",
+    "Locarno e Ascona: Madonna del Sasso e o calçadão do lago"
+   ],
+   "comer": [
+    "Polenta e brasato no grotto",
+    "Formaggini e salumi ticinesi",
+    "Merlot del Ticino e a sobremesa de castanhas"
+   ],
+   "dias": "4 dias: base em Locarno ou num rustico no vale.",
+   "base": "Locarno, Ascona ou um rustico em Sonogno ou Cevio.",
+   "mover": "Trem de Milão Malpensa (via Bellinzona) a Locarno; ônibus postal amarelo nos vales.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Italiano; inglês bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "O Verzasca é traiçoeiro: correnteza e água gelada matam turistas todo verão, nadem só em poças calmas. Em agosto o estacionamento de Lavertezzo lota.",
+   "wiki": [
+    "Vale Verzasca",
+    "Vale Maggia",
+    "Locarno"
+   ]
+  }
+ },
+ {
+  "name": "Aletsch e Valais",
+  "country": "Suíça",
+  "lat": 46.38,
+  "lon": 8.05,
+  "fh": 1.6,
+  "tags": "no",
+  "hi": [
+   0,
+   0,
+   3,
+   6,
+   10,
+   14,
+   17,
+   17,
+   13,
+   9,
+   3,
+   0
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   9,
+   11,
+   11,
+   10,
+   10,
+   8,
+   8,
+   9,
+   9
+  ],
+  "blurb": "O maior glaciar dos Alpes visto de cima, vilas sem carros em Riederalp e Bettmeralp e as termas de Leukerbad.",
+  "risk": [],
+  "iata": "GVA",
+  "price": 80,
+  "eclipse": [
+   "p",
+   59,
+   0,
+   "11:06",
+   49
+  ],
+  "alias": "aletsch riederalp bettmeralp eggishorn valais wallis brig leukerbad",
+  "guide": {
+   "sobre": "O glaciar de Aletsch tem 20 km de gelo e é patrimônio da Unesco, visto de mirantes acessíveis por teleférico. As vilas sem carros de Riederalp e Bettmeralp ficam num balcão a 1.900 m sobre o vale do Ródano.",
+   "fazer": [
+    "Eggishorn: teleférico ao mirante a 2.869 m sobre o glaciar",
+    "Trilha Aletschwald: floresta de pinheiros antigos à beira do gelo",
+    "Ponte suspensa de Riederfurka a Belalp sobre a garganta do Massa",
+    "Bettmersee e Blausee: lagos alpinos com o Matterhorn ao longe",
+    "Leukerbad: piscinas termais ao ar livre sob paredões"
+   ],
+   "comer": [
+    "Raclette do Valais: queijo derretido raspado sobre batata",
+    "Cholera: torta de batata, alho-poró, queijo e maçã",
+    "Vinho Fendant e Petite Arvine do Valais"
+   ],
+   "dias": "4 a 5 dias: 3 em Riederalp ou Bettmeralp, 1 ou 2 em Leukerbad.",
+   "base": "Riederalp ou Bettmeralp.",
+   "mover": "Trem até Brig ou Mörel e teleférico às vilas; tudo sem carro.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Alemão suíço; inglês bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "A temporada de verão vai de meados de junho a meados de outubro. Não caminhem sobre o glaciar sem guia: há fendas escondidas.",
+   "wiki": [
+    "Glaciar de Aletsch",
+    "Riederalp",
+    "Leukerbad"
+   ]
+  }
+ },
+ {
+  "name": "Liechtenstein e Vorarlberg",
+  "country": "Liechtenstein e Áustria",
+  "lat": 47.3,
+  "lon": 9.7,
+  "fh": 1.6,
+  "tags": "cno",
+  "hi": [
+   4,
+   7,
+   12,
+   16,
+   20,
+   23,
+   25,
+   24,
+   20,
+   15,
+   9,
+   4
+  ],
+  "rain": [
+   9,
+   9,
+   10,
+   10,
+   13,
+   14,
+   14,
+   13,
+   10,
+   9,
+   9,
+   10
+  ],
+  "blurb": "Principado minúsculo com castelo e vinhedos, e o Bregenzerwald de arquitetura em madeira e queijo.",
+  "risk": [],
+  "iata": "ZRH",
+  "price": 100,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "11:08",
+   49
+  ],
+  "alias": "liechtenstein vaduz vorarlberg bregenz bregenzerwald",
+  "guide": {
+   "sobre": "Liechtenstein é o sexto menor país do mundo: Vaduz tem castelo do príncipe, museus de arte e vinhedos, e dá para atravessar o país a pé num dia. Do outro lado do Reno, o Vorarlberg austríaco tem o Lago de Constança em Bregenz e o Bregenzerwald, vales com arquitetura contemporânea em madeira e queijarias.",
+   "fazer": [
+    "Vaduz: Kunstmuseum, Castelo de Vaduz e as Hofkellerei do príncipe",
+    "Liechtenstein-Weg: trilha de 75 km pelas 11 comunas, em trechos",
+    "Malbun: vila alpina e o Parque das Aves de Rapina",
+    "Festival de Bregenz: ópera no palco flutuante do Lago de Constança",
+    "Bregenzerwald: Werkraum Haus em Andelsbuch e paradas de ônibus de arquitetos em Krumbach"
+   ],
+   "comer": [
+    "Käsknöpfle: massinha com queijo e cebola frita",
+    "Ribel: farofa de milho com compota, de Liechtenstein",
+    "Bergkäse do Bregenzerwald"
+   ],
+   "dias": "4 dias: 1 em Liechtenstein, 1 em Bregenz, 2 no Bregenzerwald.",
+   "base": "Vaduz e Schwarzenberg ou Bezau no Bregenzerwald.",
+   "mover": "Trem de Zurique a Sargans e ônibus a Vaduz (1h30); carro facilita o Bregenzerwald.",
+   "moeda": "Franco suíço (CHF) e euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Liechtenstein usa o franco suíço e o Vorarlberg o euro. O Festival de Bregenz é de meados de julho a agosto e esgota cedo.",
+   "wiki": [
+    "Liechtenstein",
+    "Vaduz",
+    "Bregenzerwald"
+   ]
+  }
+ },
+ {
+  "name": "Graz e Estíria",
+  "country": "Áustria",
+  "lat": 47.07,
+  "lon": 15.44,
+  "fh": 2.4,
+  "tags": "cno",
+  "hi": [
+   3,
+   6,
+   11,
+   16,
+   21,
+   24,
+   26,
+   26,
+   21,
+   15,
+   8,
+   3
+  ],
+  "rain": [
+   6,
+   6,
+   8,
+   9,
+   11,
+   12,
+   12,
+   10,
+   8,
+   7,
+   8,
+   7
+  ],
+  "blurb": "Telhados vermelhos e arquitetura ousada em Graz, e a estrada do vinho do sul da Estíria, a Toscana austríaca.",
+  "risk": [],
+  "iata": "VIE",
+  "price": 90,
+  "eclipse": [
+   "p",
+   51,
+   0,
+   "11:15",
+   53
+  ],
+  "alias": "graz styria steiermark sudsteiermark",
+  "guide": {
+   "sobre": "Graz é a segunda cidade da Áustria, universitária, com centro histórico da Unesco, o Kunsthaus em forma de bolha e a ilha flutuante no rio Mur. Ao sul, a Südsteiermark tem colinas íngremes de vinhedos, buschenschank (tavernas de produtor) e óleo de semente de abóbora.",
+   "fazer": [
+    "Schlossberg: subida de funicular ou elevador na rocha até a Torre do Relógio",
+    "Kunsthaus Graz e Murinsel: o 'alien amigável' e a ilha no rio",
+    "Palácio Eggenberg: salas barrocas e pavões no jardim",
+    "Südsteirische Weinstrasse: vinhedos de sauvignon blanc e buschenschank",
+    "Riegersburg: castelo sobre vulcão extinto e a fábrica de chocolate Zotter"
+   ],
+   "comer": [
+    "Kürbiskernöl: óleo verde de semente de abóbora na salada",
+    "Steirisches Backhendl: frango empanado frito",
+    "Brettljause: tábua de frios e pastas na taverna do vinho"
+   ],
+   "dias": "4 a 5 dias: 2 em Graz e 2 ou 3 na estrada do vinho.",
+   "base": "Centro de Graz e um hotel de vinícola perto de Gamlitz ou Leutschach.",
+   "mover": "Voo a Viena e trem a Graz (2h30), ou conexão direta a Graz; carro para os vinhedos.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Setembro e outubro são a época do Sturm, o vinho em fermentação, e das tavernas cheias. Muitas buschenschank só abrem em dias fixos: confiram antes.",
+   "wiki": [
+    "Graz",
+    "Estíria",
+    "Riegersburg"
+   ]
+  }
+ },
+ {
+  "name": "Wachau",
+  "country": "Áustria",
+  "lat": 48.36,
+  "lon": 15.45,
+  "fh": 2.3,
+  "tags": "cno",
+  "hi": [
+   2,
+   5,
+   10,
+   16,
+   21,
+   24,
+   26,
+   26,
+   21,
+   15,
+   8,
+   3
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   7,
+   8,
+   9,
+   9,
+   8,
+   6,
+   6,
+   7,
+   7
+  ],
+  "blurb": "Vale do Danúbio de vinhedos e damasqueiros, a abadia de Melk e Dürnstein, a 1h de Viena.",
+  "risk": [],
+  "iata": "VIE",
+  "price": 90,
+  "eclipse": [
+   "p",
+   47,
+   0,
+   "11:16",
+   52
+  ],
+  "alias": "wachau melk durnstein krems danube danubio",
+  "guide": {
+   "sobre": "O Wachau é o trecho mais bonito do Danúbio, entre Melk e Krems, patrimônio da Unesco, com vinhedos em terraços, damasqueiros e vilas medievais. É perfeito de bicicleta ou barco, com tavernas (Heurigen) de grüner veltliner e riesling.",
+   "fazer": [
+    "Abadia de Melk: biblioteca barroca e igreja dourada sobre o rio",
+    "Dürnstein: ruínas do castelo onde Ricardo Coração de Leão ficou preso",
+    "Ciclovia do Danúbio: de Melk a Krems pelos vinhedos",
+    "Barco da DDSG entre Melk e Krems",
+    "Krems e Stein: Kunsthalle e as cantinas da cidade velha"
+   ],
+   "comer": [
+    "Wachauer Marillenknödel: bolinho de damasco",
+    "Grüner Veltliner e riesling Smaragd",
+    "Wachauer Laberl: pão de centeio local"
+   ],
+   "dias": "3 dias: base em Dürnstein ou Spitz, um dia de bicicleta e um de barco.",
+   "base": "Dürnstein, Spitz ou Weissenkirchen.",
+   "mover": "Trem de Viena a Krems ou Melk (1h); bicicleta alugada e devolvida em outra cidade.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Abril tem os damasqueiros em flor e setembro a vindima. Barcos e muitos Heurigen funcionam só de abril a outubro.",
+   "wiki": [
+    "Wachau",
+    "Abadia de Melk",
+    "Dürnstein"
+   ]
+  }
+ },
+ {
+  "name": "Caríntia e Wörthersee",
+  "country": "Áustria",
+  "lat": 46.62,
+  "lon": 14.15,
+  "fh": 2.0,
+  "tags": "pno",
+  "hi": [
+   1,
+   5,
+   11,
+   15,
+   20,
+   24,
+   26,
+   26,
+   21,
+   14,
+   7,
+   1
+  ],
+  "rain": [
+   5,
+   5,
+   7,
+   10,
+   12,
+   13,
+   12,
+   11,
+   8,
+   8,
+   9,
+   7
+  ],
+  "blurb": "Lagos alpinos quentes para nadar, Pyramidenkogel e a capela de Maria Wörth, entre a Áustria e a Eslovênia.",
+  "risk": [],
+  "iata": "TRS",
+  "price": 120,
+  "eclipse": [
+   "p",
+   53,
+   0,
+   "11:14",
+   52
+  ],
+  "alias": "karnten carinthia worthersee klagenfurt velden weissensee",
+  "guide": {
+   "sobre": "A Caríntia é o sul ensolarado da Áustria, com lagos de água limpa que chegam a 27° no verão, cercados de montanhas. O Wörthersee tem vilas de verão Belle Époque como Velden e Pörtschach, e o Weissensee e o Faaker See são mais calmos.",
+   "fazer": [
+    "Maria Wörth: igreja numa península do Wörthersee",
+    "Pyramidenkogel: torre de madeira com escorregador de 120 m",
+    "Velden e Pörtschach: banho de lago e calçadão",
+    "Weissensee: lago sem lanchas a motor para nadar e fazer SUP",
+    "Garganta Tscheppaschlucht e Burg Hochosterwitz"
+   ],
+   "comer": [
+    "Kärntner Kasnudeln: pastéis recheados de queijo e hortelã",
+    "Reindling: bolo de canela e passas",
+    "Peixe do lago defumado"
+   ],
+   "dias": "4 a 5 dias: base no Wörthersee com um dia no Weissensee.",
+   "base": "Velden, Pörtschach ou Klagenfurt.",
+   "mover": "Voo a Trieste ou Liubliana e carro (2h e 1h); trem e barcos no lago.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Julho e agosto são a temporada de banho; em junho a água ainda está fria. Vignette de estrada obrigatória na Áustria e na Eslovênia.",
+   "wiki": [
+    "Wörthersee",
+    "Klagenfurt",
+    "Weissensee"
+   ]
+  }
+ },
+ {
+  "name": "Grossglockner e Hohe Tauern",
+  "country": "Áustria",
+  "lat": 47.05,
+  "lon": 12.84,
+  "fh": 2.0,
+  "tags": "no",
+  "hi": [
+   0,
+   2,
+   6,
+   10,
+   15,
+   19,
+   21,
+   21,
+   17,
+   12,
+   5,
+   0
+  ],
+  "rain": [
+   8,
+   7,
+   9,
+   10,
+   13,
+   15,
+   15,
+   14,
+   10,
+   9,
+   9,
+   9
+  ],
+  "blurb": "A estrada alpina mais bonita da Áustria até o glaciar Pasterze, cachoeiras de Krimml e marmotas.",
+  "risk": [],
+  "iata": "MUC",
+  "price": 100,
+  "eclipse": [
+   "p",
+   54,
+   0,
+   "11:12",
+   51
+  ],
+  "alias": "grossglockner hohe tauern heiligenblut krimml pasterze",
+  "guide": {
+   "sobre": "O Grossglockner, montanha mais alta da Áustria com 3.798 m, é o centro do Parque Nacional Hohe Tauern, o maior dos Alpes. A estrada alpina de 48 km sobe em curvas até o glaciar Pasterze, e o parque tem as cachoeiras de Krimml, com 380 m.",
+   "fazer": [
+    "Grossglockner Hochalpenstrasse: estrada panorâmica de 36 curvas",
+    "Kaiser-Franz-Josefs-Höhe: mirante do glaciar Pasterze e marmotas",
+    "Cachoeiras de Krimml: trilha pelas três quedas",
+    "Heiligenblut: igreja de torre fina diante do Grossglockner",
+    "Lienz e Dolomitas de Lienz: cidade de Tirol Oriental"
+   ],
+   "comer": [
+    "Kaspressknödel: bolinho de queijo frito em caldo",
+    "Pinzgauer Bladln: pão frito com chucrute",
+    "Tiroler Gröstl: batata, carne e ovo frito"
+   ],
+   "dias": "4 a 5 dias: Heiligenblut ou Lienz como base, um dia na estrada, um em Krimml.",
+   "base": "Heiligenblut, Lienz ou Zell am See.",
+   "mover": "Carro indispensável; a estrada tem pedágio.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A estrada do Grossglockner abre só de maio a início de novembro e pode fechar com neve até em junho. Saiam cedo: depois das 10h os mirantes lotam.",
+   "wiki": [
+    "Grossglockner",
+    "Parque Nacional Hohe Tauern",
+    "Cachoeiras de Krimml"
+   ]
+  }
+ },
+ {
+  "name": "Bled e Bohinj",
+  "country": "Eslovênia",
+  "lat": 46.33,
+  "lon": 14.0,
+  "fh": 2.0,
+  "tags": "n",
+  "hi": [
+   3,
+   6,
+   10,
+   14,
+   19,
+   23,
+   25,
+   25,
+   20,
+   15,
+   9,
+   4
+  ],
+  "rain": [
+   10,
+   9,
+   11,
+   14,
+   15,
+   14,
+   12,
+   12,
+   11,
+   12,
+   13,
+   12
+  ],
+  "blurb": "Igreja numa ilha do Lago de Bled, garganta Vintgar e o selvagem Lago de Bohinj no Parque do Triglav.",
+  "risk": [],
+  "iata": "TRS",
+  "price": 120,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "11:13",
+   52
+  ],
+  "alias": "bled bohinj vintgar triglav",
+  "guide": {
+   "sobre": "O Lago de Bled, com uma igreja na ilha e um castelo sobre o penhasco, é o cartão-postal da Eslovênia. A 30 min, o Lago de Bohinj fica dentro do Parque Nacional do Triglav e é maior, mais selvagem e cercado de montanhas.",
+   "fazer": [
+    "Ilha de Bled: barco pletna e o sino dos desejos",
+    "Castelo de Bled: vista do lago e a gráfica antiga",
+    "Garganta Vintgar: passarelas de madeira sobre o rio Radovna",
+    "Lago de Bohinj: nado, caiaque e teleférico do Vogel",
+    "Cachoeira Savica e Mostnica: trilhas a partir de Bohinj"
+   ],
+   "comer": [
+    "Kremšnita: torta de creme de Bled",
+    "Truta do Soča ou de Bohinj grelhada",
+    "Štruklji: rolinhos de massa recheados"
+   ],
+   "dias": "4 dias: 2 em Bled e 2 em Bohinj.",
+   "base": "Bled e Ribčev Laz ou Stara Fužina em Bohinj.",
+   "mover": "Voo a Trieste ou Liubliana e ônibus ou carro (1h a 2h); ônibus Bled-Bohinj.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Esloveno; inglês muito bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Vintgar exige ingresso com horário no verão: comprem online. Subam ao mirante Ojstrica ao amanhecer para a foto clássica de Bled.",
+   "wiki": [
+    "Bled",
+    "Lago Bohinj",
+    "Parque Nacional do Triglav"
+   ]
+  }
+ },
+ {
+  "name": "Piran",
+  "country": "Eslovênia",
+  "lat": 45.53,
+  "lon": 13.57,
+  "fh": 2.0,
+  "tags": "cpo",
+  "hi": [
+   9,
+   10,
+   13,
+   17,
+   22,
+   26,
+   29,
+   29,
+   24,
+   19,
+   14,
+   10
+  ],
+  "rain": [
+   7,
+   6,
+   7,
+   9,
+   9,
+   9,
+   6,
+   7,
+   8,
+   9,
+   10,
+   8
+  ],
+  "blurb": "Cidade veneziana numa península do Adriático, salinas de Sečovlje e as cavernas de Škocjan a 40 min.",
+  "risk": [],
+  "iata": "TRS",
+  "price": 120,
+  "eclipse": [
+   "p",
+   57,
+   0,
+   "11:13",
+   53
+  ],
+  "alias": "piran pirano portoroz skocjan secovlje",
+  "guide": {
+   "sobre": "Piran é uma pequena cidade veneziana de ruas estreitas numa ponta de terra sobre o Adriático, em um litoral esloveno de só 47 km. Perto há salinas ainda em uso, as cavernas de Škocjan com um cânion subterrâneo e Trieste a 40 min.",
+   "fazer": [
+    "Praça Tartini e as muralhas: vista sobre os telhados e o golfo",
+    "Igreja de São Jorge: campanário à moda do de Veneza",
+    "Salinas de Sečovlje: parque natural e spa de lama",
+    "Cavernas de Škocjan: ponte sobre o rio subterrâneo, patrimônio da Unesco",
+    "Strunjan: falésia e praia de reserva natural"
+   ],
+   "comer": [
+    "Peixe grelhado com acelga e batata: na orla de Piran",
+    "Fuži com trufa da Ístria",
+    "Flor de sal de Piran"
+   ],
+   "dias": "3 a 4 dias: 2 em Piran, 1 nas cavernas e 1 em Trieste ou Ístria.",
+   "base": "Centro de Piran.",
+   "mover": "Voo a Trieste e ônibus ou carro (45 min); Piran sem carro, estacionamento na entrada.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Esloveno; inglês muito bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Carros não entram em Piran: deixem no estacionamento Fornače e peguem o ônibus grátis. Prefiram Škocjan a Postojna se quiserem menos multidão.",
+   "wiki": [
+    "Piran",
+    "Cavernas de Škocjan"
+   ]
+  }
+ },
+ {
+  "name": "Vale do Soča",
+  "country": "Eslovênia",
+  "lat": 46.33,
+  "lon": 13.55,
+  "fh": 2.0,
+  "tags": "no",
+  "hi": [
+   5,
+   7,
+   11,
+   14,
+   19,
+   23,
+   25,
+   25,
+   21,
+   16,
+   10,
+   5
+  ],
+  "rain": [
+   12,
+   11,
+   13,
+   15,
+   16,
+   14,
+   11,
+   11,
+   12,
+   14,
+   16,
+   13
+  ],
+  "blurb": "Rio verde-esmeralda nos Alpes Julianos: rafting, cachoeiras, trilhas e a história da frente de Isonzo.",
+  "risk": [],
+  "iata": "TRS",
+  "price": 120,
+  "eclipse": [
+   "p",
+   56,
+   0,
+   "11:12",
+   52
+  ],
+  "alias": "soca isonzo bovec kobarid trenta",
+  "guide": {
+   "sobre": "O Soča corre de um verde-esmeralda absurdo por gargantas e vales dos Alpes Julianos, do Passo Vršič até Kobarid. É o melhor lugar da Eslovênia para rafting, caiaque e trilhas, e foi frente de batalha na Primeira Guerra.",
+   "fazer": [
+    "Rafting ou caiaque no Soča saindo de Bovec",
+    "Cachoeira Kozjak: trilha curta até uma gruta com queda d'água",
+    "Cachoeira Slap Boka e a garganta Velika Korita",
+    "Passo Vršič: estrada de 50 curvas e a capela russa",
+    "Museu de Kobarid: a frente de Isonzo de Hemingway"
+   ],
+   "comer": [
+    "Frika: omelete de batata e queijo de Bovec",
+    "Truta marmorata do Soča",
+    "Kobariški štruklji: rolinho doce de nozes"
+   ],
+   "dias": "4 dias: base em Bovec ou Kobarid, um dia de rafting e dois de trilha.",
+   "base": "Bovec, Kobarid ou Trenta.",
+   "mover": "Carro de Trieste (1h30) ou Liubliana (2h); ônibus de verão pelo Vršič.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Esloveno; inglês muito bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A água do Soča fica entre 8° e 12° mesmo no verão: o rafting inclui roupa de neoprene. O Vršič fecha com neve de novembro a maio.",
+   "wiki": [
+    "Soča",
+    "Bovec",
+    "Kobarid"
+   ]
+  }
+ },
+ {
+  "name": "Maribor e Ptuj",
+  "country": "Eslovênia",
+  "lat": 46.5,
+  "lon": 15.75,
+  "fh": 2.3,
+  "tags": "cno",
+  "hi": [
+   3,
+   6,
+   11,
+   16,
+   21,
+   25,
+   27,
+   26,
+   21,
+   16,
+   9,
+   4
+  ],
+  "rain": [
+   7,
+   7,
+   9,
+   10,
+   11,
+   12,
+   11,
+   10,
+   9,
+   9,
+   10,
+   9
+  ],
+  "blurb": "A videira mais velha do mundo em Maribor, a cidade romana de Ptuj e a rota do vinho de Jeruzalem.",
+  "risk": [],
+  "iata": "ZAG",
+  "price": 130,
+  "eclipse": [
+   "p",
+   52,
+   0,
+   "11:15",
+   53
+  ],
+  "alias": "maribor ptuj jeruzalem stajerska styria",
+  "guide": {
+   "sobre": "Maribor é a segunda cidade da Eslovênia, às margens do Drava, com cantinas enormes debaixo da cidade e uma parreira de mais de 400 anos. Ptuj é a cidade mais antiga do país, e as colinas de Jeruzalem e Haloze têm vinhedos em espiral e quase nenhum turista.",
+   "fazer": [
+    "Stara trta: a videira mais antiga do mundo, no Lent de Maribor",
+    "Vinag: cantinas subterrâneas de 2 km sob Maribor",
+    "Castelo e cidade velha de Ptuj sobre o Drava",
+    "Jeruzalem: estrada do vinho com colinas em curvas de nível",
+    "Pohorje: teleférico e trilhas acima de Maribor"
+   ],
+   "comer": [
+    "Ajdovi žganci: polenta de trigo-sarraceno",
+    "Prekmurska gibanica: torta em camadas de papoula, nozes, maçã e queijo",
+    "Šipon e laški rizling: vinhos brancos locais"
+   ],
+   "dias": "3 a 4 dias: 2 em Maribor, 1 em Ptuj e 1 nas colinas do vinho.",
+   "base": "Lent em Maribor ou centro de Ptuj.",
+   "mover": "Voo a Zagreb ou Graz e carro (1h30 e 1h); trem Maribor-Ptuj em 30 min.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Esloveno; inglês muito bom, sobretudo entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "O Kurentovanje, carnaval de Ptuj com máscaras peludas de kurent, acontece em fevereiro. Vignette obrigatória nas rodovias.",
+   "wiki": [
+    "Maribor",
+    "Ptuj"
+   ]
+  }
  }
 ]

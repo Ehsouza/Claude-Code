@@ -1,0 +1,2125 @@
+[
+ {
+  "name": "Chicago",
+  "country": "Estados Unidos",
+  "lat": 41.88,
+  "lon": -87.63,
+  "fh": 10.5,
+  "tags": "c",
+  "hi": [
+   -1,
+   1,
+   8,
+   15,
+   21,
+   27,
+   29,
+   28,
+   24,
+   17,
+   9,
+   2
+  ],
+  "rain": [
+   11,
+   9,
+   11,
+   12,
+   11,
+   10,
+   10,
+   9,
+   8,
+   10,
+   10,
+   11
+  ],
+  "blurb": "Arquitetura de arranha-céus vista do rio, Art Institute, blues ao vivo e pizza deep-dish no lago Michigan.",
+  "risk": [],
+  "iata": "ORD",
+  "price": 550,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "chicago chi-town windy city",
+  "guide": {
+   "sobre": "Terceira maior cidade dos EUA, berço do arranha-céu moderno, espalhada à beira do lago Michigan com praias urbanas. Vale pela arquitetura, pelos museus de primeira linha e por uma cena de blues e jazz que nasceu aqui.",
+   "fazer": [
+    "Chicago Architecture Center: cruzeiro de 90 min pelo rio Chicago entre os arranha-céus",
+    "Art Institute of Chicago: Seurat, Hopper (Nighthawks) e Grant Wood",
+    "Millennium Park: Cloud Gate (o 'feijão') e a Crown Fountain",
+    "Willis Tower ou 360 Chicago: mirantes com piso de vidro no alto",
+    "Kingston Mines e Buddy Guy's Legends: blues ao vivo até tarde"
+   ],
+   "comer": [
+    "Deep-dish pizza: torta alta de queijo e molho, em Lou Malnati's ou Pequod's",
+    "Italian beef: sanduíche de rosbife molhado no caldo, no Al's Beef",
+    "Chicago-style hot dog: com picles, tomate, pimenta e sem ketchup"
+   ],
+   "dias": "4 a 5 dias: 2 no Loop e Millennium Park com museus, 1 no rio e mirantes, 1 em bairros como Wicker Park e Lincoln Park.",
+   "base": "The Loop ou River North, perto do rio e do metrô.",
+   "mover": "Metrô 'L' do aeroporto O'Hare ao centro (45 min) e a pé; Divvy para pedalar à beira do lago.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -7,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Melhor de maio a outubro: o inverno tem máximas abaixo de zero e vento gelado do lago. ESTA obrigatório antes do voo (US$ 21).",
+   "wiki": [
+    "Chicago"
+   ]
+  }
+ },
+ {
+  "name": "Boston e Nova Inglaterra",
+  "country": "Estados Unidos",
+  "lat": 42.36,
+  "lon": -71.06,
+  "fh": 8.5,
+  "tags": "cn",
+  "hi": [
+   3,
+   4,
+   8,
+   14,
+   20,
+   25,
+   28,
+   27,
+   23,
+   17,
+   11,
+   5
+  ],
+  "rain": [
+   11,
+   10,
+   11,
+   11,
+   11,
+   10,
+   9,
+   9,
+   8,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Boston histórica e estradas entre florestas vermelhas e douradas em New Hampshire e Vermont no outono.",
+  "risk": [],
+  "iata": "BOS",
+  "price": 450,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "boston new england fall foliage new hampshire",
+  "guide": {
+   "sobre": "Boston é a cidade mais antiga e europeia dos EUA, com bairros de tijolinho, Harvard e a história da independência a pé. No outono, as florestas de bordo da Nova Inglaterra viram um mar de vermelho e laranja a 2 ou 3 horas de carro.",
+   "fazer": [
+    "Freedom Trail: 4 km de linha vermelha no chão ligando 16 locais da independência",
+    "Harvard e Cambridge: campus, Harvard Square e o MIT do outro lado do rio",
+    "Beacon Hill e Acorn Street: ruas de tijolo e lampiões a gás",
+    "Kancamagus Highway: estrada de 55 km pelas White Mountains, auge das cores no início de outubro",
+    "Woodstock e Quechee (Vermont): vila de cartão-postal, pontes cobertas e fazendas"
+   ],
+   "comer": [
+    "Lobster roll: lagosta no pão de cachorro-quente, com manteiga ou maionese",
+    "Clam chowder: sopa cremosa de mariscos, no Union Oyster House",
+    "Cider donuts: rosquinhas de sidra vendidas nos pomares em outubro"
+   ],
+   "dias": "7 a 8 dias: 3 em Boston e 4 a 5 de carro por New Hampshire e Vermont, dormindo em pousadas.",
+   "base": "Back Bay ou Beacon Hill em Boston; North Conway (NH) e Woodstock (VT) na estrada.",
+   "mover": "Metrô 'T' e a pé em Boston; carro alugado para a folhagem.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O pico das cores vai do fim de setembro a meados de outubro, primeiro no norte: pousadas esgotam meses antes. Sites como New England Foliage mostram o avanço das cores dia a dia.",
+   "wiki": [
+    "Boston",
+    "Nova Inglaterra"
+   ]
+  }
+ },
+ {
+  "name": "Washington e Filadélfia",
+  "country": "Estados Unidos",
+  "lat": 39.3,
+  "lon": -76.1,
+  "fh": 9.0,
+  "tags": "c",
+  "hi": [
+   7,
+   9,
+   14,
+   20,
+   25,
+   30,
+   32,
+   31,
+   27,
+   21,
+   15,
+   9
+  ],
+  "rain": [
+   10,
+   9,
+   11,
+   11,
+   11,
+   10,
+   10,
+   9,
+   8,
+   8,
+   9,
+   10
+  ],
+  "blurb": "Os memoriais e museus gratuitos do Smithsonian e o berço da independência americana em Filadélfia.",
+  "risk": [],
+  "iata": "IAD",
+  "price": 500,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "washington dc philadelphia philly smithsonian",
+  "guide": {
+   "sobre": "Washington é a capital planejada dos EUA, com o National Mall cheio de monumentos e cerca de 20 museus gratuitos. Filadélfia, a 2h de trem, é onde a independência foi assinada e tem uma cena de comida e murais muito viva.",
+   "fazer": [
+    "National Mall: Lincoln Memorial, Washington Monument e memoriais à noite, iluminados",
+    "Smithsonian: Air and Space, História Natural e o Museu de História Afro-Americana",
+    "Capitólio e Biblioteca do Congresso: visitas guiadas gratuitas",
+    "Independence Hall e Liberty Bell: onde a Declaração e a Constituição foram assinadas",
+    "Philadelphia Museum of Art: acervo enorme e os 'Rocky Steps' na entrada"
+   ],
+   "comer": [
+    "Philly cheesesteak: pão com carne fatiada e queijo derretido, no Pat's ou no Dalessandro's",
+    "Half-smoke: linguiça picante com chili, no Ben's Chili Bowl em Washington",
+    "Crab cakes: bolinhos de siri-azul da baía de Chesapeake"
+   ],
+   "dias": "6 a 7 dias: 4 em Washington e 2 a 3 em Filadélfia, com o trem Amtrak entre as duas.",
+   "base": "Dupont Circle ou Penn Quarter em Washington; Old City ou Rittenhouse em Filadélfia.",
+   "mover": "Metrô em Washington, a pé em Filadélfia; trem Amtrak Northeast Regional (2h) entre as cidades.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Os museus Smithsonian são grátis, mas o de História Afro-Americana pede reserva de horário online. Abril tem as cerejeiras em flor; julho e agosto são abafados.",
+   "wiki": [
+    "Washington, D.C.",
+    "Filadélfia"
+   ]
+  }
+ },
+ {
+  "name": "Seattle e Pacífico Noroeste",
+  "country": "Estados Unidos",
+  "lat": 47.61,
+  "lon": -122.33,
+  "fh": 13.0,
+  "tags": "cn",
+  "hi": [
+   8,
+   10,
+   12,
+   15,
+   19,
+   22,
+   26,
+   26,
+   22,
+   16,
+   11,
+   8
+  ],
+  "rain": [
+   18,
+   15,
+   17,
+   14,
+   11,
+   8,
+   4,
+   4,
+   7,
+   13,
+   18,
+   18
+  ],
+  "blurb": "Pike Place e café em Seattle, o vulcão nevado do monte Rainier e a floresta úmida do Olympic.",
+  "risk": [],
+  "iata": "SEA",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "seattle pacific northwest rainier olympic san juan",
+  "guide": {
+   "sobre": "Seattle fica entre o estreito de Puget e montanhas nevadas, com cultura de café, música e tecnologia. Em poucas horas de carro se chega ao vulcão Rainier, à floresta temperada úmida do Olympic e às ilhas San Juan.",
+   "fazer": [
+    "Pike Place Market: peixaria que joga salmão, bancas e a primeira Starbucks",
+    "Space Needle e Chihuly Garden and Glass: torre e jardim de esculturas de vidro",
+    "Monte Rainier: Paradise e a trilha Skyline com prados floridos em julho e agosto",
+    "Olympic National Park: Hurricane Ridge e a floresta Hoh, coberta de musgo",
+    "San Juan Islands: ferry de Anacortes e observação de orcas em Friday Harbor"
+   ],
+   "comer": [
+    "Salmão selvagem: grelhado em prancha de cedro, como fazem os povos nativos",
+    "Ostras do Puget Sound: cruas, na Taylor Shellfish ou no The Walrus and the Carpenter",
+    "Café: torrefações independentes como Victrola e Espresso Vivace"
+   ],
+   "dias": "7 a 8 dias: 3 em Seattle, 1 no Rainier, 2 no Olympic e 1 a 2 nas ilhas San Juan.",
+   "base": "Capitol Hill ou Belltown em Seattle; Port Angeles para o Olympic.",
+   "mover": "Link light rail do aeroporto ao centro; carro alugado para os parques e ferries da Washington State Ferries.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Vá de julho a setembro: no resto do ano chove quase todo dia e as estradas altas do Rainier fecham. Ferries para San Juan no verão: reserve o carro com antecedência.",
+   "wiki": [
+    "Seattle",
+    "Monte Rainier"
+   ]
+  }
+ },
+ {
+  "name": "Austin e San Antonio",
+  "country": "Estados Unidos",
+  "lat": 30.27,
+  "lon": -97.74,
+  "fh": 12.0,
+  "tags": "c",
+  "hi": [
+   17,
+   19,
+   23,
+   27,
+   31,
+   34,
+   36,
+   36,
+   33,
+   28,
+   22,
+   18
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   6,
+   8,
+   7,
+   4,
+   4,
+   6,
+   6,
+   7,
+   7
+  ],
+  "blurb": "Música ao vivo todas as noites em Austin, churrasco texano, Hill Country e o Riverwalk de San Antonio.",
+  "risk": [],
+  "iata": "AUS",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "austin texas san antonio hill country",
+  "guide": {
+   "sobre": "Austin é a capital do Texas e a 'capital mundial da música ao vivo', com centenas de palcos e um lado universitário e descolado. San Antonio, a 1h20, tem o Álamo, missões espanholas e o passeio à beira do rio.",
+   "fazer": [
+    "Sixth Street e Red River: bares com música ao vivo de rock, country e blues",
+    "Barton Springs Pool: piscina natural de 20 °C no meio da cidade",
+    "Congress Avenue Bridge: 1,5 milhão de morcegos saindo ao pôr do sol (mar a out)",
+    "Hill Country: Fredericksburg, vinícolas e as piscinas naturais de Hamilton Pool",
+    "San Antonio: Riverwalk, o Álamo e as missões espanholas tombadas pela UNESCO"
+   ],
+   "comer": [
+    "Brisket: peito bovino defumado por 12 h, no Franklin Barbecue ou no Terry Black's",
+    "Breakfast tacos: tortilha com ovo, bacon e batata, café da manhã de Austin",
+    "Tex-Mex: queso, fajitas e enchiladas, no Matt's El Rancho"
+   ],
+   "dias": "5 a 6 dias: 3 em Austin, 1 no Hill Country e 1 a 2 em San Antonio.",
+   "base": "South Congress ou Downtown em Austin; perto do Riverwalk em San Antonio.",
+   "mover": "Carro alugado; o centro de Austin dá para fazer a pé e de scooter.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês e muito espanhol.",
+   "fuso": -7,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O SXSW (março) e o festival ACL (outubro) triplicam os preços dos hotéis. Julho e agosto passam de 36 °C: prefira primavera e outono.",
+   "wiki": [
+    "Austin",
+    "San Antonio (Texas)"
+   ]
+  }
+ },
+ {
+  "name": "Nashville e Memphis",
+  "country": "Estados Unidos",
+  "lat": 36.16,
+  "lon": -86.78,
+  "fh": 12.0,
+  "tags": "c",
+  "hi": [
+   9,
+   12,
+   17,
+   22,
+   26,
+   31,
+   32,
+   32,
+   28,
+   23,
+   16,
+   11
+  ],
+  "rain": [
+   11,
+   10,
+   12,
+   11,
+   12,
+   10,
+   10,
+   8,
+   7,
+   8,
+   9,
+   11
+  ],
+  "blurb": "Honky-tonks de música country em Nashville e a terra do blues, de Elvis e do soul em Memphis.",
+  "risk": [],
+  "iata": "BNA",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "nashville memphis tennessee graceland",
+  "guide": {
+   "sobre": "Duas cidades do Tennessee que formaram a música americana: Nashville é a capital do country, com bares de música ao vivo do meio-dia à madrugada. Memphis, a 3h, é berço do blues, do rock de Elvis e do soul da Stax.",
+   "fazer": [
+    "Broadway: honky-tonks como Robert's Western World e Tootsie's com banda ao vivo de graça",
+    "Ryman Auditorium e Grand Ole Opry: o templo do country e o programa de rádio ao vivo",
+    "Country Music Hall of Fame: figurinos, guitarras e o Cadillac de Elvis",
+    "Graceland e Sun Studio: a casa de Elvis e o estúdio onde ele gravou o primeiro disco",
+    "National Civil Rights Museum: no Lorraine Motel, onde Martin Luther King foi morto"
+   ],
+   "comer": [
+    "Nashville hot chicken: frango frito apimentado, no Prince's ou Hattie B's",
+    "Costela dry rub: costela com tempero seco, no Rendezvous de Memphis",
+    "Meat and three: prato com uma carne e três acompanhamentos sulistas"
+   ],
+   "dias": "6 a 7 dias: 3 em Nashville, 3 em Memphis, com parada na estrada ou volta pela Natchez Trace Parkway.",
+   "base": "Downtown ou The Gulch em Nashville; perto da Beale Street em Memphis.",
+   "mover": "Carro alugado: 3h pela I-40 entre as cidades; Uber dentro delas.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -7,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Nashville lota de despedidas de solteira nos fins de semana: hotéis ficam mais baratos de domingo a quinta. Compre o Opry e Graceland online.",
+   "wiki": [
+    "Nashville",
+    "Memphis (Tennessee)"
+   ]
+  }
+ },
+ {
+  "name": "Las Vegas e Grand Canyon",
+  "country": "Estados Unidos",
+  "lat": 36.17,
+  "lon": -115.14,
+  "fh": 13.5,
+  "tags": "cn",
+  "hi": [
+   14,
+   17,
+   21,
+   26,
+   31,
+   37,
+   40,
+   39,
+   34,
+   27,
+   19,
+   14
+  ],
+  "rain": [
+   3,
+   3,
+   2,
+   1,
+   1,
+   0,
+   2,
+   2,
+   1,
+   1,
+   1,
+   2
+  ],
+  "blurb": "A Strip e seus shows, a represa Hoover, o vale de pedra vermelha do Valley of Fire e o Grand Canyon.",
+  "risk": [],
+  "iata": "LAS",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "las vegas grand canyon hoover dam valley of fire",
+  "guide": {
+   "sobre": "Las Vegas é uma cidade de cassinos e shows no deserto de Mojave, boa base para uma viagem curta pelos desertos. O Grand Canyon, a 4h30 de carro, é um desfiladeiro de 1.800 m de profundidade aberto pelo rio Colorado.",
+   "fazer": [
+    "Las Vegas Strip: fontes do Bellagio, hotéis temáticos e um show do Cirque du Soleil",
+    "Fremont Street e Neon Museum: a Vegas antiga e o cemitério de letreiros",
+    "Represa Hoover: a barragem dos anos 1930 na divisa Nevada-Arizona",
+    "Valley of Fire: rochas vermelhas e petróglifos a 1h de Vegas",
+    "Grand Canyon South Rim: pôr do sol em Hopi Point e a trilha Bright Angel até o primeiro mirante"
+   ],
+   "comer": [
+    "Buffet de cassino: o Bacchanal do Caesars Palace é o mais famoso",
+    "Steak de Las Vegas: churrascarias de chefs famosos na Strip",
+    "Navajo taco: pão frito com feijão e carne, perto do Grand Canyon"
+   ],
+   "dias": "5 a 6 dias: 2 em Las Vegas, 1 entre represa e Valley of Fire, 2 no Grand Canyon dormindo no parque.",
+   "base": "Na Strip em Las Vegas; Grand Canyon Village ou Tusayan no cânion.",
+   "mover": "Carro alugado obrigatório; 4h30 de Las Vegas ao South Rim.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O Grand Canyon West com o Skywalk é mais perto de Vegas, mas é caro e menos bonito: vá ao South Rim. Em julho e agosto Vegas passa de 40 °C; prefira março a maio e outubro.",
+   "wiki": [
+    "Las Vegas",
+    "Grand Canyon"
+   ]
+  }
+ },
+ {
+  "name": "Vancouver e Ilha de Vancouver",
+  "country": "Canadá",
+  "lat": 49.28,
+  "lon": -123.12,
+  "fh": 12.5,
+  "tags": "cn",
+  "hi": [
+   7,
+   8,
+   10,
+   13,
+   17,
+   19,
+   22,
+   22,
+   19,
+   14,
+   9,
+   6
+  ],
+  "rain": [
+   19,
+   15,
+   17,
+   14,
+   12,
+   10,
+   6,
+   6,
+   8,
+   15,
+   19,
+   19
+  ],
+  "blurb": "Cidade entre o mar e as montanhas, a Victoria inglesa e as praias selvagens e baleias de Tofino.",
+  "risk": [],
+  "iata": "YVR",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "vancouver victoria tofino vancouver island",
+  "guide": {
+   "sobre": "Vancouver é uma cidade moderna cercada de mar, floresta e montanhas nevadas, com uma das melhores comidas asiáticas fora da Ásia. A Ilha de Vancouver, a 1h30 de ferry, tem a capital Victoria e a costa selvagem do Pacífico em Tofino.",
+   "fazer": [
+    "Stanley Park: volta de bicicleta pelo Seawall de 10 km",
+    "Granville Island: mercado público e ateliês sob a ponte",
+    "Sea-to-Sky Highway: estrada até Squamish e o Sea to Sky Gondola",
+    "Victoria: Inner Harbour, Parlamento e os jardins Butchart",
+    "Tofino: praias do Pacific Rim, surfe e saída de barco para baleias e ursos"
+   ],
+   "comer": [
+    "Salmão do Pacífico: defumado ou candied, nos mercados",
+    "Sushi: Vancouver tem sushi excelente e barato, invenção local do B.C. roll",
+    "Nanaimo bar: doce de três camadas com chocolate, da ilha"
+   ],
+   "dias": "7 a 8 dias: 3 em Vancouver com um dia no Sea-to-Sky, 2 em Victoria e 2 a 3 em Tofino.",
+   "base": "Downtown ou Kitsilano em Vancouver; Inner Harbour em Victoria; Tofino.",
+   "mover": "SkyTrain do aeroporto, BC Ferries Tsawwassen–Swartz Bay (1h35) e carro alugado na ilha.",
+   "moeda": "Dólar canadense (CAD)",
+   "lingua": "Inglês.",
+   "fuso": -9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "eTA canadense obrigatória antes do voo (CAD 7). No verão, reserve o carro no ferry da BC Ferries; observação de baleias-cinzentas em Tofino é melhor de março a outubro.",
+   "wiki": [
+    "Vancouver",
+    "Ilha de Vancouver"
+   ]
+  }
+ },
+ {
+  "name": "Toronto e Niágara",
+  "country": "Canadá",
+  "lat": 43.65,
+  "lon": -79.38,
+  "fh": 9.0,
+  "tags": "cn",
+  "hi": [
+   -1,
+   0,
+   5,
+   12,
+   19,
+   24,
+   27,
+   26,
+   22,
+   15,
+   8,
+   2
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   12,
+   12,
+   11,
+   10,
+   10,
+   10,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Bairros multiculturais e a CN Tower em Toronto, as cataratas do Niágara e as vinícolas de icewine.",
+  "risk": [],
+  "iata": "YYZ",
+  "price": 550,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "toronto niagara falls niagara-on-the-lake",
+  "guide": {
+   "sobre": "Toronto é a maior cidade do Canadá, uma das mais multiculturais do mundo, à beira do lago Ontário. A 1h30 ficam as cataratas do Niágara e a vila de Niagara-on-the-Lake, cercada de vinícolas.",
+   "fazer": [
+    "CN Tower: mirante a 447 m com piso de vidro",
+    "Distillery District: antiga destilaria vitoriana com galerias e bares",
+    "Kensington Market e Chinatown: lojas vintage e comida do mundo todo",
+    "Cataratas do Niágara: barco Niagara City Cruises até a névoa e o Journey Behind the Falls",
+    "Niagara-on-the-Lake: vila histórica e degustação de icewine nas vinícolas"
+   ],
+   "comer": [
+    "Peameal bacon sandwich: lombo curado no pão, no St. Lawrence Market",
+    "Poutine: batata frita com queijo coalho e molho de carne",
+    "Butter tart: tortinha de manteiga e açúcar mascavo"
+   ],
+   "dias": "5 a 6 dias: 3 a 4 em Toronto e 2 em Niágara, dormindo em Niagara-on-the-Lake.",
+   "base": "Downtown ou King West em Toronto; Niagara-on-the-Lake, mais charmosa que a cidade das cataratas.",
+   "mover": "UP Express do aeroporto (25 min), metrô e bondes; carro ou trem GO até o Niágara.",
+   "moeda": "Dólar canadense (CAD)",
+   "lingua": "Inglês e francês; inglês nativo.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "eTA canadense obrigatória antes do voo (CAD 7). O lado canadense tem a vista frontal das cataratas: fique do lado de cá. No inverno as quedas congelam em parte e fazem frio de -10 °C.",
+   "wiki": [
+    "Toronto",
+    "Cataratas do Niágara"
+   ]
+  }
+ },
+ {
+  "name": "Nova Escócia",
+  "country": "Canadá",
+  "lat": 44.65,
+  "lon": -63.58,
+  "fh": 10.0,
+  "tags": "cno",
+  "hi": [
+   -1,
+   0,
+   3,
+   9,
+   15,
+   20,
+   23,
+   23,
+   19,
+   13,
+   7,
+   2
+  ],
+  "rain": [
+   15,
+   12,
+   13,
+   13,
+   13,
+   12,
+   11,
+   10,
+   10,
+   12,
+   14,
+   15
+  ],
+  "blurb": "Faróis, vilas de pescadores coloridas, lagosta e a Cabot Trail de Cape Breton no outono.",
+  "risk": [],
+  "iata": "YHZ",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "nova scotia halifax cape breton cabot trail lunenburg",
+  "guide": {
+   "sobre": "Província atlântica do Canadá quase toda cercada de mar, com vilas de pescadores, faróis e uma herança escocesa forte. Junta Halifax, uma capital pequena e animada, com a estrada panorâmica da Cabot Trail e as maiores marés do mundo.",
+   "fazer": [
+    "Halifax: waterfront, Cidadela e o museu da imigração Pier 21",
+    "Peggy's Cove: farol sobre rochas de granito e vila de pescadores",
+    "Lunenburg: cidade de casas coloridas tombada pela UNESCO",
+    "Cabot Trail: 300 km de estrada costeira em Cape Breton, com baleias e cores no outono",
+    "Baía de Fundy: maré de até 16 m e caminhada no fundo do mar em Burntcoat Head"
+   ],
+   "comer": [
+    "Lagosta: cozida inteira ou em lobster roll, nas cabanas da costa",
+    "Vieiras de Digby: vieiras grandes, grelhadas na manteiga",
+    "Donair: kebab de Halifax com molho doce de leite condensado"
+   ],
+   "dias": "7 a 9 dias: 2 em Halifax, 2 na costa sul (Peggy's Cove e Lunenburg), 3 a 4 na Cabot Trail.",
+   "base": "Halifax; Lunenburg; Baddeck ou Chéticamp em Cape Breton.",
+   "mover": "Carro alugado; 4h30 de Halifax ao início da Cabot Trail.",
+   "moeda": "Dólar canadense (CAD)",
+   "lingua": "Inglês, um pouco de francês acadiano e gaélico.",
+   "fuso": -5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "eTA canadense obrigatória antes do voo (CAD 7). Vá entre julho e meados de outubro; o festival Celtic Colours, em outubro, junta música celta e folhagem em Cape Breton.",
+   "wiki": [
+    "Nova Escócia"
+   ]
+  }
+ },
+ {
+  "name": "Los Cabos e La Paz",
+  "country": "México",
+  "lat": 23.6,
+  "lon": -110.1,
+  "fh": 14.0,
+  "tags": "pnm",
+  "hi": [
+   26,
+   27,
+   28,
+   30,
+   32,
+   33,
+   34,
+   34,
+   33,
+   32,
+   30,
+   27
+  ],
+  "rain": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   3,
+   4,
+   1,
+   1,
+   1
+  ],
+  "blurb": "Deserto que encontra o mar: El Arco de Cabo, leões-marinhos em Espíritu Santo e tubarão-baleia em La Paz.",
+  "risk": [
+   8,
+   9,
+   10
+  ],
+  "iata": "SJD",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "los cabos cabo san lucas la paz baja california sur todos santos",
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Los Islotes com colônia de leões-marinhos; Cabo Pulmo com cardumes de xaréus e tubarões-touro; El Bajo com mantas; tubarão-baleia na baía de La Paz (out a abr)",
+   "agua": 28
+  },
+  "guide": {
+   "sobre": "A ponta da península da Baixa Califórnia junta deserto de cactos e o mar de Cortez, que Jacques Cousteau chamou de 'aquário do mundo'. Los Cabos é a parte de resorts e vida noturna; La Paz é uma cidade tranquila com as melhores saídas de barco.",
+   "fazer": [
+    "El Arco e Playa del Amor: barco em Cabo San Lucas até o arco de pedra",
+    "Isla Espíritu Santo: snorkel com filhotes de leão-marinho em Los Islotes",
+    "Baía de La Paz: nado com tubarão-baleia de outubro a abril",
+    "Playa Balandra: lagoa rasa de água turquesa e a rocha El Hongo",
+    "Todos Santos e Cabo Pulmo: vila de artistas e o recife protegido onde os peixes voltaram"
+   ],
+   "comer": [
+    "Tacos de pescado: peixe empanado com repolho, invenção da Baixa Califórnia",
+    "Almeja chocolata: marisco grande gratinado na brasa",
+    "Aguachile: camarão cru no limão com pimenta"
+   ],
+   "dias": "7 a 8 dias: 3 em Los Cabos e Todos Santos, 4 em La Paz com barco a Espíritu Santo.",
+   "base": "San José del Cabo, mais charmosa que Cabo San Lucas; Malecón de La Paz.",
+   "mover": "Carro alugado: 2h de Los Cabos a La Paz; barcos com operadoras locais.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês bom em Los Cabos.",
+   "fuso": -8.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Baleias-jubarte de dezembro a março em Cabo e baleias-cinzentas na baía Magdalena de janeiro a março. Furacões de agosto a outubro.",
+   "wiki": [
+    "Cabo San Lucas",
+    "Baja California Sur"
+   ]
+  }
+ },
+ {
+  "name": "Mérida e Yucatán",
+  "country": "México",
+  "lat": 20.97,
+  "lon": -89.62,
+  "fh": 12.5,
+  "tags": "cn",
+  "hi": [
+   29,
+   31,
+   33,
+   35,
+   36,
+   35,
+   34,
+   34,
+   33,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   4,
+   3,
+   2,
+   2,
+   5,
+   12,
+   13,
+   14,
+   15,
+   10,
+   5,
+   4
+  ],
+  "blurb": "Cidade colonial cheia de vida, Chichén Itzá cedo, as ruínas de Uxmal, cenotes e a cidade amarela de Izamal.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "MID",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "merida yucatan chichen itza uxmal izamal valladolid",
+  "guide": {
+   "sobre": "Mérida é a capital colonial do Yucatán, segura e animada, com casarões coloridos e cultura maia viva. Dela se chega às grandes ruínas maias, a cenotes no meio da mata e a vilas como Izamal e Valladolid.",
+   "fazer": [
+    "Centro de Mérida: Plaza Grande, catedral e Paseo de Montejo com casarões",
+    "Chichén Itzá: pirâmide de Kukulcán e o grande campo de jogo de bola, às 8h da manhã",
+    "Uxmal e Rota Puuc: a Pirâmide do Adivinho e ruínas sem multidão",
+    "Izamal: cidade toda pintada de amarelo com convento franciscano",
+    "Cenotes de Homún e Cuzamá: nadar em poços de água doce dentro de cavernas"
+   ],
+   "comer": [
+    "Cochinita pibil: porco no urucum assado em folha de bananeira",
+    "Poc chuc: porco grelhado marinado na laranja azeda",
+    "Panuchos e salbutes: tortilhas fritas com peru desfiado"
+   ],
+   "dias": "6 a 7 dias: 3 em Mérida com Uxmal e cenotes, 1 em Izamal, 2 em Valladolid com Chichén Itzá.",
+   "base": "Centro histórico de Mérida; Valladolid para Chichén Itzá.",
+   "mover": "Carro alugado (estradas boas e seguras) ou ônibus ADO.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol e maia; inglês razoável no turismo.",
+   "fuso": -7.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Durma em Valladolid e chegue a Chichén Itzá na abertura, antes dos ônibus de Cancún. Abril e maio passam de 38 °C; o melhor é de novembro a março.",
+   "wiki": [
+    "Mérida (México)",
+    "Chichén Itzá"
+   ]
+  }
+ },
+ {
+  "name": "Chiapas",
+  "country": "México",
+  "lat": 16.74,
+  "lon": -92.64,
+  "fh": 15.0,
+  "tags": "cno",
+  "hi": [
+   20,
+   21,
+   23,
+   24,
+   24,
+   22,
+   22,
+   22,
+   21,
+   21,
+   21,
+   20
+  ],
+  "rain": [
+   3,
+   3,
+   3,
+   6,
+   13,
+   21,
+   19,
+   20,
+   22,
+   13,
+   6,
+   3
+  ],
+  "blurb": "San Cristóbal nas montanhas, aldeias maias, o cânion do Sumidero e as ruínas de Palenque na selva.",
+  "risk": [],
+  "iata": "TGZ",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "chiapas san cristobal de las casas palenque sumidero",
+  "guide": {
+   "sobre": "Estado do sul do México com a maior população indígena do país, entre montanhas frescas e selva. San Cristóbal de las Casas é uma cidade colonial a 2.200 m; Palenque tem templos maias engolidos pela floresta.",
+   "fazer": [
+    "San Cristóbal de las Casas: igrejas, mercado e a rua Real de Guadalupe",
+    "San Juan Chamula: igreja com rituais tzotzil de velas e agulhas de pinheiro",
+    "Cânion del Sumidero: barco entre paredões de 1.000 m com crocodilos",
+    "Palenque: Templo das Inscrições e palácio maia no meio da selva",
+    "Agua Azul e Misol-Ha: cachoeiras turquesa no caminho para Palenque"
+   ],
+   "comer": [
+    "Tamales chiapanecos: de chipilín e de mole, enrolados em folha",
+    "Café e chocolate de Chiapas: cultivados nas montanhas do estado",
+    "Pox: aguardente de milho usada nos rituais tzotzil"
+   ],
+   "dias": "6 a 7 dias: 4 em San Cristóbal com Chamula e Sumidero, 2 a 3 em Palenque.",
+   "base": "Centro de San Cristóbal; Palenque, em cabanas na estrada para as ruínas.",
+   "mover": "Voo a Tuxtla Gutiérrez, van até San Cristóbal (1h) e ônibus ADO ou tours até Palenque (8h).",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol e línguas maias; pouco inglês.",
+   "fuso": -7.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Dentro da igreja de Chamula é proibido fotografar. A estrada San Cristóbal–Palenque às vezes tem bloqueios: faça de dia e consulte a situação antes.",
+   "wiki": [
+    "San Cristóbal de las Casas",
+    "Palenque"
+   ]
+  }
+ },
+ {
+  "name": "Jamaica",
+  "country": "Jamaica",
+  "lat": 18.2,
+  "lon": -77.6,
+  "fh": 11.5,
+  "tags": "pn",
+  "hi": [
+   30,
+   30,
+   30,
+   31,
+   31,
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   30
+  ],
+  "rain": [
+   5,
+   4,
+   4,
+   5,
+   8,
+   7,
+   6,
+   9,
+   11,
+   12,
+   7,
+   6
+  ],
+  "blurb": "Reggae, jerk na brasa, as falésias de Negril, as cachoeiras de Ocho Rios e o café das Blue Mountains.",
+  "risk": [
+   8,
+   9,
+   10
+  ],
+  "iata": "MBJ",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "jamaica negril montego bay ocho rios port antonio",
+  "guide": {
+   "sobre": "Ilha do Caribe com montanhas verdes, praias longas e uma cultura forte de música, do ska ao reggae. Vale sair dos resorts de Montego Bay para a costa de Port Antonio e a costa sul, bem mais autênticas.",
+   "fazer": [
+    "Negril: Seven Mile Beach e pôr do sol com saltos das falésias no Rick's Café",
+    "Dunn's River Falls: subir a cachoeira em degraus até o mar em Ocho Rios",
+    "Blue Mountains: fazendas de café e trilha ao pico de madrugada",
+    "Port Antonio: Blue Lagoon, praia Frenchman's Cove e rafting no rio Grande",
+    "Kingston: Bob Marley Museum e o estúdio Tuff Gong"
+   ],
+   "comer": [
+    "Jerk chicken: frango apimentado defumado em madeira de pimenta-da-jamaica, em Boston Bay",
+    "Ackee and saltfish: fruta ackee com bacalhau, o café da manhã nacional",
+    "Patty: pastel assado recheado de carne apimentada"
+   ],
+   "dias": "7 a 9 dias: 3 em Negril, 2 em Ocho Rios ou nas Blue Mountains, 3 em Port Antonio.",
+   "base": "Negril; Port Antonio; Treasure Beach na costa sul.",
+   "mover": "Carro alugado (mão inglesa e estradas ruins) ou motorista contratado; ônibus Knutsford Express entre cidades.",
+   "moeda": "Dólar jamaicano (JMD)",
+   "lingua": "Inglês e patois.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Use motorista indicado pelo hotel em vez de táxis da rua e combine o preço antes. Dezembro a abril é seco; furacões de agosto a outubro.",
+   "wiki": [
+    "Jamaica"
+   ]
+  }
+ },
+ {
+  "name": "Aruba",
+  "country": "Aruba",
+  "lat": 12.52,
+  "lon": -70.03,
+  "fh": 12.0,
+  "tags": "p",
+  "hi": [
+   30,
+   30,
+   31,
+   31,
+   32,
+   32,
+   32,
+   33,
+   33,
+   32,
+   31,
+   30
+  ],
+  "rain": [
+   4,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   4,
+   7,
+   7
+  ],
+  "blurb": "Praias de areia branca com árvores divi-divi, deserto de cactos e sol garantido fora da rota dos furacões.",
+  "risk": [],
+  "iata": "AUA",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "aruba eagle beach palm beach oranjestad",
+  "guide": {
+   "sobre": "Ilha holandesa a 25 km da Venezuela, seca, ventosa e com quase nenhuma chuva, o que garante sol o ano inteiro. Tem algumas das praias mais bonitas do Caribe e um interior de deserto com cactos e cavernas.",
+   "fazer": [
+    "Eagle Beach: areia branca larga e as árvores fofoti tortas pelo vento",
+    "Parque Nacional Arikok: deserto, cavernas com desenhos indígenas e a Natural Pool de 4x4",
+    "Baby Beach: lagoa rasa e calma no extremo sul",
+    "Naufrágio Antilla: navio alemão da Segunda Guerra para snorkel e mergulho",
+    "Oranjestad: casinhas coloridas holandesas e bondinho gratuito"
+   ],
+   "comer": [
+    "Keshi yena: queijo recheado de frango temperado, assado",
+    "Pastechi: pastel frito de queijo ou carne, no café da manhã",
+    "Pisca hasa: peixe frito com funchi, polenta local"
+   ],
+   "dias": "5 a 7 dias: praia em Eagle Beach, um dia de 4x4 no Arikok e um no sul em Baby Beach.",
+   "base": "Eagle Beach, mais tranquila que os resorts de Palm Beach.",
+   "mover": "Carro alugado (a ilha tem 30 km) ou ônibus Arubus.",
+   "moeda": "Florim arubano (AWG)",
+   "lingua": "Papiamento e holandês; inglês e espanhol excelentes.",
+   "fuso": -5.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Voos via Amsterdã (KLM) ou Madri. O vento alísio constante esconde o sol forte: use protetor alto mesmo sentindo fresco.",
+   "wiki": [
+    "Aruba"
+   ]
+  }
+ },
+ {
+  "name": "Bahamas e Exumas",
+  "country": "Bahamas",
+  "lat": 23.5,
+  "lon": -75.8,
+  "fh": 13.0,
+  "tags": "pmo",
+  "hi": [
+   25,
+   25,
+   26,
+   28,
+   29,
+   31,
+   32,
+   32,
+   31,
+   29,
+   27,
+   26
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   4,
+   8,
+   12,
+   12,
+   13,
+   14,
+   11,
+   7,
+   6
+  ],
+  "blurb": "Bancos de areia em água azul-turquesa, os porcos nadadores de Big Major Cay e snorkel na Thunderball Grotto.",
+  "risk": [
+   8,
+   9,
+   10
+  ],
+  "iata": "GGT",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bahamas exuma exumas nassau swimming pigs",
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    7,
+    11,
+    12
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Thunderball Grotto, Exuma Cays Land and Sea Park, Angelfish Blue Hole; tubarões-lixa, raias, tartarugas e garoupas",
+   "agua": 27
+  },
+  "guide": {
+   "sobre": "As Exumas são uma cadeia de 365 ilhotas no centro das Bahamas, com bancos de areia e um mar de cor quase irreal. Têm um parque marinho protegido, porcos que nadam até os barcos e pouquíssima gente.",
+   "fazer": [
+    "Big Major Cay: os porcos nadadores que vêm até o barco",
+    "Thunderball Grotto: caverna de snorkel onde se filmou 007",
+    "Exuma Cays Land and Sea Park: reserva marinha com recifes intactos",
+    "Compass Cay: nadar com tubarões-lixa mansos no píer",
+    "Tropic of Cancer Beach: praia em Little Exuma sobre a linha do trópico"
+   ],
+   "comer": [
+    "Conch salad: salada de caramujo-rainha cru com limão e pimenta",
+    "Cracked conch: caramujo empanado e frito",
+    "Guava duff: rocambole de goiaba com calda de rum"
+   ],
+   "dias": "6 a 8 dias: 1 em Nassau na chegada e 5 a 7 em Great Exuma com um dia inteiro de barco pelas ilhotas.",
+   "base": "George Town em Great Exuma ou Staniel Cay.",
+   "mover": "Voo de Nassau a George Town; carro em Great Exuma e passeio de lancha para as ilhotas.",
+   "moeda": "Dólar baamiano (BSD), igual ao USD",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O passeio de lancha de dia inteiro saindo de Great Exuma junta porcos, Thunderball e Compass Cay. Tudo é caro: muita comida é importada.",
+   "wiki": [
+    "Bahamas",
+    "Exuma"
+   ]
+  }
+ },
+ {
+  "name": "Guadalupe e Martinica",
+  "country": "Guadalupe e Martinica",
+  "lat": 15.6,
+  "lon": -61.3,
+  "fh": 10.5,
+  "tags": "pnmo",
+  "hi": [
+   29,
+   29,
+   29,
+   30,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   13,
+   10,
+   10,
+   9,
+   12,
+   13,
+   15,
+   16,
+   16,
+   17,
+   15,
+   14
+  ],
+  "blurb": "O Caribe francês: vulcões, cachoeiras, rum agrícola, a Reserva Cousteau e praias de areia branca e preta.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "PTP",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "guadeloupe martinique antilhas francesas les saintes",
+  "dive": {
+   "temporada": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Reserva Cousteau nas ilhetas Pigeon com corais, esponjas e tartarugas; naufrágios da baía de Saint-Pierre afundados na erupção de 1902; tartarugas em Anse Dufour",
+   "agua": 27
+  },
+  "guide": {
+   "sobre": "Duas ilhas francesas das Antilhas, com euro, baguete e croissant ao lado de comida crioula e rum agrícola. Têm vulcões ativos cobertos de floresta, cachoeiras e praias, e ligação direta com Paris.",
+   "fazer": [
+    "La Soufrière (Guadalupe): trilha ao topo do vulcão entre fumarolas",
+    "Reserva Cousteau: snorkel e mergulho nas ilhetas Pigeon",
+    "Les Saintes: baía de Terre-de-Haut, entre as mais bonitas do mundo",
+    "Saint-Pierre e Montagne Pelée (Martinica): a cidade destruída pela erupção de 1902 e a trilha ao vulcão",
+    "Anse Dufour e Anse Noire: nadar com tartarugas em duas enseadas vizinhas"
+   ],
+   "comer": [
+    "Accras de morue: bolinhos de bacalhau fritos",
+    "Colombo: curry crioulo de frango ou cabrito",
+    "Ti-punch: rum agrícola, limão e açúcar de cana"
+   ],
+   "dias": "8 a 10 dias: 5 em Guadalupe (Basse-Terre, Les Saintes) e 4 na Martinica, com ferry entre as ilhas.",
+   "base": "Deshaies ou Bouillante em Guadalupe; Les Trois-Îlets ou Sainte-Anne na Martinica.",
+   "mover": "Carro alugado em cada ilha; ferry L'Express des Îles entre elas (cerca de 4h com parada em Dominica).",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês e crioulo; inglês fraco.",
+   "fuso": -5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Voos de Paris são os mais baratos para chegar (Air France, Air Caraïbes, French bee). Embora sejam França, as ilhas ficam fora do espaço Schengen para fins de controle de fronteira.",
+   "wiki": [
+    "Guadalupe (departamento)",
+    "Martinica"
+   ]
+  }
+ },
+ {
+  "name": "Nicarágua",
+  "country": "Nicarágua",
+  "lat": 11.93,
+  "lon": -85.96,
+  "fh": 14.0,
+  "tags": "cno",
+  "hi": [
+   31,
+   32,
+   33,
+   34,
+   33,
+   31,
+   31,
+   31,
+   31,
+   30,
+   30,
+   30
+  ],
+  "rain": [
+   2,
+   1,
+   1,
+   1,
+   8,
+   17,
+   15,
+   16,
+   19,
+   18,
+   8,
+   3
+  ],
+  "blurb": "Cidades coloniais de Granada e León, vulcões com lava, a ilha de Ometepe no lago e surfe no Pacífico.",
+  "risk": [],
+  "iata": "MGA",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "nicaragua granada leon ometepe san juan del sur",
+  "guide": {
+   "sobre": "País de lagos e vulcões, mais barato e menos turístico que a vizinha Costa Rica. Granada e León são cidades coloniais coloridas e Ometepe é uma ilha formada por dois vulcões no meio do lago Nicarágua.",
+   "fazer": [
+    "Granada: catedral amarela, Calle La Calzada e passeio de barco pelas isletas",
+    "Ilha de Ometepe: vulcões Concepción e Maderas e a piscina natural Ojo de Agua",
+    "Vulcão Masaya: ver a lava borbulhando na cratera à noite",
+    "León: subir ao telhado branco da catedral e descer de prancha o vulcão Cerro Negro",
+    "San Juan del Sur: baía de surfe e pôr do sol no Pacífico"
+   ],
+   "comer": [
+    "Gallo pinto: arroz com feijão, a base de todo café da manhã",
+    "Vigorón: mandioca, torresmo e salada de repolho na folha de bananeira, de Granada",
+    "Rum Flor de Caña: rum envelhecido nicaraguense"
+   ],
+   "dias": "8 a 10 dias: 2 em Granada, 2 a 3 em Ometepe, 2 em León e 2 em San Juan del Sur.",
+   "base": "Centro de Granada; Ometepe perto de Santo Domingo; centro de León.",
+   "mover": "Shuttles turísticos e motoristas entre cidades; balsa de San Jorge para Ometepe.",
+   "moeda": "Córdoba (NIO)",
+   "lingua": "Espanhol; pouco inglês.",
+   "fuso": -7.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Leve dólares em notas novas e consulte as recomendações de viagem do governo antes de ir: a situação política muda. A estação seca, de dezembro a abril, é a melhor.",
+   "wiki": [
+    "Granada (Nicarágua)",
+    "Ometepe"
+   ]
+  }
+ },
+ {
+  "name": "Yosemite",
+  "country": "Estados Unidos",
+  "lat": 37.75,
+  "lon": -119.59,
+  "fh": 13.0,
+  "tags": "n",
+  "hi": [
+   9,
+   12,
+   15,
+   18,
+   23,
+   29,
+   33,
+   32,
+   28,
+   22,
+   13,
+   8
+  ],
+  "rain": [
+   9,
+   9,
+   8,
+   6,
+   3,
+   1,
+   1,
+   0,
+   1,
+   3,
+   6,
+   8
+  ],
+  "blurb": "Paredões de granito de El Capitan e Half Dome, cachoeiras gigantes e sequoias a 4h de São Francisco.",
+  "risk": [],
+  "iata": "SFO",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "yosemite half dome el capitan sierra nevada",
+  "guide": {
+   "sobre": "Parque nacional na Sierra Nevada da Califórnia, com um vale glacial cercado de paredões de granito de 1.000 m e algumas das cachoeiras mais altas da América do Norte. Junta trilhas épicas, sequoias gigantes e, no verão, os prados de alta montanha de Tuolumne.",
+   "fazer": [
+    "Tunnel View: o cartão-postal com El Capitan, Half Dome e a cachoeira Bridalveil",
+    "Mist Trail: subida molhada até as cachoeiras Vernal e Nevada",
+    "Glacier Point: mirante sobre todo o vale, lindo ao pôr do sol",
+    "Mariposa Grove: sequoias gigantes, como a Grizzly Giant de 1.800 anos",
+    "Tioga Road e Tuolumne Meadows: lagos e prados a 2.600 m, de junho a outubro"
+   ],
+   "comer": [
+    "Brunch no Ahwahnee: salão de 1927 com teto de vigas, dentro do vale",
+    "Whoa Nellie Deli: tacos de peixe dentro de um posto de gasolina em Lee Vining",
+    "Sourdough: pão de fermentação natural de São Francisco, no caminho"
+   ],
+   "dias": "4 a 5 dias no parque, somando 1 a 2 em São Francisco na chegada.",
+   "base": "Dentro do vale (Curry Village, Yosemite Valley Lodge) ou em El Portal e Mariposa.",
+   "mover": "Carro alugado: 4h de São Francisco; ônibus gratuito dentro do vale.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Hospedagem dentro do parque abre com 13 meses de antecedência e esgota em minutos; veja no site do NPS se há reserva de entrada no verão. Cachoeiras no auge em maio e junho.",
+   "wiki": [
+    "Parque Nacional de Yosemite"
+   ]
+  }
+ },
+ {
+  "name": "Yellowstone e Grand Teton",
+  "country": "Estados Unidos",
+  "lat": 44.3,
+  "lon": -110.6,
+  "fh": 14.0,
+  "tags": "n",
+  "hi": [
+   -2,
+   1,
+   5,
+   10,
+   16,
+   22,
+   27,
+   26,
+   20,
+   13,
+   4,
+   -2
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   9,
+   11,
+   10,
+   7,
+   7,
+   6,
+   6,
+   8,
+   9
+  ],
+  "blurb": "Gêiseres e fontes termais coloridas, bisões, lobos e as montanhas serrilhadas do Grand Teton.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "iata": "BZN",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "yellowstone grand teton old faithful jackson wyoming",
+  "guide": {
+   "sobre": "Yellowstone foi o primeiro parque nacional do mundo, sobre um supervulcão com metade dos gêiseres do planeta. Logo ao sul, o Grand Teton tem picos de granito sobre lagos, e os dois juntos são o melhor lugar dos EUA para ver bisões, alces, ursos e lobos.",
+   "fazer": [
+    "Old Faithful e Upper Geyser Basin: o gêiser pontual e dezenas de outros",
+    "Grand Prismatic Spring: vista do alto pela trilha de Fairy Falls",
+    "Grand Canyon of the Yellowstone: cachoeira Lower Falls vista de Artist Point",
+    "Lamar Valley: bisões e lobos ao amanhecer, com binóculo",
+    "Grand Teton: Jenny Lake, Oxbow Bend e os celeiros de Mormon Row"
+   ],
+   "comer": [
+    "Bison burger: hambúrguer de bisão, magro e saboroso",
+    "Truta: truta grelhada dos rios de Montana e Wyoming",
+    "Huckleberry: frutinha local em tortas, sorvetes e geleias"
+   ],
+   "dias": "6 a 8 dias: 4 a 5 em Yellowstone em duas bases e 2 a 3 no Grand Teton e em Jackson.",
+   "base": "Lodges dentro do parque (Old Faithful Inn, Canyon); West Yellowstone ou Gardiner; Jackson.",
+   "mover": "Carro alugado; voo a Bozeman e volta por Jackson ou Salt Lake City.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -8,
+   "custo": 3,
+   "schengen": false,
+   "dica": "As estradas do parque fecham aos carros de novembro a abril. Hospedagens dentro do parque esgotam um ano antes; leve spray anti-urso nas trilhas e nunca chegue perto dos bisões.",
+   "wiki": [
+    "Parque Nacional de Yellowstone",
+    "Parque Nacional de Grand Teton"
+   ]
+  }
+ },
+ {
+  "name": "San Diego",
+  "country": "Estados Unidos",
+  "lat": 32.72,
+  "lon": -117.16,
+  "fh": 13.0,
+  "tags": "cp",
+  "hi": [
+   19,
+   19,
+   19,
+   20,
+   21,
+   22,
+   24,
+   25,
+   25,
+   23,
+   21,
+   19
+  ],
+  "rain": [
+   7,
+   7,
+   6,
+   3,
+   1,
+   0,
+   0,
+   0,
+   1,
+   2,
+   4,
+   6
+  ],
+  "blurb": "Praias de surfe, leões-marinhos em La Jolla, o Balboa Park e o melhor clima dos EUA o ano todo.",
+  "risk": [],
+  "iata": "SAN",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "san diego la jolla coronado",
+  "guide": {
+   "sobre": "Cidade da Califórnia na fronteira com o México, com clima ameno o ano inteiro e uma vida de praia e surfe. Junta bairros tranquilos, um parque cultural enorme e a costa de La Jolla, cheia de leões-marinhos.",
+   "fazer": [
+    "La Jolla Cove: leões-marinhos e focas na praia e caiaque até as cavernas",
+    "Balboa Park: museus, jardins e prédios em estilo colonial espanhol",
+    "Coronado: praia larga e o Hotel del Coronado de 1888",
+    "Torrey Pines: trilha sobre falésias e pinheiros raros",
+    "USS Midway: porta-aviões-museu no porto"
+   ],
+   "comer": [
+    "Fish tacos: tacos de peixe empanado, herança da Baixa Califórnia",
+    "California burrito: burrito de carne com batata frita dentro",
+    "Cerveja artesanal: cervejarias de North Park e Miramar"
+   ],
+   "dias": "4 a 6 dias: praias e La Jolla, Balboa Park e Old Town, um dia no Valle de Guadalupe ou em Coronado.",
+   "base": "Little Italy, North Park ou La Jolla.",
+   "mover": "Carro alugado ou trem/ônibus MTS; bicicleta à beira-mar.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês e muito espanhol.",
+   "fuso": -9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Maio e junho têm o 'June Gloom': manhãs nubladas na costa. Setembro e outubro são os meses mais quentes e limpos para praia.",
+   "wiki": [
+    "San Diego"
+   ]
+  }
+ },
+ {
+  "name": "Sedona",
+  "country": "Estados Unidos",
+  "lat": 34.87,
+  "lon": -111.76,
+  "fh": 14.0,
+  "tags": "no",
+  "hi": [
+   14,
+   16,
+   19,
+   23,
+   28,
+   34,
+   36,
+   34,
+   31,
+   25,
+   18,
+   13
+  ],
+  "rain": [
+   5,
+   5,
+   5,
+   3,
+   2,
+   1,
+   7,
+   8,
+   4,
+   3,
+   3,
+   4
+  ],
+  "blurb": "Rochas vermelhas que brilham ao pôr do sol, trilhas espetaculares e cânions do Arizona.",
+  "risk": [],
+  "iata": "PHX",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "sedona arizona red rocks oak creek",
+  "guide": {
+   "sobre": "Cidade pequena no Arizona cercada de formações de arenito vermelho, famosa pelas trilhas e pela aura espiritual dos 'vórtices'. Junta caminhadas fáceis com paisagens enormes e o cânion verde de Oak Creek.",
+   "fazer": [
+    "Cathedral Rock: trilha curta e íngreme até um mirante entre torres de pedra",
+    "Devil's Bridge: arco natural para atravessar a pé",
+    "Chapel of the Holy Cross: capela moderna encaixada na rocha",
+    "Slide Rock State Park: escorregar no leito do rio Oak Creek",
+    "Jerome e Montezuma Castle: cidade mineira quase fantasma e casas indígenas no paredão"
+   ],
+   "comer": [
+    "Navajo taco: pão frito com chili e queijo",
+    "Prickly pear margarita: margarita de fruto de cacto, rosa-choque",
+    "Vinhos do Verde Valley: vinícolas ao redor de Cottonwood"
+   ],
+   "dias": "4 a 5 dias de trilhas, com bate-volta a Jerome e opção de ir ao Grand Canyon (2h).",
+   "base": "West Sedona ou Uptown Sedona.",
+   "mover": "Carro alugado: 2h de Phoenix; Sedona Shuttle gratuito para as trilhas mais cheias.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -8.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Use o shuttle gratuito para Cathedral Rock e Devil's Bridge: os estacionamentos lotam cedo. O Arizona não tem horário de verão. Melhor em março a maio e outubro.",
+   "wiki": [
+    "Sedona"
+   ]
+  }
+ },
+ {
+  "name": "Santa Fe e Novo México",
+  "country": "Estados Unidos",
+  "lat": 35.69,
+  "lon": -105.94,
+  "fh": 14.0,
+  "tags": "cno",
+  "hi": [
+   7,
+   10,
+   14,
+   18,
+   23,
+   29,
+   30,
+   29,
+   26,
+   19,
+   12,
+   7
+  ],
+  "rain": [
+   4,
+   4,
+   5,
+   3,
+   4,
+   4,
+   10,
+   10,
+   6,
+   4,
+   3,
+   4
+  ],
+  "blurb": "Cidade de adobe com galerias e Georgia O'Keeffe, chile verde, dunas de White Sands e balões de Albuquerque.",
+  "risk": [],
+  "iata": "ABQ",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "santa fe new mexico albuquerque white sands",
+  "guide": {
+   "sobre": "Santa Fe é a capital mais antiga dos EUA, toda de adobe, a 2.100 m, com uma das maiores cenas de arte do país. O Novo México em volta mistura culturas indígena, espanhola e anglo, com desertos de gesso e cânions.",
+   "fazer": [
+    "Plaza e Palácio dos Governadores: artesãos indígenas vendendo joias sob o alpendre",
+    "Canyon Road: rua com mais de cem galerias de arte",
+    "Museu Georgia O'Keeffe e Ghost Ranch: as paisagens que ela pintou",
+    "Bandelier: casas indígenas escavadas no penhasco, com escadas de madeira",
+    "White Sands: dunas de gesso branco para descer de trenó (4h ao sul)"
+   ],
+   "comer": [
+    "Chile verde e vermelho: peça 'Christmas' para os dois molhos",
+    "Green chile cheeseburger: hambúrguer com chile verde assado",
+    "Sopaipilla: pão frito com mel"
+   ],
+   "dias": "6 a 7 dias: 4 em Santa Fe com Bandelier e Ghost Ranch, 2 a 3 entre Albuquerque e White Sands.",
+   "base": "Perto da Plaza ou da Canyon Road em Santa Fe.",
+   "mover": "Carro alugado; Rail Runner liga Albuquerque a Santa Fe.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês e espanhol.",
+   "fuso": -8,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A Albuquerque International Balloon Fiesta, no início de outubro, junta mais de 500 balões: reserve hospedagem um ano antes. A altitude cansa: beba muita água.",
+   "wiki": [
+    "Santa Fé (Novo México)",
+    "Novo México"
+   ]
+  }
+ },
+ {
+  "name": "Colorado no verão",
+  "country": "Estados Unidos",
+  "lat": 40.0,
+  "lon": -105.6,
+  "fh": 12.0,
+  "tags": "n",
+  "hi": [
+   7,
+   8,
+   12,
+   16,
+   21,
+   28,
+   31,
+   30,
+   26,
+   19,
+   12,
+   7
+  ],
+  "rain": [
+   4,
+   5,
+   6,
+   7,
+   9,
+   7,
+   8,
+   8,
+   5,
+   4,
+   4,
+   4
+  ],
+  "blurb": "Montanhas Rochosas com picos de 4.000 m, lagos alpinos, estradas de montanha e shows em Red Rocks.",
+  "risk": [],
+  "iata": "DEN",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "colorado denver rocky mountain boulder maroon bells",
+  "guide": {
+   "sobre": "No verão, as estações de esqui do Colorado viram base para trilhas, lagos e estradas panorâmicas entre picos de mais de 4.000 m. Denver e Boulder têm cervejarias e uma vida ao ar livre muito ativa.",
+   "fazer": [
+    "Rocky Mountain National Park: Trail Ridge Road a 3.700 m e o lago Bear",
+    "Red Rocks Amphitheatre: show num anfiteatro de pedra vermelha perto de Denver",
+    "Maroon Bells: os dois picos refletidos no lago, perto de Aspen",
+    "Million Dollar Highway: estrada de montanha entre Ouray e Silverton",
+    "Great Sand Dunes: as dunas mais altas da América do Norte aos pés das Rochosas"
+   ],
+   "comer": [
+    "Bisão e alce: carnes de caça em steakhouses de montanha",
+    "Green chile smothered burrito: burrito coberto de molho de chile verde",
+    "Cerveja artesanal: Denver e Boulder têm centenas de cervejarias"
+   ],
+   "dias": "8 a 10 dias: 2 em Denver e Boulder, 2 no Rocky Mountain, 2 em Aspen e 2 a 3 em Ouray e Silverton.",
+   "base": "Boulder ou Estes Park; Aspen ou Glenwood Springs; Ouray.",
+   "mover": "Carro alugado; trem panorâmico Durango & Silverton.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -8,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O Rocky Mountain National Park e o Maroon Bells exigem reserva de horário de maio a outubro. Tempestades com raios quase toda tarde no verão: comece trilhas altas de madrugada.",
+   "wiki": [
+    "Colorado",
+    "Parque Nacional das Montanhas Rochosas"
+   ]
+  }
+ },
+ {
+  "name": "Charleston e Savannah",
+  "country": "Estados Unidos",
+  "lat": 32.4,
+  "lon": -80.5,
+  "fh": 12.0,
+  "tags": "c",
+  "hi": [
+   15,
+   17,
+   21,
+   25,
+   29,
+   32,
+   33,
+   32,
+   30,
+   25,
+   21,
+   16
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   6,
+   7,
+   11,
+   12,
+   13,
+   9,
+   6,
+   6,
+   8
+  ],
+  "blurb": "Cidades do Sul americano com casarões, carvalhos cobertos de musgo-espanhol e a culinária Lowcountry.",
+  "risk": [
+   9
+  ],
+  "iata": "CHS",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "charleston savannah lowcountry south carolina georgia",
+  "guide": {
+   "sobre": "Duas das cidades mais bonitas do Sul dos EUA, com centros históricos preservados de casarões, praças e carvalhos cobertos de barba-de-velho. Também contam, nas plantações em volta, a história da escravidão no país.",
+   "fazer": [
+    "Rainbow Row e The Battery: casas coloridas e o calçadão de Charleston",
+    "Forte Sumter: barco até o forte onde começou a Guerra Civil",
+    "McLeod Plantation: a história contada a partir das pessoas escravizadas",
+    "Praças de Savannah: 22 praças arborizadas e o Forsyth Park",
+    "Bonaventure Cemetery: cemitério vitoriano entre carvalhos e musgo"
+   ],
+   "comer": [
+    "Shrimp and grits: camarão com canjiquinha cremosa",
+    "She-crab soup: sopa cremosa de siri com ovas",
+    "Lowcountry boil: camarão, linguiça, milho e batata cozidos juntos"
+   ],
+   "dias": "5 a 6 dias: 3 em Charleston e 2 a 3 em Savannah, a 2h de carro.",
+   "base": "Centro histórico de Charleston (South of Broad ou King Street); Historic District de Savannah.",
+   "mover": "A pé nos centros; carro entre as cidades e para as plantações e praias.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Primavera (março a maio) tem azaleias e clima ameno; julho e agosto são úmidos e quentes. Em Savannah pode-se beber na rua em copo plástico dentro do centro histórico.",
+   "wiki": [
+    "Charleston (Carolina do Sul)",
+    "Savannah (Geórgia)"
+   ]
+  }
+ },
+ {
+  "name": "Maine e Acadia",
+  "country": "Estados Unidos",
+  "lat": 44.35,
+  "lon": -68.21,
+  "fh": 8.5,
+  "tags": "no",
+  "hi": [
+   -1,
+   1,
+   5,
+   11,
+   17,
+   22,
+   26,
+   25,
+   21,
+   14,
+   8,
+   2
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   12,
+   12,
+   11,
+   9,
+   9,
+   9,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Costa rochosa de faróis e lagosta, vilas de pescadores e o parque de Acadia sobre o Atlântico.",
+  "risk": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "BOS",
+  "price": 450,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "maine acadia bar harbor portland",
+  "guide": {
+   "sobre": "O Maine é o estado mais ao nordeste dos EUA, com uma costa recortada de faróis, ilhas de pinheiros e vilas de pescadores de lagosta. O Parque Nacional de Acadia junta montanhas de granito rosado, lagos e mar.",
+   "fazer": [
+    "Cadillac Mountain: primeiro nascer do sol dos EUA em boa parte do ano",
+    "Park Loop Road e Jordan Pond: estrada pela costa e lago com chá e popovers",
+    "Carriage roads: estradas de terra de Rockefeller para pedalar entre pontes de pedra",
+    "Portland: Old Port e o farol Portland Head Light",
+    "Camden e Boothbay Harbor: vilas de veleiros e barcos para ver baleias e papagaios-do-mar"
+   ],
+   "comer": [
+    "Lobster roll: no Red's Eats em Wiscasset, de lagosta inteira",
+    "Popovers: pãozinho oco da Jordan Pond House",
+    "Blueberry pie: torta de mirtilo selvagem do Maine"
+   ],
+   "dias": "6 a 7 dias: 2 em Portland, 1 na costa (Camden) e 3 a 4 em Bar Harbor e Acadia.",
+   "base": "Portland; Camden; Bar Harbor ou Southwest Harbor.",
+   "mover": "Voo a Boston e carro (4h30 até Bar Harbor); ônibus gratuito Island Explorer em Acadia no verão.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "A subida de carro ao Cadillac Mountain exige reserva de maio a outubro. Muita coisa fecha de dezembro a março; julho a meados de outubro é a melhor época.",
+   "wiki": [
+    "Maine",
+    "Parque Nacional de Acadia"
+   ]
+  }
+ },
+ {
+  "name": "Alasca no verão",
+  "country": "Estados Unidos",
+  "lat": 61.2,
+  "lon": -149.9,
+  "fh": 15.0,
+  "tags": "no",
+  "hi": [
+   -4,
+   -2,
+   2,
+   8,
+   14,
+   18,
+   19,
+   18,
+   13,
+   5,
+   -2,
+   -4
+  ],
+  "rain": [
+   7,
+   6,
+   5,
+   4,
+   5,
+   6,
+   10,
+   13,
+   13,
+   10,
+   8,
+   9
+  ],
+  "blurb": "Ursos e o monte Denali, fiordes com geleiras que desabam no mar e dias quase sem fim.",
+  "risk": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "iata": "ANC",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "alaska alasca denali kenai seward anchorage",
+  "guide": {
+   "sobre": "No verão o Alasca tem até 20 horas de luz, e a natureza selvagem fica acessível: ursos-pardos, alces, baleias e geleiras. O monte Denali, o mais alto da América do Norte, e os fiordes de Kenai são os pontos altos.",
+   "fazer": [
+    "Denali National Park: ônibus pela estrada do parque vendo ursos, alces e caribus",
+    "Talkeetna: voo panorâmico com pouso numa geleira do Denali",
+    "Kenai Fjords: cruzeiro saindo de Seward com geleiras, orcas e baleias-jubarte",
+    "Exit Glacier: trilha até a frente de uma geleira perto de Seward",
+    "Brooks Falls (Katmai): ursos pescando salmão na cachoeira em julho"
+   ],
+   "comer": [
+    "Salmão: rei e sockeye, grelhado ou defumado",
+    "Caranguejo-real: pernas enormes cozidas no vapor",
+    "Reindeer sausage: linguiça de rena, vendida em carrinhos em Anchorage"
+   ],
+   "dias": "8 a 10 dias: 1 em Anchorage, 3 no Denali e Talkeetna, 3 em Seward e Kenai, 1 a 2 em Homer ou Katmai.",
+   "base": "Anchorage; lodges perto do Denali; Seward; Homer.",
+   "mover": "Carro alugado ou trem Alaska Railroad Anchorage–Denali–Seward; hidroavião para Katmai.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -10,
+   "custo": 3,
+   "schengen": false,
+   "dica": "A temporada vai de junho a meados de setembro: fora dela quase tudo fecha. Reserve com meses de antecedência o ônibus do Denali e os lodges; leve repelente forte.",
+   "wiki": [
+    "Alasca",
+    "Parque Nacional e Reserva Denali"
+   ]
+  }
+ }
+]

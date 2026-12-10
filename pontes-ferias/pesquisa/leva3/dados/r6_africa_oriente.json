@@ -686,5 +686,2652 @@
     "Susa (Tunísia)"
    ]
   }
+ },
+ {
+  "name": "Assuã e Abu Simbel",
+  "country": "Egito",
+  "lat": 24.09,
+  "lon": 32.9,
+  "fh": 6.5,
+  "tags": "cn",
+  "hi": [
+   23,
+   26,
+   30,
+   35,
+   39,
+   42,
+   42,
+   41,
+   39,
+   36,
+   29,
+   25
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blurb": "Feluca no Nilo, aldeias núbias, templo de Philae e os colossos de Ramsés II em Abu Simbel.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "ASW",
+  "price": 400,
+  "eclipse": [
+   "p",
+   98,
+   0,
+   "13:07",
+   82
+  ],
+  "alias": "aswan assuan abu simbel philae",
+  "guide": {
+   "sobre": "Assuã é a cidade mais bonita do Nilo, com ilhas de granito, velas de feluca e aldeias núbias coloridas. Daqui se vai a Abu Simbel, os templos de Ramsés II e Nefertari salvos da represa e remontados na beira do lago Nasser.",
+   "fazer": [
+    "Abu Simbel: templos de Ramsés II e Nefertari, de preferência ao amanhecer",
+    "Templo de Philae: santuário de Ísis numa ilha, também no show noturno",
+    "Feluca ao pôr do sol: entre a Ilha Elefantina e o Jardim Botânico",
+    "Aldeia núbia de Gharb Soheil: casas pintadas e chá com núbios",
+    "Obelisco Inacabado e Represa Alta"
+   ],
+   "comer": [
+    "Fatta: arroz, pão e carne com molho de alho e vinagre",
+    "Peixe do lago Nasser grelhado",
+    "Karkadê: chá gelado de hibisco"
+   ],
+   "dias": "4 dias, ou 3 em Assuã mais cruzeiro de 3 noites no Nilo até Luxor.",
+   "base": "Hotel na margem do Nilo ou na Ilha Elefantina (núbio).",
+   "mover": "Feluca e barco-táxi; Abu Simbel de voo curto ou comboio de carro de 3h30.",
+   "moeda": "Libra egípcia (EGP)",
+   "lingua": "Árabe e núbio; inglês razoável no turismo.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Visto na chegada (25 USD) ou e-visa. De maio a setembro passa de 40°C: vá de outubro a março e faça Abu Simbel bem cedo.",
+   "wiki": [
+    "Assuã",
+    "Abu Simbel",
+    "Filas (Egito)"
+   ]
+  }
+ },
+ {
+  "name": "Alexandria e El Alamein",
+  "country": "Egito",
+  "lat": 31.2,
+  "lon": 29.92,
+  "fh": 5.0,
+  "tags": "cpo",
+  "hi": [
+   18,
+   19,
+   21,
+   24,
+   27,
+   29,
+   30,
+   31,
+   30,
+   28,
+   24,
+   20
+  ],
+  "rain": [
+   7,
+   5,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   4,
+   6
+  ],
+  "blurb": "Corniche mediterrânea, Biblioteca de Alexandria, catacumbas romanas e as praias turquesa da costa norte.",
+  "risk": [],
+  "iata": "HBE",
+  "price": 300,
+  "eclipse": [
+   "p",
+   97,
+   0,
+   "13:00",
+   75
+  ],
+  "alias": "alexandria iskandariya el alamein sahel",
+  "guide": {
+   "sobre": "Alexandria foi a capital de Cleópatra e da biblioteca antiga e hoje é uma cidade mediterrânea decadente e charmosa, com cafés gregos e uma corniche de 20 km. Na costa norte, El Alamein tem cemitérios da Segunda Guerra e praias de água turquesa.",
+   "fazer": [
+    "Bibliotheca Alexandrina: biblioteca moderna e museus de manuscritos",
+    "Catacumbas de Kom el-Shoqafa: tumbas romano-egípcias",
+    "Cidadela de Qaitbay: forte no lugar do antigo Farol",
+    "Corniche e cafés antigos: Trianon e Pastroudis",
+    "El Alamein: museu da guerra, cemitérios e praias de Marina"
+   ],
+   "comer": [
+    "Peixe e frutos do mar: escolhidos no balcão em Kadoura",
+    "Liver alexandrino: fígado picante no pão",
+    "Feteer: massa folhada com mel ou queijo"
+   ],
+   "dias": "4 dias: 3 em Alexandria e 1 em El Alamein.",
+   "base": "Hotel na Corniche de Alexandria (Ramleh ou Stanley).",
+   "mover": "Táxi e Uber em Alexandria; trem do Cairo (2h30); carro até El Alamein.",
+   "moeda": "Libra egípcia (EGP)",
+   "lingua": "Árabe; inglês razoável.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Em julho e agosto a costa norte lota com egípcios. Use Uber para evitar discussão de preço.",
+   "wiki": [
+    "Alexandria",
+    "El Alamein"
+   ]
+  }
+ },
+ {
+  "name": "Fayoum",
+  "country": "Egito",
+  "lat": 29.31,
+  "lon": 30.84,
+  "fh": 4.3,
+  "tags": "no",
+  "hi": [
+   20,
+   22,
+   25,
+   30,
+   34,
+   36,
+   37,
+   36,
+   34,
+   31,
+   26,
+   21
+  ],
+  "rain": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "blurb": "Oásis com lago, cachoeiras no deserto, fósseis de baleia em Wadi el-Hitan e a vila de cerâmica Tunis.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "CAI",
+  "price": 250,
+  "eclipse": [
+   "p",
+   97,
+   0,
+   "12:58",
+   77
+  ],
+  "alias": "fayoum faiyum wadi el hitan tunis village",
+  "guide": {
+   "sobre": "Fayoum é um grande oásis a 2h do Cairo, com o lago Qarun, campos verdes e moinhos de água. Em volta, o deserto guarda Wadi el-Hitan, vale com esqueletos de baleias de 40 milhões de anos, e as cachoeiras de Wadi el-Rayan.",
+   "fazer": [
+    "Wadi el-Hitan: fósseis de baleias e acampamento sob as estrelas",
+    "Wadi el-Rayan: lagos e as únicas cachoeiras do Egito",
+    "Vila de Tunis: oficinas de cerâmica à beira do lago Qarun",
+    "Pirâmide de Meidum e pirâmide de Hawara",
+    "Moinhos de água (sawaqi) de Fayoum"
+   ],
+   "comer": [
+    "Pato e pombo recheados: pratos do campo egípcio",
+    "Peixe do lago Qarun",
+    "Feteer meshaltet: pão folhado com mel e queijo"
+   ],
+   "dias": "2 a 3 dias, a partir do Cairo.",
+   "base": "Ecolodge na vila de Tunis.",
+   "mover": "Carro com motorista desde o Cairo (2h) e 4x4 para Wadi el-Hitan.",
+   "moeda": "Libra egípcia (EGP)",
+   "lingua": "Árabe; inglês básico.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Combine com o Cairo e deixe a ida ao deserto com 4x4 e guia credenciado. Noites de inverno são frias no acampamento.",
+   "wiki": [
+    "Faium",
+    "Wadi Al-Hitan"
+   ]
+  }
+ },
+ {
+  "name": "Hurghada e El Gouna",
+  "country": "Egito",
+  "lat": 27.2,
+  "lon": 33.8,
+  "fh": 4.8,
+  "tags": "pm",
+  "hi": [
+   22,
+   23,
+   25,
+   29,
+   32,
+   34,
+   35,
+   35,
+   33,
+   31,
+   27,
+   23
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blurb": "Resort de lagunas em El Gouna, recifes de Giftun e naufrágios como o Thistlegorm no Mar Vermelho.",
+  "risk": [],
+  "iata": "HRG",
+  "price": 300,
+  "eclipse": [
+   "t",
+   100,
+   330,
+   "13:07",
+   81
+  ],
+  "alias": "hurghada al ghardaqah el gouna giftun",
+  "guide": {
+   "sobre": "Hurghada é a base de mergulho mais acessível do Mar Vermelho, com recifes de coral a 30 min de barco e água quente o ano todo. El Gouna, ao lado, é uma cidade-resort de lagunas e canais, com bons restaurantes e kitesurf.",
+   "fazer": [
+    "Ilhas Giftun: snorkel e praia de Orange Bay",
+    "Recife de Abu Ramada e Carless Reef: corais e moreias",
+    "SS Thistlegorm: naufrágio da Segunda Guerra, saída de dia inteiro",
+    "El Gouna: marina, Downtown e kitesurf na laguna",
+    "Bate-volta a Luxor: 4h de carro até o Vale dos Reis"
+   ],
+   "comer": [
+    "Peixe na grelha: em restaurantes de marina",
+    "Koshari: arroz, lentilha, massa e molho picante",
+    "Basbousa: bolo de sêmola com calda"
+   ],
+   "dias": "5 a 7 dias: mergulho ou snorkel em 3 a 4 saídas e descanso em El Gouna.",
+   "base": "El Gouna (lagunas) ou hotel na praia em Sahl Hasheesh.",
+   "mover": "Táxi e transfer; barcos de mergulho saem das marinas.",
+   "moeda": "Libra egípcia (EGP)",
+   "lingua": "Árabe; inglês e alemão no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O Thistlegorm é mais perto de Sharm, mas sai também de Hurghada em liveaboard de 3 a 7 noites. Fica na faixa de totalidade do eclipse de 2027.",
+   "wiki": [
+    "Hurghada",
+    "El Gouna"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Ilhas Giftun, Carless Reef, Abu Ramada, SS Thistlegorm, Abu Nuhas; golfinhos, tartarugas, moreias",
+   "agua": 26
+  }
+ },
+ {
+  "name": "Mar Morto e Aqaba",
+  "country": "Jordânia",
+  "lat": 30.3,
+  "lon": 35.2,
+  "fh": 4.5,
+  "tags": "pnm",
+  "hi": [
+   21,
+   23,
+   26,
+   31,
+   36,
+   39,
+   40,
+   40,
+   37,
+   33,
+   27,
+   22
+  ],
+  "rain": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "blurb": "Flutuar no Mar Morto, Wadi Mujib, e recifes de coral e naufrágios no golfo de Aqaba.",
+  "risk": [],
+  "iata": "AMM",
+  "price": 250,
+  "eclipse": [
+   "p",
+   88,
+   0,
+   "13:05",
+   78
+  ],
+  "alias": "dead sea aqaba aqabah",
+  "guide": {
+   "sobre": "O Mar Morto é o ponto mais baixo da Terra, onde se flutua na água salgada e se cobre de lama. Aqaba, no extremo sul, é o porto da Jordânia no Mar Vermelho, com recifes de coral bem cuidados a poucos metros da praia.",
+   "fazer": [
+    "Mar Morto: banho flutuante e lama nos resorts de Sweimeh",
+    "Wadi Mujib: trilha dentro do cânion com água pela cintura",
+    "Monte Nebo: mirante de Moisés sobre o vale do Jordão",
+    "Japanese Garden e Cedar Pride: snorkel e mergulho em Aqaba",
+    "Tanque e avião afundados no Parque Marinho de Aqaba"
+   ],
+   "comer": [
+    "Mansaf: cordeiro com molho de iogurte seco e arroz",
+    "Sayadieh: peixe com arroz e cebola de Aqaba",
+    "Knafeh: doce de queijo com calda"
+   ],
+   "dias": "5 dias: 2 no Mar Morto, 3 em Aqaba; combina com Petra e Wadi Rum no meio.",
+   "base": "Resort no Mar Morto; Aqaba centro ou Tala Bay.",
+   "mover": "Carro alugado em Amã pela Rodovia do Rei ou do Mar Morto; ônibus JETT até Aqaba.",
+   "moeda": "Dinar jordaniano (JOD)",
+   "lingua": "Árabe; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Compre o Jordan Pass antes: inclui o visto e Petra. Não raspe nem depile no dia de entrar no Mar Morto, e não molhe os olhos.",
+   "wiki": [
+    "Mar Morto",
+    "Áqaba"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a intermediário",
+   "destaques": "Japanese Garden, Cedar Pride, tanque M42 e Lockheed TriStar afundados, Gorgonian; corais duros, peixe-leão, tartarugas",
+   "agua": 26
+  }
+ },
+ {
+  "name": "Amã e Jerash",
+  "country": "Jordânia",
+  "lat": 31.95,
+  "lon": 35.93,
+  "fh": 4.5,
+  "tags": "co",
+  "hi": [
+   13,
+   14,
+   18,
+   23,
+   28,
+   31,
+   32,
+   33,
+   31,
+   27,
+   20,
+   15
+  ],
+  "rain": [
+   11,
+   10,
+   7,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   2,
+   5,
+   8
+  ],
+  "blurb": "Cidadela romana de Amã, cafés de Rainbow Street e as colunatas de Jerash, uma das cidades romanas mais inteiras.",
+  "risk": [],
+  "iata": "AMM",
+  "price": 250,
+  "eclipse": [
+   "p",
+   83,
+   0,
+   "13:03",
+   76
+  ],
+  "alias": "amman jerash gerasa madaba ajloun",
+  "guide": {
+   "sobre": "Amã é uma capital de colinas brancas, com teatro romano no centro e bairros de cafés. A 50 km, Jerash preserva ruas de colunas, templos e um hipódromo romanos; Madaba guarda o mapa em mosaico da Terra Santa.",
+   "fazer": [
+    "Cidadela de Amã: Templo de Hércules e palácio omíada",
+    "Teatro Romano e centro velho (Downtown)",
+    "Jerash: Praça Oval, Cardo e Templo de Ártemis",
+    "Castelo de Ajloun: fortaleza aiúbida nas florestas",
+    "Madaba: mapa de mosaico na Igreja de São Jorge"
+   ],
+   "comer": [
+    "Falafel e homus do Hashem: clássico de Downtown",
+    "Mansaf: prato nacional de cordeiro e jameed",
+    "Knafeh do Habibah: doce quente de queijo"
+   ],
+   "dias": "3 a 4 dias: 2 em Amã, 1 em Jerash e Ajloun, 1 em Madaba.",
+   "base": "Jabal Amman ou Weibdeh, perto de Rainbow Street.",
+   "mover": "Uber e Careem em Amã; carro ou motorista para Jerash.",
+   "moeda": "Dinar jordaniano (JOD)",
+   "lingua": "Árabe; inglês bom.",
+   "fuso": 1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O Jordan Pass (a partir de 70 JOD) dispensa o visto se ficar 3 noites ou mais. No inverno pode nevar em Amã.",
+   "wiki": [
+    "Amã",
+    "Jerash",
+    "Madaba"
+   ]
+  }
+ },
+ {
+  "name": "Riad e Diriyah",
+  "country": "Arábia Saudita",
+  "lat": 24.71,
+  "lon": 46.68,
+  "fh": 6.5,
+  "tags": "co",
+  "hi": [
+   20,
+   23,
+   27,
+   33,
+   39,
+   42,
+   43,
+   43,
+   40,
+   34,
+   27,
+   21
+  ],
+  "rain": [
+   1,
+   1,
+   3,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "blurb": "Diriyah de barro restaurada, o mirante Edge of the World e uma capital em transformação acelerada.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "RUH",
+  "price": 450,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "13:40",
+   70
+  ],
+  "alias": "riyadh ar riyad diriyah edge of the world",
+  "guide": {
+   "sobre": "Riad é a capital saudita, aberta ao turismo há poucos anos, com arranha-céus, museus e restaurantes novos. Diriyah, berço do primeiro Estado saudita, é um conjunto de palácios de barro restaurado, e o Edge of the World é um penhasco de 300 m sobre o deserto.",
+   "fazer": [
+    "At-Turaif em Diriyah: palácios de barro e Bujairi Terrace",
+    "Edge of the World (Jebel Fihrayn): trilha e pôr do sol no penhasco",
+    "Museu Nacional da Arábia Saudita",
+    "Forte Masmak e mercado de Souq Al Zal",
+    "Kingdom Centre: passarela no topo do arranha-céu"
+   ],
+   "comer": [
+    "Kabsa: arroz com especiarias e cordeiro ou frango",
+    "Jareesh: trigo partido cozido com iogurte",
+    "Tâmaras e café árabe com cardamomo"
+   ],
+   "dias": "3 a 4 dias: 2 em Riad, 1 em Diriyah, 1 no Edge of the World.",
+   "base": "Al Olaya ou perto de Diriyah.",
+   "mover": "Metrô de Riad e Uber/Careem; 4x4 com guia para o Edge of the World.",
+   "moeda": "Rial saudita (SAR)",
+   "lingua": "Árabe; inglês bom.",
+   "fuso": 1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "E-visa online em minutos para europeus. Não há álcool; roupas cobrindo ombros e joelhos. Vá de novembro a março.",
+   "wiki": [
+    "Riade",
+    "Diriyah"
+   ]
+  }
+ },
+ {
+  "name": "Jidá",
+  "country": "Arábia Saudita",
+  "lat": 21.49,
+  "lon": 39.19,
+  "fh": 6.0,
+  "tags": "cpmo",
+  "hi": [
+   29,
+   30,
+   32,
+   35,
+   37,
+   38,
+   39,
+   39,
+   37,
+   36,
+   33,
+   31
+  ],
+  "rain": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "blurb": "Casas de coral de Al-Balad, a corniche e recifes intocados do Mar Vermelho; faixa de totalidade em 2027.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "JED",
+  "price": 400,
+  "eclipse": [
+   "t",
+   100,
+   300,
+   "13:22",
+   80
+  ],
+  "alias": "jeddah jidda jedda al balad",
+  "guide": {
+   "sobre": "Jidá é a porta histórica de Meca, com o bairro de Al-Balad feito de casas de pedra de coral e janelas de madeira. Tem uma corniche animada e recifes de coral do Mar Vermelho saudita, ainda pouco mergulhados.",
+   "fazer": [
+    "Al-Balad: casas de coral, Beit Nassif e mercados antigos",
+    "Corniche e Fonte do Rei Fahd: o jato d'água mais alto do mundo",
+    "Mesquita flutuante Al-Rahma: sobre o mar ao pôr do sol",
+    "Recifes de Obhur e Abu Tair: snorkel e mergulho",
+    "Jeddah Yacht Club e passeios de barco"
+   ],
+   "comer": [
+    "Mutabbaq: massa recheada e frita do Hejaz",
+    "Saleeg: arroz cremoso com frango",
+    "Ful e tamees: café da manhã de feijão e pão"
+   ],
+   "dias": "3 a 4 dias, com 1 a 2 de mergulho.",
+   "base": "Al-Hamra ou Al-Shati, perto da corniche.",
+   "mover": "Uber e Careem; barcos de mergulho saem de Obhur.",
+   "moeda": "Rial saudita (SAR)",
+   "lingua": "Árabe; inglês bom.",
+   "fuso": 1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Não muçulmanos não podem entrar em Meca, a 70 km. No eclipse de 2 de agosto de 2027 a totalidade passa aqui com cerca de 5 min, mas faz 40°C.",
+   "wiki": [
+    "Jidá"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Abu Tair, Shi'b Al Kabir, naufrágio Cable Wreck, Obhur; tubarões de recife, raias, corais moles",
+   "agua": 27
+  }
+ },
+ {
+  "name": "Abu Dhabi",
+  "country": "Emirados Árabes Unidos",
+  "lat": 24.45,
+  "lon": 54.38,
+  "fh": 6.5,
+  "tags": "cp",
+  "hi": [
+   24,
+   26,
+   29,
+   34,
+   39,
+   41,
+   42,
+   43,
+   40,
+   36,
+   30,
+   26
+  ],
+  "rain": [
+   1,
+   2,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "blurb": "Mesquita Sheikh Zayed, Louvre Abu Dhabi, praias de Saadiyat e o deserto de Liwa.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "AUH",
+  "price": 400,
+  "eclipse": [
+   "p",
+   56,
+   0,
+   "14:42",
+   58
+  ],
+  "alias": "abu dhabi abu zabi saadiyat yas liwa",
+  "guide": {
+   "sobre": "Abu Dhabi é a capital dos Emirados, mais calma e cultural que Dubai, com uma mesquita monumental em mármore e o Louvre sob uma cúpula rendada. Saadiyat tem praias com tartarugas, Yas tem parques temáticos, e Liwa tem dunas de 300 m.",
+   "fazer": [
+    "Mesquita Sheikh Zayed: mármore branco, melhor no fim da tarde",
+    "Louvre Abu Dhabi: museu sob a cúpula de Jean Nouvel",
+    "Praia de Saadiyat: areia branca e golfinhos ao longe",
+    "Qasr Al Watan: palácio presidencial aberto à visita",
+    "Oásis de Liwa: dunas de Moreeb e noite no deserto"
+   ],
+   "comer": [
+    "Machboos: arroz temperado com carne ou peixe",
+    "Luqaimat: bolinhos fritos com melado de tâmara",
+    "Camelo burger e chá karak"
+   ],
+   "dias": "4 dias: 2 na cidade, 1 em Saadiyat, 1 em Liwa ou Yas.",
+   "base": "Saadiyat (praia) ou Corniche.",
+   "mover": "Táxi e Uber; carro para Liwa (2h30).",
+   "moeda": "Dirham dos Emirados (AED)",
+   "lingua": "Árabe; inglês em todo lugar.",
+   "fuso": 2.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Etihad voa direto de Barcelona. Na mesquita, roupas longas e véu para mulheres (emprestam na entrada); reserve horário online.",
+   "wiki": [
+    "Abu Dhabi",
+    "Mesquita Sheikh Zayed",
+    "Louvre Abu Dhabi"
+   ]
+  }
+ },
+ {
+  "name": "Barein",
+  "country": "Barein",
+  "lat": 26.22,
+  "lon": 50.58,
+  "fh": 6.5,
+  "tags": "co",
+  "hi": [
+   20,
+   21,
+   25,
+   29,
+   34,
+   37,
+   38,
+   38,
+   36,
+   33,
+   27,
+   22
+  ],
+  "rain": [
+   2,
+   2,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2
+  ],
+  "blurb": "Forte de Qal'at al-Bahrain, a Trilha das Pérolas em Muharraq, souq de Manama e circuito de F1.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "BAH",
+  "price": 450,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "13:36",
+   63
+  ],
+  "alias": "bahrain manama muharraq",
+  "guide": {
+   "sobre": "O Barein é um pequeno arquipélago no Golfo, mais liberal que os vizinhos, com uma história de 4 mil anos (Dilmun) e de pesca de pérolas. Em 2 ou 3 dias se vê o forte da Unesco, as casas de mercadores de Muharraq e a vida noturna de Manama.",
+   "fazer": [
+    "Qal'at al-Bahrain: forte português sobre a antiga Dilmun",
+    "Trilha das Pérolas em Muharraq: casas de mercadores restauradas",
+    "Museu Nacional do Barein e Bab al-Bahrain",
+    "Souq de Manama: especiarias, ouro e halwa",
+    "Árvore da Vida e circuito de F1 de Sakhir"
+   ],
+   "comer": [
+    "Machboos de peixe: prato nacional",
+    "Halwa bareinita: doce gelatinoso de açafrão",
+    "Muhammar: arroz doce com tâmara e peixe"
+   ],
+   "dias": "2 a 3 dias; combina com Catar ou Arábia Saudita.",
+   "base": "Manama (Juffair ou Seef).",
+   "mover": "Táxi e Uber; carro alugado é fácil.",
+   "moeda": "Dinar bareinita (BHD)",
+   "lingua": "Árabe; inglês muito difundido.",
+   "fuso": 1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Visto eletrônico ou na chegada. O GP de F1 em março lota a ilha; fora dele, os hotéis são baratos para o Golfo.",
+   "wiki": [
+    "Bahrein",
+    "Qal'at al-Bahrain",
+    "Muharraq"
+   ]
+  }
+ },
+ {
+  "name": "Salalah e Dhofar",
+  "country": "Omã",
+  "lat": 17.02,
+  "lon": 54.09,
+  "fh": 9.0,
+  "tags": "pno",
+  "hi": [
+   28,
+   29,
+   31,
+   33,
+   34,
+   33,
+   29,
+   28,
+   30,
+   31,
+   31,
+   29
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   10,
+   9,
+   2,
+   0,
+   0,
+   0
+  ],
+  "blurb": "O sul tropical de Omã: monção verde no verão, árvores de incenso, praias de Mughsail e cocos.",
+  "risk": [],
+  "iata": "SLL",
+  "price": 550,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "14:55",
+   50
+  ],
+  "alias": "salalah dhofar mughsail wadi darbat",
+  "guide": {
+   "sobre": "Salalah fica no extremo sul de Omã e é o oposto do deserto: plantações de coco e banana e, de junho a setembro, a monção khareef deixa as montanhas verdes e com neblina. É a terra do incenso, com sítios da Unesco e praias vazias.",
+   "fazer": [
+    "Wadi Darbat: cachoeiras e lagos verdes no khareef",
+    "Praia de Mughsail: gêiseres de água nas rochas",
+    "Al Baleed: ruínas e Museu da Terra do Incenso",
+    "Wadi Dawkah: bosque de árvores de incenso (Unesco)",
+    "Túmulo de Jó e mercado de incenso de Al Haffa"
+   ],
+   "comer": [
+    "Shuwa: cordeiro marinado assado em forno de terra",
+    "Peixe grelhado em Mughsail",
+    "Halwa omanense com café e tâmaras"
+   ],
+   "dias": "4 a 5 dias com carro.",
+   "base": "Hotéis de praia em Salalah.",
+   "mover": "Carro alugado; estradas boas.",
+   "moeda": "Rial omanense (OMR)",
+   "lingua": "Árabe; inglês razoável.",
+   "fuso": 2.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Voo via Muscat ou Doha. No khareef (julho e agosto) a região lota com turistas do Golfo e o mar fica bravo; de outubro a março é sol e praia.",
+   "wiki": [
+    "Salalah",
+    "Dhofar"
+   ]
+  }
+ },
+ {
+  "name": "Bwindi e Queen Elizabeth",
+  "country": "Uganda",
+  "lat": -1.05,
+  "lon": 29.7,
+  "fh": 11.0,
+  "tags": "no",
+  "hi": [
+   24,
+   24,
+   24,
+   23,
+   23,
+   23,
+   23,
+   24,
+   24,
+   23,
+   22,
+   23
+  ],
+  "rain": [
+   10,
+   11,
+   15,
+   18,
+   14,
+   5,
+   3,
+   7,
+   12,
+   16,
+   16,
+   12
+  ],
+  "blurb": "Trekking com gorilas-das-montanhas em Bwindi, leões que sobem em árvores e o canal de Kazinga.",
+  "risk": [
+   4,
+   5
+  ],
+  "iata": "EBB",
+  "price": 750,
+  "eclipse": [
+   "p",
+   16,
+   0,
+   "13:45",
+   67
+  ],
+  "alias": "bwindi impenetrable gorillas queen elizabeth uganda",
+  "guide": {
+   "sobre": "A floresta impenetrável de Bwindi abriga quase metade dos gorilas-das-montanhas do mundo, visitados em grupos de 8 por uma hora. Ao lado, o parque Queen Elizabeth tem savana com elefantes, hipopótamos e os leões que sobem em figueiras de Ishasha.",
+   "fazer": [
+    "Bwindi: trekking com uma família de gorilas habituados",
+    "Canal de Kazinga: barco entre hipopótamos, elefantes e búfalos",
+    "Ishasha: leões nas árvores no setor sul do Queen Elizabeth",
+    "Lago Bunyonyi: canoa entre ilhas e descanso",
+    "Kyambura Gorge: trilha com chimpanzés num cânion"
+   ],
+   "comer": [
+    "Rolex: chapati enrolado com omelete, lanche de rua",
+    "Matoke: banana-da-terra cozida e amassada",
+    "Tilápia do lago grelhada"
+   ],
+   "dias": "7 a 8 dias: 2 dias de estrada, 2 em Bwindi, 2 no Queen Elizabeth, 1 no lago Bunyonyi.",
+   "base": "Lodges em Buhoma ou Rushaga (Bwindi) e em Mweya (Queen Elizabeth).",
+   "mover": "Motorista-guia com 4x4 desde Entebbe (8 a 10h), ou voo doméstico até Kihihi.",
+   "moeda": "Xelim ugandês (UGX)",
+   "lingua": "Inglês e suaíli; inglês bom.",
+   "fuso": 1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "A licença de gorila custa 800 USD e precisa ser reservada com meses de antecedência pela UWA ou agência. Vacina de febre amarela obrigatória; evite abril e maio, os mais chuvosos.",
+   "wiki": [
+    "Parque Nacional Impenetrável de Bwindi",
+    "Parque Nacional Rainha Isabel"
+   ]
+  }
+ },
+ {
+  "name": "Lalibela e Adis Abeba",
+  "country": "Etiópia",
+  "lat": 12.03,
+  "lon": 39.04,
+  "fh": 9.0,
+  "tags": "cno",
+  "hi": [
+   23,
+   24,
+   26,
+   26,
+   26,
+   25,
+   21,
+   21,
+   22,
+   23,
+   23,
+   22
+  ],
+  "rain": [
+   1,
+   1,
+   3,
+   4,
+   3,
+   5,
+   20,
+   22,
+   10,
+   2,
+   1,
+   1
+  ],
+  "blurb": "Igrejas escavadas na rocha de Lalibela, liturgias cristãs antigas e o museu de Lucy em Adis Abeba.",
+  "risk": [
+   7,
+   8
+  ],
+  "iata": "ADD",
+  "price": 600,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "13:50",
+   72
+  ],
+  "alias": "lalibela addis ababa ethiopia",
+  "guide": {
+   "sobre": "Lalibela tem onze igrejas monolíticas escavadas na rocha no século XII, ainda usadas por padres e peregrinos em túnicas brancas. Adis Abeba, a capital, tem o esqueleto de Lucy, cafés e a cultura do café etíope.",
+   "fazer": [
+    "Bete Giyorgis: igreja em forma de cruz cavada no chão",
+    "Grupo norte de igrejas de Lalibela: Bete Medhane Alem e Bete Maryam",
+    "Asheton Maryam: mosteiro na montanha sobre Lalibela",
+    "Museu Nacional da Etiópia: o esqueleto de Lucy em Adis Abeba",
+    "Cerimônia do café: torra e três xícaras em casa ou café"
+   ],
+   "comer": [
+    "Injera com wot: pão azedo de teff com cozidos picantes",
+    "Shiro: purê de grão-de-bico com berberé",
+    "Tibs: carne salteada com cebola e pimenta"
+   ],
+   "dias": "5 dias: 2 em Adis Abeba e 3 em Lalibela.",
+   "base": "Hotel em Bole (Adis Abeba) e hotel com vista em Lalibela.",
+   "mover": "Ethiopian Airlines voa de Adis a Lalibela; táxi e guia local nas igrejas.",
+   "moeda": "Birr etíope (ETB)",
+   "lingua": "Amárico; inglês razoável no turismo.",
+   "fuso": 1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "A região de Amhara teve conflitos armados recentes e muitos governos desaconselham a viagem por terra: só vá com voo direto a Lalibela, agência local e checando o alerta da embaixada. Timkat (19 de janeiro) e Genna (7 de janeiro) são inesquecíveis.",
+   "wiki": [
+    "Lalibela",
+    "Adis Abeba"
+   ]
+  }
+ },
+ {
+  "name": "Diani e Watamu",
+  "country": "Quênia",
+  "lat": -4.3,
+  "lon": 39.58,
+  "fh": 11.0,
+  "tags": "pnm",
+  "hi": [
+   32,
+   33,
+   33,
+   31,
+   29,
+   28,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "rain": [
+   3,
+   2,
+   4,
+   12,
+   14,
+   8,
+   9,
+   8,
+   7,
+   7,
+   8,
+   5
+  ],
+  "blurb": "Praias brancas do Índico, recifes de Kisite-Mpunguti com golfinhos e as ruínas suaílis de Gede.",
+  "risk": [
+   5
+  ],
+  "iata": "MBA",
+  "price": 700,
+  "eclipse": [
+   "p",
+   30,
+   0,
+   "14:10",
+   60
+  ],
+  "alias": "diani beach watamu malindi kisite wasini",
+  "guide": {
+   "sobre": "Diani é a praia mais bonita da costa queniana, com areia branca, palmeiras e um recife que forma piscinas na maré baixa. Watamu, mais ao norte, tem parque marinho, tartarugas e as ruínas da cidade suaíli de Gede na floresta.",
+   "fazer": [
+    "Kisite-Mpunguti: snorkel com golfinhos saindo de Wasini",
+    "Parque Marinho de Watamu: recife e tartarugas",
+    "Ruínas de Gede: cidade suaíli do século XIII na mata",
+    "Shimba Hills: elefantes e cachoeira Sheldrick a 1h de Diani",
+    "Kitesurf em Diani: vento de dezembro a março"
+   ],
+   "comer": [
+    "Samaki wa kupaka: peixe ao molho de coco",
+    "Pilau suaíli com especiarias",
+    "Mahamri: pãozinho frito de coco e cardamomo"
+   ],
+   "dias": "6 a 8 dias, ou 4 depois de um safári.",
+   "base": "Hotéis e casas na praia de Diani; Watamu para o norte.",
+   "mover": "Transfer de Mombasa (1h30 até Diani); tuk-tuk local.",
+   "moeda": "Xelim queniano (KES)",
+   "lingua": "Suaíli e inglês; inglês bom.",
+   "fuso": 1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Combina bem com Masai Mara ou Amboseli: voos internos baratos até Ukunda (Diani). Abril a junho é chuvoso e muitos hotéis fecham.",
+   "wiki": [
+    "Diani Beach",
+    "Watamu"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "nivel": "iniciante a intermediário",
+   "destaques": "Kisite-Mpunguti, Nyulli Reef, Watamu Marine Park; golfinhos, tartarugas, tubarão-baleia (dez a fev)",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Amboseli e Tsavo",
+  "country": "Quênia",
+  "lat": -2.65,
+  "lon": 37.26,
+  "fh": 11.0,
+  "tags": "no",
+  "hi": [
+   30,
+   31,
+   30,
+   28,
+   27,
+   26,
+   26,
+   27,
+   29,
+   30,
+   29,
+   29
+  ],
+  "rain": [
+   4,
+   4,
+   8,
+   10,
+   4,
+   1,
+   0,
+   0,
+   0,
+   3,
+   9,
+   6
+  ],
+  "blurb": "Manadas de elefantes com o Kilimanjaro ao fundo, terra vermelha de Tsavo e fontes de Mzima.",
+  "risk": [
+   4
+  ],
+  "iata": "NBO",
+  "price": 650,
+  "eclipse": [
+   "p",
+   28,
+   0,
+   "14:00",
+   62
+  ],
+  "alias": "amboseli tsavo kilimanjaro kenya safari",
+  "guide": {
+   "sobre": "Amboseli é o parque das fotos clássicas de elefantes na frente do Kilimanjaro nevado. Tsavo, enorme e vazio, tem elefantes cobertos de terra vermelha, lava negra e as fontes cristalinas de Mzima com hipopótamos.",
+   "fazer": [
+    "Amboseli: game drives entre elefantes no pântano de Enkongo Narok",
+    "Observation Hill: vista do Kilimanjaro e da planície",
+    "Tsavo Oeste: fontes de Mzima e fluxo de lava Shetani",
+    "Tsavo Leste: rio Galana e elefantes vermelhos",
+    "Visita a vila masai com guia local"
+   ],
+   "comer": [
+    "Nyama choma: carne grelhada com kachumbari",
+    "Ugali com sukuma wiki: polenta de milho e couve",
+    "Chai queniano com leite e especiarias"
+   ],
+   "dias": "5 a 6 dias: 2 a 3 em Amboseli, 3 em Tsavo, emendando com a praia de Diani.",
+   "base": "Lodges e camps tendados nos parques.",
+   "mover": "Safári com motorista-guia em 4x4 desde Nairóbi ou Mombasa; voos curtos para Amboseli.",
+   "moeda": "Xelim queniano (KES)",
+   "lingua": "Suaíli e inglês; inglês bom.",
+   "fuso": 1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O Kilimanjaro aparece mais nas primeiras horas da manhã e na estação seca (junho a outubro, janeiro e fevereiro). E-visa (eTA) obrigatória antes de embarcar.",
+   "wiki": [
+    "Parque Nacional Amboseli",
+    "Parque Nacional de Tsavo Oeste"
+   ]
+  }
+ },
+ {
+  "name": "Nyerere e Ruaha",
+  "country": "Tanzânia",
+  "lat": -7.8,
+  "lon": 37.9,
+  "fh": 12.0,
+  "tags": "no",
+  "hi": [
+   32,
+   32,
+   31,
+   30,
+   29,
+   28,
+   28,
+   29,
+   31,
+   33,
+   33,
+   32
+  ],
+  "rain": [
+   12,
+   10,
+   14,
+   13,
+   4,
+   0,
+   0,
+   0,
+   1,
+   2,
+   6,
+   11
+  ],
+  "blurb": "Safári selvagem no sul da Tanzânia: barco no rio Rufiji, cães selvagens e leões de Ruaha, sem multidões.",
+  "risk": [
+   4,
+   5
+  ],
+  "iata": "DAR",
+  "price": 750,
+  "eclipse": [
+   "p",
+   20,
+   0,
+   "14:10",
+   55
+  ],
+  "alias": "selous nyerere ruaha southern tanzania",
+  "guide": {
+   "sobre": "O sul da Tanzânia tem os maiores parques do país e uma fração dos visitantes do Serengeti. Nyerere (antigo Selous) permite safári de barco e a pé no rio Rufiji; Ruaha tem baobás, grandes bandos de leões e cães selvagens.",
+   "fazer": [
+    "Rio Rufiji: safári de barco entre hipopótamos e crocodilos",
+    "Safári a pé em Nyerere com guarda armado",
+    "Ruaha: leões, kudus e elefantes no rio Great Ruaha",
+    "Lagos Tagalala e Manze: aves e girafas",
+    "Noite de safári: game drive noturno em reservas privadas"
+   ],
+   "comer": [
+    "Mishkaki: espetinhos de carne marinada",
+    "Ugali com nyama: polenta de milho e carne",
+    "Chipsi mayai: omelete com batata frita"
+   ],
+   "dias": "6 a 7 dias: 3 em Nyerere e 3 a 4 em Ruaha.",
+   "base": "Camps tendados à beira do rio nos dois parques.",
+   "mover": "Voos de avião pequeno desde Dar es Salaam e entre os parques.",
+   "moeda": "Xelim tanzaniano (TZS)",
+   "lingua": "Suaíli e inglês; inglês bom nos camps.",
+   "fuso": 1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Junho a outubro é a melhor seca; muitos camps fecham em abril e maio. Termine em Zanzibar, a 30 min de voo de Dar.",
+   "wiki": [
+    "Reserva de Caça de Selous",
+    "Parque Nacional de Ruaha"
+   ]
+  }
+ },
+ {
+  "name": "Lago Malawi",
+  "country": "Malaui",
+  "lat": -14.03,
+  "lon": 34.83,
+  "fh": 16.0,
+  "tags": "pno",
+  "hi": [
+   29,
+   29,
+   29,
+   29,
+   28,
+   26,
+   26,
+   27,
+   30,
+   32,
+   32,
+   30
+  ],
+  "rain": [
+   17,
+   15,
+   13,
+   5,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   6,
+   14
+  ],
+  "blurb": "Lago de água doce cristalina com peixes ciclídeos coloridos, praias, caiaque e o 'coração quente da África'.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "LLW",
+  "price": 950,
+  "eclipse": [
+   "p",
+   8,
+   0,
+   "13:40",
+   55
+  ],
+  "alias": "lake malawi lago niassa cape maclear likoma",
+  "guide": {
+   "sobre": "O lago Malawi tem 580 km de comprimento e águas transparentes onde vivem centenas de espécies de ciclídeos coloridos, ótimos para snorkel. O país é tranquilo e acolhedor, e combina praia de lago com safári em Liwonde.",
+   "fazer": [
+    "Cape Maclear: snorkel e caiaque no Parque Nacional do Lago Malawi",
+    "Ilha de Mumbo: noites numa ilha sem estradas",
+    "Ilha de Likoma: catedral anglicana e praias",
+    "Parque Nacional de Liwonde: barco no rio Shire entre elefantes",
+    "Planalto de Zomba: trilhas e cachoeiras"
+   ],
+   "comer": [
+    "Chambo: tilápia do lago, grelhada ou frita",
+    "Nsima: polenta de milho com molho",
+    "Usipa: peixinhos secos do lago"
+   ],
+   "dias": "7 a 8 dias: 4 no lago e 3 em Liwonde.",
+   "base": "Lodges de praia em Cape Maclear ou Senga Bay; ilhas para isolamento.",
+   "mover": "Carro com motorista desde Lilongwe; transfer de barco para as ilhas.",
+   "moeda": "Kwacha malawiano (MWK)",
+   "lingua": "Inglês e chichewa; inglês bom.",
+   "fuso": 0.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Visto para europeus foi suspenso para várias nacionalidades: confira antes. Há bilharzia em pontos rasos com juncos; nade em áreas abertas e faça o tratamento depois se preocupado.",
+   "wiki": [
+    "Lago Niassa",
+    "Liwonde"
+   ]
+  }
+ },
+ {
+  "name": "South Luangwa",
+  "country": "Zâmbia",
+  "lat": -13.08,
+  "lon": 31.79,
+  "fh": 18.0,
+  "tags": "no",
+  "hi": [
+   31,
+   31,
+   31,
+   31,
+   30,
+   28,
+   28,
+   31,
+   35,
+   37,
+   36,
+   32
+  ],
+  "rain": [
+   17,
+   15,
+   12,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   7,
+   14
+  ],
+  "blurb": "Berço do safári a pé, leopardos de noite e o rio Luangwa cheio de hipopótamos.",
+  "risk": [
+   1,
+   2,
+   3
+  ],
+  "iata": "MFU",
+  "price": 1100,
+  "eclipse": [
+   "p",
+   5,
+   0,
+   "13:35",
+   55
+  ],
+  "alias": "south luangwa mfuwe zambia walking safari",
+  "guide": {
+   "sobre": "South Luangwa é considerado um dos melhores parques da África para leopardos, e foi onde nasceu o safári a pé. O vale do Luangwa tem enorme densidade de animais e camps pequenos e isolados.",
+   "fazer": [
+    "Safári a pé: manhãs com guia e guarda armado",
+    "Game drive noturno: leopardos, hienas e genetas",
+    "Rio Luangwa: hipopótamos e crocodilos ao pôr do sol",
+    "Lagoas de Mfuwe: elefantes atravessando a recepção do lodge",
+    "Kawaza Village: visita a uma vila local"
+   ],
+   "comer": [
+    "Nshima com relish: polenta de milho com legumes ou carne",
+    "Kapenta: sardinhas pequenas secas",
+    "Peixe bream do rio"
+   ],
+   "dias": "4 a 5 dias, combinando com Cataratas Vitória ou o lago Malawi.",
+   "base": "Lodges no rio, perto de Mfuwe, ou bush camps no interior do parque.",
+   "mover": "Voo Lusaka a Mfuwe; tudo incluído nos camps.",
+   "moeda": "Kwacha zambiano (ZMW)",
+   "lingua": "Inglês e nyanja; inglês bom.",
+   "fuso": 0.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Maio a outubro é a seca, com setembro e outubro os melhores (e mais quentes). Muitos bush camps fecham de novembro a abril.",
+   "wiki": [
+    "Parque Nacional South Luangwa"
+   ]
+  }
+ },
+ {
+  "name": "Tofo e Bazaruto",
+  "country": "Moçambique",
+  "lat": -22.5,
+  "lon": 35.4,
+  "fh": 17.0,
+  "tags": "pnmo",
+  "hi": [
+   30,
+   30,
+   30,
+   29,
+   27,
+   26,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "rain": [
+   9,
+   9,
+   9,
+   7,
+   6,
+   5,
+   5,
+   4,
+   4,
+   5,
+   6,
+   8
+  ],
+  "blurb": "Tubarões-baleia e mantas em Tofo, dunas e água turquesa no arquipélago de Bazaruto.",
+  "risk": [],
+  "iata": "VNX",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "tofo tofinho bazaruto vilanculos vilankulo inhambane",
+  "guide": {
+   "sobre": "Tofo é uma vila de praia simples no sul de Moçambique, famosa por mergulhos com mantas e snorkel com tubarão-baleia. Ao norte, Vilankulo é a porta do arquipélago de Bazaruto, com dunas gigantes, bancos de areia e dugongos.",
+   "fazer": [
+    "Ocean safari em Tofo: snorkel com tubarão-baleia",
+    "Manta Reef: mergulho com mantas-oceânicas e de recife",
+    "Inhambane: cidade colonial portuguesa e mercado",
+    "Ilha de Bazaruto: dunas e mirante sobre os bancos de areia",
+    "Two Mile Reef: snorkel em Bazaruto entre peixes de recife"
+   ],
+   "comer": [
+    "Matapa: folha de mandioca com amendoim e coco",
+    "Camarões grelhados com piri-piri",
+    "Pão português e prego no pão"
+   ],
+   "dias": "8 a 10 dias: 4 a 5 em Tofo e 4 em Vilankulo e Bazaruto.",
+   "base": "Pousadas na praia de Tofo; lodges em Vilankulo ou nas ilhas.",
+   "mover": "Voos via Joanesburgo ou Maputo; carro ou chapa entre Tofo e Vilankulo (4h).",
+   "moeda": "Metical moçambicano (MZN)",
+   "lingua": "Português; inglês nos lodges.",
+   "fuso": 0.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Europeus entram sem visto em estadias curtas, mas paga-se taxa na chegada. O norte (Cabo Delgado) tem conflito armado: Tofo e Bazaruto ficam no sul, longe dele.",
+   "wiki": [
+    "Tofo",
+    "Arquipélago de Bazaruto"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "intermediário",
+   "destaques": "Manta Reef, Giant's Castle, Salon (Tofo); Two Mile Reef (Bazaruto); tubarão-baleia, mantas, baleias-jubarte de jul a out",
+   "agua": 24
+  }
+ },
+ {
+  "name": "Ilha da Reunião",
+  "country": "Reunião",
+  "lat": -21.12,
+  "lon": 55.53,
+  "fh": 14.0,
+  "tags": "pno",
+  "hi": [
+   30,
+   30,
+   30,
+   29,
+   28,
+   26,
+   25,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "rain": [
+   13,
+   13,
+   14,
+   10,
+   8,
+   7,
+   7,
+   6,
+   5,
+   5,
+   7,
+   10
+  ],
+  "blurb": "Vulcão ativo Piton de la Fournaise, os circos de Cilaos e Mafate e trilhas que parecem o Havaí.",
+  "risk": [
+   1,
+   2,
+   3
+  ],
+  "iata": "RUN",
+  "price": 900,
+  "eclipse": [
+   "p",
+   20,
+   0,
+   "15:40",
+   27
+  ],
+  "alias": "reunion la reunion piton de la fournaise mafate cilaos",
+  "guide": {
+   "sobre": "A Reunião é um departamento francês no Índico, uma ilha vulcânica de montanhas verticais, com três circos gigantes e um dos vulcões mais ativos do mundo. É paraíso de trilhas, canionismo e parapente, com praias de laguna no oeste.",
+   "fazer": [
+    "Piton de la Fournaise: trilha até a cratera pelo Pas de Bellecombe",
+    "Cilaos: canionismo, termas e trilha do Piton des Neiges",
+    "Mafate: circo sem estradas, só a pé, com gîtes",
+    "Piton Maïdo: mirante sobre Mafate ao amanhecer",
+    "Saint-Gilles e Hermitage: laguna e parapente"
+   ],
+   "comer": [
+    "Carri: cozido crioulo de frango, porco ou peixe",
+    "Rougail saucisse: linguiça com tomate e pimenta",
+    "Samoussas e bouchons: petiscos de rua"
+   ],
+   "dias": "8 a 10 dias: 3 no oeste, 2 em Cilaos, 2 em Mafate ou no vulcão, 1 a 2 no sul selvagem.",
+   "base": "Saint-Gilles (praia), Cilaos e Hell-Bourg (montanha).",
+   "mover": "Carro alugado é essencial; Mafate só a pé ou de helicóptero.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês e crioulo; inglês fraco.",
+   "fuso": 2.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Voo da Air Austral ou Air France via Paris. Reserve gîtes de Mafate com antecedência. Há risco de tubarão: nade só onde é permitido, dentro da laguna.",
+   "wiki": [
+    "Reunião (departamento)",
+    "Piton de la Fournaise"
+   ]
+  }
+ },
+ {
+  "name": "Rodrigues",
+  "country": "Maurício",
+  "lat": -19.72,
+  "lon": 63.42,
+  "fh": 16.0,
+  "tags": "pno",
+  "hi": [
+   30,
+   30,
+   30,
+   29,
+   27,
+   26,
+   25,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "rain": [
+   10,
+   11,
+   11,
+   9,
+   8,
+   9,
+   9,
+   7,
+   5,
+   4,
+   5,
+   8
+  ],
+  "blurb": "Ilha esquecida das Mascarenhas: laguna enorme, kitesurf, tartarugas gigantes e vida crioula sem resorts.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "RRG",
+  "price": 1000,
+  "eclipse": [
+   "p",
+   27,
+   0,
+   "15:50",
+   22
+  ],
+  "alias": "rodrigues rodriguez mauritius",
+  "guide": {
+   "sobre": "Rodrigues é uma ilha pequena a 1h30 de voo de Maurício, com uma laguna duas vezes maior que a ilha e quase nenhum turismo de massa. É lugar de trilhas costeiras, kitesurf, polvos secando ao sol e pousadas familiares.",
+   "fazer": [
+    "Trilha de Graviers a Trou d'Argent: praias escondidas pela costa",
+    "Reserva François Leguat: tartarugas gigantes e caverna",
+    "Île aux Cocos: reserva de aves na laguna",
+    "Mont Limon e Port Mathurin: mercado de sábado",
+    "Anse Mourouk: kitesurf na laguna"
+   ],
+   "comer": [
+    "Polvo seco ao curry (ourite)",
+    "Gâteau patate e tourte: doces de batata e coco",
+    "Limões e pimentas em conserva de Rodrigues"
+   ],
+   "dias": "5 a 7 dias, combinando com Maurício.",
+   "base": "Pousadas (chambres d'hôtes) em Anse aux Anglais ou Mourouk.",
+   "mover": "Ônibus e carro alugado; a ilha tem 18 km.",
+   "moeda": "Rupia mauriciana (MUR)",
+   "lingua": "Crioulo e francês; inglês razoável.",
+   "fuso": 2.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Voos da Air Mauritius desde Maurício (1h30), reserve junto com o internacional. Janeiro a março tem risco de ciclone.",
+   "wiki": [
+    "Rodrigues (ilha)"
+   ]
+  }
+ },
+ {
+  "name": "Kruger e Panorama Route",
+  "country": "África do Sul",
+  "lat": -24.5,
+  "lon": 31.3,
+  "fh": 15.0,
+  "tags": "n",
+  "hi": [
+   32,
+   32,
+   31,
+   29,
+   27,
+   25,
+   25,
+   27,
+   29,
+   30,
+   31,
+   32
+  ],
+  "rain": [
+   9,
+   8,
+   7,
+   4,
+   2,
+   1,
+   1,
+   1,
+   2,
+   5,
+   8,
+   9
+  ],
+  "blurb": "Big Five no Kruger por conta própria ou em reserva privada, e o Blyde River Canyon na Panorama Route.",
+  "risk": [],
+  "iata": "MQP",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "kruger sabi sand panorama route blyde river",
+  "guide": {
+   "sobre": "O Kruger é um dos maiores parques da África, com estradas asfaltadas e camps baratos para fazer safári de carro alugado, ou reservas privadas como Sabi Sand para ver leopardo de perto. Na serra ao lado, a Panorama Route tem cânions, cachoeiras e mirantes.",
+   "fazer": [
+    "Kruger sul: Skukuza e Lower Sabie, maior densidade de animais",
+    "Sabi Sand: game drives em reserva privada com leopardos",
+    "Blyde River Canyon: Three Rondavels e mirantes",
+    "God's Window e Bourke's Luck Potholes",
+    "Graskop: vila de montanha e cachoeiras de Lisbon e Berlin"
+   ],
+   "comer": [
+    "Braai: churrasco sul-africano com boerewors",
+    "Bobotie: carne moída com especiarias e creme de ovo",
+    "Panquecas de Harrie's em Graskop"
+   ],
+   "dias": "6 a 7 dias: 4 no Kruger e 2 na Panorama Route.",
+   "base": "Camps do Kruger (Skukuza, Lower Sabie) ou lodge privado; Graskop na serra.",
+   "mover": "Carro alugado em Joanesburgo (5h) ou no aeroporto de Nelspruit (MQP).",
+   "moeda": "Rand sul-africano (ZAR)",
+   "lingua": "Inglês, africâner e outras; inglês ótimo.",
+   "fuso": 0.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Reserve os camps do SANParks com meses de antecedência. Maio a setembro (seca, inverno) é o melhor para ver animais; leve antimalárico se for no verão chuvoso.",
+   "wiki": [
+    "Parque Nacional Kruger",
+    "Blyde River Canyon"
+   ]
+  }
+ },
+ {
+  "name": "Garden Route",
+  "country": "África do Sul",
+  "lat": -34.04,
+  "lon": 23.05,
+  "fh": 16.0,
+  "tags": "pn",
+  "hi": [
+   26,
+   26,
+   25,
+   24,
+   22,
+   20,
+   20,
+   20,
+   21,
+   22,
+   23,
+   25
+  ],
+  "rain": [
+   7,
+   7,
+   8,
+   7,
+   6,
+   5,
+   6,
+   7,
+   7,
+   8,
+   8,
+   7
+  ],
+  "blurb": "Estrada costeira de lagoas, florestas e praias: Knysna, Plettenberg Bay, Tsitsikamma e baleias.",
+  "risk": [],
+  "iata": "GRJ",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "garden route knysna plettenberg tsitsikamma",
+  "guide": {
+   "sobre": "A Garden Route é um trecho de 300 km de costa entre Mossel Bay e Tsitsikamma, com florestas, lagoas, falésias e cidades de praia. É a viagem de carro mais famosa da África do Sul, ótima depois da Cidade do Cabo.",
+   "fazer": [
+    "Tsitsikamma: ponte suspensa sobre o rio Storms e trilha Otter",
+    "Knysna: lagoa, Heads e passeio de barco",
+    "Robberg: trilha numa península com focas em Plettenberg Bay",
+    "Oudtshoorn: Cango Caves e fazendas de avestruz",
+    "Bloukrans: o bungee jump de ponte mais alto do mundo"
+   ],
+   "comer": [
+    "Ostras de Knysna",
+    "Bife de avestruz em Oudtshoorn",
+    "Bunny chow: pão recheado de curry"
+   ],
+   "dias": "5 a 7 dias de carro entre George e Port Elizabeth, ou vindo da Cidade do Cabo.",
+   "base": "Knysna e Plettenberg Bay; Wilderness para sossego.",
+   "mover": "Carro alugado; a N2 percorre a rota toda.",
+   "moeda": "Rand sul-africano (ZAR)",
+   "lingua": "Inglês e africâner; inglês ótimo.",
+   "fuso": 0.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Baleias-francas aparecem de julho a outubro. Verão (dez a fev) é o mais seco e animado, mas os sul-africanos lotam a costa no Natal.",
+   "wiki": [
+    "Garden Route",
+    "Knysna",
+    "Parque Nacional de Tsitsikamma"
+   ]
+  }
+ },
+ {
+  "name": "Drakensberg",
+  "country": "África do Sul",
+  "lat": -28.75,
+  "lon": 29.25,
+  "fh": 15.0,
+  "tags": "no",
+  "hi": [
+   25,
+   25,
+   24,
+   22,
+   19,
+   17,
+   17,
+   19,
+   21,
+   22,
+   23,
+   25
+  ],
+  "rain": [
+   16,
+   13,
+   12,
+   7,
+   3,
+   1,
+   1,
+   2,
+   5,
+   10,
+   13,
+   15
+  ],
+  "blurb": "Paredões de basalto do Anfiteatro, pinturas rupestres san e trilhas de vários dias na Cordilheira do Dragão.",
+  "risk": [],
+  "iata": "DUR",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "drakensberg ukhahlamba amphitheatre tugela",
+  "guide": {
+   "sobre": "O Drakensberg é a cordilheira mais alta da África do Sul, com o Anfiteatro de 5 km de paredão e a cachoeira Tugela. O parque uKhahlamba é patrimônio da Unesco pela natureza e pelas milhares de pinturas rupestres do povo san.",
+   "fazer": [
+    "Anfiteatro e Tugela Falls: trilha ao topo pelas escadas de corrente",
+    "Tugela Gorge: trilha pelo rio até o túnel de pedra",
+    "Giant's Castle: pinturas rupestres san e abutres-barbudos",
+    "Cathedral Peak: subida e vistas do vale",
+    "Sani Pass: estrada 4x4 até o Lesoto e o pub mais alto da África"
+   ],
+   "comer": [
+    "Boerewors no braai",
+    "Potjiekos: cozido em panela de ferro",
+    "Rusks com café de manhã"
+   ],
+   "dias": "4 a 5 dias: 2 no norte (Anfiteatro), 1 a 2 no centro, 1 em Sani Pass.",
+   "base": "Lodges no Royal Natal, Champagne Valley e Underberg.",
+   "mover": "Carro alugado em Durban (3h) ou Joanesburgo (4h).",
+   "moeda": "Rand sul-africano (ZAR)",
+   "lingua": "Inglês e zulu; inglês ótimo.",
+   "fuso": 0.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "No verão (nov a fev) chove forte à tarde: caminhe cedo. No inverno pode nevar no alto e as noites são geladas.",
+   "wiki": [
+    "Drakensberg",
+    "Parque uKhahlamba-Drakensberg"
+   ]
+  }
+ },
+ {
+  "name": "Essuatíni",
+  "country": "Essuatíni",
+  "lat": -26.5,
+  "lon": 31.4,
+  "fh": 14.5,
+  "tags": "no",
+  "hi": [
+   25,
+   25,
+   24,
+   23,
+   21,
+   19,
+   19,
+   21,
+   23,
+   23,
+   24,
+   25
+  ],
+  "rain": [
+   14,
+   12,
+   11,
+   7,
+   4,
+   2,
+   2,
+   3,
+   6,
+   11,
+   13,
+   14
+  ],
+  "blurb": "Pequeno reino com rinocerontes em Hlane e Mkhaya, vale de Ezulwini e festivais reais.",
+  "risk": [],
+  "iata": "SHO",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "eswatini swaziland suazilandia hlane mlilwane",
+  "guide": {
+   "sobre": "Essuatíni (antiga Suazilândia) é uma das últimas monarquias absolutas da África, pequena, segura e cheia de reservas. Dá para ver rinocerontes a pé, pedalar entre zebras e ver danças tradicionais, emendando com o Kruger.",
+   "fazer": [
+    "Mkhaya: safári a pé atrás de rinocerontes negros e brancos",
+    "Hlane Royal: leões e rinocerontes perto do camp",
+    "Mlilwane: trilhas a pé e de bicicleta entre zebras e antílopes",
+    "Vale de Ezulwini: artesanato, Mantenga e vila cultural",
+    "Malolotja: trilhas de montanha e canopy tour"
+   ],
+   "comer": [
+    "Sishwala: polenta grossa com carne",
+    "Umncweba: carne seca local",
+    "Cerveja tradicional de sorgo"
+   ],
+   "dias": "3 a 4 dias, combinado com o Kruger.",
+   "base": "Mlilwane e Ezulwini; camps em Hlane e Mkhaya.",
+   "mover": "Carro alugado (cruza fácil da África do Sul).",
+   "moeda": "Lilangeni (SZL)",
+   "lingua": "Inglês e suázi; inglês bom.",
+   "fuso": 0.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O rand sul-africano é aceito em todo lugar. Umhlanga (agosto) e Incwala (dez/jan) são os festivais reais; confira as datas, que mudam.",
+   "wiki": [
+    "Essuatíni",
+    "Mlilwane Wildlife Sanctuary"
+   ]
+  }
+ },
+ {
+  "name": "Santo Antão e São Vicente",
+  "country": "Cabo Verde",
+  "lat": 16.95,
+  "lon": -25.1,
+  "fh": 7.0,
+  "tags": "cnpo",
+  "hi": [
+   24,
+   24,
+   25,
+   25,
+   26,
+   26,
+   27,
+   28,
+   29,
+   28,
+   27,
+   25
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   3,
+   1,
+   1,
+   0
+  ],
+  "blurb": "Trilhas em vales verdes vertiginosos de Santo Antão e a música e vida noturna do Mindelo.",
+  "risk": [],
+  "iata": "VXE",
+  "price": 450,
+  "eclipse": [
+   "p",
+   35,
+   0,
+   "07:24",
+   14
+  ],
+  "alias": "santo antao sao vicente mindelo paul ribeira grande",
+  "guide": {
+   "sobre": "São Vicente tem o Mindelo, cidade de casarões coloridos, berço de Cesária Évora e capital cultural de Cabo Verde. Em frente, a 1h de barco, Santo Antão é uma ilha de montanhas e vales verdes com algumas das trilhas mais bonitas do Atlântico.",
+   "fazer": [
+    "Vale do Paul: trilha da Cova até Vila das Pombas entre canaviais",
+    "Ponta do Sol a Fontainhas: caminho costeiro até a vila no penhasco",
+    "Estrada da Corda: a estrada calçada de pedra pela serra",
+    "Mindelo: música ao vivo, mercado de peixe e Praça Nova",
+    "Monte Verde e Baía das Gatas em São Vicente"
+   ],
+   "comer": [
+    "Cachupa: cozido de milho e feijão, prato nacional",
+    "Grogue: aguardente de cana de Santo Antão",
+    "Atum e lagosta grelhados no Mindelo"
+   ],
+   "dias": "6 a 7 dias: 2 no Mindelo e 4 a 5 em Santo Antão.",
+   "base": "Mindelo centro; Ponta do Sol ou Paul em Santo Antão.",
+   "mover": "Ferry Mindelo a Porto Novo (1h); aluguer (vans coletivas) e táxi em Santo Antão.",
+   "moeda": "Escudo cabo-verdiano (CVE)",
+   "lingua": "Português e crioulo; inglês básico.",
+   "fuso": -2.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Voos via Lisboa (TAP) ou via Sal. O mar no canal pode enjoar: vá no ferry da manhã. Fevereiro tem o carnaval do Mindelo.",
+   "wiki": [
+    "Santo Antão (Cabo Verde)",
+    "Mindelo"
+   ]
+  }
+ },
+ {
+  "name": "Ilha do Fogo",
+  "country": "Cabo Verde",
+  "lat": 14.95,
+  "lon": -24.35,
+  "fh": 9.0,
+  "tags": "no",
+  "hi": [
+   26,
+   26,
+   26,
+   26,
+   27,
+   27,
+   28,
+   29,
+   30,
+   30,
+   29,
+   27
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   4,
+   5,
+   2,
+   1,
+   0
+  ],
+  "blurb": "Subida ao vulcão Pico do Fogo, vinho na cratera de Chã das Caldeiras e São Filipe colonial.",
+  "risk": [],
+  "iata": "SFL",
+  "price": 500,
+  "eclipse": [
+   "p",
+   32,
+   0,
+   "07:25",
+   15
+  ],
+  "alias": "fogo cha das caldeiras pico do fogo sao filipe",
+  "guide": {
+   "sobre": "Fogo é um vulcão ativo saindo do mar, com uma cratera de 9 km onde vivem agricultores que fazem vinho e queijo em solo de lava. São Filipe, a cidade, tem sobrados coloniais e praias de areia preta.",
+   "fazer": [
+    "Pico do Fogo: subida de 2.829 m e descida correndo na cinza",
+    "Chã das Caldeiras: vila na cratera e lavas de 2014",
+    "Adega de Chã: vinho de lava",
+    "São Filipe: sobrados coloniais e praia da Fonte Bila",
+    "Brava: ilha vizinha das flores, de barco"
+   ],
+   "comer": [
+    "Vinho de Chã das Caldeiras",
+    "Queijo de cabra do Fogo",
+    "Café do Fogo: cultivado nas encostas"
+   ],
+   "dias": "4 dias: 2 na cratera e 2 em São Filipe.",
+   "base": "Casas de hóspedes em Chã das Caldeiras e São Filipe.",
+   "mover": "Voo via Praia; aluguer (vans) até a cratera; guia para o pico.",
+   "moeda": "Escudo cabo-verdiano (CVE)",
+   "lingua": "Português e crioulo; inglês básico.",
+   "fuso": -2.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Contrate guia local para o Pico (saída de madrugada). Combine com a Ilha de Santiago, onde fica o voo internacional para Praia.",
+   "wiki": [
+    "Fogo (Cabo Verde)",
+    "Pico do Fogo"
+   ]
+  }
+ },
+ {
+  "name": "Acra e Cape Coast",
+  "country": "Gana",
+  "lat": 5.3,
+  "lon": -0.9,
+  "fh": 8.0,
+  "tags": "cpo",
+  "hi": [
+   31,
+   32,
+   32,
+   32,
+   31,
+   29,
+   28,
+   28,
+   29,
+   30,
+   31,
+   31
+  ],
+  "rain": [
+   1,
+   2,
+   4,
+   6,
+   9,
+   12,
+   6,
+   3,
+   5,
+   6,
+   3,
+   1
+  ],
+  "blurb": "Afrobeats e arte em Acra, castelos do tráfico de escravos em Cape Coast e Elmina e a floresta de Kakum.",
+  "risk": [
+   6
+  ],
+  "iata": "ACC",
+  "price": 550,
+  "eclipse": [
+   "p",
+   12,
+   0,
+   "09:40",
+   35
+  ],
+  "alias": "accra cape coast elmina kakum ghana",
+  "guide": {
+   "sobre": "Acra é uma capital vibrante, com bairros de galerias, música ao vivo e comida de rua, e um dos países mais estáveis da África Ocidental. Na costa, os castelos de Cape Coast e Elmina contam a história do tráfico atlântico de escravos.",
+   "fazer": [
+    "Castelo de Cape Coast: porta do não retorno e masmorras",
+    "Castelo de Elmina: fortaleza portuguesa de 1482",
+    "Parque Nacional de Kakum: passarela suspensa no dossel da floresta",
+    "Jamestown e Osu em Acra: farol, murais e Oxford Street",
+    "Labadi e praias de Busua: surfe e descanso"
+   ],
+   "comer": [
+    "Jollof rice: arroz de tomate, rivalidade com a Nigéria",
+    "Kelewele: banana-da-terra frita com gengibre e pimenta",
+    "Banku com tilápia: massa de milho fermentada e peixe grelhado"
+   ],
+   "dias": "6 a 7 dias: 3 em Acra e 3 a 4 na costa de Cape Coast a Busua.",
+   "base": "Osu ou Labone em Acra; resorts de praia perto de Elmina.",
+   "mover": "Uber e Bolt em Acra; carro com motorista na costa.",
+   "moeda": "Cedi ganês (GHS)",
+   "lingua": "Inglês e twi; inglês ótimo.",
+   "fuso": -1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Visto solicitado com antecedência e vacina de febre amarela obrigatória. Dezembro tem festivais (Afrochella, Detty December) e preços altos.",
+   "wiki": [
+    "Acra",
+    "Cape Coast",
+    "Castelo de Elmina"
+   ]
+  }
+ },
+ {
+  "name": "Banjul e rio Gâmbia",
+  "country": "Gâmbia",
+  "lat": 13.45,
+  "lon": -16.58,
+  "fh": 6.0,
+  "tags": "pno",
+  "hi": [
+   32,
+   33,
+   33,
+   32,
+   31,
+   31,
+   30,
+   30,
+   31,
+   32,
+   33,
+   32
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   5,
+   13,
+   17,
+   14,
+   6,
+   0,
+   0
+  ],
+  "blurb": "O menor país da África continental: praias atlânticas, aves e barco pelo rio Gâmbia entre mangues.",
+  "risk": [
+   7,
+   8,
+   9
+  ],
+  "iata": "BJL",
+  "price": 350,
+  "eclipse": [
+   "p",
+   22,
+   0,
+   "08:30",
+   22
+  ],
+  "alias": "gambia banjul kololi serrekunda kunta kinteh",
+  "guide": {
+   "sobre": "A Gâmbia é uma faixa de terra ao longo do rio Gâmbia, com praias de sol garantido no inverno europeu e uma das melhores observações de aves da África. Rio acima há ilhas com chimpanzés e a ilha Kunta Kinteh, do tráfico de escravos.",
+   "fazer": [
+    "Rio Gâmbia: barco até a ilha Kunta Kinteh e Juffureh",
+    "Abuko e Tanji: reservas de aves e vila de pescadores",
+    "Bijilo e Kotu: praias e macacos",
+    "Parque Nacional do Rio Gâmbia: chimpanzés de Baboon Islands",
+    "Serrekunda: mercado e pintura em batik"
+   ],
+   "comer": [
+    "Domoda: cozido de pasta de amendoim",
+    "Benachin: arroz de uma panela só com peixe",
+    "Ostras de mangue grelhadas em Lamin"
+   ],
+   "dias": "6 a 7 dias: 4 na costa e 2 a 3 rio acima.",
+   "base": "Kololi, Kotu ou ecolodges em Tanji e Makasutu.",
+   "mover": "Táxi e motorista; barcos e lodges organizam o rio.",
+   "moeda": "Dalasi gambiano (GMD)",
+   "lingua": "Inglês, mandinga e wolof; inglês bom.",
+   "fuso": -1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Voos charter da Europa de novembro a abril, a melhor época. Ignore os bumsters (rapazes que se oferecem como guia na praia) com firmeza e simpatia.",
+   "wiki": [
+    "Banjul",
+    "Rio Gâmbia"
+   ]
+  }
+ },
+ {
+  "name": "Ouidah e Lomé",
+  "country": "Benin e Togo",
+  "lat": 6.25,
+  "lon": 1.9,
+  "fh": 8.0,
+  "tags": "cpo",
+  "hi": [
+   31,
+   32,
+   32,
+   31,
+   30,
+   28,
+   27,
+   27,
+   28,
+   29,
+   31,
+   31
+  ],
+  "rain": [
+   1,
+   2,
+   4,
+   6,
+   9,
+   11,
+   5,
+   3,
+   5,
+   6,
+   2,
+   1
+  ],
+  "blurb": "Berço do vodu em Ouidah, a cidade sobre palafitas de Ganvié e os mercados de Lomé.",
+  "risk": [
+   6
+  ],
+  "iata": "COO",
+  "price": 650,
+  "eclipse": [
+   "p",
+   11,
+   0,
+   "09:45",
+   37
+  ],
+  "alias": "ouidah ganvie cotonou lome benin togo voodoo",
+  "guide": {
+   "sobre": "O sul do Benin é a terra do vodu, religião oficial e viva, com templos, fetiches e o Festival Vodu de 10 de janeiro em Ouidah. Ganvié é uma cidade inteira sobre palafitas num lago, e Lomé, no Togo, tem mercados e praias a 2h de estrada.",
+   "fazer": [
+    "Ouidah: Templo das Pítons, Rota dos Escravos e Porta do Não Retorno",
+    "Ganvié: piroga pela cidade lacustre do lago Nokoué",
+    "Abomey: palácios reais do antigo reino do Daomé",
+    "Mercado Dantokpa em Cotonou: um dos maiores da África Ocidental",
+    "Lomé: Grande Mercado e mercado de fetiches de Akodessewa"
+   ],
+   "comer": [
+    "Pâte com molho de amendoim ou quiabo",
+    "Peixe braisé com akassa",
+    "Aloko: banana-da-terra frita"
+   ],
+   "dias": "6 a 7 dias: 3 em Ouidah e Cotonou, 1 em Abomey, 2 em Lomé.",
+   "base": "Ouidah (pousadas na praia) e Cotonou; centro de Lomé.",
+   "mover": "Carro com motorista e guia; a fronteira Benin-Togo é por terra na costa.",
+   "moeda": "Franco CFA (XOF)",
+   "lingua": "Francês e fon/ewe; inglês fraco.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "E-visa para o Benin; vacina de febre amarela obrigatória. Fique no sul: o norte dos dois países tem alerta de segurança por grupos armados.",
+   "wiki": [
+    "Ouidah",
+    "Ganvié",
+    "Lomé"
+   ]
+  }
+ },
+ {
+  "name": "Abidjan e Assinie",
+  "country": "Costa do Marfim",
+  "lat": 5.3,
+  "lon": -3.9,
+  "fh": 7.5,
+  "tags": "cpo",
+  "hi": [
+   31,
+   32,
+   32,
+   32,
+   31,
+   29,
+   28,
+   28,
+   28,
+   29,
+   31,
+   31
+  ],
+  "rain": [
+   3,
+   3,
+   6,
+   10,
+   16,
+   20,
+   9,
+   6,
+   8,
+   12,
+   10,
+   6
+  ],
+  "blurb": "A Manhattan da África Ocidental, a Grand-Bassam colonial e praias de lagoa e mar em Assinie.",
+  "risk": [
+   5,
+   6
+  ],
+  "iata": "ABJ",
+  "price": 550,
+  "eclipse": [
+   "p",
+   10,
+   0,
+   "09:35",
+   33
+  ],
+  "alias": "abidjan assinie grand bassam ivory coast cote d'ivoire",
+  "guide": {
+   "sobre": "Abidjan é a metrópole francófona mais dinâmica da África Ocidental, com arranha-céus no Plateau, maquis animados e coupé-décalé. Grand-Bassam, a antiga capital colonial, é patrimônio da Unesco, e Assinie é uma faixa de areia entre lagoa e oceano.",
+   "fazer": [
+    "Plateau e Catedral de São Paulo: arquitetura moderna de Abidjan",
+    "Treichville e Marcory: maquis e vida noturna",
+    "Grand-Bassam: casarões coloniais e Museu Nacional do Traje",
+    "Assinie: praias entre a lagoa Aby e o Atlântico",
+    "Parque Nacional do Banco: floresta tropical dentro da cidade"
+   ],
+   "comer": [
+    "Attiéké com peixe braisé: cuscuz de mandioca e peixe grelhado",
+    "Alloco: banana-da-terra frita com pimenta",
+    "Kedjenou: frango cozido lentamente com legumes"
+   ],
+   "dias": "5 a 6 dias: 3 em Abidjan e 2 a 3 em Assinie e Grand-Bassam.",
+   "base": "Plateau ou Cocody em Abidjan; hotéis de praia em Assinie.",
+   "mover": "Táxis laranja e Yango em Abidjan; carro ou motorista para a costa.",
+   "moeda": "Franco CFA (XOF)",
+   "lingua": "Francês; inglês fraco.",
+   "fuso": -1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "E-visa obrigatória e vacina de febre amarela. No Atlântico de Assinie e Bassam há correntes muito fortes: nade na lagoa.",
+   "wiki": [
+    "Abidjan",
+    "Grand-Bassam",
+    "Assinie-Mafia"
+   ]
+  }
+ },
+ {
+  "name": "Loango",
+  "country": "Gabão",
+  "lat": -2.0,
+  "lon": 9.5,
+  "fh": 10.0,
+  "tags": "pno",
+  "hi": [
+   30,
+   30,
+   31,
+   31,
+   30,
+   28,
+   27,
+   27,
+   28,
+   29,
+   30,
+   30
+  ],
+  "rain": [
+   12,
+   12,
+   15,
+   15,
+   10,
+   2,
+   1,
+   2,
+   8,
+   16,
+   16,
+   13
+  ],
+  "blurb": "Elefantes e hipopótamos na praia, gorilas e baleias: a 'última costa do Éden' na floresta do Gabão.",
+  "risk": [
+   10,
+   11
+  ],
+  "iata": "POG",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "loango gabon gabao iguela",
+  "guide": {
+   "sobre": "Loango é um parque nacional na costa do Gabão onde a floresta tropical encontra o Atlântico, com elefantes, búfalos e hipopótamos nas praias. Tem gorilas habituados, baleias-jubarte de julho a setembro e quase nenhum turista.",
+   "fazer": [
+    "Safári de barco na lagoa Iguela: elefantes e hipopótamos",
+    "Praias de Loango: elefantes e búfalos na areia",
+    "Trekking de gorilas-ocidentais habituados",
+    "Baleias e golfinhos: observação de julho a setembro",
+    "Pesca esportiva de tarpão na foz das lagoas"
+   ],
+   "comer": [
+    "Nyembwe: frango com molho de polpa de dendê",
+    "Peixe do rio grelhado com bâton de manioc",
+    "Odika: molho de manga selvagem"
+   ],
+   "dias": "5 a 6 dias em lodge, mais 1 em Libreville ou Port-Gentil.",
+   "base": "Loango Lodge e camps satélites no parque.",
+   "mover": "Voo para Port-Gentil ou Libreville e transfer de barco ou avião pequeno.",
+   "moeda": "Franco CFA (XAF)",
+   "lingua": "Francês; inglês fraco.",
+   "fuso": -0.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Viagem cara e só por pacote com o lodge. E-visa e febre amarela obrigatórias; a estação seca (jun a set) é a melhor para baleias e gorilas.",
+   "wiki": [
+    "Parque Nacional de Loango"
+   ]
+  }
+ },
+ {
+  "name": "Saint-Louis e Lompoul",
+  "country": "Senegal",
+  "lat": 16.02,
+  "lon": -16.5,
+  "fh": 5.0,
+  "tags": "cno",
+  "hi": [
+   30,
+   32,
+   32,
+   30,
+   29,
+   30,
+   31,
+   31,
+   32,
+   33,
+   33,
+   30
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   3,
+   7,
+   6,
+   2,
+   0,
+   0
+  ],
+  "blurb": "Cidade colonial na ilha do rio Senegal, aves de Djoudj e uma noite nas dunas laranja de Lompoul.",
+  "risk": [
+   8,
+   9
+  ],
+  "iata": "DSS",
+  "price": 350,
+  "eclipse": [
+   "p",
+   30,
+   0,
+   "08:32",
+   22
+  ],
+  "alias": "saint louis senegal lompoul djoudj langue de barbarie",
+  "guide": {
+   "sobre": "Saint-Louis foi a capital da África Ocidental Francesa e é uma ilha de casarões coloniais com varandas, ligada ao continente pela ponte Faidherbe. Perto ficam o parque de aves de Djoudj, a Langue de Barbarie e o deserto de dunas de Lompoul.",
+   "fazer": [
+    "Ilha de Saint-Louis: casarões coloniais e ponte Faidherbe de charrete",
+    "Guet Ndar: bairro e porto de pirogas coloridas",
+    "Parque Nacional de Djoudj: pelicanos e flamingos de novembro a abril",
+    "Langue de Barbarie: restinga com aves e praias",
+    "Deserto de Lompoul: noite em tenda mauritana nas dunas"
+   ],
+   "comer": [
+    "Thieboudienne: arroz com peixe, prato nacional nascido em Saint-Louis",
+    "Yassa: frango ou peixe com cebola e limão",
+    "Bissap: suco de hibisco"
+   ],
+   "dias": "4 a 5 dias: 3 em Saint-Louis e 1 a 2 em Lompoul.",
+   "base": "Hotéis na ilha de Saint-Louis; acampamento em Lompoul.",
+   "mover": "Carro com motorista desde Dacar (4h) ou ônibus.",
+   "moeda": "Franco CFA (XOF)",
+   "lingua": "Francês e wolof; inglês fraco.",
+   "fuso": -1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Combine com Dacar e o Saloum, que já existem no app. O festival de jazz de Saint-Louis acontece entre maio e junho.",
+   "wiki": [
+    "Saint-Louis (Senegal)",
+    "Parque Nacional dos Pássaros de Djoudj"
+   ]
+  }
  }
 ]

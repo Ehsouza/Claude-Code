@@ -691,5 +691,2224 @@
     "Quedlinburg"
    ]
   }
+ },
+ {
+  "name": "Bruges e Gante",
+  "country": "Bélgica",
+  "lat": 51.1,
+  "lon": 3.5,
+  "fh": 2.0,
+  "tags": "c",
+  "hi": [
+   6,
+   7,
+   10,
+   14,
+   18,
+   20,
+   22,
+   23,
+   20,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   13,
+   11,
+   11,
+   9,
+   10,
+   9,
+   9,
+   10,
+   10,
+   12,
+   13,
+   13
+  ],
+  "blurb": "As duas joias flamengas com calma: canais e beguinário de Bruges, Gante medieval e boêmia e a costa belga.",
+  "risk": [],
+  "iata": "BRU",
+  "price": 80,
+  "eclipse": [
+   "p",
+   43,
+   0,
+   "11:02",
+   42
+  ],
+  "alias": "brugge bruges gent ghent ghent flanders flandres",
+  "guide": {
+   "sobre": "Bruges é a cidade medieval mais bem preservada de Flandres, com canais, praças e o beguinário, e Gante mistura castelo, cais góticos e vida universitária. Com mais tempo que um bate-volta dá para pedalar até Damme e ir à costa belga de bonde.",
+   "fazer": [
+    "Bruges: Markt, subida ao campanário (Belfort) e barco pelos canais",
+    "Beguinário e Minnewater: o canto mais tranquilo de Bruges cedo de manhã",
+    "Damme: vila a 7 km de Bruges pela ciclovia ao lado do canal",
+    "Gante: Graslei e Korenlei, castelo Gravensteen e o Retábulo do Cordeiro Místico",
+    "Costa belga: bonde Kusttram de Ostende a De Haan, com vilas belle époque"
+   ],
+   "comer": [
+    "Waterzooi: ensopado cremoso de frango ou peixe de Gante",
+    "Moules-frites: mexilhões com batata frita",
+    "Cerveja Zot e Straffe Hendrik: cervejarias da própria Bruges"
+   ],
+   "dias": "4 dias: 2 em Bruges com Damme, 2 em Gante, ou trocar um por praia em Ostende no verão.",
+   "base": "Centro histórico de Bruges e Patershol em Gante.",
+   "mover": "Trem de Bruxelas Aeroporto a Gante (40 min) e Bruges (1h); entre as duas, 25 min. Bicicleta em tudo.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Holandês (flamengo), francês; inglês excelente.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Durmam em Bruges: os grupos de excursão saem às 17h e a cidade iluminada fica de vocês. O Retábulo de Gante tem horário e ingresso próprio na Catedral de São Bavão.",
+   "wiki": [
+    "Bruges",
+    "Gante"
+   ]
+  }
+ },
+ {
+  "name": "Antuérpia",
+  "country": "Bélgica",
+  "lat": 51.22,
+  "lon": 4.4,
+  "fh": 2.0,
+  "tags": "c",
+  "hi": [
+   6,
+   7,
+   11,
+   15,
+   19,
+   21,
+   23,
+   23,
+   20,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   13,
+   11,
+   12,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   11,
+   13,
+   13
+  ],
+  "blurb": "Rubens, diamantes, moda e a estação mais bonita da Europa, num porto com museus e bares ótimos.",
+  "risk": [],
+  "iata": "BRU",
+  "price": 80,
+  "eclipse": [
+   "p",
+   42,
+   0,
+   "11:03",
+   43
+  ],
+  "alias": "antwerpen antwerp anvers",
+  "guide": {
+   "sobre": "Antuérpia é a cidade de Rubens e um dos maiores portos da Europa, com catedral gótica, casas de guildas e o bairro dos diamantes. Desde os Seis de Antuérpia virou também capital da moda, com museus novos e um centro animado.",
+   "fazer": [
+    "Catedral de Nossa Senhora: quatro Rubens e a torre gótica",
+    "Rubenshuis: casa-ateliê do pintor com jardim barroco",
+    "MAS: museu do porto com terraço panorâmico gratuito",
+    "Estação Central: hall de mármore e cúpula, uma das mais bonitas do mundo",
+    "Museu Plantin-Moretus: gráfica do século XVI com as prensas mais antigas, UNESCO"
+   ],
+   "comer": [
+    "Antwerpse handjes: biscoitos em forma de mão, símbolo da cidade",
+    "De Koninck (Bolleke): cerveja âmbar da cidade servida em taça redonda",
+    "Stoverij: ensopado de carne na cerveja com batata frita"
+   ],
+   "dias": "3 dias: centro e Rubens, porto com MAS e Eilandje, e Zuid com o museu KMSKA e lojas de moda.",
+   "base": "Centro histórico ou Het Zuid.",
+   "mover": "Trem direto do aeroporto de Bruxelas em 30 min; a pé e de bonde na cidade.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Holandês (flamengo); inglês excelente.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O KMSKA reabriu depois de 11 anos e é o museu-chave dos mestres flamengos: reservem horário online. Gante fica a 50 min de trem para um bate-volta.",
+   "wiki": [
+    "Antuérpia"
+   ]
+  }
+ },
+ {
+  "name": "Roterdã e Haia",
+  "country": "Países Baixos",
+  "lat": 51.97,
+  "lon": 4.4,
+  "fh": 2.1,
+  "tags": "c",
+  "hi": [
+   6,
+   7,
+   10,
+   14,
+   18,
+   20,
+   22,
+   22,
+   19,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   13,
+   10,
+   11,
+   9,
+   9,
+   10,
+   10,
+   11,
+   11,
+   12,
+   13,
+   13
+  ],
+  "blurb": "Arquitetura ousada do porto de Roterdã, a Moça com Brinco de Pérola em Haia e os moinhos de Kinderdijk.",
+  "risk": [],
+  "iata": "RTM",
+  "price": 90,
+  "eclipse": [
+   "p",
+   40,
+   0,
+   "11:04",
+   43
+  ],
+  "alias": "rotterdam den haag the hague la haya kinderdijk delft",
+  "guide": {
+   "sobre": "Roterdã foi reconstruída depois da guerra como laboratório de arquitetura moderna, com casas-cubo, o Markthal e a ponte Erasmus. Haia, sede do governo e dos tribunais internacionais, tem o Mauritshuis e a praia de Scheveningen, e Delft fica no meio do caminho.",
+   "fazer": [
+    "Markthal e casas-cubo: mercado coberto em arco e casas inclinadas de Piet Blom",
+    "Depot Boijmans: armazém de arte espelhado com terraço no telhado",
+    "Kinderdijk: 19 moinhos do século XVIII, de waterbus a partir de Roterdã",
+    "Mauritshuis: Vermeer e Rembrandt num palacete em Haia",
+    "Delft: canais, a cerâmica azul e a Nieuwe Kerk"
+   ],
+   "comer": [
+    "Kibbeling: pedaços de peixe empanado com molho de alho",
+    "Haring: arenque cru com cebola, comido na barraca",
+    "Stroopwafel: biscoito de calda quente, melhor no mercado"
+   ],
+   "dias": "4 dias: 2 em Roterdã com Kinderdijk, 1 em Haia com Scheveningen e 1 em Delft.",
+   "base": "Roterdã centro ou Kop van Zuid.",
+   "mover": "Trens a cada 10 min entre Roterdã, Delft e Haia (25 min no total); cartão de crédito direto na catraca.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Holandês; inglês excelente.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Pagem o trem e o metrô passando o cartão de crédito sem contato (OVpay). Se o voo a Roterdã estiver caro, Amsterdã-Schiphol fica a 25 min de trem.",
+   "wiki": [
+    "Roterdã",
+    "Haia",
+    "Delft"
+   ]
+  }
+ },
+ {
+  "name": "Giethoorn e Frísia",
+  "country": "Países Baixos",
+  "lat": 52.74,
+  "lon": 6.08,
+  "fh": 2.2,
+  "tags": "no",
+  "hi": [
+   5,
+   6,
+   10,
+   14,
+   18,
+   20,
+   22,
+   22,
+   19,
+   14,
+   9,
+   6
+  ],
+  "rain": [
+   13,
+   10,
+   12,
+   9,
+   10,
+   10,
+   10,
+   11,
+   11,
+   12,
+   13,
+   13
+  ],
+  "blurb": "Vila sem ruas onde se anda de barco, parques de turfeiras e as cidades das Onze Cidades da Frísia.",
+  "risk": [],
+  "iata": "AMS",
+  "price": 90,
+  "eclipse": [
+   "p",
+   37,
+   0,
+   "11:06",
+   44
+  ],
+  "alias": "giethoorn weerribben friesland frisia leeuwarden hindeloopen",
+  "guide": {
+   "sobre": "Giethoorn é uma vila de casas de telhado de palha ligadas por canais e pontes de madeira, no meio do parque nacional Weerribben-Wieden. Ao norte, a Frísia tem cidadezinhas históricas, lagos de vela e língua própria, longe das multidões de Amsterdã.",
+   "fazer": [
+    "Giethoorn: barco elétrico (whisper boat) pelos canais e lagos",
+    "Weerribben-Wieden: canoa e trilhas nas turfeiras com garças e lontras",
+    "Leeuwarden: torre inclinada Oldehove e o museu Fries",
+    "Hindeloopen e Stavoren: vilas portuárias à beira do IJsselmeer",
+    "Sneek: portão d'água e vela nos lagos da Frísia"
+   ],
+   "comer": [
+    "Suikerbrood: pão doce frísio com pedaços de açúcar",
+    "Bitterballen: bolinhos fritos de ragu com mostarda",
+    "Beerenburg: licor de ervas da Frísia"
+   ],
+   "dias": "3 a 4 dias: 2 em Giethoorn e no parque, 1 ou 2 na Frísia entre Leeuwarden e o IJsselmeer.",
+   "base": "Giethoorn (pousada à beira do canal) ou Leeuwarden.",
+   "mover": "Trem de Schiphol a Steenwijk (1h40) e ônibus a Giethoorn; carro ajuda na Frísia.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Holandês; inglês excelente.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Vão cedo ou fiquem a noite: entre 11h e 16h os canais de Giethoorn enchem de barcos de excursão. Alugar um whisper boat próprio não exige habilitação.",
+   "wiki": [
+    "Giethoorn",
+    "Leeuwarden"
+   ]
+  }
+ },
+ {
+  "name": "Maastricht e Aachen",
+  "country": "Países Baixos e Alemanha",
+  "lat": 50.8,
+  "lon": 5.9,
+  "fh": 2.0,
+  "tags": "co",
+  "hi": [
+   5,
+   7,
+   11,
+   15,
+   19,
+   22,
+   24,
+   24,
+   20,
+   15,
+   9,
+   6
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   9,
+   10,
+   10,
+   10,
+   9,
+   10,
+   10,
+   12,
+   12
+  ],
+  "blurb": "A cidade mais latina da Holanda, com livraria numa igreja, e a catedral de Carlos Magno do outro lado da fronteira.",
+  "risk": [],
+  "iata": "EIN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   44,
+   0,
+   "11:04",
+   44
+  ],
+  "alias": "maastricht aachen aix-la-chapelle limburg valkenburg",
+  "guide": {
+   "sobre": "Maastricht, no extremo sul da Holanda, tem praças de café, ruas de pedra e cozinha mais borgonhesa que holandesa. A 30 min, Aachen guarda a catedral onde Carlos Magno está enterrado, e as colinas de Limburgo têm vinhedos e cavernas.",
+   "fazer": [
+    "Dominicanen: livraria dentro de uma igreja gótica",
+    "Vrijthof: praça principal com a basílica de São Servácio",
+    "Grutas de Sint-Pietersberg: túneis de marga escavados ao longo de séculos",
+    "Catedral de Aachen: capela palatina de Carlos Magno, UNESCO",
+    "Valkenburg: castelo em ruínas e vilas nas colinas de Limburgo"
+   ],
+   "comer": [
+    "Vlaai: torta de frutas de Limburgo",
+    "Zuurvlees: carne agridoce cozida com batata frita",
+    "Aachener Printen: biscoito de especiarias de Aachen"
+   ],
+   "dias": "3 dias: 2 em Maastricht com as grutas e Valkenburg, 1 em Aachen com as termas.",
+   "base": "Centro de Maastricht, perto do Vrijthof ou em Wyck.",
+   "mover": "Trem de Eindhoven a Maastricht em 1h; ônibus direto a Aachen em 30 min. A pé e de bicicleta.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Holandês e alemão; inglês muito bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O mercado de Natal do Vrijthof e o de Aachen ficam a meia hora: dezembro é ótima época. Liège e Bruxelas também estão a 30 min e 1h30 de trem.",
+   "wiki": [
+    "Maastricht",
+    "Aachen"
+   ]
+  }
+ },
+ {
+  "name": "Ardenas belgas",
+  "country": "Bélgica",
+  "lat": 50.25,
+  "lon": 5.2,
+  "fh": 2.0,
+  "tags": "no",
+  "hi": [
+   4,
+   5,
+   9,
+   13,
+   17,
+   20,
+   22,
+   22,
+   18,
+   13,
+   8,
+   5
+  ],
+  "rain": [
+   14,
+   12,
+   13,
+   10,
+   11,
+   11,
+   11,
+   11,
+   11,
+   12,
+   14,
+   14
+  ],
+  "blurb": "Florestas, rios de caiaque, castelos e cervejas trapistas: Dinant, Durbuy e Bouillon no sul da Bélgica.",
+  "risk": [],
+  "iata": "CRL",
+  "price": 60,
+  "eclipse": [
+   "p",
+   46,
+   0,
+   "11:04",
+   44
+  ],
+  "alias": "ardennes ardennen dinant durbuy bouillon wallonia valonia",
+  "guide": {
+   "sobre": "As Ardenas são colinas de floresta cortadas por rios no sul da Bélgica, com cidadelas sobre penhascos e vilas de pedra. É destino de caminhada, caiaque, castelos e cerveja de abadia, com muito turismo belga e quase nenhum estrangeiro.",
+   "fazer": [
+    "Dinant: cidadela sobre o rio Meuse e a casa de Adolphe Sax",
+    "Durbuy: dita a menor cidade do mundo, ruas de pedra e labirinto de topiaria",
+    "Castelo de Bouillon: fortaleza de Godofredo, o cruzado, sobre o rio Semois",
+    "Grutas de Han: rio subterrâneo e parque de animais",
+    "Caiaque no Lesse: descida de 21 km entre Houyet e Anseremme"
+   ],
+   "comer": [
+    "Truta das Ardenas: grelhada com amêndoas",
+    "Jambon d'Ardenne: presunto defumado da região",
+    "Orval e Rochefort: cervejas trapistas feitas nas abadias da região"
+   ],
+   "dias": "4 dias: 2 em Dinant e no Lesse, 1 em Durbuy e Han, 1 em Bouillon e Orval.",
+   "base": "Dinant ou Durbuy, em casa de campo (gîte).",
+   "mover": "Carro é praticamente obrigatório; Dinant tem trem de Namur.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A abadia de Orval tem loja e café com a cerveja jovem (Petite Orval) que só se encontra lá. Fins de semana de verão lotam de belgas: reservem os caiaques.",
+   "wiki": [
+    "Ardenas",
+    "Dinant",
+    "Durbuy"
+   ]
+  }
+ },
+ {
+  "name": "Cornualha",
+  "country": "Reino Unido",
+  "lat": 50.26,
+  "lon": -5.05,
+  "fh": 2.2,
+  "tags": "pn",
+  "hi": [
+   10,
+   10,
+   11,
+   13,
+   16,
+   18,
+   20,
+   20,
+   18,
+   15,
+   12,
+   10
+  ],
+  "rain": [
+   15,
+   12,
+   12,
+   10,
+   9,
+   8,
+   8,
+   9,
+   10,
+   13,
+   14,
+   15
+  ],
+  "blurb": "Enseadas de areia, vilas de pescadores, o teatro de Minack na falésia e surfe na ponta sudoeste da Inglaterra.",
+  "risk": [],
+  "iata": "BRS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   47,
+   0,
+   "09:55",
+   37
+  ],
+  "alias": "cornwall kernow st ives penzance newquay",
+  "guide": {
+   "sobre": "A Cornualha é a península do extremo sudoeste da Inglaterra, com clima mais ameno, praias de água verde e falésias com trilha costeira. Mistura vilas de pescadores, minas antigas de estanho, jardins subtropicais e uma cultura celta própria.",
+   "fazer": [
+    "St Ives: praias, porto e a Tate St Ives com os artistas locais",
+    "Minack Theatre: anfiteatro escavado na falésia sobre o mar",
+    "St Michael's Mount: castelo numa ilha alcançada a pé na maré baixa",
+    "South West Coast Path: trecho de Land's End a Porthcurno",
+    "Eden Project: biomas gigantes com floresta tropical numa antiga mina"
+   ],
+   "comer": [
+    "Cornish pasty: pastel assado de carne, batata e nabo",
+    "Cream tea: scone com creme de leite grosso e geleia",
+    "Peixe do dia em Padstow: os restaurantes de Rick Stein"
+   ],
+   "dias": "5 a 7 dias: 3 no oeste (St Ives, Penzance, Land's End) e 2 a 4 no norte e sul (Padstow, Fowey, Eden Project).",
+   "base": "St Ives ou Falmouth.",
+   "mover": "Carro alugado em Bristol (3h até a Cornualha) ou trem de Londres a Penzance; estradas estreitas com muros de pedra.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Evitem o mês de agosto: o trânsito e os preços dobram nas férias escolares inglesas.",
+   "wiki": [
+    "Cornualha",
+    "St Ives (Cornualha)"
+   ]
+  }
+ },
+ {
+  "name": "Lake District",
+  "country": "Reino Unido",
+  "lat": 54.5,
+  "lon": -3.05,
+  "fh": 2.3,
+  "tags": "n",
+  "hi": [
+   7,
+   7,
+   9,
+   12,
+   16,
+   18,
+   19,
+   19,
+   16,
+   13,
+   9,
+   7
+  ],
+  "rain": [
+   20,
+   16,
+   17,
+   13,
+   12,
+   12,
+   13,
+   15,
+   15,
+   18,
+   19,
+   19
+  ],
+  "blurb": "Lagos entre montanhas peladas, trilhas até o Scafell Pike, pubs de pedra e a terra de Beatrix Potter.",
+  "risk": [],
+  "iata": "MAN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   33,
+   0,
+   "09:59",
+   37
+  ],
+  "alias": "lake district lakes cumbria windermere keswick",
+  "guide": {
+   "sobre": "O Lake District é o parque nacional mais famoso da Inglaterra, com dezesseis lagos entre montanhas (fells) e vilas de pedra cinza. É destino de caminhada, barco e pubs, que inspirou Wordsworth e Beatrix Potter.",
+   "fazer": [
+    "Catbells: subida curta com a melhor vista do lago Derwentwater",
+    "Ullswater Steamers: barco histórico e trilha de volta pela margem",
+    "Helvellyn por Striding Edge: crista clássica para quem tem experiência",
+    "Hill Top: casa de Beatrix Potter em Near Sawrey",
+    "Castlerigg: círculo de pedras neolítico com montanhas em volta"
+   ],
+   "comer": [
+    "Cumberland sausage: linguiça em espiral, com purê",
+    "Sticky toffee pudding: bolo de tâmaras com calda de caramelo, criado em Cartmel",
+    "Kendal Mint Cake: barra de menta e açúcar para as trilhas"
+   ],
+   "dias": "4 a 5 dias: 2 em Keswick com trilhas, 1 em Ullswater, 1 em Grasmere e Ambleside, 1 em Windermere.",
+   "base": "Keswick ou Ambleside.",
+   "mover": "Trem de Manchester a Windermere em 2h e ônibus locais; carro ajuda, mas estacionar é difícil no verão.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Chove muito o ano todo: levem impermeável e botas, e prefiram maio, junho e setembro.",
+   "wiki": [
+    "Lake District"
+   ]
+  }
+ },
+ {
+  "name": "Liverpool e Manchester",
+  "country": "Reino Unido",
+  "lat": 53.45,
+  "lon": -2.6,
+  "fh": 2.3,
+  "tags": "c",
+  "hi": [
+   7,
+   8,
+   10,
+   13,
+   17,
+   19,
+   21,
+   20,
+   18,
+   14,
+   10,
+   8
+  ],
+  "rain": [
+   14,
+   11,
+   12,
+   10,
+   10,
+   10,
+   11,
+   12,
+   11,
+   14,
+   14,
+   14
+  ],
+  "blurb": "Beatles, futebol e música: as docas de Liverpool, o Cavern Club e a Manchester industrial e criativa.",
+  "risk": [],
+  "iata": "MAN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   36,
+   0,
+   "09:59",
+   38
+  ],
+  "alias": "liverpool manchester beatles anfield old trafford",
+  "guide": {
+   "sobre": "Liverpool e Manchester, a 50 min de trem, são as duas grandes cidades operárias do norte da Inglaterra, rivais no futebol e na música. Liverpool tem as docas reformadas e a herança dos Beatles; Manchester, museus da revolução industrial, bairros de bares e a cena musical do Oasis e do Joy Division.",
+   "fazer": [
+    "Royal Albert Dock e The Beatles Story: docas de tijolo à beira do Mersey",
+    "Cavern Club e Mathew Street: o porão onde os Beatles começaram",
+    "Anfield ou Old Trafford: tour do estádio ou jogo da Premier League",
+    "Northern Quarter: bares, lojas de discos e grafites em Manchester",
+    "Science and Industry Museum: fábricas e a primeira estação de trem de passageiros"
+   ],
+   "comer": [
+    "Scouse: ensopado de carne e batata que deu nome aos de Liverpool",
+    "Manchester tart: torta de creme e geleia com coco",
+    "Curry Mile: restaurantes indianos e paquistaneses em Rusholme"
+   ],
+   "dias": "4 dias: 2 em Liverpool e 2 em Manchester, encaixando um jogo de futebol.",
+   "base": "Ropewalks em Liverpool e Northern Quarter em Manchester.",
+   "mover": "Trens a cada 15 min entre as duas cidades; a pé e de bonde (Metrolink) em Manchester.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Ingressos de Premier League vendem quase só para sócios: comprem pacotes oficiais de hospitalidade ou jogos de copa.",
+   "wiki": [
+    "Liverpool",
+    "Manchester"
+   ]
+  }
+ },
+ {
+  "name": "York",
+  "country": "Reino Unido",
+  "lat": 53.96,
+  "lon": -1.08,
+  "fh": 2.3,
+  "tags": "cn",
+  "hi": [
+   7,
+   8,
+   10,
+   13,
+   16,
+   19,
+   22,
+   21,
+   18,
+   14,
+   10,
+   7
+  ],
+  "rain": [
+   11,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   10,
+   11,
+   11
+  ],
+  "blurb": "Muralhas romanas e medievais, a catedral gótica York Minster, as Shambles e os vales de Yorkshire.",
+  "risk": [],
+  "iata": "MAN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   35,
+   0,
+   "10:00",
+   39
+  ],
+  "alias": "york yorkshire dales whitby",
+  "guide": {
+   "sobre": "York é a cidade medieval mais completa da Inglaterra, com muralhas inteiras, a catedral York Minster e ruas tortas como as Shambles. Em volta, os Yorkshire Dales e os North York Moors têm vales verdes, abadias em ruínas e a costa de Whitby.",
+   "fazer": [
+    "York Minster: catedral gótica com o maior vitral medieval e a torre",
+    "Muralhas de York: volta de 3 km sobre os muros",
+    "The Shambles: rua medieval de casas tortas",
+    "National Railway Museum: locomotivas históricas, entrada gratuita",
+    "Whitby: porto e abadia em ruínas que inspiraram o Drácula"
+   ],
+   "comer": [
+    "Yorkshire pudding: massa assada com rosbife e molho",
+    "Afternoon tea no Bettys: salão de chá tradicional desde 1919",
+    "Wensleydale: queijo branco dos Dales, com bolo de frutas"
+   ],
+   "dias": "3 a 4 dias: 2 em York e 1 ou 2 nos Dales ou em Whitby pelos North York Moors.",
+   "base": "Dentro das muralhas de York.",
+   "mover": "Trem de Manchester Aeroporto a York em 1h40; carro ou ônibus para Dales e Whitby.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. O trem a vapor North Yorkshire Moors Railway até Whitby precisa de reserva no verão.",
+   "wiki": [
+    "Iorque",
+    "York Minster"
+   ]
+  }
+ },
+ {
+  "name": "Oxford e Cambridge",
+  "country": "Reino Unido",
+  "lat": 52.0,
+  "lon": -0.6,
+  "fh": 2.1,
+  "tags": "c",
+  "hi": [
+   8,
+   9,
+   12,
+   15,
+   18,
+   21,
+   24,
+   23,
+   20,
+   15,
+   11,
+   8
+  ],
+  "rain": [
+   11,
+   9,
+   9,
+   9,
+   9,
+   8,
+   8,
+   8,
+   8,
+   11,
+   11,
+   11
+  ],
+  "blurb": "As duas universidades mais antigas da Inglaterra: colleges góticos, bibliotecas e barcos punt no rio.",
+  "risk": [],
+  "iata": "STN",
+  "price": 70,
+  "eclipse": [
+   "p",
+   41,
+   0,
+   "10:00",
+   40
+  ],
+  "alias": "oxford cambridge oxbridge",
+  "guide": {
+   "sobre": "Oxford e Cambridge são cidades universitárias medievais com dezenas de colleges, cada um com capela, pátios e jardins. Oxford é mais urbana, com a Bodleian e a Radcliffe Camera; Cambridge é mais verde, com os Backs à beira do rio Cam.",
+   "fazer": [
+    "Bodleian Library e Radcliffe Camera: bibliotecas históricas de Oxford (visita guiada)",
+    "Christ Church: college com o salão que inspirou Hogwarts",
+    "King's College Chapel: abóbada em leque e coro famoso em Cambridge",
+    "Punting no Cam: barco a vara pelos Backs",
+    "Blenheim Palace: palácio onde nasceu Churchill, perto de Oxford"
+   ],
+   "comer": [
+    "Afternoon tea: scones e sanduíches de pepino",
+    "Pub lunch no The Eagle: pub onde anunciaram o DNA em Cambridge",
+    "Fish and chips: peixe empanado com batata"
+   ],
+   "dias": "4 dias: 2 em Oxford com Blenheim e 2 em Cambridge, ligadas por ônibus direto ou via Londres.",
+   "base": "Centro de Oxford e de Cambridge.",
+   "mover": "Ônibus diretos de Stansted e Heathrow às duas cidades; entre elas, ônibus X5 (3h30) ou trem via Londres.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Os colleges fecham em semanas de provas (maio e junho): confiram horários de visita no site de cada um.",
+   "wiki": [
+    "Oxford",
+    "Cambridge"
+   ]
+  }
+ },
+ {
+  "name": "Brighton e Sete Irmãs",
+  "country": "Reino Unido",
+  "lat": 50.8,
+  "lon": -0.1,
+  "fh": 2.1,
+  "tags": "cpn",
+  "hi": [
+   8,
+   8,
+   10,
+   13,
+   16,
+   19,
+   21,
+   21,
+   19,
+   15,
+   11,
+   9
+  ],
+  "rain": [
+   12,
+   9,
+   9,
+   9,
+   8,
+   7,
+   7,
+   8,
+   9,
+   12,
+   12,
+   12
+  ],
+  "blurb": "Píer vitoriano, The Lanes e vida LGBT em Brighton, e as falésias brancas das Seven Sisters e de Beachy Head.",
+  "risk": [],
+  "iata": "LGW",
+  "price": 70,
+  "eclipse": [
+   "p",
+   44,
+   0,
+   "10:00",
+   40
+  ],
+  "alias": "brighton seven sisters beachy head sussex south downs",
+  "guide": {
+   "sobre": "Brighton é a praia mais animada da Inglaterra, com píer, palácio indiano extravagante e um clima liberal. A leste, as falésias de giz das Seven Sisters e de Beachy Head descem até o mar no parque nacional South Downs.",
+   "fazer": [
+    "Royal Pavilion: palácio de estilo indiano de Jorge IV",
+    "The Lanes e North Laine: becos de lojas, antiquários e cafés",
+    "Brighton Palace Pier: píer vitoriano com fliperamas",
+    "Seven Sisters: trilha de Cuckmere Haven a Birling Gap sobre as falésias",
+    "Beachy Head: farol e a falésia de giz mais alta da Inglaterra"
+   ],
+   "comer": [
+    "Fish and chips na orla, com vinagre de malte",
+    "Vinho espumante de Sussex: vinícolas nas colinas de giz",
+    "Sunday roast: assado de domingo nos pubs dos Downs"
+   ],
+   "dias": "3 a 4 dias: 2 em Brighton, 1 nas Seven Sisters e 1 em Lewes ou Rye.",
+   "base": "Kemptown ou North Laine em Brighton.",
+   "mover": "Trem de Gatwick a Brighton em 30 min; ônibus 12X até Seven Sisters.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. A praia é de seixos e a água fica abaixo de 19 °C mesmo no verão. Para fotos das falésias, a melhor vista é do lado de Seaford Head.",
+   "wiki": [
+    "Brighton",
+    "Seven Sisters"
+   ]
+  }
+ },
+ {
+  "name": "Dorset e Jurassic Coast",
+  "country": "Reino Unido",
+  "lat": 50.63,
+  "lon": -2.3,
+  "fh": 2.2,
+  "tags": "pno",
+  "hi": [
+   8,
+   9,
+   10,
+   13,
+   16,
+   19,
+   21,
+   21,
+   19,
+   15,
+   11,
+   9
+  ],
+  "rain": [
+   13,
+   10,
+   10,
+   9,
+   8,
+   7,
+   7,
+   8,
+   9,
+   12,
+   13,
+   13
+  ],
+  "blurb": "Arco de pedra de Durdle Door, fósseis de dinossauro em Lyme Regis e vilas de pedra no sul da Inglaterra.",
+  "risk": [],
+  "iata": "BRS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   45,
+   0,
+   "09:58",
+   39
+  ],
+  "alias": "dorset jurassic coast durdle door lulworth lyme regis",
+  "guide": {
+   "sobre": "A Jurassic Coast é um trecho de 150 km de falésias com 185 milhões de anos de rochas expostas, patrimônio da UNESCO. Tem arcos naturais, enseadas de água clara, praias de fósseis e vilas de telhado de palha no interior de Dorset.",
+   "fazer": [
+    "Durdle Door e Lulworth Cove: arco de calcário e enseada em ferradura",
+    "Lyme Regis: caça a fósseis na praia de Charmouth",
+    "Old Harry Rocks: pilares de giz perto de Studland",
+    "Corfe Castle: ruínas de castelo sobre a vila",
+    "Chesil Beach: praia de seixos de 29 km vista da ilha de Portland"
+   ],
+   "comer": [
+    "Dorset apple cake: bolo de maçã servido morno",
+    "Caranguejo e lagosta de Portland e West Bay",
+    "Blue Vinny: queijo azul de Dorset"
+   ],
+   "dias": "4 a 5 dias: 2 no leste (Lulworth, Corfe, Studland), 2 no oeste (Lyme Regis, West Bay) e 1 em Portland.",
+   "base": "Lulworth ou Lyme Regis; Dorchester no meio.",
+   "mover": "Carro alugado em Bristol (2h) ou Bournemouth; ônibus Jurassic Coaster na costa.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Fósseis se procuram na maré baixa e logo depois de tempestades; não subam nas falésias, que desabam.",
+   "wiki": [
+    "Costa Jurássica",
+    "Durdle Door"
+   ]
+  }
+ },
+ {
+  "name": "Peak District",
+  "country": "Reino Unido",
+  "lat": 53.3,
+  "lon": -1.75,
+  "fh": 2.3,
+  "tags": "no",
+  "hi": [
+   5,
+   5,
+   8,
+   11,
+   14,
+   17,
+   19,
+   18,
+   16,
+   12,
+   8,
+   5
+  ],
+  "rain": [
+   17,
+   13,
+   15,
+   12,
+   12,
+   11,
+   12,
+   13,
+   13,
+   16,
+   16,
+   17
+  ],
+  "blurb": "Primeiro parque nacional britânico: charnecas, vilas de pedra, Chatsworth e Bakewell a 1h de Manchester.",
+  "risk": [],
+  "iata": "MAN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   36,
+   0,
+   "09:59",
+   38
+  ],
+  "alias": "peak district derbyshire bakewell chatsworth castleton",
+  "guide": {
+   "sobre": "O Peak District é um parque de charnecas, vales calcários e vilas de pedra entre Manchester e Sheffield. Tem trilhas para todos os níveis, cavernas, mansões como Chatsworth e o cenário de Orgulho e Preconceito.",
+   "fazer": [
+    "Chatsworth House: mansão dos duques de Devonshire com jardins enormes",
+    "Mam Tor e Great Ridge: crista com vista de dois vales",
+    "Castleton: cavernas de Peak Cavern e Blue John",
+    "Dovedale: passagem por pedras no rio e o mirante Thorpe Cloud",
+    "Stanage Edge: escarpa de arenito famosa pela escalada"
+   ],
+   "comer": [
+    "Bakewell pudding: torta de massa folhada com amêndoas, criada em Bakewell",
+    "Derbyshire oatcake: panqueca de aveia com recheio",
+    "Ale de cervejaria local em pub de pedra"
+   ],
+   "dias": "3 a 4 dias: Castleton e Mam Tor, Bakewell e Chatsworth, Dovedale e uma trilha longa.",
+   "base": "Bakewell, Castleton ou Hathersage.",
+   "mover": "Trem de Manchester a Edale ou Hope Valley em 1h; carro ajuda para ir entre vales.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. A estação de Edale é início do Pennine Way e de trilhas sem carro. Verão e fins de semana lotam os estacionamentos.",
+   "wiki": [
+    "Peak District",
+    "Chatsworth House"
+   ]
+  }
+ },
+ {
+  "name": "Snowdonia e Norte de Gales",
+  "country": "Reino Unido",
+  "lat": 53.0,
+  "lon": -4.0,
+  "fh": 2.3,
+  "tags": "no",
+  "hi": [
+   8,
+   8,
+   10,
+   12,
+   15,
+   18,
+   19,
+   19,
+   17,
+   14,
+   11,
+   9
+  ],
+  "rain": [
+   17,
+   13,
+   14,
+   11,
+   11,
+   11,
+   11,
+   13,
+   13,
+   16,
+   17,
+   17
+  ],
+  "blurb": "Montanhas do Snowdon, castelos de Eduardo I, vila italiana de Portmeirion e a língua galesa viva.",
+  "risk": [],
+  "iata": "LPL",
+  "price": 70,
+  "eclipse": [
+   "p",
+   37,
+   0,
+   "09:58",
+   37
+  ],
+  "alias": "snowdonia eryri wales gales cymru conwy caernarfon",
+  "guide": {
+   "sobre": "O parque nacional Eryri (Snowdonia) tem as montanhas mais altas de Gales, lagos e antigas pedreiras de ardósia. Na costa ficam os castelos medievais de Conwy, Caernarfon e Beaumaris, patrimônio da UNESCO, e o galês é falado no dia a dia.",
+   "fazer": [
+    "Yr Wyddfa (Snowdon): subida pela trilha Pyg ou de trem de cremalheira",
+    "Castelo de Caernarfon: fortaleza poligonal de Eduardo I",
+    "Conwy: muralhas completas e castelo à beira do estuário",
+    "Portmeirion: vila de cores italianas construída por um arquiteto excêntrico",
+    "Betws-y-Coed: cachoeiras Swallow Falls e florestas"
+   ],
+   "comer": [
+    "Welsh rarebit: torrada com molho de queijo e cerveja",
+    "Cawl: sopa de cordeiro e legumes",
+    "Bara brith: pão de frutas secas com chá"
+   ],
+   "dias": "4 a 5 dias: 2 em Snowdonia com a subida ao Snowdon, 1 em Conwy, 1 em Caernarfon e Anglesey, 1 em Portmeirion.",
+   "base": "Betws-y-Coed, Llanberis ou Conwy.",
+   "mover": "Carro alugado em Liverpool ou Manchester (1h30); trem da costa até Conwy e Bangor e ônibus Sherpa no parque.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês e galês; todo mundo fala inglês.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. O trem do Snowdon esgota no verão: reservem. A trilha só deve ser feita com tempo firme, que muda rápido no topo.",
+   "wiki": [
+    "Parque Nacional de Snowdonia",
+    "Caernarfon",
+    "Conwy"
+   ]
+  }
+ },
+ {
+  "name": "Pembrokeshire",
+  "country": "Reino Unido",
+  "lat": 51.8,
+  "lon": -5.05,
+  "fh": 2.2,
+  "tags": "pno",
+  "hi": [
+   9,
+   9,
+   10,
+   12,
+   15,
+   17,
+   19,
+   19,
+   17,
+   14,
+   11,
+   9
+  ],
+  "rain": [
+   17,
+   13,
+   13,
+   11,
+   10,
+   9,
+   10,
+   11,
+   12,
+   16,
+   16,
+   17
+  ],
+  "blurb": "Costa selvagem do sudoeste de Gales: praias douradas, papagaios-do-mar em Skomer e a menor cidade do Reino Unido.",
+  "risk": [],
+  "iata": "BRS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   41,
+   0,
+   "09:56",
+   37
+  ],
+  "alias": "pembrokeshire st davids tenby skomer wales",
+  "guide": {
+   "sobre": "Pembrokeshire é o único parque nacional costeiro do Reino Unido, com falésias, praias largas e ilhas de aves marinhas. St Davids, com sua catedral, é a menor cidade britânica, e Tenby tem casas coloridas sobre o porto.",
+   "fazer": [
+    "Ilha de Skomer: milhares de papagaios-do-mar de maio a julho",
+    "Barafundle Bay: praia isolada de areia dourada entre falésias",
+    "Catedral de St Davids: igreja medieval num vale escondido",
+    "Tenby: muralhas, porto e casas pastel",
+    "Coasteering em Abereiddy: pular de falésias e nadar na Blue Lagoon"
+   ],
+   "comer": [
+    "Laverbread: pasta de alga com bacon no café da manhã",
+    "Welsh cakes: bolinhos de chapa com passas",
+    "Caranguejo e lagosta de pescadores locais"
+   ],
+   "dias": "4 a 5 dias: 2 em St Davids e Skomer, 2 em Tenby e Barafundle.",
+   "base": "St Davids e Tenby.",
+   "mover": "Carro desde Bristol (3h) ou trem até Tenby; ônibus costeiros no verão.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês e galês; todo mundo fala inglês.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Os barcos para Skomer não reservam com antecedência em todas as datas e cancelam com vento: tenham dias de folga.",
+   "wiki": [
+    "Pembrokeshire",
+    "Tenby"
+   ]
+  }
+ },
+ {
+  "name": "Belfast e Calçada dos Gigantes",
+  "country": "Reino Unido",
+  "lat": 54.9,
+  "lon": -6.2,
+  "fh": 2.5,
+  "tags": "cn",
+  "hi": [
+   8,
+   8,
+   10,
+   12,
+   15,
+   18,
+   19,
+   19,
+   17,
+   14,
+   10,
+   8
+  ],
+  "rain": [
+   15,
+   12,
+   13,
+   11,
+   11,
+   10,
+   11,
+   12,
+   12,
+   13,
+   14,
+   14
+  ],
+  "blurb": "Titanic Belfast, os murais da história recente e a estrada costeira até as colunas de basalto da Calçada.",
+  "risk": [],
+  "iata": "BFS",
+  "price": 110,
+  "eclipse": [
+   "p",
+   31,
+   0,
+   "09:57",
+   35
+  ],
+  "alias": "belfast giants causeway northern ireland irlanda do norte",
+  "guide": {
+   "sobre": "Belfast reinventou-se depois dos conflitos e hoje mistura o estaleiro onde nasceu o Titanic, murais políticos e uma boa cena de pubs. A Causeway Coastal Route leva às colunas hexagonais da Calçada dos Gigantes, castelos em falésias e cenários de Game of Thrones.",
+   "fazer": [
+    "Titanic Belfast: museu interativo no estaleiro do navio",
+    "Black cab tour: táxi pelos murais de Falls e Shankill",
+    "Calçada dos Gigantes: 40 mil colunas de basalto, UNESCO",
+    "Carrick-a-Rede: ponte de cordas para uma ilhota",
+    "Dark Hedges e castelo de Dunluce: alameda de faias e ruínas sobre o mar"
+   ],
+   "comer": [
+    "Ulster fry: café da manhã com soda bread e potato farl",
+    "Champ: purê de batata com cebolinha",
+    "Bushmills: uísque da destilaria mais antiga licenciada, na costa"
+   ],
+   "dias": "4 dias: 2 em Belfast e 2 pela costa com noite em Portrush ou Ballycastle.",
+   "base": "Cathedral Quarter em Belfast e Portrush na costa.",
+   "mover": "Carro alugado para a costa; ônibus e trens até Portrush. Dublin a 2h de ônibus ou trem.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Se não houver voo direto, voem a Dublin, que tem muitos voos de Barcelona, e sigam de ônibus ou trem.",
+   "wiki": [
+    "Belfast",
+    "Calçada dos Gigantes"
+   ]
+  }
+ },
+ {
+  "name": "Glasgow e Loch Lomond",
+  "country": "Reino Unido",
+  "lat": 55.95,
+  "lon": -4.4,
+  "fh": 2.4,
+  "tags": "cn",
+  "hi": [
+   7,
+   7,
+   9,
+   12,
+   15,
+   18,
+   19,
+   19,
+   16,
+   13,
+   9,
+   7
+  ],
+  "rain": [
+   18,
+   14,
+   16,
+   12,
+   12,
+   12,
+   13,
+   14,
+   15,
+   18,
+   17,
+   17
+  ],
+  "blurb": "Arquitetura de Mackintosh, música ao vivo e museus grátis em Glasgow, e o primeiro lago das Highlands a 40 min.",
+  "risk": [],
+  "iata": "GLA",
+  "price": 100,
+  "eclipse": [
+   "p",
+   27,
+   0,
+   "09:59",
+   36
+  ],
+  "alias": "glasgow loch lomond trossachs scotland escocia",
+  "guide": {
+   "sobre": "Glasgow é a maior cidade da Escócia, operária e criativa, com arquitetura vitoriana e art nouveau de Charles Rennie Mackintosh, museus gratuitos e a melhor cena musical do país. Loch Lomond e os Trossachs, a 40 min, são a porta de entrada das Highlands.",
+   "fazer": [
+    "Kelvingrove: museu gratuito com Dalí e órgão tocando ao meio-dia",
+    "Glasgow School of Art e Mackintosh House: o art nouveau escocês",
+    "Necrópole e catedral: cemitério vitoriano na colina",
+    "Barrowland ou King Tut's: shows em casas lendárias",
+    "Loch Lomond: barco desde Balloch e subida ao Ben Lomond"
+   ],
+   "comer": [
+    "Haggis: miúdos de carneiro com nabo e batata",
+    "Clootie dumpling: pudim de frutas cozido num pano",
+    "Irn-Bru e uísque: o refrigerante laranja e os single malts de Auchentoshan"
+   ],
+   "dias": "4 dias: 2 em Glasgow, 1 em Loch Lomond e 1 nos Trossachs ou em Stirling.",
+   "base": "West End ou Merchant City.",
+   "mover": "Metrô circular e trens; Balloch a 45 min de trem. Carro para os Trossachs.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Edimburgo fica a 50 min de trem, então dá para voar para qualquer uma das duas. Nos Trossachs os mosquitos (midges) atacam de junho a agosto: levem repelente.",
+   "wiki": [
+    "Glasgow",
+    "Loch Lomond"
+   ]
+  }
+ },
+ {
+  "name": "Órcades",
+  "country": "Reino Unido",
+  "lat": 59.0,
+  "lon": -3.1,
+  "fh": 5.0,
+  "tags": "no",
+  "hi": [
+   6,
+   6,
+   7,
+   9,
+   11,
+   14,
+   15,
+   16,
+   14,
+   11,
+   8,
+   6
+  ],
+  "rain": [
+   20,
+   16,
+   17,
+   13,
+   11,
+   11,
+   12,
+   13,
+   15,
+   19,
+   19,
+   20
+  ],
+  "blurb": "Ilhas do norte da Escócia com vila neolítica mais velha que as pirâmides, círculos de pedra e aves marinhas.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "KOI",
+  "price": 300,
+  "eclipse": [
+   "p",
+   16,
+   0,
+   "10:01",
+   34
+  ],
+  "alias": "orkney orcadas kirkwall skara brae stromness",
+  "guide": {
+   "sobre": "As Órcades são um arquipélago verde e sem árvores ao norte da Escócia, com a maior concentração de sítios neolíticos da Europa. Têm vila de 5 mil anos, círculos de pedra, falésias com aves e uma cultura nórdica própria.",
+   "fazer": [
+    "Skara Brae: vila neolítica com casas e móveis de pedra, UNESCO",
+    "Anel de Brodgar e Pedras de Stenness: círculos de pedra",
+    "Maeshowe: túmulo com runas vikings (visita guiada)",
+    "Italian Chapel: capela feita por prisioneiros italianos com sucata",
+    "Catedral de São Magno: catedral viking de arenito vermelho em Kirkwall"
+   ],
+   "comer": [
+    "Cordeiro de North Ronaldsay: ovelhas que comem algas",
+    "Orkney fudge e queijo: produtos da ilha",
+    "Highland Park e Scapa: uísques de Kirkwall"
+   ],
+   "dias": "4 a 5 dias: 2 no oeste neolítico, 1 em Kirkwall, 1 na rota das Churchill Barriers e 1 numa ilha menor como Hoy.",
+   "base": "Kirkwall ou Stromness.",
+   "mover": "Voo de Edimburgo ou Aberdeen a Kirkwall, ou ferry de Scrabster; carro alugado na ilha.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Maeshowe e as visitas guiadas lotam no verão: reservem. Venta forte o ano todo; junho tem quase 19 horas de luz.",
+   "wiki": [
+    "Órcades",
+    "Skara Brae"
+   ]
+  }
+ },
+ {
+  "name": "Cork e Kinsale",
+  "country": "Irlanda",
+  "lat": 51.75,
+  "lon": -8.5,
+  "fh": 2.5,
+  "tags": "cpo",
+  "hi": [
+   9,
+   9,
+   11,
+   13,
+   15,
+   18,
+   19,
+   19,
+   17,
+   14,
+   11,
+   9
+  ],
+  "rain": [
+   15,
+   12,
+   12,
+   10,
+   11,
+   9,
+   10,
+   11,
+   11,
+   14,
+   14,
+   15
+  ],
+  "blurb": "A capital gastronômica da Irlanda, o porto colorido de Kinsale, a Pedra de Blarney e a costa de West Cork.",
+  "risk": [],
+  "iata": "ORK",
+  "price": 120,
+  "eclipse": [
+   "p",
+   40,
+   0,
+   "09:54",
+   35
+  ],
+  "alias": "cork kinsale cobh blarney west cork",
+  "guide": {
+   "sobre": "Cork é a segunda cidade da Irlanda, conhecida pela comida e pelo orgulho local, com o English Market no centro. Em volta ficam Kinsale, vila de casas coloridas e restaurantes, Cobh, último porto do Titanic, e a costa recortada de West Cork.",
+   "fazer": [
+    "English Market: mercado coberto vitoriano de produtores locais",
+    "Castelo de Blarney: beijar a pedra da eloquência e os jardins",
+    "Cobh: casas coloridas na ladeira e o Titanic Experience",
+    "Kinsale: forte Charles Fort e a trilha Scilly Walk",
+    "West Cork: Mizen Head, Baltimore e as ilhas de Roaringwater Bay"
+   ],
+   "comer": [
+    "Drisheen e tripas: pratos tradicionais de Cork no English Market",
+    "Frutos do mar de Kinsale: ostras, mexilhões e chowder",
+    "Murphy's e Beamish: as stouts de Cork, rivais da Guinness"
+   ],
+   "dias": "4 a 5 dias: 2 em Cork com Blarney e Cobh, 1 em Kinsale e 1 ou 2 em West Cork.",
+   "base": "Centro de Cork e Kinsale.",
+   "mover": "Ônibus e trem para Blarney e Cobh; carro para Kinsale e West Cork.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Inglês; irlandês em placas.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "A Irlanda não é Schengen: levem passaporte ou RG europeu. Se o voo a Cork estiver caro, Dublin tem trem a Cork em 2h30.",
+   "wiki": [
+    "Cork",
+    "Kinsale"
+   ]
+  }
+ },
+ {
+  "name": "Jersey e Guernsey",
+  "country": "Jersey e Guernsey",
+  "lat": 49.33,
+  "lon": -2.35,
+  "fh": 4.0,
+  "tags": "pno",
+  "hi": [
+   9,
+   9,
+   11,
+   14,
+   17,
+   20,
+   22,
+   22,
+   20,
+   16,
+   12,
+   10
+  ],
+  "rain": [
+   12,
+   9,
+   9,
+   8,
+   8,
+   6,
+   6,
+   7,
+   8,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Ilhas do Canal com cara de França e moeda inglesa: marés enormes, castelos, praias e a casa de Victor Hugo.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "JER",
+  "price": 230,
+  "eclipse": [
+   "p",
+   50,
+   0,
+   "09:58",
+   40
+  ],
+  "alias": "jersey guernsey channel islands ilhas do canal st helier sark",
+  "guide": {
+   "sobre": "Jersey e Guernsey são dependências da coroa britânica a poucos quilômetros da Normandia, com nomes franceses nas ruas e libra no bolso. Têm algumas das maiores marés do mundo, praias largas, castelos, túneis da ocupação alemã e Sark, ilha sem carros.",
+   "fazer": [
+    "Mont Orgueil: castelo sobre o porto de Gorey em Jersey",
+    "Jersey War Tunnels: hospital subterrâneo da ocupação alemã",
+    "St Ouen's Bay: praia de surfe de 8 km no oeste de Jersey",
+    "Hauteville House: casa de Victor Hugo no exílio em St Peter Port",
+    "Sark: ilha sem carros, de bicicleta ou carroça, a 50 min de barco de Guernsey"
+   ],
+   "comer": [
+    "Ostras e lagosta de Jersey nos cafés de praia",
+    "Jersey Royal: batatas novas de primavera com manteiga",
+    "Guernsey gâche: pão doce de frutas com manteiga local"
+   ],
+   "dias": "5 dias: 3 em Jersey e 2 em Guernsey com um dia em Sark.",
+   "base": "St Helier (Jersey) e St Peter Port (Guernsey).",
+   "mover": "Voos via Londres Gatwick; ferry entre as ilhas (1h) e de Saint-Malo; ônibus e bicicleta nas ilhas.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês; nomes de lugares em francês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Jersey e Guernsey seguem as regras de entrada britânicas e também pedem autorização eletrônica (ETA): confiram nos sites oficiais antes. Outra rota é voar a Rennes ou Nantes e pegar o ferry de Saint-Malo.",
+   "wiki": [
+    "Jersey",
+    "Guernsey"
+   ]
+  }
+ },
+ {
+  "name": "Tromsø",
+  "country": "Noruega",
+  "lat": 69.65,
+  "lon": 18.96,
+  "fh": 6.0,
+  "tags": "cn",
+  "hi": [
+   -2,
+   -2,
+   0,
+   3,
+   7,
+   12,
+   15,
+   14,
+   10,
+   4,
+   1,
+   -1
+  ],
+  "rain": [
+   14,
+   12,
+   13,
+   11,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15,
+   13,
+   14
+  ],
+  "blurb": "Capital do Ártico norueguês: auroras boreais de setembro a março, fiordes nevados e sol da meia-noite no verão.",
+  "risk": [],
+  "iata": "TOS",
+  "price": 330,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "tromso tromsoe aurora borealis northern lights",
+  "guide": {
+   "sobre": "Tromsø fica 350 km acima do Círculo Polar Ártico e é a cidade mais prática para caçar auroras boreais, com voos diretos de Oslo e passeios todas as noites. No verão vira o oposto: sol da meia-noite, trilhas e fiordes verdes.",
+   "fazer": [
+    "Caça à aurora: saídas noturnas de van rumo a céus limpos, até a Finlândia se preciso",
+    "Fjellheisen: teleférico ao mirante Storsteinen sobre a cidade",
+    "Catedral Ártica: igreja triangular com vitral gigante",
+    "Trenó de cães e renas: passeios com fazendas sámi em Kvaløya",
+    "Baleias: orcas e jubartes nos fiordes de novembro a janeiro"
+   ],
+   "comer": [
+    "Bacalhau skrei: peixe de inverno, servido com fígado e ovas",
+    "Carne de rena (finnbiff): ensopado com purê e frutas silvestres",
+    "Mack: cerveja da cervejaria mais setentrional do mundo"
+   ],
+   "dias": "4 a 5 noites: deixem 3 ou 4 noites para aurora (depende do céu) e dias para cães, baleias e teleférico.",
+   "base": "Centro de Tromsø, perto do porto.",
+   "mover": "Ônibus do aeroporto ao centro em 15 min; passeios com transporte; carro só com experiência na neve.",
+   "moeda": "Coroa norueguesa (NOK)",
+   "lingua": "Norueguês; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Escolham passeio de aurora com política de repetição grátis se não aparecer. De meados de novembro a meados de janeiro o sol não nasce (noite polar), só há crepúsculo azul.",
+   "wiki": [
+    "Tromsø"
+   ]
+  }
+ },
+ {
+  "name": "Stavanger e Preikestolen",
+  "country": "Noruega",
+  "lat": 58.97,
+  "lon": 5.73,
+  "fh": 3.3,
+  "tags": "cn",
+  "hi": [
+   5,
+   5,
+   7,
+   10,
+   14,
+   16,
+   18,
+   19,
+   16,
+   12,
+   8,
+   5
+  ],
+  "rain": [
+   16,
+   12,
+   13,
+   11,
+   10,
+   10,
+   10,
+   13,
+   15,
+   17,
+   16,
+   16
+  ],
+  "blurb": "Cidade de casas brancas de madeira e o Lysefjord, com a plataforma do Preikestolen e a pedra Kjeragbolten.",
+  "risk": [],
+  "iata": "SVG",
+  "price": 180,
+  "eclipse": [
+   "p",
+   17,
+   0,
+   "11:09",
+   39
+  ],
+  "alias": "stavanger preikestolen pulpit rock lysefjord kjerag",
+  "guide": {
+   "sobre": "Stavanger é a capital do petróleo norueguês, com uma cidade velha de casas de madeira brancas e bairros coloridos. Fica na boca do Lysefjord, onde estão duas das trilhas mais famosas do país: o Preikestolen, plataforma 604 m acima da água, e a pedra presa de Kjerag.",
+   "fazer": [
+    "Preikestolen: trilha de 4 h ida e volta até o Púlpito sobre o Lysefjord",
+    "Kjeragbolten: rocha presa entre duas paredes, trilha longa e íngreme",
+    "Cruzeiro no Lysefjord: barco até Flørli e cachoeiras",
+    "Gamle Stavanger: 170 casas brancas de madeira do século XVIII",
+    "Museu do Petróleo: como a Noruega ficou rica"
+   ],
+   "comer": [
+    "Fiskesuppe: sopa cremosa de peixe",
+    "Bacalhau ou salmão defumado no Fisketorget",
+    "Svele: panqueca grossa com manteiga e açúcar dos ferries"
+   ],
+   "dias": "4 dias: 1 em Stavanger, 1 no Preikestolen, 1 no Kjerag ou cruzeiro pelo fiorde e 1 de folga para o tempo.",
+   "base": "Centro de Stavanger, perto do porto Vågen.",
+   "mover": "Ônibus e ferry ao Preikestolen (temporada) ou carro alugado; túnel submarino liga a cidade à trilha.",
+   "moeda": "Coroa norueguesa (NOK)",
+   "lingua": "Norueguês; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Façam o Preikestolen bem cedo ou à tarde para evitar a fila na plataforma. De novembro a abril a trilha tem gelo: só com guia e grampões.",
+   "wiki": [
+    "Stavanger",
+    "Preikestolen"
+   ]
+  }
+ },
+ {
+  "name": "Ålesund e Geirangerfjord",
+  "country": "Noruega",
+  "lat": 62.3,
+  "lon": 6.6,
+  "fh": 5.0,
+  "tags": "no",
+  "hi": [
+   4,
+   4,
+   6,
+   9,
+   12,
+   15,
+   17,
+   17,
+   14,
+   10,
+   7,
+   5
+  ],
+  "rain": [
+   17,
+   14,
+   15,
+   12,
+   11,
+   11,
+   12,
+   14,
+   17,
+   18,
+   17,
+   17
+  ],
+  "blurb": "Cidade art nouveau sobre ilhas e o fiorde de Geiranger com cachoeiras, estradas de curvas e a Atlantic Road.",
+  "risk": [],
+  "iata": "AES",
+  "price": 280,
+  "eclipse": [
+   "p",
+   8,
+   0,
+   "11:10",
+   37
+  ],
+  "alias": "alesund aalesund geiranger geirangerfjord trollstigen atlantic road",
+  "guide": {
+   "sobre": "Ålesund foi reconstruída em art nouveau depois de um incêndio em 1904 e se espalha por ilhas no Atlântico. Daqui se vai ao Geirangerfjord, fiorde estreito da UNESCO com cachoeiras como as Sete Irmãs, à estrada Trollstigen e à Atlanterhavsveien.",
+   "fazer": [
+    "Monte Aksla: 418 degraus até o mirante sobre Ålesund",
+    "Geirangerfjord: barco de Geiranger a Hellesylt pelas Sete Irmãs",
+    "Dalsnibba: mirante a 1.500 m sobre o fiorde",
+    "Trollstigen: estrada de 11 curvas em grampo na montanha",
+    "Atlanterhavsveien: estrada sobre pontes entre ilhotas no oceano"
+   ],
+   "comer": [
+    "Bacalao: bacalhau à moda de Ålesund com tomate e pimentão",
+    "Klippfisk: bacalhau seco e salgado, exportado ao Brasil e Portugal",
+    "Brunost: queijo marrom adocicado do café da manhã"
+   ],
+   "dias": "5 dias: 2 em Ålesund, 2 em Geiranger com Trollstigen e 1 na Atlantic Road.",
+   "base": "Ålesund e uma noite em Geiranger.",
+   "mover": "Voo via Oslo a Ålesund e carro alugado; ônibus e ferries no verão.",
+   "moeda": "Coroa norueguesa (NOK)",
+   "lingua": "Norueguês; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "A Trollstigen e a estrada ao Dalsnibba fecham de outubro a maio por neve: venham entre junho e setembro. Geiranger recebe navios de cruzeiro: durmam lá para ver o fiorde vazio.",
+   "wiki": [
+    "Ålesund",
+    "Geirangerfjord"
+   ]
+  }
+ },
+ {
+  "name": "Trondheim e Røros",
+  "country": "Noruega",
+  "lat": 63.2,
+  "lon": 10.9,
+  "fh": 5.0,
+  "tags": "cno",
+  "hi": [
+   0,
+   1,
+   3,
+   8,
+   13,
+   16,
+   19,
+   18,
+   14,
+   8,
+   3,
+   1
+  ],
+  "rain": [
+   13,
+   11,
+   12,
+   10,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   13,
+   13
+  ],
+  "blurb": "Catedral de Nidaros, cais de armazéns coloridos e a vila mineira de madeira de Røros, uma das mais frias da Noruega.",
+  "risk": [],
+  "iata": "TRD",
+  "price": 250,
+  "eclipse": [
+   "p",
+   6,
+   0,
+   "11:13",
+   39
+  ],
+  "alias": "trondheim nidaros roros",
+  "guide": {
+   "sobre": "Trondheim foi a primeira capital da Noruega e tem a catedral de Nidaros, destino de peregrinação medieval, e armazéns de madeira coloridos sobre o rio. Røros, a 2h30 de trem, é uma cidade mineira de casas de madeira intactas, patrimônio da UNESCO, mágica com neve.",
+   "fazer": [
+    "Catedral de Nidaros: maior igreja medieval da Escandinávia",
+    "Bakklandet: ruas de madeira e a ponte Gamle Bybro",
+    "Rockheim: museu do pop e rock norueguês",
+    "Røros: casas de madeira, mina de cobre Olavsgruva e igreja de 1784",
+    "Trenó de cães ou passeio de trenó de cavalos em Røros no inverno"
+   ],
+   "comer": [
+    "Sodd: sopa de carne e bolinhos de Trøndelag",
+    "Rakfisk: peixe fermentado de inverno, para corajosos",
+    "Produtos de Røros: laticínios e carne de rena de fazendas locais"
+   ],
+   "dias": "4 a 5 dias: 2 em Trondheim e 2 em Røros, de trem pela linha Rørosbanen.",
+   "base": "Bakklandet em Trondheim e centro de Røros.",
+   "mover": "Voo via Oslo a Trondheim; trem a Røros; tudo a pé nas cidades.",
+   "moeda": "Coroa norueguesa (NOK)",
+   "lingua": "Norueguês; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "O mercado de inverno de Røros (Rørosmartnan) acontece no fim de fevereiro, com trenós e −20 °C. O trem Oslo–Trondheim pela Dovrebanen (6h30) é bonito para entrar por terra.",
+   "wiki": [
+    "Trondheim",
+    "Røros"
+   ]
+  }
+ },
+ {
+  "name": "Gotemburgo e costa oeste",
+  "country": "Suécia",
+  "lat": 57.7,
+  "lon": 11.8,
+  "fh": 3.0,
+  "tags": "cpn",
+  "hi": [
+   2,
+   2,
+   6,
+   11,
+   16,
+   19,
+   21,
+   21,
+   17,
+   12,
+   7,
+   3
+  ],
+  "rain": [
+   13,
+   9,
+   10,
+   8,
+   9,
+   9,
+   10,
+   11,
+   11,
+   13,
+   14,
+   13
+  ],
+  "blurb": "Cidade de canais e frutos do mar e o arquipélago de granito rosa de Bohuslän, com vilas de pescadores.",
+  "risk": [],
+  "iata": "GOT",
+  "price": 130,
+  "eclipse": [
+   "p",
+   18,
+   0,
+   "11:13",
+   43
+  ],
+  "alias": "goteborg gothenburg gotemburgo bohuslan marstrand smogen",
+  "guide": {
+   "sobre": "Gotemburgo é a segunda cidade da Suécia, mais descontraída que Estocolmo, com canais, cafés e a melhor comida de mar do país. Ao norte, a costa de Bohuslän tem ilhas de granito liso, vilas brancas e vermelhas e caiaque entre rochas.",
+   "fazer": [
+    "Haga: bairro de casas de madeira e o kanelbulle gigante do Café Husaren",
+    "Feskekôrka: mercado de peixe em forma de igreja",
+    "Arquipélago sul: ilhas sem carros de bonde e barco com o bilhete de transporte",
+    "Marstrand: fortaleza de Carlsten e vila de veleiros",
+    "Smögen: cais de madeira com casas de pescadores e lagostins"
+   ],
+   "comer": [
+    "Räkmacka: sanduíche aberto montado com camarões",
+    "Lagostim e lagosta de Bohuslän: temporada a partir de setembro",
+    "Fika: café com kanelbulle"
+   ],
+   "dias": "5 dias: 3 em Gotemburgo com o arquipélago e 2 subindo a costa até Marstrand e Smögen.",
+   "base": "Centro (Inom Vallgraven) ou Linnéstaden em Gotemburgo.",
+   "mover": "Bonde e barcos com o cartão Västtrafik; carro ou ônibus para Bohuslän.",
+   "moeda": "Coroa sueca (SEK)",
+   "lingua": "Sueco; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "A temporada de lagosta (safári de lagosta) começa na segunda segunda-feira de setembro. Quase tudo se paga com cartão: nem precisem trocar coroas.",
+   "wiki": [
+    "Gotemburgo",
+    "Marstrand"
+   ]
+  }
+ },
+ {
+  "name": "Gotland",
+  "country": "Suécia",
+  "lat": 57.64,
+  "lon": 18.3,
+  "fh": 5.0,
+  "tags": "pno",
+  "hi": [
+   1,
+   1,
+   4,
+   9,
+   15,
+   19,
+   22,
+   21,
+   17,
+   11,
+   6,
+   3
+  ],
+  "rain": [
+   10,
+   8,
+   8,
+   6,
+   6,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   11
+  ],
+  "blurb": "Ilha do Báltico com Visby medieval e murada, praias de calcário, pilares raukar e o verão mais ensolarado da Suécia.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "VBY",
+  "price": 250,
+  "eclipse": [
+   "p",
+   15,
+   0,
+   "11:18",
+   46
+  ],
+  "alias": "gotland visby faro raukar",
+  "guide": {
+   "sobre": "Gotland é a maior ilha da Suécia, plana e ensolarada, com uma das cidades hanseáticas mais preservadas da Europa: Visby, cercada por 3,4 km de muralhas. Pelo campo há mais de 90 igrejas medievais, praias de seixos e os pilares de calcário (raukar) de Fårö.",
+   "fazer": [
+    "Visby: muralha com 27 torres, ruínas de igrejas e ruas de rosas",
+    "Fårö: pilares raukar de Langhammars e a casa de Ingmar Bergman",
+    "Praia de Sudersand: areia branca e água rasa em Fårö",
+    "Igrejas medievais: Bunge, Lärbro e Dalhem com pinturas antigas",
+    "Semana Medieval: festa de agosto em Visby com torneios e mercado"
+   ],
+   "comer": [
+    "Saffranspannkaka: panqueca de açafrão com amoras e creme",
+    "Cordeiro de Gotland: de ovelhas que pastam soltas na ilha",
+    "Gotlandsdricke: cerveja caseira com zimbro"
+   ],
+   "dias": "4 a 5 dias: 2 em Visby e 2 ou 3 de bicicleta ou carro pelo norte e Fårö.",
+   "base": "Visby, dentro ou logo fora da muralha.",
+   "mover": "Voo via Estocolmo ou ferry de Nynäshamn (3h); carro ou bicicleta para rodar a ilha.",
+   "moeda": "Coroa sueca (SEK)",
+   "lingua": "Sueco; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Em julho e na Semana Medieval de agosto os ferries e hotéis esgotam meses antes. Fora do verão muita coisa fecha: junho e início de setembro são ideais.",
+   "wiki": [
+    "Gotlândia",
+    "Visby"
+   ]
+  }
+ },
+ {
+  "name": "Skagen e Jutlândia",
+  "country": "Dinamarca",
+  "lat": 56.8,
+  "lon": 9.8,
+  "fh": 2.8,
+  "tags": "pcno",
+  "hi": [
+   3,
+   3,
+   6,
+   11,
+   16,
+   19,
+   21,
+   21,
+   17,
+   12,
+   8,
+   4
+  ],
+  "rain": [
+   12,
+   9,
+   10,
+   8,
+   8,
+   9,
+   10,
+   10,
+   11,
+   12,
+   13,
+   12
+  ],
+  "blurb": "A ponta da Dinamarca onde dois mares se encontram, dunas que andam, Aarhus moderna e a Legoland de Billund.",
+  "risk": [],
+  "iata": "BLL",
+  "price": 120,
+  "eclipse": [
+   "p",
+   21,
+   0,
+   "11:11",
+   42
+  ],
+  "alias": "skagen jutland jylland aarhus billund rabjerg mile",
+  "guide": {
+   "sobre": "A Jutlândia é a península continental da Dinamarca, com praias selvagens no mar do Norte, dunas enormes e vilas de pescadores. Skagen, na ponta, tem a luz famosa dos pintores do século XIX, e Aarhus é uma cidade universitária com museus de arte de primeira.",
+   "fazer": [
+    "Grenen: ponta de areia onde se pisa nos dois mares, Skagerrak e Kattegat",
+    "Råbjerg Mile: maior duna migratória do norte da Europa",
+    "Museu de Skagen: pintores da luz nórdica",
+    "ARoS em Aarhus: museu com o arco-íris circular de Olafur Eliasson",
+    "Den Gamle By: cidade-museu de casas antigas em Aarhus"
+   ],
+   "comer": [
+    "Smørrebrød: pão de centeio aberto com arenque ou rosbife",
+    "Camarões de Skagen no porto, com pão e maionese",
+    "Æbleskiver: bolinhas de massa com geleia, no inverno"
+   ],
+   "dias": "5 a 6 dias: 2 em Aarhus, 3 em Skagen e no norte, com uma parada em Billund se gostarem de Lego.",
+   "base": "Aarhus (centro ou Latinerkvarteret) e Skagen.",
+   "mover": "Carro alugado em Billund; trens ligam Aarhus, Aalborg e Frederikshavn, com trem local até Skagen.",
+   "moeda": "Coroa dinamarquesa (DKK)",
+   "lingua": "Dinamarquês; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Em Billund fica a Lego House, além da Legoland. Em Skagen a luz mais bonita é perto do solstício de junho, quando quase não escurece.",
+   "wiki": [
+    "Skagen",
+    "Aarhus"
+   ]
+  }
+ },
+ {
+  "name": "Bornholm",
+  "country": "Dinamarca",
+  "lat": 55.15,
+  "lon": 14.9,
+  "fh": 4.5,
+  "tags": "pno",
+  "hi": [
+   2,
+   2,
+   4,
+   9,
+   14,
+   18,
+   20,
+   20,
+   17,
+   12,
+   7,
+   4
+  ],
+  "rain": [
+   11,
+   8,
+   9,
+   7,
+   7,
+   7,
+   9,
+   9,
+   10,
+   11,
+   11,
+   11
+  ],
+  "blurb": "Ilha de rochas no Báltico com igrejas redondas, defumadores de arenque, praias brancas e cerâmica.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "RNN",
+  "price": 230,
+  "eclipse": [
+   "p",
+   25,
+   0,
+   "11:15",
+   47
+  ],
+  "alias": "bornholm ronne gudhjem hammershus",
+  "guide": {
+   "sobre": "Bornholm é uma ilha dinamarquesa no meio do Báltico, mais perto da Suécia, com falésias de granito, florestas e praias de areia fina. É conhecida pelas igrejas redondas medievais, defumadores de arenque e uma cena de artesãos e restaurantes de produto local.",
+   "fazer": [
+    "Hammershus: maior ruína de castelo do norte da Europa sobre o mar",
+    "Igreja de Østerlars: maior das quatro igrejas redondas",
+    "Gudhjem: vila em ladeira com defumadores e porto",
+    "Dueodde: praia de areia branca e fina no sul",
+    "Christiansø: ilhota-fortaleza a 1h de barco"
+   ],
+   "comer": [
+    "Sol over Gudhjem: arenque defumado com gema crua, cebolinha e rabanete",
+    "Bornholmsk honning e caramelos: produtos da ilha",
+    "Cerveja da Svaneke Bryghus"
+   ],
+   "dias": "4 dias: 1 no norte com Hammershus, 1 em Gudhjem e Østerlars, 1 em Svaneke e 1 na praia de Dueodde.",
+   "base": "Gudhjem ou Svaneke.",
+   "mover": "Voo de Copenhague (35 min) ou trem/ônibus até Ystad na Suécia e ferry rápido; bicicleta ou carro na ilha.",
+   "moeda": "Coroa dinamarquesa (DKK)",
+   "lingua": "Dinamarquês; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "A ilha tem 230 km de ciclovias e é ótima de bicicleta elétrica. De meados de setembro a maio muitos restaurantes e defumadores fecham.",
+   "wiki": [
+    "Bornholm"
+   ]
+  }
  }
 ]

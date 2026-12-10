@@ -858,5 +858,2166 @@
     "Bulguksa"
    ]
   }
+ },
+ {
+  "name": "Guilin e Yangshuo",
+  "country": "China",
+  "lat": 24.78,
+  "lon": 110.49,
+  "fh": 16.0,
+  "tags": "no",
+  "hi": [
+   12,
+   13,
+   17,
+   23,
+   27,
+   30,
+   32,
+   32,
+   30,
+   26,
+   20,
+   15
+  ],
+  "rain": [
+   11,
+   13,
+   18,
+   18,
+   18,
+   18,
+   14,
+   14,
+   7,
+   6,
+   7,
+   7
+  ],
+  "blurb": "Morros cársticos sobre o rio Li, bicicleta entre arrozais em Yangshuo e os terraços de Longji.",
+  "risk": [],
+  "iata": "KWL",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "guilin yangshuo li river longji",
+  "guide": {
+   "sobre": "Guilin e Yangshuo são a paisagem das pinturas chinesas: centenas de morros de calcário pontudos ao longo de rios verdes. Yangshuo é a base boa, com bicicleta, balsas de bambu e escalada, e os terraços de arroz de Longji ficam a 2 h ao norte.",
+   "fazer": [
+    "Cruzeiro do rio Li: de Guilin a Yangshuo entre morros, a vista da nota de 20 yuan",
+    "Rio Yulong: balsa de bambu e bicicleta entre vilas e arrozais",
+    "Xianggong Hill: mirante do nascer do sol sobre a curva do rio Li",
+    "Terraços de Longji: vilas Zhuang e Yao em Ping'an e Dazhai",
+    "Xingping: vila antiga e trilha ao longo do rio"
+   ],
+   "comer": [
+    "Peixe-cerveja de Yangshuo: peixe do rio cozido com cerveja e tomate",
+    "Guilin mifen: macarrão de arroz com caldo e carne",
+    "Bambu recheado: arroz cozido dentro do bambu em Longji"
+   ],
+   "dias": "5 a 6 dias: 1 em Guilin, 3 em Yangshuo e 1 ou 2 nos terraços de Longji.",
+   "base": "Hotéis de campo nos arredores de Yangshuo (vale do Yulong); pousada em Ping'an ou Dazhai.",
+   "mover": "Trem-bala de Guilin a Yangshuo (30 min); bicicleta ou scooter; ônibus para Longji.",
+   "moeda": "Yuan renminbi (CNY)",
+   "lingua": "Mandarim; pouco inglês, use apps de tradução offline.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Espanhóis e brasileiros têm isenção de visto de até 30 dias (confirme antes de ir). Instale Alipay ou WeChat Pay com cartão estrangeiro e uma VPN antes de chegar.",
+   "wiki": [
+    "Guilin",
+    "Yangshuo",
+    "Rio Li"
+   ]
+  }
+ },
+ {
+  "name": "Yunnan",
+  "country": "China",
+  "lat": 26.87,
+  "lon": 100.23,
+  "fh": 16.0,
+  "tags": "cno",
+  "hi": [
+   13,
+   14,
+   17,
+   20,
+   23,
+   24,
+   24,
+   23,
+   22,
+   20,
+   17,
+   14
+  ],
+  "rain": [
+   1,
+   2,
+   3,
+   4,
+   7,
+   15,
+   20,
+   19,
+   13,
+   6,
+   2,
+   1
+  ],
+  "blurb": "Cidades antigas de Lijiang e Dali, a Garganta do Salto do Tigre e mosteiros tibetanos em Shangri-La.",
+  "risk": [
+   7
+  ],
+  "iata": "KMG",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "yunnan lijiang dali shangrila shangri-la kunming",
+  "guide": {
+   "sobre": "Yunnan, no sudoeste, é a província mais diversa da China, com dezenas de etnias, montanhas nevadas e clima de primavera o ano todo. O circuito clássico liga Dali e Lijiang, cidades antigas de madeira, à trilha da Garganta do Salto do Tigre e ao planalto tibetano de Shangri-La.",
+   "fazer": [
+    "Cidade antiga de Lijiang: canais e casas naxi, melhor cedo",
+    "Garganta do Salto do Tigre: trilha alta de 2 dias sobre o Yangtzé",
+    "Dali e lago Erhai: bicicleta por vilas bai e as três pagodas",
+    "Mosteiro Songzanlin em Shangri-La: o pequeno Potala",
+    "Shaxi: antiga parada da Rota do Chá e Cavalo, ainda tranquila"
+   ],
+   "comer": [
+    "Guoqiao mixian: macarrão que atravessa a ponte, caldo servido em separado",
+    "Queijo rubing: queijo de cabra grelhado de Dali",
+    "Cogumelos silvestres: refogados no verão, a especialidade da província"
+   ],
+   "dias": "8 a 10 dias: 2 em Dali, 1 em Shaxi, 3 em Lijiang com a garganta e 2 em Shangri-La.",
+   "base": "Pousadas dentro das cidades antigas de Dali e Lijiang, ou em Shuhe, menos cheia.",
+   "mover": "Trem-bala Kunming-Dali-Lijiang; carro com motorista ou ônibus para a garganta e Shangri-La.",
+   "moeda": "Yuan renminbi (CNY)",
+   "lingua": "Mandarim; pouco inglês, use apps de tradução offline.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "A Garganta do Salto do Tigre tem desmoronamentos na época das chuvas (julho e agosto): vá de março a junho ou de setembro a novembro. Shangri-La fica a 3.200 m, suba devagar.",
+   "wiki": [
+    "Iunã",
+    "Lijiang",
+    "Dali (Iunã)"
+   ]
+  }
+ },
+ {
+  "name": "Xi'an e Chengdu",
+  "country": "China",
+  "lat": 34.34,
+  "lon": 108.94,
+  "fh": 14.5,
+  "tags": "c",
+  "hi": [
+   6,
+   10,
+   16,
+   22,
+   27,
+   32,
+   33,
+   31,
+   26,
+   20,
+   13,
+   7
+  ],
+  "rain": [
+   4,
+   5,
+   7,
+   8,
+   9,
+   8,
+   10,
+   9,
+   11,
+   9,
+   6,
+   3
+  ],
+  "blurb": "Guerreiros de terracota e muralhas de Xi'an, pandas gigantes e comida apimentada de Sichuan em Chengdu.",
+  "risk": [],
+  "iata": "XIY",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "xian xi'an chengdu terracotta sichuan",
+  "guide": {
+   "sobre": "Xi'an foi a capital de 13 dinastias e o início da Rota da Seda, e guarda o exército de terracota e uma muralha inteira. Chengdu, a 3 h de trem-bala, é a cidade relaxada das casas de chá, dos pandas e da comida mais apimentada da China.",
+   "fazer": [
+    "Exército de Terracota: fossos com milhares de soldados, chegue na abertura",
+    "Muralha de Xi'an: 14 km de bicicleta sobre a muralha Ming",
+    "Bairro muçulmano: comida de rua em volta da Grande Mesquita",
+    "Base de Pandas de Chengdu: pandas gigantes ativos de manhã cedo",
+    "Leshan: buda gigante de 71 m esculpido no penhasco, bate-volta de Chengdu"
+   ],
+   "comer": [
+    "Roujiamo: o hambúrguer chinês de carne de Xi'an",
+    "Hot pot de Sichuan: caldo de pimenta e pimenta-de-sichuan",
+    "Mapo tofu: tofu picante com carne moída, nascido em Chengdu"
+   ],
+   "dias": "6 a 7 dias: 3 em Xi'an e 3 a 4 em Chengdu com Leshan.",
+   "base": "Dentro da muralha em Xi'an; perto de Chunxi Road ou Kuanzhai Xiangzi em Chengdu.",
+   "mover": "Metrô nas duas cidades; trem-bala Xi'an-Chengdu (3h30); ônibus ou táxi para os guerreiros.",
+   "moeda": "Yuan renminbi (CNY)",
+   "lingua": "Mandarim; pouco inglês, use apps de tradução offline.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Espanhóis e brasileiros têm isenção de visto de até 30 dias (confirme antes de ir). Instale Alipay ou WeChat Pay com cartão estrangeiro e uma VPN antes de chegar.",
+   "wiki": [
+    "Xian",
+    "Chengdu"
+   ]
+  }
+ },
+ {
+  "name": "Zhangjiajie",
+  "country": "China",
+  "lat": 29.12,
+  "lon": 110.48,
+  "fh": 17.0,
+  "tags": "no",
+  "hi": [
+   9,
+   11,
+   16,
+   22,
+   26,
+   29,
+   33,
+   33,
+   29,
+   23,
+   17,
+   11
+  ],
+  "rain": [
+   10,
+   11,
+   15,
+   16,
+   17,
+   15,
+   13,
+   11,
+   9,
+   11,
+   9,
+   7
+  ],
+  "blurb": "Pilares de arenito de milhares de metros que inspiraram Avatar, ponte de vidro e a montanha Tianmen.",
+  "risk": [],
+  "iata": "DYG",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "zhangjiajie wulingyuan tianmen avatar",
+  "guide": {
+   "sobre": "Zhangjiajie, no Hunan, tem mais de três mil pilares de arenito cobertos de floresta que saem de vales cheios de névoa. É turístico e cheio de chineses, mas a paisagem é única e as trilhas menos óbvias ficam vazias.",
+   "fazer": [
+    "Parque Florestal de Zhangjiajie: trilha do Golden Whip Stream entre pilares",
+    "Yuanjiajie: Avatar Hallelujah Mountain e a Primeira Ponte Natural",
+    "Elevador Bailong: 326 m de elevador de vidro no penhasco",
+    "Montanha Tianmen: teleférico de 7 km, passarelas de vidro e o Portão do Céu",
+    "Ponte de vidro do Grand Canyon: travessia de 430 m sobre o vale"
+   ],
+   "comer": [
+    "Carne curada de Hunan: porco defumado refogado com pimenta",
+    "Peixe com pimenta picada: cabeça de peixe com duo jiao",
+    "Tujia baba: bolinho de arroz grudento"
+   ],
+   "dias": "4 a 5 dias: 2 a 3 dentro do parque de Wulingyuan, 1 em Tianmen e 1 no Grand Canyon.",
+   "base": "Wulingyuan, perto da entrada do parque, ou uma pousada dentro da área de Yangjiajie.",
+   "mover": "Ônibus gratuitos dentro do parque com o ingresso de 4 dias; táxi ou ônibus para Tianmen, que fica na cidade.",
+   "moeda": "Yuan renminbi (CNY)",
+   "lingua": "Mandarim; pouco inglês, use apps de tradução offline.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O ingresso do parque vale 4 dias: entre cedo para fugir dos grupos. Feriados chineses (1 a 7 de outubro e maio) lotam tudo.",
+   "wiki": [
+    "Zhangjiajie",
+    "Parque Florestal Nacional de Zhangjiajie"
+   ]
+  }
+ },
+ {
+  "name": "Lhasa e Tibete",
+  "country": "China",
+  "lat": 29.65,
+  "lon": 91.13,
+  "fh": 18.0,
+  "tags": "cno",
+  "hi": [
+   8,
+   10,
+   13,
+   16,
+   20,
+   23,
+   23,
+   22,
+   21,
+   17,
+   12,
+   9
+  ],
+  "rain": [
+   0,
+   1,
+   1,
+   3,
+   6,
+   12,
+   18,
+   18,
+   11,
+   2,
+   0,
+   0
+  ],
+  "blurb": "Palácio Potala, mosteiros budistas, peregrinos no Jokhang e lagos azuis a mais de 4 mil metros.",
+  "risk": [
+   2,
+   3
+  ],
+  "iata": "LXA",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "lhasa tibet potala tibete",
+  "guide": {
+   "sobre": "Lhasa é o centro do budismo tibetano, a 3.650 m, com o Palácio Potala e o templo Jokhang rodeados de peregrinos. A viagem exige tour organizado, mas o planalto, os mosteiros e os lagos sagrados são de outro mundo.",
+   "fazer": [
+    "Palácio Potala: antiga residência do Dalai Lama, com horário marcado",
+    "Templo Jokhang e Barkhor: circuito dos peregrinos ao redor do templo",
+    "Mosteiro de Sera: debates de monges no pátio à tarde",
+    "Lago Yamdrok: lago turquesa a 4.400 m na estrada para Gyantse",
+    "Gyantse e Shigatse: stupa Kumbum e o mosteiro Tashilhunpo"
+   ],
+   "comer": [
+    "Momo: pastel tibetano de iaque ou legumes",
+    "Chá de manteiga: chá salgado com manteiga de iaque",
+    "Tsampa: farinha de cevada torrada misturada ao chá"
+   ],
+   "dias": "7 a 8 dias: 4 em Lhasa para aclimatar, 3 a 4 na rota Yamdrok, Gyantse e Shigatse.",
+   "base": "Hotéis tibetanos na cidade velha, perto do Barkhor.",
+   "mover": "Só com agência autorizada, guia e motorista; chegada de avião ou trem desde Xining ou Chengdu.",
+   "moeda": "Yuan renminbi (CNY)",
+   "lingua": "Tibetano e mandarim; inglês com o guia.",
+   "fuso": 6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "É obrigatório o Tibet Travel Permit, emitido pela agência, além da entrada na China; o Tibete costuma fechar a estrangeiros em fevereiro e março. Descanse os dois primeiros dias por causa da altitude.",
+   "wiki": [
+    "Lassa",
+    "Palácio de Potala"
+   ]
+  }
+ },
+ {
+  "name": "Hangzhou e Suzhou",
+  "country": "China",
+  "lat": 30.27,
+  "lon": 120.15,
+  "fh": 14.0,
+  "tags": "c",
+  "hi": [
+   8,
+   10,
+   15,
+   21,
+   26,
+   29,
+   34,
+   33,
+   28,
+   23,
+   17,
+   11
+  ],
+  "rain": [
+   11,
+   11,
+   14,
+   13,
+   13,
+   15,
+   12,
+   13,
+   11,
+   8,
+   8,
+   7
+  ],
+  "blurb": "Lago Oeste e plantações de chá de Hangzhou, jardins clássicos e canais de Suzhou, perto de Xangai.",
+  "risk": [],
+  "iata": "PVG",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "hangzhou suzhou west lake wuzhen",
+  "guide": {
+   "sobre": "Hangzhou e Suzhou são as cidades do ditado chinês: no céu há o paraíso, na terra há Suzhou e Hangzhou. Hangzhou tem o Lago Oeste e o chá Longjing; Suzhou tem jardins clássicos Patrimônio Mundial e cidades d'água por perto.",
+   "fazer": [
+    "Lago Oeste: bicicleta pelo dique Su e barco até a ilha das Três Piscinas",
+    "Vila de Longjing: plantações de chá e degustação com os produtores",
+    "Templo Lingyin: budas esculpidos na rocha na floresta",
+    "Jardim do Administrador Humilde em Suzhou: o maior jardim clássico",
+    "Pingjiang Lu e Wuzhen: canais, pontes de pedra e cidade d'água"
+   ],
+   "comer": [
+    "Peixe do Lago Oeste ao vinagre: peixe doce e azedo",
+    "Porco Dongpo: barriga de porco cozida lentamente",
+    "Camarão com chá Longjing: camarão de rio com folhas de chá"
+   ],
+   "dias": "5 a 6 dias: 3 em Hangzhou e 2 em Suzhou com Wuzhen ou Tongli.",
+   "base": "Perto do Lago Oeste em Hangzhou; cidade velha (Pingjiang) em Suzhou.",
+   "mover": "Trem-bala de Xangai (1h a Hangzhou, 30 min a Suzhou); metrô e bicicletas compartilhadas.",
+   "moeda": "Yuan renminbi (CNY)",
+   "lingua": "Mandarim; pouco inglês, use apps de tradução offline.",
+   "fuso": 6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Espanhóis e brasileiros têm isenção de visto de até 30 dias (confirme antes de ir). Instale Alipay ou WeChat Pay com cartão estrangeiro e uma VPN antes de chegar.",
+   "wiki": [
+    "Hangzhou",
+    "Suzhou"
+   ]
+  }
+ },
+ {
+  "name": "Huangshan",
+  "country": "China",
+  "lat": 30.13,
+  "lon": 118.17,
+  "fh": 16.0,
+  "tags": "no",
+  "hi": [
+   9,
+   11,
+   16,
+   22,
+   27,
+   30,
+   34,
+   34,
+   29,
+   24,
+   18,
+   12
+  ],
+  "rain": [
+   11,
+   12,
+   16,
+   15,
+   15,
+   17,
+   13,
+   13,
+   10,
+   8,
+   8,
+   7
+  ],
+  "blurb": "A Montanha Amarela de picos de granito, pinheiros e mar de nuvens, e vilas antigas Hui de Hongcun.",
+  "risk": [],
+  "iata": "TXN",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "huangshan yellow mountain hongcun xidi",
+  "guide": {
+   "sobre": "Huangshan, a Montanha Amarela, é o pico mais pintado da China: granito, pinheiros tortos e mar de nuvens ao nascer do sol. Ao pé ficam as vilas Hui de Xidi e Hongcun, com casas de paredes brancas e telhados pretos refletidas em lagos.",
+   "fazer": [
+    "Pico do Início da Fé e Pico da Luz Brilhante: nascer do sol sobre o mar de nuvens",
+    "Garganta do Mar Ocidental: trilha de escadas no penhasco",
+    "Pico Lótus: o mais alto da montanha, 1.864 m",
+    "Hongcun: vila Hui com lago em meia-lua",
+    "Xidi e Tunxi Old Street: casas de mercadores e rua antiga"
+   ],
+   "comer": [
+    "Peixe mandarim fedido: peixe fermentado típico de Anhui",
+    "Tofu peludo: tofu fermentado frito",
+    "Chá Huangshan Maofeng: chá verde da própria montanha"
+   ],
+   "dias": "4 dias: 2 em cima da montanha dormindo num hotel do topo, 2 nas vilas Hui.",
+   "base": "Hotel no topo (Beihai ou Xihai) para o nascer do sol; pousada em Hongcun.",
+   "mover": "Trem-bala até Huangshan Norte; ônibus para Tangkou e teleférico; ônibus para as vilas.",
+   "moeda": "Yuan renminbi (CNY)",
+   "lingua": "Mandarim; pouco inglês, use apps de tradução offline.",
+   "fuso": 6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Dormir no topo é caro e simples, mas é a única forma de ver nascer e pôr do sol. Evite feriados chineses e leve capa de chuva: o tempo muda rápido.",
+   "wiki": [
+    "Huangshan",
+    "Hongcun"
+   ]
+  }
+ },
+ {
+  "name": "Krabi e Koh Lanta",
+  "country": "Tailândia",
+  "lat": 8.05,
+  "lon": 98.91,
+  "fh": 16.0,
+  "tags": "pn",
+  "hi": [
+   33,
+   34,
+   35,
+   35,
+   33,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31,
+   32
+  ],
+  "rain": [
+   3,
+   3,
+   5,
+   10,
+   19,
+   18,
+   19,
+   19,
+   22,
+   20,
+   13,
+   6
+  ],
+  "blurb": "Paredões de calcário de Railay, ilhas de barco longtail e as praias tranquilas de Koh Lanta.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "KBV",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "krabi ko lanta koh lanta railay ao nang",
+  "guide": {
+   "sobre": "Krabi tem a paisagem mais famosa do mar de Andamão: penhascos de calcário saindo da água, praias acessíveis só de barco e escalada em Railay. Koh Lanta, ao sul, é uma ilha comprida e calma, boa para casal, com pôr do sol em praias quase vazias.",
+   "fazer": [
+    "Railay e Phra Nang: praia entre paredões, caverna da princesa e escalada",
+    "Passeio das 4 ilhas: Poda, Chicken, Tup e caverna Phra Nang de longtail",
+    "Koh Hong: lagoa escondida dentro de uma ilha, melhor de caiaque",
+    "Kantiang Bay e Bamboo Bay em Koh Lanta: praias calmas no sul da ilha",
+    "Mu Koh Lanta e Koh Rok: parque marinho com snorkel de dia inteiro"
+   ],
+   "comer": [
+    "Massaman curry: curry suave de influência muçulmana, comum no sul",
+    "Gaeng som: curry azedo e picante de peixe",
+    "Roti de banana: panqueca na chapa com leite condensado"
+   ],
+   "dias": "7 a 9 dias: 3 em Railay ou Ao Nang e 4 a 5 em Koh Lanta.",
+   "base": "Railay (só de barco) ou Klong Muang em Krabi; Kantiang ou Long Beach em Koh Lanta.",
+   "mover": "Longtail entre praias; van com balsa ou barco rápido Ao Nang-Koh Lanta (2 h); scooter em Lanta.",
+   "moeda": "Baht (THB)",
+   "lingua": "Tailandês; inglês bom nas áreas turísticas.",
+   "fuso": 5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "De maio a outubro o mar fica agitado e parte dos resorts de Lanta fecha; a melhor época é de novembro a abril. Preencha o cartão de chegada digital TDAC antes do voo.",
+   "wiki": [
+    "Krabi",
+    "Ko Lanta"
+   ]
+  }
+ },
+ {
+  "name": "Koh Samui e Koh Tao",
+  "country": "Tailândia",
+  "lat": 9.51,
+  "lon": 100.01,
+  "fh": 16.0,
+  "tags": "pm",
+  "hi": [
+   29,
+   30,
+   31,
+   33,
+   33,
+   32,
+   32,
+   32,
+   32,
+   31,
+   29,
+   28
+  ],
+  "rain": [
+   8,
+   3,
+   4,
+   6,
+   12,
+   11,
+   12,
+   12,
+   14,
+   19,
+   20,
+   13
+  ],
+  "blurb": "Resorts e praias de Koh Samui, parque marinho de Ang Thong e mergulho barato em Koh Tao, no golfo da Tailândia.",
+  "risk": [
+   11
+  ],
+  "iata": "USM",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "koh samui ko samui koh tao ko tao ang thong koh phangan",
+  "guide": {
+   "sobre": "Koh Samui é a ilha mais confortável do golfo, com coqueiros, resorts e boa comida. Koh Tao, a 2 h de barco, é uma das capitais mundiais do curso de mergulho, com corais rasos e tubarões-baleia de vez em quando; tem tempo bom justamente no verão europeu, quando Krabi e Phuket estão em monção.",
+   "fazer": [
+    "Parque Marinho de Ang Thong: caiaque e mirante sobre 42 ilhas",
+    "Fisherman's Village em Bophut: mercado de sexta à noite em Samui",
+    "Koh Nang Yuan: três ilhas ligadas por uma faixa de areia, ao lado de Koh Tao",
+    "Chumphon Pinnacle e Sail Rock: os dois melhores pontos de mergulho do golfo",
+    "Shark Bay e Aow Leuk em Koh Tao: snorkel com tubarões-de-pontas-negras pequenos"
+   ],
+   "comer": [
+    "Tom yum goong: sopa picante e azeda de camarão",
+    "Som tam: salada de mamão verde socada no pilão",
+    "Khao pad sapparot: arroz frito com abacaxi servido no próprio abacaxi"
+   ],
+   "dias": "7 a 9 dias: 4 em Samui (Bophut ou Lamai) e 3 a 5 em Koh Tao mergulhando.",
+   "base": "Bophut ou Choeng Mon em Samui; Sairee ou Tanote Bay em Koh Tao.",
+   "mover": "Lomprayah ou Seatran entre as ilhas; scooter ou songthaew nas ilhas.",
+   "moeda": "Baht (THB)",
+   "lingua": "Tailandês; inglês bom nas áreas turísticas.",
+   "fuso": 5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Voar até Samui é caro (Bangkok Airways): voar a Surat Thani e pegar balsa sai bem mais barato. O golfo tem chuva forte em outubro e novembro, mas é bom de fevereiro a setembro.",
+   "wiki": [
+    "Ko Samui",
+    "Ko Tao"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "nivel": "iniciante",
+   "destaques": "Chumphon Pinnacle, Sail Rock, Twins, Japanese Gardens; tubarões-baleia ocasionais, tartarugas, barracudas",
+   "agua": 30
+  }
+ },
+ {
+  "name": "Chiang Rai e Pai",
+  "country": "Tailândia",
+  "lat": 19.91,
+  "lon": 99.84,
+  "fh": 16.0,
+  "tags": "cno",
+  "hi": [
+   28,
+   31,
+   33,
+   35,
+   33,
+   32,
+   31,
+   30,
+   31,
+   30,
+   29,
+   27
+  ],
+  "rain": [
+   2,
+   1,
+   2,
+   6,
+   15,
+   18,
+   22,
+   23,
+   17,
+   9,
+   3,
+   1
+  ],
+  "blurb": "Templo Branco e Templo Azul de Chiang Rai, Triângulo Dourado e o vale boêmio de Pai nas montanhas do norte.",
+  "risk": [
+   3,
+   4
+  ],
+  "iata": "CEI",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "chiang rai pai golden triangle mae hong son",
+  "guide": {
+   "sobre": "Chiang Rai é uma cidade tranquila do extremo norte com templos contemporâneos surpreendentes e o Triângulo Dourado, onde se encontram Tailândia, Laos e Mianmar. Pai é um vale de arrozais e cânions nas montanhas, famoso pela estrada de 762 curvas e pela vida simples.",
+   "fazer": [
+    "Wat Rong Khun: o Templo Branco do artista Chalermchai",
+    "Wat Rong Suea Ten e Baan Dam: o Templo Azul e a Casa Negra",
+    "Triângulo Dourado e Museu do Ópio: mirante das três fronteiras no Mekong",
+    "Cânion de Pai: pôr do sol sobre o vale",
+    "Cachoeira Mo Paeng e ponte de bambu Boon Ko Ku So: arrozais em volta de Pai"
+   ],
+   "comer": [
+    "Khao soi: macarrão de curry com coco e frango, típico do norte",
+    "Sai oua: linguiça de ervas do norte",
+    "Nam prik noom: pasta de pimenta verde com legumes"
+   ],
+   "dias": "6 dias: 3 em Chiang Rai e 3 em Pai, passando por Chiang Mai.",
+   "base": "Perto da Torre do Relógio em Chiang Rai; bangalôs nos arredores do centro de Pai.",
+   "mover": "Carro ou scooter em Chiang Rai; van Chiang Mai-Pai (3 h, curvas); ônibus VIP Chiang Rai-Chiang Mai.",
+   "moeda": "Baht (THB)",
+   "lingua": "Tailandês; inglês bom nas áreas turísticas.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Março e abril são a época das queimadas, com fumaça forte no norte: vá de novembro a fevereiro. Se for de scooter até Pai, só com carteira de moto válida, senão o seguro não cobre.",
+   "wiki": [
+    "Chiang Rai",
+    "Pai (Tailândia)"
+   ]
+  }
+ },
+ {
+  "name": "Khao Sok",
+  "country": "Tailândia",
+  "lat": 8.91,
+  "lon": 98.53,
+  "fh": 16.0,
+  "tags": "no",
+  "hi": [
+   31,
+   33,
+   34,
+   34,
+   33,
+   32,
+   31,
+   31,
+   31,
+   31,
+   30,
+   30
+  ],
+  "rain": [
+   6,
+   4,
+   7,
+   13,
+   20,
+   20,
+   20,
+   21,
+   23,
+   22,
+   15,
+   9
+  ],
+  "blurb": "Floresta tropical mais antiga que a Amazônia, noites em bangalôs flutuantes no lago Cheow Lan entre paredões.",
+  "risk": [],
+  "iata": "URT",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "khao sok cheow lan",
+  "guide": {
+   "sobre": "Khao Sok é um parque nacional de floresta tropical com paredões de calcário e um lago esmeralda, entre Phuket e Surat Thani. A experiência é dormir em bangalôs flutuantes no lago, ouvir gibões de manhã e explorar cavernas de barco e a pé.",
+   "fazer": [
+    "Lago Cheow Lan: longtail entre rochedos e noite em bangalô flutuante",
+    "Caverna Nam Talu: travessia de rio subterrâneo com guia",
+    "Trilha Ton Kloi: cachoeiras e piscinas naturais perto da entrada do parque",
+    "Safári noturno: caminhada na floresta com lanterna atrás de insetos e serpentes",
+    "Tubing no rio Sok: descida de boia em meio à selva"
+   ],
+   "comer": [
+    "Pad kra pao: carne refogada com manjericão sagrado e ovo frito",
+    "Gaeng tai pla: curry do sul, forte e picante",
+    "Frutas tropicais: mangostão e rambutão nas barracas da vila"
+   ],
+   "dias": "3 a 4 dias: 2 na vila do parque e 1 ou 2 noites no lago.",
+   "base": "Treehouses perto da entrada do parque; bangalôs flutuantes no lago (Klong Sang ou parque).",
+   "mover": "Ônibus ou van desde Surat Thani, Krabi ou Phuket (2 a 3 h); passeios do lago saem do píer de Ratchaprapha.",
+   "moeda": "Baht (THB)",
+   "lingua": "Tailandês; inglês bom nas áreas turísticas.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Combina bem com Krabi ou Koh Samui. Leve meias anti-sanguessuga na época de chuva e reserve as raft houses do parque (mais simples e baratas) com antecedência.",
+   "wiki": [
+    "Parque Nacional de Khao Sok"
+   ]
+  }
+ },
+ {
+  "name": "Koh Lipe",
+  "country": "Tailândia",
+  "lat": 6.49,
+  "lon": 99.3,
+  "fh": 17.0,
+  "tags": "po",
+  "hi": [
+   32,
+   33,
+   33,
+   33,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   5,
+   3,
+   6,
+   12,
+   18,
+   16,
+   16,
+   17,
+   20,
+   21,
+   15,
+   9
+  ],
+  "blurb": "Ilha pequena de areia branca no extremo sul da Tailândia, com snorkel no parque Tarutao e sem carros.",
+  "risk": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "iata": "HDY",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "koh lipe ko lipe tarutao satun",
+  "guide": {
+   "sobre": "Koh Lipe é uma ilhota no Parque Marinho de Tarutao, quase na fronteira com a Malásia, com três praias de areia branca e água rasa transparente. Não há carros nem grandes resorts, e as ilhas ao redor têm snorkel bom.",
+   "fazer": [
+    "Sunrise Beach: a praia longa do lado leste",
+    "Pattaya Beach: baía em meia-lua com os barcos e os restaurantes",
+    "Koh Adang: trilha ao mirante Chado Cliff",
+    "Koh Rawi e Koh Hin Ngam: snorkel em corais e praia de pedras listradas",
+    "Walking Street: rua de restaurantes e bares descalços à noite"
+   ],
+   "comer": [
+    "Peixe na brasa: escolhido na banca à noite na Walking Street",
+    "Gaeng massaman: curry suave do sul muçulmano",
+    "Roti: panqueca doce dos vendedores da rua"
+   ],
+   "dias": "4 a 5 dias: todos na ilha, com um dia de longtail pelas ilhas do parque.",
+   "base": "Sunrise Beach ou Pattaya Beach.",
+   "mover": "Voo para Hat Yai, van até o píer de Pak Bara (2 h) e barco rápido (1h30); na ilha anda-se a pé.",
+   "moeda": "Baht (THB)",
+   "lingua": "Tailandês; inglês bom nas áreas turísticas.",
+   "fuso": 5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Os barcos rápidos funcionam de novembro a meados de maio; na monção muitos hotéis fecham. Há caixas eletrônicos mas com taxa alta: leve dinheiro.",
+   "wiki": [
+    "Ko Lipe",
+    "Parque Nacional Marinho de Tarutao"
+   ]
+  }
+ },
+ {
+  "name": "Kampot e Kep",
+  "country": "Camboja",
+  "lat": 10.61,
+  "lon": 104.18,
+  "fh": 16.0,
+  "tags": "pno",
+  "hi": [
+   32,
+   33,
+   34,
+   34,
+   33,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   3,
+   4,
+   7,
+   12,
+   17,
+   18,
+   20,
+   21,
+   22,
+   19,
+   11,
+   5
+  ],
+  "blurb": "Cidade colonial à beira do rio, plantações de pimenta, caranguejo de Kep e o monte Bokor no litoral cambojano.",
+  "risk": [],
+  "iata": "PNH",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "kampot kep bokor",
+  "guide": {
+   "sobre": "Kampot é uma cidade colonial francesa decadente e charmosa à beira de um rio, cercada de plantações da pimenta mais famosa da Ásia. Kep, a 30 min, é uma vila de praia com mercado de caranguejo e a ilha Koh Tonsay em frente.",
+   "fazer": [
+    "Rio Kampot: passeio de barco ao pôr do sol com vaga-lumes",
+    "La Plantation: fazenda de pimenta de Kampot com visita e degustação",
+    "Parque Nacional Bokor: estação colonial abandonada e cassino no topo",
+    "Mercado do Caranguejo de Kep: caranguejo com pimenta verde à beira-mar",
+    "Koh Tonsay: ilha do coelho, praias simples a 20 min de barco"
+   ],
+   "comer": [
+    "Caranguejo com pimenta verde de Kampot: prato símbolo de Kep",
+    "Amok: peixe no leite de coco cozido em folha de bananeira",
+    "Lok lak: carne salteada com molho de limão e pimenta"
+   ],
+   "dias": "4 a 5 dias: 3 em Kampot e 1 ou 2 em Kep, depois de Phnom Penh.",
+   "base": "Pousadas à beira do rio em Kampot; bangalôs na colina de Kep.",
+   "mover": "Van ou táxi de Phnom Penh (3 h); tuk-tuk e scooter na região.",
+   "moeda": "Riel (KHR); dólar americano aceito em tudo",
+   "lingua": "Khmer; inglês básico no turismo.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Peça o e-visa no site oficial do governo do Camboja antes de ir e desconfie de sites que cobram a mais. Pague em dólares, mas o troco vem em riel.",
+   "wiki": [
+    "Kampot",
+    "Kep (Camboja)"
+   ]
+  }
+ },
+ {
+  "name": "Saigon e Delta do Mekong",
+  "country": "Vietnã",
+  "lat": 10.78,
+  "lon": 106.7,
+  "fh": 15.0,
+  "tags": "cn",
+  "hi": [
+   32,
+   33,
+   34,
+   35,
+   34,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   2,
+   1,
+   2,
+   5,
+   17,
+   21,
+   23,
+   22,
+   23,
+   20,
+   10,
+   5
+  ],
+  "blurb": "Motos, cafés e comida de rua de Ho Chi Minh, túneis de Cu Chi e mercados flutuantes do Delta do Mekong.",
+  "risk": [],
+  "iata": "SGN",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "saigon ho chi minh hcmc mekong can tho",
+  "guide": {
+   "sobre": "Saigon, oficialmente Cidade de Ho Chi Minh, é o motor caótico do Vietnã, com cafés em prédios antigos, bares de rooftop e comida de rua em todo canto. O Delta do Mekong, a 3 h, é um labirinto de canais, pomares e mercados flutuantes.",
+   "fazer": [
+    "Museu dos Vestígios da Guerra e Palácio da Reunificação: a história da guerra",
+    "Túneis de Cu Chi: rede de túneis vietcongues a 1h30 da cidade",
+    "Mercado Ben Thanh e Distrito 1: compras e comida de rua",
+    "Mercado flutuante Cai Rang em Can Tho: barcos vendendo frutas ao amanhecer",
+    "Ben Tre e Vinh Long: bicicleta entre coqueirais e noite em casa de família"
+   ],
+   "comer": [
+    "Pho: sopa de macarrão de arroz com carne, de manhã",
+    "Banh mi: sanduíche de baguete com patê e ervas",
+    "Com tam: arroz quebrado com costeleta de porco grelhada"
+   ],
+   "dias": "5 a 6 dias: 3 em Saigon (um com Cu Chi) e 2 a 3 no Delta com noite em Can Tho ou homestay.",
+   "base": "Distrito 1 ou 3 em Saigon; Can Tho ou homestay em Ben Tre.",
+   "mover": "Grab (moto ou carro) na cidade; ônibus Futa ou passeio organizado para o Delta.",
+   "moeda": "Dong vietnamita (VND)",
+   "lingua": "Vietnamita; inglês razoável nos hotéis e agências, pouco fora delas.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Espanhóis entram sem visto por até 45 dias; brasileiros fazem e-visa no site oficial. Atravesse a rua devagar e em ritmo constante: as motos desviam de você.",
+   "wiki": [
+    "Cidade de Ho Chi Minh",
+    "Delta do rio Mekong"
+   ]
+  }
+ },
+ {
+  "name": "Ha Giang e Sapa",
+  "country": "Vietnã",
+  "lat": 22.82,
+  "lon": 104.98,
+  "fh": 15.0,
+  "tags": "no",
+  "hi": [
+   12,
+   14,
+   18,
+   21,
+   23,
+   24,
+   24,
+   24,
+   22,
+   20,
+   16,
+   13
+  ],
+  "rain": [
+   9,
+   9,
+   12,
+   15,
+   20,
+   22,
+   25,
+   24,
+   18,
+   13,
+   8,
+   6
+  ],
+  "blurb": "O circuito de moto de Ha Giang entre desfiladeiros e os arrozais em terraços de Sapa, no extremo norte do Vietnã.",
+  "risk": [],
+  "iata": "HAN",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "ha giang sapa sa pa ma pi leng",
+  "guide": {
+   "sobre": "O norte do Vietnã tem as paisagens de montanha mais dramáticas do país e vilas de etnias hmong, dao e tay. O Loop de Ha Giang é uma das grandes viagens de moto da Ásia, e Sapa é a base para caminhar entre arrozais em terraços.",
+   "fazer": [
+    "Loop de Ha Giang: 3 a 4 dias de moto com easy rider (motorista local)",
+    "Passo Ma Pi Leng: estrada no penhasco sobre o rio Nho Que",
+    "Dong Van: cidade velha e mercado de domingo das etnias",
+    "Vale Muong Hoa em Sapa: trilha entre terraços e vilas Lao Chai e Ta Van",
+    "Fansipan: o pico mais alto da Indochina, de teleférico ou a pé"
+   ],
+   "comer": [
+    "Thang co: ensopado de cavalo dos mercados hmong",
+    "Porco preto grelhado de Sapa: espetinhos na brasa",
+    "Banh cuon: crepe de arroz no vapor com carne"
+   ],
+   "dias": "8 dias: 4 no loop de Ha Giang e 3 em Sapa, com ônibus noturno via Hanói.",
+   "base": "Homestays nas vilas do loop e nos vales de Sapa (Ta Van), longe da cidade.",
+   "mover": "Ônibus-leito de Hanói (6 h); moto com motorista para o loop; caminhada com guia hmong em Sapa.",
+   "moeda": "Dong vietnamita (VND)",
+   "lingua": "Vietnamita e línguas das etnias; inglês básico com guias.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Não dirija moto sem carteira e experiência: o loop tem curvas e caminhões, e o seguro não cobre. Setembro (colheita do arroz) e outubro são os meses mais bonitos.",
+   "wiki": [
+    "Província de Ha Giang",
+    "Sa Pa"
+   ]
+  }
+ },
+ {
+  "name": "Phong Nha",
+  "country": "Vietnã",
+  "lat": 17.59,
+  "lon": 106.28,
+  "fh": 17.0,
+  "tags": "no",
+  "hi": [
+   20,
+   21,
+   24,
+   28,
+   32,
+   34,
+   34,
+   33,
+   31,
+   28,
+   25,
+   21
+  ],
+  "rain": [
+   10,
+   9,
+   9,
+   8,
+   9,
+   7,
+   6,
+   11,
+   16,
+   19,
+   17,
+   12
+  ],
+  "blurb": "Cavernas gigantes de Phong Nha-Ke Bang, incluindo Son Doong e Paradise Cave, entre selva e montanhas de calcário.",
+  "risk": [
+   10,
+   11
+  ],
+  "iata": "VDH",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "phong nha ke bang son doong hang en",
+  "guide": {
+   "sobre": "Phong Nha-Ke Bang tem algumas das maiores cavernas do mundo, inclusive Son Doong, a maior de todas. A vila é tranquila, com bicicleta entre arrozais e expedições de um dia a várias noites dentro das cavernas.",
+   "fazer": [
+    "Paradise Cave: 1 km de passarelas entre estalactites enormes",
+    "Caverna Phong Nha: barco pelo rio subterrâneo",
+    "Dark Cave: tirolesa, caiaque e banho de lama",
+    "Hang En: expedição de 2 dias para acampar na terceira maior caverna do mundo",
+    "Bong Lai Valley: bicicleta ou scooter por vilas e fazendas"
+   ],
+   "comer": [
+    "Porco em lascas no bambu: churrasco das fazendas do vale",
+    "Banh loc: bolinhos de tapioca com camarão",
+    "Peixe do rio Son grelhado"
+   ],
+   "dias": "3 a 4 dias: 1 para Phong Nha e Paradise Cave, 1 de aventura e 1 ou 2 de expedição.",
+   "base": "Vila de Son Trach, na entrada do parque.",
+   "mover": "Voo para Dong Hoi ou trem da linha norte-sul; scooter ou carro com motorista na vila.",
+   "moeda": "Dong vietnamita (VND)",
+   "lingua": "Vietnamita; inglês razoável nos hotéis e agências, pouco fora delas.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Son Doong custa cerca de 3.000 dólares e esgota com um ano; Hang En e Tu Lan são ótimas alternativas mais acessíveis com a Oxalis. Outubro e novembro têm enchentes e várias cavernas fecham.",
+   "wiki": [
+    "Parque Nacional Phong Nha-Ke Bang"
+   ]
+  }
+ },
+ {
+  "name": "Dalat",
+  "country": "Vietnã",
+  "lat": 11.94,
+  "lon": 108.44,
+  "fh": 17.0,
+  "tags": "cno",
+  "hi": [
+   23,
+   24,
+   25,
+   25,
+   25,
+   24,
+   23,
+   23,
+   23,
+   23,
+   22,
+   22
+  ],
+  "rain": [
+   2,
+   1,
+   4,
+   11,
+   19,
+   19,
+   21,
+   22,
+   23,
+   19,
+   9,
+   4
+  ],
+  "blurb": "Cidade de primavera eterna no planalto, com casas coloniais francesas, cafés, plantações e cachoeiras.",
+  "risk": [],
+  "iata": "DLI",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "dalat da lat lam dong",
+  "guide": {
+   "sobre": "Dalat é a estação de montanha criada pelos franceses a 1.500 m, com clima fresco o ano todo, pinheirais, lagos e plantações de café, flores e morangos. Tem arquitetura estranha e divertida e um ritmo bem diferente do resto do Vietnã.",
+   "fazer": [
+    "Crazy House: casa-escultura surreal que funciona como hotel",
+    "Lago Xuan Huong e mercado noturno: passeio e comida de rua à noite",
+    "Cachoeira Datanla: descida de tobogã até a queda",
+    "Linh Phuoc: pagoda de mosaicos de cacos de cerâmica",
+    "Fazendas de café em Me Linh: café arábica e de doninha com vista do vale"
+   ],
+   "comer": [
+    "Banh trang nuong: a pizza vietnamita, papel de arroz grelhado",
+    "Lau ga la e: hot pot de frango com folhas aromáticas",
+    "Sua dau nanh: leite de soja quente das barracas da noite"
+   ],
+   "dias": "3 a 4 dias: 2 na cidade e 1 ou 2 de motoqueiro easy rider pelas plantações.",
+   "base": "Perto do lago Xuan Huong ou numa vila nas colinas.",
+   "mover": "Voo para Lien Khuong (30 min do centro); Grab e scooter; tours de easy rider.",
+   "moeda": "Dong vietnamita (VND)",
+   "lingua": "Vietnamita; inglês razoável nos hotéis e agências, pouco fora delas.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Bom para combinar com Saigon ou Nha Trang. De dezembro a março é seco e ensolarado; à noite faz uns 12 °C, leve casaco.",
+   "wiki": [
+    "Da Lat"
+   ]
+  }
+ },
+ {
+  "name": "Yogyakarta e Bromo",
+  "country": "Indonésia",
+  "lat": -7.8,
+  "lon": 110.36,
+  "fh": 19.0,
+  "tags": "cno",
+  "hi": [
+   31,
+   31,
+   31,
+   32,
+   32,
+   31,
+   31,
+   31,
+   32,
+   32,
+   32,
+   31
+  ],
+  "rain": [
+   20,
+   18,
+   18,
+   13,
+   9,
+   5,
+   3,
+   2,
+   4,
+   10,
+   17,
+   20
+  ],
+  "blurb": "Templos de Borobudur e Prambanan, a cultura javanesa de Yogyakarta e o nascer do sol sobre a cratera do Bromo.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "JOG",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "yogyakarta jogja yogya borobudur prambanan bromo ijen java",
+  "guide": {
+   "sobre": "Yogyakarta é o coração cultural de Java, com sultão, batik e teatro de sombras, entre dois dos maiores templos da Ásia. A leste, o vulcão Bromo fumega num mar de areia, e o Ijen tem fogo azul e um lago ácido turquesa.",
+   "fazer": [
+    "Borobudur: maior templo budista do mundo, ao nascer do sol",
+    "Prambanan: templos hindus do século IX, com balé Ramayana à noite",
+    "Kraton e Taman Sari: palácio do sultão e o castelo d'água",
+    "Monte Bromo: nascer do sol do mirante de Penanjakan e subida à cratera",
+    "Ijen: caminhada noturna para ver o fogo azul e os mineiros de enxofre"
+   ],
+   "comer": [
+    "Gudeg: jaca verde cozida no leite de coco, prato de Yogya",
+    "Nasi goreng: arroz frito com ovo e sambal",
+    "Bakso: sopa de almôndegas de carne, de rua"
+   ],
+   "dias": "7 a 8 dias: 3 em Yogyakarta, trem até Probolinggo, 1 noite no Bromo e 1 ou 2 no Ijen.",
+   "base": "Prawirotaman ou perto da Malioboro em Yogya; Cemoro Lawang na borda do Bromo.",
+   "mover": "Carro com motorista para os templos; trem Yogya-Surabaya ou Probolinggo; jipe no Bromo.",
+   "moeda": "Rupia indonésia (IDR)",
+   "lingua": "Indonésio e línguas locais; inglês razoável no turismo.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Visto na chegada (e-VOA) de cerca de 500 mil rupias. Compre o ingresso de Borobudur com subida à estrutura antes: as vagas para subir são limitadas por dia.",
+   "wiki": [
+    "Yogyakarta",
+    "Borobudur",
+    "Monte Bromo"
+   ]
+  }
+ },
+ {
+  "name": "Lombok e Gili",
+  "country": "Indonésia",
+  "lat": -8.35,
+  "lon": 116.04,
+  "fh": 19.0,
+  "tags": "pmn",
+  "hi": [
+   31,
+   31,
+   31,
+   31,
+   31,
+   30,
+   30,
+   30,
+   31,
+   32,
+   32,
+   31
+  ],
+  "rain": [
+   20,
+   18,
+   17,
+   11,
+   7,
+   4,
+   3,
+   2,
+   3,
+   8,
+   14,
+   19
+  ],
+  "blurb": "Ilhas Gili sem carros, com tartarugas no snorkel, e Lombok com praias de surfe e o vulcão Rinjani.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "LOP",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "lombok gili trawangan gili air gili meno rinjani kuta lombok",
+  "guide": {
+   "sobre": "Lombok é a vizinha mais calma de Bali, com praias selvagens no sul e o vulcão Rinjani, de 3.726 m. As três ilhas Gili, sem carros nem motos, têm areia branca, snorkel com tartarugas e pôr do sol com o Agung de Bali no horizonte.",
+   "fazer": [
+    "Gili Meno e Gili Air: snorkel com tartarugas a poucos metros da praia",
+    "Gili Trawangan: bicicleta em volta da ilha e pôr do sol nos balanços",
+    "Monte Rinjani: trekking de 2 a 3 dias até a borda da cratera e o lago Segara Anak",
+    "Kuta Lombok, Tanjung Aan e Selong Belanak: praias e surfe no sul",
+    "Cachoeiras Sendang Gile e Tiu Kelep: na floresta ao pé do Rinjani"
+   ],
+   "comer": [
+    "Ayam taliwang: frango grelhado bem apimentado de Lombok",
+    "Plecing kangkung: espinafre d'água com sambal de tomate",
+    "Sate rembiga: espetinho de carne adocicado"
+   ],
+   "dias": "8 a 9 dias: 4 nas Gili (Air ou Meno), 3 em Kuta Lombok e, querendo, 3 no Rinjani.",
+   "base": "Gili Air ou Gili Meno para casal; Kuta Lombok no sul.",
+   "mover": "Barco público ou rápido do porto de Bangsal; charrete e bicicleta nas Gilis; scooter ou motorista em Lombok.",
+   "moeda": "Rupia indonésia (IDR)",
+   "lingua": "Indonésio e línguas locais; inglês razoável no turismo.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O Rinjani fecha de janeiro a março. Os barcos rápidos Bali-Gili balançam muito com mar alto: no fim da tarde, voar a Lombok é mais seguro.",
+   "wiki": [
+    "Lombok",
+    "Ilhas Gili"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante",
+   "destaques": "Shark Point, Halik Reef, Deep Turbo, Bounty Wreck; tartarugas-verdes e de-pente, tubarões-de-pontas-brancas",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Bukit Lawang e Lago Toba",
+  "country": "Indonésia",
+  "lat": 2.61,
+  "lon": 98.7,
+  "fh": 18.0,
+  "tags": "no",
+  "hi": [
+   30,
+   31,
+   32,
+   33,
+   33,
+   33,
+   32,
+   32,
+   31,
+   31,
+   30,
+   30
+  ],
+  "rain": [
+   12,
+   9,
+   11,
+   14,
+   16,
+   12,
+   13,
+   16,
+   19,
+   21,
+   20,
+   18
+  ],
+  "blurb": "Orangotangos selvagens na selva de Sumatra e o enorme lago vulcânico Toba, com a cultura batak na ilha de Samosir.",
+  "risk": [],
+  "iata": "KNO",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bukit lawang lake toba danau toba samosir sumatra",
+  "guide": {
+   "sobre": "Bukit Lawang, na borda do Parque Nacional de Gunung Leuser, é um dos poucos lugares do mundo para ver orangotangos na floresta. O Lago Toba, formado pela maior erupção dos últimos milhões de anos, tem no meio a ilha de Samosir, com casas batak de telhado curvo.",
+   "fazer": [
+    "Gunung Leuser: trekking de 1 a 2 dias com guia atrás de orangotangos",
+    "Rio Bohorok: descida de boia de volta à vila depois do trekking",
+    "Ilha de Samosir: scooter entre vilas batak e o lago",
+    "Tomok e Ambarita: túmulos reais e as cadeiras de pedra batak",
+    "Tangkahan: vila tranquila com banho de rio e elefantes do parque"
+   ],
+   "comer": [
+    "Babi panggang: porco assado batak com sangue e especiarias",
+    "Arsik: peixe do lago com andaliman, a pimenta local",
+    "Rendang: carne cozida em coco e especiarias, de Sumatra"
+   ],
+   "dias": "7 a 8 dias: 3 em Bukit Lawang, 1 em Tangkahan e 3 em Samosir (Tuk Tuk).",
+   "base": "Pousadas na beira do rio em Bukit Lawang; Tuk Tuk em Samosir.",
+   "mover": "Carro com motorista desde Medan (4 h para Bukit Lawang, 5 h para Parapat); balsa a Samosir.",
+   "moeda": "Rupia indonésia (IDR)",
+   "lingua": "Indonésio e línguas locais; inglês razoável no turismo.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Só entre na floresta com guia licenciado e não alimente nem toque nos orangotangos. Fevereiro a junho tende a ser mais seco.",
+   "wiki": [
+    "Bukit Lawang",
+    "Lago Toba"
+   ]
+  }
+ },
+ {
+  "name": "Bunaken e Lembeh",
+  "country": "Indonésia",
+  "lat": 1.61,
+  "lon": 124.76,
+  "fh": 20.0,
+  "tags": "pmo",
+  "hi": [
+   30,
+   30,
+   31,
+   31,
+   32,
+   32,
+   32,
+   33,
+   33,
+   33,
+   32,
+   31
+  ],
+  "rain": [
+   19,
+   16,
+   14,
+   13,
+   11,
+   10,
+   8,
+   6,
+   7,
+   9,
+   14,
+   17
+  ],
+  "blurb": "Paredões de corais de Bunaken e o mergulho macro do Estreito de Lembeh, no norte de Sulawesi.",
+  "risk": [],
+  "iata": "MDC",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bunaken lembeh manado sulawesi",
+  "guide": {
+   "sobre": "O norte de Sulawesi junta dois mergulhos de categoria mundial: os paredões verticais de Bunaken, cheios de tartarugas, e o Estreito de Lembeh, capital do mergulho macro em fundo de areia escura. Em terra há vulcões, florestas com társios e a cultura minahasa.",
+   "fazer": [
+    "Lekuan I, II e III em Bunaken: paredões com tartarugas e cardumes",
+    "Mandolin e Fukui: corais e peixes-napoleão no parque marinho",
+    "Hairball e Nudi Falls em Lembeh: polvo-mímico, peixe-sapo peludo e nudibrânquios",
+    "Reserva de Tangkoko: társios e macacos-pretos-de-crista ao entardecer",
+    "Snorkel em Bunaken: os paredões começam a 2 m da superfície"
+   ],
+   "comer": [
+    "Tinutuan: mingau de arroz com abóbora e verduras de Manado",
+    "Ikan bakar rica-rica: peixe na brasa com pimenta",
+    "Cakalang fufu: bonito defumado"
+   ],
+   "dias": "8 a 10 dias: 4 a 5 em Bunaken e 4 em Lembeh, com uma noite em Tangkoko.",
+   "base": "Resorts de mergulho em Bunaken ou Siladen; resorts no estreito de Lembeh.",
+   "mover": "Voo para Manado via Jacarta, Bali ou Singapura; barcos dos resorts.",
+   "moeda": "Rupia indonésia (IDR)",
+   "lingua": "Indonésio e línguas locais; inglês razoável no turismo.",
+   "fuso": 6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Lembeh é mergulho tranquilo e raso, bom para fotógrafos; Bunaken tem correnteza leve nos paredões. Leve certificação e lanterna para mergulhos noturnos.",
+   "wiki": [
+    "Bunaken",
+    "Estreito de Lembeh"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Lekuan, Mandolin, Fukui em Bunaken; Hairball, Nudi Falls, Police Pier em Lembeh; tartarugas, polvo-mímico, peixe-sapo, cavalos-marinhos-pigmeus",
+   "agua": 29
+  }
+ },
+ {
+  "name": "Tana Toraja",
+  "country": "Indonésia",
+  "lat": -2.97,
+  "lon": 119.9,
+  "fh": 21.0,
+  "tags": "cno",
+  "hi": [
+   28,
+   28,
+   28,
+   28,
+   28,
+   27,
+   27,
+   28,
+   29,
+   29,
+   29,
+   28
+  ],
+  "rain": [
+   20,
+   19,
+   20,
+   19,
+   15,
+   12,
+   10,
+   7,
+   9,
+   13,
+   17,
+   20
+  ],
+  "blurb": "Casas tongkonan de telhado em barco, funerais cerimoniais e túmulos nos penhascos nas montanhas de Sulawesi.",
+  "risk": [],
+  "iata": "UPG",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "toraja tana toraja rantepao sulawesi",
+  "guide": {
+   "sobre": "Tana Toraja é uma região de montanha no centro de Sulawesi onde os torajas mantêm rituais funerários únicos, com festas de vários dias e túmulos escavados na rocha. A paisagem de arrozais e casas tongkonan é de uma beleza rara e quase sem turistas estrangeiros.",
+   "fazer": [
+    "Kete Kesu: vila de tongkonan e túmulos antigos com tau-tau",
+    "Lemo: túmulos em penhasco com bonecos de madeira dos mortos",
+    "Londa: grutas funerárias com caixões e crânios",
+    "Batutumonga: trilha entre arrozais com vista do vale",
+    "Mercado de búfalos de Bolu: o mercado de animais dos funerais"
+   ],
+   "comer": [
+    "Pa'piong: porco ou frango cozido dentro do bambu",
+    "Kopi toraja: um dos cafés mais famosos da Indonésia",
+    "Pantollo' lendong: enguia cozida com especiarias"
+   ],
+   "dias": "4 a 5 dias: todos em Rantepao com um guia local, mais um dia de estrada desde Makassar.",
+   "base": "Rantepao ou hotéis nas colinas de Batutumonga.",
+   "mover": "Voo Makassar-Toraja ou ônibus-leito noturno de 8 h; carro e guia na região.",
+   "moeda": "Rupia indonésia (IDR)",
+   "lingua": "Indonésio e toraja; inglês com os guias.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Os funerais acontecem sobretudo de julho a setembro: um guia descobre onde há cerimônias e como entrar com respeito (leve um presente, como cigarros ou açúcar).",
+   "wiki": [
+    "Tana Toraja"
+   ]
+  }
+ },
+ {
+  "name": "Siargao",
+  "country": "Filipinas",
+  "lat": 9.85,
+  "lon": 126.05,
+  "fh": 19.0,
+  "tags": "pn",
+  "hi": [
+   29,
+   29,
+   30,
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   23,
+   19,
+   18,
+   14,
+   13,
+   14,
+   13,
+   12,
+   13,
+   17,
+   21,
+   24
+  ],
+  "blurb": "Ilha de surfe com a onda Cloud 9, lagoas de água verde, coqueirais infinitos e piscinas naturais.",
+  "risk": [
+   11,
+   12
+  ],
+  "iata": "IAO",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "siargao general luna cloud 9",
+  "guide": {
+   "sobre": "Siargao é a capital do surfe nas Filipinas, uma ilha coberta de coqueiros com clima de vila de praia descontraída. Fora o surfe há lagoas, ilhas desertas e piscinas de rocha, e a vida gira em torno de General Luna.",
+   "fazer": [
+    "Cloud 9: a onda tubular famosa vista do píer",
+    "Island hopping: ilhas Naked, Daku e Guyam num só dia",
+    "Lagoa de Sugba: água verde-esmeralda com pranchas de stand-up",
+    "Piscinas de Magpupungko: piscinas naturais na maré baixa",
+    "Estrada dos coqueiros: scooter até Pacifico e o norte da ilha"
+   ],
+   "comer": [
+    "Kinilaw: peixe cru curtido no vinagre, ceviche filipino",
+    "Lechon: leitão assado inteiro",
+    "Adobo: carne cozida no vinagre e soja"
+   ],
+   "dias": "6 a 7 dias: todos em General Luna, com um dia de ilhas, um nas lagoas e aulas de surfe.",
+   "base": "General Luna, perto da Tourism Road.",
+   "mover": "Voo via Manila ou Cebu; scooter ou tricycle na ilha; barcos para as ilhas.",
+   "moeda": "Peso filipino (PHP)",
+   "lingua": "Filipino (tagalo) e cebuano; inglês muito bom em todo lugar.",
+   "fuso": 6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A melhor época é de março a outubro; dezembro e janeiro têm risco de tufões (o Rai devastou a ilha em 2021). Faça o eTravel online até 72 h antes da chegada.",
+   "wiki": [
+    "Siargao"
+   ]
+  }
+ },
+ {
+  "name": "Cebu e Bohol",
+  "country": "Filipinas",
+  "lat": 9.84,
+  "lon": 123.89,
+  "fh": 17.0,
+  "tags": "pmn",
+  "hi": [
+   30,
+   30,
+   31,
+   32,
+   33,
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   30
+  ],
+  "rain": [
+   13,
+   10,
+   8,
+   6,
+   9,
+   15,
+   16,
+   14,
+   16,
+   17,
+   15,
+   14
+  ],
+  "blurb": "Cardumes de sardinhas em Moalboal, Chocolate Hills e társios em Bohol, praias de Panglao e cachoeiras de Kawasan.",
+  "risk": [],
+  "iata": "CEB",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "cebu bohol moalboal panglao oslob chocolate hills kawasan",
+  "guide": {
+   "sobre": "Cebu e Bohol formam o roteiro mais fácil das Visayas: Cebu tem os cardumes de sardinhas de Moalboal e as cachoeiras turquesa de Kawasan, e Bohol tem os morros redondos das Chocolate Hills, os társios e as praias de Panglao.",
+   "fazer": [
+    "Moalboal: snorkel no cardume de milhões de sardinhas, saindo da praia",
+    "Cachoeiras de Kawasan: canyoneering descendo o rio de saltos turquesa",
+    "Chocolate Hills: mais de mil colinas redondas no centro de Bohol",
+    "Santuário de Társios de Corella: os primatas minúsculos de olhos enormes",
+    "Balicasag e Virgin Island: mergulho e snorkel saindo de Panglao"
+   ],
+   "comer": [
+    "Lechon de Cebu: o leitão assado mais famoso do país",
+    "Puso: arroz cozido em sachê de folha de coqueiro",
+    "Kalamay de Bohol: doce de coco e arroz servido na casca de coco"
+   ],
+   "dias": "7 a 8 dias: 3 em Moalboal, 1 de travessia e 3 a 4 em Panglao.",
+   "base": "Panagsama Beach em Moalboal; Alona ou Dumaluan em Panglao.",
+   "mover": "Ônibus ou carro de Cebu a Moalboal (3 h); barco rápido Cebu-Tagbilaran (2 h); scooter ou tricycle.",
+   "moeda": "Peso filipino (PHP)",
+   "lingua": "Filipino (tagalo) e cebuano; inglês muito bom em todo lugar.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Evite o nado com tubarões-baleia de Oslob, onde eles são alimentados para ficar. Faça o eTravel até 72 h antes do voo.",
+   "wiki": [
+    "Cebu",
+    "Bohol",
+    "Moalboal"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Sardine run de Moalboal, ilha Pescador, Balicasag, Pamilacan; sardinhas, tartarugas, peixes-sapo, ocasionalmente debulhadores em Malapascua",
+   "agua": 29
+  }
+ },
+ {
+  "name": "Boracay",
+  "country": "Filipinas",
+  "lat": 11.97,
+  "lon": 121.92,
+  "fh": 18.0,
+  "tags": "p",
+  "hi": [
+   29,
+   30,
+   31,
+   32,
+   33,
+   32,
+   31,
+   31,
+   31,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   13,
+   8,
+   7,
+   5,
+   9,
+   17,
+   19,
+   19,
+   18,
+   17,
+   15,
+   15
+  ],
+  "blurb": "White Beach de 4 km de areia fina, pôr do sol com barcos à vela e kitesurf em Bulabog.",
+  "risk": [],
+  "iata": "MPH",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "boracay white beach caticlan",
+  "guide": {
+   "sobre": "Boracay é a praia mais famosa das Filipinas, com a White Beach de areia branca finíssima e água rasa e clara. Foi reaberta em 2018 com regras ambientais mais rígidas e é a opção de praia fácil e animada do país.",
+   "fazer": [
+    "White Beach: estações 1 a 3, a melhor parte é a 1",
+    "Puka Beach: praia de conchas no norte, mais vazia",
+    "Paraw ao pôr do sol: barco à vela tradicional pela costa",
+    "Bulabog: kitesurf de novembro a abril, no lado leste",
+    "Island hopping: Crystal Cove, Crocodile Island e snorkel"
+   ],
+   "comer": [
+    "Calamansi muffin: bolinho de limão filipino, da Real Coffee",
+    "Chori burger: hambúrguer de linguiça na rua",
+    "Sinigang: sopa azeda de tamarindo com peixe ou porco"
+   ],
+   "dias": "5 dias: todos na ilha.",
+   "base": "Estação 1 para tranquilidade; estação 2 para restaurantes e vida noturna.",
+   "mover": "Voo a Caticlan (MPH) ou Kalibo (KLO), barco de 15 min; tricycle elétrico na ilha.",
+   "moeda": "Peso filipino (PHP)",
+   "lingua": "Filipino (tagalo) e cebuano; inglês muito bom em todo lugar.",
+   "fuso": 6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Na Estação Habagat (junho a setembro) a White Beach tem vento e algas, e o lado de Bulabog fica calmo. Reserve pelo site oficial: hotéis precisam ser credenciados.",
+   "wiki": [
+    "Boracay"
+   ]
+  }
+ },
+ {
+  "name": "Penang",
+  "country": "Malásia",
+  "lat": 5.41,
+  "lon": 100.33,
+  "fh": 15.0,
+  "tags": "c",
+  "hi": [
+   32,
+   33,
+   33,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   6,
+   7,
+   11,
+   17,
+   15,
+   11,
+   11,
+   14,
+   19,
+   21,
+   18,
+   11
+  ],
+  "blurb": "George Town, Patrimônio Mundial de casarões e arte de rua, a melhor comida de rua da Malásia e a colina de Penang.",
+  "risk": [],
+  "iata": "PEN",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "penang pinang george town georgetown",
+  "guide": {
+   "sobre": "Penang é uma ilha no noroeste da Malásia cuja capital, George Town, mistura heranças chinesa, malaia, indiana e britânica em casarões, templos e murais. É considerada a capital da comida de rua do sudeste asiático.",
+   "fazer": [
+    "George Town: murais de Ernest Zacharevic e as casas de clã Khoo Kongsi",
+    "Cheong Fatt Tze: a mansão azul com visita guiada",
+    "Kek Lok Si: maior templo budista da Malásia, iluminado à noite",
+    "Penang Hill: funicular até mirante e passarela da floresta The Habitat",
+    "Clan Jetties: vilas de palafitas chinesas sobre o mar"
+   ],
+   "comer": [
+    "Char kway teow: macarrão chato salteado com camarão no wok",
+    "Assam laksa: sopa de macarrão azeda de peixe",
+    "Nasi kandar: arroz com vários curries indianos muçulmanos"
+   ],
+   "dias": "4 dias: 3 em George Town e 1 entre Penang Hill e Kek Lok Si.",
+   "base": "Dentro da área de patrimônio de George Town, em shophouse restaurada.",
+   "mover": "A pé, Grab e o ônibus gratuito CAT; ponte e balsa para o continente.",
+   "moeda": "Ringgit (MYR)",
+   "lingua": "Malaio, chinês hokkien e tâmil; inglês muito bom.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Preencha o MDAC (cartão de chegada digital) até 3 dias antes. Combine com Langkawi (barco ou voo curto) ou com o resto da Malásia.",
+   "wiki": [
+    "Penang",
+    "George Town (Penang)"
+   ]
+  }
+ },
+ {
+  "name": "Ilhas Perhentian",
+  "country": "Malásia",
+  "lat": 5.91,
+  "lon": 102.74,
+  "fh": 16.0,
+  "tags": "pmo",
+  "hi": [
+   29,
+   30,
+   31,
+   32,
+   33,
+   33,
+   32,
+   32,
+   32,
+   31,
+   29,
+   28
+  ],
+  "rain": [
+   12,
+   6,
+   7,
+   8,
+   11,
+   10,
+   11,
+   12,
+   14,
+   18,
+   22,
+   22
+  ],
+  "blurb": "Duas ilhas de areia branca e água clara na costa leste da Malásia, com tubarões-de-pontas-negras e tartarugas no snorkel.",
+  "risk": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "iata": "KBR",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "perhentian kecil besar redang",
+  "guide": {
+   "sobre": "As Perhentian são duas ilhas no mar da China Meridional, sem estradas, com praias de selva e mar transparente. Kecil é mais jovem e barata, Besar é mais tranquila, e o mergulho é fácil e barato.",
+   "fazer": [
+    "Shark Point: snorkel com tubarões-de-pontas-negras pequenos",
+    "Turtle Beach em Besar: tartarugas comendo capim marinho",
+    "Tokong Laut e Sugar Wreck: os melhores mergulhos da região",
+    "Long Beach e Coral Bay em Kecil: praia animada e pôr do sol",
+    "Trilhas na selva entre praias, com lagartos-monitores"
+   ],
+   "comer": [
+    "Nasi kerabu: arroz azul de flor de ervilha, de Kelantan",
+    "Peixe na brasa: churrasco na praia à noite",
+    "Roti canai: pão folhado com curry, café da manhã"
+   ],
+   "dias": "4 a 5 dias: todos nas ilhas, num bangalô de praia.",
+   "base": "Perhentian Besar para casal; Coral Bay em Kecil.",
+   "mover": "Voo para Kota Bharu, táxi até Kuala Besut (1 h) e barco rápido (40 min); táxi-barco entre praias.",
+   "moeda": "Ringgit (MYR)",
+   "lingua": "Malaio; inglês bom nos resorts.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "As ilhas fecham de novembro a fevereiro por causa da monção. Não há caixas eletrônicos: leve dinheiro. Kelantan e Terengganu são conservadores: roupa de banho só nas praias.",
+   "wiki": [
+    "Ilhas Perhentian"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "nivel": "iniciante",
+   "destaques": "Tokong Laut, Sugar Wreck, Temple of the Sea, Shark Point; tubarões-de-pontas-negras, tartarugas, peixes-papagaio",
+   "agua": 30
+  }
  }
 ]

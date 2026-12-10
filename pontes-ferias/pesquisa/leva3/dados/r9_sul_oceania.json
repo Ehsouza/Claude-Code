@@ -1092,5 +1092,2092 @@
     "Cerro Rico"
    ]
   }
+ },
+ {
+  "name": "Torres del Paine",
+  "country": "Chile",
+  "lat": -51.0,
+  "lon": -73.0,
+  "fh": 19.0,
+  "tags": "no",
+  "hi": [
+   15,
+   15,
+   13,
+   10,
+   7,
+   4,
+   4,
+   6,
+   9,
+   11,
+   13,
+   14
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   9,
+   9,
+   9,
+   9,
+   8,
+   7,
+   7,
+   7,
+   8
+  ],
+  "blurb": "As três torres de granito, o circuito W, o glaciar Grey e guanacos e pumas na estepe patagônica.",
+  "risk": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "iata": "PUQ",
+  "price": 1300,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "torres del paine puerto natales w trek",
+  "guide": {
+   "sobre": "Torres del Paine é o parque mais famoso da Patagônia chilena, com torres e chifres de granito sobre lagos turquesa e geleiras. O circuito W leva em 4 ou 5 dias aos três grandes vales, e Puerto Natales é a base com bons hotéis e restaurantes.",
+   "fazer": [
+    "Base de las Torres: subida até a lagoa sob as três torres ao amanhecer",
+    "Vale do Francés: mirante entre o glaciar e os Cuernos",
+    "Glaciar Grey: barco ou caiaque entre icebergs",
+    "Lago Pehoé e Salto Grande: vista clássica dos Cuernos del Paine",
+    "Laguna Amarga: guanacos e safári de puma com rastreadores"
+   ],
+   "comer": [
+    "Cordeiro magalhânico: assado al palo no fogo",
+    "Centolla: caranguejo-real da Patagônia",
+    "Calafate sour: pisco sour com a frutinha local"
+   ],
+   "dias": "6 a 8 dias: 1 em Puerto Natales, 4 a 5 no W e 1 de folga para o vento.",
+   "base": "Refúgios e campings do W (reserva obrigatória); hotéis em Puerto Natales.",
+   "mover": "Voo a Punta Arenas ou Puerto Natales; ônibus até a portaria; catamarã no Pehoé.",
+   "moeda": "Peso chileno (CLP)",
+   "lingua": "Espanhol rápido, cheio de gírias; inglês limitado fora do turismo.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Refúgios e campings do W esgotam meses antes para dezembro a março: reserve pela Vertice e Las Torres. O vento passa de 100 km/h: leve corta-vento bom. Combine com El Calafate, a 5 h de ônibus.",
+   "wiki": [
+    "Parque Nacional Torres del Paine",
+    "Puerto Natales"
+   ]
+  }
+ },
+ {
+  "name": "Valparaíso e vinhedos",
+  "country": "Chile",
+  "lat": -33.05,
+  "lon": -71.6,
+  "fh": 15.0,
+  "tags": "cp",
+  "hi": [
+   22,
+   22,
+   21,
+   19,
+   17,
+   15,
+   15,
+   15,
+   16,
+   17,
+   19,
+   21
+  ],
+  "rain": [
+   0,
+   0,
+   1,
+   2,
+   5,
+   6,
+   6,
+   5,
+   3,
+   2,
+   1,
+   0
+  ],
+  "blurb": "Morros grafitados e elevadores de Valparaíso, a casa de Neruda e brancos frescos do vale de Casablanca.",
+  "risk": [],
+  "iata": "SCL",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "valparaiso vina del mar casablanca",
+  "guide": {
+   "sobre": "Valparaíso é uma cidade portuária espalhada por dezenas de morros, com casas coloridas, murais e elevadores centenários. Fica a 1,5 h de Santiago, passando pelo vale de Casablanca, famoso por sauvignon blanc e pinot noir de clima frio.",
+   "fazer": [
+    "Cerro Alegre e Cerro Concepción: ruas de murais e mirantes",
+    "Ascensor Reina Victoria e Artillería: elevadores históricos",
+    "La Sebastiana: casa de Pablo Neruda sobre a baía",
+    "Vale de Casablanca: bodegas como Emiliana e Casas del Bosque",
+    "Viña del Mar e Isla Negra: praias e outra casa de Neruda no litoral"
+   ],
+   "comer": [
+    "Chorrillana: batata frita com carne, cebola e ovo",
+    "Empanada de mariscos: frutos do mar em massa frita",
+    "Caldillo de congrio: caldo de congro, o preferido de Neruda"
+   ],
+   "dias": "4 a 5 dias: 3 em Valparaíso, 1 em Casablanca e 1 em Viña ou Isla Negra; junte a Santiago.",
+   "base": "Cerro Alegre ou Cerro Concepción em Valparaíso.",
+   "mover": "Ônibus Santiago–Valparaíso (1,5 h); elevadores e a pé nos morros; tour ou carro para as bodegas.",
+   "moeda": "Peso chileno (CLP)",
+   "lingua": "Espanhol rápido, cheio de gírias; inglês limitado fora do turismo.",
+   "fuso": -5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Nos morros, ande com pouco e de dia: há furtos fora das ruas turísticas. As bodegas de Casablanca ficam na estrada, e dá para parar na ida de Santiago.",
+   "wiki": [
+    "Valparaíso",
+    "Vale de Casablanca",
+    "Viña del Mar"
+   ]
+  }
+ },
+ {
+  "name": "Ilha de Páscoa",
+  "country": "Chile",
+  "lat": -27.12,
+  "lon": -109.35,
+  "fh": 20.0,
+  "tags": "cno",
+  "hi": [
+   27,
+   28,
+   27,
+   26,
+   24,
+   22,
+   21,
+   21,
+   22,
+   22,
+   24,
+   26
+  ],
+  "rain": [
+   9,
+   9,
+   10,
+   12,
+   14,
+   14,
+   15,
+   14,
+   11,
+   10,
+   9,
+   9
+  ],
+  "blurb": "Os moais de Rapa Nui no meio do Pacífico, a pedreira de Rano Raraku, o pôr do sol em Tahai e a praia de Anakena.",
+  "risk": [],
+  "iata": "IPC",
+  "price": 1400,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "easter island rapa nui isla de pascua hanga roa",
+  "guide": {
+   "sobre": "A Ilha de Páscoa fica a 3.700 km do Chile, uma das terras habitadas mais isoladas do mundo. Os quase 900 moais esculpidos pelos rapanui estão por toda a ilha, entre vulcões, cavernas e falésias.",
+   "fazer": [
+    "Ahu Tongariki: 15 moais em fila ao nascer do sol",
+    "Rano Raraku: a pedreira onde os moais foram esculpidos",
+    "Anakena: praia de areia branca com palmeiras e moais",
+    "Orongo e Rano Kau: cratera e vila cerimonial do homem-pássaro",
+    "Ahu Tahai: pôr do sol atrás dos moais em Hanga Roa"
+   ],
+   "comer": [
+    "Atum fresco: ceviche e empanadas de atum na orla",
+    "Umu: carnes e batata-doce no forno de terra polinésio",
+    "Po'e: bolo de banana e abóbora"
+   ],
+   "dias": "5 dias: 4 de passeios pelos sítios e 1 de praia em Anakena.",
+   "base": "Hanga Roa, a única vila da ilha.",
+   "mover": "Carro alugado ou tour; alguns sítios exigem guia credenciado.",
+   "moeda": "Peso chileno (CLP)",
+   "lingua": "Espanhol e rapanui; inglês razoável no turismo.",
+   "fuso": -7,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O ingresso do Parque Rapa Nui (cerca de 80 USD) é comprado online, vale 10 dias e permite entrar uma vez em Rano Raraku e Orongo. Visitantes precisam de reserva de hospedagem e formulário de entrada; ficam no máximo 30 dias.",
+   "wiki": [
+    "Ilha de Páscoa",
+    "Moai",
+    "Rano Raraku"
+   ]
+  }
+ },
+ {
+  "name": "Chiloé",
+  "country": "Chile",
+  "lat": -42.5,
+  "lon": -73.8,
+  "fh": 17.0,
+  "tags": "no",
+  "hi": [
+   18,
+   18,
+   17,
+   14,
+   12,
+   10,
+   9,
+   10,
+   12,
+   13,
+   15,
+   17
+  ],
+  "rain": [
+   9,
+   8,
+   11,
+   15,
+   19,
+   20,
+   19,
+   18,
+   14,
+   13,
+   11,
+   10
+  ],
+  "blurb": "Ilha de igrejas de madeira tombadas pela Unesco, palafitas coloridas em Castro, pinguins e curanto.",
+  "risk": [
+   6,
+   7
+  ],
+  "iata": "PMC",
+  "price": 1050,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "chiloe castro ancud",
+  "guide": {
+   "sobre": "Chiloé é um arquipélago no sul do Chile com cultura própria, mitologia, igrejas de madeira e palafitas sobre o mar. A ilha principal é verde, chuvosa e tem um parque nacional de floresta e praias selvagens no lado do Pacífico.",
+   "fazer": [
+    "Castro: palafitas de Gamboa e igreja de San Francisco",
+    "Igrejas de Chiloé: Achao, Dalcahue e Tenaún, patrimônio Unesco",
+    "Pinguinera de Puñihuil: pinguins-de-humboldt e de-magalhães de barco",
+    "Parque Nacional Chiloé: trilhas em Cucao e praia selvagem",
+    "Feira de Dalcahue: artesanato de lã e comida no mercado"
+   ],
+   "comer": [
+    "Curanto: mariscos, carnes e milcao cozidos num buraco com pedras quentes",
+    "Milcao: pão de batata ralada",
+    "Licor de oro: licor de soro de leite com açafrão"
+   ],
+   "dias": "4 a 5 dias: 1 em Ancud com os pinguins, 3 em Castro e as ilhas, 1 em Cucao.",
+   "base": "Palafitas-hotel em Castro.",
+   "mover": "Carro alugado em Puerto Montt e balsa em Chacao (30 min); ônibus entre as vilas.",
+   "moeda": "Peso chileno (CLP)",
+   "lingua": "Espanhol rápido, cheio de gírias; inglês limitado fora do turismo.",
+   "fuso": -5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Chove mesmo no verão: leve capa. Combine com Puerto Varas e o vulcão Osorno, a 1,5 h, e faça os pinguins de setembro a março.",
+   "wiki": [
+    "Chiloé",
+    "Castro (Chile)",
+    "Igrejas de Chiloé"
+   ]
+  }
+ },
+ {
+  "name": "Carretera Austral",
+  "country": "Chile",
+  "lat": -45.6,
+  "lon": -72.07,
+  "fh": 18.0,
+  "tags": "no",
+  "hi": [
+   19,
+   19,
+   16,
+   12,
+   8,
+   5,
+   5,
+   7,
+   10,
+   13,
+   15,
+   17
+  ],
+  "rain": [
+   7,
+   6,
+   8,
+   10,
+   13,
+   14,
+   13,
+   12,
+   9,
+   8,
+   8,
+   8
+  ],
+  "blurb": "A estrada de cascalho da Patagônia chilena: Capelas de Mármore, o glaciar suspenso Queulat e rios turquesa.",
+  "risk": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "iata": "BBA",
+  "price": 1150,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "carretera austral coyhaique puerto rio tranquilo marble caves",
+  "guide": {
+   "sobre": "A Carretera Austral corta a Patagônia chilena por 1.200 km de florestas, fiordes, geleiras e vilas de poucos moradores. O trecho central, a partir de Coyhaique, é o mais fácil de fazer em uma viagem de carro.",
+   "fazer": [
+    "Capelas de Mármore: barco ou caiaque nas cavernas do Lago General Carrera",
+    "Parque Nacional Queulat: o Ventisquero Colgante",
+    "Glaciar Exploradores: caminhada com crampons a partir de Puerto Río Tranquilo",
+    "Parque Nacional Patagonia: vale Chacabuco com guanacos",
+    "Caleta Tortel: vila sem ruas, só passarelas de cipreste"
+   ],
+   "comer": [
+    "Cordeiro e chivo: assados em fogo de chão nas estâncias",
+    "Truta e salmão: pescados nos rios da região",
+    "Kuchen: torta de frutas da tradição alemã do sul"
+   ],
+   "dias": "7 a 10 dias de carro, dormindo em Coyhaique, Puerto Río Tranquilo e Cochrane.",
+   "base": "Coyhaique e cabanas ao longo da estrada.",
+   "mover": "Carro alugado em Balmaceda (4x4 ou SUV ajuda); combustível só nas vilas maiores.",
+   "moeda": "Peso chileno (CLP)",
+   "lingua": "Espanhol rápido, cheio de gírias; inglês limitado fora do turismo.",
+   "fuso": -5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Abasteça sempre que puder e leve dinheiro: caixas eletrônicos são raros. A época boa é de dezembro a março; no inverno muitos serviços fecham.",
+   "wiki": [
+    "Carretera Austral",
+    "Coyhaique",
+    "Catedral de Mármore"
+   ]
+  }
+ },
+ {
+  "name": "Pucón e Lagos chilenos",
+  "country": "Chile",
+  "lat": -39.28,
+  "lon": -71.95,
+  "fh": 17.0,
+  "tags": "no",
+  "hi": [
+   25,
+   25,
+   22,
+   17,
+   13,
+   11,
+   10,
+   11,
+   14,
+   16,
+   20,
+   23
+  ],
+  "rain": [
+   6,
+   6,
+   8,
+   12,
+   17,
+   19,
+   18,
+   17,
+   13,
+   11,
+   9,
+   7
+  ],
+  "blurb": "Subida ao vulcão Villarrica, termas na floresta, rafting e lagos de Pucón e Puerto Varas no verão austral.",
+  "risk": [],
+  "iata": "ZCO",
+  "price": 1050,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "pucon villarrica puerto varas osorno",
+  "guide": {
+   "sobre": "Pucón é a capital da aventura no Chile, à beira do Lago Villarrica e aos pés de um vulcão ativo com fumaça no topo. Mais ao sul, Puerto Varas tem casas alemãs à beira do Lago Llanquihue com o cone perfeito do Osorno em frente.",
+   "fazer": [
+    "Vulcão Villarrica: subida guiada até a cratera ativa",
+    "Termas Geométricas: passarelas vermelhas e piscinas quentes num cânion",
+    "Parque Nacional Huerquehue: trilha dos lagos entre araucárias",
+    "Saltos del Petrohué: cachoeiras sobre lava com o Osorno ao fundo",
+    "Vulcão Osorno: mirante e trilhas no fim da estrada"
+   ],
+   "comer": [
+    "Kuchen de murta: torta alemã com frutinha do sul",
+    "Salmão defumado: produzido nos lagos",
+    "Piñones: pinhões da araucária, cozidos ou tostados"
+   ],
+   "dias": "6 a 8 dias: 4 em Pucón e 3 em Puerto Varas.",
+   "base": "Centro de Pucón; Puerto Varas ou Frutillar no Lago Llanquihue.",
+   "mover": "Carro alugado em Temuco; 5 h de estrada entre Pucón e Puerto Varas, ou ônibus.",
+   "moeda": "Peso chileno (CLP)",
+   "lingua": "Espanhol rápido, cheio de gírias; inglês limitado fora do turismo.",
+   "fuso": -5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A subida ao Villarrica depende do tempo e do nível de atividade do vulcão: tenha dias de folga. No inverno a região vira destino de esqui.",
+   "wiki": [
+    "Pucón",
+    "Villarrica (vulcão)",
+    "Puerto Varas"
+   ]
+  }
+ },
+ {
+  "name": "Salta e Jujuy",
+  "country": "Argentina",
+  "lat": -24.2,
+  "lon": -65.4,
+  "fh": 16.5,
+  "tags": "cno",
+  "hi": [
+   27,
+   26,
+   25,
+   23,
+   20,
+   19,
+   20,
+   22,
+   25,
+   27,
+   28,
+   28
+  ],
+  "rain": [
+   17,
+   14,
+   12,
+   5,
+   2,
+   1,
+   0,
+   1,
+   1,
+   4,
+   8,
+   13
+  ],
+  "blurb": "Montanhas de sete cores em Purmamarca, a Quebrada de Humahuaca, Salinas Grandes e os vinhos de altitude de Cafayate.",
+  "risk": [],
+  "iata": "SLA",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "salta jujuy purmamarca humahuaca cafayate",
+  "guide": {
+   "sobre": "O noroeste argentino é andino e colonial, com vales de rochas coloridas, vilas de adobe e cultura quéchua. Salta tem a cidade colonial mais bonita do país, e daqui se fazem duas rotas: a Quebrada de Humahuaca ao norte e os vinhedos de Cafayate ao sul.",
+   "fazer": [
+    "Cerro de los Siete Colores: a montanha listrada de Purmamarca",
+    "Serranía del Hornocal: a montanha de 14 cores perto de Humahuaca",
+    "Salinas Grandes: salar branco a 3.400 m",
+    "Quebrada de las Conchas: estrada de cânions vermelhos até Cafayate",
+    "Cafayate: torrontés nas bodegas El Esteco e Piattelli"
+   ],
+   "comer": [
+    "Empanadas salteñas: pequenas, de carne cortada à faca, assadas no forno de barro",
+    "Locro: ensopado de milho, feijão e carnes",
+    "Humita: creme de milho cozido na palha"
+   ],
+   "dias": "7 a 9 dias: 2 em Salta, 3 na Quebrada de Humahuaca e 2 a 3 em Cafayate, de carro.",
+   "base": "Centro de Salta; Purmamarca ou Tilcara; Cafayate.",
+   "mover": "Carro alugado em Salta: é a melhor forma; as estradas são boas e cênicas.",
+   "moeda": "Peso argentino (ARS)",
+   "lingua": "Espanhol rioplatense; inglês limitado fora do turismo.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A Quebrada passa dos 4.000 m na estrada para Salinas Grandes: suba devagar e masque folha de coca como os locais. Leve dólares ou use cartão estrangeiro, que tem câmbio favorável.",
+   "wiki": [
+    "Salta",
+    "Quebrada de Humahuaca",
+    "Purmamarca",
+    "Cafayate"
+   ]
+  }
+ },
+ {
+  "name": "Mendoza e Vale de Uco",
+  "country": "Argentina",
+  "lat": -32.89,
+  "lon": -68.84,
+  "fh": 16.0,
+  "tags": "cn",
+  "hi": [
+   32,
+   31,
+   28,
+   23,
+   19,
+   15,
+   15,
+   18,
+   21,
+   25,
+   29,
+   31
+  ],
+  "rain": [
+   5,
+   5,
+   4,
+   3,
+   2,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   4
+  ],
+  "blurb": "Malbec ao pé dos Andes: bodegas de Luján de Cuyo e do Vale de Uco, vindima em março e o Aconcágua.",
+  "risk": [],
+  "iata": "MDZ",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "mendoza valle de uco lujan de cuyo maipu malbec",
+  "guide": {
+   "sobre": "Mendoza produz a maior parte do vinho argentino num oásis irrigado ao pé dos Andes, com sol quase todos os dias. Luján de Cuyo e Maipú ficam perto da cidade; o Vale de Uco, a 1,5 h, tem as bodegas mais espetaculares sob picos nevados.",
+   "fazer": [
+    "Luján de Cuyo: almoço harmonizado na Catena Zapata ou Ruca Malén",
+    "Maipú: tour de bicicleta entre bodegas e olivais",
+    "Vale de Uco: Zuccardi Piedra Infinita, Salentein e Andeluna",
+    "Parque Provincial Aconcágua: mirante da face sul na Laguna de Horcones",
+    "Fiesta de la Vendimia: festa da colheita no início de março"
+   ],
+   "comer": [
+    "Asado: churrasco argentino com malbec",
+    "Chivito: cabrito assado de Malargüe",
+    "Almoço de passos: menu longo harmonizado nas bodegas"
+   ],
+   "dias": "5 a 6 dias: 2 em Mendoza e Luján, 2 no Vale de Uco e 1 para a estrada do Aconcágua.",
+   "base": "Centro de Mendoza ou Chacras de Coria; lodge entre vinhedos no Vale de Uco.",
+   "mover": "Carro alugado ou motorista para as bodegas; as visitas exigem reserva.",
+   "moeda": "Peso argentino (ARS)",
+   "lingua": "Espanhol rioplatense; inglês limitado fora do turismo.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Reserve bodegas e almoços com semanas de antecedência, sobretudo em março. Dá para combinar com Santiago do Chile, a 6 h de ônibus pelo Paso Cristo Redentor.",
+   "wiki": [
+    "Mendoza (Argentina)",
+    "Vale de Uco",
+    "Aconcágua"
+   ]
+  }
+ },
+ {
+  "name": "Península Valdés",
+  "country": "Argentina",
+  "lat": -42.5,
+  "lon": -64.0,
+  "fh": 17.0,
+  "tags": "no",
+  "hi": [
+   28,
+   27,
+   24,
+   20,
+   16,
+   12,
+   12,
+   14,
+   17,
+   20,
+   24,
+   27
+  ],
+  "rain": [
+   3,
+   3,
+   3,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "blurb": "Baleias-francas a poucos metros do barco, orcas caçando na praia, elefantes-marinhos e a pinguineira de Punta Tombo.",
+  "risk": [],
+  "iata": "REL",
+  "price": 1100,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "peninsula valdes puerto madryn puerto piramides punta tombo",
+  "guide": {
+   "sobre": "A Península Valdés, na costa da Patagônia, é um dos melhores lugares do mundo para ver baleias-francas-austrais, que vêm se reproduzir no golfo. A estepe tem guanacos e emas, e as praias têm elefantes e leões-marinhos e as orcas que encalham para caçar.",
+   "fazer": [
+    "Puerto Pirámides: barco com baleias-francas de junho a dezembro",
+    "Punta Norte: orcas caçando filhotes de leão-marinho em março e abril",
+    "Caleta Valdés: colônia de elefantes-marinhos",
+    "Punta Tombo: maior colônia de pinguins-de-magalhães do continente",
+    "El Doradillo: baleias vistas da praia perto de Puerto Madryn"
+   ],
+   "comer": [
+    "Cordeiro patagônico: assado na brasa",
+    "Frutos do mar de Madryn: mexilhões e camarões do golfo",
+    "Chá galês de Gaiman: bolos e torta negra das casas de chá"
+   ],
+   "dias": "4 a 5 dias: base em Puerto Madryn, 1 a 2 na península, 1 em Punta Tombo e Gaiman.",
+   "base": "Puerto Madryn ou Puerto Pirámides.",
+   "mover": "Carro alugado: as distâncias são grandes e as estradas de cascalho.",
+   "moeda": "Peso argentino (ARS)",
+   "lingua": "Espanhol rioplatense; inglês limitado fora do turismo.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Baleias de junho a dezembro, com pico em setembro e outubro; pinguins de setembro a março. Outubro junta as duas coisas.",
+   "wiki": [
+    "Península Valdés",
+    "Puerto Madryn",
+    "Punta Tombo"
+   ]
+  }
+ },
+ {
+  "name": "Córdoba e Serras",
+  "country": "Argentina",
+  "lat": -31.42,
+  "lon": -64.5,
+  "fh": 15.5,
+  "tags": "cno",
+  "hi": [
+   31,
+   29,
+   27,
+   24,
+   21,
+   18,
+   18,
+   20,
+   23,
+   26,
+   28,
+   30
+  ],
+  "rain": [
+   9,
+   9,
+   9,
+   5,
+   3,
+   1,
+   1,
+   1,
+   3,
+   6,
+   8,
+   9
+  ],
+  "blurb": "Cidade universitária jesuíta, estâncias coloniais da Unesco, vilas serranas e a cidade alemã de Villa General Belgrano.",
+  "risk": [],
+  "iata": "COR",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "cordoba sierras villa general belgrano alta gracia",
+  "guide": {
+   "sobre": "Córdoba é a segunda cidade da Argentina, jovem e universitária, com um quarteirão jesuíta patrimônio da Unesco. Em volta, as Serras de Córdoba têm vilas de veraneio, rios de pedra e estâncias jesuíticas.",
+   "fazer": [
+    "Manzana Jesuítica: universidade e igreja da Companhia de Jesus",
+    "Alta Gracia: estância jesuítica e casa de infância do Che",
+    "Villa General Belgrano: vila alpina com cervejarias",
+    "La Cumbrecita: vila de pedestres na floresta",
+    "Quebrada del Condorito: trilha até o paredão dos condores"
+   ],
+   "comer": [
+    "Fernet con coca: o drinque oficial de Córdoba",
+    "Alfajor cordobés: de merengue e doce de frutas",
+    "Cabrito e asado: nas parrillas das serras"
+   ],
+   "dias": "5 a 6 dias: 2 em Córdoba, 3 a 4 nas serras.",
+   "base": "Nueva Córdoba ou Güemes; Villa General Belgrano ou La Cumbrecita.",
+   "mover": "Carro alugado para as serras; ônibus entre as vilas principais.",
+   "moeda": "Peso argentino (ARS)",
+   "lingua": "Espanhol rioplatense; inglês limitado fora do turismo.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "No verão as serras lotam de argentinos e o calor é forte: prefira outono e primavera. Villa General Belgrano faz sua Oktoberfest em outubro.",
+   "wiki": [
+    "Córdoba (Argentina)",
+    "Manzana Jesuítica",
+    "Villa General Belgrano"
+   ]
+  }
+ },
+ {
+  "name": "Punta del Este e Rocha",
+  "country": "Uruguai",
+  "lat": -34.7,
+  "lon": -54.5,
+  "fh": 14.5,
+  "tags": "po",
+  "hi": [
+   26,
+   26,
+   24,
+   21,
+   18,
+   15,
+   14,
+   15,
+   17,
+   19,
+   22,
+   25
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   8,
+   7,
+   6
+  ],
+  "blurb": "O verão chique de Punta del Este e José Ignacio e as praias selvagens de Cabo Polonio e La Pedrera.",
+  "risk": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "iata": "MVD",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "punta del este jose ignacio cabo polonio la pedrera rocha",
+  "guide": {
+   "sobre": "Punta del Este é o balneário mais famoso da América do Sul, com a Mão na Areia, Casapueblo e as noites de José Ignacio. Ao leste, Rocha tem vilas hippies e dunas: Cabo Polonio sem eletricidade da rede, La Pedrera e Punta del Diablo.",
+   "fazer": [
+    "Playa Brava: a escultura da Mão na Areia",
+    "Casapueblo: casa-escultura branca de Carlos Páez Vilaró ao pôr do sol",
+    "José Ignacio: farol, praias e restaurantes de chef",
+    "Cabo Polonio: vila sem estrada, lobos-marinhos e farol",
+    "Garzón e Bodega Garzón: azeite e vinho entre colinas"
+   ],
+   "comer": [
+    "Chivito: sanduíche de filé com tudo dentro",
+    "Pescado a la parrilla: peixe na brasa à beira-mar",
+    "Dulce de leche e alfajores: doces uruguaios"
+   ],
+   "dias": "5 a 6 dias: 3 entre Punta del Este e José Ignacio, 2 a 3 em Cabo Polonio ou La Pedrera.",
+   "base": "La Barra ou José Ignacio; pousadas em Cabo Polonio ou La Pedrera.",
+   "mover": "Carro alugado em Montevidéu; caminhão 4x4 de dunas até Cabo Polonio.",
+   "moeda": "Peso uruguaio (UYU)",
+   "lingua": "Espanhol rioplatense; inglês razoável em Punta.",
+   "fuso": -4.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "A temporada é curta: de meados de dezembro ao fim de fevereiro, com preços altíssimos em janeiro. Fora disso, Punta fica vazia e Cabo Polonio quase fechado.",
+   "wiki": [
+    "Punta del Este",
+    "José Ignacio",
+    "Cabo Polonio"
+   ]
+  }
+ },
+ {
+  "name": "Tasmânia",
+  "country": "Austrália",
+  "lat": -42.0,
+  "lon": 147.0,
+  "fh": 24.0,
+  "tags": "no",
+  "hi": [
+   22,
+   22,
+   20,
+   18,
+   15,
+   13,
+   12,
+   13,
+   15,
+   17,
+   19,
+   20
+  ],
+  "rain": [
+   9,
+   8,
+   10,
+   11,
+   12,
+   12,
+   13,
+   14,
+   14,
+   14,
+   12,
+   11
+  ],
+  "blurb": "Wineglass Bay, a montanha Cradle, o museu MONA em Hobart, diabos-da-tasmânia e ostras frescas.",
+  "risk": [],
+  "iata": "HBA",
+  "price": 1100,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "tasmania hobart cradle mountain freycinet wineglass bay",
+  "guide": {
+   "sobre": "A Tasmânia é a ilha-estado ao sul da Austrália, com quase metade do território em parques e florestas temperadas. Hobart tem o MONA, um dos museus mais provocadores do mundo, e a costa leste tem praias brancas de água gelada.",
+   "fazer": [
+    "MONA: museu de arte antiga e nova, com ferry desde Hobart",
+    "Mercado de Salamanca: feira de sábado no porto de Hobart",
+    "Freycinet: trilha ao mirante de Wineglass Bay",
+    "Cradle Mountain: Dove Lake e vombates ao entardecer",
+    "Port Arthur: ruínas da antiga colônia penal"
+   ],
+   "comer": [
+    "Ostras do Pacífico: frescas da costa leste e de Bruny Island",
+    "Salmão e truta da Tasmânia: criados nas baías",
+    "Pinot noir e espumante: vinhos de clima frio do Tamar Valley"
+   ],
+   "dias": "8 a 10 dias de carro: 3 em Hobart, 2 em Freycinet, 1 em Launceston e 2 em Cradle Mountain.",
+   "base": "Battery Point ou Salamanca em Hobart; Coles Bay; lodges de Cradle Mountain.",
+   "mover": "Carro alugado em Hobart ou Launceston; as distâncias são curtas.",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Compre o Holiday Pass dos parques nacionais (8 semanas) online. Evite dirigir ao anoitecer: há muitos animais na estrada.",
+   "wiki": [
+    "Tasmânia",
+    "Hobart",
+    "Parque Nacional Freycinet"
+   ]
+  }
+ },
+ {
+  "name": "Uluru e Outback",
+  "country": "Austrália",
+  "lat": -25.34,
+  "lon": 131.04,
+  "fh": 25.0,
+  "tags": "no",
+  "hi": [
+   38,
+   36,
+   33,
+   29,
+   24,
+   20,
+   20,
+   23,
+   28,
+   32,
+   35,
+   37
+  ],
+  "rain": [
+   3,
+   3,
+   2,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3
+  ],
+  "blurb": "O monólito vermelho de Uluru ao amanhecer, as cúpulas de Kata Tjuta e o Kings Canyon no deserto central.",
+  "risk": [
+   12,
+   1
+  ],
+  "iata": "AYQ",
+  "price": 1200,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "uluru ayers rock kata tjuta olgas kings canyon alice springs",
+  "guide": {
+   "sobre": "Uluru é a rocha sagrada do povo anangu, no centro vermelho da Austrália, que muda de cor com o sol. O parque inclui as 36 cúpulas de Kata Tjuta, e o Kings Canyon fica a 3 h por estrada no deserto.",
+   "fazer": [
+    "Uluru: caminhada da base de 10 km e nascer do sol",
+    "Kata Tjuta: trilha do Valley of the Winds entre as cúpulas",
+    "Kings Canyon: Rim Walk de 6 km pelas paredes do cânion",
+    "Field of Light: instalação de luz de Bruce Munro sob as estrelas",
+    "Centro cultural: Tjukurpa e arte aborígene com guias anangu"
+   ],
+   "comer": [
+    "Bush tucker: pratos com ervas e frutas nativas",
+    "Canguru e camelo: grelhados nos jantares no deserto",
+    "Damper: pão de fogueira do outback"
+   ],
+   "dias": "3 a 4 dias: 2 em Uluru e Kata Tjuta, 1 a 2 no Kings Canyon.",
+   "base": "Ayers Rock Resort em Yulara, a única opção dentro da área.",
+   "mover": "Voo a Ayers Rock (Yulara); carro alugado ou tours; Alice Springs fica a 5 h.",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 8,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Subir Uluru é proibido desde 2019. No verão passa de 40°: caminhe só de madrugada; de maio a setembro é a melhor época. Leve rede contra moscas.",
+   "wiki": [
+    "Uluru",
+    "Kata Tjuta",
+    "Kings Canyon"
+   ]
+  }
+ },
+ {
+  "name": "Perth e Margaret River",
+  "country": "Austrália",
+  "lat": -33.5,
+  "lon": 115.5,
+  "fh": 20.0,
+  "tags": "cpn",
+  "hi": [
+   31,
+   32,
+   30,
+   26,
+   22,
+   19,
+   18,
+   19,
+   20,
+   23,
+   27,
+   29
+  ],
+  "rain": [
+   1,
+   1,
+   2,
+   5,
+   9,
+   13,
+   15,
+   14,
+   11,
+   7,
+   4,
+   2
+  ],
+  "blurb": "Quokkas na ilha Rottnest, praias de Perth e vinícolas, surfe e cavernas de Margaret River.",
+  "risk": [],
+  "iata": "PER",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "perth fremantle rottnest margaret river",
+  "guide": {
+   "sobre": "Perth é a capital ensolarada da costa oeste, com praias urbanas e o porto histórico de Fremantle, com voo direto de Doha e Londres. A 3 h ao sul, Margaret River junta vinícolas de primeira, picos de surfe e florestas de karri gigantes.",
+   "fazer": [
+    "Rottnest Island: bicicleta, enseadas e selfie com quokkas",
+    "Fremantle: mercado, cervejarias e prisão histórica",
+    "Kings Park: jardim botânico com vista do rio Swan",
+    "Margaret River: cabernet na Vasse Felix e Leeuwin Estate",
+    "Cabo Naturaliste e Lake Cave: farol, baleias e cavernas"
+   ],
+   "comer": [
+    "Marron: lagostim de água doce da região",
+    "Fish and chips de Fremantle: com peixe do Índico",
+    "Cabernet e chardonnay de Margaret River"
+   ],
+   "dias": "7 a 8 dias: 3 em Perth e Fremantle com Rottnest e 4 em Margaret River.",
+   "base": "Fremantle ou Cottesloe em Perth; Margaret River ou Dunsborough.",
+   "mover": "Transporte público em Perth; ferry a Rottnest; carro para Margaret River.",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 6.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Combine com o Pinnacles Desert, 2 h ao norte. Baleias passam pela costa de setembro a novembro, e de dezembro a março o sol é intenso.",
+   "wiki": [
+    "Perth",
+    "Margaret River",
+    "Ilha Rottnest"
+   ]
+  }
+ },
+ {
+  "name": "Byron Bay e Gold Coast",
+  "country": "Austrália",
+  "lat": -28.3,
+  "lon": 153.5,
+  "fh": 24.0,
+  "tags": "pn",
+  "hi": [
+   29,
+   29,
+   28,
+   26,
+   24,
+   21,
+   21,
+   22,
+   24,
+   25,
+   27,
+   28
+  ],
+  "rain": [
+   12,
+   13,
+   14,
+   12,
+   11,
+   8,
+   7,
+   6,
+   7,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Surfe e farol de Byron Bay, praias da Gold Coast e florestas tropicais antigas do interior.",
+  "risk": [],
+  "iata": "OOL",
+  "price": 1050,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "byron bay gold coast surfers paradise burleigh",
+  "guide": {
+   "sobre": "Byron Bay é a cidade de praia mais famosa da Austrália, meio hippie meio chique, com o ponto mais a leste do continente. Ao norte, a Gold Coast tem praias de surfe infinitas e o interior tem florestas tropicais do Gondwana.",
+   "fazer": [
+    "Farol de Cape Byron: trilha com golfinhos e baleias na passagem",
+    "The Pass e Wategos: surfe e praias de Byron",
+    "Burleigh Heads: praia e parque com vista de Surfers Paradise",
+    "Springbrook e Lamington: cachoeiras e floresta do Gondwana",
+    "Nimbin e Bangalow: vilas do interior com feiras"
+   ],
+   "comer": [
+    "Brunch australiano: avocado toast e flat white",
+    "Moreton Bay bugs: cavaquinhas grelhadas",
+    "Macadâmia: nativa da região, em doces e óleos"
+   ],
+   "dias": "6 a 7 dias: 4 em Byron e 2 a 3 na Gold Coast ou interior.",
+   "base": "Byron Bay centro ou Suffolk Park; Burleigh Heads na Gold Coast.",
+   "mover": "Carro alugado no aeroporto de Gold Coast (Coolangatta).",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 8.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Byron fica em Nova Gales do Sul e a Gold Coast em Queensland: no verão há 1 h de diferença por causa do horário de verão. Nade só entre as bandeiras.",
+   "wiki": [
+    "Byron Bay",
+    "Gold Coast (Queensland)"
+   ]
+  }
+ },
+ {
+  "name": "Whitsundays",
+  "country": "Austrália",
+  "lat": -20.27,
+  "lon": 148.7,
+  "fh": 25.0,
+  "tags": "pn",
+  "hi": [
+   30,
+   30,
+   29,
+   28,
+   26,
+   24,
+   23,
+   24,
+   26,
+   28,
+   30,
+   31
+  ],
+  "rain": [
+   14,
+   15,
+   14,
+   10,
+   8,
+   5,
+   4,
+   3,
+   3,
+   4,
+   6,
+   9
+  ],
+  "blurb": "A areia de sílica de Whitehaven Beach, o mirante de Hill Inlet, veleiros entre 74 ilhas e o Heart Reef.",
+  "risk": [
+   1,
+   2,
+   3
+  ],
+  "iata": "PPP",
+  "price": 1150,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "whitsundays airlie beach whitehaven hamilton island",
+  "guide": {
+   "sobre": "As Whitsundays são 74 ilhas na costa de Queensland, dentro da Grande Barreira de Corais. Whitehaven Beach tem areia de sílica pura e o mirante de Hill Inlet mostra o desenho da areia e da água.",
+   "fazer": [
+    "Whitehaven Beach e Hill Inlet: praia branca e mirante",
+    "Veleiro de 2 a 3 noites: velejar e dormir ancorado nas enseadas",
+    "Heart Reef: sobrevoo de hidroavião sobre o recife em forma de coração",
+    "Snorkel em Hook Island: corais e peixes na Manta Ray Bay",
+    "Airlie Beach: lagoa pública e bares da vila"
+   ],
+   "comer": [
+    "Barramundi: peixe nativo grelhado",
+    "Camarões e mud crab: frutos do mar de Queensland",
+    "Pavlova: sobremesa de merengue com frutas"
+   ],
+   "dias": "5 a 6 dias: 2 em Airlie Beach e 3 em veleiro ou numa ilha resort.",
+   "base": "Airlie Beach; Hamilton Island; ou dormir num veleiro.",
+   "mover": "Voo a Proserpine ou Hamilton Island; barcos e catamarãs entre as ilhas.",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 8.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "De novembro a maio há águas-vivas (stingers): use roupa de lycra para nadar. A melhor época é de junho a outubro, seca e amena.",
+   "wiki": [
+    "Ilhas Whitsunday",
+    "Whitehaven Beach"
+   ]
+  }
+ },
+ {
+  "name": "Adelaide e Kangaroo Island",
+  "country": "Austrália",
+  "lat": -35.3,
+  "lon": 138.0,
+  "fh": 23.0,
+  "tags": "cno",
+  "hi": [
+   29,
+   29,
+   26,
+   23,
+   19,
+   16,
+   15,
+   17,
+   19,
+   22,
+   25,
+   27
+  ],
+  "rain": [
+   3,
+   3,
+   4,
+   6,
+   9,
+   11,
+   12,
+   12,
+   9,
+   7,
+   5,
+   5
+  ],
+  "blurb": "Vinhos do Barossa, cangurus, leões-marinhos e as Remarkable Rocks na ilha selvagem de Kangaroo Island.",
+  "risk": [],
+  "iata": "ADL",
+  "price": 1050,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "adelaide kangaroo island barossa mclaren vale",
+  "guide": {
+   "sobre": "Adelaide é uma capital tranquila e gastronômica, cercada pelos vinhedos do Barossa e de McLaren Vale. Kangaroo Island, a um ferry de distância, é a Galápagos australiana, com cangurus, coalas, leões-marinhos e falésias.",
+   "fazer": [
+    "Barossa Valley: shiraz na Penfolds e Seppeltsfield",
+    "McLaren Vale: d'Arenberg Cube e vinícolas perto do mar",
+    "Central Market de Adelaide: mercado coberto de comida",
+    "Seal Bay: caminhar entre leões-marinhos na praia",
+    "Flinders Chase: Remarkable Rocks e Admirals Arch"
+   ],
+   "comer": [
+    "Shiraz do Barossa: tinto encorpado de vinhas centenárias",
+    "Pie floater: torta de carne em sopa de ervilha",
+    "Mel de Ligúria: abelhas da Kangaroo Island"
+   ],
+   "dias": "6 a 7 dias: 2 em Adelaide, 1 no Barossa e 3 em Kangaroo Island.",
+   "base": "Centro ou Glenelg em Adelaide; Kingscote ou Penneshaw na ilha.",
+   "mover": "Carro alugado; ferry SeaLink de Cape Jervis a Penneshaw (45 min).",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 8.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Leve o carro no ferry ou alugue na ilha: não há transporte público. Reserve o ferry no verão australiano.",
+   "wiki": [
+    "Adelaide",
+    "Ilha Kangaroo",
+    "Vale Barossa"
+   ]
+  }
+ },
+ {
+  "name": "Darwin e Kakadu",
+  "country": "Austrália",
+  "lat": -12.46,
+  "lon": 131.5,
+  "fh": 22.0,
+  "tags": "no",
+  "hi": [
+   32,
+   32,
+   32,
+   33,
+   32,
+   31,
+   31,
+   32,
+   33,
+   34,
+   34,
+   33
+  ],
+  "rain": [
+   20,
+   19,
+   17,
+   7,
+   1,
+   0,
+   0,
+   0,
+   1,
+   4,
+   10,
+   15
+  ],
+  "blurb": "Crocodilos de água salgada, arte rupestre aborígene em Kakadu e as piscinas naturais de Litchfield.",
+  "risk": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "DRW",
+  "price": 1050,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "darwin kakadu litchfield katherine",
+  "guide": {
+   "sobre": "Darwin é a capital tropical do norte da Austrália, perto do Parque Nacional Kakadu, onde há pinturas rupestres de milhares de anos, várzeas com crocodilos e cachoeiras. Litchfield, mais perto, tem piscinas naturais onde se pode nadar.",
+   "fazer": [
+    "Ubirr e Nourlangie: arte rupestre aborígene em Kakadu",
+    "Yellow Water: cruzeiro ao amanhecer com crocodilos e aves",
+    "Jim Jim e Twin Falls: cachoeiras na estação seca",
+    "Litchfield: Florence Falls e Wangi Falls para nadar",
+    "Mindil Beach Sunset Market: feira de comida ao pôr do sol em Darwin"
+   ],
+   "comer": [
+    "Barramundi: peixe do norte, frito ou grelhado",
+    "Crocodilo e búfalo: carnes da região",
+    "Laksa de Darwin: herança do sudeste asiático"
+   ],
+   "dias": "5 a 6 dias: 1 em Darwin, 1 em Litchfield e 3 em Kakadu.",
+   "base": "Waterfront de Darwin; Jabiru ou Cooinda em Kakadu.",
+   "mover": "Carro alugado (4x4 para Jim Jim e Twin Falls) ou tour.",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 8,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Vá de maio a setembro: na estação das chuvas muitas estradas e trilhas fecham. Nunca nade onde não houver placa liberando: os crocodilos estão em toda parte.",
+   "wiki": [
+    "Darwin (Austrália)",
+    "Parque Nacional Kakadu",
+    "Parque Nacional Litchfield"
+   ]
+  }
+ },
+ {
+  "name": "Auckland e Rotorua",
+  "country": "Nova Zelândia",
+  "lat": -37.5,
+  "lon": 175.5,
+  "fh": 25.0,
+  "tags": "cn",
+  "hi": [
+   24,
+   24,
+   23,
+   20,
+   18,
+   15,
+   14,
+   15,
+   16,
+   18,
+   20,
+   22
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   11,
+   13,
+   15,
+   16,
+   15,
+   12,
+   12,
+   10,
+   9
+  ],
+  "blurb": "Ilhas do golfo Hauraki, Waiheke e seus vinhos, Hobbiton, gêiseres e cultura maori em Rotorua.",
+  "risk": [],
+  "iata": "AKL",
+  "price": 1200,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "auckland rotorua hobbiton waiheke waitomo north island",
+  "guide": {
+   "sobre": "Auckland é a maior cidade da Nova Zelândia, espalhada entre dois portos e dezenas de vulcões extintos. No interior da Ilha Norte, Rotorua tem gêiseres, lama fervente e a cultura maori mais viva do país, e no caminho ficam Hobbiton e as grutas de Waitomo.",
+   "fazer": [
+    "Ilha Waiheke: vinícolas e praias a 40 minutos de ferry",
+    "Mount Eden e Rangitoto: vulcões com vista da cidade",
+    "Hobbiton: o set do Condado em Matamata",
+    "Te Puia e Wai-O-Tapu: gêiser Pōhutu e piscinas coloridas",
+    "Grutas de Waitomo: barco sob vaga-lumes"
+   ],
+   "comer": [
+    "Hāngī: carnes e legumes cozidos sob a terra, ao estilo maori",
+    "Green-lipped mussels: mexilhões grandes da Nova Zelândia",
+    "Pavlova e sorvete hokey pokey"
+   ],
+   "dias": "7 a 9 dias: 3 em Auckland com Waiheke, 1 em Hobbiton e Waitomo, 3 em Rotorua e Taupo.",
+   "base": "Ponsonby ou o Viaduct em Auckland; centro de Rotorua.",
+   "mover": "Carro alugado (mão inglesa); ônibus InterCity entre cidades.",
+   "moeda": "Dólar neozelandês (NZD)",
+   "lingua": "Inglês e maori.",
+   "fuso": 11,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Peça a NZeTA (autorização eletrônica) antes de embarcar. No verão (dezembro a março) dá para fazer também a Tongariro Alpine Crossing, a 1,5 h de Rotorua.",
+   "wiki": [
+    "Auckland",
+    "Rotorua",
+    "Hobbiton"
+   ]
+  }
+ },
+ {
+  "name": "Wellington e Marlborough",
+  "country": "Nova Zelândia",
+  "lat": -41.29,
+  "lon": 174.78,
+  "fh": 26.0,
+  "tags": "cn",
+  "hi": [
+   21,
+   21,
+   20,
+   17,
+   15,
+   13,
+   12,
+   13,
+   14,
+   16,
+   17,
+   19
+  ],
+  "rain": [
+   8,
+   7,
+   9,
+   10,
+   12,
+   13,
+   13,
+   12,
+   11,
+   11,
+   10,
+   9
+  ],
+  "blurb": "A capital do café e do museu Te Papa, a travessia do estreito de Cook e o sauvignon blanc de Marlborough.",
+  "risk": [],
+  "iata": "WLG",
+  "price": 1250,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "wellington marlborough blenheim picton cook strait",
+  "guide": {
+   "sobre": "Wellington é uma capital pequena e criativa entre colinas e porto, com o museu nacional Te Papa e a Weta Workshop. Um ferry de 3,5 h pelo estreito de Cook leva a Picton e aos vinhedos de Marlborough, berço do sauvignon blanc neozelandês.",
+   "fazer": [
+    "Te Papa: museu nacional com cultura maori e natureza",
+    "Cable Car e Jardim Botânico: vista da baía",
+    "Weta Workshop: efeitos especiais de O Senhor dos Anéis",
+    "Ferry Interislander: travessia pelos Marlborough Sounds",
+    "Blenheim: degustação na Cloudy Bay e passeio de bike pelos vinhedos"
+   ],
+   "comer": [
+    "Flat white: o café que Wellington diz ter inventado",
+    "Mexilhões de Havelock: green-lipped dos Sounds",
+    "Sauvignon blanc de Marlborough"
+   ],
+   "dias": "5 a 6 dias: 2 a 3 em Wellington, ferry e 3 em Marlborough e Queen Charlotte Track.",
+   "base": "Te Aro ou Oriental Bay em Wellington; Blenheim ou Picton.",
+   "mover": "A pé em Wellington; ferry Interislander ou Bluebridge; carro em Marlborough.",
+   "moeda": "Dólar neozelandês (NZD)",
+   "lingua": "Inglês e maori.",
+   "fuso": 11,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Wellington é a capital mais ventosa do mundo: leve corta-vento. Faça um trecho da Queen Charlotte Track com barco de transferência de bagagem.",
+   "wiki": [
+    "Wellington",
+    "Marlborough (Nova Zelândia)",
+    "Estreito de Cook"
+   ]
+  }
+ },
+ {
+  "name": "Abel Tasman e Nelson",
+  "country": "Nova Zelândia",
+  "lat": -41.0,
+  "lon": 173.0,
+  "fh": 27.0,
+  "tags": "pno",
+  "hi": [
+   22,
+   22,
+   21,
+   18,
+   16,
+   13,
+   12,
+   13,
+   15,
+   17,
+   19,
+   21
+  ],
+  "rain": [
+   6,
+   6,
+   6,
+   7,
+   8,
+   8,
+   8,
+   9,
+   8,
+   9,
+   8,
+   8
+  ],
+  "blurb": "Caiaque entre praias douradas do Abel Tasman, a cidade ensolarada de Nelson e a lagoa de Golden Bay.",
+  "risk": [],
+  "iata": "NSN",
+  "price": 1300,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "abel tasman nelson golden bay kaiteriteri",
+  "guide": {
+   "sobre": "Nelson é a região mais ensolarada da Nova Zelândia, com vinhos, artistas e cervejas artesanais. Ao lado, o Parque Nacional Abel Tasman tem enseadas de areia dourada e água verde que se visitam de caiaque, barco-táxi ou a pé.",
+   "fazer": [
+    "Abel Tasman Coast Track: trilha costeira de 3 a 5 dias ou trechos com barco-táxi",
+    "Caiaque em Tonga Island: focas e enseadas",
+    "Kaiteriteri: praia de entrada do parque",
+    "Golden Bay: Farewell Spit e praia de Wharariki",
+    "Nelson: mercado de sábado e cervejarias artesanais"
+   ],
+   "comer": [
+    "Peixe e scallops de Golden Bay",
+    "Cerveja artesanal com lúpulo de Nelson",
+    "Vinhos de Nelson: pinot gris e riesling"
+   ],
+   "dias": "5 a 6 dias: 1 em Nelson, 3 no Abel Tasman e 1 a 2 em Golden Bay.",
+   "base": "Nelson, Motueka ou Kaiteriteri; cabanas DOC na trilha.",
+   "mover": "Carro alugado; barcos-táxi dentro do parque.",
+   "moeda": "Dólar neozelandês (NZD)",
+   "lingua": "Inglês e maori.",
+   "fuso": 11,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Cabanas e campings da Coast Track exigem reserva pelo DOC e esgotam no verão. Combine com Marlborough ou desça a costa oeste até as geleiras.",
+   "wiki": [
+    "Parque Nacional Abel Tasman",
+    "Nelson (Nova Zelândia)",
+    "Golden Bay"
+   ]
+  }
+ },
+ {
+  "name": "Nova Caledônia",
+  "country": "Nova Caledônia",
+  "lat": -22.27,
+  "lon": 166.45,
+  "fh": 26.0,
+  "tags": "pmo",
+  "hi": [
+   30,
+   30,
+   29,
+   28,
+   26,
+   25,
+   24,
+   24,
+   25,
+   27,
+   28,
+   29
+  ],
+  "rain": [
+   10,
+   11,
+   13,
+   11,
+   10,
+   10,
+   9,
+   7,
+   5,
+   4,
+   5,
+   7
+  ],
+  "blurb": "A maior lagoa do mundo, Unesco, Île des Pins de águas cristalinas, cultura kanak e baguete francesa no Pacífico.",
+  "risk": [
+   1,
+   2,
+   3
+  ],
+  "iata": "NOU",
+  "price": 1600,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "new caledonia nouvelle caledonie noumea ile des pins",
+  "guide": {
+   "sobre": "A Nova Caledônia é um território francês no Pacífico Sul cercado por uma das maiores barreiras de coral do mundo, cuja lagoa é patrimônio da Unesco. Nouméa tem ar de Riviera francesa, e a Île des Pins tem piscinas naturais e pinheiros colunares.",
+   "fazer": [
+    "Île des Pins: Piscine Naturelle de Oro e baía de Kuto",
+    "Centro Cultural Tjibaou: arquitetura de Renzo Piano e cultura kanak",
+    "Ilha Amédée: farol e snorkel com tartarugas",
+    "Ouvéa: praia de 25 km nas Ilhas Loyauté",
+    "Parc de la Rivière Bleue: floresta e kagu, a ave-símbolo"
+   ],
+   "comer": [
+    "Bougna: frango ou peixe com inhame e leite de coco, cozido em pedras",
+    "Crevettes bleues: camarão azul da Nova Caledônia",
+    "Padaria francesa: croissant e baguete todos os dias"
+   ],
+   "dias": "7 a 9 dias: 3 em Nouméa, 3 na Île des Pins e 2 nas Ilhas Loyauté.",
+   "base": "Anse Vata ou Baie des Citrons em Nouméa; Kuto na Île des Pins.",
+   "mover": "Carro em Nouméa; voos Air Calédonie ou ferry Betico para as ilhas.",
+   "moeda": "Franco CFP (XPF)",
+   "lingua": "Francês e línguas kanak; inglês limitado.",
+   "fuso": 9.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "É França, mas fora de Schengen: europeus entram com passaporte sem visto. Melhor época de setembro a dezembro; de janeiro a março há risco de ciclones.",
+   "wiki": [
+    "Nova Caledónia",
+    "Nouméa",
+    "Ilha dos Pinheiros"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Passe de Boulari, Ilha Amédée, Gorgônias de Île des Pins; tartarugas, dugongos, tubarões, raias-manta",
+   "agua": 25
+  }
+ },
+ {
+  "name": "Ilhas Cook",
+  "country": "Ilhas Cook",
+  "lat": -21.23,
+  "lon": -159.78,
+  "fh": 28.0,
+  "tags": "po",
+  "hi": [
+   29,
+   29,
+   29,
+   28,
+   27,
+   26,
+   25,
+   25,
+   25,
+   26,
+   27,
+   28
+  ],
+  "rain": [
+   13,
+   13,
+   14,
+   12,
+   10,
+   8,
+   8,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "blurb": "A lagoa turquesa de Aitutaki, montanhas verdes de Rarotonga, cultura polinésia e cerveja de coco à beira-mar.",
+  "risk": [
+   1,
+   2,
+   3
+  ],
+  "iata": "RAR",
+  "price": 1700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "cook islands rarotonga aitutaki",
+  "guide": {
+   "sobre": "As Ilhas Cook são 15 ilhas polinésias associadas à Nova Zelândia, com ritmo calmo e nada de prédios mais altos que um coqueiro. Rarotonga tem montanhas de selva e uma lagoa em volta, e Aitutaki tem uma das lagoas mais bonitas do Pacífico.",
+   "fazer": [
+    "Lagoa de Aitutaki: barco até One Foot Island e Honeymoon Island",
+    "Muri Lagoon: caiaque e snorkel em Rarotonga",
+    "Cross-Island Track: trilha pela selva até a Needle",
+    "Punanga Nui Market: feira de sábado em Avarua",
+    "Noite cultural: dança e tambores polinésios"
+   ],
+   "comer": [
+    "Ika mata: peixe cru no limão e leite de coco",
+    "Rukau: folhas de taro cozidas em coco",
+    "Cerveja Matutu: cerveja artesanal de Rarotonga"
+   ],
+   "dias": "7 a 9 dias: 4 a 5 em Rarotonga e 3 a 4 em Aitutaki.",
+   "base": "Muri em Rarotonga; bangalôs na lagoa em Aitutaki.",
+   "mover": "Ônibus circular (Clockwise e Anticlockwise) ou scooter em Rarotonga; voo de 50 min a Aitutaki.",
+   "moeda": "Dólar neozelandês (NZD)",
+   "lingua": "Inglês e maori das Ilhas Cook.",
+   "fuso": -11.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Chega-se via Auckland. Atenção ao fuso: vocês cruzam a linha de data e chegam no dia anterior. Melhor de maio a outubro.",
+   "wiki": [
+    "Ilhas Cook",
+    "Rarotonga",
+    "Aitutaki"
+   ]
+  }
+ },
+ {
+  "name": "Samoa",
+  "country": "Samoa",
+  "lat": -13.83,
+  "lon": -171.75,
+  "fh": 28.0,
+  "tags": "pno",
+  "hi": [
+   30,
+   30,
+   30,
+   30,
+   30,
+   29,
+   29,
+   29,
+   29,
+   30,
+   30,
+   30
+  ],
+  "rain": [
+   22,
+   19,
+   20,
+   15,
+   12,
+   9,
+   8,
+   8,
+   10,
+   13,
+   15,
+   19
+  ],
+  "blurb": "Fales de praia em Lalomanu, a piscina de To Sua, blowholes de Savai'i e a cultura fa'a Samoa intacta.",
+  "risk": [
+   1,
+   2,
+   3
+  ],
+  "iata": "APW",
+  "price": 1700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "samoa apia upolu savaii lalomanu to sua",
+  "guide": {
+   "sobre": "Samoa é o coração da cultura polinésia, onde aldeias ainda vivem pelo fa'a Samoa, o jeito samoano. As ilhas de Upolu e Savai'i têm praias de areia branca, piscinas naturais, cachoeiras e campos de lava.",
+   "fazer": [
+    "To Sua Ocean Trench: piscina natural numa cratera, com escada",
+    "Praia de Lalomanu: dormir em fale aberto à beira da lagoa",
+    "Alofaaga Blowholes: jatos de mar em Savai'i",
+    "Campos de lava de Saleaula: igreja engolida pela lava",
+    "Piula Cave Pool: piscina de água doce numa caverna"
+   ],
+   "comer": [
+    "Umu: forno de pedras com porco, peixe e fruta-pão",
+    "Oka: peixe cru no coco",
+    "Palusami: folha de taro com creme de coco"
+   ],
+   "dias": "7 a 8 dias: 2 em Apia, 3 em Upolu sul e 3 em Savai'i.",
+   "base": "Fales de praia em Lalomanu e Manase; resorts em Upolu.",
+   "mover": "Carro alugado (dirige-se pela esquerda); ferry de 1 h para Savai'i.",
+   "moeda": "Tala samoano (WST)",
+   "lingua": "Samoano e inglês; inglês bom.",
+   "fuso": 11.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Domingo é dia de igreja: quase tudo fecha e nadar perto das aldeias é malvisto. Muitas praias cobram taxa da aldeia; leve trocados.",
+   "wiki": [
+    "Samoa",
+    "Upolu",
+    "Savai'i"
+   ]
+  }
+ },
+ {
+  "name": "Vanuatu",
+  "country": "Vanuatu",
+  "lat": -17.73,
+  "lon": 168.32,
+  "fh": 27.0,
+  "tags": "pnmo",
+  "hi": [
+   30,
+   30,
+   30,
+   29,
+   27,
+   26,
+   25,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "rain": [
+   17,
+   18,
+   20,
+   17,
+   13,
+   11,
+   10,
+   8,
+   8,
+   9,
+   11,
+   14
+  ],
+  "blurb": "O vulcão Yasur em erupção em Tanna, o naufrágio SS President Coolidge em Santo e as blue holes de Espiritu Santo.",
+  "risk": [
+   1,
+   2,
+   3
+  ],
+  "iata": "VLI",
+  "price": 1600,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "vanuatu port vila tanna espiritu santo yasur",
+  "guide": {
+   "sobre": "Vanuatu é um arquipélago melanésio de 83 ilhas com vulcões ativos, aldeias tradicionais e algumas das melhores praias do Pacífico. Em Tanna dá para olhar dentro da cratera do Yasur em erupção, e Espiritu Santo tem praias brancas e um dos naufrágios mais famosos do mundo.",
+   "fazer": [
+    "Vulcão Yasur: borda da cratera ao entardecer em Tanna",
+    "SS President Coolidge: transatlântico militar afundado em Santo",
+    "Champagne Beach: praia de areia branca em Espiritu Santo",
+    "Blue holes de Santo: Matevulu e Nanda, nascentes azuis",
+    "Port Vila: cascatas de Mele e mercado municipal"
+   ],
+   "comer": [
+    "Lap lap: pudim de inhame ou mandioca com coco, assado em pedras",
+    "Carne de Santo: gado criado solto entre coqueiros",
+    "Kava: bebida de raiz nos nakamals ao anoitecer"
+   ],
+   "dias": "8 a 10 dias: 2 em Port Vila, 2 em Tanna e 4 em Espiritu Santo.",
+   "base": "Port Vila; bangalôs perto do Yasur em Tanna; Luganville ou a costa leste de Santo.",
+   "mover": "Voos Air Vanuatu entre as ilhas; caminhonetes 4x4 em Tanna; carro em Santo.",
+   "moeda": "Vatu (VUV)",
+   "lingua": "Bislama, inglês e francês; inglês bom.",
+   "fuso": 9.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Os voos internos atrasam e cancelam: deixe folga no roteiro. A atividade do Yasur pode limitar o acesso à borda; confira o nível de alerta.",
+   "wiki": [
+    "Vanuatu",
+    "Monte Yasur",
+    "Espírito Santo (Vanuatu)"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "SS President Coolidge e a Dama, Million Dollar Point, Hideaway Island; naufrágios, corais, tartarugas",
+   "agua": 26
+  }
+ },
+ {
+  "name": "Tonga",
+  "country": "Tonga",
+  "lat": -18.65,
+  "lon": -173.98,
+  "fh": 28.0,
+  "tags": "pmo",
+  "hi": [
+   29,
+   30,
+   29,
+   28,
+   26,
+   25,
+   24,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "rain": [
+   13,
+   14,
+   16,
+   13,
+   11,
+   9,
+   9,
+   9,
+   8,
+   8,
+   9,
+   11
+  ],
+  "blurb": "Nadar com baleias-jubarte em Vava'u, ilhas desertas para velejar e o último reino do Pacífico.",
+  "risk": [
+   1,
+   2,
+   3
+  ],
+  "iata": "TBU",
+  "price": 1700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "tonga vavau tongatapu ha'apai nuku'alofa",
+  "guide": {
+   "sobre": "Tonga é um reino polinésio de 170 ilhas, pouco turístico, onde as jubartes vêm parir de julho a outubro. Vava'u, ao norte, é um dos poucos lugares do mundo onde se pode nadar legalmente com elas, num labirinto de ilhas ideal para velejar.",
+   "fazer": [
+    "Vava'u: nado com jubartes e seus filhotes em barco licenciado",
+    "Swallows Cave e Mariner's Cave: grutas de mar, a segunda só mergulhando",
+    "Ha'apai: ilhas de areia quase desertas",
+    "Mapu'a 'a Vaca: blowholes de Tongatapu",
+    "Ha'amonga 'a Maui: trílito de pedra em Tongatapu"
+   ],
+   "comer": [
+    "'Ota 'ika: peixe cru com coco e limão",
+    "Lu pulu: carne em folhas de taro com coco no forno umu",
+    "Banquete tonganês: porco assado e frutos do mar nas festas"
+   ],
+   "dias": "7 a 9 dias: 1 em Tongatapu e 6 a 8 em Vava'u para ter várias saídas com baleias.",
+   "base": "Neiafu em Vava'u; resorts em ilhas pequenas.",
+   "mover": "Voo doméstico a Vava'u; barcos e veleiros entre as ilhas.",
+   "moeda": "Pa'anga (TOP)",
+   "lingua": "Tonganês e inglês; inglês bom.",
+   "fuso": 11.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Reserve as saídas com baleias meses antes: são poucas licenças. Chega-se via Auckland, Sydney ou Fiji. Domingo é sagrado e tudo fecha.",
+   "wiki": [
+    "Tonga",
+    "Vava'u",
+    "Tongatapu"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Nado com jubartes em Vava'u, Mariner's Cave, Swallows Cave, corais de Ha'apai; baleias, golfinhos, tartarugas",
+   "agua": 24
+  }
  }
 ]

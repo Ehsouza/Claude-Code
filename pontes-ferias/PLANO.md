@@ -143,7 +143,7 @@ Relatório completo em `REVISAO-RESULTADO.md`.
 ## Leva 3 de destinos e filtros (em andamento, 10/12/2026)
 
 - **Meta:** ~410 destinos novos em 9 regiões (lista base em `pesquisa/destinos-propostos-2.md`). As pesquisas foram interrompidas pelo fim da sessão: o que ficou pronto está em `pesquisa/leva3/dados/r*.json`.
-- **Já no app:** 93 destinos desta leva (commit "primeiros 93 destinos da leva 3"); `ref.json` já os inclui em `existing`, então o `merge3.py` pula esses nomes ao juntar o resto.
+- **Já no app:** os destinos desta leva que estavam prontos (o app tem 737 no total). Ao juntar o resto, pule os nomes que já estão no `const D` do index.html (o merge desta sessão fez isso filtrando antes).
 - **Para retomar:** as instruções estão em `pesquisa/leva3/ferramentas/BRIEF3.md` (que manda ler `BRIEF.md` e `BRIEF2.md`). Os caminhos de arquivo nelas apontam para uma pasta temporária antiga: troque para `pesquisa/leva3/`. Relance uma pesquisa por região pedindo para **continuar o arquivo existente** até a meta, sem repetir nomes. Valide com `validate.py` (atualize `ref.json → existing` com os destinos do app). Junte com `merge3.py` (ajuste os caminhos; ele recalcula o eclipse com `ecl/`).
 - **Metas por região:** r1 Espanha 48, r2 Portugal e França 45, r3 Itália, Alpes e Malta 45, r4 Norte da Europa 45, r5 Leste, Bálcãs, Grécia e Turquia 50, r6 África e Oriente Médio 42, r7 Ásia 50, r8 América do Norte e Caribe 45, r9 América do Sul e Oceania 40.
 - **Filtros e pesos:** proposta em `FILTROS-PROPOSTA.md` (objetivo da viagem no lugar dos chips, faixas de dois pontos, variedade por país na exibição, "Por que N" que soma exato). Decidir com o Edu depois que os destinos entrarem.
