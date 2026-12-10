@@ -5,10 +5,11 @@
 
 ## Em andamento agora
 
-- **Pesquisa de esqui:**
-  - Europa: rodando (as 3–4 melhores áreas de cada país, com temporada, aeroporto e quais dão para um fim de semana saindo de Barcelona);
-  - fora da Europa: pronta, em `pesquisa/esqui-fora-da-europa.md`, falta conferir os números.
-- **Pesquisa de mergulho:** rodando (os melhores pontos de cada país, com meses bons e nível, e o Brasil em detalhe).
+- **Pesquisas de esqui e mergulho:** prontas, em `pesquisa/`:
+  - `esqui-europa.md`: as melhores áreas por país, com coluna de acesso saindo de Barcelona e top 15 para um casal em BCN;
+  - `esqui-fora-da-europa.md`: EUA, Canadá, Japão, Andes etc., com top 12 e melhores para brasileiros em julho;
+  - `mergulho.md`: mundo e Brasil em detalhe. **Feita com poucas buscas: precisa de conferência ou de uma segunda pesquisa antes de usar.**
+  - Os números marcados com "~" ainda precisam ser conferidos.
 - **Revisão de experiência:** vai ser feita numa outra janela, a partir de `REVISAO.md`, e entrega só uma lista de sugestões, sem mexer no código. A lista volta para cá para cruzar com este plano.
 
 Depois das pesquisas: juntar tudo numa lista única e revisada e **aprovar com o Edu antes** de colocar no app.
