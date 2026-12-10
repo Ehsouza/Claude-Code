@@ -1,0 +1,217 @@
+# Separação dos destinos agrupados (dez/2026)
+
+Cada destino agora deve ser um lugar só (uma base, hotéis daquele lugar). Agrupados de cidades diferentes foram separados; "lugar + entorno em bate-volta" ficou junto. Viagens com várias paradas viram outra funcionalidade (roteiros com várias cidades).
+
+- Separados: 195 agrupados, que viraram partes (a primeira é a principal, que herda planos e votos salvos com o nome antigo).
+- Mantidos: 197.
+
+## Casos no limite para revisar
+
+Os agentes marcaram estes como decisões apertadas. Mudar é fácil: editar o mapa da região em `dados/` e rodar de novo.
+
+- **Mantidos, mas dá para separar:** Tbilisi e Cáucaso, El Jadida e Oualidia, Trabzon e Kaçkar, Saint-Louis e Lompoul, Asilah e Larache, Melbourne e Great Ocean Road, Arequipa e Colca, Quito e Andes equatorianos, Vitória e Guarapari, Darwin e Kakadu, Toronto e Niágara, Yellowstone e Grand Teton, Mérida e Yucatán, Sintra e Cascais, Minho e Gerês, Normandia e Mont Saint-Michel, Pécs e Villány, Appenzell e St. Gallen, Siracusa e Val di Noto, Bérgamo e Franciacorta, Cabo de Palos e Cartagena, Ribeira Sacra e Lugo, Cáceres e Trujillo, Osaka e Nara, Hiroshima e Miyajima, Bunaken e Lembeh, Nice e Mônaco, Cannes e Antibes.
+- **Separados, mas talvez não precisasse:** Tomar / Fátima, Óbidos / Nazaré, Trondheim / Røros, Baía de Somme / Amiens, Maragogi / Milagres, Trancoso / Arraial d'Ajuda, Paracas / Huacachina, Zagreb / Plitvice.
+- **Nomes a conferir:** "Highlands" (existe também "Highlands no inverno"); Capri ficou dentro de "Costa Amalfitana"; Grand Canyon pode sobrepor "Parques do Oeste americano"; Interlaken encosta em "Grindelwald e Jungfrau"; Palermo encosta em "Sicília".
+- **Mergulho:** "Cancún e Riviera Maya" não tem a letra `m` e os cenotes ficaram só no guia de Cozumel.
+
+## Todas as separações
+
+- San Sebastián e Bilbao → **San Sebastián** / Bilbao
+- Sevilha e Córdoba → **Sevilha** / Córdoba
+- Cádiz e Jerez → **Cádiz** / Jerez de la Frontera
+- Madri e Toledo → **Madri** / Toledo
+- Santiago de Compostela e Rías Baixas → **Santiago de Compostela** / Rías Baixas
+- Girona e Garrotxa → **Girona** / Garrotxa
+- Tarragona e Delta do Ebro → **Tarragona** / Delta do Ebro
+- Teruel e Albarracín → **Albarracín** / Teruel
+- Ordesa e Huesca → **Ordesa** / Huesca
+- Pamplona e Bardenas Reales → **Pamplona** / Bardenas Reales
+- Logroño e Haro → **Logroño** / Haro
+- Vitória e Rioja Alavesa → **Vitória-Gasteiz** / Rioja Alavesa
+- Baztán e Selva de Irati → **Baztán** / Selva de Irati
+- Burgos e León → **Burgos** / León
+- Segóvia e Ávila → **Segóvia** / Ávila
+- Valladolid e Ribera del Duero → **Valladolid** / Ribera del Duero
+- Zamora e Sanabria → **Zamora** / Sanabria
+- Monfragüe e Valle del Jerte → **Valle del Jerte** / Monfragüe
+- A Coruña e Costa da Morte → **A Coruña** / Costa da Morte
+- Almería e Cabo de Gata → **Cabo de Gata** / Almería
+- Cartagena e Medellín → **Cartagena das Índias** / Medellín
+- Bora Bora e Moorea → **Bora Bora** / Moorea
+- Montevidéu e Colonia → **Montevidéu** / Colonia del Sacramento
+- Salvador e Chapada Diamantina → **Salvador** / Chapada Diamantina
+- Ilhabela e Ubatuba → **Ilhabela** / Ubatuba
+- Búzios e Arraial do Cabo → **Búzios** / Arraial do Cabo
+- Ouro Preto e Tiradentes → **Ouro Preto** / Tiradentes
+- Serra da Canastra e Capitólio → **Serra da Canastra** / Capitólio
+- Campos do Jordão e Monte Verde → **Campos do Jordão** / Monte Verde
+- Brotas e Socorro → **Brotas**
+- Balneário Camboriú e Bombinhas → **Balneário Camboriú** / Bombinhas
+- Fortaleza e Canoa Quebrada → **Fortaleza** / Canoa Quebrada
+- Porto de Galinhas e Recife → **Porto de Galinhas** / Recife
+- Maragogi e São Miguel dos Milagres → **Maragogi** / São Miguel dos Milagres
+- Natal e Pipa → **Natal** / Pipa
+- Morro de São Paulo e Boipeba → **Morro de São Paulo** / Boipeba
+- Trancoso e Arraial d'Ajuda → **Trancoso** / Arraial d'Ajuda
+- Itacaré e Península de Maraú → **Itacaré** / Península de Maraú
+- Rota das Emoções e Delta do Parnaíba → **Delta do Parnaíba** / Jericoacoara / Lençóis Maranhenses
+- Pantanal norte e Chapada dos Guimarães → **Pantanal norte** / Chapada dos Guimarães
+- Pirenópolis e Goiás Velho → **Pirenópolis** / Goiás Velho
+- Belém e Ilha de Marajó → **Belém** / Ilha de Marajó
+- Fakarava e Rangiroa → **Fakarava** / Rangiroa
+- Ningaloo e Grande Barreira → **Grande Barreira** / Ningaloo
+- Bogotá e Eixo Cafeeiro → **Bogotá** / Eixo Cafeeiro
+- San Andrés e Providencia → **San Andrés** / Providencia
+- Paracas e Huacachina → **Paracas** / Huacachina
+- Sucre e Potosí → **Sucre** / Potosí
+- Salta e Jujuy → **Salta** / Jujuy
+- Punta del Este e Rocha → **Punta del Este** / Costa de Rocha
+- Perth e Margaret River → **Perth** / Margaret River
+- Byron Bay e Gold Coast → **Byron Bay** / Gold Coast
+- Adelaide e Kangaroo Island → **Adelaide** / Kangaroo Island
+- Auckland e Rotorua → **Auckland** / Rotorua
+- Wellington e Marlborough → **Wellington** / Marlborough
+- Nápoles e Amalfi → **Nápoles** / Costa Amalfitana
+- Viena e Bratislava → **Viena** / Bratislava
+- Liubliana e Trieste → **Liubliana** / Trieste
+- Lago de Garda e Verona → **Lago de Garda** / Verona
+- Salzburgo e Hallstatt → **Salzburgo** / Hallstatt
+- Zurique e Lucerna → **Zurique** / Lucerna
+- Colônia e vale do Reno → **Colônia** / Vale do Reno
+- Varsóvia e Gdańsk → **Varsóvia** / Gdańsk
+- Ustica e Palermo → **Ustica** / Palermo
+- Turim e Langhe → **Turim** / Langhe
+- Gênova e Portofino → **Gênova** / Portofino
+- Parma e Modena → **Parma** / Modena
+- Lucca e Pisa → **Lucca** / Pisa
+- Val d'Orcia e Siena → **Siena** / Val d'Orcia
+- Urbino e Conero → **Urbino** / Riviera del Conero
+- Heidelberg e Rota Romântica → **Heidelberg** / Rothenburg ob der Tauber
+- Nuremberg e Bamberg → **Nuremberg** / Bamberg
+- Weimar e Erfurt → **Weimar** / Erfurt
+- Karlovy Vary e Mariánské Lázně → **Karlovy Vary** / Mariánské Lázně
+- Toruń e Poznań → **Toruń** / Poznań
+- Eger e Tokaj → **Eger** / Tokaj
+- Ischia e Procida → **Ischia** / Procida
+- Pantelleria e Lampedusa → **Pantelleria** / Lampedusa
+- Mântua e Cremona → **Mântua** / Cremona
+- Ravena e Ferrara → **Ravena** / Ferrara
+- Pádua e Vicenza → **Pádua** / Vicenza
+- Ponza e Circeo → **Ponza** / Circeo
+- Genebra e Lausanne → **Genebra** / Lausanne
+- Berna e Interlaken → **Berna** / Interlaken
+- Copenhague e Malmö → **Copenhague** / Malmö
+- Tallinn e Helsinki → **Tallinn** / Helsinki
+- Bruxelas, Gante e Bruges → **Bruxelas** / Gante / Bruges
+- Highlands e Ilha de Skye → **Highlands** / Ilha de Skye
+- Bath e Cotswolds → **Bath** / Cotswolds
+- Perpignan e Collioure → **Collioure** / Perpignan
+- Coimbra e Aveiro → **Coimbra** / Aveiro
+- Óbidos e Nazaré → **Óbidos** / Nazaré
+- Comporta e Costa Vicentina → **Comporta** / Costa Vicentina
+- Tomar e Fátima → **Tomar** / Fátima
+- Montpellier e Camargue → **Montpellier** / Camargue
+- Toulouse e Carcassonne → **Toulouse** / Carcassonne
+- Avignon e Luberon → **Avignon** / Luberon
+- Bruges e Gante → **Bruges** / Gante
+- Roterdã e Haia → **Roterdã** / Haia
+- Liverpool e Manchester → **Liverpool** / Manchester
+- Oxford e Cambridge → **Oxford** / Cambridge
+- Nancy e Metz → **Nancy** / Metz
+- Baía de Somme e Amiens → **Baía de Somme** / Amiens
+- Trondheim e Røros → **Trondheim** / Røros
+- Dubrovnik e Kotor → **Dubrovnik** / Kotor
+- Sofia e Plovdiv → **Sofia** / Plovdiv
+- Fez e Chefchaouen → **Fez** / Chefchaouen
+- Naxos e Milos → **Naxos** / Milos
+- Split e Hvar → **Split** / Hvar
+- Zagreb e Plitvice → **Zagreb** / Plitvice
+- Meteora e Tessalônica → **Meteora** / Tessalônica
+- Bucareste e Delta do Danúbio → **Bucareste** / Delta do Danúbio
+- Dakar e Saloum → **Dakar** / Delta do Saloum
+- Serengeti e Kilimanjaro → **Serengeti** / Kilimanjaro
+- Dahab e Sharm el-Sheikh → Dahab / **Sharm el-Sheikh**
+- Casablanca e Rabat → **Casablanca** / Rabat
+- Sibiu e Maramureș → **Sibiu** / Maramureș
+- Varna e Nessebar → **Varna** / Nessebar
+- Krk e Cres → **Krk** / Cres
+- Korčula e Mljet → **Korčula** / Mljet
+- Mar Morto e Aqaba → **Mar Morto** / Aqaba
+- Diani e Watamu → **Diani** / Watamu
+- Amboseli e Tsavo → **Amboseli** / Tsavo
+- Nyerere e Ruaha → **Nyerere** / Ruaha
+- Zakynthos e Cefalônia → **Zakynthos** / Cefalônia
+- Hydra e Egina → **Hydra** / Egina
+- Sifnos e Folegandros → **Sifnos** / Folegandros
+- Tinos e Andros → **Tinos** / Andros
+- Patmos e Leros → **Patmos** / Leros
+- Ikaria e Samos → Ikaria / **Samos**
+- Skiathos e Skopelos → **Skiathos** / Skopelos
+- Éfeso e Pamukkale → **Éfeso** / Pamukkale
+- Izmir e Alaçatı → **Izmir** / Alaçatı
+- Mardin e Göbekli Tepe → **Mardin** / Şanlıurfa
+- Miami e Florida Keys → **Miami** / Key West
+- Montreal e Quebec → **Montreal** / Quebec
+- Antigua e Tikal → **Antigua Guatemala** / Tikal
+- Cidade do Panamá e San Blas → **Cidade do Panamá** / San Blas
+- Cozumel e cenotes → **Cozumel** / Cancún e Riviera Maya
+- Bonaire e Curaçao → **Bonaire** / Curaçao
+- Boston e Nova Inglaterra → **Boston** / White Mountains
+- Washington e Filadélfia → **Washington** / Filadélfia
+- Seattle e Pacífico Noroeste → **Seattle** / Parque Nacional Olympic
+- Austin e San Antonio → **Austin** / San Antonio
+- Nashville e Memphis → **Nashville** / Memphis
+- Las Vegas e Grand Canyon → **Las Vegas** / Grand Canyon
+- Vancouver e Ilha de Vancouver → **Vancouver** / Victoria (Canadá) / Tofino
+- Los Cabos e La Paz → **Los Cabos** / La Paz (México)
+- Guadalupe e Martinica → **Guadalupe** / Martinica
+- Charleston e Savannah → **Charleston** / Savannah
+- Maine e Acadia → **Acadia** / Portland (Maine)
+- Puerto Vallarta e Sayulita → **Puerto Vallarta** / Sayulita
+- Guanajuato e San Miguel de Allende → **Guanajuato** / San Miguel de Allende
+- Trinidad e Viñales → **Trinidad (Cuba)** / Viñales
+- Tóquio e Kyoto → **Tóquio** / Kyoto
+- Hanói e Ha Long → **Hanói** / Baía de Ha Long
+- Seul e Tóquio → **Seul** / Tóquio
+- Sarajevo e Mostar → **Sarajevo** / Mostar
+- Vilnius e Riga → **Vilnius** / Riga
+- Tânger e Tarifa → **Tânger** / Tarifa
+- Alsácia e Floresta Negra → **Alsácia** / Floresta Negra
+- Lago de Como e Lugano → **Lago de Como** / Lugano
+- Samarcanda e Bukhara → **Samarcanda** / Bukhara
+- San Marino e Rimini → **Rimini** / San Marino
+- Prizren e Pristina → **Prizren** / Pristina
+- São Tomé e Príncipe → **São Tomé** / Ilha do Príncipe
+- Hong Kong e Macau → **Hong Kong** / Macau
+- Kuala Lumpur e Langkawi → **Kuala Lumpur** / Langkawi
+- Katmandu e Pokhara → **Katmandu** / Pokhara
+- Bangkok e Chiang Mai → **Bangkok** / Chiang Mai
+- Hoi An e Hue → **Hoi An** / Hue
+- Takayama e Kanazawa → **Takayama** / Kanazawa
+- Hakone e Nikko → **Hakone** / Nikko
+- Busan e Jeju → **Busan** / Jeju
+- Maastricht e Aachen → **Maastricht** / Aachen
+- Jersey e Guernsey → **Jersey** / Guernsey
+- Berat e Gjirokastër → **Berat** / Gjirokastër
+- Lalibela e Adis Abeba → **Lalibela** / Adis Abeba
+- Tofo e Bazaruto → **Tofo** / Bazaruto
+- Xi'an e Chengdu → **Xi'an** / Chengdu
+- Hangzhou e Suzhou → **Hangzhou** / Suzhou
+- Krabi e Koh Lanta → **Krabi** / Koh Lanta
+- Koh Samui e Koh Tao → **Koh Samui** / Koh Tao
+- Chiang Rai e Pai → **Chiang Rai** / Pai
+- Ha Giang e Sapa → **Ha Giang** / Sapa
+- Liechtenstein e Vorarlberg → **Liechtenstein** / Vorarlberg
+- Santo Antão e São Vicente → **Santo Antão** / São Vicente
+- Acra e Cape Coast → **Acra** / Cape Coast
+- Ouidah e Lomé → **Ouidah** / Lomé
+- Yogyakarta e Bromo → **Yogyakarta** / Monte Bromo
+- Lombok e Gili → **Lombok** / Ilhas Gili
+- Bukit Lawang e Lago Toba → **Bukit Lawang** / Lago Toba
+- Cebu e Bohol → **Cebu** / Bohol
+- Delhi e Agra → **Delhi** / Agra
+- Darjeeling e Sikkim → **Darjeeling** / Sikkim
+
+## Mantidos
+
+Málaga e Costa del Sol, Astúrias e Picos de Europa, Costa Brava e Illes Medes, Cabo de Palos e Cartagena, Priorat e Montsant, Vall d'Aran e Aigüestortes, Matarranya e Terra Alta, Sitges e Penedès, Berguedà e Pedraforca, Cerdanya e Vall de Núria, Tarazona e Moncayo, Bierzo e Las Médulas, Sigüenza e Atienza, Aranjuez e Chinchón, Almagro e Lagunas de Ruidera, Cáceres e Trujillo, Sierra de Francia e Las Hurdes, Santander e Santillana, Ribeira Sacra e Lugo, Rías Altas e Praia das Catedrais, Ronda e Pueblos Blancos, Úbeda e Baeza, Alicante e Costa Blanca, Peñíscola e Castelló, Doñana e Huelva, Nerja e Frigiliana, Antequera e Caminito del Rey, Guadix e Gorafe, Cusco e Machu Picchu, Melbourne e Great Ocean Road, Paraty e Trindade, Ilha Grande e Angra, Petrópolis e Serra dos Órgãos, Belo Horizonte e Inhotim, Vitória e Guarapari, Laje de Santos e Guarujá, Gramado e Canela, Serra Gaúcha e Bento Gonçalves, Curitiba e Morretes, Garopaba e Praia do Rosa, Urubici e Serra Catarinense, Vila Velha e Campos Gerais, Cânion Guartelá e Tibagi, Superagui e Guaraqueçaba, Abrolhos e Caravelas, Aracaju e Cânion do Xingó, Manaus e Amazônia, Santa Marta e Tayrona, Leticia e Amazônia colombiana, Quito e Andes equatorianos, Cuenca e Sul do Equador, Arequipa e Colca, Huaraz e Cordilheira Branca, La Paz e Yungas, Valparaíso e vinhedos, Pucón e Lagos chilenos, Mendoza e Vale de Uco, Córdoba e Serras, Uluru e Outback, Darwin e Kakadu, Abel Tasman e Nelson, Florença e Toscana, Rügen e Báltico, Sylt e Frísia do Norte, Harz e Quedlinburg, Brno e Morávia, Pécs e Villány, Matera e Basilicata, Tropea e Calábria, Siracusa e Val di Noto, Cilento e Paestum, Gargano e Ilhas Tremiti, Trapani e Ilhas Égadi, Agrigento e Scala dei Turchi, Bérgamo e Franciacorta, Aosta e Gran Paradiso, Maremma e Argentario, Merano e Vale Venosta, Viterbo e Civita di Bagnoregio, Appenzell e St. Gallen, Vale Verzasca e Maggia, Aletsch e Valais, Graz e Estíria, Caríntia e Wörthersee, Grossglockner e Hohe Tauern, Bled e Bohinj, Maribor e Ptuj, Bergen e fiordes, Nice e Mônaco, Estocolmo e arquipélago, Évora e Alentejo, Normandia e Mont Saint-Michel, Sintra e Cascais, Minho e Gerês, Setúbal e Arrábida, Ericeira e Mafra, Peniche e Berlengas, Aldeias do Xisto e Piódão, Marvão e Castelo de Vide, Bragança e Montesinho, Marselha e Calanques, Biarritz e País Basco francês, Dordogne e Périgord, Cannes e Antibes, La Rochelle e Ilha de Ré, Auvergne e vulcões, Lourdes e Gavarnie, Albi e Cordes-sur-Ciel, Nîmes e Pont du Gard, Arles e Alpilles, Rocamadour e vale do Lot, Gers e Armagnac, Giethoorn e Frísia, Brighton e Sete Irmãs, Dorset e Jurassic Coast, Snowdonia e Norte de Gales, Belfast e Calçada dos Gigantes, Glasgow e Loch Lomond, Porquerolles e Ilhas de Hyères, Évian e Lago Léman, Jura e Besançon, Grenoble e Vercors, Gorges du Tarn e Cévennes, Golfo do Morbihan e Carnac, Stavanger e Preikestolen, Ålesund e Geirangerfjord, Gotemburgo e costa oeste, Akureyri e Mývatn, Jökulsárlón e Skaftafell, Petra e Wadi Rum, Tbilisi e Cáucaso, Túnis e Sidi Bou Said, Martil e Tetuão, Durmitor e Montenegro interior, Cairo e Gizé, Merzouga e Saara, Agadir e Taghazout, Ouarzazate e Alto Atlas, Ifrane e Médio Atlas, Asilah e Larache, El Jadida e Oualidia, Tozeur e oásis de montanha, Kairouan e El Jem, Cluj e Apuseni, Pirin e Melnik, Zadar e Kornati, Šibenik e Krka, Budva e Sveti Stefan, Assuã e Abu Simbel, Alexandria e El Alamein, Hurghada e El Gouna, Amã e Jerash, Paros e Antiparos, Zagori e Epiro, Saint-Louis e Lompoul, Trabzon e Kaçkar, Batumi e Adjara, Cancún e Riviera Maya, Belize e Blue Hole, Toronto e Niágara, Mérida e Yucatán, Bahamas e Exumas, Yellowstone e Grand Teton, Santa Fe e Novo México, Puebla e Cholula, Guadalajara e Tequila, Turks e Caicos, Phuket e ilhas, Angkor e Siem Reap, Komodo e Flores, Sipadan e Bornéu, Paraíso Eslovaco e Spiš, Argel e Tipasa, Osaka e Nara, Hiroshima e Miyajima, Cork e Kinsale, Chișinău e vinícolas, Tara e Zlatibor, Jajce e Una, Skopje e Matka, Riad e Diriyah, Salalah e Dhofar, Bwindi e Queen Elizabeth, Guilin e Yangshuo, Lhasa e Tibete, Kampot e Kep, Saigon e Delta do Mekong, Skagen e Jutlândia, Kruger e Panorama Route, Banjul e rio Gâmbia, Abidjan e Assinie, Bunaken e Lembeh, Turku e arquipélago, Sigulda e Gauja, Sheki e Cáucaso azeri, Rishikesh e Haridwar, Charyn e Kolsai

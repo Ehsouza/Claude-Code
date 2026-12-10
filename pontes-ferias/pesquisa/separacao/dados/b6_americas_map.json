@@ -1,0 +1,177 @@
+{
+ "split": [
+  {
+   "old": "Miami e Florida Keys",
+   "primary": "Miami",
+   "parts": [
+    "Miami",
+    "Key West"
+   ]
+  },
+  {
+   "old": "Montreal e Quebec",
+   "primary": "Montreal",
+   "parts": [
+    "Montreal",
+    "Quebec"
+   ]
+  },
+  {
+   "old": "Antigua e Tikal",
+   "primary": "Antigua Guatemala",
+   "parts": [
+    "Antigua Guatemala",
+    "Tikal"
+   ]
+  },
+  {
+   "old": "Cidade do Panamá e San Blas",
+   "primary": "Cidade do Panamá",
+   "parts": [
+    "Cidade do Panamá",
+    "San Blas"
+   ]
+  },
+  {
+   "old": "Cozumel e cenotes",
+   "primary": "Cozumel",
+   "parts": [
+    "Cozumel",
+    "Cancún e Riviera Maya"
+   ]
+  },
+  {
+   "old": "Bonaire e Curaçao",
+   "primary": "Bonaire",
+   "parts": [
+    "Bonaire",
+    "Curaçao"
+   ]
+  },
+  {
+   "old": "Boston e Nova Inglaterra",
+   "primary": "Boston",
+   "parts": [
+    "Boston",
+    "White Mountains"
+   ]
+  },
+  {
+   "old": "Washington e Filadélfia",
+   "primary": "Washington",
+   "parts": [
+    "Washington",
+    "Filadélfia"
+   ]
+  },
+  {
+   "old": "Seattle e Pacífico Noroeste",
+   "primary": "Seattle",
+   "parts": [
+    "Seattle",
+    "Parque Nacional Olympic"
+   ]
+  },
+  {
+   "old": "Austin e San Antonio",
+   "primary": "Austin",
+   "parts": [
+    "Austin",
+    "San Antonio"
+   ]
+  },
+  {
+   "old": "Nashville e Memphis",
+   "primary": "Nashville",
+   "parts": [
+    "Nashville",
+    "Memphis"
+   ]
+  },
+  {
+   "old": "Las Vegas e Grand Canyon",
+   "primary": "Las Vegas",
+   "parts": [
+    "Las Vegas",
+    "Grand Canyon"
+   ]
+  },
+  {
+   "old": "Vancouver e Ilha de Vancouver",
+   "primary": "Vancouver",
+   "parts": [
+    "Vancouver",
+    "Victoria (Canadá)",
+    "Tofino"
+   ]
+  },
+  {
+   "old": "Los Cabos e La Paz",
+   "primary": "Los Cabos",
+   "parts": [
+    "Los Cabos",
+    "La Paz (México)"
+   ]
+  },
+  {
+   "old": "Guadalupe e Martinica",
+   "primary": "Guadalupe",
+   "parts": [
+    "Guadalupe",
+    "Martinica"
+   ]
+  },
+  {
+   "old": "Charleston e Savannah",
+   "primary": "Charleston",
+   "parts": [
+    "Charleston",
+    "Savannah"
+   ]
+  },
+  {
+   "old": "Maine e Acadia",
+   "primary": "Acadia",
+   "parts": [
+    "Acadia",
+    "Portland (Maine)"
+   ]
+  },
+  {
+   "old": "Puerto Vallarta e Sayulita",
+   "primary": "Puerto Vallarta",
+   "parts": [
+    "Puerto Vallarta",
+    "Sayulita"
+   ]
+  },
+  {
+   "old": "Guanajuato e San Miguel de Allende",
+   "primary": "Guanajuato",
+   "parts": [
+    "Guanajuato",
+    "San Miguel de Allende"
+   ]
+  },
+  {
+   "old": "Trinidad e Viñales",
+   "primary": "Trinidad (Cuba)",
+   "parts": [
+    "Trinidad (Cuba)",
+    "Viñales"
+   ]
+  }
+ ],
+ "keep": [
+  "Cancún e Riviera Maya",
+  "Belize e Blue Hole",
+  "Toronto e Niágara",
+  "Mérida e Yucatán",
+  "Bahamas e Exumas",
+  "Yellowstone e Grand Teton",
+  "Santa Fe e Novo México",
+  "Puebla e Cholula",
+  "Guadalajara e Tequila",
+  "Turks e Caicos"
+ ]
+}

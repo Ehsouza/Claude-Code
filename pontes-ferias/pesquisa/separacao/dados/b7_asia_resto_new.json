@@ -1,0 +1,6306 @@
+[
+ {
+  "name": "Tóquio",
+  "country": "Japão",
+  "lat": 35.68,
+  "lon": 139.69,
+  "fh": 14,
+  "tags": "c",
+  "hi": [
+   10,
+   10,
+   14,
+   19,
+   23,
+   26,
+   30,
+   31,
+   27,
+   22,
+   17,
+   12
+  ],
+  "rain": [
+   5,
+   6,
+   10,
+   10,
+   10,
+   12,
+   12,
+   8,
+   11,
+   9,
+   7,
+   4
+  ],
+  "blurb": "Neon de Shinjuku, templos de Asakusa e a melhor comida do mundo; sakura no fim de março.",
+  "risk": [],
+  "iata": "NRT",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "tokyo tokio toquio edo toquio e kyoto seul e toquio",
+  "guide": {
+   "sobre": "Tóquio é uma metrópole enorme e organizada, com bairros que vão do neon de Shinjuku a ruas de templos e casas baixas. Cada bairro parece uma cidade diferente, e come-se muito bem em qualquer canto, do balcão de ramen ao sushi.",
+   "fazer": [
+    "Shibuya e Shinjuku: cruzamento famoso, mirante Shibuya Sky e vielas do Omoide Yokocho",
+    "Senso-ji em Asakusa: templo mais antigo de Tóquio e a rua Nakamise",
+    "Meiji Jingu e Harajuku: santuário na floresta e a rua Takeshita",
+    "Yanaka: bairro antigo que escapou da guerra, com cemitério e lojinhas",
+    "teamLab Planets e Odaiba: arte digital imersiva e baía à noite",
+    "Kamakura: Grande Buda e templos à beira-mar, bate-volta de 1h"
+   ],
+   "comer": [
+    "Ramen: caldo de porco, missô ou shoyu, em balcões com máquina de tíquete",
+    "Sushi no balcão: peixe fresco do mercado de Toyosu",
+    "Yakitori: espetinhos de frango na brasa sob os trilhos de Yurakucho"
+   ],
+   "dias": "4 a 5 dias: um por região (Shinjuku e Shibuya, Asakusa e Ueno, Harajuku e Omotesando, Ginza e baía) e um bate-volta a Kamakura ou Nikko.",
+   "base": "Shinjuku ou Shibuya, pela conexão de trens; Asakusa para algo mais tranquilo e barato.",
+   "mover": "Metrô e trens JR com Suica ou Pasmo no celular; do aeroporto de Narita, Narita Express ou Skyliner em 1h. Haneda fica mais perto do centro.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado, mas a sinalização é bilíngue.",
+   "fuso": 7,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Evitem o metrô entre 8h e 9h30, quando lota de verdade. Reservem restaurantes de sushi e o teamLab com semanas de antecedência pelo site ou pelo hotel.",
+   "wiki": [
+    "Tóquio"
+   ]
+  }
+ },
+ {
+  "name": "Kyoto",
+  "country": "Japão",
+  "lat": 35.01,
+  "lon": 135.77,
+  "fh": 15,
+  "tags": "c",
+  "hi": [
+   9,
+   10,
+   14,
+   20,
+   25,
+   28,
+   32,
+   34,
+   29,
+   23,
+   17,
+   12
+  ],
+  "rain": [
+   6,
+   7,
+   10,
+   10,
+   10,
+   13,
+   12,
+   8,
+   11,
+   8,
+   7,
+   6
+  ],
+  "blurb": "Antiga capital com 1.600 templos, Fushimi Inari, bambuzal de Arashiyama e gueixas em Gion.",
+  "risk": [],
+  "iata": "KIX",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "quioto kioto kyoto",
+  "guide": {
+   "sobre": "Kyoto foi a capital imperial do Japão por mais de mil anos e concentra templos, jardins zen e ruas de casas de madeira. É a cidade para ver o Japão tradicional, de chá, gueixas e santuários.",
+   "fazer": [
+    "Fushimi Inari: milhares de portais vermelhos pela montanha, melhor antes das 8h",
+    "Arashiyama: bosque de bambu, templo Tenryu-ji e macacos de Iwatayama",
+    "Kinkaku-ji: pavilhão dourado sobre o lago",
+    "Gion e Higashiyama: ruelas de Ninenzaka, Kiyomizu-dera e gueixas ao entardecer",
+    "Nara: cervos soltos e o Grande Buda do Todai-ji, bate-volta de 45 min"
+   ],
+   "comer": [
+    "Kaiseki: refeição de vários pratos pequenos da estação",
+    "Yudofu: tofu cozido em caldo, perto dos templos",
+    "Matcha: chá verde em pó de Uji, também em doces e sorvete"
+   ],
+   "dias": "3 a 4 dias: um no leste (Higashiyama e Gion), um no oeste (Arashiyama e Kinkaku-ji), Fushimi Inari cedo e um bate-volta a Nara.",
+   "base": "Perto da estação de Kyoto, pelo trem, ou em Higashiyama e Gion para ficar a pé dos templos.",
+   "mover": "Ônibus e metrô com cartão ICOCA; bicicleta funciona bem. Do aeroporto de Kansai, trem Haruka em 75 min; de Tóquio, shinkansen em 2h15.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado, mas a sinalização é bilíngue.",
+   "fuso": 7,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Os ônibus lotam: combinem metrô e trem JR e comecem às 7h nos pontos famosos. Em Gion é proibido fotografar gueixas nas vielas privadas, com multa.",
+   "wiki": [
+    "Quioto"
+   ]
+  }
+ },
+ {
+  "name": "Hanói",
+  "country": "Vietnã",
+  "lat": 21.03,
+  "lon": 105.85,
+  "fh": 15,
+  "tags": "c",
+  "hi": [
+   20,
+   21,
+   23,
+   28,
+   32,
+   33,
+   33,
+   32,
+   31,
+   29,
+   26,
+   22
+  ],
+  "rain": [
+   8,
+   11,
+   15,
+   13,
+   14,
+   14,
+   16,
+   17,
+   13,
+   9,
+   6,
+   4
+  ],
+  "blurb": "Old Quarter caótico, lagos, comida de rua e bate-volta a Ninh Binh; outono é a melhor época.",
+  "risk": [],
+  "iata": "HAN",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "hanoi ha noi hanoi e ha long",
+  "guide": {
+   "sobre": "Hanói, capital do Vietnã, tem um bairro antigo caótico de ruas por ofício, lagos arborizados e comida de rua por toda parte. É a base para conhecer o norte do país, de Ninh Binh à baía de Ha Long.",
+   "fazer": [
+    "Old Quarter: ruas por ofício, cafés e a Train Street",
+    "Lago Hoan Kiem: centro da cidade, fechado a carros no fim de semana",
+    "Templo da Literatura: primeira universidade do país, do século XI",
+    "Mausoléu de Ho Chi Minh e Pagode de Um Pilar",
+    "Ninh Binh: arrozais e rochedos por rio, de barco a remo em Tam Coc ou Trang An"
+   ],
+   "comer": [
+    "Phở: sopa de macarrão de arroz com carne",
+    "Bún chả: porco grelhado com macarrão e ervas",
+    "Cà phê trứng: café com creme de gema batida"
+   ],
+   "dias": "3 a 4 dias: dois em Hanói entre o Old Quarter e os monumentos, e um ou dois em Ninh Binh, de bate-volta ou com uma noite.",
+   "base": "Old Quarter ou arredores do lago Hoan Kiem, para fazer tudo a pé.",
+   "mover": "Grab na cidade e a pé no centro; transfer ou ônibus de turismo para Ninh Binh (2h).",
+   "moeda": "Dong vietnamita (VND)",
+   "lingua": "Vietnamita; inglês limitado fora do turismo.",
+   "fuso": 5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Europeus têm isenção de visto de 45 dias; brasileiros pedem e-Visa online. Para atravessar a rua, andem devagar e constante: as motos desviam.",
+   "wiki": [
+    "Hanói"
+   ]
+  }
+ },
+ {
+  "name": "Baía de Ha Long",
+  "country": "Vietnã",
+  "lat": 20.91,
+  "lon": 107.18,
+  "fh": 15,
+  "tags": "pn",
+  "hi": [
+   20,
+   20,
+   22,
+   26,
+   30,
+   31,
+   32,
+   31,
+   30,
+   28,
+   25,
+   22
+  ],
+  "rain": [
+   6,
+   9,
+   12,
+   11,
+   13,
+   16,
+   18,
+   19,
+   14,
+   9,
+   5,
+   4
+  ],
+  "blurb": "Milhares de ilhas calcárias saindo do mar: cruzeiro com noite a bordo, caiaque e grutas.",
+  "risk": [
+   7,
+   8,
+   9
+  ],
+  "iata": "HAN",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "ha long bay halong vinh ha long lan ha cat ba",
+  "guide": {
+   "sobre": "A baía de Ha Long, patrimônio da UNESCO, tem quase 2 mil ilhas e rochedos de calcário saindo de água verde. A vizinha baía de Lan Ha e a ilha de Cat Ba têm a mesma paisagem com menos barcos.",
+   "fazer": [
+    "Cruzeiro de uma ou duas noites: navegar entre as ilhas e dormir a bordo",
+    "Caiaque em Lan Ha: lagoas escondidas e vilas flutuantes",
+    "Gruta Sung Sot: uma das maiores cavernas da baía",
+    "Ilha Ti Top: subida ao mirante e praia",
+    "Ilha de Cat Ba: parque nacional, trilhas e praias"
+   ],
+   "comer": [
+    "Chả mực: bolinho de lula frita, especialidade de Ha Long",
+    "Frutos do mar a bordo: camarão, lula e peixe no vapor",
+    "Bánh cuốn: crepe de arroz no vapor com carne"
+   ],
+   "dias": "2 a 3 dias: cruzeiro de duas noites, ou uma noite a bordo e outra em Cat Ba.",
+   "base": "A bordo de um cruzeiro, ou na cidade de Cat Ba para fazer passeios de barco por conta.",
+   "mover": "Voo a Hanói e transfer de 2h30 pela autoestrada até Ha Long ou Tuan Chau; os cruzeiros incluem o transfer.",
+   "moeda": "Dong vietnamita (VND)",
+   "lingua": "Vietnamita; inglês nos cruzeiros.",
+   "fuso": 5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Prefiram cruzeiros que navegam por Lan Ha ou Bai Tu Long, menos lotados. De julho a setembro tufões cancelam saídas: deixem margem antes do voo de volta.",
+   "wiki": [
+    "Baía de Ha Long"
+   ]
+  }
+ },
+ {
+  "name": "Seul",
+  "country": "Coreia do Sul",
+  "lat": 37.57,
+  "lon": 126.98,
+  "fh": 13,
+  "tags": "c",
+  "hi": [
+   2,
+   5,
+   11,
+   18,
+   23,
+   27,
+   29,
+   30,
+   26,
+   20,
+   12,
+   4
+  ],
+  "rain": [
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   16,
+   14,
+   8,
+   5,
+   7,
+   5
+  ],
+  "blurb": "Palácios Joseon, vilas hanok, K-pop e churrasco coreano; primavera e outono são ideais.",
+  "risk": [
+   7
+  ],
+  "iata": "ICN",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "seoul seul e toquio",
+  "guide": {
+   "sobre": "Seul mistura palácios da dinastia Joseon, bairros de casas tradicionais e uma cidade ultramoderna de cafés, compras e vida noturna. É limpa, segura e funciona muito bem para uma primeira viagem à Ásia.",
+   "fazer": [
+    "Gyeongbokgung: palácio real, grátis para quem usa hanbok",
+    "Bukchon: vila de casas tradicionais hanok entre palácios",
+    "Changdeokgung e Jardim Secreto: palácio com jardim em visita guiada",
+    "Myeongdong e Gwangjang: comida de rua e mercado tradicional",
+    "N Seoul Tower e Namsan: vista da cidade ao pôr do sol",
+    "DMZ: zona desmilitarizada na fronteira com a Coreia do Norte, em excursão"
+   ],
+   "comer": [
+    "Samgyeopsal: barriga de porco grelhada na mesa",
+    "Bibimbap: arroz com legumes, ovo e pasta de pimenta",
+    "Tteokbokki: bolinho de arroz em molho picante, nas barracas"
+   ],
+   "dias": "4 a 5 dias: palácios e Bukchon, Myeongdong e Namsan, Hongdae e Gangnam, e um dia para a DMZ.",
+   "base": "Myeongdong ou Jongno, perto dos palácios; Hongdae para vida noturna.",
+   "mover": "Metrô excelente com cartão T-money; do aeroporto de Incheon, trem AREX em 45 min.",
+   "moeda": "Won sul-coreano (KRW)",
+   "lingua": "Coreano; inglês limitado, mas o transporte é sinalizado em inglês.",
+   "fuso": 7,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O Google Maps não traça rotas a pé nem de carro na Coreia: usem Naver Map ou KakaoMap. Confiram se o K-ETA é exigido em 2027.",
+   "wiki": [
+    "Seul"
+   ]
+  }
+ },
+ {
+  "name": "Sarajevo",
+  "country": "Bósnia e Herzegovina",
+  "lat": 43.86,
+  "lon": 18.41,
+  "fh": 4,
+  "tags": "co",
+  "hi": [
+   4,
+   6,
+   11,
+   16,
+   21,
+   24,
+   27,
+   27,
+   22,
+   17,
+   10,
+   5
+  ],
+  "rain": [
+   11,
+   10,
+   10,
+   12,
+   12,
+   11,
+   8,
+   7,
+   8,
+   9,
+   11,
+   12
+  ],
+  "blurb": "Bazar otomano, cafés bósnios e a história do cerco numa capital entre montanhas.",
+  "risk": [],
+  "iata": "SJJ",
+  "price": 200,
+  "eclipse": [
+   "p",
+   62,
+   0,
+   "11:20",
+   58
+  ],
+  "alias": "sarajevo sarajevo e mostar",
+  "guide": {
+   "sobre": "Sarajevo é uma capital pequena num vale, onde mesquitas, igrejas ortodoxas e católicas e uma sinagoga ficam a poucos metros. O bazar otomano, a arquitetura austro-húngara e as marcas do cerco dos anos 1990 contam a história da cidade.",
+   "fazer": [
+    "Baščaršija: bazar otomano com oficinas de cobre e o sebilj",
+    "Mesquita Gazi Husrev-beg: a principal mesquita otomana dos Bálcãs",
+    "Ponte Latina: onde foi assassinado Francisco Ferdinando em 1914",
+    "Túnel da Esperança: túnel do cerco, hoje museu perto do aeroporto",
+    "Monte Trebević: teleférico até a pista de bobsled olímpica abandonada"
+   ],
+   "comer": [
+    "Ćevapi: linguicinhas grelhadas no pão somun",
+    "Burek: torta de massa folhada com carne",
+    "Café bósnio: servido em džezva com cubo de açúcar"
+   ],
+   "dias": "3 dias: centro histórico, um dia sobre o cerco e a guerra, e Trebević; dá para somar um bate-volta a Mostar.",
+   "base": "Baščaršija ou a rua Ferhadija, tudo a pé.",
+   "mover": "A pé no centro e bonde; táxi do aeroporto em 20 min. Voos de Barcelona com conexão em Viena, Istambul ou Zagreb.",
+   "moeda": "Marco conversível (BAM)",
+   "lingua": "Bósnio; inglês funciona bem entre os jovens e no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Façam o tour do cerco com um guia local que viveu a guerra: muda a visita. Não saiam das trilhas marcadas nas montanhas, ainda há minas em áreas rurais.",
+   "wiki": [
+    "Sarajevo"
+   ]
+  }
+ },
+ {
+  "name": "Mostar",
+  "country": "Bósnia e Herzegovina",
+  "lat": 43.34,
+  "lon": 17.81,
+  "fh": 2.3,
+  "tags": "cno",
+  "hi": [
+   10,
+   12,
+   16,
+   20,
+   25,
+   30,
+   34,
+   34,
+   28,
+   22,
+   15,
+   11
+  ],
+  "rain": [
+   11,
+   11,
+   11,
+   12,
+   10,
+   7,
+   4,
+   5,
+   7,
+   10,
+   13,
+   13
+  ],
+  "blurb": "A ponte Stari Most sobre o rio Neretva, cachoeiras de Kravica e o mosteiro de Blagaj.",
+  "risk": [],
+  "iata": "DBV",
+  "price": 150,
+  "eclipse": [
+   "p",
+   64,
+   0,
+   "11:19",
+   58
+  ],
+  "alias": "mostar stari most",
+  "guide": {
+   "sobre": "Mostar é uma cidade otomana às margens do rio Neretva, famosa pela ponte Stari Most, reconstruída depois da guerra. Em volta há cachoeiras, um mosteiro dervixe numa nascente e vilas de pedra.",
+   "fazer": [
+    "Stari Most: ponte do século XVI com saltos dos mergulhadores locais",
+    "Kujundžiluk: rua de pedra com bazar e oficinas",
+    "Blagaj: mosteiro dervixe na nascente do rio Buna",
+    "Cachoeiras de Kravica: piscinas naturais para nadar no verão",
+    "Počitelj: vila otomana fortificada sobre o Neretva"
+   ],
+   "comer": [
+    "Ćevapi: linguicinhas grelhadas com cebola e kajmak",
+    "Trout do Neretva: truta grelhada nos restaurantes do rio",
+    "Tufahija: maçã cozida recheada com nozes"
+   ],
+   "dias": "2 a 3 dias: um na cidade velha, um com Blagaj, Kravica e Počitelj.",
+   "base": "Cidade velha, perto da ponte; pensões familiares são baratas e simpáticas.",
+   "mover": "Voo a Dubrovnik e 2h30 de carro ou ônibus; trem panorâmico de Sarajevo em 2h. Carro ajuda para Kravica e Blagaj.",
+   "moeda": "Marco conversível (BAM)",
+   "lingua": "Bósnio e croata; inglês bom no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Vejam a ponte cedo ou no fim da tarde, quando os grupos de bate-volta de Dubrovnik já foram. Em julho e agosto passa de 35 °C: Kravica é o refresco.",
+   "wiki": [
+    "Mostar"
+   ]
+  }
+ },
+ {
+  "name": "Vilnius",
+  "country": "Lituânia",
+  "lat": 54.69,
+  "lon": 25.28,
+  "fh": 3.3,
+  "tags": "co",
+  "hi": [
+   -2,
+   -1,
+   4,
+   12,
+   18,
+   21,
+   23,
+   22,
+   17,
+   10,
+   4,
+   0
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   7,
+   8,
+   9,
+   9,
+   9,
+   9,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Cidade velha barroca, o bairro boêmio de Užupis e o castelo de Trakai numa ilha.",
+  "risk": [],
+  "iata": "VNO",
+  "price": 120,
+  "eclipse": [
+   "p",
+   20,
+   0,
+   "12:26",
+   51
+  ],
+  "alias": "vilnius wilno vilna vilnius e riga",
+  "guide": {
+   "sobre": "Vilnius tem uma das maiores cidades velhas barrocas da Europa, cheia de igrejas, pátios e ruas de pedra. É barata, tranquila e tem uma cena de cafés e arte bem viva.",
+   "fazer": [
+    "Cidade velha: rua Pilies, catedral e Portão da Aurora",
+    "Užupis: bairro boêmio com constituição própria pendurada na parede",
+    "Torre de Gediminas: mirante sobre os telhados",
+    "Museu das Vítimas do Genocídio: antiga sede da KGB",
+    "Castelo de Trakai: castelo de tijolo numa ilha, a 30 min"
+   ],
+   "comer": [
+    "Cepelinai: bolinhos de batata recheados com carne",
+    "Šaltibarščiai: sopa fria rosa de beterraba",
+    "Kibinai: pastel caraíta de Trakai"
+   ],
+   "dias": "3 dias: cidade velha e Užupis, museus e torre, e um bate-volta a Trakai.",
+   "base": "Cidade velha, tudo a pé.",
+   "mover": "A pé no centro; ônibus ou Bolt do aeroporto em 15 min; ônibus para Trakai.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Lituano (russo comum); inglês bom entre jovens.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "No inverno faz -10 °C com frequência: maio a setembro é a melhor época. A Feira de Kaziukas, no início de março, enche a cidade de artesanato.",
+   "wiki": [
+    "Vilnius"
+   ]
+  }
+ },
+ {
+  "name": "Riga",
+  "country": "Letônia",
+  "lat": 56.95,
+  "lon": 24.11,
+  "fh": 3.5,
+  "tags": "co",
+  "hi": [
+   -1,
+   -1,
+   3,
+   11,
+   17,
+   21,
+   23,
+   22,
+   17,
+   11,
+   4,
+   0
+  ],
+  "rain": [
+   10,
+   8,
+   8,
+   7,
+   7,
+   9,
+   9,
+   10,
+   10,
+   11,
+   11,
+   11
+  ],
+  "blurb": "Fachadas art nouveau, cidade velha hanseática e o mercado em hangares de zepelim.",
+  "risk": [],
+  "iata": "RIX",
+  "price": 120,
+  "eclipse": [
+   "p",
+   18,
+   0,
+   "12:25",
+   50
+  ],
+  "alias": "riga",
+  "guide": {
+   "sobre": "Riga é a maior cidade dos países bálticos, com uma cidade velha hanseática e a maior concentração de prédios art nouveau do mundo. O mercado central, a praia de Jūrmala e a vida noturna completam.",
+   "fazer": [
+    "Rua Alberta: fachadas art nouveau de Mikhail Eisenstein",
+    "Cidade velha: Casa dos Cabeças Pretas e catedral",
+    "Mercado Central: mercado em antigos hangares de zepelim",
+    "Igreja de São Pedro: elevador até a torre com vista",
+    "Jūrmala: praia e casas de madeira a 30 min de trem"
+   ],
+   "comer": [
+    "Pelēkie zirņi: ervilha cinza com bacon",
+    "Pão de centeio escuro e peixe defumado no mercado",
+    "Bálsamo negro de Riga: licor de ervas"
+   ],
+   "dias": "3 dias: cidade velha, art nouveau e mercado, e um dia em Jūrmala ou Sigulda.",
+   "base": "Cidade velha ou o bairro art nouveau, a pé de tudo.",
+   "mover": "A pé e bonde; ônibus 22 do aeroporto; trem para Jūrmala e Sigulda.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Letão (russo comum); inglês bom entre jovens.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Fujam das ruas de bares com hostess na cidade velha, conhecidas por contas abusivas. No solstício (Jāņi, 23 e 24 de junho) a cidade esvazia e o país vai para o campo.",
+   "wiki": [
+    "Riga"
+   ]
+  }
+ },
+ {
+  "name": "Tânger",
+  "country": "Marrocos",
+  "lat": 35.77,
+  "lon": -5.8,
+  "fh": 1.8,
+  "tags": "cp",
+  "hi": [
+   16,
+   17,
+   18,
+   20,
+   22,
+   25,
+   28,
+   29,
+   27,
+   23,
+   19,
+   17
+  ],
+  "rain": [
+   9,
+   9,
+   8,
+   7,
+   4,
+   1,
+   0,
+   0,
+   2,
+   6,
+   9,
+   10
+  ],
+  "blurb": "Kasbah sobre o estreito, cafés literários e o Cabo Espartel; porta de entrada do Marrocos.",
+  "risk": [],
+  "iata": "TNG",
+  "price": 110,
+  "eclipse": [
+   "t",
+   100,
+   294,
+   "09:47",
+   38
+  ],
+  "alias": "tangier tanger tanja tanger e tarifa",
+  "guide": {
+   "sobre": "Tânger é a cidade marroquina na boca do estreito de Gibraltar, com medina, kasbah e uma história de escritores e espiões. Hoje está renovada, com orla, marina e bate-voltas a Asilah e Chefchaouen.",
+   "fazer": [
+    "Kasbah de Tânger: museu e mirante sobre o estreito",
+    "Café Hafa: café em terraços sobre o mar desde 1921",
+    "Medina e Petit Socco: cafés e vielas da cidade velha",
+    "Cabo Espartel e Grutas de Hércules: farol e caverna a 20 min",
+    "Asilah: vila branca à beira-mar com murais, a 45 min de trem"
+   ],
+   "comer": [
+    "Bissara: sopa de fava com azeite e cominho",
+    "Tagine de peixe: com tomate, pimentão e azeitonas",
+    "Chá de menta: servido em toda a cidade"
+   ],
+   "dias": "3 a 4 dias: medina e kasbah, Cabo Espartel, e um bate-volta a Asilah ou Chefchaouen.",
+   "base": "Riad na kasbah ou na medina; hotéis modernos na orla.",
+   "mover": "A pé na medina e petit taxi na cidade; trem rápido Al Boraq a Rabat e Casablanca. Ferry para Tarifa em 1h.",
+   "moeda": "Dirham marroquino (MAD)",
+   "lingua": "Árabe e francês, muito espanhol; inglês razoável.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "No Ramadã, o Marrocos atrasa o relógio em 1h; confiram o horário do ferry no fuso certo. Recusem falsos guias no porto e na medina.",
+   "wiki": [
+    "Tânger"
+   ]
+  }
+ },
+ {
+  "name": "Tarifa",
+  "country": "Espanha",
+  "lat": 36.01,
+  "lon": -5.6,
+  "fh": 1.5,
+  "tags": "pn",
+  "hi": [
+   16,
+   16,
+   18,
+   19,
+   22,
+   25,
+   27,
+   28,
+   26,
+   22,
+   19,
+   17
+  ],
+  "rain": [
+   7,
+   6,
+   6,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   7,
+   8
+  ],
+  "blurb": "Ponta sul da Europa: kitesurf, praias selvagens de dunas, golfinhos e orcas no estreito.",
+  "risk": [],
+  "iata": "AGP",
+  "price": 70,
+  "eclipse": [
+   "t",
+   100,
+   280,
+   "10:47",
+   38
+  ],
+  "alias": "tarifa",
+  "guide": {
+   "sobre": "Tarifa é a cidade mais ao sul da Europa continental, com muralha mourisca, ruas brancas e a costa da África a 14 km. O vento constante fez dela a capital do kitesurf, e em volta há praias enormes e quase sem prédios.",
+   "fazer": [
+    "Praia de Bolonia: dunas e ruínas romanas de Baelo Claudia",
+    "Praia de Valdevaqueros: kitesurf e duna gigante",
+    "Observação de cetáceos: golfinhos, baleias-piloto e orcas no estreito",
+    "Isla de las Palomas: ponto onde se encontram Atlântico e Mediterrâneo",
+    "Vejer de la Frontera: vila branca no alto de um morro, a 30 min"
+   ],
+   "comer": [
+    "Atum de almadraba: atum vermelho pescado com redes antigas, na primavera",
+    "Tortillitas de camarones: panquecas crocantes de camarão",
+    "Pescaíto frito: peixes fritos da baía de Cádiz"
+   ],
+   "dias": "3 a 4 dias: um na cidade e Isla de las Palomas, praias de Valdevaqueros e Bolonia, um passeio de barco no estreito e Vejer.",
+   "base": "Centro histórico dentro da muralha, ou hotéis na estrada das praias (N-340).",
+   "mover": "Voo a Málaga ou Sevilha e 2h a 2h30 de carro; carro é quase indispensável. Ferry rápido para Tânger em 1h.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês bom no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O levante pode soprar dias seguidos e esvaziar as praias: nesses dias, vão a Vejer ou cruzem para Tânger. Agosto lota e encarece; junho e setembro são melhores.",
+   "wiki": [
+    "Tarifa"
+   ]
+  }
+ },
+ {
+  "name": "Alsácia",
+  "country": "França",
+  "lat": 48.08,
+  "lon": 7.36,
+  "fh": 1.5,
+  "tags": "cno",
+  "hi": [
+   4,
+   6,
+   11,
+   15,
+   20,
+   23,
+   26,
+   25,
+   21,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   9,
+   11,
+   10,
+   10,
+   9,
+   8,
+   9,
+   9,
+   10
+  ],
+  "blurb": "Casas enxaimel de Colmar e Strasbourg, Rota dos Vinhos e mercados de Natal famosos.",
+  "risk": [
+   11,
+   12
+  ],
+  "iata": "BSL",
+  "price": 90,
+  "eclipse": [
+   "p",
+   53,
+   0,
+   "11:06",
+   47
+  ],
+  "alias": "alsace elsass colmar strasbourg estrasburgo alsacia e floresta negra",
+  "guide": {
+   "sobre": "A Alsácia, na fronteira com a Alemanha, tem vilas de casas enxaimel coloridas, vinhedos de riesling e gewürztraminer e uma cozinha que mistura os dois países. Strasbourg e Colmar são as bases, e os mercados de Natal estão entre os mais famosos da Europa.",
+   "fazer": [
+    "Petite France: bairro de canais e casas enxaimel em Strasbourg",
+    "Catedral de Strasbourg: gótica, com relógio astronômico e torre",
+    "Colmar: Pequena Veneza e o Retábulo de Isenheim no Museu Unterlinden",
+    "Rota dos Vinhos: Riquewihr, Eguisheim e Kaysersberg, com degustações",
+    "Castelo do Haut-Koenigsbourg: fortaleza medieval sobre a planície"
+   ],
+   "comer": [
+    "Flammekueche: massa fina com creme, cebola e bacon",
+    "Choucroute: chucrute com salsichas e carnes",
+    "Kougelhopf: bolo alto de passas e amêndoas"
+   ],
+   "dias": "4 dias: um em Strasbourg, um em Colmar e dois pela Rota dos Vinhos e Haut-Koenigsbourg.",
+   "base": "Colmar, no meio da Rota dos Vinhos; Strasbourg para quem prefere cidade.",
+   "mover": "Voo a Basileia-Mulhouse e 45 min até Colmar; trens TER ligam Strasbourg, Colmar e Mulhouse. Carro para as vilas do vinho.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês e dialeto alsaciano; inglês bom no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "No Aeroporto de Basileia, saiam pelo lado francês para alugar carro mais barato. Nos mercados de Natal os hotéis esgotam e dobram de preço: reservem cedo ou vão em dia de semana.",
+   "wiki": [
+    "Alsácia"
+   ]
+  }
+ },
+ {
+  "name": "Floresta Negra",
+  "country": "Alemanha",
+  "lat": 47.99,
+  "lon": 7.85,
+  "fh": 1.5,
+  "tags": "no",
+  "hi": [
+   5,
+   7,
+   12,
+   16,
+   20,
+   24,
+   26,
+   25,
+   21,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   10,
+   12,
+   12,
+   11,
+   10,
+   8,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Freiburg, lagos de montanha, cachoeiras de Triberg, relógios cuco e trilhas na floresta.",
+  "risk": [],
+  "iata": "BSL",
+  "price": 90,
+  "eclipse": [
+   "p",
+   52,
+   0,
+   "11:06",
+   47
+  ],
+  "alias": "schwarzwald black forest freiburg",
+  "guide": {
+   "sobre": "A Floresta Negra é uma região de montanhas cobertas de pinheiros no sudoeste da Alemanha, com vilas de casas de madeira, lagos e cachoeiras. Freiburg, cidade universitária ensolarada, é a porta de entrada.",
+   "fazer": [
+    "Freiburg: catedral, mercado na praça e as canaletas Bächle nas ruas",
+    "Lago Titisee: passeio de barco e trilha em volta",
+    "Cachoeiras de Triberg: as mais altas da Alemanha e relógios cuco",
+    "Feldberg: ponto mais alto da região, com trilhas e vista dos Alpes",
+    "Gengenbach e Schiltach: vilas de enxaimel no vale do Kinzig"
+   ],
+   "comer": [
+    "Bolo Floresta Negra: chocolate, cereja e kirsch",
+    "Presunto da Floresta Negra: defumado e curado",
+    "Maultaschen: ravióli grande da Suábia em caldo"
+   ],
+   "dias": "4 dias: um em Freiburg, um entre Titisee e Feldberg, um em Triberg e um nas vilas do Kinzig.",
+   "base": "Freiburg, ou uma vila como Titisee-Neustadt ou Hinterzarten para ficar na floresta.",
+   "mover": "Voo a Basileia e 1h até Freiburg; trens regionais cobrem a região; carro para as vilas pequenas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Hotéis da região dão o cartão KONUS, com transporte público regional grátis. Rotas de trem como a Schwarzwaldbahn, de Offenburg a Triberg, já são passeio.",
+   "wiki": [
+    "Floresta Negra"
+   ]
+  }
+ },
+ {
+  "name": "Lago de Como",
+  "country": "Itália",
+  "lat": 45.99,
+  "lon": 9.26,
+  "fh": 1.5,
+  "tags": "nc",
+  "hi": [
+   7,
+   10,
+   14,
+   17,
+   22,
+   26,
+   29,
+   28,
+   23,
+   17,
+   11,
+   7
+  ],
+  "rain": [
+   6,
+   5,
+   7,
+   9,
+   11,
+   9,
+   7,
+   8,
+   7,
+   8,
+   8,
+   7
+  ],
+  "blurb": "Vilas de Bellagio e Varenna, jardins de villas sobre o lago e barcos entre as margens.",
+  "risk": [],
+  "iata": "MXP",
+  "price": 70,
+  "eclipse": [
+   "p",
+   61,
+   0,
+   "11:07",
+   49
+  ],
+  "alias": "lake como lago di como bellagio varenna lago de como e lugano",
+  "guide": {
+   "sobre": "O Lago de Como, entre montanhas ao norte de Milão, tem vilas coloridas à beira d'água e villas aristocráticas com jardins. O passeio é de barco, de uma vila para outra.",
+   "fazer": [
+    "Bellagio: vila na ponta do lago com ruas em escadaria",
+    "Varenna: vila colorida, Villa Monastero e o Castello di Vezio",
+    "Villa del Balbianello: jardins sobre o lago em Lenno",
+    "Villa Carlotta: jardins e esculturas de Canova em Tremezzo",
+    "Funicular Como-Brunate: vista sobre o lago e a cidade de Como"
+   ],
+   "comer": [
+    "Risotto al pesce persico: risoto com perca do lago",
+    "Missoltini: peixe do lago secado e grelhado",
+    "Polenta uncia: polenta com manteiga, alho e queijo"
+   ],
+   "dias": "3 a 4 dias: um em Como, dois na bacia central (Bellagio, Varenna, Tremezzo) e um para trilhas ou Lugano.",
+   "base": "Varenna ou Bellagio, no centro do lago; Como para preços melhores.",
+   "mover": "Voo a Milão e trem até Varenna ou Como em 1h; barcos e ferries entre as vilas; carro não compensa pelas estradas estreitas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês bom no turismo.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "O bilhete diário de barco da bacia central sai mais barato que trechos avulsos. De novembro a março muitos hotéis e villas fecham.",
+   "wiki": [
+    "Lago de Como"
+   ]
+  }
+ },
+ {
+  "name": "Lugano",
+  "country": "Suíça",
+  "lat": 46.0,
+  "lon": 8.95,
+  "fh": 1.5,
+  "tags": "cn",
+  "hi": [
+   7,
+   10,
+   14,
+   17,
+   21,
+   25,
+   28,
+   27,
+   23,
+   17,
+   11,
+   7
+  ],
+  "rain": [
+   5,
+   5,
+   7,
+   10,
+   13,
+   10,
+   8,
+   9,
+   7,
+   9,
+   8,
+   6
+  ],
+  "blurb": "Suíça italiana: lago entre montanhas, palmeiras, funiculares e vilas como Gandria e Morcote.",
+  "risk": [],
+  "iata": "MXP",
+  "price": 70,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:07",
+   49
+  ],
+  "alias": "lugano ticino tessin",
+  "guide": {
+   "sobre": "Lugano é a maior cidade do Ticino, a Suíça de língua italiana, com um lago entre montanhas, palmeiras e um centro de arcadas. Funiculares sobem a mirantes e barcos ligam vilas de pedra à beira d'água.",
+   "fazer": [
+    "Centro histórico: Via Nassa, Piazza della Riforma e o passeio à beira do lago",
+    "Monte Brè e Monte San Salvatore: funiculares com vista sobre o lago",
+    "Gandria: vila de pedra na encosta, com trilha do Sentiero dell'Olivo",
+    "Morcote: vila à beira d'água e o Parco Scherrer",
+    "LAC: centro cultural e museu de arte à beira do lago"
+   ],
+   "comer": [
+    "Polenta ticinese: polenta cremosa com queijo ou ensopado",
+    "Grotto: tavernas rústicas com embutidos e vinho merlot",
+    "Luganighetta: linguiça fina em espiral grelhada"
+   ],
+   "dias": "2 a 3 dias: centro e Monte Brè, Gandria de barco, e Morcote ou um bate-volta a Bellinzona.",
+   "base": "Centro de Lugano, perto do lago.",
+   "mover": "Voo a Milão Malpensa e 1h de ônibus ou trem; ônibus e barcos com o Ticino Ticket que os hotéis dão.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Italiano; inglês bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Os hotéis dão o Ticino Ticket, com transporte público regional grátis e descontos em funiculares. Usem cartão: quase tudo aceita e evita trocar francos.",
+   "wiki": [
+    "Lugano"
+   ]
+  }
+ },
+ {
+  "name": "Samarcanda",
+  "country": "Uzbequistão",
+  "lat": 39.65,
+  "lon": 66.96,
+  "fh": 7.5,
+  "tags": "co",
+  "hi": [
+   6,
+   9,
+   15,
+   22,
+   27,
+   33,
+   35,
+   33,
+   28,
+   21,
+   14,
+   8
+  ],
+  "rain": [
+   9,
+   9,
+   10,
+   9,
+   6,
+   2,
+   1,
+   0,
+   1,
+   4,
+   6,
+   8
+  ],
+  "blurb": "Registan, mausoléus azuis de Shah-i-Zinda e a herança de Tamerlão na Rota da Seda.",
+  "risk": [
+   7
+  ],
+  "iata": "SKD",
+  "price": 500,
+  "eclipse": [
+   "p",
+   5,
+   0,
+   "15:31",
+   47
+  ],
+  "alias": "samarkand samarqand samarcanda e bukhara",
+  "guide": {
+   "sobre": "Samarcanda foi a capital de Tamerlão e uma das grandes cidades da Rota da Seda, com madraças e mausoléus cobertos de azulejos azuis. É a cidade mais monumental da Ásia Central.",
+   "fazer": [
+    "Registan: praça com três madraças monumentais",
+    "Shah-i-Zinda: rua de mausoléus azuis",
+    "Gur-e-Amir: mausoléu de Tamerlão",
+    "Mesquita Bibi-Khanym e bazar Siab",
+    "Observatório de Ulugh Beg e a fábrica de papel de seda de Konigil"
+   ],
+   "comer": [
+    "Plov: arroz com cenoura, carne e grão-de-bico",
+    "Samsa: pastel assado no forno tandir",
+    "Pão de Samarcanda: pão redondo e decorado"
+   ],
+   "dias": "3 dias: Registan e Gur-e-Amir, Shah-i-Zinda e bazar, Ulugh Beg e Konigil; dá para somar um bate-volta a Shahrisabz.",
+   "base": "Perto do Registan ou da rua Tashkent, a pé dos monumentos.",
+   "mover": "Voos com conexão em Istambul ou Tashkent; trem rápido Afrosiyob de Tashkent em 2h e para Bukhara em 1h30; táxi Yandex barato na cidade.",
+   "moeda": "Som uzbeque (UZS)",
+   "lingua": "Uzbeque, tadjique e russo; inglês limitado fora do turismo.",
+   "fuso": 3,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Visitem o Registan também à noite, quando acendem as luzes. Julho e agosto passam de 35 °C: abril, maio, setembro e outubro são melhores.",
+   "wiki": [
+    "Samarcanda"
+   ]
+  }
+ },
+ {
+  "name": "Bukhara",
+  "country": "Uzbequistão",
+  "lat": 39.77,
+  "lon": 64.42,
+  "fh": 8,
+  "tags": "co",
+  "hi": [
+   6,
+   10,
+   17,
+   25,
+   31,
+   36,
+   38,
+   36,
+   30,
+   22,
+   14,
+   8
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   6,
+   4,
+   1,
+   0,
+   0,
+   0,
+   2,
+   4,
+   6
+  ],
+  "blurb": "Cidade-oásis da Rota da Seda, com minarete Kalon, madraças e casas de chá em volta de tanques.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "BHK",
+  "price": 500,
+  "eclipse": [
+   "p",
+   6,
+   0,
+   "15:30",
+   48
+  ],
+  "alias": "bukhara buxoro bucara",
+  "guide": {
+   "sobre": "Bukhara é a cidade mais preservada da Rota da Seda, com um centro histórico de barro cozido, mais de 140 monumentos e bazares cobertos ainda em uso. É mais tranquila e intimista que Samarcanda.",
+   "fazer": [
+    "Poi Kalon: minarete de 1127 e mesquita no centro da cidade",
+    "Lyabi-Hauz: praça com tanque e casas de chá",
+    "Ark: fortaleza dos emires de Bukhara",
+    "Mausoléu dos Samânidas: joia de tijolo do século X",
+    "Chor Minor e os bazares cobertos de ourives e tecelões"
+   ],
+   "comer": [
+    "Plov de Bukhara: versão com passas e grão-de-bico",
+    "Shashlik: espetos de carneiro no carvão",
+    "Chá verde com halva e frutas secas nas casas de chá"
+   ],
+   "dias": "2 a 3 dias: centro histórico a pé, Ark e Samânidas, e o palácio de verão Sitorai Mohi-Hosa.",
+   "base": "Pousadas em casas antigas perto de Lyabi-Hauz.",
+   "mover": "Voo com conexão em Istambul ou Tashkent; trem Afrosiyob de Samarcanda em 1h30. O centro é todo a pé.",
+   "moeda": "Som uzbeque (UZS)",
+   "lingua": "Uzbeque, tadjique e russo; inglês limitado fora do turismo.",
+   "fuso": 3,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Os trens Afrosiyob esgotam: comprem no site da Uzbekistan Railways assim que abrirem. No verão passa de 40 °C: visitem cedo e no fim da tarde.",
+   "wiki": [
+    "Bucara"
+   ]
+  }
+ },
+ {
+  "name": "Rimini",
+  "country": "Itália",
+  "lat": 44.06,
+  "lon": 12.57,
+  "fh": 1.7,
+  "tags": "pc",
+  "hi": [
+   9,
+   10,
+   14,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   20,
+   14,
+   10
+  ],
+  "rain": [
+   6,
+   6,
+   6,
+   7,
+   7,
+   5,
+   4,
+   4,
+   5,
+   6,
+   7,
+   7
+  ],
+  "blurb": "Riviera do Adriático com praias organizadas, centro romano e San Marino a 30 minutos.",
+  "risk": [],
+  "iata": "BLQ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:08",
+   50
+  ],
+  "alias": "rimini san marino e rimini",
+  "guide": {
+   "sobre": "Rimini é a principal cidade da Riviera Romagnola, com 15 km de praias organizadas, vida noturna e um centro histórico romano. É a cidade de Fellini e base para San Marino e as vilas medievais das colinas.",
+   "fazer": [
+    "Ponte de Tibério e Arco de Augusto: monumentos romanos ainda em uso",
+    "Templo Malatestiano: catedral renascentista de Alberti",
+    "Borgo San Giuliano: bairro de pescadores com murais de Fellini",
+    "Praia de Marina Centro: espreguiçadeiras, bagni e passeio",
+    "San Marino e San Leo: república no monte e fortaleza a 30 min"
+   ],
+   "comer": [
+    "Piadina romagnola: pão achatado com presunto, squacquerone e rúcula",
+    "Brodetto: ensopado de peixe do Adriático",
+    "Passatelli: massa de pão e parmesão em caldo"
+   ],
+   "dias": "3 a 4 dias: centro histórico, dois de praia e um bate-volta a San Marino ou Santarcangelo.",
+   "base": "Marina Centro, perto da praia e do centro; Borgo San Giuliano para algo mais charmoso.",
+   "mover": "Voo a Bolonha e 1h de trem; bicicleta e ônibus na orla; ônibus direto a San Marino.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em agosto Rimini lota de turistas italianos: prefiram junho ou setembro. Os bagni cobram espreguiçadeira e guarda-sol; há trechos de praia livre perto do porto.",
+   "wiki": [
+    "Rimini"
+   ]
+  }
+ },
+ {
+  "name": "San Marino",
+  "country": "San Marino",
+  "lat": 43.94,
+  "lon": 12.45,
+  "fh": 1.8,
+  "tags": "co",
+  "hi": [
+   6,
+   7,
+   11,
+   15,
+   20,
+   24,
+   28,
+   28,
+   23,
+   17,
+   11,
+   7
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   8,
+   8,
+   6,
+   4,
+   5,
+   6,
+   7,
+   8,
+   8
+  ],
+  "blurb": "República mais antiga do mundo, com três torres no Monte Titano e vista até o Adriático.",
+  "risk": [],
+  "iata": "BLQ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:08",
+   50
+  ],
+  "alias": "san marino sammarinese monte titano",
+  "guide": {
+   "sobre": "San Marino é uma república independente de 61 km² dentro da Itália, com a cidade medieval no alto do Monte Titano e três torres na crista. Dá para ver o Adriático e os Apeninos do mesmo mirante.",
+   "fazer": [
+    "Três Torres do Monte Titano: Guaita, Cesta e Montale, ligadas por caminho na crista",
+    "Palazzo Pubblico: troca da guarda e o pequeno parlamento",
+    "Carimbo de San Marino no passaporte: no posto de turismo, por poucos euros",
+    "Basílica de San Marino e as muralhas da cidade velha",
+    "San Leo: fortaleza no alto de um rochedo, a 30 min"
+   ],
+   "comer": [
+    "Torta Tre Monti: bolacha em camadas com chocolate",
+    "Piadina: pão achatado da Romagna recheado",
+    "Vinho Sangiovese de San Marino nas tabernas"
+   ],
+   "dias": "2 dias: um na cidade e nas torres, outro em San Leo e Santarcangelo; dá para somar praia em Rimini.",
+   "base": "Dentro da cidade velha, para ver o pôr do sol e a cidade vazia à noite.",
+   "mover": "Voo a Bolonha, trem a Rimini e ônibus de 45 min até San Marino; teleférico de Borgo Maggiore até a cidade.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Não há controle de fronteira com a Itália, mas San Marino não é oficialmente Schengen. Os grupos de excursão chegam entre 10h e 16h: durmam lá para ver a cidade tranquila.",
+   "wiki": [
+    "San Marino"
+   ]
+  }
+ },
+ {
+  "name": "Prizren",
+  "country": "Kosovo",
+  "lat": 42.21,
+  "lon": 20.74,
+  "fh": 4.5,
+  "tags": "co",
+  "hi": [
+   5,
+   8,
+   13,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   19,
+   12,
+   6
+  ],
+  "rain": [
+   10,
+   10,
+   10,
+   11,
+   12,
+   9,
+   6,
+   5,
+   6,
+   8,
+   11,
+   12
+  ],
+  "blurb": "Cidade otomana com ponte de pedra, mesquitas e fortaleza sobre o rio, entre montanhas.",
+  "risk": [],
+  "iata": "PRN",
+  "price": 160,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:22",
+   57
+  ],
+  "alias": "prizren prizreni prizren e pristina",
+  "guide": {
+   "sobre": "Prizren é a cidade mais bonita do Kosovo, com ponte de pedra, mesquitas otomanas, igrejas ortodoxas e uma fortaleza no morro sobre o rio Bistrica. É barata, acolhedora e recebe em agosto o festival de documentários Dokufest.",
+   "fazer": [
+    "Fortaleza de Prizren: subida curta com vista da cidade inteira",
+    "Ponte de pedra e mesquita de Sinan Paxá no centro",
+    "Igreja de Nossa Senhora de Ljeviš: afrescos do século XIV, patrimônio da UNESCO",
+    "Hammam de Gazi Mehmed Paxá e o bazar",
+    "Mosteiro de Visoki Dečani: afrescos medievais, a 1h30"
+   ],
+   "comer": [
+    "Flija: camadas de massa assadas lentamente sob brasa",
+    "Qebapa: rolinhos de carne grelhada com pão",
+    "Tavë Prizreni: carne com legumes ao forno"
+   ],
+   "dias": "2 a 3 dias: centro e fortaleza, igrejas e hammam, e um bate-volta a Dečani ou ao vale de Rugova.",
+   "base": "Centro histórico, perto da ponte de pedra.",
+   "mover": "Voo a Pristina com conexão e 1h30 de ônibus ou carro; o centro é todo a pé.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Albanês, turco e sérvio; inglês bom entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Espanha não reconhece Kosovo, mas espanhóis e brasileiros entram com passaporte. Quem chega por Pristina não deve seguir direto para a Sérvia: a fronteira pode recusar a entrada.",
+   "wiki": [
+    "Prizren"
+   ]
+  }
+ },
+ {
+  "name": "Pristina",
+  "country": "Kosovo",
+  "lat": 42.66,
+  "lon": 21.17,
+  "fh": 4.5,
+  "tags": "co",
+  "hi": [
+   3,
+   6,
+   11,
+   17,
+   22,
+   26,
+   29,
+   29,
+   25,
+   18,
+   11,
+   5
+  ],
+  "rain": [
+   10,
+   10,
+   10,
+   11,
+   12,
+   10,
+   7,
+   6,
+   7,
+   8,
+   11,
+   12
+  ],
+  "blurb": "Capital mais jovem da Europa: cafés cheios, arquitetura brutalista e mosteiros ao redor.",
+  "risk": [],
+  "iata": "PRN",
+  "price": 160,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:22",
+   57
+  ],
+  "alias": "pristina prishtina prishtine",
+  "guide": {
+   "sobre": "Pristina é a capital do Kosovo, um dos países mais jovens da Europa, com população muito jovem, cafés por toda parte e uma arquitetura iugoslava curiosa. É base para mosteiros sérvios, cavernas e para Prizren.",
+   "fazer": [
+    "Biblioteca Nacional: prédio de cúpulas e grades de metal",
+    "Monumento Newborn e o bulevar Madre Teresa",
+    "Bazar velho e Mesquita Imperial (Xhamia e Mbretit)",
+    "Mosteiro de Gračanica: igreja sérvia do século XIV, UNESCO",
+    "Caverna de Gadime: caverna de mármore com estalactites, a 30 min"
+   ],
+   "comer": [
+    "Flija: camadas de massa assadas lentamente sob brasa",
+    "Pite: torta de massa folhada com queijo ou espinafre",
+    "Macchiato: o café é uma instituição, servido em toda esquina"
+   ],
+   "dias": "2 dias: centro e museus, e um bate-volta a Gračanica e Gadime; com mais tempo, sigam para Prizren.",
+   "base": "Centro, perto do bulevar Madre Teresa.",
+   "mover": "Voo com conexão em Viena, Istambul ou Zurique; táxi do aeroporto em 20 min; ônibus para Prizren e Peja.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Albanês e sérvio; inglês bom entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Espanha não reconhece Kosovo, mas espanhóis e brasileiros entram com passaporte. Não sigam de Pristina direto para a Sérvia: a fronteira sérvia pode recusar quem entrou pelo Kosovo.",
+   "wiki": [
+    "Pristina"
+   ]
+  }
+ },
+ {
+  "name": "São Tomé",
+  "country": "São Tomé e Príncipe",
+  "lat": 0.34,
+  "lon": 6.73,
+  "fh": 8.5,
+  "tags": "pno",
+  "hi": [
+   30,
+   31,
+   31,
+   31,
+   30,
+   28,
+   28,
+   28,
+   29,
+   30,
+   30,
+   30
+  ],
+  "rain": [
+   8,
+   10,
+   13,
+   14,
+   11,
+   2,
+   1,
+   1,
+   5,
+   15,
+   16,
+   11
+  ],
+  "blurb": "Roças de cacau, floresta vulcânica com o Pico Cão Grande e praias quase vazias no Equador.",
+  "risk": [],
+  "iata": "TMS",
+  "price": 750,
+  "eclipse": [
+   "p",
+   45,
+   0,
+   "09:55",
+   45
+  ],
+  "alias": "sao tome sao tome e principe",
+  "guide": {
+   "sobre": "São Tomé é a ilha maior do país, com floresta vulcânica, antigas roças de cacau e café e praias de coqueiros quase sem turistas. Fala-se português e o ritmo é o do leve-leve.",
+   "fazer": [
+    "Roça Agostinho Neto e Roça Monte Café: antigas fazendas de cacau e café",
+    "Pico Cão Grande: agulha vulcânica de 300 m no meio da floresta",
+    "Ilhéu das Rolas: marco da linha do Equador e praias",
+    "Cidade de São Tomé: centro colonial e o chocolate de Claudio Corallo",
+    "Lagoa Azul e Praia Jalé: snorkel no norte e desova de tartarugas no sul"
+   ],
+   "comer": [
+    "Calulu: cozido de peixe ou frango com folhas e óleo de palma",
+    "Peixe grelhado com banana-pão e matabala",
+    "Chocolate local: de cacau das roças, entre os melhores do mundo"
+   ],
+   "dias": "5 a 6 dias: capital e roças do norte, um dia no sul com Cão Grande, e duas noites no Ilhéu das Rolas ou numa praia.",
+   "base": "Cidade de São Tomé e uma roça-hotel ou ecolodge no sul.",
+   "mover": "Voos via Lisboa (TAP, STP Airways); carro com motorista ou aluguel 4x4, estradas lentas no sul.",
+   "moeda": "Dobra (STN); euro aceito",
+   "lingua": "Português; inglês pouco falado.",
+   "fuso": -1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Brasileiros e portugueses não precisam de visto para estadas curtas; outros conferem o e-Visa. Levem euros em dinheiro: cartões quase não funcionam.",
+   "wiki": [
+    "São Tomé (ilha)"
+   ]
+  }
+ },
+ {
+  "name": "Ilha do Príncipe",
+  "country": "São Tomé e Príncipe",
+  "lat": 1.62,
+  "lon": 7.4,
+  "fh": 10,
+  "tags": "pno",
+  "hi": [
+   30,
+   30,
+   30,
+   30,
+   29,
+   28,
+   27,
+   27,
+   28,
+   29,
+   29,
+   29
+  ],
+  "rain": [
+   10,
+   11,
+   14,
+   15,
+   12,
+   4,
+   2,
+   3,
+   8,
+   17,
+   17,
+   12
+  ],
+  "blurb": "Reserva da Biosfera com praias de filme, floresta intacta e roças de cacau em meio à mata.",
+  "risk": [],
+  "iata": "PCP",
+  "price": 900,
+  "eclipse": [
+   "p",
+   44,
+   0,
+   "09:55",
+   46
+  ],
+  "alias": "principe principe island ilha do principe",
+  "guide": {
+   "sobre": "Príncipe é a ilha menor e mais selvagem do país, coberta de floresta e reconhecida como Reserva da Biosfera pela UNESCO. Tem poucas estradas, praias de areia dourada e uma única cidadezinha, Santo António.",
+   "fazer": [
+    "Praia Banana: a enseada de coqueiros mais fotografada do país",
+    "Roça Sundy: onde Eddington comprovou a relatividade no eclipse de 1919",
+    "Pico do Príncipe: floresta e picos vulcânicos de barco pela costa sul",
+    "Santo António: a menor capital provincial, de casas coloniais",
+    "Praia Boi e observação de tartarugas na época de desova"
+   ],
+   "comer": [
+    "Calulu: cozido de peixe com folhas e óleo de palma",
+    "Búzio do mato: caracol grande cozido",
+    "Chocolate e café de roça"
+   ],
+   "dias": "4 a 5 dias: praias do norte, Roça Sundy, um passeio de barco pela costa sul e trilhas.",
+   "base": "Ecolodges como os de Bom Bom e Sundy, ou pousadas em Santo António.",
+   "mover": "Voo de 35 min a partir de São Tomé (STP Airways); 4x4 e barco na ilha.",
+   "moeda": "Dobra (STN); euro aceito",
+   "lingua": "Português; inglês nos lodges.",
+   "fuso": -1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Os voos entre as ilhas são poucos e mudam de horário: deixem uma noite de folga em São Tomé antes da volta. De junho a setembro é a estação seca.",
+   "wiki": [
+    "Ilha do Príncipe"
+   ]
+  }
+ },
+ {
+  "name": "Hong Kong",
+  "country": "Hong Kong, RAE da China",
+  "lat": 22.3,
+  "lon": 114.17,
+  "fh": 13.5,
+  "tags": "c",
+  "hi": [
+   19,
+   19,
+   22,
+   25,
+   29,
+   31,
+   32,
+   32,
+   31,
+   28,
+   24,
+   20
+  ],
+  "rain": [
+   5,
+   8,
+   10,
+   11,
+   14,
+   18,
+   17,
+   16,
+   14,
+   7,
+   5,
+   4
+  ],
+  "blurb": "Arranha-céus sobre o porto, dim sum, trilhas no mato e ilhas a minutos de barco.",
+  "risk": [
+   7,
+   8,
+   9
+  ],
+  "iata": "HKG",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "hong kong hongkong hk hong kong e macau",
+  "guide": {
+   "sobre": "Hong Kong junta arranha-céus em volta do Victoria Harbour, mercados cantoneses e uma natureza surpreendente: 40% do território é parque. A comida, de dim sum a restaurantes com estrela, é motivo da viagem.",
+   "fazer": [
+    "Victoria Peak: subir de Peak Tram e descer pela trilha até o centro",
+    "Star Ferry: travessia do porto e o show Symphony of Lights",
+    "Mong Kok: Ladies' Market, mercado de peixes e mercado de flores",
+    "Ilha de Lantau: Big Buddha e mosteiro Po Lin pelo teleférico Ngong Ping",
+    "Dragon's Back: trilha de cume com vista para praias, até Shek O"
+   ],
+   "comer": [
+    "Dim sum: har gow e siu mai num salão tradicional de chá",
+    "Char siu: porco assado cantonês com arroz",
+    "Pão de abacaxi com manteiga: num cha chaan teng"
+   ],
+   "dias": "4 dias: ilha de Hong Kong e o Peak, Kowloon e mercados, Lantau, e um dia de trilha ou um bate-volta a Macau.",
+   "base": "Central ou Sheung Wan na ilha; Tsim Sha Tsui em Kowloon.",
+   "mover": "Metrô MTR e Star Ferry com cartão Octopus; Airport Express até o centro em 24 min.",
+   "moeda": "Dólar de Hong Kong (HKD)",
+   "lingua": "Cantonês e inglês; inglês bom.",
+   "fuso": 6.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Brasileiros e espanhóis entram sem visto. De julho a setembro há tufões: com sinal T8 tudo fecha, então deixem um dia de folga.",
+   "wiki": [
+    "Hong Kong"
+   ]
+  }
+ },
+ {
+  "name": "Macau",
+  "country": "Macau, RAE da China",
+  "lat": 22.19,
+  "lon": 113.54,
+  "fh": 14.5,
+  "tags": "co",
+  "hi": [
+   19,
+   19,
+   22,
+   25,
+   29,
+   31,
+   32,
+   32,
+   31,
+   28,
+   24,
+   20
+  ],
+  "rain": [
+   5,
+   8,
+   10,
+   11,
+   14,
+   18,
+   17,
+   16,
+   14,
+   7,
+   5,
+   4
+  ],
+  "blurb": "Calçadas portuguesas, igrejas e pastéis de nata ao lado dos cassinos gigantes do Cotai.",
+  "risk": [
+   7,
+   8,
+   9
+  ],
+  "iata": "HKG",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "macau macao aomen",
+  "guide": {
+   "sobre": "Macau foi colônia portuguesa até 1999 e mantém calçadas, igrejas, azulejos e placas em português ao lado de templos chineses. Do outro lado, o Cotai tem os maiores cassinos e resorts do mundo.",
+   "fazer": [
+    "Ruínas de São Paulo: fachada da igreja jesuíta do século XVII",
+    "Largo do Senado: praça de calçada portuguesa e Santa Casa",
+    "Templo de A-Má: o templo mais antigo, que deu nome à cidade",
+    "Vila de Coloane: igreja, vielas e o pastel de nata da Lord Stow's",
+    "Taipa e Cotai: casas-museu, rua do Cunha e os resorts com shows"
+   ],
+   "comer": [
+    "Pastel de nata: herança portuguesa, quente e caramelizado",
+    "Minchi: carne picada com batata e ovo, prato macaense",
+    "Porco chop bun: sanduíche de bife de porco"
+   ],
+   "dias": "2 a 3 dias: centro histórico, Taipa e Coloane, e uma noite no Cotai.",
+   "base": "Centro histórico perto do Largo do Senado, ou um resort no Cotai.",
+   "mover": "Voo a Hong Kong e ferry TurboJET ou ônibus pela ponte HZMB em 1h; ônibus gratuitos dos cassinos ligam tudo.",
+   "moeda": "Pataca (MOP); dólar de Hong Kong aceito",
+   "lingua": "Cantonês e português; inglês mais fraco que em Hong Kong.",
+   "fuso": 6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Os ônibus gratuitos dos hotéis-cassino são o jeito mais barato de circular. Evitem a Golden Week chinesa (1 a 7 de outubro), quando a cidade lota.",
+   "wiki": [
+    "Macau"
+   ]
+  }
+ },
+ {
+  "name": "Kuala Lumpur",
+  "country": "Malásia",
+  "lat": 3.14,
+  "lon": 101.69,
+  "fh": 15,
+  "tags": "c",
+  "hi": [
+   32,
+   33,
+   33,
+   33,
+   33,
+   33,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32
+  ],
+  "rain": [
+   12,
+   13,
+   16,
+   18,
+   14,
+   10,
+   11,
+   12,
+   14,
+   18,
+   20,
+   16
+  ],
+  "blurb": "Torres Petronas, Batu Caves e comida malaia, chinesa e indiana numa capital barata.",
+  "risk": [],
+  "iata": "KUL",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "kuala lumpur kl kuala lumpur e langkawi",
+  "guide": {
+   "sobre": "Kuala Lumpur é uma capital moderna e barata, onde convivem bairros malaios, chineses e indianos, cada um com sua comida. As Torres Petronas e as Batu Caves são os cartões-postais.",
+   "fazer": [
+    "Torres Petronas: skybridge e o parque KLCC à noite",
+    "Batu Caves: templo hindu numa caverna com escadaria colorida",
+    "Jalan Alor e Petaling Street: comida de rua e mercado chinês",
+    "Mesquita Nacional e Museu de Arte Islâmica",
+    "KL Forest Eco Park: passarela suspensa na floresta no meio da cidade"
+   ],
+   "comer": [
+    "Nasi lemak: arroz no leite de coco com sambal, amendoim e anchova",
+    "Roti canai: pão folhado com curry, do café da manhã mamak",
+    "Satay: espetinhos grelhados com molho de amendoim"
+   ],
+   "dias": "3 dias: centro e Petronas, Batu Caves e Little India, e um bate-volta a Malaca ou às Cameron Highlands.",
+   "base": "Bukit Bintang ou KLCC.",
+   "mover": "Metrô e monotrilho com cartão Touch 'n Go; KLIA Ekspres do aeroporto em 28 min; Grab barato.",
+   "moeda": "Ringgit malaio (MYR)",
+   "lingua": "Malaio; inglês muito difundido.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Chove quase todo fim de tarde, com temporais curtos: planejem passeios ao ar livre de manhã. Em mesquitas e templos, ombros e joelhos cobertos.",
+   "wiki": [
+    "Kuala Lumpur"
+   ]
+  }
+ },
+ {
+  "name": "Langkawi",
+  "country": "Malásia",
+  "lat": 6.35,
+  "lon": 99.8,
+  "fh": 17,
+  "tags": "pn",
+  "hi": [
+   32,
+   33,
+   34,
+   33,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   4,
+   4,
+   8,
+   13,
+   16,
+   15,
+   16,
+   17,
+   20,
+   22,
+   16,
+   8
+  ],
+  "blurb": "Ilha tropical duty-free com praias, teleférico sobre a floresta e mangues de águias.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "LGK",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "langkawi pulau langkawi",
+  "guide": {
+   "sobre": "Langkawi é um arquipélago de 99 ilhas no mar de Andamão, com praias de areia branca, floresta tropical e mangues, e é zona livre de impostos. É mais tranquila e barata que as ilhas tailandesas vizinhas.",
+   "fazer": [
+    "Langkawi Sky Bridge: teleférico e ponte suspensa sobre a floresta",
+    "Kilim Geoforest Park: passeio de barco pelos mangues e águias",
+    "Praia de Cenang e Tanjung Rhu: areia branca e pôr do sol",
+    "Island hopping: Lago da Donzela Grávida em Dayang Bunting",
+    "Cachoeira Telaga Tujuh: sete piscinas naturais na montanha"
+   ],
+   "comer": [
+    "Nasi lemak: arroz no leite de coco com sambal",
+    "Laksa de Langkawi: sopa de peixe com macarrão de arroz",
+    "Peixe grelhado no mercado noturno"
+   ],
+   "dias": "4 a 5 dias: praias de Cenang e Tanjung Rhu, Sky Bridge, Kilim e um dia de island hopping.",
+   "base": "Pantai Cenang para restaurantes; Tanjung Rhu ou Datai para resorts tranquilos.",
+   "mover": "Voo direto de Kuala Lumpur ou Singapura; carro ou scooter alugado na ilha, ou Grab.",
+   "moeda": "Ringgit malaio (MYR)",
+   "lingua": "Malaio; inglês muito difundido.",
+   "fuso": 6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A melhor época é de novembro a abril; setembro e outubro são os meses mais chuvosos. Cerveja e chocolate são baratos por ser duty-free.",
+   "wiki": [
+    "Langkawi"
+   ]
+  }
+ },
+ {
+  "name": "Katmandu",
+  "country": "Nepal",
+  "lat": 27.7,
+  "lon": 85.32,
+  "fh": 12,
+  "tags": "c",
+  "hi": [
+   19,
+   21,
+   25,
+   28,
+   29,
+   29,
+   28,
+   28,
+   28,
+   27,
+   23,
+   20
+  ],
+  "rain": [
+   1,
+   3,
+   4,
+   7,
+   13,
+   21,
+   27,
+   26,
+   17,
+   5,
+   1,
+   1
+  ],
+  "blurb": "Praças de templos newar, stupas tibetanas e cidades medievais no vale aos pés do Himalaia.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "KTM",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "kathmandu catmandu katmandu e pokhara",
+  "guide": {
+   "sobre": "O vale de Katmandu reúne três antigas cidades-reino, Katmandu, Patan e Bhaktapur, com sete sítios da UNESCO em poucos quilômetros. Templos hindus, stupas budistas e ruas caóticas fazem dele a porta do Nepal.",
+   "fazer": [
+    "Durbar Square de Patan: palácios e templos newar mais bem conservados",
+    "Boudhanath: grande stupa tibetana com voltas ao entardecer",
+    "Bhaktapur: cidade medieval de tijolo e oficinas de cerâmica",
+    "Swayambhunath: templo dos macacos sobre a cidade",
+    "Pashupatinath: templo hindu e cremações à beira do rio Bagmati"
+   ],
+   "comer": [
+    "Momo: pastéis no vapor recheados de carne ou legumes",
+    "Dal bhat: arroz, lentilha e curry, servido à vontade",
+    "Yomari: bolinho newar de arroz recheado de melaço"
+   ],
+   "dias": "3 a 4 dias: Katmandu e Swayambhu, Patan, Bhaktapur com noite lá, e Boudhanath; voo panorâmico do Everest opcional.",
+   "base": "Thamel para viajantes, ou Patan para algo mais calmo.",
+   "mover": "Táxi ou motorista contratado; as distâncias no vale são curtas mas o trânsito é lento. Voos com conexão no Golfo.",
+   "moeda": "Rupia nepalesa (NPR)",
+   "lingua": "Nepali; inglês bom no turismo.",
+   "fuso": 4.25,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O visto sai na chegada, pago em dólares. Outubro, novembro, março e abril têm céu limpo; na monção as montanhas somem.",
+   "wiki": [
+    "Catmandu"
+   ]
+  }
+ },
+ {
+  "name": "Pokhara",
+  "country": "Nepal",
+  "lat": 28.21,
+  "lon": 83.99,
+  "fh": 14,
+  "tags": "no",
+  "hi": [
+   20,
+   22,
+   26,
+   29,
+   30,
+   30,
+   29,
+   30,
+   29,
+   27,
+   24,
+   21
+  ],
+  "rain": [
+   2,
+   4,
+   5,
+   9,
+   15,
+   23,
+   28,
+   28,
+   20,
+   6,
+   1,
+   1
+  ],
+  "blurb": "Lago Phewa sob os picos do Annapurna, parapente e porta dos trekkings mais famosos do Nepal.",
+  "risk": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "iata": "PKR",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "pokhara",
+  "guide": {
+   "sobre": "Pokhara é uma cidade tranquila à beira do lago Phewa, com os picos do Annapurna e o Machapuchare a 30 km. É o ponto de partida para os trekkings de Poon Hill e do Annapurna e capital do parapente no Nepal.",
+   "fazer": [
+    "Sarangkot: nascer do sol sobre Annapurna e Machapuchare",
+    "Lago Phewa: barco a remo até o templo Tal Barahi",
+    "Parapente de Sarangkot: voo duplo sobre o lago",
+    "Pagode da Paz Mundial: stupa branca com vista do lago e das montanhas",
+    "Poon Hill: trekking de 3 a 4 dias com vista do Himalaia"
+   ],
+   "comer": [
+    "Thakali: versão completa do dal bhat das montanhas",
+    "Momo: pastéis no vapor",
+    "Peixe do lago frito nos restaurantes de Lakeside"
+   ],
+   "dias": "4 a 5 dias: dois na cidade com Sarangkot e parapente, e um trekking curto de 3 dias a Poon Hill ou Australian Camp.",
+   "base": "Lakeside, à beira do lago Phewa.",
+   "mover": "Voo de 25 min de Katmandu ou 7h de ônibus turístico; táxi e bicicleta na cidade.",
+   "moeda": "Rupia nepalesa (NPR)",
+   "lingua": "Nepali; inglês bom no turismo.",
+   "fuso": 4.25,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Os trekkings exigem licença ACAP, emitida em Pokhara ou Katmandu. Sentem do lado direito no voo de Katmandu para ver as montanhas.",
+   "wiki": [
+    "Pokhara"
+   ]
+  }
+ },
+ {
+  "name": "Bangkok",
+  "country": "Tailândia",
+  "lat": 13.75,
+  "lon": 100.5,
+  "fh": 14,
+  "tags": "c",
+  "hi": [
+   32,
+   33,
+   34,
+   35,
+   34,
+   33,
+   33,
+   32,
+   32,
+   32,
+   32,
+   31
+  ],
+  "rain": [
+   2,
+   3,
+   4,
+   6,
+   15,
+   16,
+   18,
+   20,
+   21,
+   15,
+   5,
+   1
+  ],
+  "blurb": "Templos dourados, Grande Palácio, mercados, rooftops e a melhor comida de rua da Ásia.",
+  "risk": [],
+  "iata": "BKK",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bangkok banguecoque krung thep bangkok e chiang mai",
+  "guide": {
+   "sobre": "Bangkok é uma capital enorme e intensa, com templos dourados à beira do rio Chao Phraya, mercados, rooftops e comida de rua a qualquer hora. É barata, fácil e a porta de entrada da Tailândia.",
+   "fazer": [
+    "Grande Palácio e Wat Pho: palácio real e o buda reclinado",
+    "Wat Arun: templo à beira do rio ao pôr do sol",
+    "Chatuchak: mercado de fim de semana com milhares de bancas",
+    "Chinatown (Yaowarat): comida de rua à noite",
+    "Ayutthaya: ruínas da antiga capital, bate-volta de 1h30"
+   ],
+   "comer": [
+    "Pad kra pao: carne salteada com manjericão sagrado e ovo frito",
+    "Tom yum goong: sopa picante e azeda de camarão",
+    "Mango sticky rice: arroz glutinoso com manga e leite de coco"
+   ],
+   "dias": "3 a 4 dias: templos da cidade velha, Chinatown e rio, mercados e shoppings, e um bate-volta a Ayutthaya.",
+   "base": "Sukhumvit perto do BTS, ou à beira do rio para ver os templos de barco.",
+   "mover": "BTS e metrô MRT, barcos expressos no rio e Grab; Airport Rail Link do aeroporto.",
+   "moeda": "Baht tailandês (THB)",
+   "lingua": "Tailandês; inglês razoável no turismo.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Novembro a fevereiro é a melhor época. Desconfiem de quem diz que o Grande Palácio está fechado e oferece tuk-tuk: é golpe para lojas de joias.",
+   "wiki": [
+    "Banguecoque"
+   ]
+  }
+ },
+ {
+  "name": "Chiang Mai",
+  "country": "Tailândia",
+  "lat": 18.79,
+  "lon": 98.98,
+  "fh": 16,
+  "tags": "cn",
+  "hi": [
+   29,
+   32,
+   35,
+   36,
+   34,
+   32,
+   31,
+   31,
+   31,
+   31,
+   30,
+   28
+  ],
+  "rain": [
+   1,
+   1,
+   2,
+   6,
+   14,
+   16,
+   19,
+   21,
+   16,
+   9,
+   3,
+   1
+  ],
+  "blurb": "Cidade murada com 300 templos, montanhas verdes, santuário de elefantes e o khao soi.",
+  "risk": [
+   3
+  ],
+  "iata": "CNX",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "chiang mai chiangmai",
+  "guide": {
+   "sobre": "Chiang Mai é a capital cultural do norte da Tailândia, uma cidade murada cercada de fosso com mais de 300 templos e montanhas verdes em volta. É mais tranquila que Bangkok e ótima para cursos de culinária, mercados e natureza.",
+   "fazer": [
+    "Doi Suthep: templo dourado no monte acima da cidade",
+    "Cidade velha: Wat Chedi Luang, Wat Phra Singh e o fosso",
+    "Elephant Nature Park: santuário ético de elefantes",
+    "Mercado noturno de domingo: a rua Ratchadamnoen vira feira",
+    "Doi Inthanon: montanha mais alta do país, com cachoeiras e pagodes"
+   ],
+   "comer": [
+    "Khao soi: sopa de curry com macarrão crocante",
+    "Sai ua: linguiça de porco com ervas do norte",
+    "Nam prik noom: pasta de pimenta verde grelhada com legumes"
+   ],
+   "dias": "4 dias: cidade velha e templos, Doi Suthep, um dia de elefantes ou curso de culinária, e Doi Inthanon.",
+   "base": "Cidade velha, dentro do fosso, ou Nimmanhaemin para cafés e bares.",
+   "mover": "Voo de Bangkok em 1h10 ou trem noturno; songthaew vermelho, Grab ou scooter na cidade.",
+   "moeda": "Baht tailandês (THB)",
+   "lingua": "Tailandês; inglês razoável no turismo.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Março e abril têm fumaça das queimadas e ar ruim: venham de novembro a fevereiro. Em novembro, o festival Yi Peng solta milhares de lanternas.",
+   "wiki": [
+    "Chiang Mai"
+   ]
+  }
+ },
+ {
+  "name": "Hoi An",
+  "country": "Vietnã",
+  "lat": 15.88,
+  "lon": 108.33,
+  "fh": 16,
+  "tags": "cp",
+  "hi": [
+   25,
+   26,
+   28,
+   31,
+   33,
+   34,
+   34,
+   34,
+   32,
+   29,
+   27,
+   25
+  ],
+  "rain": [
+   10,
+   5,
+   4,
+   4,
+   6,
+   6,
+   6,
+   8,
+   13,
+   18,
+   19,
+   15
+  ],
+  "blurb": "Cidade antiga de lanternas e casas de comerciantes, praia de An Bang e alfaiates sob medida.",
+  "risk": [
+   10,
+   11
+  ],
+  "iata": "DAD",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "hoi an hoian hoi an e hue",
+  "guide": {
+   "sobre": "Hoi An foi um porto comercial dos séculos XV a XIX e mantém casas de comerciantes chineses e japoneses, iluminadas por lanternas à noite. Tem praias a 10 minutos e é a cidade dos alfaiates.",
+   "fazer": [
+    "Cidade antiga: Ponte Japonesa, casas de comerciantes e lanternas no rio à noite",
+    "An Bang: praia a 10 min de bicicleta",
+    "My Son: ruínas de templos cham na selva",
+    "Vila de Tra Que: hortas e aula de culinária",
+    "Montanhas de Mármore e Ba Na Hills, perto de Da Nang"
+   ],
+   "comer": [
+    "Cao lau: macarrão grosso com porco e ervas, só de Hoi An",
+    "Banh mi Phuong: o sanduíche mais famoso da cidade",
+    "White rose: bolinhos de camarão em massa de arroz"
+   ],
+   "dias": "3 a 4 dias: cidade antiga, praia de An Bang, My Son e um dia de bicicleta pelos arrozais.",
+   "base": "Perto da cidade antiga, ou em An Bang para ficar na praia.",
+   "mover": "Voo a Da Nang e 40 min de carro; bicicleta e Grab em Hoi An.",
+   "moeda": "Dong vietnamita (VND)",
+   "lingua": "Vietnamita; inglês razoável no turismo.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Venham de fevereiro a maio: de outubro a dezembro chove muito e a cidade antiga alaga. Peçam roupa sob medida no primeiro dia para dar tempo de ajustar.",
+   "wiki": [
+    "Hội An"
+   ]
+  }
+ },
+ {
+  "name": "Hue",
+  "country": "Vietnã",
+  "lat": 16.46,
+  "lon": 107.59,
+  "fh": 16.5,
+  "tags": "co",
+  "hi": [
+   24,
+   25,
+   28,
+   31,
+   34,
+   35,
+   35,
+   34,
+   32,
+   29,
+   26,
+   23
+  ],
+  "rain": [
+   15,
+   10,
+   8,
+   7,
+   9,
+   7,
+   7,
+   9,
+   14,
+   20,
+   21,
+   19
+  ],
+  "blurb": "Antiga capital imperial com cidadela, túmulos dos imperadores e pagodes à beira do Rio dos Perfumes.",
+  "risk": [
+   10,
+   11
+  ],
+  "iata": "HUI",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "hue",
+  "guide": {
+   "sobre": "Hue foi a capital da dinastia Nguyen até 1945, com uma cidadela murada, túmulos imperiais e pagodes à beira do Rio dos Perfumes. É mais tranquila e menos turística que Hoi An.",
+   "fazer": [
+    "Cidadela de Hue: Cidade Púrpura Proibida e muralhas",
+    "Túmulos de Tu Duc, Minh Mang e Khai Dinh: mausoléus imperiais nos arredores",
+    "Pagode Thien Mu: torre de sete andares sobre o rio",
+    "Barco no Rio dos Perfumes ao fim da tarde",
+    "Passo Hai Van: estrada costeira de moto ou carro até Da Nang"
+   ],
+   "comer": [
+    "Bun bo Hue: sopa picante de macarrão com carne e capim-limão",
+    "Banh khoai: panqueca crocante com camarão",
+    "Com hen: arroz com mariscos"
+   ],
+   "dias": "2 a 3 dias: cidadela, túmulos de bicicleta ou moto, e a viagem pelo Passo Hai Van.",
+   "base": "Margem sul do rio, perto da rua Le Loi.",
+   "mover": "Voo doméstico de Hanói ou Saigon; trem ou carro pelo Passo Hai Van de Da Nang (2h30); bicicleta e Grab na cidade.",
+   "moeda": "Dong vietnamita (VND)",
+   "lingua": "Vietnamita; inglês limitado fora do turismo.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Façam o trajeto Hue-Hoi An de carro com parada no Passo Hai Van em vez do ônibus. Outubro e novembro trazem enchentes.",
+   "wiki": [
+    "Huế"
+   ]
+  }
+ },
+ {
+  "name": "Takayama",
+  "country": "Japão",
+  "lat": 36.15,
+  "lon": 137.25,
+  "fh": 16,
+  "tags": "cno",
+  "hi": [
+   3,
+   4,
+   9,
+   17,
+   22,
+   25,
+   29,
+   30,
+   25,
+   19,
+   12,
+   6
+  ],
+  "rain": [
+   12,
+   11,
+   12,
+   11,
+   11,
+   14,
+   14,
+   11,
+   12,
+   9,
+   10,
+   12
+  ],
+  "blurb": "Cidade de casas de madeira nos Alpes japoneses, mercados matinais, saquê e Shirakawa-go perto.",
+  "risk": [],
+  "iata": "NGO",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "takayama hida takayama e kanazawa",
+  "guide": {
+   "sobre": "Takayama é uma cidade nos Alpes japoneses com ruas de casas de madeira do período Edo, destilarias de saquê e mercados à beira do rio. É a base para a vila de Shirakawa-go e o vale de Kamikochi.",
+   "fazer": [
+    "Sanmachi Suji: ruas de madeira e degustação de saquê",
+    "Mercado matinal de Miyagawa: barracas à beira do rio",
+    "Hida no Sato: museu a céu aberto de casas de fazenda",
+    "Shirakawa-go: casas gassho-zukuri e mirante de Shiroyama, a 50 min",
+    "Kamikochi ou Shinhotaka: vale alpino e teleférico com vista dos picos"
+   ],
+   "comer": [
+    "Carne Hida: wagyu grelhado ou em sushi no espeto",
+    "Hoba miso: missô grelhado numa folha de magnólia",
+    "Ramen de Takayama: caldo de shoyu leve"
+   ],
+   "dias": "3 dias: centro e mercados, Shirakawa-go, e Kamikochi ou Shinhotaka.",
+   "base": "Ryokan perto do centro antigo, com banho onsen.",
+   "mover": "Voo a Nagoya ou Osaka e trem Hida de 2h30; ônibus para Shirakawa-go e Kanazawa.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado fora de hotéis e estações, mas sinalização bilíngue.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Reservem o ônibus de Shirakawa-go com antecedência, sobretudo nas iluminações de inverno. Kamikochi só abre de abril a novembro.",
+   "wiki": [
+    "Takayama",
+    "Shirakawa-go"
+   ]
+  }
+ },
+ {
+  "name": "Kanazawa",
+  "country": "Japão",
+  "lat": 36.56,
+  "lon": 136.65,
+  "fh": 15,
+  "tags": "c",
+  "hi": [
+   7,
+   8,
+   12,
+   18,
+   23,
+   26,
+   30,
+   32,
+   27,
+   21,
+   15,
+   10
+  ],
+  "rain": [
+   22,
+   18,
+   16,
+   12,
+   11,
+   12,
+   13,
+   9,
+   13,
+   14,
+   18,
+   22
+  ],
+  "blurb": "Um dos jardins mais bonitos do Japão, bairros de gueixas, castelo e peixe fresco do mar do Japão.",
+  "risk": [],
+  "iata": "KIX",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "kanazawa",
+  "guide": {
+   "sobre": "Kanazawa foi uma das cidades mais ricas do Japão feudal e escapou dos bombardeios, preservando bairros de samurais e de gueixas. Tem o jardim Kenroku-en, artesanato em folha de ouro e ótimos frutos do mar.",
+   "fazer": [
+    "Kenroku-en: jardim clássico ao lado do castelo",
+    "Higashi Chaya: bairro de casas de chá de gueixas",
+    "Nagamachi: casas e muros de barro do bairro dos samurais",
+    "Museu de Arte Contemporânea do Século XXI: a piscina de Leandro Erlich",
+    "Mercado Omicho: peixes, caranguejos e tigelas de frutos do mar"
+   ],
+   "comer": [
+    "Kaisendon: tigela de peixe do mar do Japão no mercado Omicho",
+    "Jibuni: pato cozido com farinha e legumes",
+    "Sorvete com folha de ouro: em Higashi Chaya"
+   ],
+   "dias": "2 a 3 dias: Kenroku-en e castelo, bairros de gueixas e samurais, e museu; dá para seguir a Shirakawa-go.",
+   "base": "Perto da estação ou do bairro de Korinbo.",
+   "mover": "Shinkansen de Tóquio em 2h30 ou trem de Osaka e Kyoto em cerca de 2h30; ônibus Loop na cidade.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado fora de hotéis e estações, mas sinalização bilíngue.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Kanazawa é das cidades mais chuvosas do Japão: levem guarda-chuva. A temporada de caranguejo kani vai de novembro a março.",
+   "wiki": [
+    "Kanazawa"
+   ]
+  }
+ },
+ {
+  "name": "Hakone",
+  "country": "Japão",
+  "lat": 35.23,
+  "lon": 139.11,
+  "fh": 14,
+  "tags": "no",
+  "hi": [
+   7,
+   8,
+   11,
+   16,
+   20,
+   22,
+   26,
+   27,
+   23,
+   18,
+   14,
+   9
+  ],
+  "rain": [
+   5,
+   7,
+   12,
+   11,
+   11,
+   15,
+   14,
+   11,
+   14,
+   11,
+   8,
+   5
+  ],
+  "blurb": "Onsens e ryokans nas montanhas, lago Ashi com vista do Fuji e museu ao ar livre, a 1h30 de Tóquio.",
+  "risk": [],
+  "iata": "HND",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "hakone hakone e nikko",
+  "guide": {
+   "sobre": "Hakone é uma região de montanhas vulcânicas com fontes termais a 1h30 de Tóquio, famosa pelos ryokans com onsen e pela vista do Monte Fuji sobre o lago Ashi. Um circuito de trens, teleféricos e barcos liga tudo.",
+   "fazer": [
+    "Circuito de Hakone: trem de montanha, teleférico sobre Owakudani e barco no lago Ashi",
+    "Museu ao Ar Livre: esculturas e um pavilhão Picasso",
+    "Santuário de Hakone: portal vermelho dentro do lago",
+    "Museu Pola: arte impressionista na floresta",
+    "Kawaguchiko: pagoda Chureito com o Fuji ao fundo, combinável"
+   ],
+   "comer": [
+    "Kaiseki de ryokan: jantar em vários pratos servido no quarto",
+    "Ovos pretos de Owakudani: cozidos nas fontes sulfurosas",
+    "Soba feita à mão: macarrão de trigo-sarraceno"
+   ],
+   "dias": "2 a 3 dias: uma volta completa no circuito, museus, e pelo menos uma noite num ryokan com onsen.",
+   "base": "Ryokan em Gora ou Hakone-Yumoto, ou à beira do lago Ashi.",
+   "mover": "Romancecar de Shinjuku em 85 min; o Hakone Free Pass cobre trens, teleférico, barcos e ônibus.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado fora de hotéis e estações, mas sinalização bilíngue.",
+   "fuso": 7.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O Fuji se esconde em nuvens a maior parte do verão: as chances são maiores de novembro a fevereiro, de manhã cedo. Nos onsens, tatuagem pode ser barrada: procurem banhos privativos.",
+   "wiki": [
+    "Hakone"
+   ]
+  }
+ },
+ {
+  "name": "Nikko",
+  "country": "Japão",
+  "lat": 36.75,
+  "lon": 139.6,
+  "fh": 14,
+  "tags": "no",
+  "hi": [
+   5,
+   6,
+   10,
+   17,
+   21,
+   24,
+   27,
+   28,
+   24,
+   18,
+   13,
+   8
+  ],
+  "rain": [
+   4,
+   5,
+   9,
+   11,
+   12,
+   16,
+   18,
+   15,
+   15,
+   10,
+   6,
+   4
+  ],
+  "blurb": "Santuários dourados dos xoguns na floresta de cedros, lago Chuzenji e cachoeira Kegon.",
+  "risk": [],
+  "iata": "HND",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "nikko",
+  "guide": {
+   "sobre": "Nikko tem os santuários e templos mais ornamentados do Japão, entre cedros enormes, e um planalto com lagos, cachoeiras e onsens. Fica a 2h de Tóquio e é especialmente bonita no outono.",
+   "fazer": [
+    "Toshogu: santuário dourado do xogum Tokugawa Ieyasu",
+    "Ponte Shinkyo: ponte vermelha sagrada sobre o rio Daiya",
+    "Cachoeira Kegon e lago Chuzenji: no alto da estrada de curvas Irohazaka",
+    "Kanmangafuchi: caminho de estátuas de Jizo à beira do rio",
+    "Okunikko e Yumoto Onsen: pântanos de Senjogahara e banhos termais"
+   ],
+   "comer": [
+    "Yuba de Nikko: pele de tofu fresca ou em sopa",
+    "Soba com água da montanha",
+    "Kaiseki de ryokan em Kinugawa ou Yumoto"
+   ],
+   "dias": "2 a 3 dias: santuários num dia, lago Chuzenji e Kegon no outro, e Okunikko com onsen.",
+   "base": "Perto dos santuários em Nikko, ou em Chuzenji e Yumoto Onsen para ficar na natureza.",
+   "mover": "Trem Tobu Limited Express de Asakusa em 2h; ônibus para o lago e Yumoto.",
+   "moeda": "Iene (JPY)",
+   "lingua": "Japonês; inglês limitado fora de hotéis e estações, mas sinalização bilíngue.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O auge das cores é no fim de outubro, quando a estrada Irohazaka engarrafa: saiam cedo. Toshogu enche de excursões entre 10h e 15h.",
+   "wiki": [
+    "Nikko"
+   ]
+  }
+ },
+ {
+  "name": "Busan",
+  "country": "Coreia do Sul",
+  "lat": 35.18,
+  "lon": 129.08,
+  "fh": 15.5,
+  "tags": "cp",
+  "hi": [
+   10,
+   11,
+   15,
+   19,
+   23,
+   25,
+   28,
+   30,
+   27,
+   23,
+   17,
+   12
+  ],
+  "rain": [
+   4,
+   5,
+   8,
+   9,
+   9,
+   11,
+   14,
+   12,
+   9,
+   5,
+   5,
+   3
+  ],
+  "blurb": "Praias urbanas, templo sobre o mar, vila colorida de Gamcheon e o maior mercado de peixe da Coreia.",
+  "risk": [
+   8
+  ],
+  "iata": "PUS",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "busan pusan busan e jeju",
+  "guide": {
+   "sobre": "Busan é a segunda cidade da Coreia, entre montanhas e o mar, com praias urbanas, templos na costa e o maior mercado de peixe do país. É mais descontraída que Seul e fica a 2h30 de trem-bala.",
+   "fazer": [
+    "Mercado Jagalchi: escolher o peixe no térreo e comer no andar de cima",
+    "Vila Gamcheon: casas coloridas em degraus sobre o porto",
+    "Haeundae e Gwangalli: praias urbanas e a ponte iluminada à noite",
+    "Haedong Yonggungsa: templo budista sobre as rochas do mar",
+    "Huinnyeoul: vila de culturas na falésia de Yeongdo"
+   ],
+   "comer": [
+    "Dwaeji gukbap: sopa de porco com arroz, prato de Busan",
+    "Hoe: peixe cru fatiado do mercado com molho picante",
+    "Ssiat hotteok: panqueca doce recheada de sementes"
+   ],
+   "dias": "3 a 4 dias: Jagalchi e Gamcheon, Haeundae e o templo, Yeongdo, e um dia de trilha na costa.",
+   "base": "Haeundae para a praia, ou Seomyeon e Nampo para a cidade.",
+   "mover": "Metrô com T-money; KTX de Seul em 2h30; voos internacionais via Seul ou outros hubs asiáticos.",
+   "moeda": "Won sul-coreano (KRW)",
+   "lingua": "Coreano; inglês limitado, usem Naver Map e Papago.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O Google Maps funciona mal na Coreia: baixem Naver Map ou KakaoMap. Em outubro, o Festival Internacional de Cinema de Busan enche a cidade.",
+   "wiki": [
+    "Busan"
+   ]
+  }
+ },
+ {
+  "name": "Jeju",
+  "country": "Coreia do Sul",
+  "lat": 33.5,
+  "lon": 126.53,
+  "fh": 16,
+  "tags": "pn",
+  "hi": [
+   9,
+   10,
+   13,
+   18,
+   22,
+   25,
+   29,
+   30,
+   27,
+   22,
+   16,
+   11
+  ],
+  "rain": [
+   13,
+   11,
+   11,
+   10,
+   9,
+   11,
+   12,
+   11,
+   9,
+   6,
+   9,
+   11
+  ],
+  "blurb": "Ilha vulcânica com o monte Hallasan, cones à beira-mar, trilhas Olle, cachoeiras e mergulhadoras haenyeo.",
+  "risk": [
+   8
+  ],
+  "iata": "CJU",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "jeju jeju-do cheju",
+  "guide": {
+   "sobre": "Jeju é uma ilha vulcânica no sul da Coreia, patrimônio da UNESCO, com o monte Hallasan no centro, cones de lava, tubos de lava, cachoeiras e praias. É o destino de férias dos coreanos e famosa pelas haenyeo, mergulhadoras que pescam sem cilindro.",
+   "fazer": [
+    "Seongsan Ilchulbong: cone vulcânico para ver o nascer do sol",
+    "Hallasan: subida ao ponto mais alto da Coreia, 1.947 m",
+    "Caverna Manjanggul: tubo de lava de vários quilômetros",
+    "Trilhas Olle: caminhadas pela costa em 27 trechos",
+    "Cachoeiras Jeongbang e Cheonjiyeon, e a praia de Hyeopjae"
+   ],
+   "comer": [
+    "Porco preto de Jeju: churrasco coreano na mesa",
+    "Haemul ttukbaegi: ensopado de frutos do mar das haenyeo",
+    "Tangerina hallabong: doce e enorme, da ilha"
+   ],
+   "dias": "3 a 4 dias: leste com Seongsan e Manjanggul, Hallasan, sul com cachoeiras, e oeste com praias e chá O'sulloc.",
+   "base": "Seogwipo no sul, ou Jeju-si perto do aeroporto.",
+   "mover": "Voo de 1h de Seul ou Busan; carro alugado é o mais prático, os ônibus são lentos.",
+   "moeda": "Won sul-coreano (KRW)",
+   "lingua": "Coreano; inglês limitado.",
+   "fuso": 7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Para subir o Hallasan pelas trilhas Seongpanak ou Gwaneumsa é preciso reservar online. Para dirigir, levem a carteira internacional de habilitação.",
+   "wiki": [
+    "Jeju (ilha)"
+   ]
+  }
+ },
+ {
+  "name": "Maastricht",
+  "country": "Países Baixos",
+  "lat": 50.85,
+  "lon": 5.69,
+  "fh": 2,
+  "tags": "co",
+  "hi": [
+   5,
+   6,
+   10,
+   14,
+   18,
+   21,
+   23,
+   23,
+   19,
+   15,
+   9,
+   6
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   10,
+   10,
+   10,
+   10,
+   10,
+   9,
+   10,
+   11,
+   12
+  ],
+  "blurb": "Cidade holandesa com jeito do sul: praças, livraria numa igreja gótica e grutas de marga.",
+  "risk": [],
+  "iata": "EIN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   42,
+   0,
+   "11:12",
+   48
+  ],
+  "alias": "maastricht maastricht e aachen",
+  "guide": {
+   "sobre": "Maastricht é a cidade mais antiga e mais sulista dos Países Baixos, quase colada à Bélgica e à Alemanha, com ruas de pedra, praças de cafés e uma boa cozinha. Tem um clima mais borgonhês que holandês.",
+   "fazer": [
+    "Dominicanen: livraria dentro de uma igreja gótica",
+    "Vrijthof: praça principal com a basílica de São Servácio",
+    "Grutas de Sint-Pietersberg: túneis de marga escavados ao longo de séculos",
+    "Muralhas e a ponte Sint Servaas sobre o rio Mosa",
+    "Valkenburg: castelo em ruínas e grutas, a 15 min"
+   ],
+   "comer": [
+    "Vlaai: torta de frutas de Limburgo",
+    "Zuurvlees: carne agridoce cozida com batata frita",
+    "Cerveja de Limburgo nos cafés marrons"
+   ],
+   "dias": "2 a 3 dias: centro e Vrijthof, grutas e muralhas, e um bate-volta a Aachen, Valkenburg ou Liège.",
+   "base": "Centro, entre o Vrijthof e o bairro de Wyck.",
+   "mover": "Voo a Eindhoven e 1h15 de trem; a pé e bicicleta na cidade; trens para Liège e Aachen.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Holandês; inglês muito bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O mercado de Natal do Vrijthof e o de Aachen ficam a meia hora: dezembro é ótima época. No Carnaval a cidade para por três dias.",
+   "wiki": [
+    "Maastricht"
+   ]
+  }
+ },
+ {
+  "name": "Aachen",
+  "country": "Alemanha",
+  "lat": 50.78,
+  "lon": 6.08,
+  "fh": 2,
+  "tags": "co",
+  "hi": [
+   5,
+   6,
+   10,
+   14,
+   18,
+   21,
+   23,
+   23,
+   19,
+   15,
+   9,
+   6
+  ],
+  "rain": [
+   13,
+   11,
+   12,
+   10,
+   11,
+   11,
+   11,
+   11,
+   10,
+   11,
+   12,
+   13
+  ],
+  "blurb": "Capela de Carlos Magno na catedral, termas antigas e um mercado de Natal famoso na fronteira tripla.",
+  "risk": [],
+  "iata": "CGN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   42,
+   0,
+   "11:12",
+   48
+  ],
+  "alias": "aachen aix-la-chapelle aquisgrana aken",
+  "guide": {
+   "sobre": "Aachen foi a capital de Carlos Magno, e a capela que ele mandou construir em 800 é o coração da catedral, primeiro patrimônio da UNESCO na Alemanha. É uma cidade universitária com termas desde os romanos, colada à Bélgica e aos Países Baixos.",
+   "fazer": [
+    "Catedral de Aachen: capela palatina de Carlos Magno e o trono de pedra",
+    "Tesouro da Catedral: o busto-relicário de Carlos Magno",
+    "Prefeitura: salão da coroação dos reis alemães",
+    "Carolus Thermen: termas de água quente natural",
+    "Dreiländerpunkt: ponto onde se encontram Alemanha, Bélgica e Países Baixos"
+   ],
+   "comer": [
+    "Aachener Printen: biscoito de especiarias da cidade",
+    "Himmel un Ääd: purê de batata e maçã com morcela",
+    "Cerveja Kölsch e pratos renanos nas tabernas do centro"
+   ],
+   "dias": "2 dias: catedral, centro e termas num dia, e o outro em Monschau ou Maastricht.",
+   "base": "Centro histórico, perto da catedral e do Markt.",
+   "mover": "Voo a Colônia-Bonn e 1h de trem; ônibus para Maastricht (30 min) e Monschau.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O mercado de Natal em volta da catedral é dos mais bonitos da Alemanha: venham no fim de novembro ou em dezembro. Monschau, vila de enxaimel a 40 min, vale o bate-volta.",
+   "wiki": [
+    "Aachen"
+   ]
+  }
+ },
+ {
+  "name": "Jersey",
+  "country": "Jersey",
+  "lat": 49.21,
+  "lon": -2.13,
+  "fh": 4,
+  "tags": "pno",
+  "hi": [
+   9,
+   9,
+   11,
+   13,
+   16,
+   19,
+   21,
+   21,
+   19,
+   16,
+   12,
+   10
+  ],
+  "rain": [
+   13,
+   10,
+   10,
+   9,
+   8,
+   7,
+   6,
+   7,
+   9,
+   12,
+   13,
+   13
+  ],
+  "blurb": "Ilha britânica perto da Normandia: castelos, túneis da ocupação, praias de surfe e marés enormes.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "JER",
+  "price": 230,
+  "eclipse": [
+   "p",
+   50,
+   0,
+   "09:55",
+   44
+  ],
+  "alias": "jersey ilhas do canal channel islands jersey e guernsey",
+  "guide": {
+   "sobre": "Jersey é a maior das Ilhas do Canal, dependência da Coroa britânica a 20 km da Normandia, com castelos, praias largas e uma das maiores amplitudes de maré do mundo. Mistura cultura britânica e nomes franceses.",
+   "fazer": [
+    "Mont Orgueil: castelo sobre o porto de Gorey",
+    "Jersey War Tunnels: hospital subterrâneo da ocupação alemã",
+    "St Ouen's Bay: praia de surfe de 8 km no oeste",
+    "Elizabeth Castle: castelo numa ilhota, a pé na maré baixa",
+    "Caminhada na maré baixa com guia até os recifes de Seymour Tower"
+   ],
+   "comer": [
+    "Ostras e lagosta de Jersey nos cafés de praia",
+    "Jersey Royal: batatas novas de primavera com manteiga",
+    "Sorvete e creme de vacas Jersey"
+   ],
+   "dias": "3 a 4 dias: St Helier e Elizabeth Castle, Gorey e Mont Orgueil, a costa oeste, e uma caminhada de maré baixa.",
+   "base": "St Helier, a capital, ou Gorey para algo mais tranquilo.",
+   "mover": "Voos com conexão via Londres ou ferry de Saint-Malo (1h20); ônibus LibertyBus e carro pequeno na ilha.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês; nomes de lugares em francês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "De Barcelona, voar a Rennes ou Nantes e pegar o ferry de Saint-Malo evita passar pelo Reino Unido. Chequem a tabela de marés antes de qualquer caminhada na areia.",
+   "wiki": [
+    "Jersey"
+   ]
+  }
+ },
+ {
+  "name": "Guernsey",
+  "country": "Guernsey",
+  "lat": 49.45,
+  "lon": -2.54,
+  "fh": 4.5,
+  "tags": "pno",
+  "hi": [
+   9,
+   9,
+   10,
+   12,
+   15,
+   18,
+   20,
+   20,
+   19,
+   16,
+   12,
+   10
+  ],
+  "rain": [
+   13,
+   10,
+   10,
+   8,
+   8,
+   7,
+   6,
+   7,
+   9,
+   12,
+   14,
+   14
+  ],
+  "blurb": "Porto de St Peter Port, a casa de Victor Hugo, falésias e ilhas sem carros como Sark e Herm.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "GCI",
+  "price": 250,
+  "eclipse": [
+   "p",
+   50,
+   0,
+   "09:55",
+   44
+  ],
+  "alias": "guernsey sark herm",
+  "guide": {
+   "sobre": "Guernsey é a segunda das Ilhas do Canal, com a capital St Peter Port em encosta sobre o porto, falésias no sul e baías no norte. Daqui saem barcos para Sark e Herm, ilhas minúsculas e sem carros.",
+   "fazer": [
+    "Hauteville House: casa de Victor Hugo no exílio em St Peter Port",
+    "Castle Cornet: fortaleza na entrada do porto",
+    "Trilha das falésias do sul: de Fermain Bay a Pleinmont",
+    "Sark: ilha sem carros, de bicicleta ou carroça, a 50 min de barco",
+    "Herm: ilha de praias de areia branca a 20 min de barco"
+   ],
+   "comer": [
+    "Guernsey gâche: pão doce de frutas com manteiga local",
+    "Bean jar: ensopado de feijão com carne de porco",
+    "Caranguejo e lagosta nos quiosques de praia"
+   ],
+   "dias": "3 a 4 dias: St Peter Port, um dia de trilha nas falésias, um em Sark e meio em Herm.",
+   "base": "St Peter Port, a pé do porto e dos barcos.",
+   "mover": "Voos com conexão via Londres ou Southampton, ou ferry de Saint-Malo; ônibus barato e bicicleta na ilha.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Os barcos para Sark e Herm param ou reduzem no inverno: a temporada boa vai de maio a setembro. Sark é Reserva de Céu Escuro, ótima para estrelas.",
+   "wiki": [
+    "Guernsey"
+   ]
+  }
+ },
+ {
+  "name": "Berat",
+  "country": "Albânia",
+  "lat": 40.7,
+  "lon": 19.95,
+  "fh": 2.8,
+  "tags": "co",
+  "hi": [
+   12,
+   14,
+   17,
+   21,
+   26,
+   31,
+   34,
+   34,
+   29,
+   23,
+   17,
+   13
+  ],
+  "rain": [
+   11,
+   10,
+   10,
+   9,
+   7,
+   4,
+   2,
+   2,
+   5,
+   8,
+   12,
+   13
+  ],
+  "blurb": "A cidade das mil janelas: casas otomanas brancas em encosta, castelo habitado e vinícolas.",
+  "risk": [],
+  "iata": "TIA",
+  "price": 140,
+  "eclipse": [
+   "p",
+   66,
+   0,
+   "11:20",
+   60
+  ],
+  "alias": "berat berat e gjirokaster",
+  "guide": {
+   "sobre": "Berat é uma cidade otomana patrimônio da UNESCO, com casas brancas de muitas janelas empilhadas na encosta sobre o rio Osum. No alto, um castelo ainda habitado guarda igrejas bizantinas e ícones.",
+   "fazer": [
+    "Castelo de Berat: bairro ainda habitado com igrejas e ícones de Onufri",
+    "Mangalem e Gorica: os dois bairros das mil janelas, de cada lado do rio",
+    "Cânion de Osumi: rafting na primavera ou mirantes",
+    "Mesquita do Rei e a Tekke Halveti",
+    "Vinícolas da região: degustação de shesh i zi"
+   ],
+   "comer": [
+    "Tavë kosi: cordeiro com iogurte ao forno",
+    "Fërgesë: pimentão, tomate e queijo cottage",
+    "Vinho Shesh i Zi: tinto de vinícolas locais"
+   ],
+   "dias": "2 a 3 dias: castelo e bairros, um dia no cânion do Osum e uma tarde de vinícola.",
+   "base": "Casas de hóspedes em Mangalem ou Gorica.",
+   "mover": "Voo a Tirana e 2h de ônibus ou carro; o centro é a pé, com subida forte ao castelo.",
+   "moeda": "Lek albanês (ALL)",
+   "lingua": "Albanês; italiano e inglês entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Usem sapatos com sola boa: as ruas de pedra polida escorregam. Muitas casas de hóspedes aceitam só dinheiro.",
+   "wiki": [
+    "Berat"
+   ]
+  }
+ },
+ {
+  "name": "Gjirokastër",
+  "country": "Albânia",
+  "lat": 40.08,
+  "lon": 20.14,
+  "fh": 2.8,
+  "tags": "co",
+  "hi": [
+   11,
+   12,
+   15,
+   19,
+   24,
+   29,
+   32,
+   32,
+   28,
+   22,
+   16,
+   12
+  ],
+  "rain": [
+   13,
+   12,
+   11,
+   10,
+   8,
+   4,
+   2,
+   2,
+   5,
+   10,
+   14,
+   15
+  ],
+  "blurb": "Cidade de pedra cinza com casas-torre otomanas, fortaleza enorme e o Olho Azul a 1h.",
+  "risk": [],
+  "iata": "TIA",
+  "price": 140,
+  "eclipse": [
+   "p",
+   68,
+   0,
+   "11:20",
+   60
+  ],
+  "alias": "gjirokaster gjirokastra argirocastro",
+  "guide": {
+   "sobre": "Gjirokastër é uma cidade otomana de casas-torre de pedra cinza na encosta de um vale, patrimônio da UNESCO e terra natal de Ismail Kadaré. Fica perto da Riviera albanesa e do Olho Azul.",
+   "fazer": [
+    "Fortaleza de Gjirokastër: museu de armas e festival folclórico",
+    "Casa Skenduli e Casa Zekate: casas-torre otomanas visitáveis",
+    "Bazar velho: ruas de pedra com oficinas e cafés",
+    "Túnel da Guerra Fria: bunker secreto sob a cidade",
+    "Olho Azul (Syri i Kaltër): nascente azul-turquesa, a 1h"
+   ],
+   "comer": [
+    "Qifqi: bolinhos de arroz e ervas, típicos da cidade",
+    "Pashtiqe: pastel frito recheado",
+    "Byrek: torta folhada com queijo ou espinafre"
+   ],
+   "dias": "2 a 3 dias: fortaleza, casas e bazar, e um dia no Olho Azul e Butrint ou Sarandë.",
+   "base": "Casas de hóspedes no bazar velho.",
+   "mover": "Voo a Tirana e 3h30 de ônibus, ou voo a Corfu com ferry a Sarandë e 1h de estrada; carro ajuda.",
+   "moeda": "Lek albanês (ALL)",
+   "lingua": "Albanês e grego; inglês entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": false,
+   "dica": "As ruas de pedra são íngremes e escorregadias: sapatos bons. Juntem com a Riviera albanesa no verão, a 1h de carro.",
+   "wiki": [
+    "Gjirokastër"
+   ]
+  }
+ },
+ {
+  "name": "Lalibela",
+  "country": "Etiópia",
+  "lat": 12.03,
+  "lon": 39.04,
+  "fh": 11,
+  "tags": "cno",
+  "hi": [
+   21,
+   23,
+   25,
+   26,
+   27,
+   25,
+   21,
+   21,
+   22,
+   22,
+   21,
+   20
+  ],
+  "rain": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   6,
+   20,
+   20,
+   9,
+   2,
+   1,
+   1
+  ],
+  "blurb": "Igrejas cavadas na rocha no século XII, ainda em uso, nas montanhas da Etiópia.",
+  "risk": [
+   7,
+   8
+  ],
+  "iata": "LLI",
+  "price": 750,
+  "eclipse": [
+   "p",
+   85,
+   0,
+   "13:20",
+   65
+  ],
+  "alias": "lalibela lalibela e adis abeba",
+  "guide": {
+   "sobre": "Lalibela tem onze igrejas monolíticas escavadas na rocha no século XII, patrimônio da UNESCO e ainda usadas por sacerdotes e peregrinos. As cerimônias ortodoxas etíopes ao amanhecer são das experiências mais fortes do continente.",
+   "fazer": [
+    "Bete Giyorgis: igreja em forma de cruz cavada no chão",
+    "Grupo norte de igrejas: Bete Medhane Alem e Bete Maryam",
+    "Grupo sudeste: túneis e passagens entre Bete Amanuel e Bete Gabriel-Rufael",
+    "Asheton Maryam: mosteiro na montanha sobre a cidade",
+    "Yemrehanna Kristos: igreja dentro de uma caverna, a 1h"
+   ],
+   "comer": [
+    "Injera com wot: pão azedo de teff com cozidos picantes",
+    "Shiro: purê de grão-de-bico com berberé",
+    "Tej: vinho de mel"
+   ],
+   "dias": "2 a 3 dias: grupos norte e sudeste com guia, Bete Giyorgis ao amanhecer, e Asheton Maryam ou Yemrehanna Kristos.",
+   "base": "Hotéis e lodges na encosta, com vista do vale.",
+   "mover": "Voo doméstico da Ethiopian Airlines de Adis Abeba (1h); guia local obrigatório nas igrejas.",
+   "moeda": "Birr etíope (ETB)",
+   "lingua": "Amárico; inglês razoável no turismo.",
+   "fuso": 1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "A região de Amhara teve conflitos armados recentes: só vão com voo direto a Lalibela, agência local e checando o alerta da embaixada. Timkat (19 de janeiro) e Genna (7 de janeiro) são inesquecíveis.",
+   "wiki": [
+    "Lalibela"
+   ]
+  }
+ },
+ {
+  "name": "Adis Abeba",
+  "country": "Etiópia",
+  "lat": 9.03,
+  "lon": 38.74,
+  "fh": 9,
+  "tags": "co",
+  "hi": [
+   23,
+   24,
+   25,
+   24,
+   25,
+   23,
+   20,
+   20,
+   21,
+   22,
+   22,
+   22
+  ],
+  "rain": [
+   2,
+   3,
+   6,
+   8,
+   8,
+   16,
+   27,
+   27,
+   18,
+   4,
+   2,
+   1
+  ],
+  "blurb": "Capital nas alturas com o esqueleto de Lucy, cerimônias do café e o maior mercado aberto da África.",
+  "risk": [
+   7,
+   8
+  ],
+  "iata": "ADD",
+  "price": 600,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "13:25",
+   68
+  ],
+  "alias": "addis ababa adis abeba addis",
+  "guide": {
+   "sobre": "Adis Abeba é a capital da Etiópia, a 2.400 m de altitude, sede da União Africana e porta de entrada do país. Tem bons museus, a cultura do café nasceu aqui e a cena de música etíope é única.",
+   "fazer": [
+    "Museu Nacional da Etiópia: o esqueleto de Lucy",
+    "Merkato: o maior mercado aberto da África",
+    "Catedral da Santíssima Trindade: túmulo de Haile Selassie",
+    "Monte Entoto: igrejas, eucaliptos e vista da cidade",
+    "Cerimônia do café: torra e três xícaras num café tradicional"
+   ],
+   "comer": [
+    "Injera com wot: pão azedo de teff com cozidos picantes",
+    "Kitfo: carne picada temperada com manteiga e mitmita",
+    "Tibs: carne salteada com cebola e pimenta"
+   ],
+   "dias": "2 dias: museus e Trindade, Merkato com guia, Entoto e uma noite de música azmari.",
+   "base": "Bole, perto do aeroporto e dos restaurantes, ou Piassa para o centro antigo.",
+   "mover": "Voos com conexão em Istambul, Roma ou Frankfurt (Ethiopian Airlines); Ride (app de táxi) na cidade.",
+   "moeda": "Birr etíope (ETB)",
+   "lingua": "Amárico; inglês razoável.",
+   "fuso": 1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O e-Visa sai online; a Ethiopian dá desconto em voos domésticos para quem chega com ela. A altitude cansa nos primeiros dias: vão com calma.",
+   "wiki": [
+    "Adis Abeba"
+   ]
+  }
+ },
+ {
+  "name": "Tofo",
+  "country": "Moçambique",
+  "lat": -23.85,
+  "lon": 35.55,
+  "fh": 17,
+  "tags": "pmo",
+  "hi": [
+   30,
+   30,
+   29,
+   28,
+   26,
+   25,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "rain": [
+   8,
+   8,
+   9,
+   7,
+   6,
+   5,
+   5,
+   4,
+   4,
+   5,
+   6,
+   8
+  ],
+  "blurb": "Vila de praia simples com mergulho com mantas e snorkel com tubarão-baleia o ano todo.",
+  "risk": [],
+  "iata": "INH",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "tofo praia do tofo inhambane tofo e bazaruto",
+  "guide": {
+   "sobre": "Tofo é uma vila de praia simples no sul de Moçambique, uma das melhores do mundo para ver mantas e tubarões-baleia. Tem clima de vila de surfistas e a cidade colonial de Inhambane ao lado.",
+   "fazer": [
+    "Ocean safari: snorkel com tubarão-baleia e golfinhos",
+    "Manta Reef: mergulho com mantas-oceânicas e de recife",
+    "Giant's Castle e Salon: pontos de mergulho com tubarões e raias",
+    "Inhambane: cidade colonial portuguesa, mercado e barco a vela pela baía",
+    "Praia do Tofinho: surfe e observação de baleias-jubarte de julho a outubro"
+   ],
+   "comer": [
+    "Matapa: folha de mandioca com amendoim e coco",
+    "Camarões grelhados com piri-piri",
+    "Pão português e prego no pão"
+   ],
+   "dias": "5 a 6 dias: 4 ou 5 dias de mergulho ou ocean safari e um em Inhambane.",
+   "base": "Pousadas na praia de Tofo ou em Barra.",
+   "mover": "Voo a Inhambane via Maputo ou Joanesburgo e 30 min de carro; tudo a pé na vila.",
+   "moeda": "Metical moçambicano (MZN)",
+   "lingua": "Português; inglês nos centros de mergulho.",
+   "fuso": 0.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Europeus entram sem visto em estadias curtas, mas paga-se taxa na chegada. O norte (Cabo Delgado) tem conflito armado: Tofo fica no sul, longe dele.",
+   "wiki": [
+    "Tofo"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "intermediário",
+   "destaques": "Manta Reef, Giant's Castle, Salon e Reggie's; tubarão-baleia, mantas-oceânicas e de recife, baleias-jubarte de julho a outubro",
+   "agua": 24
+  }
+ },
+ {
+  "name": "Bazaruto",
+  "country": "Moçambique",
+  "lat": -21.6,
+  "lon": 35.45,
+  "fh": 17,
+  "tags": "pmo",
+  "hi": [
+   31,
+   31,
+   30,
+   29,
+   27,
+   25,
+   25,
+   26,
+   28,
+   29,
+   30,
+   31
+  ],
+  "rain": [
+   9,
+   9,
+   8,
+   5,
+   4,
+   3,
+   3,
+   2,
+   2,
+   3,
+   5,
+   8
+  ],
+  "blurb": "Arquipélago de dunas gigantes, bancos de areia e água turquesa, com dugongos e snorkel em recife.",
+  "risk": [],
+  "iata": "VNX",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bazaruto vilankulo vilanculos benguerra",
+  "guide": {
+   "sobre": "O arquipélago de Bazaruto, em frente a Vilankulo, é parque nacional com dunas gigantes, bancos de areia e água turquesa. É um dos últimos refúgios de dugongos na África Oriental e tem lodges exclusivos nas ilhas.",
+   "fazer": [
+    "Ilha de Bazaruto: dunas e mirante sobre os bancos de areia",
+    "Two Mile Reef: snorkel e mergulho entre peixes de recife",
+    "Ilha de Benguerra: lagos de água doce e flamingos",
+    "Dhow ao pôr do sol: barco a vela tradicional saindo de Vilankulo",
+    "Pansy Island: banco de areia com conchas de bolacha-do-mar"
+   ],
+   "comer": [
+    "Camarões grelhados com piri-piri",
+    "Caril de caranguejo: com leite de coco",
+    "Peixe grelhado com xima ou arroz"
+   ],
+   "dias": "4 a 5 dias: um em Vilankulo e três ou quatro com passeios de dhow e snorkel nas ilhas, ou num lodge numa delas.",
+   "base": "Lodges em Vilankulo, ou resorts em Benguerra e Bazaruto para quem pode gastar.",
+   "mover": "Voo a Vilankulo via Maputo ou Joanesburgo; barco ou dhow para as ilhas (1h).",
+   "moeda": "Metical moçambicano (MZN)",
+   "lingua": "Português; inglês nos lodges.",
+   "fuso": 0.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A taxa do parque nacional é paga por dia. De janeiro a março pode haver ciclones: maio a novembro é mais seguro e seco.",
+   "wiki": [
+    "Arquipélago de Bazaruto"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Two Mile Reef, Five Mile Reef e Cabo São Sebastião; dugongos, tartarugas, raias-manta, golfinhos",
+   "agua": 24
+  }
+ },
+ {
+  "name": "Xi'an",
+  "country": "China",
+  "lat": 34.34,
+  "lon": 108.94,
+  "fh": 14.5,
+  "tags": "c",
+  "hi": [
+   6,
+   10,
+   16,
+   22,
+   27,
+   32,
+   33,
+   31,
+   26,
+   20,
+   13,
+   7
+  ],
+  "rain": [
+   4,
+   5,
+   7,
+   8,
+   9,
+   8,
+   11,
+   10,
+   12,
+   9,
+   5,
+   3
+  ],
+  "blurb": "Exército de Terracota, muralha Ming de bicicleta e a comida de rua do bairro muçulmano.",
+  "risk": [],
+  "iata": "XIY",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "xian xi an sian xi'an e chengdu",
+  "guide": {
+   "sobre": "Xi'an foi capital de 13 dinastias e o início da Rota da Seda. Guarda o Exército de Terracota, uma muralha Ming inteira e um bairro muçulmano com a melhor comida de rua do norte da China.",
+   "fazer": [
+    "Exército de Terracota: fossos com milhares de soldados, cheguem na abertura",
+    "Muralha de Xi'an: 14 km de bicicleta sobre a muralha Ming",
+    "Bairro muçulmano: comida de rua em volta da Grande Mesquita",
+    "Grande Pagode do Ganso Selvagem: pagode Tang e show de fontes",
+    "Monte Huashan: trilhas vertiginosas e teleférico, a 2h de trem"
+   ],
+   "comer": [
+    "Roujiamo: o hambúrguer chinês de carne",
+    "Biangbiang mian: macarrão largo e picante",
+    "Yangrou paomo: sopa de carneiro com pão picado"
+   ],
+   "dias": "3 a 4 dias: Terracota, muralha e bairro muçulmano, pagodes e museu, e um dia no Huashan.",
+   "base": "Dentro da muralha, perto da Torre do Sino.",
+   "mover": "Metrô e trem-bala; ônibus 306 ou metrô até a Terracota; trem-bala de Pequim em 4h30.",
+   "moeda": "Yuan renminbi (CNY)",
+   "lingua": "Mandarim; pouco inglês, usem apps de tradução offline.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Espanhóis e brasileiros têm isenção de visto de até 30 dias (confirmem antes de ir). Instalem Alipay ou WeChat Pay com cartão estrangeiro e uma VPN antes de chegar.",
+   "wiki": [
+    "Xian"
+   ]
+  }
+ },
+ {
+  "name": "Chengdu",
+  "country": "China",
+  "lat": 30.66,
+  "lon": 104.07,
+  "fh": 14,
+  "tags": "cn",
+  "hi": [
+   10,
+   12,
+   17,
+   22,
+   27,
+   29,
+   31,
+   31,
+   26,
+   21,
+   16,
+   11
+  ],
+  "rain": [
+   5,
+   6,
+   10,
+   13,
+   14,
+   15,
+   18,
+   16,
+   16,
+   13,
+   6,
+   4
+  ],
+  "blurb": "Pandas gigantes, casas de chá, ópera de Sichuan, hot pot picante e o Buda Gigante de Leshan.",
+  "risk": [],
+  "iata": "TFU",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "chengdu sichuan",
+  "guide": {
+   "sobre": "Chengdu é a capital de Sichuan, cidade de ritmo lento famosa pelos pandas gigantes, pelas casas de chá nos parques e pela comida mais picante da China. É base para o Buda Gigante de Leshan e o monte Emei.",
+   "fazer": [
+    "Base de Pandas de Chengdu: pandas gigantes ativos de manhã cedo",
+    "Parque do Povo: casa de chá He Ming e limpadores de ouvido",
+    "Templo Wenshu e ruelas Kuanzhai Xiangzi",
+    "Ópera de Sichuan: troca de máscaras e cuspidores de fogo",
+    "Leshan: Buda gigante de 71 m esculpido no penhasco, bate-volta de trem-bala"
+   ],
+   "comer": [
+    "Hot pot de Sichuan: caldo de pimenta e pimenta-de-sichuan",
+    "Mapo tofu: tofu picante com carne moída, nascido aqui",
+    "Dandan mian: macarrão com molho de gergelim e pimenta"
+   ],
+   "dias": "3 a 4 dias: pandas e centro, casas de chá e ópera, Leshan, e o monte Emei ou Dujiangyan.",
+   "base": "Perto da praça Tianfu ou de Chunxi Road.",
+   "mover": "Metrô extenso e trens-bala; o novo aeroporto Tianfu (TFU) fica a 50 min de metrô; Xi'an a 3h30 de trem.",
+   "moeda": "Yuan renminbi (CNY)",
+   "lingua": "Mandarim; pouco inglês, usem apps de tradução offline.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Cheguem à base dos pandas na abertura, às 7h30: depois das 10h eles dormem. Espanhóis e brasileiros têm isenção de visto de até 30 dias (confirmem antes de ir). Instalem Alipay ou WeChat Pay com cartão estrangeiro e uma VPN antes de chegar.",
+   "wiki": [
+    "Chengdu"
+   ]
+  }
+ },
+ {
+  "name": "Hangzhou",
+  "country": "China",
+  "lat": 30.27,
+  "lon": 120.15,
+  "fh": 14,
+  "tags": "cn",
+  "hi": [
+   8,
+   11,
+   15,
+   22,
+   27,
+   30,
+   34,
+   33,
+   29,
+   23,
+   17,
+   11
+  ],
+  "rain": [
+   11,
+   11,
+   15,
+   14,
+   14,
+   15,
+   12,
+   13,
+   11,
+   8,
+   9,
+   8
+  ],
+  "blurb": "Lago Oeste com diques e pagodes, plantações de chá Longjing e templos budistas na floresta.",
+  "risk": [],
+  "iata": "HGH",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "hangzhou hangchow hangzhou e suzhou",
+  "guide": {
+   "sobre": "Hangzhou é uma das cidades mais bonitas da China, em volta do Lago Oeste, com diques, pagodes e colinas cobertas de plantações de chá. Foi capital da dinastia Song e é hoje sede de empresas de tecnologia.",
+   "fazer": [
+    "Lago Oeste: bicicleta pelo dique Su e barco até a ilha das Três Piscinas",
+    "Vila de Longjing: plantações de chá e degustação com os produtores",
+    "Templo Lingyin: budas esculpidos na rocha na floresta",
+    "Pagode Leifeng: vista do lago ao entardecer",
+    "Wuzhen: cidade d'água com canais, a 1h"
+   ],
+   "comer": [
+    "Peixe do Lago Oeste ao vinagre: peixe doce e azedo",
+    "Porco Dongpo: barriga de porco cozida lentamente",
+    "Camarão com chá Longjing: camarão de rio com folhas de chá"
+   ],
+   "dias": "3 dias: Lago Oeste, chá e templos, e um bate-volta a Wuzhen.",
+   "base": "Perto do Lago Oeste, em Hubin.",
+   "mover": "Metrô e bicicletas compartilhadas; trem-bala de Xangai em 1h; voos internacionais via outros hubs.",
+   "moeda": "Yuan renminbi (CNY)",
+   "lingua": "Mandarim; pouco inglês, usem apps de tradução offline.",
+   "fuso": 6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Evitem fins de semana e feriados chineses no Lago Oeste, que lota. Espanhóis e brasileiros têm isenção de visto de até 30 dias (confirmem antes de ir). Instalem Alipay ou WeChat Pay com cartão estrangeiro e uma VPN antes de chegar.",
+   "wiki": [
+    "Hangzhou"
+   ]
+  }
+ },
+ {
+  "name": "Suzhou",
+  "country": "China",
+  "lat": 31.3,
+  "lon": 120.62,
+  "fh": 13,
+  "tags": "c",
+  "hi": [
+   8,
+   10,
+   14,
+   21,
+   26,
+   29,
+   33,
+   32,
+   28,
+   23,
+   17,
+   11
+  ],
+  "rain": [
+   10,
+   10,
+   13,
+   12,
+   12,
+   13,
+   12,
+   12,
+   10,
+   7,
+   8,
+   7
+  ],
+  "blurb": "Jardins clássicos patrimônio da UNESCO, canais e vilas d'água a 25 minutos de Xangai.",
+  "risk": [],
+  "iata": "PVG",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "suzhou soochow",
+  "guide": {
+   "sobre": "Suzhou é a cidade dos jardins clássicos chineses, nove deles patrimônio da UNESCO, cortada por canais e pontes de pedra. Fica a 25 min de trem-bala de Xangai e tem vilas d'água por perto.",
+   "fazer": [
+    "Jardim do Administrador Humilde: o maior jardim clássico",
+    "Jardim do Mestre das Redes: pequeno e perfeito, com visita noturna",
+    "Pingjiang Lu: rua de canal com casas de chá",
+    "Museu de Suzhou: projeto de I. M. Pei",
+    "Tongli e Zhouzhuang: vilas d'água com barcos a remo"
+   ],
+   "comer": [
+    "Peixe esquilo: peixe frito em forma de flor com molho agridoce",
+    "Macarrão de Suzhou: em caldo claro com coberturas",
+    "Doces de Suzhou: bolinhos de arroz e osmanto"
+   ],
+   "dias": "2 a 3 dias: jardins e Pingjiang Lu, museu e Tigre Hill, e uma vila d'água.",
+   "base": "Centro antigo, perto de Pingjiang Lu.",
+   "mover": "Voo a Xangai Pudong e trem-bala a Suzhou; metrô e bicicletas compartilhadas na cidade.",
+   "moeda": "Yuan renminbi (CNY)",
+   "lingua": "Mandarim; pouco inglês, usem apps de tradução offline.",
+   "fuso": 6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Os jardins lotam a partir das 10h: cheguem na abertura. Espanhóis e brasileiros têm isenção de visto de até 30 dias (confirmem antes de ir). Instalem Alipay ou WeChat Pay com cartão estrangeiro e uma VPN antes de chegar.",
+   "wiki": [
+    "Suzhou"
+   ]
+  }
+ },
+ {
+  "name": "Krabi",
+  "country": "Tailândia",
+  "lat": 8.03,
+  "lon": 98.82,
+  "fh": 16,
+  "tags": "pn",
+  "hi": [
+   32,
+   33,
+   34,
+   34,
+   33,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   4,
+   3,
+   6,
+   12,
+   19,
+   19,
+   20,
+   21,
+   23,
+   21,
+   13,
+   6
+  ],
+  "blurb": "Paredões de calcário sobre o mar, Railay e passeios de longtail entre ilhas no mar de Andamão.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "KBV",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "krabi ao nang railay krabi e koh lanta",
+  "guide": {
+   "sobre": "Krabi tem uma das costas mais dramáticas da Tailândia, com paredões de calcário saindo do mar, praias acessíveis só de barco e dezenas de ilhas. Ao Nang é a base e Railay, o cartão-postal.",
+   "fazer": [
+    "Railay e Phra Nang: praia entre paredões, caverna da princesa e escalada",
+    "Passeio das 4 ilhas: Poda, Chicken, Tup e Phra Nang de longtail",
+    "Koh Hong: lagoa escondida dentro de uma ilha, melhor de caiaque",
+    "Tiger Cave Temple: 1.260 degraus até o buda no topo",
+    "Piscina esmeralda e fontes termais: na floresta do interior"
+   ],
+   "comer": [
+    "Massaman curry: curry suave de influência muçulmana",
+    "Gaeng som: curry azedo e picante de peixe",
+    "Roti de banana: panqueca na chapa com leite condensado"
+   ],
+   "dias": "4 a 5 dias: Railay, ilhas de longtail, Koh Hong, e um dia de interior.",
+   "base": "Ao Nang pela praticidade, ou Railay para dormir entre os paredões.",
+   "mover": "Voo a Krabi via Bangkok; longtail de Ao Nang para Railay e ilhas; songthaew e Grab.",
+   "moeda": "Baht tailandês (THB)",
+   "lingua": "Tailandês; inglês bom nas áreas turísticas.",
+   "fuso": 5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "De maio a outubro o mar fica agitado e muitos passeios cancelam: a melhor época é de novembro a abril. Preencham o cartão de chegada digital TDAC antes do voo.",
+   "wiki": [
+    "Krabi"
+   ]
+  }
+ },
+ {
+  "name": "Koh Lanta",
+  "country": "Tailândia",
+  "lat": 7.55,
+  "lon": 99.05,
+  "fh": 16,
+  "tags": "pn",
+  "hi": [
+   32,
+   33,
+   34,
+   34,
+   33,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   4,
+   3,
+   6,
+   12,
+   19,
+   19,
+   20,
+   21,
+   23,
+   21,
+   13,
+   6
+  ],
+  "blurb": "Ilha tranquila de praias longas, pôr do sol e snorkel em Koh Rok, longe das multidões.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "KBV",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "koh lanta ko lanta",
+  "guide": {
+   "sobre": "Koh Lanta é uma ilha comprida e tranquila no mar de Andamão, com praias longas na costa oeste, vilas de pescadores e um parque nacional na ponta sul. É ótima para casais que querem praia sem festa.",
+   "fazer": [
+    "Kantiang Bay e Bamboo Bay: praias calmas no sul da ilha",
+    "Mu Koh Lanta: parque nacional com farol e trilha",
+    "Koh Rok e Koh Haa: snorkel e mergulho de dia inteiro",
+    "Old Town: vila de palafitas de pescadores na costa leste",
+    "Cavernas de Khao Mai Kaew: trilha na selva com guia"
+   ],
+   "comer": [
+    "Massaman curry: curry suave de influência muçulmana",
+    "Peixe grelhado nos restaurantes de praia",
+    "Mango sticky rice: arroz glutinoso com manga"
+   ],
+   "dias": "4 a 5 dias: praias, um dia em Koh Rok, Old Town e o parque nacional.",
+   "base": "Long Beach ou Klong Nin para restaurantes; Kantiang Bay para sossego.",
+   "mover": "Voo a Krabi e 2h30 de van com balsa; scooter ou tuk-tuk na ilha.",
+   "moeda": "Baht tailandês (THB)",
+   "lingua": "Tailandês; inglês bom nas áreas turísticas.",
+   "fuso": 5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "De maio a outubro muitos resorts fecham e os barcos para Koh Rok param. Scooter só com carteira de moto válida, senão o seguro não cobre.",
+   "wiki": [
+    "Ko Lanta"
+   ]
+  }
+ },
+ {
+  "name": "Koh Samui",
+  "country": "Tailândia",
+  "lat": 9.51,
+  "lon": 100.01,
+  "fh": 16,
+  "tags": "p",
+  "hi": [
+   29,
+   30,
+   31,
+   33,
+   33,
+   33,
+   32,
+   32,
+   32,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   9,
+   4,
+   5,
+   6,
+   13,
+   12,
+   13,
+   14,
+   15,
+   19,
+   21,
+   15
+  ],
+  "blurb": "Ilha de coqueiros com resorts, Fisherman's Village e o parque marinho de Ang Thong.",
+  "risk": [
+   11
+  ],
+  "iata": "USM",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "koh samui ko samui samui koh samui e koh tao",
+  "guide": {
+   "sobre": "Koh Samui é a maior ilha do golfo da Tailândia, com coqueirais, praias de areia clara e resorts para todos os bolsos. É base para o parque marinho de Ang Thong e para Koh Phangan e Koh Tao.",
+   "fazer": [
+    "Parque Marinho de Ang Thong: caiaque e mirante sobre 42 ilhas",
+    "Fisherman's Village em Bophut: mercado de sexta à noite",
+    "Praias de Chaweng, Lamai e Choeng Mon",
+    "Big Buddha e Wat Plai Laem: templos na ponta norte",
+    "Cachoeira Na Muang e o interior de jipe"
+   ],
+   "comer": [
+    "Tom yum goong: sopa picante e azeda de camarão",
+    "Som tam: salada de mamão verde socada no pilão",
+    "Khao pad sapparot: arroz frito com abacaxi"
+   ],
+   "dias": "4 a 5 dias: praias, Ang Thong, Fisherman's Village e um bate-volta a Koh Tao ou Koh Phangan.",
+   "base": "Bophut ou Choeng Mon para casais; Chaweng para movimento.",
+   "mover": "Voo a Samui via Bangkok (Bangkok Airways) ou voo a Surat Thani e balsa; scooter ou carro na ilha.",
+   "moeda": "Baht tailandês (THB)",
+   "lingua": "Tailandês; inglês bom nas áreas turísticas.",
+   "fuso": 5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Voar até Samui é caro: voar a Surat Thani e pegar balsa sai bem mais barato. Outubro e novembro têm chuva forte; fevereiro a setembro é bom.",
+   "wiki": [
+    "Ko Samui"
+   ]
+  }
+ },
+ {
+  "name": "Koh Tao",
+  "country": "Tailândia",
+  "lat": 10.1,
+  "lon": 99.84,
+  "fh": 16.5,
+  "tags": "pmo",
+  "hi": [
+   29,
+   30,
+   31,
+   33,
+   33,
+   33,
+   32,
+   32,
+   32,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   9,
+   4,
+   5,
+   6,
+   13,
+   12,
+   13,
+   14,
+   15,
+   19,
+   21,
+   15
+  ],
+  "blurb": "Ilha pequena e capital mundial do curso de mergulho, com baías de snorkel e Nang Yuan ao lado.",
+  "risk": [
+   11
+  ],
+  "iata": "USM",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "koh tao ko tao",
+  "guide": {
+   "sobre": "Koh Tao é uma ilha pequena no golfo da Tailândia, onde mais gente tira certificação de mergulho que em quase qualquer lugar do mundo. Tem baías de água clara, trilhas e a ilha de Nang Yuan ao lado.",
+   "fazer": [
+    "Chumphon Pinnacle e Sail Rock: os dois melhores pontos de mergulho do golfo",
+    "Koh Nang Yuan: três ilhas ligadas por uma faixa de areia",
+    "Shark Bay e Aow Leuk: snorkel com tubarões-de-pontas-negras pequenos",
+    "Mirante John-Suwan: vista das duas baías do sul",
+    "Tanote Bay: snorkel e pedra para saltar"
+   ],
+   "comer": [
+    "Tom yum goong: sopa picante e azeda de camarão",
+    "Pad thai: macarrão salteado com amendoim",
+    "Peixe grelhado em Sairee ao pôr do sol"
+   ],
+   "dias": "4 a 5 dias: curso Open Water de 3 dias ou mergulhos, Nang Yuan e as baías de snorkel.",
+   "base": "Sairee Beach para movimento; Chalok Baan Kao ou Tanote para sossego.",
+   "mover": "Voo a Samui e balsa de 1h45, ou trem ou voo a Chumphon e balsa; scooter ou táxi-picape na ilha.",
+   "moeda": "Baht tailandês (THB)",
+   "lingua": "Tailandês; inglês bom nas áreas turísticas.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Cursos Open Water são dos mais baratos do mundo aqui. As estradas são de terra e íngremes: evitem scooter se não tiverem prática.",
+   "wiki": [
+    "Ko Tao"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "nivel": "iniciante",
+   "destaques": "Chumphon Pinnacle, Sail Rock, Twins, Japanese Gardens, HTMS Sattakut; tubarões-baleia ocasionais, tartarugas, barracudas",
+   "agua": 30
+  }
+ },
+ {
+  "name": "Chiang Rai",
+  "country": "Tailândia",
+  "lat": 19.91,
+  "lon": 99.84,
+  "fh": 16,
+  "tags": "cno",
+  "hi": [
+   28,
+   31,
+   34,
+   35,
+   33,
+   31,
+   30,
+   30,
+   31,
+   30,
+   28,
+   27
+  ],
+  "rain": [
+   1,
+   1,
+   2,
+   7,
+   15,
+   17,
+   20,
+   22,
+   16,
+   9,
+   3,
+   1
+  ],
+  "blurb": "Templo Branco, Templo Azul, Casa Negra e o Triângulo Dourado no Mekong, no extremo norte.",
+  "risk": [
+   3,
+   4
+  ],
+  "iata": "CEI",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "chiang rai chiangrai chiang rai e pai",
+  "guide": {
+   "sobre": "Chiang Rai é uma cidade calma no extremo norte da Tailândia, conhecida pelos templos contemporâneos de artistas locais. Fica perto do Triângulo Dourado, onde Tailândia, Laos e Mianmar se encontram no Mekong.",
+   "fazer": [
+    "Wat Rong Khun: o Templo Branco do artista Chalermchai",
+    "Wat Rong Suea Ten e Baan Dam: o Templo Azul e a Casa Negra",
+    "Triângulo Dourado e Museu do Ópio: mirante das três fronteiras no Mekong",
+    "Doi Mae Salong: vila de plantações de chá de origem chinesa",
+    "Torre do relógio e mercado noturno"
+   ],
+   "comer": [
+    "Khao soi: macarrão de curry com coco e frango",
+    "Sai oua: linguiça de ervas do norte",
+    "Khanom jeen nam ngiao: macarrão com caldo de tomate e porco"
+   ],
+   "dias": "3 dias: templos de arte, Triângulo Dourado, e Doi Mae Salong.",
+   "base": "Centro, perto da torre do relógio.",
+   "mover": "Voo de Bangkok em 1h20 ou ônibus de Chiang Mai em 3h; carro com motorista ou scooter.",
+   "moeda": "Baht tailandês (THB)",
+   "lingua": "Tailandês; inglês bom nas áreas turísticas.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Março e abril têm fumaça das queimadas: venham de novembro a fevereiro. O Templo Branco abre às 8h: cheguem cedo.",
+   "wiki": [
+    "Chiang Rai"
+   ]
+  }
+ },
+ {
+  "name": "Pai",
+  "country": "Tailândia",
+  "lat": 19.36,
+  "lon": 98.44,
+  "fh": 16,
+  "tags": "no",
+  "hi": [
+   28,
+   31,
+   34,
+   35,
+   33,
+   31,
+   29,
+   29,
+   30,
+   29,
+   28,
+   27
+  ],
+  "rain": [
+   1,
+   1,
+   2,
+   7,
+   15,
+   18,
+   21,
+   23,
+   17,
+   9,
+   3,
+   1
+  ],
+  "blurb": "Vila de montanha com cânion, cachoeiras, fontes termais e arrozais, de clima alternativo.",
+  "risk": [
+   3,
+   4
+  ],
+  "iata": "CNX",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "pai",
+  "guide": {
+   "sobre": "Pai é uma vila num vale das montanhas do norte da Tailândia, com clima alternativo, cafés e um mercado noturno. Em volta há cânion, cachoeiras, fontes termais e arrozais.",
+   "fazer": [
+    "Cânion de Pai: pôr do sol sobre o vale",
+    "Cachoeira Mo Paeng e ponte de bambu Boon Ko Ku So",
+    "Fontes termais de Tha Pai",
+    "Caverna de Lod: rio subterrâneo de jangada, a 1h30",
+    "Mercado noturno da Walking Street"
+   ],
+   "comer": [
+    "Khao soi: macarrão de curry com coco",
+    "Comida yunnanesa na vila chinesa de Santichon",
+    "Panquecas e cafés de estilo ocidental"
+   ],
+   "dias": "3 a 4 dias: cânion e cachoeiras, fontes termais, e a caverna de Lod.",
+   "base": "Pousadas e bangalôs no centro ou à beira do rio.",
+   "mover": "Voo a Chiang Mai e 3h de van por estrada de 762 curvas; scooter na vila.",
+   "moeda": "Baht tailandês (THB)",
+   "lingua": "Tailandês; inglês bom nas áreas turísticas.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "A estrada enjoa: tomem remédio antes da van. Scooter só com carteira de moto válida, senão o seguro não cobre.",
+   "wiki": [
+    "Pai (Tailândia)"
+   ]
+  }
+ },
+ {
+  "name": "Ha Giang",
+  "country": "Vietnã",
+  "lat": 22.82,
+  "lon": 104.98,
+  "fh": 15,
+  "tags": "no",
+  "hi": [
+   17,
+   18,
+   22,
+   26,
+   29,
+   30,
+   30,
+   30,
+   29,
+   26,
+   22,
+   18
+  ],
+  "rain": [
+   7,
+   9,
+   10,
+   13,
+   17,
+   21,
+   23,
+   22,
+   14,
+   10,
+   7,
+   5
+  ],
+  "blurb": "Loop de moto por montanhas de calcário, passo Ma Pi Leng e mercados de etnias no extremo norte.",
+  "risk": [
+   7,
+   8
+  ],
+  "iata": "HAN",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "ha giang hagiang ha giang loop ha giang e sapa",
+  "guide": {
+   "sobre": "Ha Giang é a província mais ao norte do Vietnã, junto à China, com montanhas de calcário, terraços e vilas de etnias hmong e lolo. O loop de moto de 3 a 4 dias é uma das viagens de estrada mais bonitas da Ásia.",
+   "fazer": [
+    "Loop de Ha Giang: 3 a 4 dias de moto com easy rider (motorista local)",
+    "Passo Ma Pi Leng: estrada no penhasco sobre o rio Nho Que",
+    "Dong Van: cidade velha e mercado de domingo das etnias",
+    "Palácio dos Vuong: casa do rei hmong em Sa Phin",
+    "Lung Cu: torre da bandeira no ponto mais ao norte do país"
+   ],
+   "comer": [
+    "Thang co: ensopado dos mercados hmong",
+    "Bánh cuốn de Dong Van: crepe de arroz com caldo de osso",
+    "Vinho de milho: aguardente das vilas"
+   ],
+   "dias": "4 dias: um em Ha Giang e três no loop, com noites em Yen Minh e Dong Van.",
+   "base": "Ha Giang na chegada, e homestays em Dong Van e Du Gia no loop.",
+   "mover": "Ônibus-leito de Hanói em 6h; moto com easy rider ou jipe com motorista no loop.",
+   "moeda": "Dong vietnamita (VND)",
+   "lingua": "Vietnamita e línguas das etnias; inglês básico com guias.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Não pilotem moto sem carteira e experiência: o loop tem curvas e caminhões, e o seguro não cobre. Setembro e outubro (colheita e flor de trigo-sarraceno) são os meses mais bonitos.",
+   "wiki": [
+    "Província de Ha Giang"
+   ]
+  }
+ },
+ {
+  "name": "Sapa",
+  "country": "Vietnã",
+  "lat": 22.34,
+  "lon": 103.84,
+  "fh": 15,
+  "tags": "no",
+  "hi": [
+   12,
+   14,
+   18,
+   22,
+   24,
+   25,
+   25,
+   25,
+   24,
+   21,
+   17,
+   14
+  ],
+  "rain": [
+   10,
+   10,
+   12,
+   15,
+   19,
+   22,
+   25,
+   24,
+   17,
+   12,
+   8,
+   7
+  ],
+  "blurb": "Terraços de arroz em vales de montanha, trilhas entre vilas hmong e o Fansipan, teto da Indochina.",
+  "risk": [
+   7,
+   8
+  ],
+  "iata": "HAN",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "sapa sa pa",
+  "guide": {
+   "sobre": "Sapa é uma cidade de montanha no noroeste do Vietnã, cercada de vales com terraços de arroz e vilas de etnias hmong e dao vermelho. É o lugar para trilhas de vila em vila e homestays.",
+   "fazer": [
+    "Vale Muong Hoa: trilha entre terraços e vilas Lao Chai e Ta Van",
+    "Fansipan: o pico mais alto da Indochina, de teleférico ou a pé em 2 dias",
+    "Cat Cat: vila hmong com cachoeira, a pé do centro",
+    "Passo O Quy Ho: estrada de montanha e mirante do pôr do sol",
+    "Mercado de Bac Ha: feira de domingo das etnias, a 2h"
+   ],
+   "comer": [
+    "Porco preto grelhado: espetinhos na brasa",
+    "Thang co: ensopado dos mercados hmong",
+    "Cá hồi: salmão e truta criados nos rios frios"
+   ],
+   "dias": "3 a 4 dias: trilha de dois dias com noite em homestay, Fansipan e o mercado de Bac Ha num domingo.",
+   "base": "Hotel no centro de Sapa e uma noite em homestay em Ta Van.",
+   "mover": "Ônibus-leito ou trem noturno de Hanói até Lao Cai (5h a 8h) e 1h de van; a pé e motorista local.",
+   "moeda": "Dong vietnamita (VND)",
+   "lingua": "Vietnamita e línguas das etnias; inglês básico com guias.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "As mulheres hmong que acompanham a trilha esperam que comprem artesanato no fim: combinem antes ou contratem guia local. Setembro, com o arroz dourado, é o mês mais bonito.",
+   "wiki": [
+    "Sa Pa"
+   ]
+  }
+ },
+ {
+  "name": "Liechtenstein",
+  "country": "Liechtenstein",
+  "lat": 47.14,
+  "lon": 9.52,
+  "fh": 1.6,
+  "tags": "cno",
+  "hi": [
+   4,
+   6,
+   11,
+   15,
+   20,
+   23,
+   25,
+   24,
+   20,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   8,
+   8,
+   10,
+   11,
+   13,
+   14,
+   14,
+   13,
+   10,
+   9,
+   9,
+   9
+  ],
+  "blurb": "Principado alpino minúsculo com castelo do príncipe, museus de arte, vinhedos e trilhas de montanha.",
+  "risk": [],
+  "iata": "ZRH",
+  "price": 100,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "11:07",
+   49
+  ],
+  "alias": "liechtenstein vaduz liechtenstein e vorarlberg",
+  "guide": {
+   "sobre": "Liechtenstein é um principado de 160 km² entre a Suíça e a Áustria, com a capital Vaduz aos pés do castelo do príncipe, vinhedos no vale do Reno e montanhas acima. Dá para atravessar o país inteiro numa trilha.",
+   "fazer": [
+    "Vaduz: Kunstmuseum, Museu Nacional e o centro pedonal",
+    "Castelo de Vaduz: residência do príncipe, vista de fora pela trilha",
+    "Hofkellerei do príncipe: degustação de vinho nos vinhedos reais",
+    "Liechtenstein-Weg: trilha de 75 km pelas 11 comunas, em trechos",
+    "Malbun: vila alpina e o Parque das Aves de Rapina"
+   ],
+   "comer": [
+    "Käsknöpfle: massinha com queijo e cebola frita",
+    "Ribel: farofa de milho com compota",
+    "Vinho pinot noir do vale do Reno"
+   ],
+   "dias": "2 a 3 dias: Vaduz e vinhedos, um dia de trilha e Malbun, e meio dia em Feldkirch ou Appenzell.",
+   "base": "Vaduz ou Schaan.",
+   "mover": "Voo a Zurique e 1h15 de trem até Sargans ou Buchs e ônibus; ônibus LIEmobil cobre o país.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Não há aeroporto nem trem de longa distância: use Zurique. O carimbo de souvenir no passaporte sai no centro de visitantes de Vaduz.",
+   "wiki": [
+    "Liechtenstein"
+   ]
+  }
+ },
+ {
+  "name": "Vorarlberg",
+  "country": "Áustria",
+  "lat": 47.5,
+  "lon": 9.75,
+  "fh": 1.6,
+  "tags": "cno",
+  "hi": [
+   3,
+   5,
+   10,
+   14,
+   19,
+   22,
+   24,
+   24,
+   20,
+   15,
+   8,
+   4
+  ],
+  "rain": [
+   11,
+   10,
+   12,
+   12,
+   14,
+   15,
+   15,
+   14,
+   11,
+   10,
+   11,
+   11
+  ],
+  "blurb": "Ópera no lago de Constança em Bregenz, vilas de arquitetura em madeira e vales alpinos.",
+  "risk": [],
+  "iata": "ZRH",
+  "price": 100,
+  "eclipse": [
+   "p",
+   54,
+   0,
+   "11:07",
+   49
+  ],
+  "alias": "vorarlberg bregenz bregenzerwald",
+  "guide": {
+   "sobre": "Vorarlberg é o estado mais ocidental da Áustria, entre o Lago de Constança e os Alpes, conhecido pela arquitetura contemporânea em madeira e pelo Festival de Bregenz. O Bregenzerwald tem vilas, queijarias e trilhas.",
+   "fazer": [
+    "Festival de Bregenz: ópera no palco flutuante do Lago de Constança",
+    "Kunsthaus Bregenz e o teleférico do Pfänder",
+    "Bregenzerwald: Werkraum Haus em Andelsbuch e paradas de ônibus de arquitetos em Krumbach",
+    "Rota do queijo do Bregenzerwald: queijarias e alpes",
+    "Feldkirch: cidade medieval com castelo Schattenburg"
+   ],
+   "comer": [
+    "Käsknöpfle: massinha com Bergkäse e cebola frita",
+    "Bergkäse do Bregenzerwald",
+    "Riebel: mingau de milho e semolina"
+   ],
+   "dias": "3 a 4 dias: Bregenz e o lago, dois dias no Bregenzerwald e um em Feldkirch ou no Montafon.",
+   "base": "Bregenz, ou uma vila como Schwarzenberg no Bregenzerwald.",
+   "mover": "Voo a Zurique e 1h30 de trem até Bregenz; ônibus regionais, ou carro para os vales.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "O Festival de Bregenz vai de meados de julho a agosto e esgota cedo. Hóspedes do Bregenzerwald costumam ganhar cartão de ônibus e teleféricos no verão.",
+   "wiki": [
+    "Vorarlberg",
+    "Bregenzerwald"
+   ]
+  }
+ },
+ {
+  "name": "Santo Antão",
+  "country": "Cabo Verde",
+  "lat": 17.07,
+  "lon": -25.17,
+  "fh": 7,
+  "tags": "no",
+  "hi": [
+   25,
+   25,
+   26,
+   26,
+   27,
+   27,
+   28,
+   29,
+   29,
+   29,
+   28,
+   26
+  ],
+  "rain": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   3,
+   4,
+   2,
+   1,
+   1
+  ],
+  "blurb": "Ilha de montanhas verdes e vales profundos, a melhor para trilhas em Cabo Verde, com grogue e vilas no penhasco.",
+  "risk": [],
+  "iata": "VXE",
+  "price": 450,
+  "eclipse": [
+   "p",
+   50,
+   0,
+   "07:45",
+   10
+  ],
+  "alias": "santo antao santo antao e sao vicente",
+  "guide": {
+   "sobre": "Santo Antão é a ilha mais verde e montanhosa de Cabo Verde, com vales profundos de cana e banana, vilas penduradas em falésias e caminhos calçados centenários. É o melhor lugar do país para caminhar.",
+   "fazer": [
+    "Vale do Paul: trilha da Cova até Vila das Pombas entre canaviais",
+    "Ponta do Sol a Fontainhas: caminho costeiro até a vila no penhasco",
+    "Estrada da Corda: a estrada calçada de pedra pela serra",
+    "Cova de Paul: cratera vulcânica com hortas",
+    "Ribeira Grande: trapiches de grogue e degustação"
+   ],
+   "comer": [
+    "Cachupa: cozido de milho e feijão, prato nacional",
+    "Grogue: aguardente de cana de Santo Antão",
+    "Doce de papaia e queijo de cabra"
+   ],
+   "dias": "4 dias: Vale do Paul, Ponta do Sol e Fontainhas, Cova e Estrada da Corda, e um trecho de costa.",
+   "base": "Ponta do Sol ou o Vale do Paul.",
+   "mover": "Voo a São Vicente via Lisboa e ferry de 1h do Mindelo a Porto Novo; aluguer (táxi coletivo) ou motorista na ilha.",
+   "moeda": "Escudo cabo-verdiano (CVE)",
+   "lingua": "Português e crioulo; inglês básico.",
+   "fuso": -2.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O mar no canal pode enjoar: peguem o ferry da manhã. Contratem guia ou motorista para levar ao início das trilhas e buscar no fim.",
+   "wiki": [
+    "Santo Antão (Cabo Verde)"
+   ]
+  }
+ },
+ {
+  "name": "São Vicente",
+  "country": "Cabo Verde",
+  "lat": 16.89,
+  "lon": -24.98,
+  "fh": 7,
+  "tags": "cpo",
+  "hi": [
+   24,
+   24,
+   24,
+   25,
+   25,
+   26,
+   27,
+   28,
+   29,
+   28,
+   27,
+   25
+  ],
+  "rain": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   3,
+   2,
+   1,
+   1
+  ],
+  "blurb": "Mindelo, a capital cultural de Cabo Verde: morna ao vivo, carnaval, praias e o Monte Verde.",
+  "risk": [],
+  "iata": "VXE",
+  "price": 450,
+  "eclipse": [
+   "p",
+   50,
+   0,
+   "07:45",
+   10
+  ],
+  "alias": "sao vicente mindelo",
+  "guide": {
+   "sobre": "São Vicente é a ilha do Mindelo, capital cultural de Cabo Verde, terra de Cesária Évora e da música ao vivo em todo bar. Tem baía colonial, praias e é a porta para Santo Antão.",
+   "fazer": [
+    "Mindelo: Praça Nova, Rua de Lisboa e prédios coloniais coloridos",
+    "Mercado de peixe e Mercado Municipal",
+    "Música ao vivo: morna e coladeira nos bares do centro",
+    "Monte Verde: ponto mais alto da ilha com vista",
+    "Baía das Gatas e São Pedro: praias e tartarugas"
+   ],
+   "comer": [
+    "Cachupa: cozido de milho e feijão",
+    "Atum e lagosta grelhados",
+    "Pontche: ponche de grogue e mel"
+   ],
+   "dias": "3 dias: Mindelo, uma volta na ilha com Monte Verde e praias, e um bate-volta a Santo Antão.",
+   "base": "Centro do Mindelo, a pé de bares e da marina.",
+   "mover": "Voo via Lisboa (TAP) ou via Sal; táxi e aluguer na ilha.",
+   "moeda": "Escudo cabo-verdiano (CVE)",
+   "lingua": "Português e crioulo; inglês básico.",
+   "fuso": -2.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O carnaval do Mindelo, em fevereiro, é o maior do país; em agosto há o Festival da Baía das Gatas. Ventos alísios sopram forte de dezembro a abril.",
+   "wiki": [
+    "Mindelo"
+   ]
+  }
+ },
+ {
+  "name": "Acra",
+  "country": "Gana",
+  "lat": 5.6,
+  "lon": -0.19,
+  "fh": 8,
+  "tags": "cpo",
+  "hi": [
+   31,
+   31,
+   31,
+   31,
+   31,
+   29,
+   27,
+   27,
+   28,
+   30,
+   31,
+   31
+  ],
+  "rain": [
+   1,
+   2,
+   4,
+   6,
+   9,
+   10,
+   4,
+   2,
+   4,
+   6,
+   3,
+   1
+  ],
+  "blurb": "Capital vibrante de Gana com bairros históricos, mercados, música e praias de surfe por perto.",
+  "risk": [
+   6
+  ],
+  "iata": "ACC",
+  "price": 550,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "09:10",
+   45
+  ],
+  "alias": "accra acra acra e cape coast",
+  "guide": {
+   "sobre": "Acra é a capital de Gana, cidade animada de mercados, arte de rua e vida noturna, e uma das mais seguras e fáceis da África Ocidental. O inglês ajuda muito a circular.",
+   "fazer": [
+    "Jamestown: farol, murais e o bairro de pescadores ga",
+    "Osu e Oxford Street: restaurantes, galerias e bares",
+    "Kwame Nkrumah Memorial Park: mausoléu do líder da independência",
+    "Mercado Makola: o maior da cidade",
+    "Praias de Labadi e Kokrobite: música e surfe"
+   ],
+   "comer": [
+    "Jollof rice: arroz de tomate, rivalidade com a Nigéria",
+    "Kelewele: banana-da-terra frita com gengibre e pimenta",
+    "Banku com tilápia: massa de milho fermentada e peixe grelhado"
+   ],
+   "dias": "3 dias: Jamestown e Osu, museus e mercados, e praia em Kokrobite; com mais tempo, sigam a Cape Coast.",
+   "base": "Osu ou Airport Residential.",
+   "mover": "Voos com conexão em Lisboa, Bruxelas ou Istambul; Uber e Bolt na cidade.",
+   "moeda": "Cedi ganês (GHS)",
+   "lingua": "Inglês e twi; inglês ótimo.",
+   "fuso": -1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Visto pedido com antecedência e vacina de febre amarela obrigatória. Dezembro tem festivais (Detty December) e preços altos.",
+   "wiki": [
+    "Acra"
+   ]
+  }
+ },
+ {
+  "name": "Cape Coast",
+  "country": "Gana",
+  "lat": 5.1,
+  "lon": -1.25,
+  "fh": 8,
+  "tags": "cpo",
+  "hi": [
+   30,
+   31,
+   31,
+   31,
+   30,
+   28,
+   27,
+   27,
+   28,
+   29,
+   30,
+   30
+  ],
+  "rain": [
+   1,
+   2,
+   5,
+   7,
+   11,
+   11,
+   4,
+   3,
+   5,
+   7,
+   4,
+   2
+  ],
+  "blurb": "Castelos do tráfico de escravizados, floresta com passarela no dossel e vilas de pescadores na costa.",
+  "risk": [
+   6
+  ],
+  "iata": "ACC",
+  "price": 550,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "09:12",
+   45
+  ],
+  "alias": "cape coast elmina",
+  "guide": {
+   "sobre": "Cape Coast e Elmina guardam os castelos de onde partiram milhões de africanos escravizados, patrimônio da UNESCO e lugares de memória fortíssimos. Em volta há floresta tropical e praias de pescadores.",
+   "fazer": [
+    "Castelo de Cape Coast: porta do não retorno e masmorras",
+    "Castelo de Elmina: fortaleza portuguesa de 1482",
+    "Parque Nacional de Kakum: passarela suspensa no dossel da floresta",
+    "Porto de pescadores de Elmina: barcos pintados e mercado de peixe",
+    "Busua e Anomabo: praias de surfe e descanso"
+   ],
+   "comer": [
+    "Fante kenkey: massa de milho fermentada com peixe frito e pimenta",
+    "Red red: feijão com óleo de palma e banana frita",
+    "Peixe grelhado nas praias"
+   ],
+   "dias": "3 dias: os dois castelos com guia, Kakum de manhã cedo e praia em Anomabo ou Busua.",
+   "base": "Lodges na praia entre Cape Coast e Elmina, ou Anomabo.",
+   "mover": "Voo a Acra e 3h de carro ou ônibus VIP; táxis e motorista na região.",
+   "moeda": "Cedi ganês (GHS)",
+   "lingua": "Inglês e fante; inglês ótimo.",
+   "fuso": -1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Visto pedido com antecedência e vacina de febre amarela obrigatória. Façam a visita guiada dos castelos: a explicação é parte essencial.",
+   "wiki": [
+    "Cape Coast",
+    "Castelo de Elmina"
+   ]
+  }
+ },
+ {
+  "name": "Ouidah",
+  "country": "Benin",
+  "lat": 6.36,
+  "lon": 2.09,
+  "fh": 8,
+  "tags": "cno",
+  "hi": [
+   31,
+   32,
+   32,
+   32,
+   31,
+   29,
+   28,
+   28,
+   28,
+   30,
+   31,
+   31
+  ],
+  "rain": [
+   1,
+   2,
+   5,
+   8,
+   11,
+   13,
+   5,
+   3,
+   6,
+   8,
+   3,
+   1
+  ],
+  "blurb": "Berço do vodum: Templo das Pítons, Rota dos Escravos e a cidade lacustre de Ganvié por perto.",
+  "risk": [
+   6
+  ],
+  "iata": "COO",
+  "price": 650,
+  "eclipse": [
+   "p",
+   58,
+   0,
+   "10:15",
+   48
+  ],
+  "alias": "ouidah uida ajuda ouidah e lome",
+  "guide": {
+   "sobre": "Ouidah foi um dos maiores portos do tráfico de escravizados e é o centro espiritual do vodum, com templos e o festival de 10 de janeiro. Fica perto de Cotonou, da cidade lacustre de Ganvié e de Abomey.",
+   "fazer": [
+    "Templo das Pítons: santuário vodum com cobras sagradas",
+    "Rota dos Escravos: 4 km até a Porta do Não Retorno na praia",
+    "Museu de História no forte português de São João Baptista de Ajudá",
+    "Ganvié: piroga pela cidade lacustre do lago Nokoué",
+    "Abomey: palácios reais do antigo reino do Daomé"
+   ],
+   "comer": [
+    "Pâte com molho de amendoim ou quiabo",
+    "Peixe braisé com akassa",
+    "Aloko: banana-da-terra frita"
+   ],
+   "dias": "3 a 4 dias: Ouidah, Ganvié, Abomey e o mercado Dantokpa em Cotonou.",
+   "base": "Hotéis na praia de Ouidah ou em Cotonou.",
+   "mover": "Voo a Cotonou com conexão em Paris, Bruxelas ou Istambul e 1h de carro; motorista contratado para os passeios.",
+   "moeda": "Franco CFA (XOF)",
+   "lingua": "Francês e fon; inglês fraco.",
+   "fuso": -0.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "E-visa para o Benin e vacina de febre amarela obrigatória. Fiquem no sul: o norte tem alerta de segurança por grupos armados. A Fête du Vodoun é em 10 de janeiro.",
+   "wiki": [
+    "Ouidah",
+    "Ganvié"
+   ]
+  }
+ },
+ {
+  "name": "Lomé",
+  "country": "Togo",
+  "lat": 6.13,
+  "lon": 1.22,
+  "fh": 8,
+  "tags": "co",
+  "hi": [
+   30,
+   31,
+   31,
+   31,
+   30,
+   28,
+   27,
+   27,
+   28,
+   29,
+   30,
+   30
+  ],
+  "rain": [
+   1,
+   2,
+   4,
+   6,
+   9,
+   11,
+   4,
+   2,
+   4,
+   5,
+   2,
+   1
+  ],
+  "blurb": "Capital costeira do Togo com Grande Mercado, mercado de fetiches e as montanhas de Kpalimé perto.",
+  "risk": [
+   6
+  ],
+  "iata": "LFW",
+  "price": 600,
+  "eclipse": [
+   "p",
+   57,
+   0,
+   "09:15",
+   46
+  ],
+  "alias": "lome",
+  "guide": {
+   "sobre": "Lomé é a capital do Togo, cidade de orla com palmeiras, mercados enormes e um dos mercados de fetiches mais conhecidos da África. A 2h ficam as colinas verdes de Kpalimé e as cachoeiras.",
+   "fazer": [
+    "Grande Mercado: as Nana Benz e o comércio de tecidos",
+    "Mercado de fetiches de Akodessewa: amuletos e curandeiros vodum",
+    "Lago Togo e Togoville: piroga até a vila sagrada",
+    "Kpalimé: trilhas, cachoeiras e borboletas no monte Klouto",
+    "Orla de Lomé: praia e pôr do sol"
+   ],
+   "comer": [
+    "Fufu com molho de amendoim",
+    "Peixe grelhado com pimenta",
+    "Ablo: pão de milho no vapor"
+   ],
+   "dias": "3 dias: Lomé e mercados, Lago Togo, e um dia ou uma noite em Kpalimé.",
+   "base": "Bairro da orla, perto da Boulevard de la République.",
+   "mover": "Voos com conexão em Paris, Bruxelas ou Adis Abeba (ASKY); táxi-moto zemidjan e motorista.",
+   "moeda": "Franco CFA (XOF)",
+   "lingua": "Francês e ewe; inglês fraco.",
+   "fuso": -1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Visto eletrônico e vacina de febre amarela obrigatória. A fronteira com Benin fica a 1h: dá para combinar com Ouidah por terra.",
+   "wiki": [
+    "Lomé"
+   ]
+  }
+ },
+ {
+  "name": "Yogyakarta",
+  "country": "Indonésia",
+  "lat": -7.8,
+  "lon": 110.36,
+  "fh": 18,
+  "tags": "cn",
+  "hi": [
+   31,
+   31,
+   31,
+   32,
+   31,
+   31,
+   31,
+   31,
+   32,
+   32,
+   32,
+   31
+  ],
+  "rain": [
+   20,
+   18,
+   18,
+   13,
+   8,
+   5,
+   3,
+   2,
+   4,
+   10,
+   17,
+   20
+  ],
+  "blurb": "Coração cultural de Java, com Borobudur ao nascer do sol, templos de Prambanan e palácio do sultão.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "YIA",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "yogyakarta jogja jogjakarta yogya yogyakarta e bromo",
+  "guide": {
+   "sobre": "Yogyakarta é o centro cultural de Java, ainda governada por um sultão, com artes como batik, gamelão e teatro de sombras. Fica entre os dois grandes templos da Indonésia, Borobudur e Prambanan.",
+   "fazer": [
+    "Borobudur: maior templo budista do mundo, ao nascer do sol",
+    "Prambanan: templos hindus do século IX, com balé Ramayana à noite",
+    "Kraton e Taman Sari: palácio do sultão e o castelo d'água",
+    "Rua Malioboro: compras, batik e comida de rua",
+    "Merapi: jipe pelas encostas do vulcão ativo"
+   ],
+   "comer": [
+    "Gudeg: jaca verde cozida no leite de coco",
+    "Nasi goreng: arroz frito com ovo e sambal",
+    "Bakpia: bolinho recheado de feijão, doce típico"
+   ],
+   "dias": "3 a 4 dias: Borobudur, Prambanan com o balé, Kraton e Taman Sari, e um passeio de jipe no Merapi.",
+   "base": "Perto de Prawirotaman ou de Malioboro.",
+   "mover": "Voo a Jacarta ou Bali e doméstico até Yogyakarta; Grab e motorista para os templos.",
+   "moeda": "Rupia indonésia (IDR)",
+   "lingua": "Indonésio e javanês; inglês razoável no turismo.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Visto na chegada (e-VOA). Comprem o ingresso de Borobudur com subida à estrutura antes: as vagas são limitadas por dia.",
+   "wiki": [
+    "Yogyakarta",
+    "Borobudur"
+   ]
+  }
+ },
+ {
+  "name": "Monte Bromo",
+  "country": "Indonésia",
+  "lat": -7.94,
+  "lon": 112.95,
+  "fh": 18,
+  "tags": "no",
+  "hi": [
+   20,
+   20,
+   20,
+   21,
+   21,
+   20,
+   19,
+   20,
+   21,
+   22,
+   21,
+   20
+  ],
+  "rain": [
+   19,
+   18,
+   17,
+   12,
+   7,
+   4,
+   3,
+   2,
+   3,
+   8,
+   15,
+   19
+  ],
+  "blurb": "Vulcão ativo num mar de areia ao nascer do sol, e o fogo azul da cratera do Ijen a poucas horas.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "SUB",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bromo gunung bromo tengger semeru ijen",
+  "guide": {
+   "sobre": "O Monte Bromo é um vulcão ativo dentro de uma caldeira gigante coberta de areia, no leste de Java, com o Semeru fumegando ao fundo. O nascer do sol visto do mirante é das paisagens mais marcantes da Indonésia.",
+   "fazer": [
+    "Mirante de Penanjakan ou King Kong Hill: nascer do sol sobre a caldeira",
+    "Mar de Areia: travessia de jipe até a base do Bromo",
+    "Cratera do Bromo: subida de 250 degraus até a borda fumegante",
+    "Savana e Whispering Sands: colinas verdes do lado sul da caldeira",
+    "Ijen: caminhada noturna para ver o fogo azul e o lago ácido, a 6h"
+   ],
+   "comer": [
+    "Rawon: sopa preta de carne com kluwek, típica de Java Oriental",
+    "Bakso Malang: sopa de almôndegas",
+    "Café de Java quente para o frio da madrugada"
+   ],
+   "dias": "2 a 3 dias: uma noite em Cemoro Lawang para o nascer do sol e, seguindo para leste, uma noite perto do Ijen.",
+   "base": "Hotéis e pousadas simples em Cemoro Lawang, na borda da caldeira.",
+   "mover": "Voo a Surabaya ou Malang e 3h a 4h de carro; jipe local na caldeira. Muitos chegam por tour saindo de Yogyakarta ou Bali.",
+   "moeda": "Rupia indonésia (IDR)",
+   "lingua": "Indonésio e línguas locais; inglês razoável no turismo.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "De madrugada faz 5 °C na borda da caldeira: levem casaco. Verifiquem antes se o Bromo ou o Ijen estão fechados por atividade vulcânica.",
+   "wiki": [
+    "Monte Bromo"
+   ]
+  }
+ },
+ {
+  "name": "Lombok",
+  "country": "Indonésia",
+  "lat": -8.89,
+  "lon": 116.28,
+  "fh": 19,
+  "tags": "pn",
+  "hi": [
+   31,
+   31,
+   31,
+   31,
+   31,
+   30,
+   30,
+   30,
+   31,
+   32,
+   32,
+   31
+  ],
+  "rain": [
+   20,
+   18,
+   17,
+   11,
+   7,
+   4,
+   3,
+   2,
+   3,
+   8,
+   14,
+   19
+  ],
+  "blurb": "A vizinha calma de Bali: praias selvagens de surfe no sul, cachoeiras e o vulcão Rinjani.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "LOP",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "lombok kuta lombok rinjani lombok e gili",
+  "guide": {
+   "sobre": "Lombok é a vizinha mais calma de Bali, com praias selvagens e baías de surfe no sul e o vulcão Rinjani, de 3.726 m, no norte. É menos construída e mais barata, de cultura sasak muçulmana.",
+   "fazer": [
+    "Kuta Lombok, Tanjung Aan e Selong Belanak: praias e surfe no sul",
+    "Monte Rinjani: trekking de 2 a 3 dias até a borda da cratera e o lago Segara Anak",
+    "Cachoeiras Sendang Gile e Tiu Kelep: na floresta ao pé do Rinjani",
+    "Bukit Merese: colina para o pôr do sol sobre as baías",
+    "Vila sasak de Sade: casas tradicionais e tecelagem"
+   ],
+   "comer": [
+    "Ayam taliwang: frango grelhado bem apimentado",
+    "Plecing kangkung: espinafre d'água com sambal de tomate",
+    "Sate rembiga: espetinho de carne adocicado"
+   ],
+   "dias": "4 a 5 dias: três no sul entre praias e surfe, e um ou dois no norte com cachoeiras; somem 3 dias para o Rinjani.",
+   "base": "Kuta Lombok no sul; Senaru no norte para o Rinjani.",
+   "mover": "Voo a Lombok via Jacarta, Bali ou Kuala Lumpur; scooter ou motorista contratado.",
+   "moeda": "Rupia indonésia (IDR)",
+   "lingua": "Indonésio e línguas locais; inglês razoável no turismo.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O Rinjani fecha de janeiro a março. Visto na chegada (e-VOA); a taxa turística de Bali não vale aqui.",
+   "wiki": [
+    "Lombok"
+   ]
+  }
+ },
+ {
+  "name": "Ilhas Gili",
+  "country": "Indonésia",
+  "lat": -8.35,
+  "lon": 116.04,
+  "fh": 19.5,
+  "tags": "pm",
+  "hi": [
+   31,
+   31,
+   31,
+   31,
+   31,
+   30,
+   30,
+   30,
+   31,
+   32,
+   32,
+   31
+  ],
+  "rain": [
+   18,
+   16,
+   15,
+   9,
+   6,
+   3,
+   2,
+   1,
+   2,
+   6,
+   12,
+   17
+  ],
+  "blurb": "Três ilhas sem carros, com areia branca, snorkel com tartarugas e pôr do sol com o vulcão de Bali.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "LOP",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "gili gili trawangan gili air gili meno",
+  "guide": {
+   "sobre": "As três ilhas Gili, ao largo de Lombok, não têm carros nem motos: anda-se a pé, de bicicleta ou de charrete. Têm areia branca, tartarugas a poucos metros da praia e o pôr do sol com o Agung de Bali no horizonte.",
+   "fazer": [
+    "Gili Meno e Gili Air: snorkel com tartarugas a poucos metros da praia",
+    "Gili Trawangan: bicicleta em volta da ilha e pôr do sol nos balanços",
+    "Estátuas submersas de Gili Meno: snorkel sobre o círculo de figuras",
+    "Shark Point e Halik Reef: mergulhos com tubarões-de-pontas-brancas",
+    "Volta de snorkel de barco pelas três ilhas"
+   ],
+   "comer": [
+    "Peixe grelhado no mercado noturno de Gili Trawangan",
+    "Nasi campur: arroz com várias porções",
+    "Smoothie bowls e cafés de praia"
+   ],
+   "dias": "4 a 5 dias: Gili Air ou Meno como base, um dia de barco pelas três ilhas e mergulhos.",
+   "base": "Gili Air para equilíbrio, Gili Meno para sossego, Gili Trawangan para festa.",
+   "mover": "Voo a Lombok e 1h30 até o porto de Bangsal com barco público, ou barco rápido de Bali (2h); bicicleta nas ilhas.",
+   "moeda": "Rupia indonésia (IDR)",
+   "lingua": "Indonésio e línguas locais; inglês razoável no turismo.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Os barcos rápidos de Bali balançam muito com mar alto: no fim da tarde, voar a Lombok é mais seguro. Há poucos caixas eletrônicos: levem dinheiro.",
+   "wiki": [
+    "Ilhas Gili"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante",
+   "destaques": "Shark Point, Halik Reef, Deep Turbo, Bounty Wreck, estátuas de Gili Meno; tartarugas-verdes e de-pente, tubarões-de-pontas-brancas",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Bukit Lawang",
+  "country": "Indonésia",
+  "lat": 3.55,
+  "lon": 98.12,
+  "fh": 18,
+  "tags": "no",
+  "hi": [
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31,
+   30
+  ],
+  "rain": [
+   13,
+   10,
+   12,
+   14,
+   15,
+   11,
+   11,
+   13,
+   16,
+   19,
+   19,
+   17
+  ],
+  "blurb": "Vila na selva de Sumatra para ver orangotangos selvagens no parque Gunung Leuser.",
+  "risk": [
+   10,
+   11
+  ],
+  "iata": "KNO",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bukit lawang gunung leuser bukit lawang e lago toba",
+  "guide": {
+   "sobre": "Bukit Lawang é uma vila à beira do rio Bohorok, na entrada do Parque Nacional Gunung Leuser, um dos últimos lugares onde se veem orangotangos de Sumatra em liberdade. Os trekkings vão de meio dia a vários dias na selva.",
+   "fazer": [
+    "Gunung Leuser: trekking de 1 a 2 dias com guia atrás de orangotangos",
+    "Rio Bohorok: descida de boia de volta à vila depois do trekking",
+    "Caverna dos morcegos: trilha curta perto da vila",
+    "Tangkahan: vila tranquila com banho de rio e elefantes do parque",
+    "Plantações de borracha e dendê nos arredores"
+   ],
+   "comer": [
+    "Rendang: carne cozida em coco e especiarias, de Sumatra",
+    "Nasi padang: arroz com várias porções picantes",
+    "Gado-gado: legumes com molho de amendoim"
+   ],
+   "dias": "3 a 4 dias: um trekking de dois dias com noite na selva e um dia de descanso no rio; somem Tangkahan com mais tempo.",
+   "base": "Pousadas à beira do rio Bohorok.",
+   "mover": "Voo a Medan via Kuala Lumpur ou Jacarta e 3h a 4h de carro.",
+   "moeda": "Rupia indonésia (IDR)",
+   "lingua": "Indonésio e línguas locais; inglês razoável no turismo.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Só entrem na floresta com guia licenciado e não alimentem nem toquem nos orangotangos. Fevereiro a junho tende a ser mais seco.",
+   "wiki": [
+    "Bukit Lawang"
+   ]
+  }
+ },
+ {
+  "name": "Lago Toba",
+  "country": "Indonésia",
+  "lat": 2.67,
+  "lon": 98.87,
+  "fh": 18,
+  "tags": "no",
+  "hi": [
+   24,
+   25,
+   25,
+   25,
+   25,
+   25,
+   24,
+   25,
+   24,
+   24,
+   24,
+   24
+  ],
+  "rain": [
+   12,
+   10,
+   12,
+   14,
+   13,
+   8,
+   8,
+   10,
+   14,
+   17,
+   17,
+   15
+  ],
+  "blurb": "Maior lago vulcânico do mundo, com a ilha de Samosir, casas batak e clima fresco de montanha.",
+  "risk": [],
+  "iata": "KNO",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "lake toba danau toba samosir",
+  "guide": {
+   "sobre": "O Lago Toba ocupa a cratera de um supervulcão no norte de Sumatra e é o maior lago vulcânico do mundo, com a ilha de Samosir no meio. É terra do povo batak, com casas de telhado curvo e clima fresco.",
+   "fazer": [
+    "Ilha de Samosir: scooter entre vilas batak e o lago",
+    "Tomok e Ambarita: túmulos reais e as cadeiras de pedra batak",
+    "Huta Siallagan: vila batak tradicional",
+    "Fontes termais de Pangururan",
+    "Cachoeira Sipiso-piso: queda de 120 m na borda norte do lago"
+   ],
+   "comer": [
+    "Babi panggang: porco assado batak com especiarias",
+    "Arsik: peixe do lago com andaliman, a pimenta local",
+    "Mie gomak: macarrão batak com molho de coco"
+   ],
+   "dias": "3 a 4 dias: Tuk Tuk como base, um dia de scooter pela ilha, fontes termais e um dia de descanso no lago.",
+   "base": "Tuk Tuk, na península de Samosir.",
+   "mover": "Voo a Medan e 4h a 5h de carro até Parapat, ou voo doméstico a Silangit; balsa de 30 min a Samosir.",
+   "moeda": "Rupia indonésia (IDR)",
+   "lingua": "Indonésio e línguas locais; inglês razoável no turismo.",
+   "fuso": 5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Combinem com Bukit Lawang, a 6h de carro. A balsa para Samosir sai a cada hora de Parapat.",
+   "wiki": [
+    "Lago Toba"
+   ]
+  }
+ },
+ {
+  "name": "Cebu",
+  "country": "Filipinas",
+  "lat": 10.31,
+  "lon": 123.89,
+  "fh": 17,
+  "tags": "pmn",
+  "hi": [
+   30,
+   30,
+   31,
+   32,
+   33,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   30
+  ],
+  "rain": [
+   13,
+   9,
+   8,
+   5,
+   8,
+   13,
+   15,
+   13,
+   14,
+   15,
+   14,
+   13
+  ],
+  "blurb": "Cardume de milhões de sardinhas em Moalboal, cachoeiras turquesa de Kawasan e o melhor leitão do país.",
+  "risk": [
+   11,
+   12
+  ],
+  "iata": "CEB",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "cebu moalboal malapascua cebu e bohol",
+  "guide": {
+   "sobre": "Cebu é a ilha mais movimentada das Visayas, com a cidade histórica onde Magalhães chegou em 1521 e costas cheias de mergulho. Moalboal tem um cardume de sardinhas a poucos metros da praia, e Kawasan tem cachoeiras turquesa.",
+   "fazer": [
+    "Moalboal: snorkel no cardume de milhões de sardinhas, saindo da praia",
+    "Cachoeiras de Kawasan: canyoneering descendo o rio de saltos turquesa",
+    "Ilha Pescador: mergulho em paredão perto de Moalboal",
+    "Cebu City: Cruz de Magalhães, Basílica do Santo Niño e Fort San Pedro",
+    "Malapascua: mergulho com tubarões-raposa ao amanhecer, no norte"
+   ],
+   "comer": [
+    "Lechon de Cebu: o leitão assado mais famoso do país",
+    "Puso: arroz cozido em sachê de folha de coqueiro",
+    "Danggit: peixinho seco frito no café da manhã"
+   ],
+   "dias": "4 a 5 dias: três em Moalboal com sardinhas, Pescador e Kawasan, e um na cidade; somem Malapascua para tubarões-raposa.",
+   "base": "Moalboal (Panagsama Beach); Malapascua no norte.",
+   "mover": "Voo a Cebu via Manila, Singapura ou Hong Kong; ônibus ou carro com motorista até Moalboal (3h).",
+   "moeda": "Peso filipino (PHP)",
+   "lingua": "Filipino (tagalo) e cebuano; inglês muito bom em todo lugar.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Evitem o nado com tubarões-baleia de Oslob, onde eles são alimentados para ficar. Façam o eTravel até 72 h antes do voo.",
+   "wiki": [
+    "Cebu",
+    "Moalboal"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Sardine run de Moalboal, ilha Pescador, Monad Shoal em Malapascua; sardinhas, tartarugas, peixes-sapo, tubarões-raposa",
+   "agua": 29
+  }
+ },
+ {
+  "name": "Bohol",
+  "country": "Filipinas",
+  "lat": 9.58,
+  "lon": 123.75,
+  "fh": 18,
+  "tags": "pmn",
+  "hi": [
+   30,
+   30,
+   31,
+   32,
+   33,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   30
+  ],
+  "rain": [
+   13,
+   10,
+   9,
+   6,
+   8,
+   13,
+   14,
+   12,
+   13,
+   15,
+   14,
+   14
+  ],
+  "blurb": "Chocolate Hills, társios minúsculos, praias de Panglao e mergulho em Balicasag.",
+  "risk": [
+   11,
+   12
+  ],
+  "iata": "TAG",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bohol panglao",
+  "guide": {
+   "sobre": "Bohol é uma ilha tranquila das Visayas, famosa pelas Chocolate Hills, mais de mil colinas redondas, e pelos társios, primatas minúsculos de olhos enormes. A ilha de Panglao, ligada por ponte, tem praias e mergulho.",
+   "fazer": [
+    "Chocolate Hills: mais de mil colinas redondas no centro da ilha",
+    "Santuário de Társios de Corella: os primatas minúsculos de olhos enormes",
+    "Balicasag e Virgin Island: mergulho e snorkel saindo de Panglao",
+    "Rio Loboc: passeio de barco entre palmeiras",
+    "Igrejas coloniais de Baclayon e Loboc"
+   ],
+   "comer": [
+    "Kalamay: doce de coco e arroz servido na casca de coco",
+    "Lechon e frutos do mar grelhados em Alona Beach",
+    "Calamay hati e pão ube das padarias locais"
+   ],
+   "dias": "4 dias: um no interior com Chocolate Hills, társios e rio Loboc, e três em Panglao com praia e mergulho.",
+   "base": "Panglao, em Alona Beach ou praias mais calmas como Dumaluan.",
+   "mover": "Voo a Bohol-Panglao via Manila ou ferry rápido de Cebu (2h); motorista ou scooter na ilha.",
+   "moeda": "Peso filipino (PHP)",
+   "lingua": "Filipino (tagalo) e cebuano; inglês muito bom em todo lugar.",
+   "fuso": 6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Visitem os társios só no santuário de Corella, que respeita os animais: evitem os criadouros de beira de estrada. Façam o eTravel até 72 h antes do voo.",
+   "wiki": [
+    "Bohol"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Balicasag, Pamilacan, Doljo Point e Cabilao; tartarugas, cardumes de xaréus, golfinhos, peixes-sapo",
+   "agua": 29
+  }
+ },
+ {
+  "name": "Delhi",
+  "country": "Índia",
+  "lat": 28.61,
+  "lon": 77.21,
+  "fh": 9.5,
+  "tags": "c",
+  "hi": [
+   21,
+   24,
+   30,
+   36,
+   40,
+   39,
+   35,
+   34,
+   34,
+   33,
+   28,
+   23
+  ],
+  "rain": [
+   2,
+   2,
+   2,
+   1,
+   2,
+   5,
+   12,
+   12,
+   6,
+   1,
+   0,
+   1
+  ],
+  "blurb": "Bazares da Velha Delhi, túmulos mogóis, Qutub Minar e a comida de rua mais famosa da Índia.",
+  "risk": [
+   5,
+   6
+  ],
+  "iata": "DEL",
+  "price": 550,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "delhi new delhi nova delhi delhi e agra",
+  "guide": {
+   "sobre": "Delhi é a capital da Índia, onde a Velha Delhi mogol, de bazares e mesquitas, convive com a Nova Delhi britânica de avenidas largas. É intensa e caótica, mas tem monumentos e comida de primeira.",
+   "fazer": [
+    "Jama Masjid e Chandni Chowk: mesquita e bazares da Velha Delhi de riquixá",
+    "Túmulo de Humayun: o mausoléu que inspirou o Taj Mahal",
+    "Qutub Minar: minarete de tijolo do século XII",
+    "Forte Vermelho: fortaleza dos imperadores mogóis",
+    "Gurudwara Bangla Sahib: templo sikh com cozinha comunitária aberta"
+   ],
+   "comer": [
+    "Butter chicken: frango no molho de tomate e manteiga, criado aqui",
+    "Paratha de Paranthe Wali Gali: pão recheado frito na Velha Delhi",
+    "Chaat: petiscos crocantes com iogurte e chutneys"
+   ],
+   "dias": "3 dias: Velha Delhi, Nova Delhi com Humayun e Lodhi Gardens, Qutub Minar e Hauz Khas; seguir de trem a Agra.",
+   "base": "Connaught Place ou bairros como Defence Colony e Hauz Khas.",
+   "mover": "Metrô excelente, Uber e Ola; trem Gatimaan ou Vande Bharat para Agra em 1h45.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Hindi; inglês bom em hotéis e entre os mais jovens.",
+   "fuso": 4,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Façam o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. De novembro a fevereiro há neblina e poluição forte; outubro e março são os melhores meses.",
+   "wiki": [
+    "Délhi"
+   ]
+  }
+ },
+ {
+  "name": "Agra",
+  "country": "Índia",
+  "lat": 27.18,
+  "lon": 78.01,
+  "fh": 11.5,
+  "tags": "c",
+  "hi": [
+   22,
+   26,
+   32,
+   38,
+   42,
+   41,
+   36,
+   33,
+   33,
+   33,
+   29,
+   24
+  ],
+  "rain": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   4,
+   11,
+   11,
+   6,
+   1,
+   0,
+   1
+  ],
+  "blurb": "Taj Mahal ao nascer do sol, Forte de Agra e a cidade mogol abandonada de Fatehpur Sikri.",
+  "risk": [
+   5,
+   6
+  ],
+  "iata": "DEL",
+  "price": 550,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "agra taj mahal",
+  "guide": {
+   "sobre": "Agra foi capital do Império Mogol e guarda o Taj Mahal, o Forte de Agra e, perto, a cidade abandonada de Fatehpur Sikri. A cidade em si é caótica, mas os três monumentos justificam duas noites.",
+   "fazer": [
+    "Taj Mahal: ao nascer do sol, com a luz rosada no mármore",
+    "Forte de Agra: palácios de arenito e mármore dos imperadores",
+    "Mehtab Bagh: jardim com vista do Taj do outro lado do rio ao pôr do sol",
+    "Itimad-ud-Daulah: o Baby Taj, com mármore incrustado",
+    "Fatehpur Sikri: capital mogol abandonada de arenito vermelho, a 1h"
+   ],
+   "comer": [
+    "Petha: doce translúcido de abóbora",
+    "Mughlai: kebabs e biryanis de herança mogol",
+    "Bedai com jalebi: café da manhã de rua"
+   ],
+   "dias": "2 dias: Taj ao amanhecer e Forte, Baby Taj e Mehtab Bagh ao pôr do sol, e Fatehpur Sikri.",
+   "base": "Perto do portão leste do Taj Mahal, em Taj Ganj ou Fatehabad Road.",
+   "mover": "Voo a Delhi e trem rápido de 1h45 (Gatimaan ou Vande Bharat); auto-riquixá e motorista em Agra.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Hindi; inglês bom em hotéis.",
+   "fuso": 4,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O Taj fecha às sextas. Façam o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. Comprem o ingresso online e entrem pelo portão leste, com menos fila.",
+   "wiki": [
+    "Agra",
+    "Taj Mahal"
+   ]
+  }
+ },
+ {
+  "name": "Darjeeling",
+  "country": "Índia",
+  "lat": 27.04,
+  "lon": 88.26,
+  "fh": 13,
+  "tags": "no",
+  "hi": [
+   9,
+   11,
+   15,
+   18,
+   19,
+   20,
+   20,
+   21,
+   20,
+   18,
+   15,
+   11
+  ],
+  "rain": [
+   1,
+   2,
+   4,
+   9,
+   16,
+   23,
+   28,
+   27,
+   20,
+   6,
+   1,
+   1
+  ],
+  "blurb": "Plantações de chá nas encostas do Himalaia, trem a vapor e o Kanchenjunga ao nascer do sol.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "IXB",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "darjeeling darjeeling e sikkim",
+  "guide": {
+   "sobre": "Darjeeling é uma cidade de montanha a 2.000 m, antiga estação de veraneio britânica, cercada de plantações de chá com vista para o Kanchenjunga, terceira montanha mais alta do mundo. Mistura culturas nepali, tibetana e bengali.",
+   "fazer": [
+    "Tiger Hill: nascer do sol sobre o Kanchenjunga e o Everest ao longe",
+    "Trem de Brinquedo de Darjeeling: trem a vapor patrimônio mundial, trecho até Ghum",
+    "Happy Valley ou Glenburn: visita e degustação em plantação de chá",
+    "Mosteiro de Ghum e Peace Pagoda",
+    "Chowrasta e Mall Road: passeio e casas de chá coloniais"
+   ],
+   "comer": [
+    "Momos: o lanche de todo o Himalaia oriental",
+    "Thukpa: sopa de macarrão tibetana",
+    "Chá de Darjeeling first flush: a colheita de primavera"
+   ],
+   "dias": "3 dias: Tiger Hill e Ghum, plantações de chá e o trem a vapor, e a cidade.",
+   "base": "Perto de Chowrasta e Mall Road.",
+   "mover": "Voo a Bagdogra via Delhi ou Calcutá e 3h de jipe compartilhado ou táxi.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Nepali, hindi e inglês bom.",
+   "fuso": 4,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Façam o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. Outubro, novembro e abril têm o céu mais limpo para ver as montanhas.",
+   "wiki": [
+    "Darjeeling"
+   ]
+  }
+ },
+ {
+  "name": "Sikkim",
+  "country": "Índia",
+  "lat": 27.33,
+  "lon": 88.61,
+  "fh": 13,
+  "tags": "no",
+  "hi": [
+   13,
+   15,
+   19,
+   21,
+   22,
+   23,
+   23,
+   23,
+   23,
+   21,
+   18,
+   15
+  ],
+  "rain": [
+   3,
+   5,
+   9,
+   16,
+   22,
+   25,
+   28,
+   27,
+   21,
+   9,
+   3,
+   2
+  ],
+  "blurb": "Estado budista do Himalaia com mosteiros, lagos de altitude e a capital Gangtok sob o Kanchenjunga.",
+  "risk": [
+   6,
+   7,
+   8
+  ],
+  "iata": "IXB",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "sikkim gangtok pelling siquim",
+  "guide": {
+   "sobre": "Sikkim é um pequeno estado himalaio da Índia, de cultura budista, com mosteiros, lagos de altitude e vales sob o Kanchenjunga. É limpo, tranquilo e muito diferente do resto da Índia.",
+   "fazer": [
+    "Gangtok: MG Marg, mosteiro de Enchey e o teleférico",
+    "Mosteiro de Rumtek: o maior mosteiro de Sikkim",
+    "Lago Tsomgo: lago a 3.700 m, a 1h30 de Gangtok",
+    "Pelling: mosteiro de Pemayangtse e vista do Kanchenjunga",
+    "Vale de Yumthang: rododendros e fontes termais no norte, com permissão"
+   ],
+   "comer": [
+    "Momos: o lanche de todo o Himalaia",
+    "Thenthuk: sopa tibetana de massa cortada à mão",
+    "Chhurpi: queijo de iaque seco"
+   ],
+   "dias": "4 a 5 dias: Gangtok e Rumtek, Tsomgo, e dois dias em Pelling; o norte exige mais tempo e tour.",
+   "base": "Gangtok perto de MG Marg, e Pelling.",
+   "mover": "Voo a Bagdogra e 4h a 5h de jipe até Gangtok; jipes compartilhados ou motorista entre as cidades.",
+   "moeda": "Rupia indiana (INR)",
+   "lingua": "Nepali, hindi e inglês bom.",
+   "fuso": 4,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Façam o e-Visa indiano no site oficial do governo (indianvisaonline.gov.in), não em intermediários. Sikkim exige Restricted Area Permit gratuito, emitido na chegada em Rangpo ou online; Tsomgo e o norte pedem permissão extra via agência.",
+   "wiki": [
+    "Siquim"
+   ]
+  }
+ }
+]

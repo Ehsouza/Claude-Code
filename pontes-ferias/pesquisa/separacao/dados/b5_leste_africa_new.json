@@ -1,0 +1,4724 @@
+[
+ {
+  "name": "Dubrovnik",
+  "country": "Croácia",
+  "lat": 42.65,
+  "lon": 18.09,
+  "fh": 2.3,
+  "tags": "pc",
+  "hi": [
+   12,
+   13,
+   15,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   22,
+   17,
+   14
+  ],
+  "rain": [
+   11,
+   10,
+   10,
+   11,
+   8,
+   5,
+   3,
+   3,
+   7,
+   10,
+   13,
+   12
+  ],
+  "blurb": "Cidade murada de pedra clara sobre o Adriático, com a ilha de Lokrum a 15 min de barco.",
+  "risk": [],
+  "iata": "DBV",
+  "price": 130,
+  "eclipse": [
+   "p",
+   67,
+   0,
+   "11:20",
+   58
+  ],
+  "alias": "dubrovnik ragusa dubrovnik e kotor",
+  "guide": {
+   "sobre": "Dubrovnik é uma cidade murada de pedra clara sobre o Adriático, com ruas de mármore e fortes debruçados sobre o mar. Rende uma viagem curta perfeita entre muralhas, ilhas próximas e praias de rocha.",
+   "fazer": [
+    "Muralhas de Dubrovnik: volta completa de 2 km sobre a cidade velha",
+    "Teleférico do Monte Srđ: vista da cidade e das ilhas Elafiti",
+    "Ilha de Lokrum: reserva natural com pavões, a 15 minutos de barco",
+    "Praia de Banje e Bar Buža: banho de rocha ao pé das muralhas",
+    "Ilhas Elafiti: barco de um dia por Koločep, Lopud e Šipan"
+   ],
+   "comer": [
+    "Crni rižot: risoto preto com tinta de lula",
+    "Ostras de Ston: da península de Pelješac, a 1h",
+    "Rožata: pudim de caramelo típico de Dubrovnik"
+   ],
+   "dias": "3 a 4 dias: 1 para a cidade velha e as muralhas, 1 para Lokrum e o teleférico, 1 para as ilhas Elafiti ou Cavtat.",
+   "base": "Fora da cidade murada, em Lapad ou Ploče, é mais barato e tranquilo; dentro dos muros para quem quer tudo a pé.",
+   "mover": "A pé na cidade velha e ônibus Libertas para Lapad; barcos saem do porto velho para Lokrum e as ilhas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Croata; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "As muralhas são melhores na abertura, antes do calor e dos navios de cruzeiro; o Dubrovnik Pass inclui muralhas e ônibus. Maio, junho e setembro têm mar bom e menos gente.",
+   "wiki": [
+    "Dubrovnik"
+   ]
+  }
+ },
+ {
+  "name": "Kotor",
+  "country": "Montenegro",
+  "lat": 42.42,
+  "lon": 18.77,
+  "fh": 2.3,
+  "tags": "cno",
+  "hi": [
+   11,
+   12,
+   15,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   21,
+   16,
+   12
+  ],
+  "rain": [
+   14,
+   13,
+   13,
+   12,
+   9,
+   6,
+   3,
+   4,
+   8,
+   11,
+   15,
+   15
+  ],
+  "blurb": "Cidade velha medieval no fundo de uma baía cercada de montanhas, com Perast a 20 min.",
+  "risk": [],
+  "iata": "DBV",
+  "price": 130,
+  "eclipse": [
+   "p",
+   67,
+   0,
+   "11:21",
+   58
+  ],
+  "alias": "kotor cattaro boka kotorska",
+  "guide": {
+   "sobre": "Kotor é uma cidade velha veneziana fechada por muralhas no fundo da Boka Kotorska, uma baía funda entre montanhas que parece fiorde. É compacta, barata perto da Croácia e boa base para Perast e a costa de Montenegro.",
+   "fazer": [
+    "Fortaleza de São João: subida de 1.350 degraus pela muralha até a vista da baía",
+    "Cidade velha de Kotor: catedral de São Trifão, praças e gatos",
+    "Perast: vilarejo barroco com a ilhota de Nossa Senhora das Rochas",
+    "Estrada da serpentina para Lovćen: 25 curvas sobre a baía e mausoléu de Njegoš",
+    "Caiaque na baía: remada saindo de Kotor ou Dobrota"
+   ],
+   "comer": [
+    "Presunto de Njeguši: presunto defumado da aldeia sobre a baía",
+    "Mexilhões buzara: com vinho branco e alho",
+    "Kačamak: polenta com queijo e creme da montanha"
+   ],
+   "dias": "3 dias: 1 para a cidade velha e a fortaleza, 1 para Perast de barco, 1 para Lovćen e Njeguši.",
+   "base": "Dentro da cidade velha para o clima; Dobrota ou Prčanj para ver a baía da janela.",
+   "mover": "De Dubrovnik (DBV) são 2h de ônibus ou carro com fronteira; Tivat (TIV) fica a 15 min mas tem menos voos. Ônibus locais e táxis na baía.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Montenegrino; inglês bom no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Na fronteira com a Croácia pode haver fila longa no verão; atravesse cedo e avise a locadora se levar o carro. Suba à fortaleza no fim da tarde ou ao amanhecer, quando os cruzeiros não estão.",
+   "wiki": [
+    "Kotor"
+   ]
+  }
+ },
+ {
+  "name": "Sofia",
+  "country": "Bulgária",
+  "lat": 42.7,
+  "lon": 23.32,
+  "fh": 3.0,
+  "tags": "cno",
+  "hi": [
+   3,
+   6,
+   11,
+   16,
+   21,
+   25,
+   28,
+   28,
+   23,
+   17,
+   10,
+   4
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   11,
+   13,
+   11,
+   8,
+   6,
+   6,
+   7,
+   9,
+   10
+  ],
+  "blurb": "Capital barata com cúpulas douradas, Monte Vitosha a 30 min e o Mosteiro de Rila em bate-volta.",
+  "risk": [],
+  "iata": "SOF",
+  "price": 100,
+  "eclipse": [
+   "p",
+   61,
+   0,
+   "12:28",
+   62
+  ],
+  "alias": "sofia sofiya sofia e plovdiv",
+  "guide": {
+   "sobre": "Sofia é uma capital pequena e barata, com igrejas ortodoxas, ruínas romanas no metrô e o Monte Vitosha colado na cidade. Serve de base para o Mosteiro de Rila, o mais famoso da Bulgária.",
+   "fazer": [
+    "Catedral Alexander Nevsky: cúpulas douradas e interior escuro de afrescos",
+    "Igreja de Boyana: afrescos medievais da UNESCO no pé da montanha",
+    "Serdica: ruínas romanas expostas entre as estações de metrô",
+    "Monte Vitosha: trilhas até Cherni Vrah e cachoeiras a 30 min",
+    "Mosteiro de Rila: mosteiro listrado nas montanhas, bate-volta de 2h"
+   ],
+   "comer": [
+    "Banitsa: folhado de queijo no café da manhã",
+    "Shopska: salada de tomate, pepino e queijo sirene",
+    "Kavarma: guisado de carne em pote de barro"
+   ],
+   "dias": "3 dias: 1 para o centro e as igrejas, 1 para Rila, 1 para Vitosha e Boyana.",
+   "base": "Centro perto do Vitosha Boulevard ou da praça Slaveykov.",
+   "mover": "Metrô do aeroporto ao centro; a pé no centro; excursão ou carro para Rila.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Búlgaro (alfabeto cirílico); inglês bom entre jovens.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Na Bulgária balançar a cabeça para os lados significa sim e para cima e baixo significa não. Em Rila, ombros e joelhos cobertos.",
+   "wiki": [
+    "Sófia",
+    "Mosteiro de Rila"
+   ]
+  }
+ },
+ {
+  "name": "Plovdiv",
+  "country": "Bulgária",
+  "lat": 42.15,
+  "lon": 24.75,
+  "fh": 3.0,
+  "tags": "co",
+  "hi": [
+   5,
+   8,
+   13,
+   19,
+   24,
+   28,
+   31,
+   31,
+   26,
+   19,
+   12,
+   6
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   9,
+   11,
+   9,
+   6,
+   4,
+   4,
+   6,
+   8,
+   8
+  ],
+  "blurb": "Cidade velha de casas coloridas sobre colinas, teatro romano e o bairro boêmio de Kapana.",
+  "risk": [],
+  "iata": "SOF",
+  "price": 100,
+  "eclipse": [
+   "p",
+   63,
+   0,
+   "12:30",
+   63
+  ],
+  "alias": "plovdiv philippopolis",
+  "guide": {
+   "sobre": "Plovdiv é uma das cidades mais antigas da Europa, com casas do renascimento búlgaro sobre três colinas e um teatro romano ainda em uso. É tranquila, barata e cheia de bares e galerias no bairro de Kapana.",
+   "fazer": [
+    "Cidade velha de Plovdiv: casas coloridas e Casa Balabanov",
+    "Teatro romano: arquibancada sobre a cidade, com concertos no verão",
+    "Kapana: ruelas criativas com bares, cafés e galerias",
+    "Colina Nebet Tepe: ruínas e pôr do sol sobre a planície",
+    "Mosteiro de Bachkovo: segundo maior da Bulgária, a 30 min"
+   ],
+   "comer": [
+    "Banitsa: folhado de queijo",
+    "Kebapche: salsicha de carne grelhada",
+    "Vinho Mavrud: tinto típico da região da Trácia"
+   ],
+   "dias": "2 a 3 dias: 1 para a cidade velha e o teatro, 1 para Kapana e Nebet Tepe, 1 para Bachkovo ou as termas de Hisarya.",
+   "base": "Cidade velha para o clima ou Kapana para estar perto dos bares.",
+   "mover": "Voo a Sofia e ônibus ou trem a Plovdiv (cerca de 2h); tudo a pé no centro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Búlgaro (alfabeto cirílico); inglês bom entre jovens.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "O aeroporto de Plovdiv tem poucos voos: Sofia é mais prático. Use sapatos firmes: as ruas da cidade velha são de pedra irregular.",
+   "wiki": [
+    "Plovdiv"
+   ]
+  }
+ },
+ {
+  "name": "Fez",
+  "country": "Marrocos",
+  "lat": 34.06,
+  "lon": -4.98,
+  "fh": 1.8,
+  "tags": "c",
+  "hi": [
+   16,
+   17,
+   20,
+   22,
+   26,
+   31,
+   35,
+   35,
+   30,
+   25,
+   20,
+   17
+  ],
+  "rain": [
+   9,
+   9,
+   8,
+   8,
+   5,
+   2,
+   0,
+   1,
+   3,
+   6,
+   9,
+   9
+  ],
+  "blurb": "A medina mais labiríntica do mundo, com curtumes, madraças e riads, a 1h50 de voo.",
+  "risk": [],
+  "iata": "FEZ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   98,
+   0,
+   "09:47",
+   39
+  ],
+  "alias": "fes fez fes el bali fez e chefchaouen",
+  "guide": {
+   "sobre": "Fez el-Bali é uma medina medieval com milhares de vielas, curtumes e madraças, e ainda funciona como cidade viva. É o lugar mais intenso do Marrocos para artesanato, arquitetura e comida.",
+   "fazer": [
+    "Curtume Chouara: tanques de tingir couro vistos dos terraços",
+    "Madraça Bou Inania: azulejos e madeira entalhada do século XIV",
+    "Bab Bou Jeloud: portão azul de entrada da medina",
+    "Mesquita Al Quaraouiyine: espiar o pátio da universidade mais antiga do mundo",
+    "Túmulos Merínidas: vista da medina ao pôr do sol"
+   ],
+   "comer": [
+    "Tagine: cozido lento de carne ou frango com legumes",
+    "Pastilla de pombo: especialidade folhada e doce de Fez",
+    "Harira: sopa de grão-de-bico e lentilha"
+   ],
+   "dias": "3 dias: 1 com guia na medina, 1 para madraças e curtumes, 1 para Fes el-Jdid, o Mellah e um hammam.",
+   "base": "Riad dentro da medina, perto de Bab Bou Jeloud para ter táxi na porta.",
+   "mover": "A pé na medina; petit taxi para fora dela; Volubilis e Meknès em bate-volta de carro ou trem.",
+   "moeda": "Dirham marroquino (MAD)",
+   "lingua": "Árabe e francês; inglês razoável no turismo.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Contrate um guia oficial pelo riad para a primeira manhã: evita falsos guias e lojas de comissão. Recuse quem diz que uma rua está fechada e oferece levar vocês.",
+   "wiki": [
+    "Fez (Marrocos)"
+   ]
+  }
+ },
+ {
+  "name": "Chefchaouen",
+  "country": "Marrocos",
+  "lat": 35.17,
+  "lon": -5.27,
+  "fh": 1.8,
+  "tags": "cno",
+  "hi": [
+   15,
+   16,
+   18,
+   20,
+   24,
+   28,
+   32,
+   32,
+   28,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   10,
+   10,
+   9,
+   8,
+   5,
+   2,
+   0,
+   1,
+   3,
+   7,
+   10,
+   11
+  ],
+  "blurb": "A cidade azul nas montanhas do Rif, calma, barata e com trilhas até a cascata de Akchour.",
+  "risk": [],
+  "iata": "TNG",
+  "price": 110,
+  "eclipse": [
+   "p",
+   99,
+   0,
+   "09:47",
+   38
+  ],
+  "alias": "chefchaouen chaouen xauen",
+  "guide": {
+   "sobre": "Chefchaouen é uma cidade pintada de azul nas encostas do Rif, com medina pequena e ritmo calmo. Ótima para descansar, fotografar e caminhar nas montanhas em volta.",
+   "fazer": [
+    "Medina de Chefchaouen: ruas azuis e praça Outa el Hammam",
+    "Kasbah: jardim e torre com vista dos telhados",
+    "Mesquita Espanhola: mirante do pôr do sol sobre a cidade",
+    "Ras el Maa: fonte e lavadouros na entrada da medina",
+    "Cascatas de Akchour e Ponte de Deus: trilha no Parque Talassemtane a 45 min"
+   ],
+   "comer": [
+    "Queijo de cabra do Rif: fresco e salgado",
+    "Bissara: sopa de favas com azeite e cominho",
+    "Tagine de cabrito com ameixa"
+   ],
+   "dias": "2 a 3 dias: 1 para a medina e a Mesquita Espanhola, 1 para Akchour, 1 opcional para Tetuão.",
+   "base": "Riad dentro da medina, de preferência na parte alta.",
+   "mover": "Voo a Tânger e 2h30 de carro ou ônibus CTM; também 4h de Fez. A pé na cidade; grand taxi para Akchour.",
+   "moeda": "Dirham marroquino (MAD)",
+   "lingua": "Árabe e francês; inglês razoável no turismo.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Não fotografe moradores sem pedir, e espere ofertas de haxixe: um não firme basta. Primavera e outono são as melhores épocas; no inverno faz frio e chove.",
+   "wiki": [
+    "Chefchaouen"
+   ]
+  }
+ },
+ {
+  "name": "Naxos",
+  "country": "Grécia",
+  "lat": 37.1,
+  "lon": 25.38,
+  "fh": 4.5,
+  "tags": "pc",
+  "hi": [
+   14,
+   15,
+   16,
+   19,
+   23,
+   27,
+   29,
+   29,
+   26,
+   23,
+   19,
+   16
+  ],
+  "rain": [
+   9,
+   8,
+   6,
+   3,
+   2,
+   0,
+   0,
+   0,
+   1,
+   4,
+   6,
+   9
+  ],
+  "blurb": "A maior das Cíclades: praias longas de areia, aldeias de montanha e a Portara de Apolo no porto.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "ATH",
+  "price": 140,
+  "eclipse": [
+   "p",
+   79,
+   0,
+   "12:36",
+   68
+  ],
+  "alias": "naxos naksos naxos e milos",
+  "guide": {
+   "sobre": "Naxos é a maior e mais verde das Cíclades, com praias longas de areia, aldeias de mármore no interior e comida farta. É menos cara e cheia que Santorini e Mykonos.",
+   "fazer": [
+    "Portara: portal do templo de Apolo no porto, ao pôr do sol",
+    "Praia de Plaka e Agios Prokopios: areia longa e mar calmo",
+    "Aldeia de Halki: destilaria de kitron e casas venezianas",
+    "Apeiranthos: aldeia de mármore na montanha",
+    "Kouros de Melanes: estátua gigante deitada numa pedreira antiga"
+   ],
+   "comer": [
+    "Graviera de Naxos: queijo duro de vaca da ilha",
+    "Batata de Naxos: frita ou assada, famosa na Grécia",
+    "Kitron: licor de folha de cidra"
+   ],
+   "dias": "4 dias: 1 para Chora e o Kastro, 2 para praias do oeste, 1 de carro pelas aldeias do interior.",
+   "base": "Chora para restaurantes e ferry; Agios Prokopios ou Plaka para praia.",
+   "mover": "Voo a Atenas e ferry do Pireu (3h30 a 5h) ou voo curto a Naxos (JNX); carro ou quadriciclo na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em julho e agosto o vento meltemi pode atrasar barcos; reserve o ferry no Ferryhopper. Maio, junho e setembro são o melhor equilíbrio.",
+   "wiki": [
+    "Naxos"
+   ]
+  }
+ },
+ {
+  "name": "Milos",
+  "country": "Grécia",
+  "lat": 36.73,
+  "lon": 24.43,
+  "fh": 5.0,
+  "tags": "pno",
+  "hi": [
+   14,
+   14,
+   16,
+   19,
+   23,
+   27,
+   29,
+   29,
+   26,
+   22,
+   18,
+   15
+  ],
+  "rain": [
+   9,
+   8,
+   6,
+   3,
+   2,
+   0,
+   0,
+   0,
+   1,
+   4,
+   6,
+   9
+  ],
+  "blurb": "Ilha vulcânica de rochas brancas em Sarakiniko, cavernas de Kleftiko e vilas de pescadores coloridas.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "ATH",
+  "price": 140,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "12:35",
+   68
+  ],
+  "alias": "milos melos",
+  "guide": {
+   "sobre": "Milos é uma ilha vulcânica das Cíclades com mais de 70 praias, rochas lunares e casas de barco pintadas na beira d'água. É ideal para quem quer praia diferente e menos agito.",
+   "fazer": [
+    "Sarakiniko: rochas brancas lunares sobre o mar",
+    "Kleftiko: passeio de barco até cavernas e arcos de pedra",
+    "Klima: casas de pescadores coloridas com barcos embaixo",
+    "Plaka e Kastro: vila alta com pôr do sol sobre a baía",
+    "Catacumbas cristãs e local da Vênus de Milo"
+   ],
+   "comer": [
+    "Pitarakia: tortinhas de queijo de Milos",
+    "Ladenia: pão achatado com tomate e cebola",
+    "Peixe grelhado em Pollonia"
+   ],
+   "dias": "3 a 4 dias: 1 para Plaka e Klima, 1 para o barco a Kleftiko, 1 a 2 de praias.",
+   "base": "Adamas para ferry e serviços; Pollonia para clima de vila; Plaka para o pôr do sol.",
+   "mover": "Voo a Atenas e ferry do Pireu (3h a 7h) ou voo curto a Milos (MLO); carro ou quadriciclo na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Muitas praias são de terra batida no acesso: carro pequeno ou quadriciclo resolve. Reserve o barco a Kleftiko com antecedência no verão.",
+   "wiki": [
+    "Milos"
+   ]
+  }
+ },
+ {
+  "name": "Split",
+  "country": "Croácia",
+  "lat": 43.51,
+  "lon": 16.44,
+  "fh": 2.1,
+  "tags": "pc",
+  "hi": [
+   11,
+   12,
+   15,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   21,
+   16,
+   12
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   9,
+   7,
+   6,
+   3,
+   4,
+   6,
+   8,
+   10,
+   10
+  ],
+  "blurb": "Palácio de Diocleciano vivo, colina de Marjan com praias e barcos para as ilhas dálmatas.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "SPU",
+  "price": 120,
+  "eclipse": [
+   "p",
+   64,
+   0,
+   "11:18",
+   57
+  ],
+  "alias": "split spalato split e hvar",
+  "guide": {
+   "sobre": "Split é uma cidade construída dentro e em volta do Palácio de Diocleciano, com bares e casas nos muros romanos. Combina vida urbana, praias e barcos diários para as ilhas.",
+   "fazer": [
+    "Palácio de Diocleciano: porões, peristilo e torre do sino",
+    "Colina Marjan: trilhas e praias com vista para Split",
+    "Praia Bačvice: areia na cidade e jogo de picigin",
+    "Riva: orla para café e pôr do sol",
+    "Cascatas de Krka ou Trogir: bate-volta a 30 min a 1h"
+   ],
+   "comer": [
+    "Pašticada: carne cozida em vinho e ameixa com nhoque",
+    "Soparnik: torta de acelga da região",
+    "Peixe grelhado com blitva: acelga e batata"
+   ],
+   "dias": "3 dias: 1 para o palácio e a Riva, 1 para Marjan e praia, 1 para Trogir, Krka ou ilha em bate-volta.",
+   "base": "Dentro ou perto do palácio; Varoš para algo mais calmo e barato.",
+   "mover": "Ônibus do aeroporto (30 min); tudo a pé; catamarãs e balsas para as ilhas saem do porto.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Croata; inglês muito bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em julho e agosto reserve tudo cedo: lota e os preços dobram. Fim de maio, junho e setembro são o melhor equilíbrio.",
+   "wiki": [
+    "Split (Croácia)"
+   ]
+  }
+ },
+ {
+  "name": "Hvar",
+  "country": "Croácia",
+  "lat": 43.17,
+  "lon": 16.44,
+  "fh": 2.1,
+  "tags": "pn",
+  "hi": [
+   12,
+   13,
+   15,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   21,
+   17,
+   13
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   7,
+   5,
+   4,
+   2,
+   2,
+   5,
+   8,
+   10,
+   10
+  ],
+  "blurb": "Ilha ensolarada de lavanda, cidade veneziana com fortaleza e enseadas das ilhas Pakleni.",
+  "risk": [
+   1,
+   2,
+   12
+  ],
+  "iata": "SPU",
+  "price": 120,
+  "eclipse": [
+   "p",
+   64,
+   0,
+   "11:18",
+   57
+  ],
+  "alias": "hvar lesina",
+  "guide": {
+   "sobre": "Hvar é a ilha mais ensolarada da Croácia, com cidade veneziana elegante, campos de lavanda e enseadas de água transparente. Tem noite agitada na cidade de Hvar e calma em Stari Grad e Jelsa.",
+   "fazer": [
+    "Fortaleza de Hvar: vista da cidade e das ilhas Pakleni",
+    "Ilhas Pakleni: táxi-barco para enseadas como Palmižana",
+    "Stari Grad: cidade calma e planície agrícola da UNESCO",
+    "Praia de Dubovica: enseada de seixos com casa de pedra",
+    "Velo Grablje: aldeia da lavanda no interior"
+   ],
+   "comer": [
+    "Gregada: ensopado de peixe com batata",
+    "Hvarska paprenjak: biscoito de mel e pimenta",
+    "Vinho Plavac Mali: tinto das encostas do sul"
+   ],
+   "dias": "3 a 4 dias: 1 para a cidade de Hvar e a fortaleza, 1 para as Pakleni, 1 para Stari Grad e praias do sul.",
+   "base": "Cidade de Hvar para agito; Stari Grad ou Jelsa para economizar e descansar.",
+   "mover": "Voo a Split e catamarã para a cidade de Hvar (1h) ou balsa para Stari Grad (2h); scooter ou ônibus na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Croata; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Reserve o catamarã e a hospedagem cedo para julho e agosto. A lavanda floresce no fim de junho e começo de julho.",
+   "wiki": [
+    "Hvar"
+   ]
+  }
+ },
+ {
+  "name": "Zagreb",
+  "country": "Croácia",
+  "lat": 45.81,
+  "lon": 15.98,
+  "fh": 2.3,
+  "tags": "c",
+  "hi": [
+   4,
+   7,
+   12,
+   17,
+   22,
+   25,
+   28,
+   27,
+   22,
+   16,
+   10,
+   5
+  ],
+  "rain": [
+   8,
+   7,
+   9,
+   11,
+   11,
+   11,
+   8,
+   8,
+   8,
+   9,
+   10,
+   9
+  ],
+  "blurb": "Cafés, mercado Dolac e a cidade alta de telhados coloridos, com um dos melhores Advents da Europa.",
+  "risk": [],
+  "iata": "ZAG",
+  "price": 130,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "11:15",
+   55
+  ],
+  "alias": "zagreb agram zagreb e plitvice",
+  "guide": {
+   "sobre": "Zagreb é uma capital centro-europeia tranquila, com cidade alta medieval, cafés ao ar livre e museus curiosos. Rende um fim de semana barato e fica ótima em dezembro com o mercado de Natal.",
+   "fazer": [
+    "Gornji Grad: cidade alta com a igreja de São Marcos de telhado colorido",
+    "Mercado Dolac: frutas, queijos e flores sob guarda-sóis vermelhos",
+    "Museu dos Relacionamentos Desfeitos: objetos doados de ex-casais",
+    "Funicular e Torre Lotrščak: vista da cidade e canhão do meio-dia",
+    "Cemitério Mirogoj: arcadas e cúpulas num parque"
+   ],
+   "comer": [
+    "Štrukli: massa recheada de queijo, cozida ou gratinada",
+    "Purica s mlincima: peru assado com massa fina",
+    "Kremšnita: mil-folhas de creme de Samobor"
+   ],
+   "dias": "2 a 3 dias: 1 para a cidade alta e o Dolac, 1 para Donji Grad, museus e Mirogoj, 1 para Samobor ou o parque Maksimir.",
+   "base": "Donji Grad perto da praça Ban Jelačić ou a cidade alta.",
+   "mover": "Ônibus do aeroporto (30 min); a pé e bonde na cidade.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Croata; inglês muito bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em dezembro o Advent de Zagreb lota hotéis: reserve cedo. Domingo de manhã o Dolac e a Tkalčićeva enchem de gente local.",
+   "wiki": [
+    "Zagreb"
+   ]
+  }
+ },
+ {
+  "name": "Plitvice",
+  "country": "Croácia",
+  "lat": 44.88,
+  "lon": 15.62,
+  "fh": 2.3,
+  "tags": "no",
+  "hi": [
+   3,
+   5,
+   9,
+   14,
+   19,
+   22,
+   25,
+   25,
+   20,
+   14,
+   8,
+   4
+  ],
+  "rain": [
+   12,
+   11,
+   12,
+   14,
+   15,
+   14,
+   11,
+   10,
+   11,
+   12,
+   14,
+   13
+  ],
+  "blurb": "Dezesseis lagos turquesa em escada ligados por cascatas e passarelas de madeira no meio da floresta.",
+  "risk": [],
+  "iata": "ZAG",
+  "price": 130,
+  "eclipse": [
+   "p",
+   56,
+   0,
+   "11:16",
+   55
+  ],
+  "alias": "plitvice plitvicka jezera lagos de plitvice",
+  "guide": {
+   "sobre": "Os Lagos de Plitvice são um parque nacional de 16 lagos em degraus, ligados por cascatas e passarelas de madeira. Vale dormir perto para entrar na abertura e ver os lagos sem multidão.",
+   "fazer": [
+    "Lagos inferiores: trilha até a Grande Cascata (Veliki slap) de 78 m",
+    "Lagos superiores: passarelas entre cascatas e o lago Prošćansko",
+    "Barco elétrico no lago Kozjak: travessia entre as duas partes",
+    "Rastoke: vila de moinhos sobre cascatas em Slunj, a 30 min",
+    "Mirante sobre os lagos inferiores: a foto clássica do parque"
+   ],
+   "comer": [
+    "Truta grelhada: dos rios da região",
+    "Cordeiro no espeto: assado em restaurantes de estrada",
+    "Queijo de Lika: queijo de ovelha das montanhas"
+   ],
+   "dias": "2 dias: 1 para os lagos inferiores e o barco, 1 para os superiores; somar Rastoke no caminho.",
+   "base": "Pousadas em Mukinje, Jezerce ou Rastovača, a pé das entradas 1 e 2.",
+   "mover": "Voo a Zagreb e 2h de ônibus ou carro; Zadar (ZAD) fica a 1h45. Dentro do parque, a pé, barco e trem panorâmico.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Croata; inglês muito bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Compre o ingresso online com horário de entrada no verão: há limite diário. Banho nos lagos é proibido; no inverno as cascatas congelam e o parque fica quase vazio.",
+   "wiki": [
+    "Parque Nacional dos Lagos de Plitvice"
+   ]
+  }
+ },
+ {
+  "name": "Meteora",
+  "country": "Grécia",
+  "lat": 39.72,
+  "lon": 21.63,
+  "fh": 3.0,
+  "tags": "cno",
+  "hi": [
+   9,
+   11,
+   14,
+   19,
+   24,
+   29,
+   32,
+   32,
+   27,
+   21,
+   15,
+   11
+  ],
+  "rain": [
+   9,
+   9,
+   9,
+   8,
+   7,
+   5,
+   3,
+   3,
+   4,
+   7,
+   10,
+   10
+  ],
+  "blurb": "Mosteiros ortodoxos no topo de rochedos gigantes sobre a planície da Tessália, com trilhas entre eles.",
+  "risk": [],
+  "iata": "SKG",
+  "price": 110,
+  "eclipse": [
+   "p",
+   70,
+   0,
+   "12:33",
+   66
+  ],
+  "alias": "meteora kalambaka kastraki meteora e tessalonica",
+  "guide": {
+   "sobre": "Meteora é um conjunto de mosteiros ortodoxos empoleirados em pilares de rocha de até 400 m sobre a cidade de Kalambaka. É um dos lugares mais impressionantes da Grécia, bom para trilha, fotografia e silêncio.",
+   "fazer": [
+    "Mosteiro do Grande Meteoro: o maior e mais antigo dos mosteiros",
+    "Mosteiro de Varlaam: afrescos e o antigo guincho de cordas",
+    "Mosteiro de Roussanou: sobre um rochedo estreito, com ponte",
+    "Trilhas entre Kastraki e os mosteiros: caminhos antigos de monges",
+    "Mirantes ao pôr do sol: rochedos iluminados acima de Kastraki"
+   ],
+   "comer": [
+    "Spetzofai: linguiça com pimentões",
+    "Feta e tsipouro: aperitivo com aguardente local",
+    "Kontosouvli: porco no espeto"
+   ],
+   "dias": "2 a 3 dias: 1 para os mosteiros do norte, 1 para os do sul e o pôr do sol, 1 de trilha ou escalada.",
+   "base": "Kastraki, aos pés dos rochedos, ou Kalambaka para mais serviços.",
+   "mover": "Voo a Tessalônica e 3h de carro ou trem com troca até Kalambaka (cerca de 4h); Atenas fica a 4h30 de trem. Carro ou ônibus local entre os mosteiros.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Nos mosteiros é preciso ombros e joelhos cobertos e, para mulheres, saia (emprestam na entrada). Cada mosteiro fecha um dia por semana: confira antes.",
+   "wiki": [
+    "Meteora"
+   ]
+  }
+ },
+ {
+  "name": "Tessalônica",
+  "country": "Grécia",
+  "lat": 40.64,
+  "lon": 22.94,
+  "fh": 3.0,
+  "tags": "c",
+  "hi": [
+   9,
+   11,
+   14,
+   19,
+   24,
+   29,
+   32,
+   31,
+   27,
+   21,
+   15,
+   11
+  ],
+  "rain": [
+   7,
+   7,
+   8,
+   7,
+   7,
+   5,
+   3,
+   3,
+   4,
+   6,
+   8,
+   8
+  ],
+  "blurb": "Orla com a Torre Branca, igrejas bizantinas, bairro alto de Ano Poli e a melhor comida de rua da Grécia.",
+  "risk": [],
+  "iata": "SKG",
+  "price": 110,
+  "eclipse": [
+   "p",
+   68,
+   0,
+   "12:32",
+   64
+  ],
+  "alias": "thessaloniki salonica salonika tessalonica",
+  "guide": {
+   "sobre": "Tessalônica é a segunda cidade da Grécia, universitária e animada, com monumentos romanos e bizantinos no meio do centro. Tem orla longa, mercados e fama de comer melhor que Atenas.",
+   "fazer": [
+    "Torre Branca e orla: passeio ao pôr do sol até os Guarda-Chuvas de Zongolopoulos",
+    "Rotunda e Arco de Galério: monumentos romanos no centro",
+    "Ano Poli: cidade alta com muralhas e vista do golfo",
+    "Igreja de Agios Dimitrios: basílica e cripta do padroeiro",
+    "Mercados Modiano e Kapani: bancas de azeitonas, peixe e especiarias"
+   ],
+   "comer": [
+    "Bougatsa: folhado com creme ou queijo no café da manhã",
+    "Koulouri: rosca de gergelim vendida na rua",
+    "Trigona Panoramatos: cones de massa folhada com creme"
+   ],
+   "dias": "2 a 3 dias: 1 para a orla e os monumentos, 1 para Ano Poli e os mercados, 1 para praias da Calcídica ou Vergina.",
+   "base": "Centro perto da praça Aristotelous ou Ladadika, bairro de bares.",
+   "mover": "Ônibus X1 do aeroporto (40 min); a pé e metrô novo no centro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "O túmulo real de Vergina, de Filipe II, fica a 1h e vale o bate-volta. No verão vá à praia na Calcídica, a 1h de carro.",
+   "wiki": [
+    "Salonica"
+   ]
+  }
+ },
+ {
+  "name": "Bucareste",
+  "country": "Romênia",
+  "lat": 44.43,
+  "lon": 26.1,
+  "fh": 3.3,
+  "tags": "c",
+  "hi": [
+   2,
+   5,
+   11,
+   18,
+   23,
+   27,
+   30,
+   30,
+   25,
+   18,
+   10,
+   4
+  ],
+  "rain": [
+   6,
+   6,
+   6,
+   7,
+   9,
+   9,
+   7,
+   5,
+   5,
+   5,
+   6,
+   7
+  ],
+  "blurb": "Palácio do Parlamento gigante, cidade velha de Lipscani e uma das livrarias mais bonitas do mundo.",
+  "risk": [],
+  "iata": "OTP",
+  "price": 100,
+  "eclipse": [
+   "p",
+   50,
+   0,
+   "12:30",
+   61
+  ],
+  "alias": "bucharest bucuresti bucareste e delta do danubio",
+  "guide": {
+   "sobre": "Bucareste mistura avenidas da era comunista, igrejas ortodoxas e palacetes belle époque. É barata, animada à noite e tem muito para ver em 2 ou 3 dias.",
+   "fazer": [
+    "Palácio do Parlamento: visita guiada ao segundo maior edifício administrativo do mundo",
+    "Lipscani: cidade velha com a livraria Cărturești Carusel",
+    "Museu da Aldeia: casas tradicionais no parque Herăstrău",
+    "Calea Victoriei: Ateneu Romeno e palacetes",
+    "Palácio Mogoșoaia: palácio brâncovenesc a 30 min"
+   ],
+   "comer": [
+    "Sarmale: charutos de repolho com polenta",
+    "Mici: rolinhos de carne grelhada com mostarda",
+    "Papanași: bolinhos fritos com creme azedo e geleia"
+   ],
+   "dias": "3 dias: 1 para o Parlamento e Lipscani, 1 para museus e a Calea Victoriei, 1 para Herăstrău ou Mogoșoaia.",
+   "base": "Centro antigo ou praça Romana.",
+   "mover": "Ônibus 783 ou trem do aeroporto; metrô e Bolt na cidade.",
+   "moeda": "Leu romeno (RON)",
+   "lingua": "Romeno; inglês bom entre jovens, pouco nas aldeias.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Leve passaporte para a visita do Parlamento, que é só com reserva. Use Bolt e evite táxis parados na estação Gara de Nord.",
+   "wiki": [
+    "Bucareste"
+   ]
+  }
+ },
+ {
+  "name": "Delta do Danúbio",
+  "country": "Romênia",
+  "lat": 45.17,
+  "lon": 29.3,
+  "fh": 3.3,
+  "tags": "no",
+  "hi": [
+   2,
+   4,
+   9,
+   16,
+   22,
+   26,
+   29,
+   29,
+   24,
+   17,
+   10,
+   4
+  ],
+  "rain": [
+   5,
+   5,
+   5,
+   6,
+   7,
+   7,
+   5,
+   4,
+   4,
+   4,
+   6,
+   6
+  ],
+  "blurb": "O maior delta da Europa: canais, lagos e pelicanos de barco, com pousadas de pescadores sem estrada.",
+  "risk": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "iata": "OTP",
+  "price": 100,
+  "eclipse": [
+   "p",
+   47,
+   0,
+   "12:33",
+   61
+  ],
+  "alias": "danube delta delta dunarii tulcea sulina",
+  "guide": {
+   "sobre": "O Delta do Danúbio é o maior delta e área úmida da Europa, com canais, juncos e lagos onde vivem pelicanos e centenas de aves. A maioria das aldeias só se alcança de barco, o que garante silêncio e natureza.",
+   "fazer": [
+    "Passeio de barco pelos canais: saindo de Tulcea, Crișan ou Mila 23",
+    "Lago Fortuna e canal Mila 23: pelicanos e garças ao amanhecer",
+    "Sulina: vila no fim do rio, farol velho e praia do Mar Negro",
+    "Floresta de Letea: carvalhos e cavalos selvagens nas dunas",
+    "Caiaque com guia: canais estreitos onde barcos maiores não entram"
+   ],
+   "comer": [
+    "Ciorbă de pește: sopa de peixe do Danúbio",
+    "Saramură: carpa grelhada em salmoura com alho",
+    "Plachie: peixe cozido com tomate e cebola"
+   ],
+   "dias": "3 dias: 1 de viagem e barco a partir de Tulcea, 2 numa pousada no meio do delta com passeios ao amanhecer.",
+   "base": "Pousadas de pescadores em Crișan, Mila 23 ou Sulina; Tulcea para a primeira noite.",
+   "mover": "Voo a Bucareste e 4 a 5h de ônibus ou carro até Tulcea; barcos de linha (Navrom) ou fretados no delta.",
+   "moeda": "Leu romeno (RON)",
+   "lingua": "Romeno; inglês bom entre jovens, pouco nas aldeias.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Maio a setembro é a melhor época, com aves migratórias; leve repelente forte. Os barcos de linha não saem todo dia: combine o traslado com a pousada.",
+   "wiki": [
+    "Delta do Danúbio"
+   ]
+  }
+ },
+ {
+  "name": "Dakar",
+  "country": "Senegal",
+  "lat": 14.72,
+  "lon": -17.47,
+  "fh": 5.0,
+  "tags": "cpo",
+  "hi": [
+   26,
+   26,
+   26,
+   25,
+   26,
+   29,
+   30,
+   30,
+   31,
+   31,
+   30,
+   28
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   5,
+   10,
+   9,
+   2,
+   0,
+   0
+  ],
+  "blurb": "Música, mercados e ondas na ponta da África, com a ilha de Gorée a 20 min de balsa.",
+  "risk": [
+   8,
+   9
+  ],
+  "iata": "DSS",
+  "price": 350,
+  "eclipse": [
+   "p",
+   35,
+   0,
+   "08:30",
+   12
+  ],
+  "alias": "dakar dakar senegal dakar e saloum",
+  "guide": {
+   "sobre": "Dakar é uma capital vibrante na ponta mais ocidental da África, com música ao vivo, mercados, surfe e praias. A ilha de Gorée e o Lac Rose ficam perto e fecham bem uma viagem curta.",
+   "fazer": [
+    "Ilha de Gorée: casa dos escravos e ruas coloridas, a 20 min de balsa",
+    "Monumento ao Renascimento Africano e farol de Mamelles: vista da cidade",
+    "Lac Rose: lago rosado de sal a 1h de Dakar",
+    "Ilha de Ngor: praias e surfe a 5 min de piroga",
+    "Mercado Kermel e Soumbédioune: tecidos, artesanato e peixe"
+   ],
+   "comer": [
+    "Thieboudienne: arroz com peixe e legumes, prato nacional",
+    "Yassa: frango ou peixe com cebola e limão",
+    "Bissap: suco de hibisco gelado"
+   ],
+   "dias": "3 a 4 dias: 1 para o centro e mercados, 1 para Gorée, 1 para Lac Rose, 1 para praia em Ngor ou Almadies.",
+   "base": "Almadies ou Ngor, perto do mar; Plateau para o centro.",
+   "mover": "Aeroporto AIBD a 50 min por autoestrada; táxi negociado ou Yango na cidade; balsa para Gorée no porto.",
+   "moeda": "Franco CFA da África Ocidental (XOF)",
+   "lingua": "Francês e wolof; inglês pouco falado.",
+   "fuso": -1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Vá de novembro a maio: tempo seco e calor moderado. Vacina de febre amarela é recomendada; negocie o preço do táxi antes de entrar.",
+   "wiki": [
+    "Dakar",
+    "Ilha de Gorée"
+   ]
+  }
+ },
+ {
+  "name": "Delta do Saloum",
+  "country": "Senegal",
+  "lat": 13.95,
+  "lon": -16.65,
+  "fh": 5.0,
+  "tags": "pno",
+  "hi": [
+   30,
+   32,
+   33,
+   33,
+   33,
+   33,
+   31,
+   30,
+   31,
+   32,
+   32,
+   30
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   7,
+   12,
+   10,
+   3,
+   0,
+   0
+  ],
+  "blurb": "Manguezais, ilhas de conchas e aves de piroga, com ecolodges à beira d'água a 3h de Dakar.",
+  "risk": [
+   8,
+   9
+  ],
+  "iata": "DSS",
+  "price": 350,
+  "eclipse": [
+   "p",
+   32,
+   0,
+   "08:32",
+   13
+  ],
+  "alias": "sine saloum siné saloum saloum",
+  "guide": {
+   "sobre": "O Delta do Saloum é um labirinto de manguezais, canais e ilhas no sul de Dakar, patrimônio da UNESCO. É lugar de piroga, aves, aldeias de pescadores e ecolodges simples.",
+   "fazer": [
+    "Piroga pelos bolongs: canais de manguezal entre ilhas e aves",
+    "Joal-Fadiouth: vila sobre ilha de conchas ligada por ponte de madeira",
+    "Ilha de Mar Lodj: aldeias e praias sem carros",
+    "Reserva de Fathala: girafas e rinocerontes perto de Toubacouta",
+    "Pôr do sol nos bancos de areia de Palmarin"
+   ],
+   "comer": [
+    "Peixe grelhado com arroz: pescado do dia",
+    "Ostras do mangue: grelhadas com limão",
+    "Thiakry: sobremesa de painço com leite"
+   ],
+   "dias": "3 dias: 1 de traslado e Joal-Fadiouth, 2 de piroga, aves e praia no lodge.",
+   "base": "Ecolodge em Palmarin, Ndangane, Mar Lodj ou Toubacouta.",
+   "mover": "Voo a Dakar e 3h de carro ou motorista contratado; pirogas nas ilhas.",
+   "moeda": "Franco CFA da África Ocidental (XOF)",
+   "lingua": "Francês e wolof; inglês pouco falado.",
+   "fuso": -1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Leve repelente e tome a vacina de febre amarela; muitos lodges fecham ou funcionam pouco nas chuvas de agosto e setembro.",
+   "wiki": [
+    "Joal-Fadiouth"
+   ]
+  }
+ },
+ {
+  "name": "Serengeti",
+  "country": "Tanzânia",
+  "lat": -2.45,
+  "lon": 34.82,
+  "fh": 11.5,
+  "tags": "n",
+  "hi": [
+   27,
+   28,
+   28,
+   27,
+   26,
+   26,
+   26,
+   27,
+   28,
+   29,
+   28,
+   27
+  ],
+  "rain": [
+   9,
+   9,
+   12,
+   14,
+   7,
+   1,
+   1,
+   1,
+   2,
+   4,
+   10,
+   10
+  ],
+  "blurb": "Safári na savana mais famosa da África, com a migração dos gnus e a cratera de Ngorongoro.",
+  "risk": [
+   4,
+   5
+  ],
+  "iata": "JRO",
+  "price": 750,
+  "eclipse": [
+   "p",
+   30,
+   0,
+   "14:12",
+   58
+  ],
+  "alias": "serengeti ngorongoro arusha serengeti e kilimanjaro",
+  "guide": {
+   "sobre": "O Serengeti é a savana mais famosa da África, onde milhões de gnus e zebras migram o ano todo com leões e guepardos atrás. Combina com a cratera de Ngorongoro e Tarangire num circuito de safári saindo de Arusha.",
+   "fazer": [
+    "Serengeti: savana sem fim, migração dos gnus e leões nas kopjes de Seronera",
+    "Cratera de Ngorongoro: caldeira com rinocerontes, leões e flamingos",
+    "Tarangire: manadas de elefantes e baobás enormes",
+    "Lago Manyara: floresta, flamingos e leões que sobem nas árvores",
+    "Travessia do rio Mara: gnus e crocodilos no norte (julho a outubro)"
+   ],
+   "comer": [
+    "Nyama choma: carne grelhada",
+    "Ugali: massa de milho para comer com as mãos",
+    "Chipsi mayai: omelete com batata frita"
+   ],
+   "dias": "5 a 7 dias de safári saindo de Arusha: 1 em Tarangire, 3 no Serengeti, 1 em Ngorongoro.",
+   "base": "Arusha para chegar; lodges ou tented camps dentro do Serengeti e na borda de Ngorongoro.",
+   "mover": "Voo a Kilimanjaro (JRO) com conexão; safári em jipe com motorista-guia ou voos curtos de Arusha para as pistas do parque.",
+   "moeda": "Xelim tanzaniano (TZS)",
+   "lingua": "Suaíli e inglês; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Tirem o e-Visa da Tanzânia antes e levem dólares de 2013 em diante: notas antigas são recusadas. A migração está no sul de janeiro a março e no norte de julho a outubro.",
+   "wiki": [
+    "Parque Nacional do Serengeti",
+    "Cratera de Ngorongoro"
+   ]
+  }
+ },
+ {
+  "name": "Kilimanjaro",
+  "country": "Tanzânia",
+  "lat": -3.35,
+  "lon": 37.34,
+  "fh": 11.5,
+  "tags": "no",
+  "hi": [
+   31,
+   32,
+   31,
+   28,
+   26,
+   25,
+   24,
+   25,
+   27,
+   29,
+   30,
+   30
+  ],
+  "rain": [
+   5,
+   5,
+   10,
+   16,
+   11,
+   3,
+   2,
+   2,
+   2,
+   4,
+   7,
+   7
+  ],
+  "blurb": "Subir ao teto da África ou caminhar nas suas encostas a partir de Moshi, com cafezais e cachoeiras.",
+  "risk": [
+   4,
+   5
+  ],
+  "iata": "JRO",
+  "price": 750,
+  "eclipse": [
+   "p",
+   31,
+   0,
+   "14:12",
+   58
+  ],
+  "alias": "kilimanjaro quilimanjaro moshi uhuru",
+  "guide": {
+   "sobre": "O Kilimanjaro é a montanha mais alta da África (5.895 m) e se sobe sem técnica de escalada, em 6 a 8 dias com guias e carregadores. A cidade de Moshi, ao pé, também serve para quem só quer trilhas de um dia, cachoeiras e café.",
+   "fazer": [
+    "Uhuru Peak: subida pela rota Machame, Lemosho ou Marangu",
+    "Caminhada de um dia até Mandara Hut: floresta tropical na rota Marangu",
+    "Cachoeira de Materuni: trilha e visita a cafezal chagga",
+    "Fontes de Kikuletwa (Chemka): piscina natural de água transparente",
+    "Lago Chala: lago de cratera na fronteira com o Quênia"
+   ],
+   "comer": [
+    "Ndizi nyama: banana com carne, prato chagga",
+    "Café do Kilimanjaro: torrado na hora em Materuni",
+    "Mshikaki: espetinhos de carne marinada"
+   ],
+   "dias": "7 a 9 dias para subir ao cume com aclimatação; ou 3 dias em Moshi com trilha, cachoeira e fontes.",
+   "base": "Moshi, em hotel com vista da montanha.",
+   "mover": "Voo a Kilimanjaro (JRO) com conexão e 45 min até Moshi; agência obrigatória para a subida.",
+   "moeda": "Xelim tanzaniano (TZS)",
+   "lingua": "Suaíli e inglês; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Escolha agência registrada que trate bem os carregadores e uma rota de 7 ou 8 dias: o mal de altitude é o motivo nº 1 de desistência. Janeiro, fevereiro e junho a outubro são as melhores janelas.",
+   "wiki": [
+    "Quilimanjaro",
+    "Moshi"
+   ]
+  }
+ },
+ {
+  "name": "Sharm el-Sheikh",
+  "country": "Egito",
+  "lat": 27.91,
+  "lon": 34.33,
+  "fh": 5.5,
+  "tags": "pm",
+  "hi": [
+   22,
+   23,
+   26,
+   30,
+   34,
+   37,
+   38,
+   38,
+   36,
+   32,
+   28,
+   24
+  ],
+  "rain": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "blurb": "Resorts no Mar Vermelho com Ras Mohammed, estreito de Tiran e o naufrágio Thistlegorm a um barco.",
+  "risk": [],
+  "iata": "SSH",
+  "price": 350,
+  "eclipse": [
+   "p",
+   92,
+   0,
+   "13:06",
+   80
+  ],
+  "alias": "sharm el sheikh sharm xarm el xeikh naama bay dahab e sharm el-sheikh",
+  "guide": {
+   "sobre": "Sharm el-Sheikh é o polo de resorts do sul do Sinai e a porta de entrada para alguns dos melhores mergulhos do mundo. Funciona o ano todo, com sol garantido e mar quente.",
+   "fazer": [
+    "Ras Mohammed: Shark e Yolanda Reef, paredões e cardumes no parque nacional",
+    "SS Thistlegorm: cargueiro britânico afundado em 1941, com motos e caminhões no porão",
+    "Estreito de Tiran: recifes Jackson e Gordon, com correnteza e tubarões",
+    "Snorkel em Ras Um Sid e Farsha: corais a poucos metros da praia",
+    "Monte Sinai: subida de madrugada para o nascer do sol e Mosteiro de Santa Catarina"
+   ],
+   "comer": [
+    "Sayadeya: peixe com arroz temperado e cebola",
+    "Koshari: arroz, lentilha, massa e molho de tomate",
+    "Feteer: folhado com mel ou queijo"
+   ],
+   "dias": "4 a 5 dias: 2 de barco a Ras Mohammed e Tiran, 1 para o Thistlegorm (mergulhadores), 1 para praia ou Monte Sinai.",
+   "base": "Naama Bay para restaurantes e centros de mergulho; Hadaba ou Ras Nasrani para recifes de praia.",
+   "mover": "Voo a Sharm via Cairo ou charter; táxi ou transfer do hotel; mergulhos de barco com o centro.",
+   "moeda": "Libra egípcia (EGP)",
+   "lingua": "Árabe; inglês bom no turismo.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O Thistlegorm fica a 30 m com correnteza: precisa de Advanced e o barco sai de madrugada. Visto de turista pelo e-Visa ou na chegada (25 USD em espécie).",
+   "wiki": [
+    "Xarm el-Xeikh"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Ras Mohammed (Shark e Yolanda Reef), estreito de Tiran (Jackson, Gordon), naufrágio SS Thistlegorm; tubarões, napoleões, cardumes de barracudas e xaréus",
+   "agua": 27
+  }
+ },
+ {
+  "name": "Dahab",
+  "country": "Egito",
+  "lat": 28.5,
+  "lon": 34.51,
+  "fh": 5.5,
+  "tags": "pmno",
+  "hi": [
+   22,
+   23,
+   26,
+   30,
+   34,
+   37,
+   38,
+   38,
+   36,
+   32,
+   28,
+   24
+  ],
+  "rain": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "blurb": "Vila mochileira no Sinai com Blue Hole, mergulho de praia, kitesurf e montanhas do deserto atrás.",
+  "risk": [],
+  "iata": "SSH",
+  "price": 350,
+  "eclipse": [
+   "p",
+   91,
+   0,
+   "13:06",
+   80
+  ],
+  "alias": "dahab blue hole",
+  "guide": {
+   "sobre": "Dahab é uma vila descontraída no Golfo de Aqaba, com mergulho direto da praia, cafés de almofadas na orla e o deserto do Sinai atrás. É mais barata e calma que Sharm e muito boa para aprender a mergulhar ou fazer apneia.",
+   "fazer": [
+    "Blue Hole: snorkel na borda e mergulho pelo arco a partir de Bells",
+    "Canyon e Lighthouse: mergulho de praia na própria vila",
+    "Ras Abu Galum: reserva com recifes, a pé, de camelo ou barco",
+    "Lagoa de Dahab: kitesurf e windsurf com vento constante",
+    "Monte Sinai e Mosteiro de Santa Catarina: excursão noturna para o nascer do sol"
+   ],
+   "comer": [
+    "Peixe do dia grelhado na orla",
+    "Ful medames: favas cozidas com cominho e azeite",
+    "Pão beduíno com chá de ervas do deserto"
+   ],
+   "dias": "4 a 5 dias: 2 de mergulho ou snorkel, 1 para Ras Abu Galum, 1 para o Monte Sinai, 1 de descanso ou kite.",
+   "base": "Lighthouse ou Masbat para ficar perto da orla; Lagoon para kitesurf.",
+   "mover": "Voo a Sharm el-Sheikh e 1h de transfer com postos de controle; a pé e de táxi em Dahab.",
+   "moeda": "Libra egípcia (EGP)",
+   "lingua": "Árabe; inglês bom no turismo.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O Blue Hole tem histórico de acidentes: mergulhe pelo arco só com guia e dentro do limite da certificação. Leve passaporte nos postos de controle do Sinai.",
+   "wiki": [
+    "Dahab"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Blue Hole e o arco, Bells, Canyon, Lighthouse, Eel Garden, Ras Abu Galum; corais duros, napoleões, tartarugas, apneia",
+   "agua": 27
+  }
+ },
+ {
+  "name": "Casablanca",
+  "country": "Marrocos",
+  "lat": 33.59,
+  "lon": -7.62,
+  "fh": 2.0,
+  "tags": "c",
+  "hi": [
+   18,
+   19,
+   20,
+   21,
+   23,
+   25,
+   27,
+   27,
+   26,
+   24,
+   21,
+   19
+  ],
+  "rain": [
+   7,
+   7,
+   6,
+   6,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   7,
+   8
+  ],
+  "blurb": "Mesquita Hassan II sobre o mar, prédios art déco e a orla de Ain Diab na maior cidade do Marrocos.",
+  "risk": [],
+  "iata": "CMN",
+  "price": 100,
+  "eclipse": [
+   "p",
+   90,
+   0,
+   "09:45",
+   37
+  ],
+  "alias": "casablanca casa dar el beida casablanca e rabat",
+  "guide": {
+   "sobre": "Casablanca é a capital econômica do Marrocos, moderna e atlântica, com uma das maiores mesquitas do mundo e muita arquitetura art déco. É boa para um fim de semana urbano e porta de entrada do país.",
+   "fazer": [
+    "Mesquita Hassan II: visita guiada ao interior e minarete de 210 m sobre o mar",
+    "Boulevard Mohammed V: prédios art déco e o Mercado Central",
+    "Corniche de Ain Diab: orla com praias e pôr do sol",
+    "Habous: bairro novo-tradicional com bazares e doces",
+    "Villa des Arts e catedral do Sagrado Coração"
+   ],
+   "comer": [
+    "Peixe e frutos do mar no Mercado Central",
+    "Tagine de peixe: com legumes e chermoula",
+    "Msemen: panqueca folhada com mel"
+   ],
+   "dias": "2 a 3 dias: 1 para a mesquita e a Corniche, 1 para o centro art déco e o Habous, 1 opcional para Rabat de trem.",
+   "base": "Centro perto do Mercado Central ou Gauthier; Ain Diab para ficar perto do mar.",
+   "mover": "Trem do aeroporto ao centro (40 min); bonde e petit taxi na cidade.",
+   "moeda": "Dirham marroquino (MAD)",
+   "lingua": "Árabe e francês; inglês razoável no turismo.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A mesquita só abre a não muçulmanos em visitas guiadas com horário fixo: chegue cedo. Exija o taxímetro nos petits taxis vermelhos.",
+   "wiki": [
+    "Casablanca"
+   ]
+  }
+ },
+ {
+  "name": "Rabat",
+  "country": "Marrocos",
+  "lat": 34.02,
+  "lon": -6.84,
+  "fh": 2.0,
+  "tags": "co",
+  "hi": [
+   17,
+   18,
+   20,
+   21,
+   23,
+   25,
+   27,
+   28,
+   27,
+   24,
+   21,
+   18
+  ],
+  "rain": [
+   8,
+   8,
+   7,
+   6,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   8,
+   9
+  ],
+  "blurb": "Capital tranquila com Kasbah dos Oudayas azul e branca, Torre Hassan e medina sem assédio.",
+  "risk": [],
+  "iata": "CMN",
+  "price": 100,
+  "eclipse": [
+   "p",
+   93,
+   0,
+   "09:46",
+   37
+  ],
+  "alias": "rabat sale",
+  "guide": {
+   "sobre": "Rabat é a capital do Marrocos, arejada e calma, com medina fácil de andar, uma kasbah azul e branca sobre o mar e monumentos reais. É o lado mais relaxado das cidades imperiais.",
+   "fazer": [
+    "Kasbah dos Oudayas: vielas azuis e brancas e o Jardim Andaluz",
+    "Torre Hassan e Mausoléu Mohammed V: o minarete inacabado do século XII",
+    "Chellah: ruínas romanas e merínidas com cegonhas",
+    "Medina de Rabat: rua dos Cônsules e bazares sem pressão",
+    "Salé: medina do outro lado do rio, de barco a remo"
+   ],
+   "comer": [
+    "Couscous de sexta-feira: com sete legumes",
+    "Pastilla de frutos do mar",
+    "Chá de menta com cornes de gazelle"
+   ],
+   "dias": "2 a 3 dias: 1 para a Kasbah e a medina, 1 para a Torre Hassan e Chellah, 1 para Salé ou praia.",
+   "base": "Riad na medina ou o bairro Hassan.",
+   "mover": "Aeroporto de Rabat (RBA) tem poucos voos; o mais prático é Casablanca e trem Al Boraq ou TNR (cerca de 1h30 do aeroporto). Bonde e petit taxi.",
+   "moeda": "Dirham marroquino (MAD)",
+   "lingua": "Árabe e francês; inglês razoável no turismo.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Rabat é a cidade mais tranquila para começar no Marrocos: pouco assédio e medina fácil. Às sextas ao meio-dia muita coisa fecha por causa da oração.",
+   "wiki": [
+    "Rabat"
+   ]
+  }
+ },
+ {
+  "name": "Sibiu",
+  "country": "Romênia",
+  "lat": 45.79,
+  "lon": 24.15,
+  "fh": 3.3,
+  "tags": "co",
+  "hi": [
+   1,
+   4,
+   10,
+   16,
+   21,
+   24,
+   26,
+   26,
+   21,
+   15,
+   8,
+   2
+  ],
+  "rain": [
+   7,
+   7,
+   8,
+   10,
+   12,
+   13,
+   11,
+   9,
+   8,
+   7,
+   8,
+   8
+  ],
+  "blurb": "Cidade saxã de telhados com olhos, praças medievais e a estrada Transfăgărășan a 1h.",
+  "risk": [],
+  "iata": "CLJ",
+  "price": 120,
+  "eclipse": [
+   "p",
+   48,
+   0,
+   "12:28",
+   60
+  ],
+  "alias": "sibiu hermannstadt sibiu e maramures",
+  "guide": {
+   "sobre": "Sibiu é uma cidade medieval fundada por saxões, com praças grandes, telhados cujas janelinhas parecem olhos e um centro bem cuidado. É a melhor base para a Transfăgărășan e as aldeias saxãs com igrejas fortificadas.",
+   "fazer": [
+    "Piața Mare e Ponte das Mentiras: centro de Sibiu",
+    "Museu Astra: aldeias tradicionais ao ar livre",
+    "Torre do Conselho e igreja evangélica: vista dos telhados",
+    "Transfăgărășan: estrada até o lago Bâlea (julho a outubro)",
+    "Biertan: igreja fortificada saxã da UNESCO a 1h"
+   ],
+   "comer": [
+    "Sarmale: charutos de repolho com polenta",
+    "Ciorbă de burtă: sopa de bucho com creme",
+    "Papanași: bolinhos fritos com creme azedo e geleia"
+   ],
+   "dias": "3 dias: 1 para o centro, 1 para o Museu Astra, 1 para a Transfăgărășan ou as aldeias saxãs.",
+   "base": "Cidade alta perto da Piața Mare.",
+   "mover": "Voo a Cluj (3h de carro) ou Bucareste (4h30); Sibiu (SBZ) tem voos com conexão. A pé no centro; carro para a Transfăgărășan.",
+   "moeda": "Leu romeno (RON)",
+   "lingua": "Romeno; inglês bom entre jovens, pouco nas aldeias.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "A Transfăgărășan só abre de julho a outubro. Em dezembro o mercado de Natal da Piața Mare é dos mais bonitos da Romênia.",
+   "wiki": [
+    "Sibiu"
+   ]
+  }
+ },
+ {
+  "name": "Maramureș",
+  "country": "Romênia",
+  "lat": 47.75,
+  "lon": 24.0,
+  "fh": 3.3,
+  "tags": "no",
+  "hi": [
+   0,
+   3,
+   9,
+   16,
+   21,
+   24,
+   26,
+   26,
+   21,
+   15,
+   8,
+   2
+  ],
+  "rain": [
+   8,
+   8,
+   8,
+   10,
+   12,
+   13,
+   11,
+   9,
+   8,
+   7,
+   8,
+   9
+  ],
+  "blurb": "Igrejas de madeira da UNESCO, o Cemitério Alegre e aldeias onde a vida rural ainda é tradicional.",
+  "risk": [],
+  "iata": "CLJ",
+  "price": 120,
+  "eclipse": [
+   "p",
+   42,
+   0,
+   "12:28",
+   59
+  ],
+  "alias": "maramures maramuresh breb sapanta",
+  "guide": {
+   "sobre": "O Maramureș é uma região rural no norte da Romênia, com igrejas de madeira de torres pontiagudas, portões entalhados e aldeias onde se usa roupa tradicional na missa. É uma das paisagens rurais mais preservadas da Europa.",
+   "fazer": [
+    "Cemitério Alegre de Săpânța: cruzes azuis pintadas com humor",
+    "Igrejas de madeira de Bârsana e Ieud: torres pontiagudas da UNESCO",
+    "Mocănița: trem a vapor no vale do Vaser saindo de Vișeu de Sus",
+    "Aldeia de Breb: palheiros, portões entalhados e caminhadas",
+    "Memorial de Sighet: antiga prisão comunista"
+   ],
+   "comer": [
+    "Tochitură: guisado de porco com polenta e ovo",
+    "Horincă: aguardente de ameixa local",
+    "Pão caseiro e queijo de ovelha das casas de família"
+   ],
+   "dias": "3 a 4 dias: 1 para Săpânța e Sighet, 1 para as igrejas de madeira, 1 para a Mocănița, 1 para caminhar em Breb.",
+   "base": "Pensão rural em Breb, Botiza ou Ieud.",
+   "mover": "Voo a Cluj e 3h de carro alugado; quase não há transporte público útil entre as aldeias.",
+   "moeda": "Leu romeno (RON)",
+   "lingua": "Romeno; inglês bom entre jovens, pouco nas aldeias.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Vá num domingo para ver as roupas tradicionais da missa. A Mocănița precisa de reserva no verão.",
+   "wiki": [
+    "Maramureș"
+   ]
+  }
+ },
+ {
+  "name": "Varna",
+  "country": "Bulgária",
+  "lat": 43.21,
+  "lon": 27.91,
+  "fh": 3.2,
+  "tags": "pc",
+  "hi": [
+   6,
+   7,
+   10,
+   15,
+   20,
+   25,
+   28,
+   28,
+   24,
+   18,
+   13,
+   8
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   5,
+   5,
+   5,
+   4,
+   3,
+   3,
+   4,
+   6,
+   6
+  ],
+  "blurb": "Praias do Mar Negro, o ouro mais antigo do mundo e o mosteiro na rocha de Aladzha.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "VAR",
+  "price": 140,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "12:31",
+   63
+  ],
+  "alias": "varna varna e nessebar",
+  "guide": {
+   "sobre": "Varna é a capital de verão da Bulgária, com parque marítimo longo, praias de cidade e museus de peso. Serve de base para falésias, mosteiros e praias do norte do Mar Negro.",
+   "fazer": [
+    "Museu Arqueológico de Varna: ouro mais antigo do mundo",
+    "Jardim do Mar: parque à beira-mar até as praias",
+    "Termas romanas: as maiores da Bulgária",
+    "Mosteiro de Aladzha: celas escavadas na falésia",
+    "Cabo Kaliakra: falésias vermelhas e golfinhos"
+   ],
+   "comer": [
+    "Shopska: salada de tomate, pepino e queijo",
+    "Cação frito com cerveja na praia",
+    "Tarator: sopa fria de iogurte e pepino"
+   ],
+   "dias": "3 dias: 1 para o centro e os museus, 1 para Aladzha e Balchik, 1 para Kaliakra ou praia.",
+   "base": "Centro de Varna, perto do Jardim do Mar.",
+   "mover": "Voo a Varna (em geral com conexão); ônibus e táxi; carro para Kaliakra.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Búlgaro (alfabeto cirílico); inglês bom entre jovens.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Junho e setembro têm mar morno e menos gente; de novembro a março a costa fica parada. Balchik, com o palácio da rainha Maria, vale a parada.",
+   "wiki": [
+    "Varna"
+   ]
+  }
+ },
+ {
+  "name": "Nessebar",
+  "country": "Bulgária",
+  "lat": 42.66,
+  "lon": 27.73,
+  "fh": 3.2,
+  "tags": "pc",
+  "hi": [
+   6,
+   7,
+   10,
+   15,
+   20,
+   25,
+   28,
+   28,
+   24,
+   18,
+   13,
+   8
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   5,
+   5,
+   5,
+   4,
+   3,
+   3,
+   4,
+   6,
+   6
+  ],
+  "blurb": "Península bizantina de igrejas em ruína e casas de madeira no Mar Negro, com Sozopol perto.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "BOJ",
+  "price": 140,
+  "eclipse": [
+   "p",
+   57,
+   0,
+   "12:31",
+   63
+  ],
+  "alias": "nessebar nesebar mesembria",
+  "guide": {
+   "sobre": "Nessebar é uma cidade velha numa pequena península do Mar Negro, cheia de igrejas bizantinas e casas de madeira, patrimônio da UNESCO. Com Sozopol ao sul, é o lado bonito da costa búlgara.",
+   "fazer": [
+    "Cidade velha de Nessebar: igrejas bizantinas em ruína e casas de madeira",
+    "Igreja do Pantocrator e de Santo Estêvão: afrescos e tijolo decorado",
+    "Sozopol: cidade velha de madeira e praias ao sul de Burgas",
+    "Lagos de Pomorie: salinas e museu do sal",
+    "Praias de Sinemorets e foz do Veleka: as mais selvagens do sul"
+   ],
+   "comer": [
+    "Midi: mexilhões do Mar Negro",
+    "Peixe grelhado nas tavernas do porto",
+    "Banitsa: folhado de queijo"
+   ],
+   "dias": "3 dias: 1 para Nessebar, 1 para Sozopol, 1 de praia ao sul.",
+   "base": "Cidade velha de Nessebar ou Sozopol; evite a Sunny Beach se não quiser festa.",
+   "mover": "Voo a Burgas (30 min) ou Varna (1h30); ônibus pela costa.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Búlgaro (alfabeto cirílico); inglês bom entre jovens.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "A Sunny Beach, colada em Nessebar, é festa massiva: durma na cidade velha. Junho e setembro são as melhores épocas.",
+   "wiki": [
+    "Nesebar",
+    "Sozopol"
+   ]
+  }
+ },
+ {
+  "name": "Krk",
+  "country": "Croácia",
+  "lat": 45.03,
+  "lon": 14.57,
+  "fh": 3.5,
+  "tags": "pc",
+  "hi": [
+   9,
+   10,
+   13,
+   17,
+   21,
+   25,
+   28,
+   28,
+   24,
+   18,
+   14,
+   10
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   11,
+   10,
+   9,
+   7,
+   7,
+   9,
+   11,
+   13,
+   12
+  ],
+  "blurb": "Ilha ligada por ponte ao continente, com a praia Vela Plaža em Baška e cidades venezianas.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "RJK",
+  "price": 160,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "11:13",
+   54
+  ],
+  "alias": "krk veglia baska krk e cres",
+  "guide": {
+   "sobre": "Krk é a maior ilha do Adriático, ligada ao continente por ponte, com cidades de muralhas venezianas, vinho branco e praias de seixos. O aeroporto de Rijeka fica na própria ilha.",
+   "fazer": [
+    "Baška: praia Vela Plaža e trilhas sobre a baía",
+    "Cidade de Krk: muralhas venezianas e catedral",
+    "Vrbnik: vila na falésia e vinho Žlahtina",
+    "Gruta de Biserujka: estalactites perto de Dobrinj",
+    "Placa de Baška: berço da escrita glagolítica em Jurandvor"
+   ],
+   "comer": [
+    "Šurlice: massa enrolada de Krk com molho de carne",
+    "Vinho Žlahtina de Vrbnik",
+    "Queijo de ovelha e presunto da ilha"
+   ],
+   "dias": "3 dias: 1 para a cidade de Krk, 1 para Baška e trilhas, 1 para Vrbnik e praias.",
+   "base": "Baška para praia; cidade de Krk ou Malinska para circular.",
+   "mover": "Aeroporto de Rijeka (RJK) fica na ilha, mas tem poucos voos; Trieste e Zagreb ficam a 2h. Carro alugado.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Croata; inglês muito bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Fora do verão quase não há voos a Rijeka: use Zagreb ou Trieste. Em agosto a ponte e Baška lotam.",
+   "wiki": [
+    "Krk"
+   ]
+  }
+ },
+ {
+  "name": "Cres",
+  "country": "Croácia",
+  "lat": 44.96,
+  "lon": 14.41,
+  "fh": 3.5,
+  "tags": "pno",
+  "hi": [
+   9,
+   10,
+   13,
+   17,
+   21,
+   25,
+   28,
+   28,
+   24,
+   18,
+   14,
+   10
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   11,
+   10,
+   9,
+   7,
+   7,
+   9,
+   11,
+   13,
+   12
+  ],
+  "blurb": "Ilha selvagem com aldeias de pedra sobre o mar, abutres-grifos e as enseadas de Lošinj.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "RJK",
+  "price": 160,
+  "eclipse": [
+   "p",
+   55,
+   0,
+   "11:13",
+   54
+  ],
+  "alias": "cres cherso losinj",
+  "guide": {
+   "sobre": "Cres é uma ilha longa e pouco povoada do Kvarner, com pastos de ovelhas, aldeias de pedra e um dos últimos ninhos de abutres-grifos do Adriático. Ligada por ponte a Lošinj, é para quem quer silêncio e mar transparente.",
+   "fazer": [
+    "Lubenice: aldeia de pedra a 380 m sobre o mar",
+    "Praia de Sveti Ivan: descida a pé de 45 min desde Lubenice",
+    "Cidade de Cres: porto veneziano e loggia",
+    "Lago Vrana: lago de água doce no meio da ilha",
+    "Veli Lošinj: centro de golfinhos Blue World e vila colorida"
+   ],
+   "comer": [
+    "Cordeiro de Cres: criado solto entre ervas",
+    "Azeite de Cres: DOP da ilha",
+    "Peixe e lagostim do Kvarner"
+   ],
+   "dias": "3 dias: 1 para a cidade de Cres e Valun, 1 para Lubenice e Sveti Ivan, 1 para Lošinj.",
+   "base": "Cidade de Cres ou Valun; Mali Lošinj para mais serviços.",
+   "mover": "Voo a Rijeka (na ilha de Krk), ferry Valbiska-Merag (25 min) ou Brestova-Porozina a partir da Ístria; carro alugado.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Croata; inglês muito bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em agosto a fila do ferry pode passar de 2 h: chegue cedo. Use sapato firme para descer a Sveti Ivan.",
+   "wiki": [
+    "Cres",
+    "Lošinj"
+   ]
+  }
+ },
+ {
+  "name": "Korčula",
+  "country": "Croácia",
+  "lat": 42.96,
+  "lon": 17.14,
+  "fh": 2.3,
+  "tags": "pc",
+  "hi": [
+   12,
+   13,
+   15,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   22,
+   17,
+   13
+  ],
+  "rain": [
+   11,
+   10,
+   9,
+   9,
+   7,
+   5,
+   3,
+   3,
+   6,
+   9,
+   13,
+   13
+  ],
+  "blurb": "Cidade fortificada em espinha de peixe, dança das espadas e vinhos de Pelješac do outro lado do canal.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "DBV",
+  "price": 130,
+  "eclipse": [
+   "p",
+   65,
+   0,
+   "11:19",
+   57
+  ],
+  "alias": "korcula curzola korcula e mljet",
+  "guide": {
+   "sobre": "Korčula é uma ilha verde do sul da Dalmácia, com cidade medieval murada traçada em espinha de peixe e fama de terra natal de Marco Polo. Tem vinho branco, enseadas e ritmo mais calmo que Hvar.",
+   "fazer": [
+    "Cidade velha de Korčula: muralhas e catedral de São Marcos",
+    "Moreška: dança das espadas tradicional no verão",
+    "Lumbarda: praias de areia e vinho Grk",
+    "Ilha de Badija: mosteiro e cervos, de táxi-barco",
+    "Pelješac: vinícolas de Dingač e ostras de Ston, de balsa"
+   ],
+   "comer": [
+    "Žrnovski makaruni: massa artesanal de Žrnovo",
+    "Pošip e Grk: vinhos brancos da ilha",
+    "Cukarini: biscoitos de Korčula"
+   ],
+   "dias": "3 dias: 1 para a cidade velha, 1 para Lumbarda e Badija, 1 para Pelješac.",
+   "base": "Cidade de Korčula ou Lumbarda.",
+   "mover": "Voo a Dubrovnik e catamarã (2h) ou ônibus com balsa por Pelješac; Split também tem catamarã. Bicicleta, scooter e táxi-barco.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Croata; inglês muito bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Os catamarãs mudam de horário fora do verão; confira na Jadrolinija e TP Line. A Moreška é encenada em julho e agosto.",
+   "wiki": [
+    "Korčula"
+   ]
+  }
+ },
+ {
+  "name": "Mljet",
+  "country": "Croácia",
+  "lat": 42.75,
+  "lon": 17.55,
+  "fh": 2.3,
+  "tags": "pno",
+  "hi": [
+   12,
+   13,
+   15,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   22,
+   17,
+   13
+  ],
+  "rain": [
+   11,
+   10,
+   9,
+   9,
+   7,
+   5,
+   3,
+   3,
+   6,
+   9,
+   13,
+   13
+  ],
+  "blurb": "Ilha de floresta com lagos salgados, mosteiro numa ilhota e praias de areia ao sul.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "DBV",
+  "price": 130,
+  "eclipse": [
+   "p",
+   66,
+   0,
+   "11:20",
+   57
+  ],
+  "alias": "mljet meleda",
+  "guide": {
+   "sobre": "Mljet é uma ilha quase toda coberta de floresta, com um parque nacional de lagos salgados e um mosteiro beneditino numa ilhota. É a ilha mais tranquila perto de Dubrovnik, para pedalar, nadar e não fazer nada.",
+   "fazer": [
+    "Lagos de Mljet: bicicleta e caiaque em volta do Veliko e Malo jezero",
+    "Ilha de Santa Maria: mosteiro do século XII no meio do lago",
+    "Praia de Saplunara: areia e pinheiros no sul",
+    "Caverna de Ulisses: gruta marinha para nadar perto de Babino Polje",
+    "Polače: ruínas de palácio romano no porto"
+   ],
+   "comer": [
+    "Polvo sob a peka: cozido em brasa sob tampa de ferro",
+    "Lagosta de Mljet: especialidade de Pomena",
+    "Mel e queijo de cabra da ilha"
+   ],
+   "dias": "2 a 3 dias: 1 para os lagos e o mosteiro, 1 para Saplunara e a Caverna de Ulisses.",
+   "base": "Pomena ou Polače, perto do parque.",
+   "mover": "Voo a Dubrovnik e catamarã (1h30) até Polače ou Sobra; carro, scooter ou bicicleta na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Croata; inglês muito bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O ingresso do parque inclui o barco até Santa Maria. Fora de maio a outubro há poucos catamarãs e restaurantes abertos.",
+   "wiki": [
+    "Mljet"
+   ]
+  }
+ },
+ {
+  "name": "Mar Morto",
+  "country": "Jordânia",
+  "lat": 31.72,
+  "lon": 35.58,
+  "fh": 4.5,
+  "tags": "no",
+  "hi": [
+   21,
+   23,
+   26,
+   31,
+   36,
+   39,
+   40,
+   40,
+   37,
+   33,
+   27,
+   22
+  ],
+  "rain": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "blurb": "Flutuar no ponto mais baixo da Terra, lama nos resorts e trilha com água no cânion de Wadi Mujib.",
+  "risk": [],
+  "iata": "AMM",
+  "price": 250,
+  "eclipse": [
+   "p",
+   84,
+   0,
+   "13:03",
+   77
+  ],
+  "alias": "dead sea mar morto sweimeh mar morto e aqaba",
+  "guide": {
+   "sobre": "O Mar Morto, a 430 m abaixo do nível do mar, é tão salgado que o corpo flutua sem esforço. O lado jordaniano tem resorts com spa, o cânion de Wadi Mujib e lugares bíblicos a menos de 1h.",
+   "fazer": [
+    "Mar Morto: banho flutuante e lama nos resorts de Sweimeh",
+    "Wadi Mujib: trilha dentro do cânion com água pela cintura (abril a outubro)",
+    "Monte Nebo: mirante de Moisés sobre o vale do Jordão",
+    "Betânia além do Jordão: local do batismo de Jesus",
+    "Ma'in: fontes termais com cascatas quentes"
+   ],
+   "comer": [
+    "Mansaf: cordeiro com molho de iogurte seco e arroz",
+    "Maqluba: arroz com legumes virado de cabeça para baixo",
+    "Knafeh: doce de queijo com calda"
+   ],
+   "dias": "2 a 3 dias: 1 de banho e spa, 1 para Wadi Mujib, 1 para Nebo e Betânia.",
+   "base": "Resort em Sweimeh, com praia própria.",
+   "mover": "Voo a Amã e 1h de carro ou táxi; carro alugado para circular.",
+   "moeda": "Dinar jordaniano (JOD)",
+   "lingua": "Árabe; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Não raspe nem depile no dia de entrar no Mar Morto e não molhe os olhos. Compre o Jordan Pass antes: inclui o visto e Petra.",
+   "wiki": [
+    "Mar Morto"
+   ]
+  }
+ },
+ {
+  "name": "Aqaba",
+  "country": "Jordânia",
+  "lat": 29.53,
+  "lon": 35.0,
+  "fh": 4.5,
+  "tags": "pm",
+  "hi": [
+   21,
+   23,
+   26,
+   30,
+   35,
+   38,
+   40,
+   39,
+   37,
+   32,
+   27,
+   22
+  ],
+  "rain": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "blurb": "Recifes de coral, tanque e avião afundados no golfo de Aqaba, a 1h do deserto de Wadi Rum.",
+  "risk": [],
+  "iata": "AMM",
+  "price": 250,
+  "eclipse": [
+   "p",
+   89,
+   0,
+   "13:04",
+   78
+  ],
+  "alias": "aqaba akaba",
+  "guide": {
+   "sobre": "Aqaba é a única saída da Jordânia para o mar, com recifes de coral a poucos metros da praia e naufrágios fáceis. É boa para mergulho e descanso, e fica perto de Wadi Rum e Petra.",
+   "fazer": [
+    "Japanese Garden: corais duros e snorkel saindo da praia",
+    "Cedar Pride: cargueiro afundado coberto de corais",
+    "Tanque M42 e Lockheed TriStar: naufrágios no Parque Marinho",
+    "Berenice Beach e South Beach: praias de recife",
+    "Wadi Rum: noite em acampamento no deserto, a 1h"
+   ],
+   "comer": [
+    "Sayadieh: peixe com arroz temperado e cebola",
+    "Mansaf: cordeiro com iogurte e arroz",
+    "Falafel e homus no centro"
+   ],
+   "dias": "3 a 4 dias: 2 de mergulho ou snorkel, 1 de praia, 1 para Wadi Rum.",
+   "base": "Centro de Aqaba ou Tala Bay, com recifes na frente.",
+   "mover": "Voo a Amã e 4h de ônibus JETT ou voo doméstico a Aqaba (AQJ), que também recebe charters da Europa; táxi na cidade.",
+   "moeda": "Dinar jordaniano (JOD)",
+   "lingua": "Árabe; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Compre o Jordan Pass antes de ir: inclui o visto e Petra. Aqaba é zona econômica especial, com álcool e compras mais baratos.",
+   "wiki": [
+    "Áqaba"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a intermediário",
+   "destaques": "Japanese Garden, Cedar Pride, tanque M42 e Lockheed TriStar afundados, Gorgonian; corais duros, peixe-leão, tartarugas",
+   "agua": 26
+  }
+ },
+ {
+  "name": "Diani",
+  "country": "Quênia",
+  "lat": -4.32,
+  "lon": 39.58,
+  "fh": 11.0,
+  "tags": "pm",
+  "hi": [
+   32,
+   33,
+   33,
+   31,
+   29,
+   28,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "rain": [
+   3,
+   2,
+   4,
+   12,
+   14,
+   8,
+   9,
+   8,
+   7,
+   7,
+   8,
+   5
+  ],
+  "blurb": "Praia de areia branca no Índico, golfinhos em Kisite e macacos colobos nas árvores da orla.",
+  "risk": [
+   5
+  ],
+  "iata": "MBA",
+  "price": 700,
+  "eclipse": [
+   "p",
+   28,
+   0,
+   "14:15",
+   57
+  ],
+  "alias": "diani beach ukunda diani e watamu",
+  "guide": {
+   "sobre": "Diani é uma praia longa de areia branca e coqueiros ao sul de Mombasa, com recifes na frente e floresta costeira atrás. É o fecho clássico depois de um safári no Quênia.",
+   "fazer": [
+    "Kisite-Mpunguti: snorkel com golfinhos saindo de Wasini",
+    "Kitesurf em Diani: vento de dezembro a março",
+    "Colobus Conservation: macacos colobos da floresta costeira",
+    "Shimba Hills: elefantes e cachoeira Sheldrick a 1h",
+    "Mesquita de Kongo e floresta sagrada na foz do rio"
+   ],
+   "comer": [
+    "Samaki wa kupaka: peixe grelhado com molho de coco",
+    "Biryani suaíli: arroz com especiarias",
+    "Mahamri: pãozinho frito de coco e cardamomo"
+   ],
+   "dias": "4 a 5 dias: 1 para Kisite-Mpunguti, 1 para Shimba Hills, o resto de praia e kite.",
+   "base": "Hotéis e casas na praia de Diani.",
+   "mover": "Voo a Mombasa com conexão e 1h30 de transfer (balsa de Likoni) ou voo interno de Nairóbi a Ukunda; tuk-tuk local.",
+   "moeda": "Xelim queniano (KES)",
+   "lingua": "Suaíli e inglês; inglês bom.",
+   "fuso": 1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Combina com Masai Mara ou Amboseli: voos internos baratos até Ukunda. Abril a junho é chuvoso e muitos hotéis fecham.",
+   "wiki": [
+    "Diani Beach"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "nivel": "iniciante a intermediário",
+   "destaques": "Kisite-Mpunguti, Nyulli Reef, Galu Reef; golfinhos, tartarugas, tubarão-baleia (dez a fev)",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Watamu",
+  "country": "Quênia",
+  "lat": -3.35,
+  "lon": 40.02,
+  "fh": 11.0,
+  "tags": "pmo",
+  "hi": [
+   31,
+   32,
+   32,
+   31,
+   29,
+   28,
+   27,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "rain": [
+   2,
+   1,
+   3,
+   10,
+   15,
+   9,
+   8,
+   6,
+   5,
+   6,
+   7,
+   4
+  ],
+  "blurb": "Vila de praia com parque marinho, tartarugas, ruínas suaílis de Gede e a Garganta do Inferno.",
+  "risk": [
+   5
+  ],
+  "iata": "MBA",
+  "price": 700,
+  "eclipse": [
+   "p",
+   32,
+   0,
+   "14:15",
+   57
+  ],
+  "alias": "watamu malindi",
+  "guide": {
+   "sobre": "Watamu é uma vila de praia ao norte de Mombasa, com parque marinho protegido, bancos de areia na maré baixa e clima italiano herdado de Malindi. É mais calma e barata que Diani.",
+   "fazer": [
+    "Parque Marinho de Watamu: recife e tartarugas de barco com fundo de vidro",
+    "Ruínas de Gede: cidade suaíli do século XIII na mata",
+    "Mida Creek: manguezal e passarela de madeira ao pôr do sol",
+    "Hell's Kitchen (Marafa): cânion de arenito colorido",
+    "Local Ocean Conservation: centro de resgate de tartarugas"
+   ],
+   "comer": [
+    "Samaki wa kupaka: peixe com molho de coco",
+    "Pilau: arroz com especiarias",
+    "Gelato e pizza de Malindi, herança italiana"
+   ],
+   "dias": "3 a 4 dias: 1 para o parque marinho, 1 para Gede e Mida Creek, 1 para Marafa, o resto de praia.",
+   "base": "Hotéis e casas na praia de Watamu.",
+   "mover": "Voo a Mombasa e 2h30 de carro, ou voo interno de Nairóbi a Malindi (MYD, 30 min); tuk-tuk local.",
+   "moeda": "Xelim queniano (KES)",
+   "lingua": "Suaíli e inglês; inglês bom.",
+   "fuso": 1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Abril a junho é chuvoso e muitos hotéis fecham. Na maré baixa dá para andar até os bancos de areia: confira a tábua de marés.",
+   "wiki": [
+    "Watamu"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "nivel": "iniciante a intermediário",
+   "destaques": "Parque Marinho de Watamu, Coral Gardens, Canyon; tartarugas, raias, tubarão-baleia (dez a fev)",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Amboseli",
+  "country": "Quênia",
+  "lat": -2.65,
+  "lon": 37.26,
+  "fh": 11.0,
+  "tags": "n",
+  "hi": [
+   30,
+   31,
+   30,
+   28,
+   27,
+   26,
+   26,
+   27,
+   29,
+   30,
+   29,
+   29
+  ],
+  "rain": [
+   4,
+   4,
+   8,
+   10,
+   4,
+   1,
+   0,
+   0,
+   0,
+   3,
+   9,
+   6
+  ],
+  "blurb": "Manadas de elefantes com o Kilimanjaro nevado ao fundo, pântanos e vilas masai.",
+  "risk": [
+   4
+  ],
+  "iata": "NBO",
+  "price": 650,
+  "eclipse": [
+   "p",
+   30,
+   0,
+   "14:13",
+   58
+  ],
+  "alias": "amboseli amboseli e tsavo",
+  "guide": {
+   "sobre": "Amboseli é o parque das fotos de elefantes com o Kilimanjaro nevado atrás. Tem pântanos alimentados pela neve da montanha que atraem manadas grandes, hipopótamos e aves.",
+   "fazer": [
+    "Game drive no pântano de Enkongo Narok: elefantes de presas longas",
+    "Observation Hill: vista do Kilimanjaro e da planície",
+    "Lago Amboseli: flamingos na época de chuva",
+    "Visita a vila masai com guia local",
+    "Voo cênico ou balão: o Kilimanjaro ao amanhecer"
+   ],
+   "comer": [
+    "Nyama choma: carne grelhada",
+    "Ugali e sukuma wiki: polenta de milho com couve",
+    "Chai queniano: chá com leite e especiarias"
+   ],
+   "dias": "2 a 3 dias: game drives de manhã e fim de tarde, com o meio do dia no lodge.",
+   "base": "Lodges e camps tendados dentro ou na borda do parque.",
+   "mover": "Voo a Nairóbi com conexão e 4h de estrada ou voo curto até a pista de Amboseli; safári em 4x4 com motorista-guia.",
+   "moeda": "Xelim queniano (KES)",
+   "lingua": "Suaíli e inglês; inglês bom.",
+   "fuso": 1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O Kilimanjaro aparece mais nas primeiras horas da manhã e na estação seca. eTA do Quênia obrigatória antes de embarcar.",
+   "wiki": [
+    "Parque Nacional Amboseli"
+   ]
+  }
+ },
+ {
+  "name": "Tsavo",
+  "country": "Quênia",
+  "lat": -2.98,
+  "lon": 38.47,
+  "fh": 11.0,
+  "tags": "no",
+  "hi": [
+   31,
+   32,
+   32,
+   30,
+   29,
+   28,
+   27,
+   28,
+   29,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   4,
+   3,
+   7,
+   10,
+   4,
+   1,
+   0,
+   0,
+   0,
+   3,
+   8,
+   6
+  ],
+  "blurb": "O maior parque do Quênia: elefantes vermelhos de poeira, fontes de Mzima e rios com hipopótamos.",
+  "risk": [
+   4
+  ],
+  "iata": "MBA",
+  "price": 700,
+  "eclipse": [
+   "p",
+   31,
+   0,
+   "14:14",
+   58
+  ],
+  "alias": "tsavo tsavo east tsavo west",
+  "guide": {
+   "sobre": "Tsavo é o maior parque do Quênia, dividido em Leste e Oeste, com savana de terra vermelha, elefantes cobertos de poeira e fontes cristalinas. Tem muito menos carros que Masai Mara e fica perto da praia.",
+   "fazer": [
+    "Tsavo Leste: rio Galana e elefantes vermelhos",
+    "Planalto de Yatta: um dos maiores fluxos de lava do mundo",
+    "Tsavo Oeste: fontes de Mzima com hipopótamos vistos de um observatório submerso",
+    "Fluxo de lava Shetani e Chaimu: paisagem vulcânica",
+    "Santuário de rinocerontes de Ngulia"
+   ],
+   "comer": [
+    "Nyama choma: carne grelhada",
+    "Pilau: arroz com especiarias",
+    "Chai queniano: chá com leite"
+   ],
+   "dias": "3 dias: 1 a 2 em Tsavo Leste, 1 a 2 em Tsavo Oeste; emenda com a praia de Diani ou Watamu.",
+   "base": "Lodges e camps tendados nos parques, como os da área de Voi e Kilaguni.",
+   "mover": "Voo a Mombasa e 2 a 3h de estrada até Voi, ou trem Madaraka de Nairóbi a Voi; safári em 4x4 com motorista-guia.",
+   "moeda": "Xelim queniano (KES)",
+   "lingua": "Suaíli e inglês; inglês bom.",
+   "fuso": 1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Safári de 2 noites saindo de Diani ou Mombasa é o jeito mais barato de ver elefantes. eTA do Quênia obrigatória antes de embarcar.",
+   "wiki": [
+    "Parque Nacional de Tsavo Leste",
+    "Parque Nacional de Tsavo Oeste"
+   ]
+  }
+ },
+ {
+  "name": "Nyerere",
+  "country": "Tanzânia",
+  "lat": -7.75,
+  "lon": 38.2,
+  "fh": 12.0,
+  "tags": "no",
+  "hi": [
+   32,
+   32,
+   31,
+   30,
+   29,
+   28,
+   28,
+   29,
+   31,
+   33,
+   33,
+   32
+  ],
+  "rain": [
+   12,
+   10,
+   14,
+   13,
+   4,
+   0,
+   0,
+   0,
+   1,
+   2,
+   6,
+   11
+  ],
+  "blurb": "Safári selvagem no antigo Selous: barco no rio Rufiji, safári a pé e cães selvagens.",
+  "risk": [
+   4,
+   5
+  ],
+  "iata": "DAR",
+  "price": 750,
+  "eclipse": [
+   "p",
+   23,
+   0,
+   "14:15",
+   55
+  ],
+  "alias": "nyerere selous nyerere e ruaha",
+  "guide": {
+   "sobre": "O Parque Nacional Nyerere, antiga reserva de Selous, é um dos maiores da África e quase sem multidões. O rio Rufiji permite safári de barco e a pé, raros nos parques do norte.",
+   "fazer": [
+    "Rio Rufiji: safári de barco entre hipopótamos e crocodilos",
+    "Safári a pé com guarda armado",
+    "Lagos Tagalala e Manze: aves, girafas e leões",
+    "Cães selvagens africanos: uma das maiores populações do continente",
+    "Noite de safári: game drive noturno nas áreas de camps"
+   ],
+   "comer": [
+    "Ugali com peixe ou carne",
+    "Mishkaki: espetinhos de carne",
+    "Chapati: pão achatado frito"
+   ],
+   "dias": "3 a 4 dias: game drives, 1 manhã de barco e 1 de safári a pé.",
+   "base": "Camps tendados à beira do rio ou dos lagos.",
+   "mover": "Voo a Dar es Salaam com conexão e avião pequeno (45 min) até a pista do parque; trem SGR também chega perto.",
+   "moeda": "Xelim tanzaniano (TZS)",
+   "lingua": "Suaíli e inglês; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Junho a outubro é a melhor seca; muitos camps fecham em abril e maio. Termine em Zanzibar, a 30 min de voo de Dar.",
+   "wiki": [
+    "Reserva de Caça de Selous"
+   ]
+  }
+ },
+ {
+  "name": "Ruaha",
+  "country": "Tanzânia",
+  "lat": -7.6,
+  "lon": 34.9,
+  "fh": 12.0,
+  "tags": "no",
+  "hi": [
+   29,
+   29,
+   29,
+   28,
+   27,
+   26,
+   26,
+   27,
+   30,
+   31,
+   31,
+   30
+  ],
+  "rain": [
+   11,
+   11,
+   12,
+   8,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   4,
+   10
+  ],
+  "blurb": "Parque remoto de baobás e rio Great Ruaha, com grandes grupos de leões e kudus.",
+  "risk": [
+   4,
+   5
+  ],
+  "iata": "DAR",
+  "price": 750,
+  "eclipse": [
+   "p",
+   20,
+   0,
+   "14:13",
+   54
+  ],
+  "alias": "ruaha",
+  "guide": {
+   "sobre": "Ruaha é o maior parque da Tanzânia, remoto e seco, com baobás, o rio Great Ruaha e uma das maiores populações de leões da África. Recebe poucos visitantes e os encontros com animais são íntimos.",
+   "fazer": [
+    "Rio Great Ruaha: elefantes e predadores nas poças da seca",
+    "Leões de Ruaha: grupos grandes nas margens",
+    "Kudus maiores e menores: antílopes raros no norte",
+    "Safári a pé com guarda armado",
+    "Mwagusi: área de camps com caça frequente"
+   ],
+   "comer": [
+    "Ugali com carne",
+    "Mandazi: bolinho frito com chá",
+    "Jantar de camp ao redor da fogueira"
+   ],
+   "dias": "3 a 4 dias: game drives de manhã e à tarde, 1 safári a pé.",
+   "base": "Camps tendados à beira dos rios Ruaha ou Mwagusi.",
+   "mover": "Voo a Dar es Salaam e avião pequeno (2h) até a pista de Msembe; combinável com Nyerere no mesmo circuito.",
+   "moeda": "Xelim tanzaniano (TZS)",
+   "lingua": "Suaíli e inglês; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "A seca de junho a outubro é a melhor época; em abril e maio muitos camps fecham. Os voos internos limitam a bagagem a 15 kg em mala mole.",
+   "wiki": [
+    "Parque Nacional de Ruaha"
+   ]
+  }
+ },
+ {
+  "name": "Zakynthos",
+  "country": "Grécia",
+  "lat": 37.78,
+  "lon": 20.9,
+  "fh": 4.0,
+  "tags": "pn",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   24,
+   28,
+   31,
+   31,
+   28,
+   24,
+   19,
+   16
+  ],
+  "rain": [
+   13,
+   11,
+   9,
+   7,
+   4,
+   2,
+   1,
+   1,
+   3,
+   8,
+   12,
+   14
+  ],
+  "blurb": "Praia do Naufrágio de Navagio, Cavernas Azuis e tartarugas Caretta na baía de Laganas.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "ZTH",
+  "price": 180,
+  "eclipse": [
+   "p",
+   82,
+   0,
+   "12:27",
+   64
+  ],
+  "alias": "zakynthos zante zacinto zakynthos e cefalonia",
+  "guide": {
+   "sobre": "Zakynthos é uma ilha jônica verde com falésias brancas, água azul intensa e a famosa praia do Naufrágio. O sul é protegido para as tartarugas Caretta caretta e o norte tem as melhores enseadas.",
+   "fazer": [
+    "Navagio: mirante e passeio de barco à praia do Naufrágio",
+    "Baía de Laganas e Marathonisi: tartarugas Caretta caretta",
+    "Cavernas Azuis: barco ao cabo Skinari",
+    "Keri: falésias e farol ao pôr do sol",
+    "Porto Limnionas: enseada de rochas para nadar"
+   ],
+   "comer": [
+    "Mandoláto: torrone de Zakynthos",
+    "Sofigadoi: ensopado de carne com tomate",
+    "Ladotyri: queijo curado em azeite"
+   ],
+   "dias": "3 a 4 dias: 1 para Navagio e as Cavernas Azuis, 1 para Marathonisi, 1 para Keri e o oeste.",
+   "base": "Norte da ilha (Agios Nikolaos, Tsilivi) para calma; evite Laganas se não quiser festa.",
+   "mover": "Voo a Zakynthos (charters no verão ou via Atenas); carro alugado na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O acesso à praia de Navagio por terra está fechado desde 2018: só barco com restrições ou mirante. Fora de maio a outubro muita coisa fecha.",
+   "wiki": [
+    "Zacinto"
+   ]
+  }
+ },
+ {
+  "name": "Cefalônia",
+  "country": "Grécia",
+  "lat": 38.18,
+  "lon": 20.49,
+  "fh": 4.0,
+  "tags": "pn",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   24,
+   28,
+   31,
+   31,
+   28,
+   24,
+   19,
+   16
+  ],
+  "rain": [
+   13,
+   11,
+   9,
+   7,
+   4,
+   2,
+   1,
+   1,
+   3,
+   8,
+   12,
+   14
+  ],
+  "blurb": "Praia de Myrtos, vila de Assos, caverna-lago de Melissani e o porto de Fiskardo.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "EFL",
+  "price": 190,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "12:27",
+   64
+  ],
+  "alias": "kefalonia cephalonia kefalonia cefalonia",
+  "guide": {
+   "sobre": "Cefalônia é a maior ilha jônica, montanhosa e verde, com praias de seixos brancos e vilas de porto coloridas. É mais calma e espaçosa que Zakynthos.",
+   "fazer": [
+    "Praia de Myrtos: o cartão-postal da ilha, vista de cima",
+    "Assos: vila com castelo veneziano numa península",
+    "Caverna de Melissani: lago subterrâneo com luz natural",
+    "Fiskardo: porto de casas venezianas que sobreviveram ao terremoto",
+    "Monte Ainos: floresta de abetos e cavalos selvagens"
+   ],
+   "comer": [
+    "Kreatopita: torta de carne de Cefalônia",
+    "Robola: vinho branco de montanha",
+    "Aliada: purê de alho com bacalhau frito"
+   ],
+   "dias": "4 dias: 1 para Myrtos e Assos, 1 para Melissani e Drogarati, 1 para Fiskardo, 1 para o Ainos.",
+   "base": "Fiskardo ou Assos no norte; Argostoli para serviços; Skala para praia de areia.",
+   "mover": "Voo a Cefalônia (charters no verão ou via Atenas); carro alugado na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "As estradas são estreitas e com curvas: carro pequeno. O ferry para Zakynthos só opera de maio a outubro.",
+   "wiki": [
+    "Cefalônia"
+   ]
+  }
+ },
+ {
+  "name": "Hydra",
+  "country": "Grécia",
+  "lat": 37.35,
+  "lon": 23.47,
+  "fh": 3.0,
+  "tags": "co",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   25,
+   30,
+   33,
+   33,
+   29,
+   24,
+   19,
+   15
+  ],
+  "rain": [
+   11,
+   9,
+   8,
+   6,
+   3,
+   1,
+   1,
+   1,
+   3,
+   6,
+   9,
+   11
+  ],
+  "blurb": "Ilha sem carros, com burros, casarões de capitães e banho de mar nas rochas, a 2h do Pireu.",
+  "risk": [],
+  "iata": "ATH",
+  "price": 120,
+  "eclipse": [
+   "p",
+   79,
+   0,
+   "12:32",
+   66
+  ],
+  "alias": "hydra idra hidra hydra e egina",
+  "guide": {
+   "sobre": "Hydra é uma ilha sem carros perto de Atenas, com porto em anfiteatro de casarões de pedra, burros no lugar de táxis e banho nas rochas. Atrai artistas e é perfeita para 2 ou 3 dias calmos.",
+   "fazer": [
+    "Porto de Hydra: casarões de pedra e Museu Histórico",
+    "Nadar nas rochas de Spilia e Hydronetta",
+    "Trilha a Kamini e Vlychos: vilas de pescadores a pé",
+    "Mosteiro do Profeta Elias: subida com vista do Peloponeso",
+    "Táxi-barco a Bisti ou Agios Nikolaos: enseadas de água transparente"
+   ],
+   "comer": [
+    "Amygdalota: biscoitos de amêndoa de Hydra",
+    "Peixe grelhado no porto",
+    "Kakavia: sopa de pescador"
+   ],
+   "dias": "2 a 3 dias: 1 para o porto e as rochas, 1 de trilha a Kamini e Vlychos, 1 de táxi-barco para enseadas.",
+   "base": "Casas no porto ou na encosta; Kamini para algo mais calmo.",
+   "mover": "Voo a Atenas e Flying Dolphin ou ferry rápido do Pireu (cerca de 2h); na ilha só a pé, burro ou barco-táxi.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Tem poucos hotéis e lota nos fins de semana de verão: reserve cedo. Funciona o ano todo, ótima em abril, maio e outubro.",
+   "wiki": [
+    "Hidra (Grécia)"
+   ]
+  }
+ },
+ {
+  "name": "Egina",
+  "country": "Grécia",
+  "lat": 37.75,
+  "lon": 23.43,
+  "fh": 3.0,
+  "tags": "pc",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   25,
+   30,
+   33,
+   33,
+   29,
+   24,
+   19,
+   15
+  ],
+  "rain": [
+   11,
+   9,
+   8,
+   6,
+   3,
+   1,
+   1,
+   1,
+   3,
+   6,
+   9,
+   11
+  ],
+  "blurb": "Ilha dos pistaches a 40 min de Atenas, com o templo de Afaia e a vila de pescadores de Perdika.",
+  "risk": [],
+  "iata": "ATH",
+  "price": 120,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "12:32",
+   66
+  ],
+  "alias": "aegina aigina egina",
+  "guide": {
+   "sobre": "Egina é a ilha mais próxima de Atenas, com pomares de pistache, um dos templos dóricos mais bem conservados e vilas de pescadores. Serve para uma escapada de praia e comida perto da capital.",
+   "fazer": [
+    "Templo de Afaia: um dos mais bem conservados da Grécia",
+    "Agios Nektarios e Paleochora: mosteiro e vila bizantina abandonada",
+    "Perdika: porto de pescadores com tavernas",
+    "Ilha de Moni: barco de 10 min para nadar com pavões e cervos",
+    "Cidade de Egina: porto neoclássico e templo de Apolo"
+   ],
+   "comer": [
+    "Pistache de Egina: DOP, em doces e direto da árvore",
+    "Peixe fresco em Perdika",
+    "Fistikopita: torta de pistache"
+   ],
+   "dias": "2 dias: 1 para a cidade, Afaia e Agios Nektarios, 1 para Perdika e a ilha de Moni.",
+   "base": "Cidade de Egina ou Perdika.",
+   "mover": "Voo a Atenas e ferry do Pireu (40 min a 1h20); ônibus, scooter ou carro na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em setembro o festival do pistache anima a cidade. Dá para ir num bate-volta de Atenas, mas dormir em Perdika vale.",
+   "wiki": [
+    "Egina"
+   ]
+  }
+ },
+ {
+  "name": "Sifnos",
+  "country": "Grécia",
+  "lat": 36.97,
+  "lon": 24.71,
+  "fh": 5.0,
+  "tags": "pno",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   23,
+   27,
+   28,
+   28,
+   26,
+   22,
+   18,
+   15
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   2,
+   1,
+   0,
+   0,
+   2,
+   5,
+   8,
+   11
+  ],
+  "blurb": "A melhor cozinha das Cíclades, vilas brancas sobre o mar e trilhas entre mosteiros.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "ATH",
+  "price": 140,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "12:35",
+   68
+  ],
+  "alias": "sifnos sifnos e folegandros",
+  "guide": {
+   "sobre": "Sifnos é uma ilha das Cíclades famosa pela cozinha em potes de barro, pela cerâmica e por trilhas bem marcadas entre vilas brancas. É tranquila, elegante e pouco invadida.",
+   "fazer": [
+    "Kastro: vila medieval sobre o mar",
+    "Igreja dos Sete Mártires: capela numa rocha no mar",
+    "Sifnos Trails: trilhas entre Apollonia, Artemonas e mosteiros",
+    "Chrysopigi: mosteiro numa península com praia ao lado",
+    "Praia de Vathi: baía fechada com oficinas de cerâmica"
+   ],
+   "comer": [
+    "Revithada: grão-de-bico cozido em pote de barro",
+    "Mastelo: cordeiro no vinho em pote de barro",
+    "Amygdalota de Sifnos: doces de amêndoa"
+   ],
+   "dias": "3 a 4 dias: 1 para Apollonia e Kastro, 1 de trilha, 1 a 2 de praias em Vathi e Platis Gialos.",
+   "base": "Apollonia ou Artemonas para restaurantes; Kamares ou Vathi para praia.",
+   "mover": "Voo a Atenas e ferry do Pireu (2h30 a 5h); ônibus e scooter na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Os ferries são poucos fora de junho a setembro: monte a rota antes. Na baixa estação quase tudo fecha.",
+   "wiki": [
+    "Sifnos"
+   ]
+  }
+ },
+ {
+  "name": "Folegandros",
+  "country": "Grécia",
+  "lat": 36.62,
+  "lon": 24.92,
+  "fh": 5.5,
+  "tags": "pno",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   23,
+   27,
+   28,
+   28,
+   26,
+   22,
+   18,
+   15
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   2,
+   1,
+   0,
+   0,
+   2,
+   5,
+   8,
+   11
+  ],
+  "blurb": "Vila branca no alto de um penhasco, praias de barco e trilhas sem multidão nas Cíclades.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "ATH",
+  "price": 140,
+  "eclipse": [
+   "p",
+   81,
+   0,
+   "12:36",
+   68
+  ],
+  "alias": "folegandros",
+  "guide": {
+   "sobre": "Folegandros é uma ilha pequena das Cíclades, com uma Chora de praças sombreadas à beira de um penhasco de 200 m. Não tem aeroporto nem grandes resorts, o que mantém o clima de ilha de verdade.",
+   "fazer": [
+    "Chora: praças e a igreja Panagia no penhasco ao pôr do sol",
+    "Praia de Katergo: acesso de barco ou trilha",
+    "Ano Meria: aldeia rural e museu folclórico",
+    "Agali e Agios Nikolaos: praias ligadas por trilha",
+    "Volta de barco à ilha: grutas e enseadas"
+   ],
+   "comer": [
+    "Matsata: massa fresca com galo",
+    "Kalasouna: torta de queijo e cebola",
+    "Souma: aguardente local"
+   ],
+   "dias": "3 dias: 1 para a Chora e a Panagia, 1 de barco pela ilha, 1 de praia e trilha.",
+   "base": "Chora para restaurantes e vista; Karavostasis para ficar perto do porto e da praia.",
+   "mover": "Voo a Atenas e ferry do Pireu (4h a 7h) ou via Santorini (JTR) e ferry curto; ônibus local.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A ilha não tem aeroporto e os ferries rareiam fora do verão. Em julho e agosto reserve cedo: há poucos quartos.",
+   "wiki": [
+    "Folegandros"
+   ]
+  }
+ },
+ {
+  "name": "Tinos",
+  "country": "Grécia",
+  "lat": 37.54,
+  "lon": 25.16,
+  "fh": 4.5,
+  "tags": "pco",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   24,
+   28,
+   29,
+   29,
+   26,
+   22,
+   18,
+   15
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   8,
+   11
+  ],
+  "blurb": "Aldeias de mármore, pombais esculpidos e uma das melhores cozinhas das Cíclades, a 1h de Mykonos.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "ATH",
+  "price": 140,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "12:35",
+   68
+  ],
+  "alias": "tinos tenos tinos e andros",
+  "guide": {
+   "sobre": "Tinos é uma ilha das Cíclades de peregrinação e de artesãos de mármore, com mais de 40 aldeias e paisagens de rochas e pombais. Come-se muito bem e há bem menos turismo que na vizinha Mykonos.",
+   "fazer": [
+    "Pyrgos: aldeia de mármore e Museu de Arte em Mármore",
+    "Volax: aldeia entre rochas redondas de granito",
+    "Pombais de Tinos: centenas de torres decoradas",
+    "Igreja de Panagia Evangelistria: o santuário mais visitado da Grécia",
+    "Praia de Kolymbithra: ondas e surfe no norte"
+   ],
+   "comer": [
+    "Alcachofras de Tinos: em omelete e ensopados",
+    "Louza: lombo de porco curado",
+    "Queijo kopanisti: queijo picante das Cíclades"
+   ],
+   "dias": "3 dias: 1 para a cidade e a igreja, 1 para Pyrgos e as aldeias do norte, 1 para Volax e praias.",
+   "base": "Cidade de Tinos para ferry e restaurantes; Pyrgos para aldeia.",
+   "mover": "Voo a Atenas e ferry de Rafina ou do Pireu (2h a 4h); carro na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em 15 de agosto Tinos recebe milhares de peregrinos: evite ou reserve com meses. O vento é forte no verão.",
+   "wiki": [
+    "Tinos"
+   ]
+  }
+ },
+ {
+  "name": "Andros",
+  "country": "Grécia",
+  "lat": 37.84,
+  "lon": 24.94,
+  "fh": 4.5,
+  "tags": "pno",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   24,
+   28,
+   29,
+   29,
+   26,
+   22,
+   18,
+   15
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   8,
+   11
+  ],
+  "blurb": "Ilha verde de riachos e cachoeiras, trilhas sinalizadas e uma Chora de capitães com museu de arte.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "ATH",
+  "price": 140,
+  "eclipse": [
+   "p",
+   77,
+   0,
+   "12:34",
+   68
+  ],
+  "alias": "andros",
+  "guide": {
+   "sobre": "Andros é uma das Cíclades mais verdes, com riachos, cachoeiras e uma rede premiada de trilhas entre aldeias. A Chora tem casarões de armadores e museus de arte moderna.",
+   "fazer": [
+    "Andros Routes: trilhas sinalizadas entre riachos e aldeias",
+    "Cachoeira de Pythara: piscinas naturais na mata",
+    "Chora de Andros: Museu de Arte Contemporânea e farol de Tourlitis",
+    "Praia de Achla: areia e riacho no leste",
+    "Praia de Tis Grias to Pidima: rocha isolada no mar"
+   ],
+   "comer": [
+    "Fourtalia: omelete de batata e linguiça",
+    "Froutalia com louza: frios locais",
+    "Amygdalota de Andros"
+   ],
+   "dias": "3 dias: 1 para a Chora, 1 de trilha e cachoeiras, 1 de praias no leste.",
+   "base": "Batsi para praia e porto; Chora para clima e museus.",
+   "mover": "Voo a Atenas e ferry de Rafina (2h); carro na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O porto de Rafina fica a 30 min do aeroporto de Atenas: dá para chegar no mesmo dia. Primavera é a melhor época para as trilhas.",
+   "wiki": [
+    "Andros (ilha)"
+   ]
+  }
+ },
+ {
+  "name": "Patmos",
+  "country": "Grécia",
+  "lat": 37.31,
+  "lon": 26.55,
+  "fh": 4.5,
+  "tags": "pco",
+  "hi": [
+   15,
+   15,
+   17,
+   20,
+   24,
+   28,
+   30,
+   30,
+   27,
+   23,
+   19,
+   16
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   8,
+   11
+  ],
+  "blurb": "Mosteiro de São João e a Gruta do Apocalipse sobre vilas brancas e enseadas calmas.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "KGS",
+  "price": 190,
+  "eclipse": [
+   "p",
+   76,
+   0,
+   "12:37",
+   69
+  ],
+  "alias": "patmos patmos e leros",
+  "guide": {
+   "sobre": "Patmos é a ilha onde São João escreveu o Apocalipse, com um mosteiro-fortaleza no alto e uma Chora branca de casas de capitães. Tem clima sofisticado e calmo e praias protegidas.",
+   "fazer": [
+    "Mosteiro de São João Teólogo: fortaleza do século XI",
+    "Gruta do Apocalipse: patrimônio da UNESCO",
+    "Chora: vielas brancas e vista do Dodecaneso",
+    "Praias de Psili Ammos e Lambi",
+    "Kambos: praia familiar com tavernas"
+   ],
+   "comer": [
+    "Patmiotiki pita: torta de queijo de Patmos",
+    "Peixe e polvo grelhados nas tavernas de porto",
+    "Pougakia: doces de amêndoa"
+   ],
+   "dias": "3 dias: 1 para o mosteiro, a gruta e a Chora, 2 de praias.",
+   "base": "Skala para porto e restaurantes; Chora para clima.",
+   "mover": "Voo a Kos e ferry rápido (2h a 3h); ou Leros (LRS) via Atenas e barco curto; scooter na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Na Páscoa ortodoxa Patmos tem celebrações marcantes. Ferries do Pireu levam 7 a 9 h: voar a Kos é mais rápido.",
+   "wiki": [
+    "Patmos"
+   ]
+  }
+ },
+ {
+  "name": "Leros",
+  "country": "Grécia",
+  "lat": 37.15,
+  "lon": 26.85,
+  "fh": 5.0,
+  "tags": "pco",
+  "hi": [
+   15,
+   15,
+   17,
+   20,
+   24,
+   28,
+   30,
+   30,
+   27,
+   23,
+   19,
+   16
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   8,
+   11
+  ],
+  "blurb": "Ilha fora do circuito com urbanismo italiano art déco, castelo bizantino e baías fundas.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "KGS",
+  "price": 190,
+  "eclipse": [
+   "p",
+   77,
+   0,
+   "12:37",
+   69
+  ],
+  "alias": "leros",
+  "guide": {
+   "sobre": "Leros é uma ilha do Dodecaneso quase sem turismo de massa, com baías profundas, moinhos e uma cidade inteira de arquitetura racionalista italiana dos anos 1930. É para quem quer Grécia autêntica e barata.",
+   "fazer": [
+    "Lakki: urbanismo racionalista italiano dos anos 1930",
+    "Castelo de Panteli: fortaleza bizantina com vista das baías",
+    "Moinhos de Agia Marina e Pandeli",
+    "Museu da Guerra: túneis e história da batalha de 1943",
+    "Praias de Vromolithos e Blefouti"
+   ],
+   "comer": [
+    "Pougakia: doces de amêndoa de Leros",
+    "Polvo seco ao sol e grelhado",
+    "Peixe nas tavernas de Pandeli"
+   ],
+   "dias": "3 dias: 1 para Lakki e o museu, 1 para o castelo e Agia Marina, 1 de praias.",
+   "base": "Agia Marina ou Pandeli.",
+   "mover": "Voo a Kos e ferry (1h a 2h) ou voo de Atenas ao aeroporto de Leros (LRS); scooter ou carro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "É fácil combinar com Patmos, a 40 min de barco. Fora do verão os ferries são poucos.",
+   "wiki": [
+    "Leros"
+   ]
+  }
+ },
+ {
+  "name": "Samos",
+  "country": "Grécia",
+  "lat": 37.75,
+  "lon": 26.98,
+  "fh": 5.0,
+  "tags": "pc",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   24,
+   28,
+   30,
+   30,
+   27,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   12,
+   10,
+   8,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   6,
+   9,
+   12
+  ],
+  "blurb": "Ilha verde do vinho moscatel, de Pitágoras e do templo de Hera, a 2 km da costa turca.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "SMI",
+  "price": 200,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "12:38",
+   69
+  ],
+  "alias": "samos ikaria e samos",
+  "guide": {
+   "sobre": "Samos é uma ilha grande e verde do Egeu oriental, terra de Pitágoras, com vinhedos em terraços, vilas de pescadores e sítios arqueológicos da UNESCO. Tem praias de seixos e montanhas para caminhar.",
+   "fazer": [
+    "Heraion: santuário de Hera da UNESCO",
+    "Túnel de Eupalinos: aqueduto do século VI a.C. escavado na rocha",
+    "Kokkari: vila de pescadores e praias de seixos",
+    "Praias de Tsamadou e Lemonakia",
+    "Manolates e Vourliotes: aldeias de montanha com vinho"
+   ],
+   "comer": [
+    "Moscatel de Samos: vinho doce",
+    "Revithokeftedes: bolinhos de grão-de-bico",
+    "Peixe grelhado em Kokkari"
+   ],
+   "dias": "3 a 4 dias: 1 para Pythagorio, Heraion e o túnel, 1 para Kokkari e praias, 1 para as aldeias de montanha.",
+   "base": "Kokkari ou Pythagorio.",
+   "mover": "Voo a Samos via Atenas ou charter no verão; carro na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Dá para cruzar a Kuşadası (Turquia) de barco e visitar Éfeso. Ferry curto para Ikaria em 1h a 2h.",
+   "wiki": [
+    "Samos"
+   ]
+  }
+ },
+ {
+  "name": "Ikaria",
+  "country": "Grécia",
+  "lat": 37.6,
+  "lon": 26.15,
+  "fh": 5.5,
+  "tags": "pno",
+  "hi": [
+   14,
+   15,
+   17,
+   20,
+   24,
+   28,
+   30,
+   30,
+   27,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   12,
+   10,
+   8,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   6,
+   9,
+   12
+  ],
+  "blurb": "Ilha da longevidade, festas panigiria até o amanhecer, termas e enseadas selvagens.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "JIK",
+  "price": 230,
+  "eclipse": [
+   "p",
+   76,
+   0,
+   "12:37",
+   69
+  ],
+  "alias": "ikaria icaria",
+  "guide": {
+   "sobre": "Ikaria é uma das zonas azuis do mundo, onde as pessoas vivem muito, com ritmo lento, montanhas e festas de santo com dança a noite toda. É para quem quer a Grécia rural, sem pressa.",
+   "fazer": [
+    "Panigiria: festas de santo com dança e comida (julho e agosto)",
+    "Praia de Seychelles: enseada de seixos brancos e água turquesa",
+    "Nas: praia com riacho e templo de Ártemis",
+    "Therma: fontes termais na beira do mar",
+    "Trilhas do Raches: aldeias e florestas de carvalhos"
+   ],
+   "comer": [
+    "Soufiko: ratatouille ikariota",
+    "Mel de tomilho e chá de ervas da montanha",
+    "Vinho Pramnios: tinto antigo da ilha"
+   ],
+   "dias": "3 a 4 dias: 1 para Armenistis e Nas, 1 para Seychelles, 1 para as aldeias do Raches, 1 para Therma.",
+   "base": "Armenistis no norte para praia; Agios Kirykos para porto e termas.",
+   "mover": "Voo de Atenas a Ikaria (JIK) ou ferry de Samos ou do Pireu; carro é indispensável.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Os horários são flexíveis: lojas abrem tarde e fecham quando querem. Confira o calendário de panigiria (15 de agosto em Raches é o maior).",
+   "wiki": [
+    "Icária"
+   ]
+  }
+ },
+ {
+  "name": "Skiathos",
+  "country": "Grécia",
+  "lat": 39.16,
+  "lon": 23.49,
+  "fh": 4.0,
+  "tags": "p",
+  "hi": [
+   12,
+   13,
+   15,
+   19,
+   24,
+   29,
+   31,
+   31,
+   27,
+   22,
+   17,
+   13
+  ],
+  "rain": [
+   9,
+   8,
+   7,
+   5,
+   4,
+   2,
+   1,
+   1,
+   3,
+   6,
+   9,
+   10
+  ],
+  "blurb": "Ilha verde de pinheiros com mais de 60 praias, como Koukounaries e Lalaria, e pouso de avião sobre a praia.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "JSI",
+  "price": 180,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "12:30",
+   66
+  ],
+  "alias": "skiathos skiathos e skopelos",
+  "guide": {
+   "sobre": "Skiathos é a ilha mais animada das Espórades, coberta de pinheiros e com dezenas de praias de areia. Tem cidade de porto viva e passeios de barco até grutas e ilhotas.",
+   "fazer": [
+    "Koukounaries: praia de areia com bosque de pinheiros",
+    "Lalaria e grutas: barco pelo norte da ilha",
+    "Kastro: ruínas da antiga capital sobre o mar",
+    "Praia de Banana: areia e bar",
+    "Pouso dos aviões sobre a praia de Xanemos"
+   ],
+   "comer": [
+    "Peixe com limão nas tavernas do porto",
+    "Spanakopita: torta de espinafre",
+    "Loukoumades: bolinhos de mel"
+   ],
+   "dias": "3 a 4 dias: 1 para a cidade, 1 de barco a Lalaria, 2 de praias do sul.",
+   "base": "Cidade de Skiathos ou Troulos.",
+   "mover": "Voo a Skiathos (charter no verão ou via Atenas); ônibus pela costa sul e barcos.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "De novembro a março quase tudo fecha e os ferries rareiam. Skopelos fica a 1h de ferry rápido.",
+   "wiki": [
+    "Skiathos"
+   ]
+  }
+ },
+ {
+  "name": "Skopelos",
+  "country": "Grécia",
+  "lat": 39.12,
+  "lon": 23.73,
+  "fh": 4.0,
+  "tags": "pn",
+  "hi": [
+   12,
+   13,
+   15,
+   19,
+   24,
+   29,
+   31,
+   31,
+   27,
+   22,
+   17,
+   13
+  ],
+  "rain": [
+   9,
+   8,
+   7,
+   5,
+   4,
+   2,
+   1,
+   1,
+   3,
+   6,
+   9,
+   10
+  ],
+  "blurb": "Ilha de pinhais e ameixeiras com a capela de Mamma Mia na rocha e praias calmas.",
+  "risk": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "JSI",
+  "price": 180,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "12:30",
+   66
+  ],
+  "alias": "skopelos",
+  "guide": {
+   "sobre": "Skopelos é uma ilha verde e tranquila das Espórades, com Chora em anfiteatro de casas brancas e mais de 300 igrejas. Ficou famosa pelo filme Mamma Mia, mas mantém o ritmo calmo.",
+   "fazer": [
+    "Agios Ioannis Kastri: capela na rocha de Mamma Mia",
+    "Chora de Skopelos: igrejas e casas brancas em anfiteatro",
+    "Praias de Kastani, Milia e Panormos",
+    "Mosteiros do Monte Palouki",
+    "Parque Marinho de Alonissos: focas-monge e golfinhos de barco"
+   ],
+   "comer": [
+    "Skopelitiki tiropita: torta de queijo em espiral",
+    "Ameixas de Skopelos: em doces e com carne",
+    "Peixe nas tavernas de Glossa"
+   ],
+   "dias": "3 a 4 dias: 1 para a Chora, 1 para a capela e praias, 1 de barco a Alonissos.",
+   "base": "Chora de Skopelos ou Panormos.",
+   "mover": "Voo a Skiathos e ferry rápido (1h); carro ou scooter na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Grego; inglês muito bom no turismo.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Fora de maio a outubro quase tudo fecha. O barco a Alonissos para ver focas-monge sai de Skopelos e Patitiri.",
+   "wiki": [
+    "Skopelos"
+   ]
+  }
+ },
+ {
+  "name": "Éfeso",
+  "country": "Turquia",
+  "lat": 37.94,
+  "lon": 27.34,
+  "fh": 5.0,
+  "tags": "co",
+  "hi": [
+   13,
+   15,
+   18,
+   22,
+   27,
+   32,
+   35,
+   35,
+   31,
+   25,
+   19,
+   14
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   6,
+   4,
+   1,
+   0,
+   0,
+   1,
+   4,
+   8,
+   11
+  ],
+  "blurb": "Biblioteca de Celso e rua de mármore da maior cidade romana da Ásia, com a vila de Şirince ao lado.",
+  "risk": [],
+  "iata": "ADB",
+  "price": 180,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "12:38",
+   67
+  ],
+  "alias": "ephesus efes selcuk efeso e pamukkale",
+  "guide": {
+   "sobre": "Éfeso é uma das cidades antigas mais completas do Mediterrâneo, com a Biblioteca de Celso, teatro gigante e casas com mosaicos. A vila de Selçuk, ao lado, é base tranquila com vinho de frutas na aldeia de Şirince.",
+   "fazer": [
+    "Éfeso: Biblioteca de Celso, Rua dos Curetes e Grande Teatro",
+    "Casas em Terraço: mosaicos e afrescos cobertos",
+    "Basílica de São João e Templo de Ártemis em Selçuk",
+    "Şirince: aldeia nas colinas com vinho de frutas",
+    "Casa da Virgem Maria: santuário no monte Koressos"
+   ],
+   "comer": [
+    "Çöp şiş: espetinhos pequenos de cordeiro de Selçuk",
+    "Gözleme: crepe recheado feito na hora",
+    "Vinho de frutas de Şirince"
+   ],
+   "dias": "2 a 3 dias: 1 para Éfeso e as Casas em Terraço, 1 para Selçuk e Şirince, 1 para praia em Pamucak ou Kuşadası.",
+   "base": "Selçuk, em pensão perto do centro.",
+   "mover": "Voo a Izmir via Istambul e trem İZBAN ou TCDD até Selçuk (1h); táxi ou micro-ônibus até as ruínas.",
+   "moeda": "Lira turca (TRY)",
+   "lingua": "Turco; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Entre em Éfeso pela porta de cima (Magnésia) e desça; chegue às 8 h para fugir do calor e dos cruzeiros. O Museum Pass Aegean compensa.",
+   "wiki": [
+    "Éfeso"
+   ]
+  }
+ },
+ {
+  "name": "Pamukkale",
+  "country": "Turquia",
+  "lat": 37.92,
+  "lon": 29.12,
+  "fh": 5.5,
+  "tags": "no",
+  "hi": [
+   11,
+   13,
+   17,
+   22,
+   27,
+   32,
+   35,
+   35,
+   31,
+   24,
+   17,
+   12
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   7,
+   6,
+   3,
+   1,
+   1,
+   2,
+   5,
+   7,
+   10
+  ],
+  "blurb": "Piscinas de travertino branco com água morna sobre as ruínas de Hierápolis.",
+  "risk": [],
+  "iata": "DNZ",
+  "price": 220,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "12:41",
+   68
+  ],
+  "alias": "pamukkale hierapolis denizli",
+  "guide": {
+   "sobre": "Pamukkale é uma encosta de terraços de travertino branco cheios de água termal, com a cidade romana de Hierápolis em cima. Um ou dois dias bastam, de preferência dormindo na vila para ver ao entardecer.",
+   "fazer": [
+    "Terraços de travertino: andar descalço na água morna",
+    "Piscina de Cleópatra: nadar entre colunas romanas submersas",
+    "Teatro e necrópole de Hierápolis",
+    "Afrodísias: cidade antiga de mármore a 1h30",
+    "Laodiceia: ruínas de uma das sete igrejas do Apocalipse"
+   ],
+   "comer": [
+    "Gözleme: crepe recheado",
+    "Pide: pão turco recheado",
+    "Ayran: bebida de iogurte"
+   ],
+   "dias": "2 dias: 1 para os terraços e Hierápolis ao entardecer, 1 para Afrodísias.",
+   "base": "Vila de Pamukkale, ao pé dos terraços.",
+   "mover": "Voo a Denizli (DNZ) via Istambul e 1h de transfer; ou 3h de ônibus ou trem desde Selçuk ou Izmir.",
+   "moeda": "Lira turca (TRY)",
+   "lingua": "Turco; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Vá ao amanhecer ou ao entardecer: ao meio-dia o branco ofusca e lota de excursões. Sem sapatos nos terraços.",
+   "wiki": [
+    "Pamukkale",
+    "Hierápolis"
+   ]
+  }
+ },
+ {
+  "name": "Izmir",
+  "country": "Turquia",
+  "lat": 38.42,
+  "lon": 27.14,
+  "fh": 5.0,
+  "tags": "c",
+  "hi": [
+   13,
+   14,
+   17,
+   21,
+   26,
+   31,
+   33,
+   33,
+   29,
+   24,
+   18,
+   14
+  ],
+  "rain": [
+   12,
+   10,
+   8,
+   6,
+   4,
+   1,
+   0,
+   0,
+   1,
+   5,
+   8,
+   12
+  ],
+  "blurb": "Terceira cidade da Turquia com bazar Kemeraltı, orla do Kordon e a comida mais liberal do Egeu.",
+  "risk": [],
+  "iata": "ADB",
+  "price": 180,
+  "eclipse": [
+   "p",
+   70,
+   0,
+   "12:38",
+   67
+  ],
+  "alias": "izmir esmirna smyrna izmir e alacatı",
+  "guide": {
+   "sobre": "Izmir é uma cidade grande e liberal no Egeu, com orla longa para passear, bazares otomanos e comida de mar. É base para Éfeso e para as praias da península de Çeşme.",
+   "fazer": [
+    "Kemeraltı: bazar otomano e Kızlarağası Han",
+    "Kordon: orla ao pôr do sol",
+    "Elevador Asansör: vista do antigo bairro judeu",
+    "Ágora de Esmirna: ruínas romanas no centro",
+    "Ferry de Karşıyaka: travessia da baía"
+   ],
+   "comer": [
+    "Boyoz: folhado sefardita",
+    "Kumru: sanduíche de linguiça e queijo",
+    "Midye dolma: mexilhões recheados com arroz"
+   ],
+   "dias": "2 a 3 dias: 1 para Kemeraltı e a Ágora, 1 para o Kordon e Alsancak, 1 para Éfeso.",
+   "base": "Alsancak, perto do Kordon.",
+   "mover": "Voo a Izmir via Istambul; metrô e İZBAN do aeroporto; ferry e metrô na cidade.",
+   "moeda": "Lira turca (TRY)",
+   "lingua": "Turco; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Combine com Éfeso a 1h de trem. Prove o boyoz com ovo cozido no café da manhã, como os locais.",
+   "wiki": [
+    "Esmirna"
+   ]
+  }
+ },
+ {
+  "name": "Alaçatı",
+  "country": "Turquia",
+  "lat": 38.28,
+  "lon": 26.37,
+  "fh": 5.0,
+  "tags": "pc",
+  "hi": [
+   13,
+   14,
+   16,
+   20,
+   24,
+   29,
+   31,
+   31,
+   27,
+   23,
+   18,
+   14
+  ],
+  "rain": [
+   11,
+   9,
+   7,
+   5,
+   3,
+   1,
+   0,
+   0,
+   1,
+   4,
+   8,
+   11
+  ],
+  "blurb": "Ruas de pedra com moinhos e butiques, windsurf na baía e praias de areia de Çeşme.",
+  "risk": [],
+  "iata": "ADB",
+  "price": 180,
+  "eclipse": [
+   "p",
+   70,
+   0,
+   "12:37",
+   66
+  ],
+  "alias": "alacati cesme",
+  "guide": {
+   "sobre": "Alaçatı é uma vila de casas de pedra gregas na península de Çeşme, cheia de restaurantes, butiques e vento constante para windsurf. Com Çeşme ao lado, é o balneário mais charmoso do Egeu turco.",
+   "fazer": [
+    "Ruas de Alaçatı: casas de pedra, butiques e moinhos",
+    "Baía de Alaçatı: windsurf e kitesurf",
+    "Praia Ilıca: areia e água rasa",
+    "Altınkum: praias de areia no sul",
+    "Castelo de Çeşme e o porto"
+   ],
+   "comer": [
+    "Kumru de Çeşme: sanduíche de linguiça e queijo",
+    "Sakızlı muhallebi: pudim de leite com aroeira",
+    "Ervas do Egeu com azeite: meze locais"
+   ],
+   "dias": "3 dias: 1 para a vila e o pôr do sol, 1 de praia em Ilıca, 1 de windsurf ou Altınkum.",
+   "base": "Casas de pedra em Alaçatı ou hotéis em Ilıca.",
+   "mover": "Voo a Izmir via Istambul e ônibus Havaş ou carro (1h); táxi ou dolmuş na península.",
+   "moeda": "Lira turca (TRY)",
+   "lingua": "Turco; inglês bom no turismo.",
+   "fuso": 1.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Fica cara e cheia em julho e agosto; o festival de ervas em abril e setembro são boas épocas. O vento é forte à tarde.",
+   "wiki": [
+    "Alaçatı",
+    "Çeşme"
+   ]
+  }
+ },
+ {
+  "name": "Mardin",
+  "country": "Turquia",
+  "lat": 37.31,
+  "lon": 40.74,
+  "fh": 6.5,
+  "tags": "co",
+  "hi": [
+   8,
+   10,
+   14,
+   19,
+   26,
+   33,
+   38,
+   37,
+   32,
+   24,
+   16,
+   10
+  ],
+  "rain": [
+   10,
+   10,
+   10,
+   8,
+   5,
+   1,
+   0,
+   0,
+   1,
+   4,
+   7,
+   10
+  ],
+  "blurb": "Cidade de pedra dourada em terraços sobre a planície da Mesopotâmia, com mosteiros siríacos.",
+  "risk": [
+   7,
+   8
+  ],
+  "iata": "MQM",
+  "price": 280,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "12:53",
+   64
+  ],
+  "alias": "mardin mardin e gobekli tepe",
+  "guide": {
+   "sobre": "Mardin é uma cidade de pedra cor de mel construída em terraços sobre a planície da Mesopotâmia, com medreses, mesquitas e igrejas siríacas. É um dos lugares mais fotogênicos e hospitaleiros da Turquia.",
+   "fazer": [
+    "Mardin velha: medreses, bazar e terraços sobre a Mesopotâmia",
+    "Medrese de Zinciriye: pátios e vista da planície",
+    "Mosteiro de Deyrulzafaran: sede histórica do patriarcado siríaco",
+    "Midyat: casarões de pedra e ourivesaria de prata",
+    "Dara: cidade romana com cisternas subterrâneas"
+   ],
+   "comer": [
+    "Kaburga dolması: costela de cordeiro recheada",
+    "Sembusek: pão recheado de carne",
+    "Café de pistache (menengiç)"
+   ],
+   "dias": "3 dias: 1 para a cidade velha, 1 para Deyrulzafaran e Dara, 1 para Midyat e Mor Gabriel.",
+   "base": "Hotéis em casas antigas na cidade velha.",
+   "mover": "Voo a Mardin (MQM) via Istambul ou Ancara; táxi ou motorista para os arredores.",
+   "moeda": "Lira turca (TRY)",
+   "lingua": "Turco, curdo, árabe e siríaco; inglês limitado.",
+   "fuso": 1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Julho e agosto passam de 40 °C: prefira abril, maio e outubro. Vista roupa discreta: a região é conservadora e muito hospitaleira.",
+   "wiki": [
+    "Mardin"
+   ]
+  }
+ },
+ {
+  "name": "Şanlıurfa",
+  "country": "Turquia",
+  "lat": 37.16,
+  "lon": 38.79,
+  "fh": 6.5,
+  "tags": "co",
+  "hi": [
+   11,
+   13,
+   17,
+   23,
+   30,
+   37,
+   41,
+   40,
+   35,
+   27,
+   19,
+   13
+  ],
+  "rain": [
+   10,
+   9,
+   9,
+   7,
+   4,
+   1,
+   0,
+   0,
+   0,
+   3,
+   6,
+   9
+  ],
+  "blurb": "Göbekli Tepe, o templo de 11 mil anos, lagos de peixes sagrados e as casas-colmeia de Harran.",
+  "risk": [
+   7,
+   8
+  ],
+  "iata": "GNY",
+  "price": 280,
+  "eclipse": [
+   "p",
+   63,
+   0,
+   "12:50",
+   65
+  ],
+  "alias": "sanliurfa urfa gobekli tepe harran",
+  "guide": {
+   "sobre": "Şanlıurfa, a antiga Edessa, é uma cidade de peregrinação ligada a Abraão, com bazares e lagos de peixes sagrados. A 20 min fica Göbekli Tepe, o templo mais antigo conhecido, com 11 mil anos.",
+   "fazer": [
+    "Göbekli Tepe: pilares em T de 11 mil anos",
+    "Karahan Tepe: sítio irmão recém-escavado",
+    "Balıklıgöl: lagos de peixes sagrados",
+    "Museu de Arqueologia de Şanlıurfa: mosaicos e a estátua de Urfa",
+    "Harran: casas em forma de colmeia e ruínas da universidade"
+   ],
+   "comer": [
+    "Urfa kebabı: kebab de carne picada com pimenta isot",
+    "Çiğ köfte: bolinhos de trigo e pimenta",
+    "Şıllık: panqueca fina com nozes e calda"
+   ],
+   "dias": "2 a 3 dias: 1 para Göbekli Tepe e o museu, 1 para Balıklıgöl e o bazar, 1 para Harran.",
+   "base": "Hotéis em casas antigas perto de Balıklıgöl.",
+   "mover": "Voo a Şanlıurfa (GNY) via Istambul; táxi ou motorista para Göbekli Tepe e Harran; Mardin fica a 3h.",
+   "moeda": "Lira turca (TRY)",
+   "lingua": "Turco, curdo e árabe; inglês limitado.",
+   "fuso": 1.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Julho e agosto passam de 40 °C: prefira abril, maio e outubro. Uma noite de sıra gecesi, encontro com música e comida, é típica da cidade.",
+   "wiki": [
+    "Şanlıurfa",
+    "Göbekli Tepe"
+   ]
+  }
+ }
+]

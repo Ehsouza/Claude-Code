@@ -1,0 +1,5316 @@
+[
+ {
+  "name": "Cartagena das Índias",
+  "country": "Colômbia",
+  "lat": 10.42,
+  "lon": -75.55,
+  "fh": 11,
+  "tags": "cp",
+  "hi": [
+   31,
+   31,
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   1,
+   0,
+   1,
+   3,
+   9,
+   9,
+   8,
+   10,
+   11,
+   15,
+   11,
+   4
+  ],
+  "blurb": "Cidade murada colonial no Caribe, casarões coloridos, Getsemaní e as ilhas do Rosario de barco.",
+  "risk": [
+   10
+  ],
+  "iata": "CTG",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "cartagena cartagena de indias cartagena e medellin",
+  "guide": {
+   "sobre": "Cartagena é a cidade colonial mais bonita do Caribe, com muralhas do século XVII, sacadas floridas e praças animadas até tarde. Junta passeio histórico, comida caribenha e praias de ilha a uma hora de lancha.",
+   "fazer": [
+    "Cidade Murada: ruas de Santo Domingo, Plaza de los Coches e Torre del Reloj ao entardecer",
+    "Getsemaní: bairro de grafites, Plaza de la Trinidad e bares de salsa",
+    "Castillo San Felipe de Barajas: maior fortaleza espanhola das Américas",
+    "Ilhas do Rosario e Barú: dia de lancha com praia de água clara e snorkel",
+    "Muralhas ao pôr do sol: drink no Café del Mar sobre o baluarte"
+   ],
+   "comer": [
+    "Arepa de huevo: arepa frita recheada com ovo, de barraca",
+    "Posta negra cartagenera: carne cozida em molho escuro adocicado",
+    "Ceviche de camarão: servido com molho de tomate, à moda caribenha"
+   ],
+   "dias": "3 a 4 dias: dois na cidade murada e Getsemaní, um nas ilhas do Rosario e um livre para praia ou Castillo.",
+   "base": "Dentro da Cidade Murada (San Diego ou Centro) para andar a pé; Getsemaní para algo mais barato e boêmio.",
+   "mover": "A pé no centro; táxi combinado antes ou app (inDrive, Uber) para o resto; lanchas saem do Muelle de la Bodeguita.",
+   "moeda": "Peso colombiano (COP)",
+   "lingua": "Espanhol; inglês limitado fora de hotéis e do circuito turístico.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O calor úmido aperta ao meio-dia: faça passeios cedo e no fim da tarde. Na praia e no centro há vendedores insistentes; combine preço de qualquer serviço antes.",
+   "wiki": [
+    "Cartagena das Índias"
+   ]
+  }
+ },
+ {
+  "name": "Medellín",
+  "country": "Colômbia",
+  "lat": 6.25,
+  "lon": -75.57,
+  "fh": 10.5,
+  "tags": "cn",
+  "hi": [
+   28,
+   28,
+   28,
+   28,
+   28,
+   28,
+   28,
+   29,
+   28,
+   27,
+   27,
+   27
+  ],
+  "rain": [
+   9,
+   10,
+   14,
+   20,
+   21,
+   15,
+   13,
+   15,
+   17,
+   21,
+   18,
+   12
+  ],
+  "blurb": "A cidade da eterna primavera: Comuna 13, metrocabos nas montanhas e bate-volta a Guatapé.",
+  "risk": [],
+  "iata": "MDE",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "medellin",
+  "guide": {
+   "sobre": "Medellín fica num vale dos Andes a 1.500 m e tem clima ameno o ano todo, com teleféricos que sobem aos bairros das encostas. Virou exemplo de transformação urbana e é base para Guatapé e a região cafeeira de Antioquia.",
+   "fazer": [
+    "Comuna 13: escadas rolantes ao ar livre, grafites e tour com guia local",
+    "Metrocable até o Parque Arví: teleférico sobre a cidade até a floresta",
+    "Plaza Botero e Museo de Antioquia: esculturas e acervo de Fernando Botero",
+    "Guatapé e Peñol: bate-volta à pedra de 740 degraus e à vila de fachadas coloridas",
+    "El Poblado e Provenza: cafés de especialidade, restaurantes e vida noturna"
+   ],
+   "comer": [
+    "Bandeja paisa: feijão, arroz, torresmo, carne moída, ovo e banana",
+    "Arepa antioqueña: arepa de milho branco, sem recheio, com queijo",
+    "Café de origem: provas em cafés de Laureles e Provenza"
+   ],
+   "dias": "3 a 4 dias: um no centro e Comuna 13, um no Arví e cafés, um em Guatapé, mais um para Laureles ou uma fazenda de café.",
+   "base": "El Poblado (Provenza) pela oferta e segurança; Laureles para um bairro mais local e tranquilo.",
+   "mover": "Metrô e metrocabos são baratos e limpos; Uber ou táxi à noite; ônibus a Guatapé saem do Terminal Norte.",
+   "moeda": "Peso colombiano (COP)",
+   "lingua": "Espanhol; inglês limitado fora de hotéis e do circuito turístico.",
+   "fuso": -6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Use táxi por app à noite e não aceite bebida de desconhecidos (golpe da escopolamina em apps de encontro). Leve casaco leve para o Arví e o fim da tarde.",
+   "wiki": [
+    "Medellín"
+   ]
+  }
+ },
+ {
+  "name": "Bora Bora",
+  "country": "Polinésia Francesa",
+  "lat": -16.5,
+  "lon": -151.74,
+  "fh": 25,
+  "tags": "pm",
+  "hi": [
+   31,
+   31,
+   31,
+   31,
+   30,
+   29,
+   28,
+   28,
+   29,
+   29,
+   30,
+   31
+  ],
+  "rain": [
+   16,
+   14,
+   13,
+   10,
+   9,
+   7,
+   6,
+   5,
+   6,
+   8,
+   11,
+   15
+  ],
+  "blurb": "Lagoa turquesa sob o Monte Otemanu, bangalôs sobre a água e snorkel com raias e tubarões-limão.",
+  "risk": [],
+  "iata": "BOB",
+  "price": 1800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bora bora bora bora e moorea",
+  "guide": {
+   "sobre": "Bora Bora é uma ilha vulcânica cercada por uma lagoa de água turquesa e por motus de areia branca, com o Monte Otemanu no centro. É o destino clássico de lua de mel, com resorts de bangalôs sobre a água.",
+   "fazer": [
+    "Passeio de lancha na lagoa: snorkel com raias e tubarões-galha-preta",
+    "Coral Garden (Toopua): snorkel raso em jardim de corais",
+    "Anau: mergulho com raias-manta na lagoa",
+    "Matira Beach: a melhor praia pública da ilha principal",
+    "Volta da ilha de bicicleta ou 4x4 até os mirantes do Otemanu"
+   ],
+   "comer": [
+    "Poisson cru: atum cru com limão e leite de coco",
+    "Mahi-mahi grelhado: peixe local com baunilha do Taiti",
+    "Po'e: sobremesa de fruta com amido e coco"
+   ],
+   "dias": "4 a 5 dias: um para a lagoa em barco, um de mergulho, os outros para o resort e Matira.",
+   "base": "Resort num motu (vista do Otemanu) ou pensão na ilha principal, em Matira, para gastar menos.",
+   "mover": "Voo de 50 min de Papeete; barco do aeroporto (num motu) ao resort; na ilha principal, bicicleta, scooter ou o ônibus Le Truck.",
+   "moeda": "Franco CFP (XPF)",
+   "lingua": "Francês e taitiano; inglês funciona bem em hotéis e operadoras.",
+   "fuso": -11.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "É um dos lugares mais caros do mundo: pensões e supermercado em Vaitape baixam muito o custo. De maio a outubro chove menos e há menos vento quente e úmido.",
+   "wiki": [
+    "Bora Bora"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante",
+   "destaques": "Anau (mantas), Tapu e Toopua; tubarões-limão, tubarões-galha-preta, raias e arraias na lagoa, jubartes (jul-out)",
+   "agua": 27
+  }
+ },
+ {
+  "name": "Moorea",
+  "country": "Polinésia Francesa",
+  "lat": -17.53,
+  "lon": -149.83,
+  "fh": 24,
+  "tags": "pnm",
+  "hi": [
+   31,
+   31,
+   31,
+   31,
+   30,
+   29,
+   28,
+   28,
+   29,
+   29,
+   30,
+   31
+  ],
+  "rain": [
+   16,
+   14,
+   13,
+   10,
+   9,
+   7,
+   6,
+   5,
+   6,
+   8,
+   11,
+   15
+  ],
+  "blurb": "Ilha de picos verdes a 30 min de ferry do Taiti: baías de Cook e Opunohu, snorkel com raias e jubartes.",
+  "risk": [],
+  "iata": "PPT",
+  "price": 1600,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "moorea moorea maiao",
+  "guide": {
+   "sobre": "Moorea fica em frente ao Taiti e tem montanhas recortadas cobertas de floresta, duas baías profundas e uma lagoa rasa cheia de vida. É mais verde e mais em conta que Bora Bora, e chega-se de ferry.",
+   "fazer": [
+    "Mirante do Belvédère: vista das baías de Cook e Opunohu",
+    "Stingray World: snorkel com raias e tubarões-galha-preta em areia rasa",
+    "Jardins de corais do Tiki e Ta'ahiamanu: snorkel na praia pública",
+    "Trilha do Three Coconuts Pass: subida pela floresta até o colo da montanha",
+    "Passeio de observação de jubartes (julho a outubro)"
+   ],
+   "comer": [
+    "Poisson cru: atum cru com limão e leite de coco",
+    "Abacaxi de Moorea: o mais doce da Polinésia, nas plantações da ilha",
+    "Ma'a tahiti: banquete cozido em forno de terra, aos domingos"
+   ],
+   "dias": "3 a 5 dias: um de lagoa, um de trilha e mirantes, os outros de praia; uma noite em Papeete na chegada.",
+   "base": "Hotéis e pensões em Hauru (noroeste, pôr do sol) ou entre as baías de Cook e Opunohu.",
+   "mover": "Ferry Aremiti ou Terevau de Papeete (30 min); na ilha, alugue carro ou scooter: há uma estrada só, de 60 km em volta.",
+   "moeda": "Franco CFP (XPF)",
+   "lingua": "Francês e taitiano; inglês funciona bem em hotéis e operadoras.",
+   "fuso": -11.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Combine com Bora Bora ou Taiti num mesmo voo longo; Moorea é a ilha mais barata para dormir perto de Papeete. Leve sapatilha de água para a lagoa de corais.",
+   "wiki": [
+    "Moorea"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante",
+   "destaques": "Tiki, Opunohu e Stingray World; raias, tubarões-galha-preta e tubarões-limão, jubartes (jul-out)",
+   "agua": 27
+  }
+ },
+ {
+  "name": "Montevidéu",
+  "country": "Uruguai",
+  "lat": -34.9,
+  "lon": -56.17,
+  "fh": 14.5,
+  "tags": "cpo",
+  "hi": [
+   28,
+   27,
+   25,
+   22,
+   18,
+   15,
+   14,
+   16,
+   17,
+   20,
+   23,
+   26
+  ],
+  "rain": [
+   6,
+   6,
+   6,
+   7,
+   7,
+   6,
+   7,
+   6,
+   6,
+   7,
+   6,
+   6
+  ],
+  "blurb": "Capital tranquila à beira do Rio da Prata: rambla de 22 km, Ciudad Vieja, Mercado del Puerto e candombe.",
+  "risk": [],
+  "iata": "MVD",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "montevideo montevideu e colonia",
+  "guide": {
+   "sobre": "Montevidéu é uma capital calma e segura, com uma orla enorme à beira do Rio da Prata, prédios art déco e parrillas famosas. Boa para quem gosta de cidade sem pressa, cultura de café e mate.",
+   "fazer": [
+    "Ciudad Vieja: Plaza Independencia, Palacio Salvo e Teatro Solís",
+    "Mercado del Puerto: parrillas no balcão e medio y medio",
+    "Rambla: caminhada ou bicicleta de Pocitos a Punta Carretas",
+    "Barrio Sur e Palermo: candombe dos tambores aos domingos",
+    "Bodega Bouza: vinícola de Tannat a 20 min do centro"
+   ],
+   "comer": [
+    "Chivito: sanduíche de filé com presunto, queijo, ovo e salada",
+    "Asado: costela e cortes na parrilla com chimichurri",
+    "Medio y medio: mistura de espumante e vinho branco"
+   ],
+   "dias": "3 dias: um na Ciudad Vieja, um na rambla e Pocitos, um numa vinícola; some um dia para Colonia del Sacramento.",
+   "base": "Pocitos ou Punta Carretas, perto da rambla; Ciudad Vieja para ficar perto do centro histórico.",
+   "mover": "Ônibus urbanos e Uber; bicicleta pela rambla; ônibus para Colonia e Punta del Este saem do terminal Tres Cruces.",
+   "moeda": "Peso uruguaio (UYU)",
+   "lingua": "Espanhol; inglês razoável em hotéis e restaurantes turísticos.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O Uruguai é caro para a América do Sul; pagar com cartão estrangeiro em restaurantes costuma dar desconto de IVA. Muita coisa fecha na Semana do Turismo (Páscoa) e no domingo.",
+   "wiki": [
+    "Montevidéu"
+   ]
+  }
+ },
+ {
+  "name": "Colonia del Sacramento",
+  "country": "Uruguai",
+  "lat": -34.47,
+  "lon": -57.84,
+  "fh": 13.5,
+  "tags": "co",
+  "hi": [
+   29,
+   28,
+   26,
+   22,
+   18,
+   15,
+   15,
+   16,
+   18,
+   21,
+   24,
+   27
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   7,
+   6,
+   6,
+   6,
+   7,
+   7,
+   8,
+   7,
+   7
+  ],
+  "blurb": "Vila portuguesa do século XVII no Rio da Prata, ruas de pedra, farol e pôr do sol, a 1 h de ferry de Buenos Aires.",
+  "risk": [],
+  "iata": "EZE",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "colonia colonia do sacramento",
+  "guide": {
+   "sobre": "Colonia del Sacramento foi fundada pelos portugueses em 1680 e tem um bairro histórico tombado pela Unesco, com ruas de pedra irregulares e casinhas baixas. É pequena, romântica e silenciosa à noite, quando os visitantes de um dia vão embora.",
+   "fazer": [
+    "Barrio Histórico: Calle de los Suspiros, Portón de Campo e Plaza Mayor",
+    "Farol de Colonia: subida para ver a vila e o rio",
+    "Pôr do sol no Bastión del Carmen ou na orla da Rambla",
+    "Real de San Carlos: antiga praça de touros e frontão, de bicicleta",
+    "Bodegas e queijarias do interior: provas de Tannat e queijo colonia"
+   ],
+   "comer": [
+    "Chivito: o sanduíche nacional uruguaio",
+    "Parrilla: asado com morcilla e chorizo",
+    "Dulce de leche: em alfajores e panquecas"
+   ],
+   "dias": "2 dias: um no bairro histórico, um de bicicleta à Real de San Carlos e vinícolas; combine com Buenos Aires ou Montevidéu.",
+   "base": "Pousadas dentro ou ao lado do Barrio Histórico, para aproveitar a vila à noite.",
+   "mover": "Voe a Buenos Aires (EZE) e pegue o ferry Buquebus ou Colonia Express (1h15) a partir de Puerto Madero; de Montevidéu, ônibus de 2h30. Na vila, a pé ou de bicicleta e carrinho de golfe.",
+   "moeda": "Peso uruguaio (UYU)",
+   "lingua": "Espanhol; inglês razoável em hotéis e restaurantes turísticos.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Durma ao menos uma noite: de dia a vila lota com excursões de Buenos Aires, e a melhor hora é o fim da tarde. Compre o ferry com antecedência em feriados argentinos.",
+   "wiki": [
+    "Colonia del Sacramento"
+   ]
+  }
+ },
+ {
+  "name": "Salvador",
+  "country": "Brasil",
+  "lat": -12.97,
+  "lon": -38.51,
+  "fh": 11.5,
+  "tags": "cp",
+  "hi": [
+   30,
+   30,
+   30,
+   29,
+   28,
+   27,
+   26,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "rain": [
+   10,
+   10,
+   13,
+   17,
+   20,
+   18,
+   17,
+   13,
+   10,
+   9,
+   10,
+   10
+  ],
+  "blurb": "Primeira capital do Brasil: Pelourinho, cultura afro-brasileira, acarajé e praias urbanas na Baía de Todos os Santos.",
+  "risk": [],
+  "iata": "SSA",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "salvador salvador da bahia salvador e chapada diamantina",
+  "guide": {
+   "sobre": "Salvador foi a capital do Brasil colonial e é o centro da cultura afro-brasileira, com igrejas barrocas douradas, tambores do Olodum e capoeira na rua. Tem praias dentro da cidade e o melhor pôr do sol sobre a baía, no Porto da Barra.",
+   "fazer": [
+    "Pelourinho: casarões coloridos, Igreja de São Francisco (toda em ouro) e ensaio do Olodum às terças",
+    "Elevador Lacerda e Mercado Modelo: ligação entre a Cidade Alta e a Baixa",
+    "Farol da Barra e Porto da Barra: banho de mar calmo e pôr do sol",
+    "Rio Vermelho: bares, acarajé da Dinha e noite boêmia",
+    "Igreja do Bonfim: fitinhas e a colina sagrada da cidade"
+   ],
+   "comer": [
+    "Acarajé: bolinho de feijão-fradinho frito no dendê, com vatapá e camarão",
+    "Moqueca baiana: peixe ou camarão no dendê e leite de coco",
+    "Cocada e queijo coalho: na praia, de vendedor ambulante"
+   ],
+   "dias": "3 a 4 dias: um no Pelourinho, um na Barra e Rio Vermelho, um de escuna pela Baía de Todos os Santos; some dias para Morro de São Paulo ou a Chapada Diamantina.",
+   "base": "Barra ou Rio Vermelho para praia e noite; Santo Antônio Além do Carmo para pousadas charmosas perto do Pelourinho.",
+   "mover": "Uber é barato e o mais seguro; ônibus no dia a dia; ferry e lanchas para as ilhas saem do Terminal Náutico.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Não ande com celular à mostra no Pelourinho à noite nem nas ladeiras vazias; use Uber entre bairros. Carnaval e réveillon lotam e triplicam preços.",
+   "wiki": [
+    "Salvador (Bahia)"
+   ]
+  }
+ },
+ {
+  "name": "Chapada Diamantina",
+  "country": "Brasil",
+  "lat": -12.56,
+  "lon": -41.39,
+  "fh": 11.5,
+  "tags": "no",
+  "hi": [
+   29,
+   29,
+   29,
+   28,
+   27,
+   26,
+   26,
+   27,
+   30,
+   31,
+   29,
+   28
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   8,
+   4,
+   3,
+   3,
+   2,
+   3,
+   7,
+   13,
+   14
+  ],
+  "blurb": "Chapadas, cachoeiras e grutas de água azul no sertão baiano, com base na vila histórica de Lençóis.",
+  "risk": [],
+  "iata": "SSA",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "chapada diamantina lencois bahia vale do capao",
+  "guide": {
+   "sobre": "A Chapada Diamantina é um planalto de mesas de pedra, cânions e rios de água cor de chá no meio da Bahia, antigo garimpo de diamantes. É o melhor destino de trilhas do Nordeste, com cachoeiras altas e grutas inundadas.",
+   "fazer": [
+    "Cachoeira da Fumaça: queda de 340 m vista de cima, trilha a partir do Vale do Capão",
+    "Morro do Pai Inácio: subida curta ao mirante mais famoso, ao pôr do sol",
+    "Poço Encantado e Poço Azul: grutas com água azul transparente, flutuação no Azul",
+    "Gruta da Lapa Doce e Pratinha: caverna e rio de águas claras",
+    "Vale do Pati: travessia de 3 a 5 dias com pernoite em casas de moradores"
+   ],
+   "comer": [
+    "Godó de banana: banana verde cozida com carne de sol",
+    "Arroz de garimpeiro: arroz com carne seca e temperos",
+    "Cortado de palma: palma de cacto refogada, prato do sertão"
+   ],
+   "dias": "4 a 5 dias: Lençóis de base com Pai Inácio, Fumaça, Poço Encantado e Pratinha; 3 dias a mais se for fazer o Vale do Pati.",
+   "base": "Lençóis (centro histórico, mais estrutura) ou Vale do Capão (alternativo, perto da Fumaça).",
+   "mover": "Voe a Salvador e siga 6 a 7 h de ônibus (Rápido Federal) ou carro até Lençóis; há voos esporádicos ao aeroporto de Lençóis. Lá, passeios com guia e carro, essenciais para os poços.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Contrate guia credenciado da associação de Lençóis para trilhas longas. Abril a outubro é seco e bom para trilha; de novembro a março as cachoeiras ficam cheias, mas chove à tarde.",
+   "wiki": [
+    "Chapada Diamantina"
+   ]
+  }
+ },
+ {
+  "name": "Ilhabela",
+  "country": "Brasil",
+  "lat": -23.78,
+  "lon": -45.36,
+  "fh": 12.5,
+  "tags": "pn",
+  "hi": [
+   30,
+   30,
+   29,
+   27,
+   25,
+   24,
+   23,
+   24,
+   24,
+   25,
+   27,
+   29
+  ],
+  "rain": [
+   18,
+   16,
+   16,
+   12,
+   9,
+   7,
+   7,
+   7,
+   10,
+   13,
+   15,
+   17
+  ],
+  "blurb": "Ilha montanhosa de Mata Atlântica no litoral paulista: cachoeiras, praias de barco e mergulho em naufrágios.",
+  "risk": [],
+  "iata": "GRU",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "ilhabela ilha bela ilhabela e ubatuba",
+  "guide": {
+   "sobre": "Ilhabela é uma ilha grande e quase toda parque estadual, com serra coberta de Mata Atlântica, mais de 300 cachoeiras e praias que só se alcançam de barco ou trilha. É a capital brasileira da vela e tem dezenas de naufrágios em volta.",
+   "fazer": [
+    "Praia de Castelhanos: baía selvagem do outro lado da ilha, de 4x4 ou barco",
+    "Cachoeira da Toca: poços e tobogã natural perto da vila",
+    "Volta de escuna à Ilha da Vitória e Praia da Fome",
+    "Vila de Ilhabela: centrinho histórico com igreja e bares à beira-mar",
+    "Mergulho no naufrágio Príncipe de Astúrias ou snorkel na Ilha das Cabras"
+   ],
+   "comer": [
+    "Azul-marinho: peixe cozido com banana verde, prato caiçara",
+    "Camarão na moranga: camarão cremoso servido na abóbora",
+    "Peixe na brasa com pirão em quiosque de praia"
+   ],
+   "dias": "3 a 4 dias: um de barco, um em Castelhanos, um de cachoeiras e vila.",
+   "base": "Perequê ou Vila, com mercado e restaurantes; pousadas no sul (Curral, Feiticeira) para praia.",
+   "mover": "De Guarulhos, 3 h de carro até São Sebastião e balsa de 20 min; na ilha, carro ou táxi; Castelhanos só com 4x4 ou lancha.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Leve repelente forte: os borrachudos (mosquitinhos) atacam nas praias e cachoeiras. Em feriado a fila da balsa passa de 3 h: reserve horário pelo app da travessia.",
+   "wiki": [
+    "Ilhabela"
+   ]
+  }
+ },
+ {
+  "name": "Ubatuba",
+  "country": "Brasil",
+  "lat": -23.43,
+  "lon": -45.07,
+  "fh": 12.5,
+  "tags": "pn",
+  "hi": [
+   30,
+   30,
+   29,
+   27,
+   25,
+   24,
+   23,
+   24,
+   24,
+   25,
+   27,
+   29
+  ],
+  "rain": [
+   20,
+   18,
+   18,
+   13,
+   10,
+   8,
+   7,
+   8,
+   11,
+   14,
+   16,
+   19
+  ],
+  "blurb": "Mais de 100 praias entre serra e mar no litoral norte paulista, ilhas, trilhas e vilas caiçaras.",
+  "risk": [],
+  "iata": "GRU",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "ubatuba",
+  "guide": {
+   "sobre": "Ubatuba tem mais de cem praias, de urbanas com quiosques a enseadas que só se alcançam por trilha, com a Serra do Mar caindo direto no oceano. É praia de surfe, de família e de natureza ao mesmo tempo.",
+   "fazer": [
+    "Ilha Anchieta: parque com ruínas de presídio e praias de água calma, de escuna",
+    "Prumirim e Puruba: cachoeira na beira da praia e rio encontrando o mar",
+    "Trilha das Sete Praias: do Lázaro à Lagoinha, com praias desertas",
+    "Praia de Itamambuca: surfe e rio de água doce",
+    "Projeto Tamar: centro de tartarugas no centro da cidade"
+   ],
+   "comer": [
+    "Azul-marinho: peixe com banana verde, prato caiçara",
+    "Lula à dorê: lula empanada em quiosque",
+    "Pastel de camarão: na beira da praia"
+   ],
+   "dias": "3 a 4 dias: um no norte (Prumirim, Itamambuca), um na Ilha Anchieta, um na trilha das praias do sul.",
+   "base": "Itamambuca ou Praia Grande para ficar no meio; Lázaro e Domingas Dias no sul, mais tranquilos.",
+   "mover": "De Guarulhos, 3h30 de carro pela Rodovia dos Tamoios; na cidade, carro é quase obrigatório, as praias se espalham por 80 km.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "É uma das cidades mais chuvosas do Brasil no verão: vá de abril a junho ou em setembro para menos chuva e menos gente. Borrachudos nas praias do norte pedem repelente.",
+   "wiki": [
+    "Ubatuba"
+   ]
+  }
+ },
+ {
+  "name": "Búzios",
+  "country": "Brasil",
+  "lat": -22.75,
+  "lon": -41.88,
+  "fh": 13.5,
+  "tags": "p",
+  "hi": [
+   30,
+   31,
+   30,
+   28,
+   27,
+   26,
+   25,
+   25,
+   25,
+   26,
+   27,
+   29
+  ],
+  "rain": [
+   9,
+   6,
+   8,
+   7,
+   6,
+   4,
+   4,
+   4,
+   6,
+   8,
+   9,
+   10
+  ],
+  "blurb": "Península chique de praias pequenas e Rua das Pedras: noite animada, passeio de escuna e pôr do sol.",
+  "risk": [],
+  "iata": "GIG",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "buzios armacao dos buzios buzios e arraial do cabo",
+  "guide": {
+   "sobre": "Búzios é uma península com mais de vinte praias, que virou balneário sofisticado depois da visita de Brigitte Bardot. Tem água mais calma do lado da baía, restaurantes bons e vida noturna na Rua das Pedras.",
+   "fazer": [
+    "Rua das Pedras e Orla Bardot: lojas, restaurantes e noite",
+    "Passeio de escuna pelas praias e ilhas, com parada de snorkel",
+    "João Fernandes e Azeda: praias de água calma e clara",
+    "Geribá: praia de ondas e beach clubs",
+    "Pôr do sol no Mirante do Forno ou na Praia da Ferradura"
+   ],
+   "comer": [
+    "Moqueca capixaba: peixe em panela de barro sem dendê",
+    "Peixe na telha: gratinado com camarão",
+    "Caipirinha de frutas: nos bares da orla"
+   ],
+   "dias": "3 a 4 dias: um de escuna, dois de praias diferentes e noites na Rua das Pedras; um bate-volta a Arraial do Cabo.",
+   "base": "Perto da Rua das Pedras para sair a pé; Ferradura ou Geribá para pousadas de praia.",
+   "mover": "Do Galeão, 2h30 de carro ou transfer; na península, buggy alugado, táxi aquático ou Uber.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O vento sudoeste esfria a água de repente; as praias de baía são mais protegidas. Janeiro e Carnaval lotam e encarecem, março a maio é ótimo.",
+   "wiki": [
+    "Armação dos Búzios"
+   ]
+  }
+ },
+ {
+  "name": "Arraial do Cabo",
+  "country": "Brasil",
+  "lat": -22.97,
+  "lon": -42.03,
+  "fh": 13.5,
+  "tags": "pm",
+  "hi": [
+   29,
+   30,
+   29,
+   28,
+   26,
+   25,
+   24,
+   24,
+   24,
+   25,
+   26,
+   28
+  ],
+  "rain": [
+   8,
+   6,
+   7,
+   7,
+   6,
+   4,
+   4,
+   4,
+   6,
+   8,
+   9,
+   9
+  ],
+  "blurb": "Capital do mergulho no Rio: água azul-turquesa e fria, Praia do Forno, Prainhas do Pontal e tartarugas.",
+  "risk": [],
+  "iata": "GIG",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "arraial do cabo arraial",
+  "guide": {
+   "sobre": "Arraial do Cabo tem a água mais clara do litoral do Rio por causa da ressurgência, que traz água fria e cheia de nutrientes. Dá praias de cartão-postal e o mergulho mais fácil e rico do Sudeste.",
+   "fazer": [
+    "Prainhas do Pontal do Atalaia: duas praias de areia branca vistas de cima",
+    "Praia do Forno: trilha curta ou barco até a baía verde-esmeralda",
+    "Passeio de barco à Ilha do Farol e Gruta Azul",
+    "Mergulho de batismo ou com credencial na Pedra Vermelha e Saco do Anequim",
+    "Praia Grande: pôr do sol e mar aberto"
+   ],
+   "comer": [
+    "Peixe frito com fritas: em quiosque na Praia dos Anjos",
+    "Moqueca de peixe: em restaurantes da Praia Grande",
+    "Lula à milanesa: petisco de praia"
+   ],
+   "dias": "3 dias: um de barco, um de mergulho, um das praias a pé; a vila é pequena.",
+   "base": "Praia dos Anjos (saída dos barcos e operadoras) ou Praia Grande.",
+   "mover": "Do Galeão, 2h30 de carro ou transfer; na cidade, a pé, Uber e barco.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A água fica entre 18 e 22 °C: roupa de mergulho de 5 mm ajuda. Os barcos de passeio lotam no verão; os de mergulho saem cedo da Praia dos Anjos, reserve na véspera.",
+   "wiki": [
+    "Arraial do Cabo"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    12,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Gruta Azul, Saco do Anequim, Pedra Vermelha, Ilha dos Porcos e naufrágio Thetis; tartarugas, cavalos-marinhos, raias e moreias",
+   "agua": 22
+  }
+ },
+ {
+  "name": "Ouro Preto",
+  "country": "Brasil",
+  "lat": -20.39,
+  "lon": -43.5,
+  "fh": 14,
+  "tags": "c",
+  "hi": [
+   26,
+   27,
+   26,
+   24,
+   22,
+   21,
+   21,
+   22,
+   24,
+   25,
+   25,
+   25
+  ],
+  "rain": [
+   19,
+   14,
+   13,
+   6,
+   3,
+   1,
+   1,
+   1,
+   4,
+   10,
+   15,
+   19
+  ],
+  "blurb": "Cidade do ouro colonial nas montanhas de Minas: ladeiras, igrejas barrocas de Aleijadinho e minas para visitar.",
+  "risk": [],
+  "iata": "CNF",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "ouro preto vila rica ouro preto e tiradentes",
+  "guide": {
+   "sobre": "Ouro Preto foi a capital do ciclo do ouro no século XVIII e guarda o maior conjunto barroco do Brasil, espalhado por morros íngremes. É Patrimônio da Humanidade, com repúblicas de estudantes e vida cultural.",
+   "fazer": [
+    "Igreja de São Francisco de Assis: obra-prima de Aleijadinho e Mestre Ataíde",
+    "Matriz do Pilar: uma das igrejas mais douradas do país",
+    "Praça Tiradentes e Museu da Inconfidência",
+    "Mina da Passagem ou Mina du Veloso: descida a minas de ouro antigas",
+    "Mariana: bate-volta à cidade vizinha, com trem e catedral"
+   ],
+   "comer": [
+    "Feijão tropeiro: feijão com farinha, torresmo e couve",
+    "Frango com quiabo e angu: clássico mineiro",
+    "Pão de queijo e doce de leite: de padaria e de feira"
+   ],
+   "dias": "2 a 3 dias: um de igrejas e museus, um para minas e Mariana.",
+   "base": "No centro histórico, perto da Praça Tiradentes.",
+   "mover": "De Confins, 2 h de carro ou ônibus de BH; no centro, a pé (ladeiras de pedra, use tênis).",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "As igrejas cobram ingresso e fecham às segundas. Em julho é seco e frio à noite (perto de 8 °C); no Carnaval a cidade é tomada por estudantes.",
+   "wiki": [
+    "Ouro Preto"
+   ]
+  }
+ },
+ {
+  "name": "Tiradentes",
+  "country": "Brasil",
+  "lat": -21.11,
+  "lon": -44.18,
+  "fh": 14,
+  "tags": "co",
+  "hi": [
+   28,
+   28,
+   28,
+   26,
+   24,
+   23,
+   23,
+   25,
+   27,
+   28,
+   28,
+   27
+  ],
+  "rain": [
+   18,
+   13,
+   12,
+   6,
+   3,
+   1,
+   1,
+   1,
+   4,
+   9,
+   14,
+   18
+  ],
+  "blurb": "Vilarejo colonial mineiro perfeito, aos pés da Serra de São José: gastronomia, antiquários e maria-fumaça.",
+  "risk": [],
+  "iata": "CNF",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "tiradentes",
+  "guide": {
+   "sobre": "Tiradentes é uma vila barroca pequena e bem conservada, com ruas de pedra, igrejas e casarões aos pés da Serra de São José. Virou um polo de gastronomia mineira e de pousadas charmosas para fins de semana a dois.",
+   "fazer": [
+    "Matriz de Santo Antônio: igreja revestida de ouro no alto da vila",
+    "Maria-fumaça Tiradentes a São João del-Rei: trem a vapor de 1881",
+    "Largo das Forras e Rua Direita: antiquários, ateliês e cafés",
+    "Trilha da Serra de São José: caminhada até mirantes e cachoeiras",
+    "São João del-Rei: igrejas e museu ferroviário, a 15 min"
+   ],
+   "comer": [
+    "Leitão à pururuca: pele crocante, servida com tutu",
+    "Doce de leite e queijo canastra: sobremesa mineira",
+    "Cachaça artesanal: degustação em alambiques da região"
+   ],
+   "dias": "2 a 3 dias: um na vila, um de maria-fumaça e São João del-Rei, um de serra.",
+   "base": "Pousadas no centro histórico, perto do Largo das Forras.",
+   "mover": "De Confins, 3h30 de carro; de BH, ônibus até São João del-Rei e táxi de 15 min. Na vila, a pé ou charrete.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A maria-fumaça só roda de sexta a domingo e feriados; confira os horários. O Festival Cultura e Gastronomia (agosto) lota a vila.",
+   "wiki": [
+    "Tiradentes (Minas Gerais)"
+   ]
+  }
+ },
+ {
+  "name": "Serra da Canastra",
+  "country": "Brasil",
+  "lat": -20.25,
+  "lon": -46.42,
+  "fh": 14,
+  "tags": "no",
+  "hi": [
+   27,
+   28,
+   27,
+   26,
+   24,
+   23,
+   23,
+   25,
+   27,
+   27,
+   27,
+   27
+  ],
+  "rain": [
+   18,
+   14,
+   12,
+   6,
+   2,
+   1,
+   1,
+   1,
+   4,
+   10,
+   15,
+   19
+  ],
+  "blurb": "Parque nacional no planalto mineiro: nascente do São Francisco, Casca d'Anta, lobo-guará e queijo canastra.",
+  "risk": [],
+  "iata": "CNF",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "serra da canastra canastra sao roque de minas serra da canastra e capitolio",
+  "guide": {
+   "sobre": "A Serra da Canastra é um chapadão de campos de altitude onde nasce o Rio São Francisco, que despenca na Cachoeira Casca d'Anta. É terra do queijo canastra e um dos melhores lugares do Brasil para ver lobo-guará e tamanduá.",
+   "fazer": [
+    "Cachoeira Casca d'Anta: queda de 186 m vista de baixo e de cima",
+    "Nascente do Rio São Francisco: no alto do chapadão do parque",
+    "Curral de Pedras e mirantes do chapadão, de 4x4",
+    "Fazendas de queijo canastra: visita à produção e degustação",
+    "Cachoeira do Fundão e Rolinhos: poços para banho"
+   ],
+   "comer": [
+    "Queijo canastra: curado, da própria fazenda",
+    "Doce de leite com queijo: sobremesa típica",
+    "Comida de fogão a lenha: feijão, couve, carne de lata"
+   ],
+   "dias": "3 a 4 dias: um na parte alta do parque, um na parte baixa da Casca d'Anta, um de fazendas e cachoeiras.",
+   "base": "São Roque de Minas (mais estrutura) ou Vargem Bonita, perto da parte baixa da Casca d'Anta.",
+   "mover": "De Confins, 5 h de carro; dentro do parque, estradas de terra: carro alto ou passeio de 4x4 com guia.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Vá de abril a outubro: estradas de terra ficam ruins na época das chuvas. Combine com Capitólio, a 2 h.",
+   "wiki": [
+    "Parque Nacional da Serra da Canastra"
+   ]
+  }
+ },
+ {
+  "name": "Capitólio",
+  "country": "Brasil",
+  "lat": -20.6,
+  "lon": -46.05,
+  "fh": 14,
+  "tags": "no",
+  "hi": [
+   29,
+   30,
+   29,
+   28,
+   26,
+   25,
+   25,
+   27,
+   29,
+   29,
+   28,
+   28
+  ],
+  "rain": [
+   18,
+   14,
+   12,
+   6,
+   2,
+   1,
+   1,
+   1,
+   4,
+   10,
+   15,
+   19
+  ],
+  "blurb": "Cânions de Furnas em lago verde-esmeralda, lanchas, cachoeiras e mirantes no sul de Minas.",
+  "risk": [],
+  "iata": "CNF",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "capitolio canions de furnas",
+  "guide": {
+   "sobre": "Capitólio fica às margens do Lago de Furnas, onde paredões de quartzito formam cânions de água verde que se visitam de lancha. Em volta há dezenas de cachoeiras e mirantes, e é o mar de Minas para os mineiros.",
+   "fazer": [
+    "Passeio de lancha pelos Cânions de Furnas e Vale dos Tucanos",
+    "Mirante dos Cânions: vista do lago e dos paredões de cima",
+    "Cachoeira Lagoa Azul e Trilha do Sol: poços cristalinos",
+    "Cascatinha e Paraíso Perdido: complexo de cachoeiras com trilhas",
+    "Escarpas do Lago: pôr do sol no lago"
+   ],
+   "comer": [
+    "Peixe na telha: tilápia ou tucunaré gratinado",
+    "Tropeiro e torresmo: no almoço de beira de lago",
+    "Queijo da Canastra: na mesa de café das pousadas"
+   ],
+   "dias": "3 dias: um no lago de lancha, dois de cachoeiras e mirantes.",
+   "base": "Centro de Capitólio ou pousadas perto das Escarpas do Lago.",
+   "mover": "De Confins, 4 h de carro; carro é necessário para as cachoeiras, várias com estrada de terra.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Evite os cânions em chuva forte: em 2022 um paredão desabou sobre lanchas e hoje há regras de distância. Melhor de abril a outubro.",
+   "wiki": [
+    "Capitólio"
+   ]
+  }
+ },
+ {
+  "name": "Campos do Jordão",
+  "country": "Brasil",
+  "lat": -22.74,
+  "lon": -45.59,
+  "fh": 12,
+  "tags": "n",
+  "hi": [
+   23,
+   24,
+   23,
+   21,
+   19,
+   18,
+   18,
+   20,
+   21,
+   21,
+   22,
+   22
+  ],
+  "rain": [
+   19,
+   15,
+   14,
+   8,
+   6,
+   4,
+   3,
+   4,
+   8,
+   12,
+   15,
+   19
+  ],
+  "blurb": "A Suíça brasileira na Serra da Mantiqueira: casas enxaimel, fondue, araucárias e festival de inverno.",
+  "risk": [],
+  "iata": "GRU",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "campos do jordao campos do jordao e monte verde",
+  "guide": {
+   "sobre": "Campos do Jordão é a cidade mais alta do Brasil, a 1.600 m na Serra da Mantiqueira, com arquitetura de estilo alpino, pinheiros e araucárias. No inverno faz frio de lareira e vira o programa clássico dos paulistas, com fondue e música clássica.",
+   "fazer": [
+    "Capivari: centrinho de chocolaterias, restaurantes e bondinho do Morro do Elefante",
+    "Pico do Itapeva: mirante sobre o Vale do Paraíba",
+    "Horto Florestal: trilhas entre araucárias e riachos",
+    "Palácio Boa Vista: residência de inverno do governo paulista, com acervo de arte",
+    "Amantikir: jardins temáticos com vista para a serra"
+   ],
+   "comer": [
+    "Fondue: de queijo e de chocolate, o programa da noite",
+    "Truta: grelhada ou com amêndoas, criada na serra",
+    "Chocolate quente: nas chocolaterias de Capivari"
+   ],
+   "dias": "2 a 3 dias: um em Capivari e Palácio, um de Horto e Pico do Itapeva, um de Amantikir e cervejarias.",
+   "base": "Capivari para fazer tudo a pé; pousadas na serra (Alto da Boa Vista) para lareira e silêncio.",
+   "mover": "De Guarulhos, 2h30 de carro pela Rodovia Carvalho Pinto; dentro da cidade, carro ou táxi entre os atrativos.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Julho (Festival de Inverno) é caro e lotado; maio, junho e agosto têm o mesmo frio com metade do preço. As noites chegam perto de 0 °C: leve casaco de verdade.",
+   "wiki": [
+    "Campos do Jordão"
+   ]
+  }
+ },
+ {
+  "name": "Monte Verde",
+  "country": "Brasil",
+  "lat": -22.86,
+  "lon": -46.04,
+  "fh": 12,
+  "tags": "no",
+  "hi": [
+   23,
+   24,
+   23,
+   21,
+   19,
+   18,
+   18,
+   19,
+   20,
+   21,
+   22,
+   22
+  ],
+  "rain": [
+   19,
+   16,
+   15,
+   8,
+   6,
+   4,
+   3,
+   4,
+   8,
+   12,
+   15,
+   19
+  ],
+  "blurb": "Vila de montanha na Mantiqueira, rua única de chalés e cafés, trilhas a picos de pedra e friozinho.",
+  "risk": [],
+  "iata": "GRU",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "monte verde camanducaia",
+  "guide": {
+   "sobre": "Monte Verde é um distrito de Camanducaia, em Minas, que nasceu de uma colônia letã e tem uma avenida só de chalés, chocolaterias e restaurantes. É mais rústico e tranquilo que Campos do Jordão, com trilhas a picos de granito.",
+   "fazer": [
+    "Pedra Redonda: trilha curta até um dos mirantes mais bonitos da serra",
+    "Pedra Partida e Chapéu do Bispo: trilhas com vista da Mantiqueira",
+    "Avenida Monte Verde: chocolaterias, lojas de malha e cafés",
+    "Tirolesa e arvorismo nos parques de aventura",
+    "Pôr do sol no Mirante da Pedra Redonda"
+   ],
+   "comer": [
+    "Fondue: tradição das noites frias",
+    "Truta: criada nos rios da serra",
+    "Pinhão: cozido ou em paçoca, no inverno"
+   ],
+   "dias": "2 a 3 dias: um de trilhas, um da avenida e cafés, um de descanso no chalé.",
+   "base": "Chalés com lareira nas encostas ou pousadas perto da avenida principal.",
+   "mover": "De Guarulhos, 2h30 de carro pela Fernão Dias; na vila, a pé ou carro para chegar às trilhas.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A estrada final é de serra e fica escorregadia com chuva. As trilhas fazem frio cedo: julho tem geada, mas céu limpo.",
+   "wiki": [
+    "Monte Verde (Camanducaia)"
+   ]
+  }
+ },
+ {
+  "name": "Brotas",
+  "country": "Brasil",
+  "lat": -22.28,
+  "lon": -48.13,
+  "fh": 13,
+  "tags": "no",
+  "hi": [
+   30,
+   30,
+   30,
+   28,
+   26,
+   25,
+   25,
+   28,
+   29,
+   30,
+   30,
+   29
+  ],
+  "rain": [
+   17,
+   14,
+   11,
+   6,
+   4,
+   2,
+   2,
+   2,
+   5,
+   9,
+   11,
+   16
+  ],
+  "blurb": "Capital do turismo de aventura do interior paulista: rafting no Jacaré-Pepira, cachoeiras e tirolesas.",
+  "risk": [],
+  "iata": "VCP",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "brotas brotas e socorro",
+  "guide": {
+   "sobre": "Brotas é uma cidade do interior de São Paulo cortada pelo Rio Jacaré-Pepira, com corredeiras e mais de vinte cachoeiras em fazendas. Virou referência em esportes de aventura com estrutura segura, boa para iniciantes.",
+   "fazer": [
+    "Rafting no Rio Jacaré-Pepira: descida de 9 km com corredeiras",
+    "Cachoeira Santa Maria e Três Quedas: trilhas e banho",
+    "Boia-cross e canionismo em fazendas da região",
+    "Tirolesa e arvorismo no Parque dos Saltos",
+    "Cavalgada e passeio de quadriciclo nas fazendas"
+   ],
+   "comer": [
+    "Comida caipira: frango caipira, mandioca e couve",
+    "Pastel de feira: na praça central",
+    "Cerveja artesanal: cervejarias locais da cidade"
+   ],
+   "dias": "2 a 3 dias: um de rafting, um de cachoeiras, um de tirolesa ou canionismo. Socorro, outra cidade de aventura, fica a 2h30.",
+   "base": "Centro de Brotas, perto das operadoras, ou pousadas de fazenda.",
+   "mover": "Voo a Viracopos (Campinas) e 2 h de carro; operadoras buscam no hotel para as atividades.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O rafting é mais forte no verão (rio cheio) e mais calmo no inverno. Escolha operadora certificada pela ABETA.",
+   "wiki": [
+    "Brotas"
+   ]
+  }
+ },
+ {
+  "name": "Balneário Camboriú",
+  "country": "Brasil",
+  "lat": -26.99,
+  "lon": -48.63,
+  "fh": 15,
+  "tags": "pc",
+  "hi": [
+   29,
+   29,
+   28,
+   26,
+   23,
+   21,
+   20,
+   21,
+   21,
+   23,
+   25,
+   28
+  ],
+  "rain": [
+   15,
+   14,
+   14,
+   10,
+   8,
+   7,
+   7,
+   8,
+   10,
+   12,
+   12,
+   13
+  ],
+  "blurb": "Orla de arranha-céus, bondinho ao Parque Unipraias, praias agrestes e noite animada em Santa Catarina.",
+  "risk": [],
+  "iata": "NVT",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "balneario camboriu camboriu bc balneario camboriu e bombinhas",
+  "guide": {
+   "sobre": "Balneário Camboriú é a cidade de praia mais urbana do Sul, com os prédios mais altos do Brasil na beira-mar e uma vida noturna famosa. Ao redor há praias agrestes cercadas de Mata Atlântica, a poucos minutos.",
+   "fazer": [
+    "Bondinho Aéreo ao Parque Unipraias: vista da orla e descida à Praia de Laranjeiras",
+    "Praia do Estaleiro e Estaleirinho: praias selvagens na Interpraias",
+    "Cristo Luz: estátua e mirante iluminado à noite",
+    "Beto Carrero World: parque temático em Penha, a 30 min",
+    "Barra Sul e Avenida Atlântica: bares, beach clubs e baladas"
+   ],
+   "comer": [
+    "Sequência de camarão: rodízio de pratos de camarão",
+    "Ostras: frescas, da criação de Penha e Florianópolis",
+    "Pastel de berbigão: petisco catarinense"
+   ],
+   "dias": "3 dias: um de orla e bondinho, um das praias da Interpraias, um de Beto Carrero ou Bombinhas.",
+   "base": "Barra Sul (centro da noite) ou a Avenida Atlântica; pousadas na Interpraias para tranquilidade.",
+   "mover": "Voo a Navegantes (25 min de carro) ou Florianópolis (1h15); ônibus, Uber e bicicleta na orla.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Dezembro a fevereiro lota e encarece; março e abril têm mar quente e menos gente. A praia central é mais urbana; para banho, prefira a Interpraias.",
+   "wiki": [
+    "Balneário Camboriú"
+   ]
+  }
+ },
+ {
+  "name": "Bombinhas",
+  "country": "Brasil",
+  "lat": -27.14,
+  "lon": -48.51,
+  "fh": 15,
+  "tags": "pm",
+  "hi": [
+   28,
+   28,
+   27,
+   25,
+   22,
+   20,
+   19,
+   20,
+   20,
+   22,
+   24,
+   27
+  ],
+  "rain": [
+   14,
+   14,
+   13,
+   10,
+   8,
+   7,
+   7,
+   8,
+   10,
+   12,
+   12,
+   13
+  ],
+  "blurb": "Península de enseadas de água clara em Santa Catarina, porta para a Reserva Biológica do Arvoredo.",
+  "risk": [],
+  "iata": "NVT",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bombinhas",
+  "guide": {
+   "sobre": "Bombinhas é uma península pequena com mais de trinta praias, várias de água calma e transparente, e o melhor mergulho de Santa Catarina. Em frente fica a Reserva do Arvoredo, área marinha protegida.",
+   "fazer": [
+    "Praia de Bombinhas e Bombas: água calma para família e snorkel",
+    "Praia do Mariscal: faixa longa de areia e surfe",
+    "Trilha da Sepultura e Lagoinha: enseadas de água transparente",
+    "Mergulho na Reserva do Arvoredo: ilhas, tartarugas e cardumes",
+    "Porto Belo e Ilha de João da Cunha: passeio de escuna ao lado"
+   ],
+   "comer": [
+    "Sequência de camarão: rodízio típico do litoral catarinense",
+    "Tainha na brasa: na safra de maio a julho",
+    "Ostras gratinadas: criação local"
+   ],
+   "dias": "3 a 4 dias: um de mergulho, dois de praias e trilhas, um de escuna em Porto Belo.",
+   "base": "Bombas ou Bombinhas, perto das operadoras; Mariscal para algo mais calmo.",
+   "mover": "Voo a Navegantes e 1 h de carro; na península, carro ajuda, as praias são próximas mas a estrada tem morros.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Em janeiro e fevereiro há taxa ambiental para entrar com carro e trânsito pesado. Para mergulho, a visibilidade é melhor no verão e outono.",
+   "wiki": [
+    "Bombinhas"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Reserva Biológica Marinha do Arvoredo, Ilha Deserta, Saco do Vidal e Galés; tartarugas, meros, cavalos-marinhos e cardumes",
+   "agua": 22
+  }
+ },
+ {
+  "name": "Fortaleza",
+  "country": "Brasil",
+  "lat": -3.73,
+  "lon": -38.52,
+  "fh": 12.5,
+  "tags": "pc",
+  "hi": [
+   31,
+   31,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   10,
+   14,
+   20,
+   20,
+   15,
+   10,
+   7,
+   3,
+   2,
+   2,
+   2,
+   4
+  ],
+  "blurb": "Capital do Ceará com sol o ano todo, Praia do Futuro, Beach Park, forró e porta para as dunas do litoral.",
+  "risk": [],
+  "iata": "FOR",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "fortaleza fortaleza e canoa quebrada",
+  "guide": {
+   "sobre": "Fortaleza é a capital do Ceará, com orla longa, vento constante e sol quase garantido de julho a dezembro. É base para o litoral de dunas e falésias do Nordeste, com voos diretos a partir de Lisboa.",
+   "fazer": [
+    "Praia do Futuro: barracas de praia enormes com caranguejo e música",
+    "Beach Park: parque aquático em Aquiraz, a 30 min",
+    "Feirinha da Beira-Mar: artesanato e renda à noite",
+    "Centro Dragão do Mar e Mercado Central: cultura e compras",
+    "Lagoinha ou Cumbuco: bate-volta de buggy e kitesurf"
+   ],
+   "comer": [
+    "Caranguejo: com martelinho, nas barracas às quintas",
+    "Baião de dois: arroz, feijão verde, queijo coalho e nata",
+    "Peixada cearense: peixe cozido com legumes e pirão"
+   ],
+   "dias": "3 a 4 dias: um de Praia do Futuro, um de Beach Park, um de bate-volta a Cumbuco ou Lagoinha; some dias para Canoa Quebrada ou Jericoacoara.",
+   "base": "Meireles e Praia de Iracema, perto da orla e da Beira-Mar.",
+   "mover": "Uber e táxi; buggys e transfers para as praias de fora; ônibus a Canoa e Jeri.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O sol é forte por causa da linha do Equador: protetor e chapéu sempre. À noite, use Uber em vez de andar entre bairros.",
+   "wiki": [
+    "Fortaleza"
+   ]
+  }
+ },
+ {
+  "name": "Canoa Quebrada",
+  "country": "Brasil",
+  "lat": -4.53,
+  "lon": -37.69,
+  "fh": 12.5,
+  "tags": "pn",
+  "hi": [
+   31,
+   31,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   31,
+   31,
+   31
+  ],
+  "rain": [
+   10,
+   14,
+   20,
+   20,
+   15,
+   10,
+   7,
+   3,
+   2,
+   2,
+   2,
+   4
+  ],
+  "blurb": "Vila de falésias vermelhas e dunas no Ceará, passeios de buggy, kitesurf e a Broadway iluminada.",
+  "risk": [],
+  "iata": "FOR",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "canoa quebrada canoa",
+  "guide": {
+   "sobre": "Canoa Quebrada é uma antiga vila de pescadores no alto de falésias coloridas, com dunas, praia larga e jangadas. Virou refúgio hippie nos anos 70 e hoje tem pousadas, kitesurf e uma rua principal animada à noite.",
+   "fazer": [
+    "Passeio de buggy pelas falésias, dunas e Ponta Grossa",
+    "Símbolo da lua e estrela esculpido na falésia: mirante e pôr do sol",
+    "Voo de parapente sobre as falésias",
+    "Kitesurf e passeio de jangada no mar",
+    "Broadway: rua principal com bares, forró e crepes"
+   ],
+   "comer": [
+    "Lagosta grelhada: em barraca de praia, mais barata que na capital",
+    "Tapioca recheada: de carne de sol ou coco",
+    "Peixe frito com baião de dois"
+   ],
+   "dias": "3 dias: um de buggy, um de praia e parapente, um de descanso.",
+   "base": "Pousadas perto da Broadway, no alto das falésias.",
+   "mover": "De Fortaleza, 2h30 de carro ou transfer; na vila, a pé e buggy com bugueiro credenciado.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O vento é forte de julho a dezembro, ótimo para kite e incômodo para praia. Combine passeio de buggy com bugueiro da associação local.",
+   "wiki": [
+    "Canoa Quebrada"
+   ]
+  }
+ },
+ {
+  "name": "Porto de Galinhas",
+  "country": "Brasil",
+  "lat": -8.5,
+  "lon": -35,
+  "fh": 12,
+  "tags": "pm",
+  "hi": [
+   31,
+   31,
+   31,
+   30,
+   29,
+   28,
+   27,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "rain": [
+   9,
+   11,
+   15,
+   18,
+   20,
+   22,
+   22,
+   17,
+   10,
+   6,
+   5,
+   7
+  ],
+  "blurb": "Piscinas naturais de recife com peixes na maré baixa, jangadas e vila de praia ao sul de Recife.",
+  "risk": [],
+  "iata": "REC",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "porto de galinhas ipojuca porto de galinhas e recife",
+  "guide": {
+   "sobre": "Porto de Galinhas é a praia mais famosa de Pernambuco, com piscinas naturais formadas pelos recifes na maré baixa, onde se nada entre peixes coloridos. A vila tem pousadas, restaurantes e fica perto de Muro Alto e Maracaípe.",
+   "fazer": [
+    "Piscinas naturais: jangada até os recifes na maré baixa",
+    "Praia de Muro Alto: lagoa de água calma protegida por recife",
+    "Maracaípe: surfe e passeio de jangada para ver cavalos-marinhos no pontal",
+    "Praia dos Carneiros: igrejinha na areia e bancos de areia, bate-volta",
+    "Vila de Porto: ruas de pedra com galinhas esculpidas e artesanato"
+   ],
+   "comer": [
+    "Peixe na telha e moqueca pernambucana",
+    "Caldinho de feijão e de camarão: petisco de praia",
+    "Tapioca e cartola: banana frita com queijo, açúcar e canela"
+   ],
+   "dias": "4 dias: dias de piscinas conforme a tábua de maré, um em Carneiros, um em Maracaípe; Recife a 1 h.",
+   "base": "Vila de Porto de Galinhas para sair a pé; Muro Alto para resorts.",
+   "mover": "Do aeroporto de Recife, 1 h de carro ou transfer; buggy e Uber entre as praias.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Veja a tábua de marés: as piscinas só aparecem com maré abaixo de 0,5 m. De abril a agosto chove mais.",
+   "wiki": [
+    "Porto de Galinhas"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "nivel": "iniciante",
+   "destaques": "Piscinas naturais de Porto de Galinhas e Muro Alto; cavalos-marinhos em Maracaípe; sargentinhos, budiões e moreias",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Recife",
+  "country": "Brasil",
+  "lat": -8.06,
+  "lon": -34.88,
+  "fh": 12,
+  "tags": "cm",
+  "hi": [
+   31,
+   31,
+   31,
+   30,
+   29,
+   28,
+   27,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "rain": [
+   9,
+   11,
+   15,
+   18,
+   20,
+   22,
+   22,
+   17,
+   10,
+   6,
+   5,
+   7
+  ],
+  "blurb": "Capital pernambucana de pontes e rios, Recife Antigo, Olinda ao lado e mergulho em naufrágios.",
+  "risk": [],
+  "iata": "REC",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "recife",
+  "guide": {
+   "sobre": "Recife é cortada por rios e pontes, com centro histórico holandês e português e cultura forte de frevo e maracatu. Olinda, cidade colonial tombada, fica colada, e o litoral tem um dos melhores conjuntos de naufrágios do Atlântico Sul.",
+   "fazer": [
+    "Recife Antigo: Rua do Bom Jesus, Paço do Frevo e Sinagoga Kahal Zur Israel",
+    "Olinda: ladeiras coloniais, igrejas e vista do Alto da Sé",
+    "Oficina Brennand: esculturas e cerâmicas de Francisco Brennand",
+    "Mergulho nos naufrágios Pirapama, Vapor de Baixo e Taurus",
+    "Praia de Boa Viagem: orla e calçadão"
+   ],
+   "comer": [
+    "Bolo de rolo: rocambole fininho de goiabada",
+    "Carne de sol com macaxeira: clássico do sertão",
+    "Caldinho e tapioca: nas barracas de Olinda"
+   ],
+   "dias": "3 dias: um no Recife Antigo, um em Olinda, um de mergulho ou Brennand; Porto de Galinhas a 1 h.",
+   "base": "Boa Viagem pela orla e hotéis; pousadas em Olinda para o clima colonial.",
+   "mover": "Uber é barato e prático; metrô liga o aeroporto ao centro; operadoras de mergulho buscam no hotel.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Não entre no mar em Boa Viagem fora das áreas sinalizadas: há risco de tubarão. Olinda no Carnaval é inesquecível e lotada.",
+   "wiki": [
+    "Recife"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "nivel": "intermediário",
+   "destaques": "Naufrágios Pirapama, Vapor de Baixo, Taurus, Mercurius e Lupus; meros, raias e cardumes",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Maragogi",
+  "country": "Brasil",
+  "lat": -9.01,
+  "lon": -35.22,
+  "fh": 13.5,
+  "tags": "pm",
+  "hi": [
+   31,
+   31,
+   31,
+   30,
+   29,
+   28,
+   27,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "rain": [
+   7,
+   8,
+   11,
+   15,
+   19,
+   20,
+   20,
+   15,
+   10,
+   6,
+   5,
+   5
+  ],
+  "blurb": "Galés de Maragogi: piscinas naturais em alto-mar no Caribe brasileiro, na Costa dos Corais de Alagoas.",
+  "risk": [],
+  "iata": "MCZ",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "maragogi maragogi e sao miguel dos milagres",
+  "guide": {
+   "sobre": "Maragogi fica na Costa dos Corais, a maior barreira de recifes costeiros do Brasil, e é famosa pelas galés: piscinas naturais a 6 km da costa, de água azul-clara. A praia é larga, de coqueirais, com resorts e pousadas.",
+   "fazer": [
+    "Galés de Maragogi: catamarã até as piscinas naturais na maré baixa",
+    "Praia de Antunes: coqueiral e água calma",
+    "Praia do Patacho e Porto de Pedras: bate-volta pela Rota Ecológica",
+    "Barra Grande e Peroba: bancos de areia ao sul",
+    "Japaratinga: praia tranquila a 15 min"
+   ],
+   "comer": [
+    "Sururu de capote: marisco da lagoa cozido",
+    "Peixe agulhinha frito: petisco de praia",
+    "Tapioca e cocada: em barraca"
+   ],
+   "dias": "4 dias: um nas galés (marcado pela maré), os outros nas praias da costa e um na Rota Ecológica.",
+   "base": "Centro de Maragogi ou praias de Antunes e Burgalhau, com resorts.",
+   "mover": "Do aeroporto de Maceió, 2 h de carro; de Recife, 2h30. Na região, carro ou transfers e buggy.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Só há passeio às galés com maré baixa e a visitação diária é limitada: reserve conforme a tábua de marés. Melhor de setembro a março.",
+   "wiki": [
+    "Maragogi"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "nivel": "iniciante",
+   "destaques": "Galés de Maragogi, Taocas e Barra Grande na Costa dos Corais; sargentinhos, budiões, tartarugas e peixes-papagaio",
+   "agua": 28
+  }
+ },
+ {
+  "name": "São Miguel dos Milagres",
+  "country": "Brasil",
+  "lat": -9.26,
+  "lon": -35.37,
+  "fh": 13.5,
+  "tags": "pm",
+  "hi": [
+   31,
+   31,
+   31,
+   30,
+   29,
+   28,
+   27,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "rain": [
+   7,
+   8,
+   11,
+   15,
+   19,
+   20,
+   20,
+   15,
+   10,
+   6,
+   5,
+   5
+  ],
+  "blurb": "Pousadas charmosas, praias desertas e peixe-boi na Rota Ecológica dos Milagres, em Alagoas.",
+  "risk": [],
+  "iata": "MCZ",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "sao miguel dos milagres milagres rota ecologica dos milagres patacho",
+  "guide": {
+   "sobre": "São Miguel dos Milagres é o coração da Rota Ecológica, um trecho de litoral alagoano com praias quase vazias, coqueirais e piscinas naturais. É um destino de casal, com pousadas pequenas pé na areia e pouca agitação.",
+   "fazer": [
+    "Piscinas naturais de Milagres: jangada até os recifes na maré baixa",
+    "Santuário do Peixe-Boi em Porto de Pedras: passeio de canoa no rio Tatuamunha",
+    "Praia do Patacho: uma das mais bonitas do Brasil, de coqueiros e água calma",
+    "Praia do Toque e Lages: caminhada na maré baixa",
+    "Pôr do sol no rio Tatuamunha"
+   ],
+   "comer": [
+    "Peixe na brasa: pescado do dia em pousada",
+    "Camarão com tapioca e coco: cozinha alagoana",
+    "Sorvete de frutas: cajá, mangaba, graviola"
+   ],
+   "dias": "4 dias: um de piscinas naturais, um de peixe-boi, dois de praia e descanso.",
+   "base": "Pousadas na Praia do Toque, Milagres ou Patacho, pé na areia.",
+   "mover": "Do aeroporto de Maceió, 1h40 de carro pela AL-101; na rota, carro ou bicicleta.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Pouquíssima vida noturna: é para descansar. Reserve pousada com antecedência no verão; muitas são pequenas e lotam.",
+   "wiki": [
+    "São Miguel dos Milagres"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "nivel": "iniciante",
+   "destaques": "Piscinas naturais de Milagres e Patacho; peixe-boi-marinho no rio Tatuamunha; tartarugas e peixes de recife",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Natal",
+  "country": "Brasil",
+  "lat": -5.79,
+  "lon": -35.21,
+  "fh": 13.5,
+  "tags": "pc",
+  "hi": [
+   30,
+   30,
+   30,
+   30,
+   29,
+   28,
+   27,
+   28,
+   29,
+   30,
+   30,
+   30
+  ],
+  "rain": [
+   7,
+   9,
+   14,
+   16,
+   17,
+   18,
+   18,
+   12,
+   7,
+   4,
+   3,
+   4
+  ],
+  "blurb": "A cidade do sol: dunas de Genipabu de buggy, Ponta Negra, Morro do Careca e lagoas.",
+  "risk": [],
+  "iata": "NAT",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "natal natal e pipa",
+  "guide": {
+   "sobre": "Natal é a capital do Rio Grande do Norte, com mais de 300 dias de sol, dunas brancas à beira-mar e praias urbanas longas. É a base para o litoral de dunas, falésias e lagoas, e para Pipa ao sul.",
+   "fazer": [
+    "Dunas de Genipabu: passeio de buggy com ou sem emoção e dromedários",
+    "Ponta Negra e Morro do Careca: a praia principal da cidade",
+    "Forte dos Reis Magos: fortaleza do século XVI na foz do Potengi",
+    "Maior Cajueiro do Mundo: árvore de 8.500 m² em Pirangi",
+    "Parrachos de Maracajaú: snorkel em recife a 7 km da costa"
+   ],
+   "comer": [
+    "Camarão: em todos os formatos, é o prato da cidade",
+    "Carne de sol com feijão verde e manteiga de garrafa",
+    "Ginga com tapioca: peixinho frito em tapioca, na Redinha"
+   ],
+   "dias": "3 a 4 dias: um em Genipabu, um em Maracajaú, um em Ponta Negra; Pipa a 1h30.",
+   "base": "Ponta Negra, perto da praia e dos restaurantes.",
+   "mover": "Uber e táxi na cidade; buggy credenciado e transfers para as praias de fora.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Use bugueiro credenciado pelo órgão de turismo; os passeios de dunas param se o vento estiver forte. Melhor de setembro a março.",
+   "wiki": [
+    "Natal (Rio Grande do Norte)"
+   ]
+  }
+ },
+ {
+  "name": "Pipa",
+  "country": "Brasil",
+  "lat": -6.23,
+  "lon": -35.05,
+  "fh": 13.5,
+  "tags": "pn",
+  "hi": [
+   30,
+   30,
+   30,
+   30,
+   29,
+   28,
+   27,
+   28,
+   29,
+   30,
+   30,
+   30
+  ],
+  "rain": [
+   7,
+   9,
+   14,
+   16,
+   17,
+   18,
+   18,
+   12,
+   7,
+   4,
+   3,
+   4
+  ],
+  "blurb": "Vila de falésias e golfinhos no Rio Grande do Norte: Baía dos Golfinhos, surfe e noite animada.",
+  "risk": [],
+  "iata": "NAT",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "pipa praia da pipa tibau do sul",
+  "guide": {
+   "sobre": "Pipa é uma vila no alto de falésias coloridas, com praias de água verde, golfinhos que nadam perto da areia e uma rua principal cheia de restaurantes e bares. Mistura natureza, surfe e vida noturna sem perder o jeito de vila.",
+   "fazer": [
+    "Baía dos Golfinhos: na maré baixa, nadar perto dos golfinhos",
+    "Chapadão: mirante das falésias ao pôr do sol",
+    "Praia do Madeiro: surfe e trilha às falésias",
+    "Santuário Ecológico de Pipa: trilhas na Mata Atlântica com vista",
+    "Lagoa de Guaraíras: pôr do sol de barco em Tibau do Sul"
+   ],
+   "comer": [
+    "Camarão na moranga: servido na abóbora",
+    "Peixe com crosta de castanha de caju",
+    "Açaí e tapioca: lanche no fim de praia"
+   ],
+   "dias": "3 a 4 dias: praias pela tábua de marés, um de Santuário e Chapadão, um de lagoa e pôr do sol.",
+   "base": "Centro da vila para sair a pé; pousadas no Chapadão ou no Madeiro para vista e silêncio.",
+   "mover": "Do aeroporto de Natal, 1h30 de carro ou transfer; na vila, a pé, buggy ou táxi.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Muitas praias só têm passagem na maré baixa: confira a tábua antes de andar pela areia. Não toque nos golfinhos.",
+   "wiki": [
+    "Praia da Pipa"
+   ]
+  }
+ },
+ {
+  "name": "Morro de São Paulo",
+  "country": "Brasil",
+  "lat": -13.38,
+  "lon": -38.91,
+  "fh": 11.5,
+  "tags": "pn",
+  "hi": [
+   30,
+   30,
+   30,
+   29,
+   27,
+   26,
+   26,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "rain": [
+   9,
+   9,
+   12,
+   15,
+   17,
+   15,
+   14,
+   11,
+   9,
+   9,
+   10,
+   10
+  ],
+  "blurb": "Vila sem carros na Ilha de Tinharé: praias numeradas, piscinas naturais, farol e festa até tarde.",
+  "risk": [],
+  "iata": "SSA",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "morro de sao paulo tinhare morro de sao paulo e boipeba",
+  "guide": {
+   "sobre": "Morro de São Paulo é uma vila sem carros na Ilha de Tinharé, ao sul de Salvador, com praias numeradas de Primeira a Quinta e piscinas naturais na maré baixa. É animada à noite, com luaus e bares.",
+   "fazer": [
+    "Farol e tirolesa: mirante e descida de cabo até a Primeira Praia",
+    "Segunda e Terceira Praia: barracas, piscinas naturais e festa",
+    "Quarta Praia: piscinas naturais e trecho mais calmo",
+    "Volta à ilha de lancha: Garapuá, Cairu e piscinas de Moreré",
+    "Gamboa: banho de argila na falésia"
+   ],
+   "comer": [
+    "Moqueca de camarão: com dendê e leite de coco",
+    "Peixe grelhado na barraca: pescado do dia",
+    "Acarajé: nas barraquinhas da vila"
+   ],
+   "dias": "3 a 4 dias: dois de praias, um de volta à ilha de lancha, um bate-volta a Boipeba.",
+   "base": "Segunda Praia para noite; Terceira ou Quarta para tranquilidade.",
+   "mover": "De Salvador, catamarã de 2h a 2h30 (mar pode ser agitado) ou voo de 20 min; na vila, a pé; carregadores levam a mala em carrinho.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Há taxa de turismo na chegada (TUPA). Quem enjoa deve preferir o semi-terrestre via Valença ou o aviãozinho.",
+   "wiki": [
+    "Morro de São Paulo"
+   ]
+  }
+ },
+ {
+  "name": "Boipeba",
+  "country": "Brasil",
+  "lat": -13.6,
+  "lon": -38.93,
+  "fh": 12,
+  "tags": "pno",
+  "hi": [
+   30,
+   30,
+   30,
+   29,
+   27,
+   26,
+   26,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "rain": [
+   9,
+   9,
+   12,
+   15,
+   17,
+   15,
+   14,
+   11,
+   9,
+   9,
+   10,
+   10
+  ],
+  "blurb": "Ilha rústica ao sul de Morro: praias quase desertas, piscinas naturais de Moreré e vila de pescadores.",
+  "risk": [],
+  "iata": "SSA",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "boipeba velha boipeba",
+  "guide": {
+   "sobre": "Boipeba é uma ilha vizinha a Tinharé, muito mais rústica que Morro de São Paulo, com vilas de pescadores, coqueirais e praias longas e vazias. Não há carros, e a vida gira em torno da maré.",
+   "fazer": [
+    "Piscinas naturais de Moreré: snorkel entre corais na maré baixa",
+    "Praia da Cueira: lagosta na barraca e mar azul",
+    "Ponta dos Castelhanos: praia isolada, de barco ou trilha",
+    "Passeio de canoa no manguezal do rio do Inferno",
+    "Boca da Barra: pôr do sol no encontro do rio com o mar"
+   ],
+   "comer": [
+    "Lagosta grelhada: na barraca da Cueira",
+    "Moqueca de peixe: com dendê, nos restaurantes da vila",
+    "Cocada de forno: doce da ilha"
+   ],
+   "dias": "3 a 4 dias: um de volta à ilha de barco, um de Moreré, os outros de praia.",
+   "base": "Velha Boipeba (vila principal) ou Moreré para algo ainda mais isolado.",
+   "mover": "De Salvador, ferry a Bom Despacho, estrada a Valença ou Torrinhas e lancha (4 a 5 h no total); ou aviãozinho; na ilha, a pé ou trator-táxi.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Leve dinheiro em espécie: caixas eletrônicos são raros. Há taxa de turismo na chegada.",
+   "wiki": [
+    "Boipeba"
+   ]
+  }
+ },
+ {
+  "name": "Trancoso",
+  "country": "Brasil",
+  "lat": -16.59,
+  "lon": -39.09,
+  "fh": 13.5,
+  "tags": "pn",
+  "hi": [
+   30,
+   30,
+   30,
+   29,
+   28,
+   27,
+   26,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "rain": [
+   9,
+   8,
+   10,
+   12,
+   13,
+   12,
+   13,
+   11,
+   9,
+   10,
+   12,
+   12
+  ],
+  "blurb": "Quadrado colonial gramado sobre falésias, praias longas e pousadas sofisticadas no sul da Bahia.",
+  "risk": [],
+  "iata": "BPS",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "trancoso trancoso e arraial d ajuda",
+  "guide": {
+   "sobre": "Trancoso é uma vila histórica no alto de uma falésia, com o Quadrado: um gramado com casinhas coloridas e a igreja de São João Batista de frente para o mar. Virou destino chique, com restaurantes e pousadas de design.",
+   "fazer": [
+    "Quadrado: igreja, casinhas coloridas e jantar à luz de velas",
+    "Praia dos Nativos e Coqueiros: barracas e mar calmo",
+    "Praia do Espelho: piscinas naturais e falésias, bate-volta",
+    "Rio da Barra: praia na foz do rio, para banho doce e salgado",
+    "Itapororoca: praia mais selvagem ao sul"
+   ],
+   "comer": [
+    "Moqueca baiana: com dendê",
+    "Peixe na folha de bananeira: em restaurantes do Quadrado",
+    "Cocada e sorvete artesanal"
+   ],
+   "dias": "3 a 4 dias: praias pela manhã, Espelho num dia, Quadrado sempre à noite.",
+   "base": "Em volta do Quadrado para fazer tudo a pé; pousadas na falésia para vista.",
+   "mover": "De Porto Seguro, 1 h de carro ou balsa e estrada via Arraial d'Ajuda; carro ajuda para Espelho e Caraíva.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Dezembro e janeiro são caríssimos; março, abril e setembro têm sol e preços bem menores. Caraíva fica a 1h30 e vale uma noite.",
+   "wiki": [
+    "Trancoso (Porto Seguro)"
+   ]
+  }
+ },
+ {
+  "name": "Arraial d'Ajuda",
+  "country": "Brasil",
+  "lat": -16.49,
+  "lon": -39.07,
+  "fh": 13.5,
+  "tags": "pn",
+  "hi": [
+   30,
+   30,
+   30,
+   29,
+   28,
+   27,
+   26,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "rain": [
+   9,
+   8,
+   10,
+   12,
+   13,
+   12,
+   13,
+   11,
+   9,
+   10,
+   12,
+   12
+  ],
+  "blurb": "Vila de pousadas e falésias em frente a Porto Seguro: Rua do Mucugê, Praia de Pitinga e Arraial Eco Park.",
+  "risk": [],
+  "iata": "BPS",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "arraial d ajuda arraial dajuda",
+  "guide": {
+   "sobre": "Arraial d'Ajuda fica do outro lado do rio em frente a Porto Seguro, no alto de uma colina, com praias de recife e falésias. É mais animada e mais em conta que Trancoso, com a Rua do Mucugê cheia de restaurantes.",
+   "fazer": [
+    "Rua do Mucugê e Beco das Cores: restaurantes, lojas e noite",
+    "Praia de Pitinga: falésias coloridas e piscinas naturais",
+    "Praia do Mucugê: barracas e água calma",
+    "Arraial d'Ajuda Eco Parque: parque aquático na praia",
+    "Trancoso: bate-volta pela estrada de 40 min"
+   ],
+   "comer": [
+    "Moqueca de camarão: baiana, com pirão",
+    "Acarajé: na pracinha da igreja",
+    "Petiscos de frutos do mar: nas barracas de Mucugê"
+   ],
+   "dias": "3 dias: dois de praias e um bate-volta a Trancoso.",
+   "base": "Perto da Rua do Mucugê; pousadas em Pitinga para tranquilidade.",
+   "mover": "De Porto Seguro, balsa de 15 min e 10 min de carro; na vila, a pé, táxi e mototáxi.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "É a base mais barata da região; quem quer conhecer Trancoso e Caraíva pode ficar aqui e fazer bate-voltas.",
+   "wiki": [
+    "Arraial d'Ajuda"
+   ]
+  }
+ },
+ {
+  "name": "Itacaré",
+  "country": "Brasil",
+  "lat": -14.28,
+  "lon": -38.99,
+  "fh": 13.5,
+  "tags": "pn",
+  "hi": [
+   30,
+   30,
+   30,
+   29,
+   28,
+   27,
+   26,
+   26,
+   27,
+   28,
+   29,
+   29
+  ],
+  "rain": [
+   11,
+   10,
+   13,
+   14,
+   15,
+   15,
+   16,
+   13,
+   11,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Praias de surfe entre Mata Atlântica e mar no sul da Bahia, cachoeiras e rafting no Rio de Contas.",
+  "risk": [],
+  "iata": "IOS",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "itacare itacare e peninsula de marau",
+  "guide": {
+   "sobre": "Itacaré é uma vila de surfe no sul da Bahia, onde a Mata Atlântica chega até o mar e cada praia fica numa enseada acessada por trilha. Tem cachoeiras, rafting e vida noturna jovem na Rua Pituba.",
+   "fazer": [
+    "Trilha das Quatro Praias: Prainha, Ribeira, Engenhoca e Havaizinho",
+    "Prainha: enseada de mata virgem, trilha a partir da Ribeira",
+    "Cachoeira do Tijuípe: cachoeira larga perto da estrada",
+    "Rafting e boia-cross no Rio de Contas",
+    "Rua Pituba: restaurantes e bares à noite"
+   ],
+   "comer": [
+    "Moqueca de peixe: com dendê, à baiana",
+    "Cacau e chocolate: fazendas da região do cacau",
+    "Tapioca: nas barracas da Pituba"
+   ],
+   "dias": "3 a 4 dias: um de trilha das praias, um de cachoeiras e rafting, um de surfe; Maraú a 1 h de barco.",
+   "base": "Perto da Rua Pituba para sair a pé; pousadas na estrada para as praias para natureza.",
+   "mover": "Voo a Ilhéus e 1h15 de carro; na vila, a pé, táxi e trilhas.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Muitas praias têm correnteza forte: respeite as bandeiras. Contrate guia para trilhas longas e evite andar sozinho por elas.",
+   "wiki": [
+    "Itacaré"
+   ]
+  }
+ },
+ {
+  "name": "Península de Maraú",
+  "country": "Brasil",
+  "lat": -13.9,
+  "lon": -38.95,
+  "fh": 13.5,
+  "tags": "pno",
+  "hi": [
+   30,
+   30,
+   30,
+   29,
+   28,
+   27,
+   26,
+   26,
+   27,
+   28,
+   29,
+   29
+  ],
+  "rain": [
+   11,
+   10,
+   13,
+   14,
+   15,
+   15,
+   16,
+   13,
+   11,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Barra Grande, Taipu de Fora e a lagoa do Cassange: piscinas naturais e baía calma no sul da Bahia.",
+  "risk": [],
+  "iata": "IOS",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "peninsula de marau barra grande taipu de fora marau",
+  "guide": {
+   "sobre": "A Península de Maraú separa o mar aberto da Baía de Camamu, com a vila de Barra Grande, piscinas naturais em Taipu de Fora e lagoas de água doce. É pacata, de estradas de areia e pousadas pé na areia.",
+   "fazer": [
+    "Taipu de Fora: piscinas naturais com snorkel na maré baixa",
+    "Barra Grande: vila de areia, pôr do sol na baía",
+    "Lagoa do Cassange: água doce morna ao lado do mar",
+    "Passeio de barco pela Baía de Camamu: ilhas e Pedra Furada",
+    "Morro do Celular: mirante sobre a península"
+   ],
+   "comer": [
+    "Moqueca de camarão: baiana",
+    "Peixe grelhado: na barraca de Taipu de Fora",
+    "Bolinho de aipim com camarão"
+   ],
+   "dias": "3 a 4 dias: um em Taipu de Fora, um de barco pela baía, um de lagoas, um de descanso.",
+   "base": "Barra Grande para restaurantes; Taipu de Fora para ficar perto das piscinas.",
+   "mover": "Voo a Ilhéus, carro até Camamu e lancha de 40 min a Barra Grande; ou estrada de terra de Itacaré. Na península, quadriciclo ou caminhonete.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A estrada de terra fica ruim com chuva; a chegada por barco a partir de Camamu é mais simples. Taipu de Fora só vale na maré baixa.",
+   "wiki": [
+    "Península de Maraú"
+   ]
+  }
+ },
+ {
+  "name": "Delta do Parnaíba",
+  "country": "Brasil",
+  "lat": -2.9,
+  "lon": -41.78,
+  "fh": 15,
+  "tags": "pno",
+  "hi": [
+   31,
+   31,
+   30,
+   30,
+   31,
+   31,
+   31,
+   32,
+   33,
+   33,
+   33,
+   32
+  ],
+  "rain": [
+   11,
+   15,
+   20,
+   20,
+   14,
+   6,
+   3,
+   1,
+   0,
+   0,
+   1,
+   4
+  ],
+  "blurb": "Único delta em mar aberto das Américas: igarapés, mangues, revoada de guarás e dunas no Piauí.",
+  "risk": [],
+  "iata": "PHB",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "delta do parnaiba parnaiba rota das emocoes rota das emocoes e delta do parnaiba",
+  "guide": {
+   "sobre": "O Delta do Parnaíba tem mais de 70 ilhas entre mangues, dunas e igarapés, onde o rio se abre em cinco braços antes do mar. Fica no meio da Rota das Emoções, entre Jericoacoara e os Lençóis Maranhenses, e tem base na cidade de Parnaíba.",
+   "fazer": [
+    "Passeio de barco pelo delta: mangues, Ilha do Caju e dunas do Morro do Meio",
+    "Revoada dos guarás: centenas de aves vermelhas voltando ao mangue ao entardecer",
+    "Porto das Barcas: casarões do século XVIII à beira do rio em Parnaíba",
+    "Lagoa do Portinho e dunas: banho e sandboard",
+    "Praia de Pedra do Sal: farol, pedras e mar aberto"
+   ],
+   "comer": [
+    "Caranguejo: cozido, no porto",
+    "Arroz de capote: arroz com galinha-d'angola",
+    "Cajuína: bebida de caju clarificada, do Piauí"
+   ],
+   "dias": "3 dias: um de barco pelo delta com revoada, um de praias e Pedra do Sal, um de dunas e lagoas; Jericoacoara e Lençóis Maranhenses ficam a 3 a 4 h para seguir viagem.",
+   "base": "Parnaíba, perto do Porto das Barcas; pousadas na Ilha Grande de Santa Isabel para ficar no delta.",
+   "mover": "Aeroporto de Parnaíba com poucos voos; alternativa: Fortaleza e 6 h de carro ou Jericoacoara (JJD) e 3 h. Barcos saem do Porto dos Tatus.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Os passeios de barco dependem da maré; o da revoada dos guarás termina ao pôr do sol. De julho a dezembro é seco e com vento.",
+   "wiki": [
+    "Delta do Parnaíba"
+   ]
+  }
+ },
+ {
+  "name": "Pantanal norte",
+  "country": "Brasil",
+  "lat": -16.75,
+  "lon": -56.85,
+  "fh": 16.5,
+  "tags": "no",
+  "hi": [
+   33,
+   33,
+   33,
+   33,
+   31,
+   30,
+   31,
+   34,
+   35,
+   35,
+   34,
+   33
+  ],
+  "rain": [
+   16,
+   15,
+   14,
+   8,
+   4,
+   2,
+   1,
+   2,
+   4,
+   9,
+   12,
+   15
+  ],
+  "blurb": "Transpantaneira: onças-pintadas no rio Cuiabá, jacarés, araras e tuiuiús, saindo de Cuiabá.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "CGB",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "pantanal norte transpantaneira pocone porto jofre pantanal norte e chapada dos guimaraes",
+  "guide": {
+   "sobre": "O norte do Pantanal, em Mato Grosso, é cortado pela Transpantaneira, estrada de terra com mais de cem pontes de madeira no meio da maior área alagável do mundo. Em Porto Jofre fica o melhor lugar do planeta para ver onça-pintada.",
+   "fazer": [
+    "Porto Jofre: safári de barco para ver onças-pintadas no Rio Cuiabá e afluentes",
+    "Transpantaneira: jacarés, capivaras, tuiuiús e araras na beira da estrada",
+    "Focagem noturna: safári à noite para ver jaguatiricas e tamanduás",
+    "Passeio a cavalo e de canoa nas baías das fazendas",
+    "Observação de aves: mais de 600 espécies, de araras-azuis a gaviões"
+   ],
+   "comer": [
+    "Peixe pacu assado: recheado com farofa",
+    "Mojica de pintado: caldo de peixe com mandioca",
+    "Arroz carreteiro: com carne seca"
+   ],
+   "dias": "4 a 5 dias: dois numa fazenda da Transpantaneira e dois em Porto Jofre para as onças.",
+   "base": "Pousadas-fazenda ao longo da Transpantaneira (Poconé) e hotéis em Porto Jofre, com pensão completa e guia.",
+   "mover": "Voo a Cuiabá; transfer ou carro alto pela Transpantaneira (Porto Jofre fica a 5 h). Passeios só com o guia da pousada.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -5.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Julho a outubro é seca e a melhor época para onças, com animais concentrados na água; de janeiro a março muitas áreas alagam. Leve binóculo e repelente.",
+   "wiki": [
+    "Pantanal",
+    "Rodovia Transpantaneira"
+   ]
+  }
+ },
+ {
+  "name": "Chapada dos Guimarães",
+  "country": "Brasil",
+  "lat": -15.46,
+  "lon": -55.75,
+  "fh": 16.5,
+  "tags": "no",
+  "hi": [
+   30,
+   30,
+   30,
+   30,
+   28,
+   27,
+   28,
+   30,
+   31,
+   31,
+   30,
+   30
+  ],
+  "rain": [
+   18,
+   16,
+   15,
+   8,
+   3,
+   1,
+   1,
+   1,
+   4,
+   10,
+   15,
+   18
+  ],
+  "blurb": "Paredões de arenito, cachoeiras e cavernas no centro geodésico da América do Sul, a 1 h de Cuiabá.",
+  "risk": [],
+  "iata": "CGB",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "chapada dos guimaraes chapada",
+  "guide": {
+   "sobre": "A Chapada dos Guimarães é um planalto de paredões vermelhos e cerrado logo acima de Cuiabá, com cachoeiras, cânions e cavernas num parque nacional. É mais fresca que a capital e combina bem com o Pantanal.",
+   "fazer": [
+    "Cachoeira Véu de Noiva: queda de 86 m vista do mirante",
+    "Circuito das Cachoeiras: sete quedas com trilha guiada",
+    "Cidade de Pedra: paredões de 350 m sobre o vale",
+    "Caverna Aroe Jari e Lagoa Azul: maior caverna de arenito do Brasil",
+    "Mirante do Centro Geodésico: pôr do sol sobre a planície"
+   ],
+   "comer": [
+    "Peixe pintado: frito ou na brasa",
+    "Maria-isabel: arroz com carne seca, típico de Mato Grosso",
+    "Furrundu: doce de mamão verde com rapadura"
+   ],
+   "dias": "2 a 3 dias: um de Circuito das Cachoeiras, um de Cidade de Pedra ou caverna, um de mirantes.",
+   "base": "Vila de Chapada dos Guimarães, perto da praça.",
+   "mover": "Voo a Cuiabá e 1 h de carro; passeios no parque exigem guia credenciado.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Várias trilhas do parque só com guia e algumas fecham na época de chuva. Combine com o Pantanal norte na mesma viagem.",
+   "wiki": [
+    "Chapada dos Guimarães"
+   ]
+  }
+ },
+ {
+  "name": "Pirenópolis",
+  "country": "Brasil",
+  "lat": -15.85,
+  "lon": -48.96,
+  "fh": 15,
+  "tags": "cno",
+  "hi": [
+   29,
+   29,
+   29,
+   29,
+   28,
+   27,
+   28,
+   30,
+   31,
+   31,
+   29,
+   28
+  ],
+  "rain": [
+   17,
+   15,
+   14,
+   8,
+   3,
+   1,
+   0,
+   1,
+   4,
+   10,
+   15,
+   18
+  ],
+  "blurb": "Cidade colonial de pedra no cerrado goiano, com dezenas de cachoeiras em volta, entre Brasília e Goiânia.",
+  "risk": [],
+  "iata": "BSB",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "pirenopolis piri pirenopolis e goias velho",
+  "guide": {
+   "sobre": "Pirenópolis é uma cidade do ciclo do ouro, com ruas de pedra e casarões baixos, cercada por cachoeiras de água limpa da Serra dos Pireneus. É o fim de semana favorito de quem mora em Brasília.",
+   "fazer": [
+    "Rua do Lazer: restaurantes e bares no centro histórico",
+    "Santuário Vagafogo: trilha na mata e brunch famoso",
+    "Cachoeiras do Abade e dos Dragões: trilhas e poços",
+    "Parque Estadual da Serra dos Pireneus: pico e pôr do sol",
+    "Igreja Matriz de Nossa Senhora do Rosário: matriz colonial do século XVIII"
+   ],
+   "comer": [
+    "Empadão goiano: torta com frango, linguiça, guariroba e queijo",
+    "Pamonha: de milho, doce ou salgada",
+    "Doces cristalizados: de frutas do cerrado"
+   ],
+   "dias": "3 dias: um de centro, dois de cachoeiras; Goiás Velho a 2h30.",
+   "base": "Centro histórico, perto da Rua do Lazer.",
+   "mover": "Voo a Brasília e 2h de carro (ou Goiânia, 2h); carro ajuda para as cachoeiras, várias em estradas de terra.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "As Cavalhadas e a Festa do Divino (maio ou junho, conforme o Pentecostes) lotam a cidade. Cachoeiras cobram entrada.",
+   "wiki": [
+    "Pirenópolis"
+   ]
+  }
+ },
+ {
+  "name": "Goiás Velho",
+  "country": "Brasil",
+  "lat": -15.93,
+  "lon": -50.14,
+  "fh": 15,
+  "tags": "co",
+  "hi": [
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   32,
+   34,
+   35,
+   34,
+   32,
+   31
+  ],
+  "rain": [
+   17,
+   15,
+   14,
+   8,
+   3,
+   1,
+   0,
+   1,
+   4,
+   10,
+   15,
+   18
+  ],
+  "blurb": "Cidade de Goiás: antiga capital colonial tombada pela Unesco, casa de Cora Coralina e procissão do Fogaréu.",
+  "risk": [],
+  "iata": "GYN",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "goias velho cidade de goias goias",
+  "guide": {
+   "sobre": "A Cidade de Goiás foi a capital do estado até 1937 e guarda um centro colonial à beira do Rio Vermelho, tombado como Patrimônio da Humanidade. É silenciosa, com doces caseiros e a casa da poeta Cora Coralina.",
+   "fazer": [
+    "Casa de Cora Coralina: museu na casa da poeta, à beira do rio",
+    "Museu das Bandeiras: antiga Casa de Câmara e Cadeia",
+    "Igreja da Boa Morte e Largo do Chafariz",
+    "Serra Dourada: trilhas e mirantes do cerrado, a 30 min",
+    "Cachoeira das Andorinhas: banho perto da cidade"
+   ],
+   "comer": [
+    "Empadão goiano: a versão mais tradicional",
+    "Doces de Cora Coralina: frutas cristalizadas e alfenim",
+    "Arroz com pequi: o fruto do cerrado, de sabor forte"
+   ],
+   "dias": "2 dias: um no centro e museus, um de serra e cachoeiras.",
+   "base": "Pousadas no centro histórico.",
+   "mover": "Voo a Goiânia e 2h30 de carro; de Pirenópolis, 2h30. No centro, a pé.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "A Procissão do Fogaréu, na Quarta-Feira Santa à meia-noite, é o momento mais marcante. O calor de agosto a outubro passa de 35 °C.",
+   "wiki": [
+    "Goiás (município)"
+   ]
+  }
+ },
+ {
+  "name": "Belém",
+  "country": "Brasil",
+  "lat": -1.46,
+  "lon": -48.49,
+  "fh": 14.5,
+  "tags": "c",
+  "hi": [
+   31,
+   30,
+   30,
+   31,
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32
+  ],
+  "rain": [
+   24,
+   25,
+   27,
+   25,
+   22,
+   16,
+   13,
+   11,
+   10,
+   9,
+   9,
+   15
+  ],
+  "blurb": "Porta da Amazônia: Ver-o-Peso, Estação das Docas, cozinha paraense única e chuva da tarde.",
+  "risk": [],
+  "iata": "BEL",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "belem belem do para belem e ilha de marajo",
+  "guide": {
+   "sobre": "Belém é a capital do Pará, na foz do Amazonas, com o maior mercado ao ar livre da América Latina e uma cozinha que usa ingredientes que só existem ali. Casarões da época da borracha e mangueiras gigantes marcam a cidade.",
+   "fazer": [
+    "Mercado Ver-o-Peso: ervas, peixes de rio, açaí e farinha",
+    "Estação das Docas: antigos galpões do porto com restaurantes na beira do rio",
+    "Mangal das Garças: parque com aves, borboletário e mirante",
+    "Theatro da Paz e Basílica de Nazaré: arquitetura da época da borracha",
+    "Ilha do Combu: barco de 15 min até restaurantes e chocolate na floresta"
+   ],
+   "comer": [
+    "Tacacá: caldo de tucupi com jambu, que formiga a boca",
+    "Pato no tucupi: pato cozido no caldo de mandioca com jambu",
+    "Açaí com peixe frito: o açaí de verdade, salgado"
+   ],
+   "dias": "3 dias: um de Ver-o-Peso e centro, um de Combu, um de Mangal e Docas; some dias para a Ilha de Marajó.",
+   "base": "Umarizal ou Batista Campos, perto das Docas e restaurantes.",
+   "mover": "Uber e táxi; barcos para Combu saem da Praça Princesa Isabel; ferry para Marajó do terminal de Icoaraci ou do porto.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Chove quase todo dia à tarde de dezembro a maio: planeje passeios de manhã. No Círio de Nazaré (2º domingo de outubro) a cidade recebe milhões de pessoas.",
+   "wiki": [
+    "Belém (Pará)"
+   ]
+  }
+ },
+ {
+  "name": "Ilha de Marajó",
+  "country": "Brasil",
+  "lat": -0.72,
+  "lon": -48.52,
+  "fh": 14.5,
+  "tags": "pno",
+  "hi": [
+   31,
+   30,
+   30,
+   31,
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32
+  ],
+  "rain": [
+   24,
+   25,
+   27,
+   25,
+   22,
+   16,
+   13,
+   11,
+   10,
+   9,
+   9,
+   15
+  ],
+  "blurb": "Maior ilha fluviomarinha do mundo: búfalos, fazendas, praias de rio e mar e cerâmica marajoara.",
+  "risk": [],
+  "iata": "BEL",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "ilha de marajo marajo soure salvaterra",
+  "guide": {
+   "sobre": "Marajó é uma ilha do tamanho da Suíça na foz do Amazonas, com campos alagados, búfalos por toda parte e praias onde a água do rio encontra a do mar. Soure e Salvaterra são as vilas de base.",
+   "fazer": [
+    "Fazenda São Jerônimo ou Bom Jesus: passeio de búfalo e manguezal",
+    "Praia do Pesqueiro: praia de água morna e barracas",
+    "Praia de Joanes: ruínas jesuítas e falésia",
+    "Ateliê de cerâmica marajoara: arte indígena milenar",
+    "Polícia montada em búfalos e queijo de búfala em Soure"
+   ],
+   "comer": [
+    "Filé marajoara: bife de búfalo com queijo de búfala",
+    "Frito do vaqueiro: carne de búfalo frita com farinha",
+    "Caranguejo: nas barracas do Pesqueiro"
+   ],
+   "dias": "3 dias: um de fazenda, um de praias, um de Soure e cerâmica.",
+   "base": "Soure (mais pousadas) ou Salvaterra.",
+   "mover": "Ferry ou lancha de Belém (Icoaraci) a Camará, 3 h, e van até Soure ou Salvaterra; na ilha, bicicleta, mototáxi e passeios de fazenda.",
+   "moeda": "Real (BRL)",
+   "lingua": "Português; inglês pouco falado fora de hotéis e agências.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Vá de julho a dezembro, mais seco e com praias. Leve dinheiro em espécie e repelente.",
+   "wiki": [
+    "Ilha de Marajó"
+   ]
+  }
+ },
+ {
+  "name": "Fakarava",
+  "country": "Polinésia Francesa",
+  "lat": -16.06,
+  "lon": -145.62,
+  "fh": 26,
+  "tags": "pmo",
+  "hi": [
+   30,
+   30,
+   31,
+   30,
+   29,
+   28,
+   28,
+   28,
+   28,
+   29,
+   29,
+   30
+  ],
+  "rain": [
+   13,
+   11,
+   10,
+   9,
+   8,
+   7,
+   6,
+   6,
+   6,
+   7,
+   9,
+   12
+  ],
+  "blurb": "Atol-reserva da biosfera nas Tuamotu: o passe sul com centenas de tubarões-cinzentos e lagoa de pensões.",
+  "risk": [],
+  "iata": "FAV",
+  "price": 1900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "fakarava fakarava e rangiroa tuamotu",
+  "guide": {
+   "sobre": "Fakarava é um atol das Tuamotu reconhecido pela Unesco como reserva da biosfera, com uma lagoa enorme e dois passes, o norte (Garuae) e o sul (Tumakohua). O passe sul é famoso pela parede de tubarões-cinzentos.",
+   "fazer": [
+    "Passe sul (Tumakohua): mergulho com a parede de tubarões e desova de garoupas (jun-jul)",
+    "Passe Garuae: drift dive em corrente forte com mantas e tubarões",
+    "Lagoa Rosa (Lagon Bleu): ilhotas de areia rosada no sul do atol",
+    "Snorkel em Tetamanu: corais e tubarões no raso",
+    "Bicicleta pela vila de Rotoava e pôr do sol no píer"
+   ],
+   "comer": [
+    "Poisson cru: atum cru com limão e leite de coco",
+    "Peixe de lagoa grelhado: na pensão",
+    "Pão de coco: firi firi e coco nas pensões"
+   ],
+   "dias": "4 a 6 dias: três ou quatro de mergulho, um de passeio de lagoa, com alguns dias no passe sul.",
+   "base": "Pensões em Rotoava (norte) ou bangalôs no passe sul (Tetamanu), para mergulho.",
+   "mover": "Voo Air Tahiti de Papeete (1 h); bicicleta no norte; barco para o sul do atol.",
+   "moeda": "Franco CFP (XPF)",
+   "lingua": "Francês e taitiano (paumotu nos atóis); inglês básico em pensões e centros de mergulho.",
+   "fuso": -11.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Só para mergulhadores com experiência em correntes no passe; snorkel funciona para todos. Combine com Rangiroa no passe aéreo Air Tahiti Tuamotu.",
+   "wiki": [
+    "Fakarava"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "nivel": "intermediário",
+   "destaques": "Passe sul (Tumakohua) e passe Garuae; centenas de tubarões-de-recife cinzentos, desova de garoupas (jun-jul), mantas e golfinhos",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Rangiroa",
+  "country": "Polinésia Francesa",
+  "lat": -14.97,
+  "lon": -147.65,
+  "fh": 26,
+  "tags": "pmo",
+  "hi": [
+   30,
+   30,
+   31,
+   30,
+   29,
+   28,
+   28,
+   28,
+   28,
+   29,
+   29,
+   30
+  ],
+  "rain": [
+   13,
+   11,
+   10,
+   9,
+   8,
+   7,
+   6,
+   6,
+   6,
+   7,
+   9,
+   12
+  ],
+  "blurb": "Um dos maiores atóis do mundo: golfinhos e tubarões-martelo no passe de Tiputa e Lagoa Azul.",
+  "risk": [],
+  "iata": "RGI",
+  "price": 1900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "rangiroa tuamotu",
+  "guide": {
+   "sobre": "Rangiroa é um atol tão grande que a lagoa parece um mar, com o passe de Tiputa onde golfinhos brincam nas ondas de maré. É um dos melhores mergulhos do Pacífico, com tubarões-martelo no verão austral.",
+   "fazer": [
+    "Passe de Tiputa: drift dive com golfinhos, tubarões-cinzentos e martelos (dez-mar)",
+    "The Canyon: parede de corais na saída do passe",
+    "Lagoa Azul: lagoa dentro da lagoa, com tubarões-galha-preta, de barco",
+    "Ilhas de areia rosa (Sables Roses): passeio de dia inteiro",
+    "Vinícola de Rangiroa: única do atol, vinho de coral"
+   ],
+   "comer": [
+    "Poisson cru: atum com leite de coco",
+    "Mahi-mahi e atum grelhados: pesca local",
+    "Pão de coco e frutas tropicais no café das pensões"
+   ],
+   "dias": "4 a 6 dias: três de mergulho em Tiputa, um na Lagoa Azul, um nas areias rosas.",
+   "base": "Pensões e hotéis em Avatoru e Tiputa, perto do passe.",
+   "mover": "Voo Air Tahiti de Papeete (1 h); bicicleta ou scooter na estrada de 10 km; barcos para a lagoa.",
+   "moeda": "Franco CFP (XPF)",
+   "lingua": "Francês e taitiano (paumotu nos atóis); inglês básico em pensões e centros de mergulho.",
+   "fuso": -11.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Veja golfinhos no passe de Tiputa do mirante no fim da tarde, mesmo sem mergulhar. Mergulhos de corrente exigem Advanced ou experiência.",
+   "wiki": [
+    "Rangiroa"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "nivel": "intermediário",
+   "destaques": "Tiputa Pass e The Canyon; golfinhos-nariz-de-garrafa, tubarões-de-recife cinzentos, tubarão-martelo (dez-mar), mantas",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Ningaloo",
+  "country": "Austrália",
+  "lat": -21.93,
+  "lon": 114.13,
+  "fh": 24,
+  "tags": "pnmo",
+  "hi": [
+   37,
+   37,
+   35,
+   32,
+   28,
+   25,
+   24,
+   26,
+   29,
+   32,
+   34,
+   36
+  ],
+  "rain": [
+   2,
+   3,
+   3,
+   2,
+   3,
+   4,
+   3,
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  "blurb": "Recife de coral a poucos metros da praia no oeste australiano: nado com tubarão-baleia, mantas e jubartes.",
+  "risk": [
+   1,
+   2,
+   3
+  ],
+  "iata": "LEA",
+  "price": 1200,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "ningaloo exmouth coral bay ningaloo reef",
+  "guide": {
+   "sobre": "Ningaloo é um recife de 260 km na costa deserta da Austrália Ocidental, tão perto da areia que se faz snorkel saindo da praia. De março a julho chegam os tubarões-baleia, e Exmouth e Coral Bay são as bases.",
+   "fazer": [
+    "Nado com tubarão-baleia: barco de dia inteiro saindo de Exmouth (mar-jul)",
+    "Turquoise Bay: snorkel de deriva saindo da praia no Cape Range",
+    "Coral Bay: snorkel com mantas e corais na baía",
+    "Cape Range National Park: cânions de Yardie Creek e cangurus",
+    "Nado com jubartes: de agosto a outubro"
+   ],
+   "comer": [
+    "Camarão de Exmouth: pescado na região",
+    "Barramundi grelhado: peixe australiano",
+    "Flat white e brunch: nos cafés de Exmouth"
+   ],
+   "dias": "4 a 5 dias: um de tubarão-baleia, dois de snorkel no Cape Range, um ou dois em Coral Bay.",
+   "base": "Exmouth (mais estrutura) ou Coral Bay (vila pequena na praia); camping de luxo no Cape Range.",
+   "mover": "Voo de Perth a Learmonth (2 h) e 30 min até Exmouth; carro é indispensável para o parque e Coral Bay (1h30).",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 6.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Reserve o nado com tubarão-baleia com antecedência, sobretudo abril a junho. Peça o eTA/eVisitor online antes da viagem.",
+   "wiki": [
+    "Recife Ningaloo"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Tubarão-baleia (mar-jul), mantas em Coral Bay, Turquoise Bay, Navy Pier; tartarugas, dugongos e jubartes (ago-out)",
+   "agua": 25
+  }
+ },
+ {
+  "name": "Grande Barreira",
+  "country": "Austrália",
+  "lat": -16.92,
+  "lon": 145.77,
+  "fh": 23,
+  "tags": "pnm",
+  "hi": [
+   31,
+   31,
+   30,
+   29,
+   27,
+   26,
+   25,
+   26,
+   27,
+   29,
+   30,
+   31
+  ],
+  "rain": [
+   17,
+   18,
+   18,
+   14,
+   10,
+   7,
+   6,
+   5,
+   4,
+   5,
+   8,
+   12
+  ],
+  "blurb": "Maior recife de coral do mundo a partir de Cairns: mergulho e snorkel nos recifes externos e floresta de Daintree.",
+  "risk": [
+   1,
+   2,
+   3
+  ],
+  "iata": "CNS",
+  "price": 1100,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "grande barreira de coral great barrier reef cairns port douglas ningaloo e grande barreira",
+  "guide": {
+   "sobre": "A Grande Barreira de Coral se estende por 2.300 km na costa de Queensland, e Cairns é a porta de entrada para os recifes externos e para a floresta tropical de Daintree. Dá para fazer de um bate-volta de snorkel a um liveaboard de vários dias.",
+   "fazer": [
+    "Recifes externos (Agincourt, Norman, Saxon): dia de barco com snorkel e mergulho",
+    "Liveaboard aos Ribbon Reefs e Cod Hole: 3 a 4 dias no mar",
+    "Floresta de Daintree e Cape Tribulation: onde a floresta encontra o recife",
+    "Kuranda: trem cênico e teleférico Skyrail sobre a floresta",
+    "Port Douglas e Low Isles: vila de praia e ilha de corais rasos"
+   ],
+   "comer": [
+    "Barramundi: peixe local grelhado",
+    "Moreton Bay bug: lagostim australiano",
+    "Frutas tropicais: mercado de Rusty's em Cairns"
+   ],
+   "dias": "4 a 6 dias: dois de recife (ou um liveaboard), um em Daintree, um em Kuranda ou Port Douglas.",
+   "base": "Cairns na Esplanade, perto da marina; Port Douglas para algo mais tranquilo.",
+   "mover": "Voo para Cairns via Sydney ou Brisbane; barcos de recife saem da marina; carro para Daintree.",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 8.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "De novembro a maio há águas-vivas (stingers) no mar perto da costa: use lycra de corpo inteiro. Junho a outubro é seco e com melhor visibilidade.",
+   "wiki": [
+    "Grande Barreira de Coral",
+    "Cairns"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Ribbon Reefs, Cod Hole, Osprey Reef, Agincourt Reef e naufrágio SS Yongala; tartarugas, batatas-gigantes, tubarões e baleias-minke (jun-jul)",
+   "agua": 26
+  }
+ },
+ {
+  "name": "Bogotá",
+  "country": "Colômbia",
+  "lat": 4.6,
+  "lon": -74.07,
+  "fh": 10.5,
+  "tags": "c",
+  "hi": [
+   19,
+   20,
+   20,
+   19,
+   19,
+   19,
+   18,
+   19,
+   19,
+   19,
+   19,
+   19
+  ],
+  "rain": [
+   6,
+   8,
+   12,
+   16,
+   15,
+   10,
+   9,
+   9,
+   11,
+   16,
+   15,
+   9
+  ],
+  "blurb": "Capital nos Andes a 2.600 m: La Candelaria, Museu do Ouro, Monserrate e restaurantes de primeira.",
+  "risk": [],
+  "iata": "BOG",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bogota bogota e eixo cafeeiro",
+  "guide": {
+   "sobre": "Bogotá é uma capital grande a 2.600 m de altitude, com clima fresco o ano todo, centro colonial em La Candelaria e alguns dos melhores museus da América Latina. A cena gastronômica e de cafés é forte.",
+   "fazer": [
+    "Museu do Ouro: mais de 30 mil peças de ourivesaria pré-colombiana",
+    "La Candelaria: ruas coloniais, grafites e Plaza Bolívar",
+    "Monserrate: teleférico ao santuário sobre a cidade",
+    "Museu Botero: coleção doada pelo artista, gratuita",
+    "Catedral de Sal de Zipaquirá: igreja dentro de uma mina de sal, bate-volta"
+   ],
+   "comer": [
+    "Ajiaco santafereño: sopa de frango com três tipos de batata",
+    "Chocolate santafereño: chocolate quente com queijo dentro",
+    "Tamal tolimense: no café da manhã"
+   ],
+   "dias": "3 dias: um em Candelaria e museus, um em Monserrate e Usaquén, um em Zipaquirá.",
+   "base": "Chapinero Alto ou Zona G para restaurantes; Candelaria para ficar no centro histórico.",
+   "mover": "TransMilenio e Uber; ande de táxi por app à noite.",
+   "moeda": "Peso colombiano (COP)",
+   "lingua": "Espanhol; inglês limitado fora de hotéis e do circuito turístico.",
+   "fuso": -6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "A altitude cansa nos primeiros dias: vá devagar e beba água. Leve casaco: faz 8 °C de manhã.",
+   "wiki": [
+    "Bogotá"
+   ]
+  }
+ },
+ {
+  "name": "Eixo Cafeeiro",
+  "country": "Colômbia",
+  "lat": 4.64,
+  "lon": -75.57,
+  "fh": 13,
+  "tags": "no",
+  "hi": [
+   23,
+   23,
+   23,
+   22,
+   22,
+   22,
+   22,
+   22,
+   22,
+   22,
+   22,
+   22
+  ],
+  "rain": [
+   14,
+   15,
+   18,
+   21,
+   20,
+   14,
+   11,
+   11,
+   15,
+   21,
+   21,
+   17
+  ],
+  "blurb": "Fazendas de café, Vale de Cocora com palmeiras de 60 m e vilas coloridas como Salento e Filandia.",
+  "risk": [],
+  "iata": "PEI",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "eixo cafeeiro eje cafetero salento filandia cocora pereira armenia",
+  "guide": {
+   "sobre": "O Eixo Cafeeiro é a região das montanhas verdes de Caldas, Quindío e Risaralda, onde se produz o café colombiano, Patrimônio da Humanidade. Tem vilas de casas coloridas e o Vale de Cocora, com as palmeiras-de-cera mais altas do mundo.",
+   "fazer": [
+    "Vale de Cocora: trilha entre palmeiras-de-cera de até 60 m",
+    "Fazenda de café: tour do pé à xícara em Salento ou Filandia",
+    "Salento: Calle Real, mirante e jogo de tejo",
+    "Filandia: vila colorida e mirante Colina Iluminada",
+    "Termas de Santa Rosa de Cabal: águas quentes com cachoeira"
+   ],
+   "comer": [
+    "Trucha: truta grelhada com patacón, em Salento",
+    "Bandeja paisa: o prato regional completo",
+    "Café de origem: na própria fazenda"
+   ],
+   "dias": "3 a 4 dias: um em Cocora, um de fazenda de café, um em Filandia, um nas termas.",
+   "base": "Salento (mais movimento) ou Filandia (mais local); hotéis de fazenda no meio do cafezal.",
+   "mover": "Voo a Pereira ou Armenia via Bogotá; ônibus e jeeps Willys entre as vilas e para Cocora.",
+   "moeda": "Peso colombiano (COP)",
+   "lingua": "Espanhol; inglês limitado fora de hotéis e do circuito turístico.",
+   "fuso": -6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Chove muito em abril-maio e outubro-novembro, quase sempre à tarde: faça Cocora de manhã. Os jeeps para Cocora saem da praça de Salento.",
+   "wiki": [
+    "Eixo Cafeeiro",
+    "Salento (Colômbia)"
+   ]
+  }
+ },
+ {
+  "name": "San Andrés",
+  "country": "Colômbia",
+  "lat": 12.58,
+  "lon": -81.7,
+  "fh": 13.5,
+  "tags": "pm",
+  "hi": [
+   29,
+   29,
+   30,
+   30,
+   31,
+   31,
+   30,
+   30,
+   31,
+   30,
+   30,
+   29
+  ],
+  "rain": [
+   6,
+   3,
+   2,
+   3,
+   10,
+   14,
+   14,
+   14,
+   15,
+   20,
+   18,
+   11
+  ],
+  "blurb": "Ilha do mar de sete cores no Caribe colombiano: Johnny Cay, Acuario e mergulho em paredões.",
+  "risk": [],
+  "iata": "ADZ",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "san andres san andres e providencia",
+  "guide": {
+   "sobre": "San Andrés é uma ilha colombiana perto da Nicarágua, famosa pelo mar de sete tons de azul e pela cultura raizal, de origem caribenha e inglesa. É turística e barata, com mergulho muito bom.",
+   "fazer": [
+    "Johnny Cay: ilhota de areia com reggae e coqueiros",
+    "Acuario e Haynes Cay: snorkel com raias em água rasa",
+    "Volta à ilha de carrinho de golfe: West View, La Piscinita e Hoyo Soplador",
+    "Mergulho no Blue Wall e Nirvana",
+    "Rocky Cay: caminhar pela água até o naufrágio"
+   ],
+   "comer": [
+    "Rondón: sopa de coco com peixe, caracol e mandioca",
+    "Caracol: em ceviche ou empanado",
+    "Pão de coco: tradição raizal"
+   ],
+   "dias": "4 dias: um nos cays, um de volta à ilha, um de mergulho, um de praia.",
+   "base": "North End (centro, praia Spratt Bight) ou San Luis, mais calmo.",
+   "mover": "Voo de Bogotá, Medellín ou Cartagena; carrinho de golfe, scooter ou táxi; lanchas para os cays.",
+   "moeda": "Peso colombiano (COP)",
+   "lingua": "Espanhol, inglês criolo e inglês; inglês funciona bem.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Paga-se o cartão de turismo da ilha no embarque. Outubro e novembro são os meses mais chuvosos.",
+   "wiki": [
+    "San Andrés (ilha)"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Blue Wall, Nirvana, Acuario e naufrágios; tartarugas, raias, tubarões-lixa e barracudas",
+   "agua": 27
+  }
+ },
+ {
+  "name": "Providencia",
+  "country": "Colômbia",
+  "lat": 13.35,
+  "lon": -81.37,
+  "fh": 14.5,
+  "tags": "pmo",
+  "hi": [
+   29,
+   29,
+   30,
+   30,
+   31,
+   31,
+   30,
+   30,
+   31,
+   30,
+   30,
+   29
+  ],
+  "rain": [
+   6,
+   3,
+   2,
+   3,
+   10,
+   14,
+   14,
+   14,
+   15,
+   20,
+   18,
+   11
+  ],
+  "blurb": "Ilha caribenha sem turismo de massa: terceira maior barreira de coral do mundo, Crab Cay e cultura raizal.",
+  "risk": [],
+  "iata": "PVA",
+  "price": 950,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "providencia old providence santa catalina",
+  "guide": {
+   "sobre": "Providencia é uma ilha pequena e montanhosa ao norte de San Andrés, com cultura raizal, quase nenhum prédio e uma das maiores barreiras de coral do Caribe. É para quem quer sossego e mar intocado.",
+   "fazer": [
+    "Crab Cay: snorkel no parque nacional McBean Lagoon",
+    "Ponte dos Namorados e Santa Catalina: passeio a pé e Morgan's Head",
+    "Manzanillo e Southwest Bay: praias com bares de reggae",
+    "The Peak: trilha ao ponto mais alto da ilha",
+    "Mergulho na barreira: paredões e tubarões-de-recife"
+   ],
+   "comer": [
+    "Rondón: sopa de coco com frutos do mar",
+    "Caranguejo-negro: prato típico da ilha",
+    "Lagosta grelhada: pesca local"
+   ],
+   "dias": "4 dias: um de barco à volta da ilha e Crab Cay, um de mergulho, um de trilha, um de praia.",
+   "base": "Pousadas em Southwest Bay ou Freshwater Bay.",
+   "mover": "Voo de 20 min de San Andrés ou catamarã de 3 h (mar agitado); na ilha, moto ou carrinho de golfe.",
+   "moeda": "Peso colombiano (COP)",
+   "lingua": "Inglês criolo e espanhol; inglês funciona bem.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A ilha foi devastada pelo furacão Iota em 2020 e se reconstruiu; evite setembro a novembro. Leve dinheiro em espécie.",
+   "wiki": [
+    "Providencia (Colômbia)"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Barreira de Providencia, Crab Cay, Felipe's Place; tubarões-de-recife, tartarugas, raias-águia",
+   "agua": 27
+  }
+ },
+ {
+  "name": "Paracas",
+  "country": "Peru",
+  "lat": -13.83,
+  "lon": -76.25,
+  "fh": 13,
+  "tags": "pno",
+  "hi": [
+   28,
+   29,
+   28,
+   26,
+   24,
+   22,
+   21,
+   21,
+   22,
+   23,
+   25,
+   27
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blurb": "Deserto encontra o Pacífico: Ilhas Ballestas com leões-marinhos e pinguins, reserva de praias vermelhas.",
+  "risk": [],
+  "iata": "LIM",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "paracas islas ballestas paracas e huacachina",
+  "guide": {
+   "sobre": "Paracas é uma baía no deserto costeiro do Peru, onde a corrente fria de Humboldt traz uma fauna marinha enorme. As Ilhas Ballestas, as Galápagos dos pobres, ficam a meia hora de lancha.",
+   "fazer": [
+    "Ilhas Ballestas: lancha até ilhas com leões-marinhos, pinguins-de-humboldt e aves",
+    "Reserva Nacional de Paracas: Playa Roja e falésias no deserto",
+    "Candelabro: geoglifo gigante na encosta",
+    "Kitesurf na baía: vento constante à tarde",
+    "Huacachina: oásis com dunas a 1 h"
+   ],
+   "comer": [
+    "Ceviche: peixe cru marinado em limão",
+    "Pisco sour: com pisco da região de Ica",
+    "Tiradito: fatias finas de peixe com molho de ají"
+   ],
+   "dias": "2 dias: um de Ballestas e reserva, outro de kitesurf ou Huacachina.",
+   "base": "El Chaco, perto do porto das lanchas, ou hotéis de praia na baía.",
+   "mover": "Voo a Lima e 3h30 de ônibus (Cruz del Sur, Oltursa) ou carro; na reserva, tour ou bicicleta.",
+   "moeda": "Sol peruano (PEN)",
+   "lingua": "Espanhol; inglês funciona em hotéis e agências de passeio.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "As lanchas para Ballestas saem de manhã e cancelam com mar agitado. Leve casaco: o vento é frio, mesmo no deserto.",
+   "wiki": [
+    "Paracas",
+    "Ilhas Ballestas"
+   ]
+  }
+ },
+ {
+  "name": "Huacachina",
+  "country": "Peru",
+  "lat": -14.09,
+  "lon": -75.76,
+  "fh": 13,
+  "tags": "no",
+  "hi": [
+   30,
+   31,
+   31,
+   29,
+   27,
+   25,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "rain": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blurb": "Oásis com lagoa cercado por dunas gigantes perto de Ica: buggy, sandboard e vinícolas de pisco.",
+  "risk": [],
+  "iata": "LIM",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "huacachina ica",
+  "guide": {
+   "sobre": "Huacachina é um oásis com uma lagoa cercada por dunas de mais de 100 m, a 5 km da cidade de Ica, no deserto do Peru. É ponto de aventura nas dunas e de visita às bodegas de pisco.",
+   "fazer": [
+    "Buggy nas dunas: passeio de montanha-russa na areia",
+    "Sandboard: descida das dunas ao fim do passeio",
+    "Pôr do sol no alto das dunas",
+    "Bodegas de pisco: El Catador e Tacama, perto de Ica",
+    "Linhas de Nazca: sobrevoo a partir de Ica ou Nazca"
+   ],
+   "comer": [
+    "Pisco sour: com pisco das bodegas de Ica",
+    "Carapulcra: guisado de batata seca com porco",
+    "Tejas: doces de Ica recheados de doce de leite"
+   ],
+   "dias": "2 dias: dunas ao fim da tarde, bodegas e Nazca no outro dia.",
+   "base": "Hotéis e hostels em volta da lagoa.",
+   "mover": "Voo a Lima e 4h30 de ônibus até Ica, depois táxi de 10 min; de Paracas, 1 h.",
+   "moeda": "Sol peruano (PEN)",
+   "lingua": "Espanhol; inglês funciona em hotéis e agências de passeio.",
+   "fuso": -6.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Faça o buggy no fim da tarde, quando a areia esfria e a luz é melhor. Prefira operadoras com cinto e capacete.",
+   "wiki": [
+    "Huacachina"
+   ]
+  }
+ },
+ {
+  "name": "Sucre",
+  "country": "Bolívia",
+  "lat": -19.05,
+  "lon": -65.26,
+  "fh": 17,
+  "tags": "co",
+  "hi": [
+   21,
+   21,
+   21,
+   21,
+   20,
+   19,
+   19,
+   20,
+   21,
+   22,
+   22,
+   22
+  ],
+  "rain": [
+   16,
+   14,
+   12,
+   4,
+   1,
+   1,
+   1,
+   1,
+   3,
+   6,
+   9,
+   14
+  ],
+  "blurb": "A cidade branca da Bolívia: centro colonial caiado, Casa de la Libertad e pegadas de dinossauros.",
+  "risk": [],
+  "iata": "SRE",
+  "price": 1100,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "sucre la plata ciudad blanca sucre e potosi",
+  "guide": {
+   "sobre": "Sucre é a capital constitucional da Bolívia, com centro colonial inteiro pintado de branco, tombado pela Unesco. A 2.800 m, tem clima ameno, ótimas escolas de espanhol e é a cidade mais tranquila do país.",
+   "fazer": [
+    "Casa de la Libertad: onde se assinou a independência da Bolívia",
+    "Mirador de La Recoleta: vista dos telhados brancos",
+    "Parque Cretácico: paredão com milhares de pegadas de dinossauros",
+    "Mercado Central: sucos e salteñas",
+    "Tarabuco: feira indígena de domingo, bate-volta"
+   ],
+   "comer": [
+    "Salteña: pastel assado com recheio suculento, de manhã",
+    "Chorizo chuquisaqueño: linguiça típica de Sucre",
+    "Chocolate Para Ti: chocolate famoso da cidade"
+   ],
+   "dias": "3 dias: um no centro, um no Parque Cretácico e Recoleta, um em Tarabuco ou Potosí.",
+   "base": "Centro histórico, perto da Plaza 25 de Mayo.",
+   "mover": "Voo via Santa Cruz ou La Paz; no centro, a pé; táxis baratos.",
+   "moeda": "Boliviano (BOB)",
+   "lingua": "Espanhol, quéchua e aimará; inglês pouco falado.",
+   "fuso": -5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Boa para aclimatar antes de Potosí ou do Salar de Uyuni. Brasileiros entram com RG; europeus não precisam de visto.",
+   "wiki": [
+    "Sucre"
+   ]
+  }
+ },
+ {
+  "name": "Potosí",
+  "country": "Bolívia",
+  "lat": -19.59,
+  "lon": -65.75,
+  "fh": 17,
+  "tags": "co",
+  "hi": [
+   15,
+   15,
+   15,
+   15,
+   14,
+   13,
+   12,
+   14,
+   15,
+   17,
+   17,
+   16
+  ],
+  "rain": [
+   17,
+   15,
+   12,
+   4,
+   1,
+   0,
+   0,
+   1,
+   2,
+   5,
+   8,
+   13
+  ],
+  "blurb": "Cidade da prata a 4.000 m aos pés do Cerro Rico: Casa da Moeda, minas em atividade e igrejas barrocas.",
+  "risk": [],
+  "iata": "SRE",
+  "price": 1100,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "potosi cerro rico",
+  "guide": {
+   "sobre": "Potosí foi uma das maiores cidades do mundo no século XVII, graças à prata do Cerro Rico, e hoje é uma cidade colonial a mais de 4.000 m. A visita às minas em atividade é dura e marcante.",
+   "fazer": [
+    "Casa Nacional de Moneda: casa da moeda colonial, um dos melhores museus da Bolívia",
+    "Minas do Cerro Rico: visita guiada às galerias com mineiros",
+    "Convento de Santa Teresa: museu de arte e vida das freiras",
+    "Torre da Companhia de Jesus: mirante do centro",
+    "Ojo del Inca: lagoa termal a 30 min"
+   ],
+   "comer": [
+    "Kalapurka: sopa de milho servida com pedra quente",
+    "Salteña: pastel boliviano do café da manhã",
+    "Api com pastel: bebida quente de milho roxo"
+   ],
+   "dias": "2 dias: um de Casa da Moeda e centro, um de minas; siga para o Salar de Uyuni (4 h).",
+   "base": "Centro histórico, perto da Plaza 10 de Noviembre.",
+   "mover": "Ônibus ou táxi compartilhado de Sucre (3 h); voo a Sucre. No centro, a pé, devagar por causa da altitude.",
+   "moeda": "Boliviano (BOB)",
+   "lingua": "Espanhol, quéchua e aimará; inglês pouco falado.",
+   "fuso": -5.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Aclimate em Sucre antes: a 4.070 m o ar é rarefeito. A visita às minas não é recomendada para quem tem claustrofobia ou problemas respiratórios.",
+   "wiki": [
+    "Potosí"
+   ]
+  }
+ },
+ {
+  "name": "Salta",
+  "country": "Argentina",
+  "lat": -24.79,
+  "lon": -65.41,
+  "fh": 16.5,
+  "tags": "cn",
+  "hi": [
+   27,
+   26,
+   25,
+   23,
+   20,
+   19,
+   20,
+   22,
+   25,
+   27,
+   28,
+   28
+  ],
+  "rain": [
+   17,
+   14,
+   12,
+   5,
+   2,
+   1,
+   0,
+   1,
+   1,
+   4,
+   8,
+   13
+  ],
+  "blurb": "Salta la Linda: centro colonial, peñas de folclore, empanadas e estradas para Cafayate e Cachi.",
+  "risk": [],
+  "iata": "SLA",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "salta salta la linda salta e jujuy",
+  "guide": {
+   "sobre": "Salta é a capital colonial do noroeste argentino, com igrejas coloridas, praças arborizadas e peñas de folclore com música ao vivo. É a base para as estradas espetaculares até Cafayate, Cachi e a Quebrada de las Conchas.",
+   "fazer": [
+    "Plaza 9 de Julio, Catedral e Igreja de São Francisco: o centro colonial",
+    "Museu de Arqueologia de Alta Montanha (MAAM): as múmias incas de Llullaillaco",
+    "Teleférico ao Cerro San Bernardo: vista da cidade",
+    "Quebrada de las Conchas e Cafayate: bate-volta por formações vermelhas e vinícolas de Torrontés",
+    "Peñas da Calle Balcarce: folclore, vinho e empanadas à noite"
+   ],
+   "comer": [
+    "Empanadas salteñas: pequenas, de carne cortada à faca, assadas no forno de barro",
+    "Locro: guisado de milho, feijão e carnes",
+    "Humita: pasta de milho cozida na palha"
+   ],
+   "dias": "3 a 4 dias: um no centro, um em Cafayate (ou dormir lá), um em Cachi; Jujuy a 2 h para seguir.",
+   "base": "Centro histórico, perto da Plaza 9 de Julio.",
+   "mover": "Voo a Salta via Buenos Aires; carro alugado é o melhor para as estradas; tours de van também saem diariamente.",
+   "moeda": "Peso argentino (ARS)",
+   "lingua": "Espanhol; inglês pouco falado fora de hotéis.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Câmbio: pague com cartão estrangeiro (cotação próxima do paralelo) ou leve euros/dólares. A Ruta 40 até Cachi tem trechos de terra: vá com calma.",
+   "wiki": [
+    "Salta"
+   ]
+  }
+ },
+ {
+  "name": "Jujuy",
+  "country": "Argentina",
+  "lat": -23.74,
+  "lon": -65.5,
+  "fh": 17,
+  "tags": "no",
+  "hi": [
+   26,
+   25,
+   25,
+   24,
+   22,
+   20,
+   20,
+   22,
+   24,
+   26,
+   27,
+   27
+  ],
+  "rain": [
+   12,
+   10,
+   8,
+   2,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   4,
+   8
+  ],
+  "blurb": "Quebrada de Humahuaca: Cerro de los Siete Colores, vilas de adobe, Salinas Grandes e Serranía de Hornocal.",
+  "risk": [],
+  "iata": "JUJ",
+  "price": 1050,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "jujuy quebrada de humahuaca purmamarca tilcara humahuaca hornocal salinas grandes",
+  "guide": {
+   "sobre": "A província de Jujuy tem a Quebrada de Humahuaca, um vale de montanhas coloridas tombado pela Unesco, com vilarejos de adobe e cultura andina. É paisagem de altitude, com salinas e a Serranía de Hornocal de 14 cores.",
+   "fazer": [
+    "Purmamarca: Cerro de los Siete Colores e Paseo de los Colorados",
+    "Salinas Grandes: deserto de sal a 3.400 m, pela Cuesta de Lipán",
+    "Tilcara: Pucará pré-hispânico e Garganta del Diablo",
+    "Serranía de Hornocal: montanha de 14 cores a 4.350 m, perto de Humahuaca",
+    "Humahuaca: vila andina com o Monumento à Independência"
+   ],
+   "comer": [
+    "Cabrito e lhama: carnes andinas em guisado ou grelhadas",
+    "Tamales e humitas: milho cozido na palha",
+    "Api e anchi: bebidas e doces de milho"
+   ],
+   "dias": "3 a 4 dias: base em Purmamarca ou Tilcara, um dia para Salinas Grandes, um para Hornocal e Humahuaca.",
+   "base": "Purmamarca (paisagem) ou Tilcara (mais estrutura e restaurantes).",
+   "mover": "Voo a Jujuy (JUJ) ou Salta (2 h de estrada); carro alugado é ideal; ônibus ligam as vilas.",
+   "moeda": "Peso argentino (ARS)",
+   "lingua": "Espanhol; inglês pouco falado fora de hotéis.",
+   "fuso": -4.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "A altitude passa de 4.000 m em Lipán e Hornocal: suba devagar e masque folha de coca como os locais. Pagar com cartão estrangeiro dá câmbio melhor.",
+   "wiki": [
+    "Quebrada de Humahuaca",
+    "Purmamarca"
+   ]
+  }
+ },
+ {
+  "name": "Punta del Este",
+  "country": "Uruguai",
+  "lat": -34.96,
+  "lon": -54.94,
+  "fh": 14.5,
+  "tags": "p",
+  "hi": [
+   26,
+   26,
+   24,
+   21,
+   18,
+   15,
+   14,
+   15,
+   17,
+   19,
+   22,
+   25
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   8,
+   7,
+   6
+  ],
+  "blurb": "Balneário mais chique da América do Sul: La Mano, Casapueblo, José Ignacio e verão de praia e festa.",
+  "risk": [],
+  "iata": "MVD",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "punta del este punta punta del este e rocha",
+  "guide": {
+   "sobre": "Punta del Este é uma península entre o Rio da Prata e o Atlântico, com a praia Mansa de um lado e a Brava do outro. Em janeiro vira o ponto de encontro de argentinos e brasileiros, com festas, restaurantes e vilas chiques como José Ignacio.",
+   "fazer": [
+    "La Mano (Los Dedos): escultura na Praia Brava",
+    "Casapueblo: obra-casa de Carlos Páez Vilaró, ao pôr do sol",
+    "Ilha de Lobos ou Gorriti: barco para ver lobos-marinhos",
+    "José Ignacio: vila chique com farol e restaurantes na areia",
+    "Puerto de Punta: leões-marinhos e peixarias no píer"
+   ],
+   "comer": [
+    "Chivito: sanduíche nacional",
+    "Parrilla: asado no fogo de lenha",
+    "Pescado fresco: corvina e brótola no porto"
+   ],
+   "dias": "3 a 4 dias: um na península, um em Casapueblo, um em José Ignacio; a costa de Rocha a 1h30.",
+   "base": "Península ou Praia Brava; La Barra e José Ignacio para algo mais sofisticado.",
+   "mover": "De Montevidéu, 1h30 de carro ou ônibus COT; carro ajuda para La Barra e José Ignacio.",
+   "moeda": "Peso uruguaio (UYU)",
+   "lingua": "Espanhol; inglês razoável em hotéis e restaurantes turísticos.",
+   "fuso": -4.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Janeiro é muito caro e lotado; dezembro e março têm clima bom e metade do preço. De maio a setembro muita coisa fecha.",
+   "wiki": [
+    "Punta del Este"
+   ]
+  }
+ },
+ {
+  "name": "Costa de Rocha",
+  "country": "Uruguai",
+  "lat": -34.4,
+  "lon": -53.79,
+  "fh": 14.5,
+  "tags": "pno",
+  "hi": [
+   26,
+   26,
+   24,
+   21,
+   18,
+   15,
+   14,
+   15,
+   17,
+   19,
+   22,
+   25
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   8,
+   7,
+   6
+  ],
+  "blurb": "Cabo Polonio sem eletricidade, Punta del Diablo e La Pedrera: costa selvagem de dunas, faróis e leões-marinhos.",
+  "risk": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "iata": "MVD",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "rocha costa de rocha cabo polonio punta del diablo la paloma la pedrera",
+  "guide": {
+   "sobre": "A costa do departamento de Rocha é o lado rústico do Uruguai, com vilas de pescadores, dunas e praias quase vazias. Cabo Polonio, sem eletricidade da rede nem estradas, tem uma colônia de leões-marinhos ao pé do farol.",
+   "fazer": [
+    "Cabo Polonio: caminhão 4x4 pelas dunas até a vila, farol e leões-marinhos",
+    "Punta del Diablo: vila de surfe e cabanas de pescador",
+    "Parque Nacional Santa Teresa: fortaleza e bosques à beira-mar",
+    "La Pedrera e La Paloma: praias de surfe e pôr do sol",
+    "Laguna de Rocha: aves e flamingos na lagoa costeira"
+   ],
+   "comer": [
+    "Buñuelos de algas: bolinhos de alga, de Punta del Diablo",
+    "Pescado frito: corvina na barraca",
+    "Chivito: o sanduíche de sempre"
+   ],
+   "dias": "3 a 4 dias: uma noite em Cabo Polonio e as outras em Punta del Diablo ou La Pedrera.",
+   "base": "Punta del Diablo ou La Pedrera; uma noite em Cabo Polonio, em pousada simples.",
+   "mover": "De Montevidéu, 3h30 a 4 h de carro ou ônibus pela Ruta 9; Cabo Polonio só com os caminhões autorizados desde a entrada do parque.",
+   "moeda": "Peso uruguaio (UYU)",
+   "lingua": "Espanhol; inglês razoável em hotéis e restaurantes turísticos.",
+   "fuso": -4.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Fora de dezembro a março as vilas ficam quase vazias e muitas pousadas fecham. Em Cabo Polonio leve lanterna e dinheiro em espécie.",
+   "wiki": [
+    "Cabo Polonio",
+    "Punta del Diablo"
+   ]
+  }
+ },
+ {
+  "name": "Perth",
+  "country": "Austrália",
+  "lat": -31.95,
+  "lon": 115.86,
+  "fh": 20,
+  "tags": "cp",
+  "hi": [
+   31,
+   32,
+   30,
+   26,
+   22,
+   19,
+   18,
+   19,
+   20,
+   23,
+   27,
+   29
+  ],
+  "rain": [
+   1,
+   1,
+   2,
+   5,
+   9,
+   13,
+   15,
+   14,
+   11,
+   7,
+   4,
+   2
+  ],
+  "blurb": "Cidade ensolarada do oeste australiano: praias de Cottesloe, Fremantle e quokkas em Rottnest Island.",
+  "risk": [],
+  "iata": "PER",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "perth perth e margaret river",
+  "guide": {
+   "sobre": "Perth é a capital da Austrália Ocidental, uma das cidades mais isoladas do mundo, com sol quase o ano todo, rio largo e praias de surfe. Fremantle e a ilha de Rottnest, com os quokkas, ficam a poucos minutos.",
+   "fazer": [
+    "Rottnest Island: bicicleta, baías de snorkel e selfie com quokka",
+    "Fremantle: mercado, prisão histórica e cervejarias",
+    "Kings Park: parque enorme com vista da cidade e do rio",
+    "Cottesloe Beach: praia e pôr do sol no Índico",
+    "Pinnacles: bate-volta às colunas de pedra no deserto de Nambung"
+   ],
+   "comer": [
+    "Lagosta-rock (western rock lobster): especialidade local",
+    "Fish and chips: em Fremantle",
+    "Vinhos de Swan Valley: degustação a 30 min"
+   ],
+   "dias": "3 a 4 dias: um em Fremantle, um em Rottnest, um em Kings Park e praias, um em Pinnacles.",
+   "base": "Northbridge ou CBD para ficar central; Fremantle ou Cottesloe para praia.",
+   "mover": "Transporte público bom (Transperth); ferry a Rottnest saindo de Fremantle; carro para Pinnacles e Margaret River.",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 6.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Há voo direto Perth-Europa (Londres, Paris, Roma), o caminho mais curto à Austrália. Peça o eTA/eVisitor antes.",
+   "wiki": [
+    "Perth"
+   ]
+  }
+ },
+ {
+  "name": "Margaret River",
+  "country": "Austrália",
+  "lat": -33.95,
+  "lon": 115.07,
+  "fh": 20,
+  "tags": "pno",
+  "hi": [
+   27,
+   28,
+   26,
+   23,
+   20,
+   17,
+   16,
+   17,
+   18,
+   20,
+   23,
+   25
+  ],
+  "rain": [
+   3,
+   3,
+   5,
+   10,
+   15,
+   19,
+   21,
+   19,
+   15,
+   11,
+   7,
+   4
+  ],
+  "blurb": "Vinícolas de primeira, ondas de surfe, cavernas e florestas de karri no sudoeste da Austrália.",
+  "risk": [],
+  "iata": "PER",
+  "price": 1000,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "margaret river",
+  "guide": {
+   "sobre": "Margaret River é uma região de vinho a 3 h de Perth, com vinícolas de nível mundial, praias de surfe e florestas de árvores gigantes. Também tem cavernas de calcário e observação de baleias.",
+   "fazer": [
+    "Vinícolas Leeuwin Estate, Vasse Felix e Cullen: degustação e almoço",
+    "Surfers Point e Prevelly: ondas de nível mundial",
+    "Lake Cave e Mammoth Cave: cavernas de calcário",
+    "Cape Leeuwin: farol onde se encontram o Índico e o Antártico",
+    "Busselton Jetty: píer de 1,8 km com observatório submarino"
+   ],
+   "comer": [
+    "Chardonnay e Cabernet: os vinhos da região",
+    "Ostras e marron: lagostim de água doce local",
+    "Chocolate e queijo: na Margaret River Chocolate Factory e queijarias"
+   ],
+   "dias": "3 dias: um de vinícolas, um de praias e cavernas, um em Cape Leeuwin e Busselton.",
+   "base": "Cidade de Margaret River ou vinícolas com hospedagem; Prevelly para praia.",
+   "mover": "Voo a Perth e 3 h de carro; carro é indispensável (ou tour de vinícolas com motorista).",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 6.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Não beba e dirija: a fiscalização é rígida; contrate tour de vinícolas. Baleias passam de junho a dezembro.",
+   "wiki": [
+    "Margaret River (Austrália Ocidental)"
+   ]
+  }
+ },
+ {
+  "name": "Byron Bay",
+  "country": "Austrália",
+  "lat": -28.64,
+  "lon": 153.61,
+  "fh": 24,
+  "tags": "pn",
+  "hi": [
+   28,
+   28,
+   27,
+   25,
+   23,
+   21,
+   20,
+   21,
+   23,
+   25,
+   26,
+   27
+  ],
+  "rain": [
+   13,
+   14,
+   16,
+   14,
+   13,
+   10,
+   8,
+   7,
+   7,
+   9,
+   10,
+   12
+  ],
+  "blurb": "Vila de surfe alternativa no extremo leste da Austrália: farol, golfinhos e floresta tropical do interior.",
+  "risk": [],
+  "iata": "OOL",
+  "price": 1050,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "byron bay byron byron bay e gold coast",
+  "guide": {
+   "sobre": "Byron Bay é uma vila de praia descontraída com farol no ponto mais a leste da Austrália continental, ondas para todos os níveis e cultura de bem-estar. O interior tem floresta tropical e cachoeiras.",
+   "fazer": [
+    "Cape Byron Lighthouse: caminhada ao farol, golfinhos e baleias (jun-out)",
+    "The Pass e Wategos: surfe de longboard e praia",
+    "Caiaque com golfinhos na baía",
+    "Minyon Falls e Nightcap National Park: floresta tropical e cachoeira",
+    "Bangalow e Mullumbimby: vilas e mercados de produtores"
+   ],
+   "comer": [
+    "Açaí bowl e brunch: cultura de café local",
+    "Peixe e chips de praia: com peixe do dia",
+    "Macadâmia: plantações da região"
+   ],
+   "dias": "3 a 4 dias: praia e farol, um de interior, um de caiaque ou surfe.",
+   "base": "Centro de Byron para tudo a pé; Suffolk Park para algo mais calmo.",
+   "mover": "Voo a Gold Coast (OOL, 50 min de carro) ou Ballina (30 min); carro para o interior.",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "A acomodação é cara e lota em dezembro e janeiro e no Bluesfest (Páscoa). Nade só entre as bandeiras vermelha e amarela.",
+   "wiki": [
+    "Byron Bay"
+   ]
+  }
+ },
+ {
+  "name": "Gold Coast",
+  "country": "Austrália",
+  "lat": -28.02,
+  "lon": 153.43,
+  "fh": 24,
+  "tags": "pc",
+  "hi": [
+   29,
+   29,
+   28,
+   26,
+   24,
+   21,
+   21,
+   22,
+   24,
+   25,
+   27,
+   28
+  ],
+  "rain": [
+   12,
+   13,
+   14,
+   12,
+   11,
+   8,
+   7,
+   6,
+   7,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Praias de surfe com arranha-céus, parques temáticos e florestas de Lamington no interior de Queensland.",
+  "risk": [],
+  "iata": "OOL",
+  "price": 1050,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "gold coast surfers paradise",
+  "guide": {
+   "sobre": "Gold Coast é uma faixa de 60 km de praias de surfe com prédios altos, parques temáticos e vida noturna em Surfers Paradise. A 1 h para o interior estão as florestas tropicais Gondwana de Lamington e Springbrook.",
+   "fazer": [
+    "Surfers Paradise e SkyPoint: praia e mirante no 77º andar",
+    "Burleigh Heads: praia de surfe e parque no promontório",
+    "Lamington National Park: trilhas de floresta tropical e O'Reilly's",
+    "Springbrook: Natural Bridge com vaga-lumes à noite",
+    "Parques temáticos: Movie World, Sea World e Dreamworld"
+   ],
+   "comer": [
+    "Moreton Bay bug: lagostim local",
+    "Peixe e camarão na brasa: em Burleigh",
+    "Café e brunch: em Burleigh e Miami"
+   ],
+   "dias": "3 a 4 dias: praias, um dia de floresta, um de parque ou Byron Bay.",
+   "base": "Broadbeach ou Burleigh Heads, mais tranquilos que Surfers Paradise.",
+   "mover": "Aeroporto OOL em Coolangatta; bonde G:link pela costa; carro para o interior.",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 8.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Nade só entre bandeiras com salva-vidas. Queensland não tem horário de verão, diferente da vizinha Byron Bay.",
+   "wiki": [
+    "Gold Coast"
+   ]
+  }
+ },
+ {
+  "name": "Adelaide",
+  "country": "Austrália",
+  "lat": -34.93,
+  "lon": 138.6,
+  "fh": 23,
+  "tags": "c",
+  "hi": [
+   29,
+   29,
+   26,
+   23,
+   19,
+   16,
+   15,
+   17,
+   19,
+   22,
+   25,
+   27
+  ],
+  "rain": [
+   3,
+   3,
+   4,
+   6,
+   9,
+   11,
+   12,
+   12,
+   9,
+   7,
+   5,
+   5
+  ],
+  "blurb": "Cidade dos festivais e do vinho: Barossa e Adelaide Hills a minutos, Central Market e praia de Glenelg.",
+  "risk": [],
+  "iata": "ADL",
+  "price": 1050,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "adelaide adelaide e kangaroo island",
+  "guide": {
+   "sobre": "Adelaide é uma cidade planejada e tranquila, cercada de parques, com o melhor acesso a regiões vinícolas da Austrália: Barossa, McLaren Vale e Adelaide Hills. Tem vida cultural forte, com o Fringe em fevereiro e março.",
+   "fazer": [
+    "Barossa Valley: vinícolas de Shiraz como Penfolds e Seppeltsfield",
+    "Adelaide Central Market: mercado coberto de produtores",
+    "Glenelg: bonde até a praia",
+    "McLaren Vale e d'Arenberg Cube: vinícola com edifício de cubo",
+    "Cleland Wildlife Park: coalas e cangurus em Adelaide Hills"
+   ],
+   "comer": [
+    "Pie floater: torta de carne em sopa de ervilha",
+    "Vinhos Shiraz de Barossa",
+    "Frutos do mar de Port Lincoln: ostras e atum"
+   ],
+   "dias": "3 dias: um na cidade e mercado, um em Barossa, um em McLaren Vale ou Hills.",
+   "base": "CBD perto da Rundle Street ou North Adelaide.",
+   "mover": "Bonde gratuito no centro; tours ou carro para as vinícolas; Kangaroo Island a 2 h de carro e ferry.",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 8.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Fevereiro e março são de festivais (Fringe, WOMADelaide) e lotam a cidade. O calor de janeiro passa de 40 °C em ondas.",
+   "wiki": [
+    "Adelaide"
+   ]
+  }
+ },
+ {
+  "name": "Kangaroo Island",
+  "country": "Austrália",
+  "lat": -35.8,
+  "lon": 137.2,
+  "fh": 24,
+  "tags": "pno",
+  "hi": [
+   25,
+   25,
+   24,
+   21,
+   18,
+   16,
+   15,
+   16,
+   17,
+   19,
+   21,
+   23
+  ],
+  "rain": [
+   4,
+   4,
+   5,
+   8,
+   12,
+   15,
+   17,
+   16,
+   12,
+   9,
+   6,
+   5
+  ],
+  "blurb": "Zoológico sem grades na costa sul australiana: cangurus, coalas, leões-marinhos e Remarkable Rocks.",
+  "risk": [],
+  "iata": "KGC",
+  "price": 1250,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "kangaroo island ilha dos cangurus ki",
+  "guide": {
+   "sobre": "Kangaroo Island é a terceira maior ilha da Austrália, com um terço da área em parques, onde se veem cangurus, coalas, equidnas e leões-marinhos na natureza. Tem praias de água transparente e produção de mel e gin.",
+   "fazer": [
+    "Seal Bay: caminhada entre leões-marinhos australianos na praia",
+    "Remarkable Rocks e Admirals Arch: rochas esculpidas e focas no Flinders Chase",
+    "Hanson Bay: coalas nas árvores ao entardecer",
+    "Stokes Bay e Vivonne Bay: praias de água cristalina",
+    "Kangaroo Island Spirits e Island Beehive: gin artesanal e mel de abelha liguriana"
+   ],
+   "comer": [
+    "Ostras e marron: frutos do mar da ilha",
+    "Mel de abelha liguriana: raça pura da ilha",
+    "Cordeiro de Kangaroo Island: na brasa"
+   ],
+   "dias": "3 dias: um no oeste (Flinders Chase), um em Seal Bay e praias do sul, um no norte.",
+   "base": "Kingscote ou Penneshaw; lodges no oeste perto do Flinders Chase.",
+   "mover": "Voo de Adelaide a Kingscote (30 min) ou carro até Cape Jervis (2 h) e ferry SeaLink (45 min); carro é indispensável na ilha.",
+   "moeda": "Dólar australiano (AUD)",
+   "lingua": "Inglês.",
+   "fuso": 8.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Evite dirigir ao anoitecer: muitos animais na estrada. Reserve o ferry com carro antes no verão.",
+   "wiki": [
+    "Ilha Kangaroo"
+   ]
+  }
+ },
+ {
+  "name": "Auckland",
+  "country": "Nova Zelândia",
+  "lat": -36.85,
+  "lon": 174.76,
+  "fh": 25,
+  "tags": "cp",
+  "hi": [
+   24,
+   24,
+   23,
+   20,
+   18,
+   15,
+   14,
+   15,
+   16,
+   18,
+   20,
+   22
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   11,
+   13,
+   15,
+   16,
+   15,
+   12,
+   12,
+   10,
+   9
+  ],
+  "blurb": "Cidade das velas entre dois portos: Sky Tower, vulcões urbanos, Waiheke e as praias de areia preta de Piha.",
+  "risk": [],
+  "iata": "AKL",
+  "price": 1200,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "auckland auckland e rotorua tamaki makaurau",
+  "guide": {
+   "sobre": "Auckland é a maior cidade da Nova Zelândia, construída sobre dezenas de cones vulcânicos entre dois portos. A meia hora de ferry ou carro há ilhas de vinho, praias de surfe de areia preta e florestas.",
+   "fazer": [
+    "Waiheke Island: ferry de 40 min a vinícolas e praias",
+    "Mount Eden e One Tree Hill: vulcões com vista da cidade",
+    "Piha e Waitākere Ranges: praia de areia preta e trilhas de floresta",
+    "Sky Tower e Viaduct Harbour: mirante e marina",
+    "Auckland Museum: cultura maori e do Pacífico"
+   ],
+   "comer": [
+    "Green-lipped mussels: mexilhões gigantes de casca verde",
+    "Hāngi: comida maori cozida em forno de terra",
+    "Pavlova: merengue com creme e frutas"
+   ],
+   "dias": "3 dias: um na cidade e vulcões, um em Waiheke, um em Piha; Rotorua a 3 h.",
+   "base": "CBD, Ponsonby ou Viaduct.",
+   "mover": "Ônibus e ferries da Auckland Transport; carro para Piha e o resto da Ilha Norte.",
+   "moeda": "Dólar neozelandês (NZD)",
+   "lingua": "Inglês e maori.",
+   "fuso": 11,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Peça a NZeTA online antes da viagem e declare alimentos na chegada: a biossegurança é rígida. O tempo muda rápido: leve casaco impermeável.",
+   "wiki": [
+    "Auckland"
+   ]
+  }
+ },
+ {
+  "name": "Rotorua",
+  "country": "Nova Zelândia",
+  "lat": -38.14,
+  "lon": 176.25,
+  "fh": 26,
+  "tags": "no",
+  "hi": [
+   24,
+   24,
+   22,
+   19,
+   16,
+   13,
+   12,
+   13,
+   15,
+   17,
+   20,
+   22
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   9,
+   11,
+   13,
+   13,
+   13,
+   11,
+   11,
+   10,
+   10
+  ],
+  "blurb": "Gêiseres, lama fervente e cultura maori, com Hobbiton e as grutas de Waitomo por perto.",
+  "risk": [],
+  "iata": "ROT",
+  "price": 1250,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "rotorua hobbiton waitomo",
+  "guide": {
+   "sobre": "Rotorua fica sobre uma área geotérmica ativa, com gêiseres, piscinas coloridas e lama fervente, e é o centro da cultura maori na Nova Zelândia. Hobbiton e as grutas de vaga-lumes de Waitomo estão a 1h ou 2h.",
+   "fazer": [
+    "Te Puia: gêiser Pōhutu e escola de escultura maori",
+    "Wai-O-Tapu: piscina Champagne Pool e Lady Knox Geyser",
+    "Noite cultural maori em Tamaki ou Mitai: hāngi e haka",
+    "Hobbiton: o set do Condado, em Matamata (1 h)",
+    "Grutas de Waitomo: barco sob vaga-lumes (2 h)"
+   ],
+   "comer": [
+    "Hāngi: carnes e legumes cozidos em vapor geotérmico",
+    "Kūmara: batata-doce maori",
+    "Fish and chips: com peixe local"
+   ],
+   "dias": "3 dias: um de parques geotérmicos, um em Hobbiton, um em Waitomo; à noite, cultura maori.",
+   "base": "Centro de Rotorua, perto do lago; muitos hotéis têm piscina termal.",
+   "mover": "Voo a Rotorua via Auckland ou 3 h de carro de Auckland; carro é o melhor para Hobbiton e Waitomo.",
+   "moeda": "Dólar neozelandês (NZD)",
+   "lingua": "Inglês e maori.",
+   "fuso": 11,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A cidade tem cheiro de enxofre, que passa em um dia. Reserve Hobbiton com antecedência.",
+   "wiki": [
+    "Rotorua"
+   ]
+  }
+ },
+ {
+  "name": "Wellington",
+  "country": "Nova Zelândia",
+  "lat": -41.29,
+  "lon": 174.78,
+  "fh": 26,
+  "tags": "c",
+  "hi": [
+   21,
+   21,
+   20,
+   17,
+   15,
+   13,
+   12,
+   13,
+   14,
+   16,
+   17,
+   19
+  ],
+  "rain": [
+   8,
+   7,
+   9,
+   10,
+   12,
+   13,
+   13,
+   12,
+   11,
+   11,
+   10,
+   9
+  ],
+  "blurb": "Capital ventosa e criativa: museu Te Papa, cafés, cervejarias, Weta Workshop e porto entre morros.",
+  "risk": [],
+  "iata": "WLG",
+  "price": 1250,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "wellington wellington e marlborough te whanganui a tara",
+  "guide": {
+   "sobre": "Wellington é a capital da Nova Zelândia, compacta e montanhosa em volta de um porto, com a melhor cena de café, cerveja artesanal e cinema do país. É também o ponto de partida do ferry para a Ilha Sul.",
+   "fazer": [
+    "Te Papa: museu nacional gratuito de história, natureza e cultura maori",
+    "Cable Car e Jardim Botânico: subida e descida a pé com vista",
+    "Weta Workshop: oficina dos efeitos de O Senhor dos Anéis",
+    "Mount Victoria: mirante e locações de filmagem",
+    "Zealandia: santuário de aves nativas dentro da cidade"
+   ],
+   "comer": [
+    "Flat white: o café da cidade, em Cuba Street",
+    "Cerveja artesanal: Garage Project e cervejarias de Cuba",
+    "Green-lipped mussels: mexilhões de Marlborough"
+   ],
+   "dias": "2 a 3 dias: um de Te Papa e centro, um de Weta e Mount Victoria, um de Zealandia; ferry para Marlborough.",
+   "base": "Te Aro e Cuba Street, ou Waterfront.",
+   "mover": "A pé no centro; ônibus Metlink; ferry Interislander ou Bluebridge para Picton.",
+   "moeda": "Dólar neozelandês (NZD)",
+   "lingua": "Inglês e maori.",
+   "fuso": 11,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O vento é forte o ano todo; leve corta-vento. Reserve o ferry para a Ilha Sul com antecedência no verão.",
+   "wiki": [
+    "Wellington"
+   ]
+  }
+ },
+ {
+  "name": "Marlborough",
+  "country": "Nova Zelândia",
+  "lat": -41.51,
+  "lon": 173.96,
+  "fh": 27,
+  "tags": "no",
+  "hi": [
+   24,
+   24,
+   22,
+   19,
+   16,
+   13,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "rain": [
+   5,
+   5,
+   6,
+   6,
+   7,
+   8,
+   8,
+   8,
+   7,
+   7,
+   6,
+   6
+  ],
+  "blurb": "Terra do Sauvignon Blanc e dos Marlborough Sounds: vinícolas, Queen Charlotte Track e golfinhos.",
+  "risk": [],
+  "iata": "BHE",
+  "price": 1300,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "marlborough blenheim picton marlborough sounds queen charlotte",
+  "guide": {
+   "sobre": "Marlborough, no norte da Ilha Sul, é a maior região vinícola da Nova Zelândia, famosa pelo Sauvignon Blanc, e tem os Marlborough Sounds, vales afogados cheios de enseadas. Blenheim e Picton são as bases.",
+   "fazer": [
+    "Vinícolas Cloudy Bay, Allan Scott e Saint Clair: degustação de bicicleta",
+    "Queen Charlotte Track: trilha de 1 a 5 dias pelos fiordes",
+    "Cruzeiro do correio (Pelorus Mail Boat) pelos Sounds",
+    "Nado e passeio com golfinhos em Picton",
+    "Omaka Aviation Heritage Centre: aviões da Primeira Guerra"
+   ],
+   "comer": [
+    "Green-lipped mussels: de Havelock, a capital do mexilhão",
+    "Sauvignon Blanc: o vinho de Marlborough",
+    "Salmão de King: criado nos Sounds"
+   ],
+   "dias": "3 a 4 dias: um ou dois de vinícolas, um ou dois nos Sounds.",
+   "base": "Blenheim para vinícolas; Picton ou lodges nos Sounds para natureza.",
+   "mover": "Voo a Blenheim via Auckland ou Wellington, ou ferry de Wellington a Picton (3h30); carro para tudo.",
+   "moeda": "Dólar neozelandês (NZD)",
+   "lingua": "Inglês e maori.",
+   "fuso": 11,
+   "custo": 3,
+   "schengen": false,
+   "dica": "A colheita (março e abril) é a época mais bonita das vinícolas. Para a Queen Charlotte, barcos levam a bagagem entre os lodges.",
+   "wiki": [
+    "Marlborough (Nova Zelândia)"
+   ]
+  }
+ }
+]

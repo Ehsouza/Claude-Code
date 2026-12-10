@@ -1,0 +1,319 @@
+{
+ "split": [
+  {
+   "old": "Cartagena e Medellín",
+   "primary": "Cartagena das Índias",
+   "parts": [
+    "Cartagena das Índias",
+    "Medellín"
+   ]
+  },
+  {
+   "old": "Bora Bora e Moorea",
+   "primary": "Bora Bora",
+   "parts": [
+    "Bora Bora",
+    "Moorea"
+   ]
+  },
+  {
+   "old": "Montevidéu e Colonia",
+   "primary": "Montevidéu",
+   "parts": [
+    "Montevidéu",
+    "Colonia del Sacramento"
+   ]
+  },
+  {
+   "old": "Salvador e Chapada Diamantina",
+   "primary": "Salvador",
+   "parts": [
+    "Salvador",
+    "Chapada Diamantina"
+   ]
+  },
+  {
+   "old": "Ilhabela e Ubatuba",
+   "primary": "Ilhabela",
+   "parts": [
+    "Ilhabela",
+    "Ubatuba"
+   ]
+  },
+  {
+   "old": "Búzios e Arraial do Cabo",
+   "primary": "Búzios",
+   "parts": [
+    "Búzios",
+    "Arraial do Cabo"
+   ]
+  },
+  {
+   "old": "Ouro Preto e Tiradentes",
+   "primary": "Ouro Preto",
+   "parts": [
+    "Ouro Preto",
+    "Tiradentes"
+   ]
+  },
+  {
+   "old": "Serra da Canastra e Capitólio",
+   "primary": "Serra da Canastra",
+   "parts": [
+    "Serra da Canastra",
+    "Capitólio"
+   ]
+  },
+  {
+   "old": "Campos do Jordão e Monte Verde",
+   "primary": "Campos do Jordão",
+   "parts": [
+    "Campos do Jordão",
+    "Monte Verde"
+   ]
+  },
+  {
+   "old": "Brotas e Socorro",
+   "primary": "Brotas",
+   "parts": [
+    "Brotas"
+   ]
+  },
+  {
+   "old": "Balneário Camboriú e Bombinhas",
+   "primary": "Balneário Camboriú",
+   "parts": [
+    "Balneário Camboriú",
+    "Bombinhas"
+   ]
+  },
+  {
+   "old": "Fortaleza e Canoa Quebrada",
+   "primary": "Fortaleza",
+   "parts": [
+    "Fortaleza",
+    "Canoa Quebrada"
+   ]
+  },
+  {
+   "old": "Porto de Galinhas e Recife",
+   "primary": "Porto de Galinhas",
+   "parts": [
+    "Porto de Galinhas",
+    "Recife"
+   ]
+  },
+  {
+   "old": "Maragogi e São Miguel dos Milagres",
+   "primary": "Maragogi",
+   "parts": [
+    "Maragogi",
+    "São Miguel dos Milagres"
+   ]
+  },
+  {
+   "old": "Natal e Pipa",
+   "primary": "Natal",
+   "parts": [
+    "Natal",
+    "Pipa"
+   ]
+  },
+  {
+   "old": "Morro de São Paulo e Boipeba",
+   "primary": "Morro de São Paulo",
+   "parts": [
+    "Morro de São Paulo",
+    "Boipeba"
+   ]
+  },
+  {
+   "old": "Trancoso e Arraial d'Ajuda",
+   "primary": "Trancoso",
+   "parts": [
+    "Trancoso",
+    "Arraial d'Ajuda"
+   ]
+  },
+  {
+   "old": "Itacaré e Península de Maraú",
+   "primary": "Itacaré",
+   "parts": [
+    "Itacaré",
+    "Península de Maraú"
+   ]
+  },
+  {
+   "old": "Rota das Emoções e Delta do Parnaíba",
+   "primary": "Delta do Parnaíba",
+   "parts": [
+    "Delta do Parnaíba",
+    "Jericoacoara",
+    "Lençóis Maranhenses"
+   ]
+  },
+  {
+   "old": "Pantanal norte e Chapada dos Guimarães",
+   "primary": "Pantanal norte",
+   "parts": [
+    "Pantanal norte",
+    "Chapada dos Guimarães"
+   ]
+  },
+  {
+   "old": "Pirenópolis e Goiás Velho",
+   "primary": "Pirenópolis",
+   "parts": [
+    "Pirenópolis",
+    "Goiás Velho"
+   ]
+  },
+  {
+   "old": "Belém e Ilha de Marajó",
+   "primary": "Belém",
+   "parts": [
+    "Belém",
+    "Ilha de Marajó"
+   ]
+  },
+  {
+   "old": "Fakarava e Rangiroa",
+   "primary": "Fakarava",
+   "parts": [
+    "Fakarava",
+    "Rangiroa"
+   ]
+  },
+  {
+   "old": "Ningaloo e Grande Barreira",
+   "primary": "Grande Barreira",
+   "parts": [
+    "Grande Barreira",
+    "Ningaloo"
+   ]
+  },
+  {
+   "old": "Bogotá e Eixo Cafeeiro",
+   "primary": "Bogotá",
+   "parts": [
+    "Bogotá",
+    "Eixo Cafeeiro"
+   ]
+  },
+  {
+   "old": "San Andrés e Providencia",
+   "primary": "San Andrés",
+   "parts": [
+    "San Andrés",
+    "Providencia"
+   ]
+  },
+  {
+   "old": "Paracas e Huacachina",
+   "primary": "Paracas",
+   "parts": [
+    "Paracas",
+    "Huacachina"
+   ]
+  },
+  {
+   "old": "Sucre e Potosí",
+   "primary": "Sucre",
+   "parts": [
+    "Sucre",
+    "Potosí"
+   ]
+  },
+  {
+   "old": "Salta e Jujuy",
+   "primary": "Salta",
+   "parts": [
+    "Salta",
+    "Jujuy"
+   ]
+  },
+  {
+   "old": "Punta del Este e Rocha",
+   "primary": "Punta del Este",
+   "parts": [
+    "Punta del Este",
+    "Costa de Rocha"
+   ]
+  },
+  {
+   "old": "Perth e Margaret River",
+   "primary": "Perth",
+   "parts": [
+    "Perth",
+    "Margaret River"
+   ]
+  },
+  {
+   "old": "Byron Bay e Gold Coast",
+   "primary": "Byron Bay",
+   "parts": [
+    "Byron Bay",
+    "Gold Coast"
+   ]
+  },
+  {
+   "old": "Adelaide e Kangaroo Island",
+   "primary": "Adelaide",
+   "parts": [
+    "Adelaide",
+    "Kangaroo Island"
+   ]
+  },
+  {
+   "old": "Auckland e Rotorua",
+   "primary": "Auckland",
+   "parts": [
+    "Auckland",
+    "Rotorua"
+   ]
+  },
+  {
+   "old": "Wellington e Marlborough",
+   "primary": "Wellington",
+   "parts": [
+    "Wellington",
+    "Marlborough"
+   ]
+  }
+ ],
+ "keep": [
+  "Cusco e Machu Picchu",
+  "Melbourne e Great Ocean Road",
+  "Paraty e Trindade",
+  "Ilha Grande e Angra",
+  "Petrópolis e Serra dos Órgãos",
+  "Belo Horizonte e Inhotim",
+  "Vitória e Guarapari",
+  "Laje de Santos e Guarujá",
+  "Gramado e Canela",
+  "Serra Gaúcha e Bento Gonçalves",
+  "Curitiba e Morretes",
+  "Garopaba e Praia do Rosa",
+  "Urubici e Serra Catarinense",
+  "Vila Velha e Campos Gerais",
+  "Cânion Guartelá e Tibagi",
+  "Superagui e Guaraqueçaba",
+  "Abrolhos e Caravelas",
+  "Aracaju e Cânion do Xingó",
+  "Manaus e Amazônia",
+  "Santa Marta e Tayrona",
+  "Leticia e Amazônia colombiana",
+  "Quito e Andes equatorianos",
+  "Cuenca e Sul do Equador",
+  "Arequipa e Colca",
+  "Huaraz e Cordilheira Branca",
+  "La Paz e Yungas",
+  "Valparaíso e vinhedos",
+  "Pucón e Lagos chilenos",
+  "Mendoza e Vale de Uco",
+  "Córdoba e Serras",
+  "Uluru e Outback",
+  "Darwin e Kakadu",
+  "Abel Tasman e Nelson"
+ ]
+}

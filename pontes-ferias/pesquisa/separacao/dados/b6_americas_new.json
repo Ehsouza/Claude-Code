@@ -1,0 +1,3169 @@
+[
+ {
+  "name": "Miami",
+  "country": "Estados Unidos",
+  "lat": 25.77,
+  "lon": -80.19,
+  "fh": 10,
+  "tags": "pc",
+  "hi": [
+   24,
+   25,
+   26,
+   28,
+   30,
+   31,
+   32,
+   32,
+   31,
+   29,
+   27,
+   25
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   5,
+   8,
+   15,
+   14,
+   16,
+   16,
+   11,
+   7,
+   6
+  ],
+  "blurb": "Art déco e praia em South Beach, murais de Wynwood, Little Havana e os Everglades a 1 hora.",
+  "risk": [
+   8,
+   9,
+   10
+  ],
+  "iata": "MIA",
+  "price": 500,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "miami beach south beach miami e florida keys",
+  "guide": {
+   "sobre": "Miami é uma cidade latina à beira do Atlântico, com praia urbana, prédios art déco e vida noturna forte. Em volta ficam os Everglades, um pântano enorme de jacarés e manguezais, bom para um dia fora.",
+   "fazer": [
+    "South Beach: Ocean Drive, prédios art déco e a praia de Lummus Park",
+    "Wynwood Walls: murais de grafite, galerias e cervejarias",
+    "Little Havana: Calle Ocho, café cubano e dominó no Máximo Gómez Park",
+    "Everglades: passeio de airboat e trilha de jacarés no Shark Valley",
+    "Vizcaya e Coconut Grove: palacete italiano com jardins sobre a baía"
+   ],
+   "comer": [
+    "Sanduíche cubano: pernil, presunto, queijo e picles prensados, no Versailles",
+    "Stone crab: patas de caranguejo com molho de mostarda, de outubro a maio, no Joe's",
+    "Croquetas e cafecito: lanche cubano de balcão em qualquer ventanita"
+   ],
+   "dias": "4 a 5 dias: 2 em Miami Beach, 1 entre Wynwood e Little Havana, 1 nos Everglades e 1 em Coconut Grove ou Key Biscayne.",
+   "base": "South Beach para praia e noite; Brickell ou Downtown para ficar mais central e um pouco mais barato.",
+   "mover": "Uber e o trolley gratuito de Miami Beach; Metromover gratuito no centro; carro só para os Everglades.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês e espanhol em toda parte.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "De dezembro a abril é a melhor época; agosto a outubro tem furacões e calor úmido. Europeus precisam do ESTA aprovado antes do embarque; brasileiros, do visto B1/B2.",
+   "wiki": [
+    "Miami"
+   ]
+  }
+ },
+ {
+  "name": "Key West",
+  "country": "Estados Unidos",
+  "lat": 24.56,
+  "lon": -81.78,
+  "fh": 10,
+  "tags": "pc",
+  "hi": [
+   24,
+   25,
+   26,
+   28,
+   30,
+   31,
+   32,
+   32,
+   31,
+   29,
+   27,
+   25
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   4,
+   7,
+   12,
+   12,
+   15,
+   16,
+   11,
+   7,
+   6
+  ],
+  "blurb": "O fim das Florida Keys: estrada sobre o mar, casa de Hemingway, pôr do sol em Mallory Square e snorkel.",
+  "risk": [
+   8,
+   9,
+   10
+  ],
+  "iata": "MIA",
+  "price": 500,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "florida keys islamorada cayo hueso",
+  "guide": {
+   "sobre": "Key West é a última ilha das Florida Keys, ligada ao continente pela Overseas Highway, uma estrada de pontes sobre o mar. A cidade velha tem casas de madeira, galos soltos na rua e clima relaxado de ilha do Caribe.",
+   "fazer": [
+    "Overseas Highway: a Seven Mile Bridge e paradas em Islamorada e Bahia Honda",
+    "Old Town: Duval Street, casas conch e a casa de Hemingway com seus gatos de seis dedos",
+    "Mallory Square: festa de artistas de rua no pôr do sol, todo dia",
+    "Dry Tortugas: barco ou hidroavião até o Fort Jefferson e snorkel em volta",
+    "Bahia Honda State Park: uma das melhores praias das Keys, com snorkel"
+   ],
+   "comer": [
+    "Key lime pie: torta de limão típica, no Kermit's",
+    "Conch fritters: bolinhos fritos de caramujo",
+    "Peixe do dia: hogfish ou mahi-mahi grelhado nos bares do porto"
+   ],
+   "dias": "3 a 4 dias: 1 de estrada desde Miami com paradas, 2 em Key West e 1 em Dry Tortugas.",
+   "base": "Old Town de Key West, perto da Duval Street; Islamorada para algo mais calmo no caminho.",
+   "mover": "Voo para Miami e 3h30 a 4h de carro pela Overseas Highway; dentro de Key West, bicicleta e a pé. Há voos com escala direto para Key West (EYW), bem mais caros.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês e espanhol.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O ferry Yankee Freedom para Dry Tortugas esgota semanas antes: reserve cedo. Hotéis em Key West são caros no inverno; de dezembro a abril é a melhor época, fora da temporada de furacões.",
+   "wiki": [
+    "Key West",
+    "Florida Keys"
+   ]
+  }
+ },
+ {
+  "name": "Montreal",
+  "country": "Canadá",
+  "lat": 45.5,
+  "lon": -73.57,
+  "fh": 8,
+  "tags": "c",
+  "hi": [
+   -5,
+   -3,
+   3,
+   11,
+   19,
+   24,
+   26,
+   25,
+   20,
+   13,
+   5,
+   -2
+  ],
+  "rain": [
+   13,
+   11,
+   11,
+   11,
+   12,
+   13,
+   12,
+   11,
+   12,
+   12,
+   13,
+   14
+  ],
+  "blurb": "O lado francês da América: bairros boêmios, bagels, festivais de verão e o Mont Royal no meio da cidade.",
+  "risk": [],
+  "iata": "YUL",
+  "price": 500,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "montreal montreal e quebec",
+  "guide": {
+   "sobre": "Montreal é uma cidade bilíngue e criativa, cheia de festivais, com ótima comida e bairros para caminhar. Mistura arquitetura francesa no porto antigo com escadas externas coloridas nos bairros residenciais.",
+   "fazer": [
+    "Vieux-Montréal: basílica de Notre-Dame e o porto antigo",
+    "Mont Royal: subida a pé até o mirante Kondiaronk",
+    "Plateau e Mile End: ruas de escadas externas, cafés e lojas",
+    "Marché Jean-Talon: mercado de produtores no bairro italiano",
+    "Parc Jean-Drapeau: Biosfera de Buckminster Fuller e praia no rio São Lourenço"
+   ],
+   "comer": [
+    "Poutine: batata frita com queijo coalho e molho de carne, no La Banquise",
+    "Bagel de Montreal: assado em forno a lenha na St-Viateur ou Fairmount",
+    "Smoked meat: sanduíche de carne defumada no Schwartz's"
+   ],
+   "dias": "4 a 5 dias: 1 no Vieux-Montréal, 1 no Plateau e Mile End, 1 no Mont Royal e mercados, e 1 para museus ou festival.",
+   "base": "Plateau Mont-Royal ou Vieux-Montréal.",
+   "mover": "Ônibus 747 do aeroporto, metrô e bicicleta BIXI; tudo dá para fazer sem carro.",
+   "moeda": "Dólar canadense (CAD)",
+   "lingua": "Francês; inglês fluente em toda a cidade.",
+   "fuso": -6,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Europeus precisam de eTA antes do voo; brasileiros só conseguem eTA com visto americano válido, senão precisam de visto canadense. Junho e julho têm o Festival de Jazz e o Grand Prix; o inverno chega a -20 °C.",
+   "wiki": [
+    "Montreal"
+   ]
+  }
+ },
+ {
+  "name": "Quebec",
+  "country": "Canadá",
+  "lat": 46.81,
+  "lon": -71.21,
+  "fh": 9.5,
+  "tags": "c",
+  "hi": [
+   -8,
+   -6,
+   0,
+   8,
+   17,
+   22,
+   25,
+   24,
+   18,
+   11,
+   3,
+   -5
+  ],
+  "rain": [
+   15,
+   12,
+   12,
+   12,
+   13,
+   14,
+   14,
+   13,
+   13,
+   13,
+   14,
+   16
+  ],
+  "blurb": "A única cidade murada ao norte do México: Château Frontenac, ruas de pedra e um pedaço da França no São Lourenço.",
+  "risk": [],
+  "iata": "YUL",
+  "price": 500,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "quebec city ville de quebec vieux-quebec",
+  "guide": {
+   "sobre": "A cidade de Quebec é a capital da província francófona e tem um centro histórico murado tombado pela UNESCO, sobre um penhasco no rio São Lourenço. Parece uma vila francesa, com bistrôs, ruas de pedra e muito charme no inverno.",
+   "fazer": [
+    "Vieux-Québec: Château Frontenac, muralhas e a Terrasse Dufferin",
+    "Petit Champlain: rua de lojas e o funicular entre a cidade alta e a baixa",
+    "Plaines d'Abraham e Citadelle: campo da batalha de 1759 e o forte em forma de estrela",
+    "Chute Montmorency: cachoeira mais alta que o Niágara, a 15 min",
+    "Île d'Orléans: ilha de fazendas, morangos, sidra e queijos"
+   ],
+   "comer": [
+    "Tourtière: torta de carne temperada da tradição quebequense",
+    "Tire sur la neige: xarope de bordo quente enrolado na neve",
+    "Poutine: no Chez Ashton, rede local"
+   ],
+   "dias": "3 a 4 dias: 2 na cidade velha, 1 na Chute Montmorency e Île d'Orléans, e 1 para a Côte-de-Beaupré ou o Carnaval no inverno.",
+   "base": "Dentro das muralhas do Vieux-Québec ou no bairro Saint-Roch.",
+   "mover": "Voo até Montreal e trem VIA Rail ou ônibus Orléans Express (3h); há voos com escala até Quebec (YQB). A pé na cidade; carro para os arredores.",
+   "moeda": "Dólar canadense (CAD)",
+   "lingua": "Francês; inglês menos comum que em Montreal.",
+   "fuso": -6,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O Carnaval de Quebec (fevereiro) e o Hôtel de Glace são a grande atração do inverno, a -15 °C. Europeus precisam de eTA; brasileiros, de visto ou eTA com visto americano.",
+   "wiki": [
+    "Quebec (cidade)"
+   ]
+  }
+ },
+ {
+  "name": "Antigua Guatemala",
+  "country": "Guatemala",
+  "lat": 14.56,
+  "lon": -90.73,
+  "fh": 14,
+  "tags": "cno",
+  "hi": [
+   24,
+   25,
+   27,
+   27,
+   27,
+   25,
+   25,
+   25,
+   24,
+   24,
+   24,
+   23
+  ],
+  "rain": [
+   2,
+   2,
+   3,
+   5,
+   13,
+   20,
+   18,
+   18,
+   20,
+   15,
+   6,
+   3
+  ],
+  "blurb": "Cidade colonial de ruas de pedra entre três vulcões, com subida ao Acatenango e o lago Atitlán perto.",
+  "risk": [],
+  "iata": "GUA",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "antigua la antigua antigua e tikal",
+  "guide": {
+   "sobre": "Antigua é uma cidade colonial de ruas de pedra e ruínas de igrejas derrubadas por terremotos, cercada pelos vulcões Agua, Fuego e Acatenango. É a base mais agradável da Guatemala, com ótimos cafés e o lago Atitlán a 2h30.",
+   "fazer": [
+    "Centro de Antigua: Arco de Santa Catalina, Igreja da Merced e Parque Central",
+    "Ruínas das Capuchinas e de San José: conventos destruídos pelo terremoto de 1773",
+    "Vulcão Acatenango: trilha com noite no acampamento vendo o Fuego em erupção",
+    "Cerro de la Cruz: mirante da cidade com o vulcão Agua ao fundo",
+    "Lago Atitlán: 1 ou 2 noites em San Juan La Laguna ou San Marcos, de barco entre as vilas"
+   ],
+   "comer": [
+    "Pepián: ensopado de carne com molho de sementes e pimentas",
+    "Jocón: frango em molho verde de tomatillo e coentro",
+    "Café de Antigua: fazendas como Finca Filadelfia oferecem tour e degustação"
+   ],
+   "dias": "4 a 5 dias: 2 na cidade, 2 com a subida e a noite no Acatenango, e 1 de descanso; somem 2 noites se forem a Atitlán.",
+   "base": "Centro de Antigua, dentro da grade colonial.",
+   "mover": "Shuttle ou táxi do aeroporto da Cidade da Guatemala (1h); a pé na cidade; shuttles turísticos até Atitlán.",
+   "moeda": "Quetzal (GTQ)",
+   "lingua": "Espanhol e línguas maias; inglês básico no turismo.",
+   "fuso": -7.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Vão direto do aeroporto para Antigua sem dormir na capital. A Semana Santa tem procissões e tapetes de flores, mas lota com meses de antecedência; de novembro a abril é a época seca.",
+   "wiki": [
+    "Antigua Guatemala"
+   ]
+  }
+ },
+ {
+  "name": "Tikal",
+  "country": "Guatemala",
+  "lat": 17.22,
+  "lon": -89.62,
+  "fh": 16,
+  "tags": "nco",
+  "hi": [
+   28,
+   30,
+   32,
+   34,
+   34,
+   33,
+   32,
+   32,
+   32,
+   30,
+   29,
+   28
+  ],
+  "rain": [
+   8,
+   5,
+   4,
+   3,
+   7,
+   15,
+   15,
+   15,
+   17,
+   15,
+   10,
+   9
+  ],
+  "blurb": "Pirâmides maias acima da copa da selva no Petén, com macacos-bugio, tucanos e a ilha de Flores como base.",
+  "risk": [],
+  "iata": "FRS",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "tikal flores peten",
+  "guide": {
+   "sobre": "Tikal foi uma das maiores cidades maias e hoje é um parque no meio da selva do Petén, com templos de mais de 60 m que saem acima das árvores. A ilha de Flores, no lago Petén Itzá, é uma vila colorida e a base mais cômoda.",
+   "fazer": [
+    "Templo IV: nascer do sol sobre a copa da selva",
+    "Gran Plaza: Templos I e II frente a frente e a Acrópole Norte",
+    "Mundo Perdido: pirâmide antiga e menos gente",
+    "Flores: volta da ilha a pé e pôr do sol no lago",
+    "Yaxhá: ruínas à beira de lagoa, com pôr do sol do templo 216"
+   ],
+   "comer": [
+    "Pescado blanco: peixe do lago Petén Itzá frito ou no alho",
+    "Tamales: de milho cozidos na folha de bananeira",
+    "Pepián: ensopado típico guatemalteco"
+   ],
+   "dias": "3 dias: 1 inteiro em Tikal começando antes das 6h, 1 em Yaxhá e 1 em Flores.",
+   "base": "Ilha de Flores; ou um dos hotéis dentro do parque para ver o amanhecer.",
+   "mover": "Voo da Cidade da Guatemala a Flores (FRS, 1h) e shuttle até Tikal (1h15); ônibus noturno leva 10 horas.",
+   "moeda": "Quetzal (GTQ)",
+   "lingua": "Espanhol; inglês básico.",
+   "fuso": -7.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Comprem o ingresso do nascer do sol (entrada às 4h30) e levem repelente e lanterna. De fevereiro a abril é a época mais seca; em setembro e outubro as trilhas viram lama.",
+   "wiki": [
+    "Tikal",
+    "Flores (Guatemala)"
+   ]
+  }
+ },
+ {
+  "name": "Cidade do Panamá",
+  "country": "Panamá",
+  "lat": 8.98,
+  "lon": -79.52,
+  "fh": 13,
+  "tags": "c",
+  "hi": [
+   31,
+   32,
+   32,
+   32,
+   31,
+   30,
+   31,
+   31,
+   30,
+   29,
+   29,
+   30
+  ],
+  "rain": [
+   3,
+   1,
+   1,
+   4,
+   14,
+   17,
+   16,
+   17,
+   18,
+   20,
+   17,
+   8
+  ],
+  "blurb": "O canal, o Casco Viejo colonial com rooftops, arranha-céus na baía e selva com preguiças dentro da cidade.",
+  "risk": [],
+  "iata": "PTY",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "panama city ciudad de panama cidade do panama e san blas",
+  "guide": {
+   "sobre": "A Cidade do Panamá mistura arranha-céus, um centro colonial restaurado e o canal que liga dois oceanos. É compacta, tem selva dentro dos limites urbanos e voo direto da Europa por Madri.",
+   "fazer": [
+    "Eclusas de Miraflores: ver navios passando pelo Canal do Panamá",
+    "Casco Viejo: centro colonial com praças, igrejas e rooftops",
+    "Cinta Costera e Amador: calçadão à beira-mar e o Biomuseo de Frank Gehry",
+    "Parque Natural Metropolitano: trilha na selva com preguiças e tucanos",
+    "Lago Gatún: barco entre as ilhas com macacos no meio do canal"
+   ],
+   "comer": [
+    "Sancocho: sopa de frango com inhame e coentro",
+    "Ceviche de corvina: no Mercado de Mariscos",
+    "Patacones: banana-da-terra verde frita e amassada"
+   ],
+   "dias": "3 a 4 dias: 1 no Casco Viejo, 1 no canal e Amador, 1 na selva ou no lago Gatún.",
+   "base": "Casco Viejo ou bairro de San Francisco.",
+   "mover": "Uber e metrô; táxi do aeroporto (30 min).",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "De janeiro a abril é a época seca. Vejam o horário dos navios no site do canal: a maioria das passagens em Miraflores é de manhã cedo e à tarde.",
+   "wiki": [
+    "Cidade do Panamá",
+    "Canal do Panamá"
+   ]
+  }
+ },
+ {
+  "name": "San Blas",
+  "country": "Panamá",
+  "lat": 9.55,
+  "lon": -78.85,
+  "fh": 13,
+  "tags": "po",
+  "hi": [
+   30,
+   30,
+   31,
+   31,
+   31,
+   30,
+   30,
+   30,
+   30,
+   29,
+   29,
+   29
+  ],
+  "rain": [
+   4,
+   2,
+   2,
+   4,
+   12,
+   15,
+   14,
+   15,
+   15,
+   17,
+   15,
+   8
+  ],
+  "blurb": "Centenas de ilhotas de coqueiros e areia branca administradas pelo povo guna, com cabanas simples sobre o mar.",
+  "risk": [],
+  "iata": "PTY",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "guna yala kuna yala san blas islands",
+  "guide": {
+   "sobre": "O arquipélago de San Blas, ou Guna Yala, tem mais de 300 ilhotas de coqueiros no Caribe panamenho, sob autonomia do povo guna. Não há resorts: a hospedagem é em cabanas guna, com refeições de peixe e dias de ilha em ilha.",
+   "fazer": [
+    "Isla Perro: naufrágio raso para snorkel perto da praia",
+    "Piscina natural: banco de areia com estrelas-do-mar no meio do mar",
+    "Cayos Holandeses: ilhas mais afastadas com o mar mais claro",
+    "Comunidades guna: visita às ilhas habitadas e às molas bordadas",
+    "Passeio de lancha: um dia inteiro entre ilhotas desertas"
+   ],
+   "comer": [
+    "Lagosta e peixe: grelhados pelos guna, o cardápio do dia",
+    "Arroz com coco: acompanhamento de todas as refeições",
+    "Patacones: banana-da-terra frita"
+   ],
+   "dias": "2 a 3 noites numa ilha com passeios de lancha incluídos.",
+   "base": "Cabanas guna em ilhas como Chichime, Isla Diablo ou Franklin; pacotes incluem barco e refeições.",
+   "mover": "4x4 compartilhado da Cidade do Panamá às 5h (2h30) até o porto de Cartí e lancha até a ilha, tudo pela pousada.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Guna e espanhol; inglês raro.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Levem passaporte e dinheiro vivo para as taxas guna na estrada. Não há luz o tempo todo nem internet em muitas ilhas; de janeiro a abril o mar é mais agitado mas o céu é limpo.",
+   "wiki": [
+    "Guna Yala"
+   ]
+  }
+ },
+ {
+  "name": "Cozumel",
+  "country": "México",
+  "lat": 20.42,
+  "lon": -86.92,
+  "fh": 11,
+  "tags": "pnm",
+  "hi": [
+   28,
+   29,
+   30,
+   31,
+   32,
+   32,
+   33,
+   33,
+   32,
+   31,
+   29,
+   28
+  ],
+  "rain": [
+   7,
+   4,
+   3,
+   3,
+   6,
+   11,
+   9,
+   10,
+   14,
+   13,
+   9,
+   8
+  ],
+  "blurb": "Derivas nos paredões de Palancar e Santa Rosa, com visibilidade de 30 m, e cenotes a um ferry de distância.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "CUN",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "cozumel cozumel e cenotes",
+  "guide": {
+   "sobre": "Cozumel é uma ilha do Caribe mexicano com paredões de coral varridos por uma corrente suave, perfeitos para mergulho de deriva com visibilidade de 30 m. Do outro lado do canal, a 45 min de ferry, ficam os cenotes da Riviera Maya.",
+   "fazer": [
+    "Palancar Reef: deriva entre torres e arcos de coral",
+    "Santa Rosa Wall: paredão com túneis e tartarugas",
+    "Columbia Wall: pináculos gigantes para mergulhadores com experiência",
+    "Punta Sur: parque com farol, lagoa de crocodilos e praia de snorkel",
+    "Cenote Dos Ojos: bate-volta de ferry e carro para mergulho em caverna aberta"
+   ],
+   "comer": [
+    "Cochinita pibil: porco marinado no urucum e assado na folha de bananeira",
+    "Tacos de pescado: peixe empanado com repolho e molho",
+    "Sopa de lima: caldo de frango com limão iucateco"
+   ],
+   "dias": "4 a 5 dias: 3 com 2 mergulhos por dia e 1 dia de ferry aos cenotes, deixando 24 h sem mergulho antes do voo.",
+   "base": "San Miguel de Cozumel, perto do píer, ou hotéis de mergulho na costa sul.",
+   "mover": "Voo para Cancún e ônibus ADO até Playa del Carmen (1h) com ferry de 45 min; há voos com escala até Cozumel (CZM). Scooter ou carro na ilha.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês bom no turismo.",
+   "fuso": -6.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A taxa do parque marinho é paga por dia de mergulho. Nos cenotes, Open Water basta para as cavernas abertas com guia; a temporada de furacões vai de junho a novembro, com pico em setembro e outubro.",
+   "wiki": [
+    "Cozumel"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Palancar, Santa Rosa Wall, Columbia e Punta Sur em Cozumel; cenotes Dos Ojos e The Pit no continente; tartarugas, raias-águia, peixes-sapo-esplêndidos endêmicos",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Bonaire",
+  "country": "Países Baixos Caribenhos",
+  "lat": 12.15,
+  "lon": -68.27,
+  "fh": 13,
+  "tags": "pmo",
+  "hi": [
+   30,
+   30,
+   30,
+   31,
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   31,
+   30
+  ],
+  "rain": [
+   7,
+   4,
+   2,
+   2,
+   2,
+   3,
+   4,
+   3,
+   3,
+   7,
+   11,
+   10
+  ],
+  "blurb": "Capital mundial do mergulho de praia: a costa inteira é parque marinho, com pontos marcados na estrada.",
+  "risk": [],
+  "iata": "BON",
+  "price": 900,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "bonaire kralendijk bonaire e curacao",
+  "guide": {
+   "sobre": "Bonaire tem a costa inteira protegida como parque marinho e dezenas de pontos de mergulho marcados com pedras amarelas na estrada: basta parar o carro, pôr o cilindro e entrar. Fora da água há salinas cor-de-rosa, flamingos e cactos.",
+   "fazer": [
+    "Hilma Hooker: cargueiro de 70 m afundado perto da costa",
+    "Salt Pier: pilares cobertos de corais e cardumes",
+    "1000 Steps: escadaria até um recife de praia clássico",
+    "Klein Bonaire: ilhota deserta com snorkel em No Name Beach",
+    "Washington Slagbaai: parque nacional com flamingos e enseadas"
+   ],
+   "comer": [
+    "Stoba di kabritu: ensopado de cabrito",
+    "Peixe fresco: wahoo e dourado grelhados nos restaurantes de Kralendijk",
+    "Pastechi: pastel frito recheado com queijo ou carne"
+   ],
+   "dias": "5 a 7 dias com picape e cilindros à vontade, 2 a 3 mergulhos por dia.",
+   "base": "Kralendijk ou os resorts de mergulho na costa ao norte da cidade.",
+   "mover": "Voos via Amsterdã com a KLM ou TUI; picape alugada com cilindros na caçamba.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Papiamento e holandês; inglês e espanhol muito difundidos.",
+   "fuso": -5.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Bonaire cobra uma taxa de natureza e exige um briefing no primeiro mergulho. Não deixem nada no carro nos pontos de mergulho; deixem as janelas abertas para não terem o vidro quebrado.",
+   "wiki": [
+    "Bonaire"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "1000 Steps, Salt Pier, naufrágio Hilma Hooker e Klein Bonaire; tartarugas, cavalos-marinhos, peixes-sapo e recifes muito preservados",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Curaçao",
+  "country": "Curaçao",
+  "lat": 12.11,
+  "lon": -68.93,
+  "fh": 12.5,
+  "tags": "pcm",
+  "hi": [
+   30,
+   30,
+   30,
+   31,
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   31,
+   30
+  ],
+  "rain": [
+   8,
+   5,
+   3,
+   2,
+   2,
+   3,
+   4,
+   3,
+   3,
+   6,
+   10,
+   10
+  ],
+  "blurb": "Casas coloridas de Willemstad, praias de enseada no oeste e mergulho de praia com naufrágios e tartarugas.",
+  "risk": [],
+  "iata": "CUR",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "curacao curacau willemstad",
+  "guide": {
+   "sobre": "Curaçao é uma ilha holandesa do Caribe com a capital Willemstad, de casas coloridas e patrimônio da UNESCO. O oeste tem enseadas pequenas de água azul e mergulho de praia quase tão bom quanto o da vizinha Bonaire.",
+   "fazer": [
+    "Willemstad: casas coloridas de Handelskade e a ponte flutuante Rainha Emma",
+    "Pietermaai: bairro restaurado com bares e restaurantes",
+    "Playa Kalki e Grote Knip: enseadas no oeste com snorkel",
+    "Tugboat Wreck: rebocador afundado a 5 m, ótimo de snorkel",
+    "Shete Boka e Christoffelpark: costa selvagem e a subida ao ponto mais alto da ilha"
+   ],
+   "comer": [
+    "Keshi yená: queijo gouda recheado com carne temperada",
+    "Stoba di kabritu: ensopado de cabrito",
+    "Pastechi: pastel frito recheado com queijo ou carne"
+   ],
+   "dias": "4 a 6 dias: 2 em Willemstad e 2 a 4 no oeste com praias e mergulhos.",
+   "base": "Pietermaai ou Otrobanda em Willemstad; Westpunt para mergulho.",
+   "mover": "Voos via Amsterdã (KLM, TUI); carro alugado para as praias do oeste.",
+   "moeda": "Florim caribenho (XCG); dólar aceito em toda parte",
+   "lingua": "Papiamento e holandês; inglês e espanhol muito difundidos.",
+   "fuso": -5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Muitas praias do oeste são privadas e cobram entrada de poucos dólares. Bonaire fica a 20 min de voo, para quem quiser mais mergulho.",
+   "wiki": [
+    "Curaçau",
+    "Willemstad"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Tugboat, Superior Producer, Mushroom Forest e Playa Lagun; tartarugas, raias e corais duros bem preservados",
+   "agua": 28
+  }
+ },
+ {
+  "name": "Boston",
+  "country": "Estados Unidos",
+  "lat": 42.36,
+  "lon": -71.06,
+  "fh": 8.5,
+  "tags": "c",
+  "hi": [
+   3,
+   4,
+   8,
+   14,
+   20,
+   25,
+   28,
+   27,
+   23,
+   17,
+   11,
+   5
+  ],
+  "rain": [
+   11,
+   10,
+   11,
+   11,
+   11,
+   10,
+   9,
+   9,
+   8,
+   9,
+   10,
+   11
+  ],
+  "blurb": "A cidade mais europeia dos EUA: Freedom Trail, ruas de tijolo em Beacon Hill, Harvard e lobster roll.",
+  "risk": [],
+  "iata": "BOS",
+  "price": 450,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "boston cambridge boston e nova inglaterra",
+  "guide": {
+   "sobre": "Boston é a cidade mais antiga e europeia dos EUA, com bairros de tijolinho, universidades famosas e a história da independência para fazer a pé. Tem voo direto de Barcelona no verão e é boa porta para a Nova Inglaterra.",
+   "fazer": [
+    "Freedom Trail: 4 km de linha vermelha no chão ligando 16 locais da independência",
+    "Harvard e Cambridge: campus, Harvard Square e o MIT do outro lado do rio",
+    "Beacon Hill e Acorn Street: ruas de tijolo e lampiões a gás",
+    "Museum of Fine Arts e Isabella Stewart Gardner: acervo enorme e um palacete veneziano",
+    "Salem: a cidade das bruxas a 30 min de trem, cheia em outubro"
+   ],
+   "comer": [
+    "Lobster roll: lagosta no pão de cachorro-quente, no Neptune Oyster",
+    "Clam chowder: sopa cremosa de mariscos, no Union Oyster House",
+    "Cannoli: na Mike's ou Modern Pastry, no North End italiano"
+   ],
+   "dias": "4 a 5 dias: 1 na Freedom Trail e North End, 1 em Cambridge, 1 em museus e Back Bay, 1 em Salem ou Cape Cod.",
+   "base": "Back Bay ou Beacon Hill.",
+   "mover": "Metrô 'T' e a pé; Silver Line gratuita do aeroporto ao centro.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Hotéis em Boston estão entre os mais caros dos EUA: reservem cedo, sobretudo em setembro e outubro. Europeus precisam do ESTA.",
+   "wiki": [
+    "Boston"
+   ]
+  }
+ },
+ {
+  "name": "White Mountains",
+  "country": "Estados Unidos",
+  "lat": 44.05,
+  "lon": -71.13,
+  "fh": 8.5,
+  "tags": "no",
+  "hi": [
+   -3,
+   -1,
+   4,
+   11,
+   18,
+   23,
+   26,
+   25,
+   20,
+   13,
+   6,
+   0
+  ],
+  "rain": [
+   12,
+   10,
+   12,
+   12,
+   13,
+   13,
+   12,
+   11,
+   10,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Florestas vermelhas e douradas no outono, a Kancamagus Highway, pontes cobertas e o Mount Washington.",
+  "risk": [],
+  "iata": "BOS",
+  "price": 450,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "white mountains new hampshire north conway nova inglaterra",
+  "guide": {
+   "sobre": "As White Mountains, em New Hampshire, são a serra mais alta da Nova Inglaterra e o melhor lugar para ver a folhagem de outono. Há estradas cênicas, trilhas, cachoeiras e vilas de pousadas de madeira.",
+   "fazer": [
+    "Kancamagus Highway: 55 km de estrada entre florestas, auge das cores no início de outubro",
+    "Mount Washington: estrada ou trem de cremalheira até o topo de 1.917 m",
+    "Franconia Notch: Flume Gorge e o teleférico de Cannon Mountain",
+    "Arethusa Falls e Diana's Baths: trilhas curtas até cachoeiras",
+    "Woodstock (Vermont): vila de cartão-postal e pontes cobertas, a 1h30"
+   ],
+   "comer": [
+    "Cider donuts: rosquinhas de sidra vendidas nos pomares em outubro",
+    "Xarope de bordo: sobre panquecas, nas sugar houses",
+    "Clam chowder: sopa de mariscos da Nova Inglaterra"
+   ],
+   "dias": "3 a 4 dias: 1 na Kancamagus, 1 no Mount Washington, 1 em Franconia Notch e 1 para trilha ou ida a Vermont.",
+   "base": "North Conway, Lincoln ou pousadas em Jackson.",
+   "mover": "Voo para Boston e 2h30 de carro; carro alugado obrigatório.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O pico das cores vai do fim de setembro a meados de outubro e as pousadas esgotam meses antes. O tempo no Mount Washington muda rápido: levem casaco mesmo no verão.",
+   "wiki": [
+    "Monte Washington",
+    "New Hampshire"
+   ]
+  }
+ },
+ {
+  "name": "Washington",
+  "country": "Estados Unidos",
+  "lat": 38.9,
+  "lon": -77.04,
+  "fh": 9,
+  "tags": "c",
+  "hi": [
+   7,
+   9,
+   14,
+   20,
+   25,
+   30,
+   32,
+   31,
+   27,
+   21,
+   15,
+   9
+  ],
+  "rain": [
+   10,
+   9,
+   11,
+   11,
+   11,
+   10,
+   10,
+   9,
+   8,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A capital dos EUA: memoriais do National Mall, Capitólio e cerca de 20 museus Smithsonian gratuitos.",
+  "risk": [],
+  "iata": "IAD",
+  "price": 500,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "washington dc washington d.c. washington e filadelfia",
+  "guide": {
+   "sobre": "Washington é a capital planejada dos EUA, com o National Mall cheio de monumentos e cerca de 20 museus gratuitos do Smithsonian. Bairros como Georgetown e Dupont Circle dão vida de cidade além dos memoriais.",
+   "fazer": [
+    "National Mall: Lincoln Memorial, Washington Monument e memoriais à noite, iluminados",
+    "Smithsonian: Air and Space, História Natural e o Museu de História Afro-Americana",
+    "Capitólio e Biblioteca do Congresso: visitas guiadas gratuitas",
+    "Georgetown: casas georgianas, canal e o rio Potomac",
+    "Arlington: cemitério nacional e a vista sobre a cidade"
+   ],
+   "comer": [
+    "Half-smoke: linguiça picante com chili, no Ben's Chili Bowl",
+    "Crab cakes: bolinhos de siri-azul da baía de Chesapeake",
+    "Comida etíope: Washington tem a maior comunidade etíope fora da África, em Shaw"
+   ],
+   "dias": "4 a 5 dias: 2 no Mall e museus, 1 no Capitólio e Biblioteca, 1 em Georgetown e Arlington.",
+   "base": "Dupont Circle ou Penn Quarter.",
+   "mover": "Metrô do aeroporto Dulles (Silver Line) e dentro da cidade; a pé no Mall.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "O Museu de História Afro-Americana pede reserva de horário online. Fim de março e início de abril têm as cerejeiras em flor; julho e agosto são abafados.",
+   "wiki": [
+    "Washington, D.C."
+   ]
+  }
+ },
+ {
+  "name": "Filadélfia",
+  "country": "Estados Unidos",
+  "lat": 39.95,
+  "lon": -75.17,
+  "fh": 9.5,
+  "tags": "c",
+  "hi": [
+   5,
+   7,
+   12,
+   18,
+   24,
+   29,
+   31,
+   30,
+   26,
+   20,
+   13,
+   7
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   11,
+   11,
+   10,
+   10,
+   9,
+   8,
+   8,
+   9,
+   10
+  ],
+  "blurb": "Berço da independência americana, murais por toda parte, o Reading Terminal Market e o cheesesteak.",
+  "risk": [],
+  "iata": "PHL",
+  "price": 550,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "philadelphia philly",
+  "guide": {
+   "sobre": "Filadélfia é onde a Declaração de Independência e a Constituição foram assinadas, e o centro histórico conta isso a pé. Hoje é uma cidade mais barata que Nova York, com cena de comida, murais e museus de primeira.",
+   "fazer": [
+    "Independence Hall e Liberty Bell: onde a independência foi assinada",
+    "Philadelphia Museum of Art: acervo enorme e os 'Rocky Steps' na entrada",
+    "Barnes Foundation: coleção de Cézanne, Renoir e Matisse",
+    "Reading Terminal Market: mercado coberto de 1893",
+    "Magic Gardens e murais: mosaicos de Isaiah Zagar e o Mural Arts Program"
+   ],
+   "comer": [
+    "Philly cheesesteak: pão com carne fatiada e queijo derretido, no Dalessandro's ou no John's Roast Pork",
+    "Roast pork sandwich: porco, brócolis rabe e provolone",
+    "Soft pretzel: pretzel macio, lanche de rua"
+   ],
+   "dias": "3 dias: 1 no centro histórico, 1 em museus e Rittenhouse, 1 em South Philly e mercados.",
+   "base": "Old City ou Rittenhouse Square.",
+   "mover": "Trem SEPTA do aeroporto; a pé e metrô; Amtrak de Nova York (1h20) ou Washington (2h).",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Vale combinar com Nova York de trem se houver voo mais barato para lá. O Museu de Arte e a Barnes pedem ingresso com horário.",
+   "wiki": [
+    "Filadélfia"
+   ]
+  }
+ },
+ {
+  "name": "Seattle",
+  "country": "Estados Unidos",
+  "lat": 47.61,
+  "lon": -122.33,
+  "fh": 13,
+  "tags": "cn",
+  "hi": [
+   8,
+   10,
+   12,
+   15,
+   19,
+   22,
+   26,
+   26,
+   22,
+   16,
+   11,
+   8
+  ],
+  "rain": [
+   18,
+   15,
+   17,
+   14,
+   11,
+   8,
+   4,
+   4,
+   7,
+   13,
+   18,
+   18
+  ],
+  "blurb": "Pike Place, cultura de café e música, Space Needle e o vulcão nevado do monte Rainier num bate-volta.",
+  "risk": [],
+  "iata": "SEA",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "seattle seattle e pacifico noroeste",
+  "guide": {
+   "sobre": "Seattle fica entre o estreito de Puget e montanhas nevadas, com cultura de café, música e tecnologia. O monte Rainier, um vulcão de 4.392 m coberto de geleiras, fica a 2h de carro.",
+   "fazer": [
+    "Pike Place Market: peixaria que joga salmão, bancas e a primeira Starbucks",
+    "Space Needle e Chihuly Garden and Glass: torre e jardim de esculturas de vidro",
+    "Museum of Pop Culture: Jimi Hendrix, Nirvana e a música da cidade",
+    "Monte Rainier: Paradise e a trilha Skyline com prados floridos em julho e agosto",
+    "Bainbridge Island: ferry de 35 min com a vista do skyline"
+   ],
+   "comer": [
+    "Salmão selvagem: grelhado em prancha de cedro",
+    "Ostras do Puget Sound: cruas, no The Walrus and the Carpenter",
+    "Café: torrefações independentes como Victrola e Espresso Vivace"
+   ],
+   "dias": "4 a 5 dias: 2 na cidade, 1 no Rainier, 1 de ferry a Bainbridge e 1 em Fremont e Ballard.",
+   "base": "Capitol Hill ou Belltown.",
+   "mover": "Link light rail do aeroporto ao centro; carro alugado só para o Rainier.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "De julho a setembro quase não chove; no resto do ano chove fino quase todo dia e a estrada alta do Rainier fecha no inverno.",
+   "wiki": [
+    "Seattle",
+    "Monte Rainier"
+   ]
+  }
+ },
+ {
+  "name": "Parque Nacional Olympic",
+  "country": "Estados Unidos",
+  "lat": 47.8,
+  "lon": -123.6,
+  "fh": 13,
+  "tags": "no",
+  "hi": [
+   8,
+   9,
+   11,
+   13,
+   16,
+   19,
+   22,
+   22,
+   19,
+   14,
+   10,
+   7
+  ],
+  "rain": [
+   20,
+   17,
+   19,
+   16,
+   12,
+   10,
+   5,
+   5,
+   8,
+   15,
+   20,
+   20
+  ],
+  "blurb": "Floresta temperada úmida coberta de musgo no Hoh, praias selvagens de troncos e a vista de Hurricane Ridge.",
+  "risk": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "iata": "SEA",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "olympic national park hoh rainforest port angeles",
+  "guide": {
+   "sobre": "O Parque Nacional Olympic ocupa uma península a oeste de Seattle e junta três paisagens: montanhas com geleiras, uma das últimas florestas temperadas úmidas do mundo e uma costa selvagem do Pacífico. Dá para ver tudo isso em poucos dias de carro.",
+   "fazer": [
+    "Hoh Rain Forest: Hall of Mosses, árvores cobertas de musgo",
+    "Hurricane Ridge: mirante das montanhas a 1.600 m",
+    "Lake Crescent: lago azul e a trilha até a Marymere Falls",
+    "Rialto Beach e Ruby Beach: troncos gigantes, rochas e poças de maré",
+    "Sol Duc: fontes termais e cachoeira na floresta"
+   ],
+   "comer": [
+    "Caranguejo Dungeness: cozido inteiro, em Port Angeles",
+    "Salmão defumado: nas casas de defumação da costa",
+    "Torta de amora-silvestre: nas lanchonetes de beira de estrada"
+   ],
+   "dias": "3 a 4 dias: 1 em Hurricane Ridge e Lake Crescent, 1 no Hoh, 1 na costa e 1 em Sol Duc.",
+   "base": "Port Angeles e Forks, ou os lodges de Lake Crescent e Kalaloch.",
+   "mover": "Voo para Seattle e ferry Seattle–Bainbridge mais 2h de carro até Port Angeles; carro obrigatório.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -9,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Tábua de marés para as praias: as poças só aparecem na maré baixa. De julho a setembro é a janela boa; a estrada de Hurricane Ridge tem horário restrito fora do verão.",
+   "wiki": [
+    "Parque Nacional Olympic"
+   ]
+  }
+ },
+ {
+  "name": "Austin",
+  "country": "Estados Unidos",
+  "lat": 30.27,
+  "lon": -97.74,
+  "fh": 12,
+  "tags": "c",
+  "hi": [
+   17,
+   19,
+   23,
+   27,
+   31,
+   34,
+   36,
+   36,
+   33,
+   28,
+   22,
+   18
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   6,
+   8,
+   7,
+   4,
+   4,
+   6,
+   6,
+   7,
+   7
+  ],
+  "blurb": "Música ao vivo todas as noites, churrasco texano, Barton Springs e os morcegos da Congress Avenue Bridge.",
+  "risk": [],
+  "iata": "AUS",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "austin texas austin e san antonio",
+  "guide": {
+   "sobre": "Austin é a capital do Texas e a 'capital mundial da música ao vivo', com centenas de palcos e um lado universitário e descolado. Em volta fica o Hill Country, de vinícolas, rios e piscinas naturais.",
+   "fazer": [
+    "Sixth Street e Red River: bares com música ao vivo de rock, country e blues",
+    "Barton Springs Pool: piscina natural de 20 °C no meio da cidade",
+    "Congress Avenue Bridge: 1,5 milhão de morcegos saindo ao pôr do sol (março a outubro)",
+    "South Congress: lojas de botas, vintage e food trucks",
+    "Hill Country: Fredericksburg, vinícolas e Hamilton Pool"
+   ],
+   "comer": [
+    "Brisket: peito bovino defumado por 12 h, no Franklin Barbecue ou Terry Black's",
+    "Breakfast tacos: tortilha com ovo, bacon e batata",
+    "Tex-Mex: queso, fajitas e enchiladas, no Matt's El Rancho"
+   ],
+   "dias": "4 dias: 2 na cidade com noites de música, 1 entre Barton Springs e South Congress, 1 no Hill Country.",
+   "base": "South Congress ou Downtown.",
+   "mover": "Carro alugado ajuda; o centro dá para fazer a pé e de scooter; Uber para o resto.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês e muito espanhol.",
+   "fuso": -7,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O SXSW (março) e o festival ACL (outubro) triplicam os preços dos hotéis. Julho e agosto passam de 36 °C: prefira primavera e outono.",
+   "wiki": [
+    "Austin"
+   ]
+  }
+ },
+ {
+  "name": "San Antonio",
+  "country": "Estados Unidos",
+  "lat": 29.42,
+  "lon": -98.49,
+  "fh": 12.5,
+  "tags": "c",
+  "hi": [
+   17,
+   20,
+   24,
+   28,
+   31,
+   34,
+   35,
+   36,
+   32,
+   28,
+   22,
+   18
+  ],
+  "rain": [
+   7,
+   6,
+   6,
+   5,
+   7,
+   6,
+   4,
+   4,
+   6,
+   6,
+   6,
+   6
+  ],
+  "blurb": "O Álamo, o Riverwalk à beira do rio e quatro missões espanholas tombadas pela UNESCO.",
+  "risk": [],
+  "iata": "SAT",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "san antonio texas alamo",
+  "guide": {
+   "sobre": "San Antonio é a cidade mais mexicana do Texas, fundada como missão espanhola em 1718. O Riverwalk, um passeio de restaurantes abaixo do nível da rua, liga o Álamo ao resto do centro.",
+   "fazer": [
+    "Riverwalk: passeio de barco e restaurantes ao longo do rio",
+    "O Álamo: a missão da batalha de 1836",
+    "Missões de San Antonio: San José, Concepción, San Juan e Espada, de bicicleta pela trilha do rio",
+    "Pearl District: antiga cervejaria com mercado e restaurantes",
+    "Market Square: o maior mercado mexicano fora do México"
+   ],
+   "comer": [
+    "Tex-Mex: puffy tacos, criação local, no Ray's Drive Inn",
+    "Churrasco: costela e brisket no 2M Smokehouse",
+    "Margarita: no Mi Tierra, aberto 24 horas na Market Square"
+   ],
+   "dias": "2 a 3 dias: 1 no centro e Riverwalk, 1 nas missões e 1 no Pearl; dá para somar a Austin (1h20).",
+   "base": "Perto do Riverwalk ou no Pearl District.",
+   "mover": "A pé no centro; bicicletas compartilhadas para as missões; carro para Austin e o Hill Country.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês e espanhol.",
+   "fuso": -7,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A Fiesta San Antonio, em abril, enche a cidade de desfiles. As missões são gratuitas e ficam numa trilha plana de 13 km ao longo do rio.",
+   "wiki": [
+    "San Antonio (Texas)"
+   ]
+  }
+ },
+ {
+  "name": "Nashville",
+  "country": "Estados Unidos",
+  "lat": 36.16,
+  "lon": -86.78,
+  "fh": 12,
+  "tags": "c",
+  "hi": [
+   9,
+   12,
+   17,
+   22,
+   26,
+   31,
+   32,
+   32,
+   28,
+   23,
+   16,
+   11
+  ],
+  "rain": [
+   11,
+   10,
+   12,
+   11,
+   12,
+   10,
+   10,
+   8,
+   7,
+   8,
+   9,
+   11
+  ],
+  "blurb": "Capital do country: honky-tonks com banda ao vivo do meio-dia à madrugada, o Ryman e o Grand Ole Opry.",
+  "risk": [],
+  "iata": "BNA",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "nashville music city nashville e memphis",
+  "guide": {
+   "sobre": "Nashville é a capital da música country, com bares de música ao vivo do meio-dia à madrugada na Broadway. Além dos honky-tonks, tem estúdios históricos, museus e uma cena de comida sulista forte.",
+   "fazer": [
+    "Broadway: honky-tonks como Robert's Western World e Tootsie's com banda ao vivo de graça",
+    "Ryman Auditorium: o templo do country, com shows à noite",
+    "Grand Ole Opry: o programa de rádio ao vivo mais antigo dos EUA",
+    "Country Music Hall of Fame: figurinos, guitarras e o Cadillac de Elvis",
+    "RCA Studio B e East Nashville: onde Elvis gravou e o bairro alternativo"
+   ],
+   "comer": [
+    "Nashville hot chicken: frango frito apimentado, no Prince's ou Hattie B's",
+    "Meat and three: prato com uma carne e três acompanhamentos sulistas",
+    "Goo Goo Cluster: doce de chocolate, caramelo e amendoim"
+   ],
+   "dias": "3 a 4 dias: 1 na Broadway, 1 no Hall of Fame e Ryman, 1 no Opry e 1 em East Nashville.",
+   "base": "Downtown ou The Gulch.",
+   "mover": "A pé no centro e Uber; carro só para sair da cidade.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -7,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Nashville lota de despedidas de solteira nos fins de semana: hotéis ficam mais baratos de domingo a quinta. Comprem o Opry online.",
+   "wiki": [
+    "Nashville"
+   ]
+  }
+ },
+ {
+  "name": "Memphis",
+  "country": "Estados Unidos",
+  "lat": 35.15,
+  "lon": -90.05,
+  "fh": 12.5,
+  "tags": "c",
+  "hi": [
+   10,
+   13,
+   18,
+   23,
+   28,
+   32,
+   33,
+   33,
+   29,
+   24,
+   17,
+   11
+  ],
+  "rain": [
+   10,
+   10,
+   11,
+   10,
+   10,
+   8,
+   9,
+   7,
+   6,
+   7,
+   9,
+   10
+  ],
+  "blurb": "Terra do blues, de Elvis e do soul: Graceland, Sun Studio, Beale Street e o museu dos direitos civis.",
+  "risk": [],
+  "iata": "MEM",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "memphis tennessee graceland",
+  "guide": {
+   "sobre": "Memphis, à beira do Mississippi, é berço do blues, do rock de Elvis e do soul da Stax. Também guarda um dos museus mais fortes dos EUA, no motel onde Martin Luther King foi morto.",
+   "fazer": [
+    "Graceland: a casa de Elvis, com aviões e carros",
+    "Sun Studio: o estúdio onde Elvis, Johnny Cash e B.B. King gravaram",
+    "National Civil Rights Museum: no Lorraine Motel",
+    "Beale Street: bares de blues ao vivo",
+    "Stax Museum of American Soul Music: Otis Redding e Isaac Hayes"
+   ],
+   "comer": [
+    "Costela dry rub: costela com tempero seco, no Rendezvous",
+    "Frango frito: no Gus's Fried Chicken",
+    "Sanduíche de porco desfiado com coleslaw: no Central BBQ"
+   ],
+   "dias": "3 dias: 1 em Graceland, 1 entre Sun e Stax, 1 no museu dos direitos civis e Beale Street.",
+   "base": "Downtown, perto da Beale Street ou do South Main.",
+   "mover": "Carro ou Uber; Nashville fica a 3h pela I-40.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -7,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Comprem Graceland online. Evitem andar a pé à noite longe da Beale Street e do South Main.",
+   "wiki": [
+    "Memphis (Tennessee)"
+   ]
+  }
+ },
+ {
+  "name": "Las Vegas",
+  "country": "Estados Unidos",
+  "lat": 36.17,
+  "lon": -115.14,
+  "fh": 13.5,
+  "tags": "c",
+  "hi": [
+   14,
+   17,
+   21,
+   26,
+   31,
+   37,
+   40,
+   39,
+   34,
+   27,
+   19,
+   14
+  ],
+  "rain": [
+   3,
+   3,
+   2,
+   1,
+   1,
+   0,
+   2,
+   2,
+   1,
+   1,
+   1,
+   2
+  ],
+  "blurb": "A Strip com cassinos e shows, a represa Hoover e as rochas vermelhas do Valley of Fire no deserto.",
+  "risk": [
+   7,
+   8
+  ],
+  "iata": "LAS",
+  "price": 650,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "las vegas vegas las vegas e grand canyon",
+  "guide": {
+   "sobre": "Las Vegas é uma cidade de cassinos e shows no deserto de Mojave, com hotéis temáticos e espetáculos de primeira. Em volta há paisagens de deserto vermelho a menos de uma hora.",
+   "fazer": [
+    "Las Vegas Strip: fontes do Bellagio, hotéis temáticos e um show do Cirque du Soleil",
+    "Fremont Street e Neon Museum: a Vegas antiga e o cemitério de letreiros",
+    "Sphere: a esfera de LED com shows imersivos",
+    "Represa Hoover: a barragem dos anos 1930 na divisa Nevada-Arizona",
+    "Valley of Fire e Red Rock Canyon: rochas vermelhas e petróglifos a menos de 1h"
+   ],
+   "comer": [
+    "Buffet de cassino: o Bacchanal do Caesars Palace é o mais famoso",
+    "Steak: churrascarias de chefs famosos na Strip",
+    "Comida asiática: Chinatown na Spring Mountain Road"
+   ],
+   "dias": "3 a 4 dias: 2 na Strip e centro, 1 entre represa e Valley of Fire, 1 no Red Rock Canyon.",
+   "base": "Na Strip (centro dela, perto do Bellagio).",
+   "mover": "A pé e monorail na Strip; carro alugado para os parques.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Hotéis cobram 'resort fee' diária fora da tarifa. Em julho e agosto passa de 40 °C; prefira março a maio e outubro.",
+   "wiki": [
+    "Las Vegas"
+   ]
+  }
+ },
+ {
+  "name": "Grand Canyon",
+  "country": "Estados Unidos",
+  "lat": 36.06,
+  "lon": -112.14,
+  "fh": 14,
+  "tags": "n",
+  "hi": [
+   6,
+   8,
+   11,
+   16,
+   21,
+   27,
+   29,
+   27,
+   24,
+   18,
+   11,
+   6
+  ],
+  "rain": [
+   5,
+   5,
+   5,
+   3,
+   2,
+   1,
+   7,
+   8,
+   4,
+   3,
+   3,
+   4
+  ],
+  "blurb": "Desfiladeiro de 1.800 m aberto pelo rio Colorado: pôr do sol no South Rim e trilha Bright Angel.",
+  "risk": [],
+  "iata": "PHX",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "grand canyon south rim gran canon",
+  "guide": {
+   "sobre": "O Grand Canyon é um desfiladeiro de 446 km e até 1.800 m de profundidade, aberto pelo rio Colorado no planalto do Arizona. O South Rim, aberto o ano todo, tem mirantes, trilhas e lodges na beira do abismo.",
+   "fazer": [
+    "Mather Point e Yavapai: primeiras vistas do cânion e o museu geológico",
+    "Hopi Point: pôr do sol na Hermit Road, de ônibus gratuito",
+    "Bright Angel Trail: descida até o primeiro mirante ou Plateau Point",
+    "Desert View Watchtower: torre de pedra na ponta leste do Desert View Drive",
+    "Sedona e Route 66: rochas vermelhas e Williams no caminho"
+   ],
+   "comer": [
+    "Navajo taco: pão frito com feijão e carne",
+    "Bison burger: hambúrguer de bisão no El Tovar",
+    "Chili: ensopado de carne e feijão das lanchonetes da Route 66"
+   ],
+   "dias": "2 a 3 dias: 1 nos mirantes da Rim Trail, 1 de trilha descendo o cânion e 1 no Desert View Drive.",
+   "base": "Lodges dentro do parque (El Tovar, Bright Angel Lodge) ou Tusayan, na entrada.",
+   "mover": "Voo para Phoenix (3h30 de carro) ou Las Vegas (4h30); carro alugado; ônibus gratuitos dentro do parque.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -8,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Lodges no parque esgotam um ano antes. No verão, não tentem descer e subir até o rio no mesmo dia; levem água e saiam antes das 7h. O Grand Canyon West com o Skywalk é outro lugar, mais caro e menos bonito.",
+   "wiki": [
+    "Grand Canyon",
+    "Parque Nacional do Grand Canyon"
+   ]
+  }
+ },
+ {
+  "name": "Vancouver",
+  "country": "Canadá",
+  "lat": 49.28,
+  "lon": -123.12,
+  "fh": 12.5,
+  "tags": "cn",
+  "hi": [
+   7,
+   8,
+   10,
+   13,
+   17,
+   19,
+   22,
+   22,
+   19,
+   14,
+   9,
+   6
+  ],
+  "rain": [
+   19,
+   15,
+   17,
+   14,
+   12,
+   10,
+   6,
+   6,
+   8,
+   15,
+   19,
+   19
+  ],
+  "blurb": "Cidade entre o mar e as montanhas: Stanley Park, Granville Island e a Sea-to-Sky Highway até Squamish.",
+  "risk": [],
+  "iata": "YVR",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "vancouver vancouver e ilha de vancouver",
+  "guide": {
+   "sobre": "Vancouver é uma cidade moderna cercada de mar, floresta e montanhas nevadas, com uma das melhores comidas asiáticas fora da Ásia. Em 30 minutos se sai do centro para trilhas e teleféricos.",
+   "fazer": [
+    "Stanley Park: volta de bicicleta pelo Seawall de 10 km",
+    "Granville Island: mercado público e ateliês sob a ponte",
+    "Grouse Mountain e Capilano: teleférico e ponte suspensa sobre o cânion",
+    "Gastown e Chinatown: bairro antigo, relógio a vapor e casas de chá",
+    "Sea-to-Sky Highway: estrada até Squamish e o Sea to Sky Gondola"
+   ],
+   "comer": [
+    "Salmão do Pacífico: defumado ou candied, nos mercados",
+    "Sushi: excelente e barato; o B.C. roll é invenção local",
+    "Dim sum: em Richmond, no Golden Paramount"
+   ],
+   "dias": "4 a 5 dias: 1 no Stanley Park, 1 em Granville e Kitsilano, 1 na North Shore, 1 no Sea-to-Sky.",
+   "base": "Downtown, West End ou Kitsilano.",
+   "mover": "SkyTrain do aeroporto; SeaBus, ônibus e bicicleta; carro para o Sea-to-Sky.",
+   "moeda": "Dólar canadense (CAD)",
+   "lingua": "Inglês.",
+   "fuso": -9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "eTA canadense obrigatória antes do voo. De junho a setembro é a época seca; no inverno, Whistler fica a 2h para esquiar.",
+   "wiki": [
+    "Vancouver"
+   ]
+  }
+ },
+ {
+  "name": "Victoria (Canadá)",
+  "country": "Canadá",
+  "lat": 48.43,
+  "lon": -123.37,
+  "fh": 13.5,
+  "tags": "cn",
+  "hi": [
+   8,
+   9,
+   11,
+   13,
+   16,
+   19,
+   21,
+   21,
+   19,
+   14,
+   10,
+   7
+  ],
+  "rain": [
+   16,
+   12,
+   13,
+   9,
+   7,
+   6,
+   3,
+   3,
+   5,
+   11,
+   16,
+   17
+  ],
+  "blurb": "Capital da Colúmbia Britânica com ar inglês: Inner Harbour, chá da tarde, jardins Butchart e baleias.",
+  "risk": [],
+  "iata": "YYJ",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "victoria british columbia ilha de vancouver vancouver island",
+  "guide": {
+   "sobre": "Victoria é a capital da Colúmbia Britânica, na ponta sul da Ilha de Vancouver, com porto, prédios vitorianos e o clima mais ameno do Canadá. É calma e caminhável, com saídas de barco para orcas.",
+   "fazer": [
+    "Inner Harbour: Parlamento iluminado à noite e o hotel Fairmont Empress",
+    "Butchart Gardens: jardins numa antiga pedreira, a 30 min",
+    "Royal BC Museum: história natural e dos povos nativos",
+    "Saída de barco: orcas e baleias-jubarte no estreito de Juan de Fuca",
+    "Fisherman's Wharf e Dallas Road: casas flutuantes e caminhada pela orla"
+   ],
+   "comer": [
+    "Chá da tarde: no Fairmont Empress",
+    "Fish and chips: em Fisherman's Wharf",
+    "Nanaimo bar: doce de três camadas com chocolate, da ilha"
+   ],
+   "dias": "2 a 3 dias: 1 no porto e museu, 1 nos jardins Butchart e 1 de barco para baleias.",
+   "base": "Inner Harbour ou centro.",
+   "mover": "Hidroavião de Vancouver (35 min) ou BC Ferries Tsawwassen–Swartz Bay (1h35); voos com escala até Victoria (YYJ). A pé no centro.",
+   "moeda": "Dólar canadense (CAD)",
+   "lingua": "Inglês.",
+   "fuso": -9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "As orcas são mais vistas de maio a outubro. O hidroavião do porto de Vancouver ao Inner Harbour é caro, mas é a chegada mais bonita.",
+   "wiki": [
+    "Victoria (Colúmbia Britânica)"
+   ]
+  }
+ },
+ {
+  "name": "Tofino",
+  "country": "Canadá",
+  "lat": 49.15,
+  "lon": -125.91,
+  "fh": 14,
+  "tags": "pno",
+  "hi": [
+   8,
+   9,
+   10,
+   12,
+   14,
+   16,
+   18,
+   18,
+   17,
+   14,
+   10,
+   8
+  ],
+  "rain": [
+   22,
+   18,
+   20,
+   16,
+   13,
+   11,
+   7,
+   7,
+   10,
+   17,
+   22,
+   22
+  ],
+  "blurb": "Praias selvagens do Pacific Rim, surfe em água fria, floresta de cedros gigantes e baleias-cinzentas.",
+  "risk": [],
+  "iata": "YVR",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "tofino pacific rim ucluelet",
+  "guide": {
+   "sobre": "Tofino é uma vila na costa oeste da Ilha de Vancouver, no limite do Parque Pacific Rim, com praias longas, floresta temperada úmida e surfe o ano todo. No inverno vira destino de ver tempestades do Pacífico.",
+   "fazer": [
+    "Long Beach: 16 km de areia e surfe para iniciantes",
+    "Rainforest Trail: passarelas entre cedros gigantes",
+    "Saída de barco: baleias-cinzentas e ursos-negros na maré baixa",
+    "Hot Springs Cove: fontes termais de barco ou hidroavião",
+    "Wild Pacific Trail: trilha nos penhascos de Ucluelet"
+   ],
+   "comer": [
+    "Salmão e halibute: nos restaurantes de frutos do mar da vila",
+    "Tacos de peixe: no food truck Tacofino, que nasceu ali",
+    "Ostras de Clayoquot: cruas ou grelhadas"
+   ],
+   "dias": "3 a 4 dias: 1 de praia e surfe, 1 de barco para baleias ou ursos, 1 em Hot Springs Cove e trilhas.",
+   "base": "Tofino, de frente para Chesterman ou Cox Bay.",
+   "mover": "Voo para Vancouver, ferry até Nanaimo e 3h30 de carro; voos regionais até Tofino (YAZ).",
+   "moeda": "Dólar canadense (CAD)",
+   "lingua": "Inglês.",
+   "fuso": -9,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Baleias-cinzentas passam de março a outubro. A água fica em 10-14 °C: surfe só de roupa de neoprene grossa, alugada na vila.",
+   "wiki": [
+    "Tofino"
+   ]
+  }
+ },
+ {
+  "name": "Los Cabos",
+  "country": "México",
+  "lat": 22.89,
+  "lon": -109.91,
+  "fh": 14,
+  "tags": "pnm",
+  "hi": [
+   26,
+   27,
+   28,
+   30,
+   31,
+   33,
+   34,
+   34,
+   33,
+   32,
+   30,
+   27
+  ],
+  "rain": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   3,
+   4,
+   1,
+   1,
+   1
+  ],
+  "blurb": "Deserto que encontra o mar: El Arco de Cabo San Lucas, baleias no inverno e o recife de Cabo Pulmo.",
+  "risk": [
+   8,
+   9,
+   10
+  ],
+  "iata": "SJD",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "los cabos cabo san lucas san jose del cabo los cabos e la paz",
+  "guide": {
+   "sobre": "Los Cabos é a ponta da península da Baixa Califórnia, onde o deserto de cactos encontra o Pacífico e o mar de Cortez. Junta Cabo San Lucas, de barcos e vida noturna, com San José del Cabo, mais charmosa.",
+   "fazer": [
+    "El Arco e Playa del Amor: barco em Cabo San Lucas até o arco de pedra",
+    "San José del Cabo: centro colonial e a caminhada de arte das quintas",
+    "Cabo Pulmo: recife protegido onde os peixes voltaram, a 1h30",
+    "Todos Santos: vila de artistas e praias de surfe a 1h",
+    "Baleias-jubarte: saídas de barco de dezembro a março"
+   ],
+   "comer": [
+    "Tacos de pescado: peixe empanado com repolho, invenção da Baixa Califórnia",
+    "Aguachile: camarão cru no limão com pimenta",
+    "Chocolate clams: marisco grande gratinado na brasa"
+   ],
+   "dias": "4 a 5 dias: 1 em Cabo San Lucas e El Arco, 1 em San José, 1 em Cabo Pulmo e 1 em Todos Santos.",
+   "base": "San José del Cabo; Cabo San Lucas para quem quer noite.",
+   "mover": "Carro alugado; táxis caros. La Paz fica a 2h.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês bom.",
+   "fuso": -8.5,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Muitas praias do Pacífico têm correnteza forte: nadem só nas marcadas como seguras, como Chileno e Santa María. Furacões de agosto a outubro.",
+   "wiki": [
+    "Cabo San Lucas",
+    "San José del Cabo"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Cabo Pulmo com cardumes de xaréus, tubarões-touro e raias; Pelican Rock e Neptune's Finger em El Arco; leões-marinhos em Land's End",
+   "agua": 28
+  }
+ },
+ {
+  "name": "La Paz (México)",
+  "country": "México",
+  "lat": 24.14,
+  "lon": -110.31,
+  "fh": 14.5,
+  "tags": "pnmo",
+  "hi": [
+   23,
+   25,
+   27,
+   29,
+   32,
+   34,
+   35,
+   35,
+   34,
+   31,
+   28,
+   24
+  ],
+  "rain": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   1,
+   1,
+   1
+  ],
+  "blurb": "Cidade tranquila no mar de Cortez: leões-marinhos em Espíritu Santo, tubarão-baleia e a praia de Balandra.",
+  "risk": [
+   8,
+   9,
+   10
+  ],
+  "iata": "LAP",
+  "price": 850,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "la paz baja california sur espiritu santo",
+  "guide": {
+   "sobre": "La Paz é a capital da Baixa Califórnia Sul, uma cidade de malecón calmo na beira do mar de Cortez, que Cousteau chamou de 'aquário do mundo'. É a melhor base para nadar com leões-marinhos e tubarões-baleia.",
+   "fazer": [
+    "Isla Espíritu Santo: snorkel com filhotes de leão-marinho em Los Islotes",
+    "Baía de La Paz: nado com tubarão-baleia de outubro a abril",
+    "Playa Balandra: lagoa rasa de água turquesa e a rocha El Hongo",
+    "Malecón: pôr do sol no calçadão de 5 km",
+    "El Bajo: monte submarino com mantas e tubarões-martelo"
+   ],
+   "comer": [
+    "Tacos de pescado: nos food trucks do centro",
+    "Almeja chocolata: marisco gratinado",
+    "Ceviche: de peixe ou camarão, no malecón"
+   ],
+   "dias": "4 a 5 dias: 1 em Espíritu Santo, 1 com tubarão-baleia, 1 em Balandra e 1 ou 2 de mergulho.",
+   "base": "Malecón ou centro de La Paz.",
+   "mover": "Voos com escala até La Paz (LAP) ou voo a Los Cabos e 2h de carro; carro para as praias.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês razoável.",
+   "fuso": -8.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O nado com tubarão-baleia tem cota e regras: só com operadora autorizada. Os filhotes de leão-marinho brincam mais de setembro a dezembro.",
+   "wiki": [
+    "La Paz (Baja California Sur)"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Los Islotes com colônia de leões-marinhos; El Bajo com mantas e tubarões-martelo; naufrágio Salvatierra; tubarão-baleia na baía (out a abr)",
+   "agua": 27
+  }
+ },
+ {
+  "name": "Guadalupe",
+  "country": "Guadalupe",
+  "lat": 16.2,
+  "lon": -61.55,
+  "fh": 10.5,
+  "tags": "pnmo",
+  "hi": [
+   29,
+   29,
+   29,
+   30,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   30,
+   29
+  ],
+  "rain": [
+   13,
+   10,
+   10,
+   9,
+   12,
+   13,
+   15,
+   16,
+   16,
+   17,
+   15,
+   14
+  ],
+  "blurb": "Caribe francês: vulcão La Soufrière, cachoeiras, a Reserva Cousteau e a baía de Les Saintes.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "PTP",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "guadeloupe gwada guadalupe e martinica",
+  "guide": {
+   "sobre": "Guadalupe é uma ilha francesa das Antilhas em forma de borboleta: Basse-Terre tem vulcão, floresta e cachoeiras; Grande-Terre tem praias de areia branca. Usa euro, tem voos diretos de Paris e comida crioula excelente.",
+   "fazer": [
+    "La Soufrière: trilha ao topo do vulcão entre fumarolas",
+    "Reserva Cousteau: snorkel e mergulho nas ilhetas Pigeon",
+    "Les Saintes: baía de Terre-de-Haut e o Fort Napoléon",
+    "Chutes du Carbet: cachoeiras na floresta de Basse-Terre",
+    "Plage de la Grande Anse e Sainte-Anne: praias de areia dourada e branca"
+   ],
+   "comer": [
+    "Accras de morue: bolinhos de bacalhau fritos",
+    "Colombo: curry crioulo de frango ou cabrito",
+    "Ti-punch: rum agrícola, limão e açúcar de cana"
+   ],
+   "dias": "5 a 6 dias: 2 em Basse-Terre (vulcão, Cousteau), 1 em Les Saintes, 2 em Grande-Terre.",
+   "base": "Deshaies ou Bouillante em Basse-Terre; Sainte-Anne ou Saint-François em Grande-Terre.",
+   "mover": "Voo via Paris; carro alugado; ferry até Les Saintes (1h).",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês e crioulo; inglês fraco.",
+   "fuso": -5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Voos de Paris são os mais baratos (Air France, Air Caraïbes, French bee). Fica fora de Schengen para controle de fronteira: levem passaporte. Sargaço pode chegar às praias do leste no verão.",
+   "wiki": [
+    "Guadalupe (departamento)"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Reserva Cousteau nas ilhetas Pigeon com corais, esponjas e tartarugas; naufrágio Franjack; tartarugas em Malendure",
+   "agua": 27
+  }
+ },
+ {
+  "name": "Martinica",
+  "country": "Martinica",
+  "lat": 14.64,
+  "lon": -61.02,
+  "fh": 10.5,
+  "tags": "pnmo",
+  "hi": [
+   28,
+   28,
+   29,
+   29,
+   30,
+   30,
+   30,
+   31,
+   31,
+   30,
+   29,
+   28
+  ],
+  "rain": [
+   14,
+   11,
+   11,
+   10,
+   12,
+   15,
+   17,
+   17,
+   16,
+   16,
+   15,
+   15
+  ],
+  "blurb": "Montagne Pelée, Saint-Pierre destruída em 1902, destilarias de rum agrícola e enseadas com tartarugas.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "FDF",
+  "price": 750,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "martinique madinina",
+  "guide": {
+   "sobre": "A Martinica é uma ilha francesa das Antilhas com o vulcão Montagne Pelée no norte e praias de areia branca no sul. É a terra do rum agrícola AOC, com destilarias abertas e cultura crioula forte.",
+   "fazer": [
+    "Saint-Pierre: ruínas da cidade destruída pela erupção de 1902 e naufrágios na baía",
+    "Montagne Pelée: trilha até o vulcão",
+    "Anse Dufour e Anse Noire: nadar com tartarugas em duas enseadas vizinhas",
+    "Les Salines: a praia mais bonita do sul",
+    "Habitation Clément e Depaz: destilarias de rum em antigas fazendas"
+   ],
+   "comer": [
+    "Accras de morue: bolinhos de bacalhau fritos",
+    "Blaff: peixe escaldado em caldo de limão e pimenta",
+    "Ti-punch: rum agrícola, limão e açúcar de cana"
+   ],
+   "dias": "5 a 6 dias: 2 no norte (Saint-Pierre, Pelée, rum), 1 em Anse Dufour e 2 no sul.",
+   "base": "Les Trois-Îlets ou Sainte-Anne.",
+   "mover": "Voo via Paris; carro alugado; ferry de Fort-de-France a Trois-Îlets.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês e crioulo; inglês fraco.",
+   "fuso": -5.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Levem passaporte: a ilha é França, mas fica fora de Schengen para controle de fronteira. Guadalupe fica a 4h de ferry com escala em Dominica.",
+   "wiki": [
+    "Martinica"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Naufrágios da baía de Saint-Pierre afundados na erupção de 1902; tartarugas em Anse Dufour; Rocher du Diamant",
+   "agua": 27
+  }
+ },
+ {
+  "name": "Charleston",
+  "country": "Estados Unidos",
+  "lat": 32.78,
+  "lon": -79.93,
+  "fh": 12,
+  "tags": "c",
+  "hi": [
+   15,
+   17,
+   21,
+   25,
+   29,
+   32,
+   33,
+   32,
+   30,
+   25,
+   21,
+   16
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   6,
+   7,
+   11,
+   12,
+   13,
+   9,
+   6,
+   6,
+   8
+  ],
+  "blurb": "Casarões coloridos, carvalhos com barba-de-velho, comida Lowcountry e a história do Sul em plantações.",
+  "risk": [
+   9
+  ],
+  "iata": "CHS",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "charleston carolina do sul charleston e savannah",
+  "guide": {
+   "sobre": "Charleston é uma das cidades mais bonitas do Sul dos EUA, com centro histórico de casarões, igrejas e ruas de pedra. Também é uma das melhores cidades de comida do país, e as plantações em volta contam a história da escravidão.",
+   "fazer": [
+    "Rainbow Row e The Battery: casas coloridas e o calçadão",
+    "Forte Sumter: barco até o forte onde começou a Guerra Civil",
+    "McLeod Plantation: a história contada a partir das pessoas escravizadas",
+    "King Street e City Market: lojas e o mercado das cestas gullah",
+    "Sullivan's Island: praia e restaurantes a 20 min"
+   ],
+   "comer": [
+    "Shrimp and grits: camarão com canjiquinha cremosa",
+    "She-crab soup: sopa cremosa de siri com ovas",
+    "Frango frito e biscuits: no Callie's Hot Little Biscuit"
+   ],
+   "dias": "3 a 4 dias: 2 no centro histórico, 1 em Fort Sumter e plantação, 1 de praia.",
+   "base": "Centro histórico: South of Broad ou King Street.",
+   "mover": "A pé no centro; carro para plantações e praias. Savannah fica a 2h.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Primavera (março a maio) tem azaleias e clima ameno; julho e agosto são úmidos e quentes, e setembro tem risco de furacão.",
+   "wiki": [
+    "Charleston (Carolina do Sul)"
+   ]
+  }
+ },
+ {
+  "name": "Savannah",
+  "country": "Estados Unidos",
+  "lat": 32.08,
+  "lon": -81.09,
+  "fh": 12.5,
+  "tags": "c",
+  "hi": [
+   16,
+   18,
+   22,
+   26,
+   30,
+   32,
+   33,
+   32,
+   30,
+   26,
+   21,
+   17
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   6,
+   7,
+   12,
+   13,
+   13,
+   10,
+   6,
+   6,
+   8
+  ],
+  "blurb": "22 praças arborizadas, carvalhos cobertos de musgo, casas assombradas e o Bonaventure Cemetery.",
+  "risk": [
+   9
+  ],
+  "iata": "SAV",
+  "price": 700,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "savannah georgia",
+  "guide": {
+   "sobre": "Savannah foi a primeira cidade planejada dos EUA, com 22 praças arborizadas ligadas por ruas de casarões. Tem um ritmo lento e boêmio, histórias de fantasmas e boa comida sulista.",
+   "fazer": [
+    "Praças de Savannah: Chippewa, Monterey e o Forsyth Park com sua fonte",
+    "Bonaventure Cemetery: cemitério vitoriano entre carvalhos e musgo",
+    "River Street: armazéns de algodão convertidos em bares",
+    "Mercer-Williams House: a casa do livro 'Meia-noite no Jardim do Bem e do Mal'",
+    "Tybee Island: praia e farol a 30 min"
+   ],
+   "comer": [
+    "Comida sulista em mesa coletiva: no Mrs. Wilkes' Dining Room",
+    "Frango frito e mac and cheese: nos restaurantes soul food",
+    "Pralines: doce de noz-pecã e açúcar, na River Street"
+   ],
+   "dias": "2 a 3 dias: 1 nas praças, 1 no Bonaventure e River Street, 1 em Tybee.",
+   "base": "Historic District.",
+   "mover": "A pé no centro; trolleys; carro para Tybee e Charleston (2h).",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Dentro do centro histórico pode-se beber na rua em copo plástico. Primavera é a melhor época; o Dia de São Patrício (março) é enorme.",
+   "wiki": [
+    "Savannah (Geórgia)"
+   ]
+  }
+ },
+ {
+  "name": "Acadia",
+  "country": "Estados Unidos",
+  "lat": 44.35,
+  "lon": -68.21,
+  "fh": 8.5,
+  "tags": "no",
+  "hi": [
+   -1,
+   1,
+   5,
+   11,
+   17,
+   22,
+   26,
+   25,
+   21,
+   14,
+   8,
+   2
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   12,
+   12,
+   11,
+   9,
+   9,
+   9,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Montanhas de granito rosado sobre o Atlântico, lagos, carriage roads e lagosta em Bar Harbor.",
+  "risk": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "iata": "BOS",
+  "price": 450,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "acadia national park bar harbor mount desert maine maine e acadia",
+  "guide": {
+   "sobre": "O Parque Nacional de Acadia ocupa a ilha de Mount Desert, no Maine, com montanhas de granito rosado, lagos e uma costa recortada sobre o Atlântico. Bar Harbor, ao lado, é uma vila de pousadas, barcos e lagosta.",
+   "fazer": [
+    "Cadillac Mountain: primeiro nascer do sol dos EUA em boa parte do ano",
+    "Park Loop Road e Thunder Hole: costa de penhascos e ondas",
+    "Jordan Pond: lago com chá e popovers na Jordan Pond House",
+    "Carriage roads: estradas de Rockefeller para pedalar entre pontes de pedra",
+    "Bar Harbor: barco para baleias e papagaios-do-mar"
+   ],
+   "comer": [
+    "Lobster roll: de lagosta inteira, nas lobster pounds",
+    "Popovers: pãozinho oco da Jordan Pond House",
+    "Blueberry pie: torta de mirtilo selvagem do Maine"
+   ],
+   "dias": "3 a 4 dias: 1 no Park Loop, 1 de bicicleta nas carriage roads, 1 de trilha e 1 de barco.",
+   "base": "Bar Harbor ou Southwest Harbor.",
+   "mover": "Voo para Boston e 4h30 de carro (ou voo regional a Bar Harbor); ônibus gratuito Island Explorer no verão.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "A subida de carro ao Cadillac Mountain exige reserva de maio a outubro. Muita coisa fecha de dezembro a março; julho a meados de outubro é a melhor época.",
+   "wiki": [
+    "Parque Nacional de Acadia"
+   ]
+  }
+ },
+ {
+  "name": "Portland (Maine)",
+  "country": "Estados Unidos",
+  "lat": 43.66,
+  "lon": -70.26,
+  "fh": 10,
+  "tags": "co",
+  "hi": [
+   0,
+   2,
+   6,
+   12,
+   18,
+   23,
+   27,
+   26,
+   22,
+   15,
+   9,
+   3
+  ],
+  "rain": [
+   11,
+   10,
+   11,
+   11,
+   12,
+   11,
+   9,
+   9,
+   9,
+   10,
+   11,
+   12
+  ],
+  "blurb": "Porto de tijolo com cena de comida forte, faróis na costa rochosa e ostras do Maine.",
+  "risk": [],
+  "iata": "PWM",
+  "price": 600,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "portland maine",
+  "guide": {
+   "sobre": "Portland é a maior cidade do Maine, um porto de armazéns de tijolo que virou uma das melhores cidades pequenas de comida dos EUA. Em volta há faróis, ilhas de ferry e vilas de pescadores.",
+   "fazer": [
+    "Old Port: ruas de pedra, armazéns e lojas no porto",
+    "Portland Head Light: o farol mais fotografado do Maine",
+    "Casco Bay: ferry até Peaks Island para pedalar",
+    "Eastern Promenade: parque sobre a baía",
+    "Kennebunkport e Ogunquit: vilas de praia e a Marginal Way, a 40 min"
+   ],
+   "comer": [
+    "Lobster roll: no Eventide Oyster Co. ou no Red's Eats em Wiscasset",
+    "Ostras do Maine: cruas, das fazendas do rio Damariscotta",
+    "Batatas fritas de pato e cerveja artesanal: na Duckfat e na Allagash"
+   ],
+   "dias": "3 dias: 1 no Old Port, 1 nos faróis e ilhas, 1 em Kennebunkport.",
+   "base": "Old Port ou West End.",
+   "mover": "Voo com escala até Portland (PWM) ou ônibus Concord Coach de Boston (2h); carro para a costa.",
+   "moeda": "Dólar americano (USD)",
+   "lingua": "Inglês.",
+   "fuso": -6,
+   "custo": 3,
+   "schengen": false,
+   "dica": "De junho a outubro é a época boa; no inverno faz frio forte. Acadia fica a 3h ao norte.",
+   "wiki": [
+    "Portland (Maine)"
+   ]
+  }
+ },
+ {
+  "name": "Puerto Vallarta",
+  "country": "México",
+  "lat": 20.65,
+  "lon": -105.23,
+  "fh": 14,
+  "tags": "pc",
+  "hi": [
+   27,
+   27,
+   27,
+   28,
+   30,
+   32,
+   33,
+   33,
+   33,
+   32,
+   30,
+   28
+  ],
+  "rain": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   10,
+   17,
+   17,
+   17,
+   6,
+   1,
+   1
+  ],
+  "blurb": "Malecón e cidade de ruas de pedra entre selva e mar, Yelapa de barco e baleias-jubarte no inverno.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "PVR",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "puerto vallarta vallarta puerto vallarta e sayulita",
+  "guide": {
+   "sobre": "Puerto Vallarta é uma cidade de praia do Pacífico mexicano, com centro de ruas de pedra e casas brancas entre a serra verde e a baía de Banderas. Tem vida noturna, boa comida e praias escondidas acessíveis só de barco.",
+   "fazer": [
+    "Malecón e Zona Romántica: calçadão com esculturas e bares da cidade velha",
+    "Yelapa: vila sem carros com cachoeira, só de barco",
+    "Islas Marietas: a Playa Escondida dentro de uma cratera, com cota diária",
+    "Baía de Banderas: baleias-jubarte de dezembro a março",
+    "Jardim Botânico de Vallarta: orquídeas e rio na serra"
+   ],
+   "comer": [
+    "Pescado zarandeado: peixe aberto na brasa com tempero de chile",
+    "Tacos de marlin ahumado: marlin defumado, especialidade da costa",
+    "Raicilla: destilado de agave da serra de Jalisco"
+   ],
+   "dias": "4 dias: 1 no centro e Zona Romántica, 1 em Yelapa, 1 nas Marietas e 1 de praia ou jardim botânico.",
+   "base": "Zona Romántica.",
+   "mover": "Ônibus locais e táxis; barcos de Boca de Tomatlán para Yelapa.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês bom.",
+   "fuso": -7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "A Playa Escondida tem acesso limitado: comprem com operadora autorizada. De novembro a abril é seco e tem baleias; julho a outubro é quente e chuvoso.",
+   "wiki": [
+    "Puerto Vallarta"
+   ]
+  }
+ },
+ {
+  "name": "Sayulita",
+  "country": "México",
+  "lat": 20.87,
+  "lon": -105.44,
+  "fh": 14.5,
+  "tags": "po",
+  "hi": [
+   27,
+   27,
+   27,
+   28,
+   30,
+   32,
+   33,
+   33,
+   33,
+   32,
+   30,
+   28
+  ],
+  "rain": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   10,
+   17,
+   17,
+   17,
+   6,
+   1,
+   1
+  ],
+  "blurb": "Vila de surfe com ondas para iniciantes, ruas coloridas, food stands e San Pancho tranquila ao lado.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "PVR",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "sayulita san pancho san francisco nayarit",
+  "guide": {
+   "sobre": "Sayulita é uma vila de pescadores na costa de Nayarit que virou ponto de surfe e de clima hippie, com bandeirinhas nas ruas e bares de praia. San Pancho, ao lado, é mais calma e tem pôr do sol longo.",
+   "fazer": [
+    "Praia de Sayulita: aula de surfe em ondas fáceis",
+    "Playa de los Muertos: enseada pequena atrás do cemitério colorido",
+    "San Pancho: vila vizinha com praia longa e centro cultural",
+    "Punta de Mita: snorkel e saída às Islas Marietas",
+    "Trilha a Playa Malpaso: praia deserta entre Sayulita e San Pancho"
+   ],
+   "comer": [
+    "Tacos de camarão: nas barracas da praça",
+    "Pescado zarandeado: peixe na brasa",
+    "Paletas: picolés de fruta artesanais"
+   ],
+   "dias": "3 a 4 dias: surfe de manhã, praias vizinhas à tarde e um dia em Punta de Mita.",
+   "base": "Centro de Sayulita para ficar perto de tudo, ou San Pancho para calma.",
+   "mover": "Voo para Puerto Vallarta e 45 min de táxi ou ônibus; a pé e carrinho de golfe na vila.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês bom.",
+   "fuso": -7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "O esgoto às vezes contamina a praia após chuvas fortes: no verão, confiram a qualidade da água. De novembro a abril é a melhor época.",
+   "wiki": [
+    "Sayulita"
+   ]
+  }
+ },
+ {
+  "name": "Guanajuato",
+  "country": "México",
+  "lat": 21.02,
+  "lon": -101.26,
+  "fh": 14,
+  "tags": "c",
+  "hi": [
+   21,
+   23,
+   26,
+   28,
+   29,
+   27,
+   25,
+   25,
+   24,
+   24,
+   23,
+   21
+  ],
+  "rain": [
+   2,
+   1,
+   1,
+   2,
+   4,
+   11,
+   15,
+   14,
+   11,
+   5,
+   2,
+   2
+  ],
+  "blurb": "Cidade de minas de prata num vale: casas coloridas, becos, ruas em túneis e callejoneadas à noite.",
+  "risk": [],
+  "iata": "BJX",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "guanajuato guanajuato e san miguel de allende",
+  "guide": {
+   "sobre": "Guanajuato é uma cidade de minas de prata espremida num vale, com casas coloridas, becos estreitos e ruas que passam por túneis. É estudantil, animada e barata, com teatro e música na rua.",
+   "fazer": [
+    "Callejón del Beso e Pípila: o beco mais estreito e o mirante sobre a cidade",
+    "Callejoneadas: estudantes vestidos de menestréis cantando pelos becos à noite",
+    "Teatro Juárez e Museu das Múmias: o teatro de 1903 e as múmias naturais",
+    "Mercado Hidalgo: mercado de ferro com comida e artesanato",
+    "Mina de La Valenciana: igreja barroca e descida à mina de prata"
+   ],
+   "comer": [
+    "Enchiladas mineras: enchiladas com batata, cenoura e queijo",
+    "Gorditas: massa de milho recheada, nas bancas de rua",
+    "Fresas con crema: morangos de Irapuato com creme"
+   ],
+   "dias": "3 dias: 1 no centro e túneis, 1 em museus e minas, e 1 de bate-volta a San Miguel de Allende ou Dolores Hidalgo.",
+   "base": "Centro histórico, perto do Jardín de la Unión.",
+   "mover": "Voo para León (BJX, 40 min); a pé no centro; ônibus Primera Plus para San Miguel (1h30).",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês limitado.",
+   "fuso": -7.5,
+   "custo": 1,
+   "schengen": false,
+   "dica": "O Festival Cervantino, em outubro, enche a cidade de teatro e música: reservem cedo. Ladeiras e altitude de 2.000 m cansam: sapato bom.",
+   "wiki": [
+    "Guanajuato (cidade)"
+   ]
+  }
+ },
+ {
+  "name": "San Miguel de Allende",
+  "country": "México",
+  "lat": 20.91,
+  "lon": -100.74,
+  "fh": 14.5,
+  "tags": "c",
+  "hi": [
+   23,
+   25,
+   28,
+   30,
+   31,
+   29,
+   27,
+   27,
+   26,
+   25,
+   24,
+   23
+  ],
+  "rain": [
+   2,
+   1,
+   1,
+   2,
+   4,
+   10,
+   14,
+   13,
+   11,
+   5,
+   2,
+   2
+  ],
+  "blurb": "Cidade colonial elegante com a igreja rosa, galerias, terraços, vinícolas e termas na serra.",
+  "risk": [],
+  "iata": "BJX",
+  "price": 800,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "san miguel de allende sma",
+  "guide": {
+   "sobre": "San Miguel de Allende é uma cidade colonial de ruas de pedra e casas ocres, tombada pela UNESCO e eleita muitas vezes a melhor cidade pequena do mundo. Tem galerias, restaurantes de alto nível e vinícolas novas em volta.",
+   "fazer": [
+    "Parroquia de San Miguel Arcángel: igreja neogótica rosa no Jardín principal",
+    "Fábrica La Aurora: galerias e ateliês numa fábrica têxtil",
+    "El Charco del Ingenio: jardim botânico de cactos sobre um cânion",
+    "Termas La Gruta: piscinas quentes numa caverna",
+    "Vinícolas: Cuna de Tierra e Dos Búhos, com degustação"
+   ],
+   "comer": [
+    "Rooftops: jantar com vista da Parroquia",
+    "Chiles en nogada: chile recheado com molho de nozes (agosto e setembro)",
+    "Churros: no San Agustín, com chocolate quente"
+   ],
+   "dias": "3 dias: 1 no centro, 1 nas termas e jardim, 1 em vinícolas ou bate-volta a Guanajuato.",
+   "base": "Centro, perto do Jardín.",
+   "mover": "Voo para León (BJX, 1h30 de carro) ou Querétaro (1h); a pé no centro.",
+   "moeda": "Peso mexicano (MXN)",
+   "lingua": "Espanhol; inglês bom.",
+   "fuso": -7.5,
+   "custo": 2,
+   "schengen": false,
+   "dica": "San Miguel é bem mais cara que Guanajuato. As noites de dezembro e janeiro podem chegar a 5 °C: levem casaco.",
+   "wiki": [
+    "San Miguel de Allende"
+   ]
+  }
+ },
+ {
+  "name": "Trinidad (Cuba)",
+  "country": "Cuba",
+  "lat": 21.8,
+  "lon": -79.98,
+  "fh": 12,
+  "tags": "cno",
+  "hi": [
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   32,
+   32,
+   31,
+   30,
+   29,
+   27
+  ],
+  "rain": [
+   4,
+   4,
+   4,
+   5,
+   10,
+   14,
+   13,
+   15,
+   15,
+   12,
+   6,
+   4
+  ],
+  "blurb": "Cidade colonial parada no tempo, salsa ao vivo na escadaria, o vale dos engenhos e praia Ancón perto.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "HAV",
+  "price": 600,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "trinidad cuba trinidad e vinales",
+  "guide": {
+   "sobre": "Trinidad é uma cidade colonial de ruas de pedra e casas pastel, quase intacta desde a era do açúcar, com música ao vivo toda noite. Em volta ficam o Valle de los Ingenios, a serra do Escambray e a praia Ancón.",
+   "fazer": [
+    "Plaza Mayor: palacetes coloniais e a torre do convento de San Francisco",
+    "Casa de la Música: escadaria com salsa ao vivo ao ar livre",
+    "Valle de los Ingenios: torre Manaca Iznaga e ruínas dos engenhos",
+    "Topes de Collantes: trilha até a cachoeira e a piscina natural El Nicho",
+    "Playa Ancón: praia de areia branca a 15 min"
+   ],
+   "comer": [
+    "Ropa vieja: carne desfiada no molho de tomate com arroz e feijão",
+    "Canchánchara: drinque de rum, mel e limão em pote de barro",
+    "Lechón asado: porco assado, nas casas particulares"
+   ],
+   "dias": "3 a 4 dias: 1 na cidade, 1 no vale dos engenhos, 1 em Topes de Collantes e 1 de praia.",
+   "base": "Casas particulares no centro histórico.",
+   "mover": "Voo para Havana e ônibus Viazul ou táxi compartilhado (4h30); a pé e bicitáxi.",
+   "moeda": "Peso cubano (CUP)",
+   "lingua": "Espanhol; inglês limitado.",
+   "fuso": -6,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Levem euros em espécie em notas pequenas: cartões europeus quase não funcionam. Apagões são frequentes: casas particulares com gerador valem a pena.",
+   "wiki": [
+    "Trinidad (Cuba)"
+   ]
+  }
+ },
+ {
+  "name": "Viñales",
+  "country": "Cuba",
+  "lat": 22.62,
+  "lon": -83.71,
+  "fh": 11,
+  "tags": "no",
+  "hi": [
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   31,
+   31,
+   31,
+   29,
+   28,
+   26
+  ],
+  "rain": [
+   5,
+   5,
+   4,
+   5,
+   10,
+   15,
+   14,
+   16,
+   16,
+   12,
+   6,
+   5
+  ],
+  "blurb": "Vale de mogotes e plantações de tabaco cuidadas a cavalo e boi, cavernas e charutos feitos na fazenda.",
+  "risk": [
+   9,
+   10
+  ],
+  "iata": "HAV",
+  "price": 600,
+  "eclipse": [
+   "n",
+   0,
+   0,
+   "",
+   0
+  ],
+  "alias": "vinales valle de vinales pinar del rio",
+  "guide": {
+   "sobre": "Viñales é um vale do oeste de Cuba cercado de mogotes, morros de calcário arredondados cobertos de mata, com plantações de tabaco trabalhadas como há um século. A vila é tranquila e cheia de casas particulares com varanda.",
+   "fazer": [
+    "Passeio a cavalo pelo vale: fazendas de tabaco e mogotes",
+    "Fazenda de tabaco: ver o charuto sendo enrolado e secado",
+    "Cueva del Indio: caverna com passeio de barco pelo rio subterrâneo",
+    "Mirante do Hotel Los Jazmines: vista clássica do vale",
+    "Cayo Jutías: praia de areia branca a 1h"
+   ],
+   "comer": [
+    "Comida da fazenda: porco, arroz congri e mandioca com mojo",
+    "Guayabita del Pinar: licor de goiabinha local",
+    "Frutas tropicais: café da manhã farto nas casas particulares"
+   ],
+   "dias": "3 dias: 1 a cavalo pelo vale, 1 em cavernas e mirantes, 1 em Cayo Jutías.",
+   "base": "Casas particulares na vila de Viñales.",
+   "mover": "Voo para Havana e ônibus Viazul ou táxi compartilhado (3h).",
+   "moeda": "Peso cubano (CUP)",
+   "lingua": "Espanhol; inglês limitado.",
+   "fuso": -6,
+   "custo": 1,
+   "schengen": false,
+   "dica": "Comprem charutos direto do produtor, mas levem só o permitido na bagagem. Levem euros em espécie; de novembro a abril é a época seca.",
+   "wiki": [
+    "Viñales"
+   ]
+  }
+ }
+]

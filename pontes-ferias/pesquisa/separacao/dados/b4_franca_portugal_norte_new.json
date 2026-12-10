@@ -1,0 +1,2950 @@
+[
+ {
+  "name": "Copenhague",
+  "country": "Dinamarca",
+  "lat": 55.68,
+  "lon": 12.57,
+  "fh": 2.8,
+  "tags": "c",
+  "hi": [
+   3,
+   3,
+   6,
+   11,
+   16,
+   19,
+   21,
+   21,
+   17,
+   12,
+   8,
+   4
+  ],
+  "rain": [
+   10,
+   8,
+   9,
+   8,
+   8,
+   8,
+   9,
+   10,
+   10,
+   11,
+   11,
+   11
+  ],
+  "blurb": "Canais de Nyhavn, Tivoli, bicicletas por toda parte e a nova cozinha nórdica.",
+  "risk": [],
+  "iata": "CPH",
+  "price": 150,
+  "eclipse": [
+   "p",
+   24,
+   0,
+   "11:13",
+   46
+  ],
+  "alias": "copenhagen kobenhavn copenhague e malmo",
+  "guide": {
+   "sobre": "Copenhague, capital da Dinamarca, é plana, feita para bicicletas e cheia de design, porto limpo para nadar e restaurantes premiados. Dá para viver a cidade como local: pedalar, comer em mercados e mergulhar nos banhos do porto no verão.",
+   "fazer": [
+    "Nyhavn: canal de casas coloridas, saída dos barcos de passeio pelos canais",
+    "Tivoli: parque de diversões de 1843 no centro, lindo à noite",
+    "Christiania: comunidade alternativa autogerida em antiga base militar",
+    "Louisiana: museu de arte moderna à beira-mar em Humlebæk, a 35 min de trem",
+    "Rosenborg e Torvehallerne: castelo das joias da coroa e mercado gastronômico ao lado"
+   ],
+   "comer": [
+    "Smørrebrød: pão de centeio aberto com arenque, rosbife ou ovo",
+    "Kanelsnegl: caracol doce de canela dinamarquês",
+    "Pølse: cachorro-quente dinamarquês das barracas de rua"
+   ],
+   "dias": "3 a 4 dias: dois na cidade de bicicleta, um no Louisiana e um livre para Malmö ou o castelo de Kronborg.",
+   "base": "Vesterbro ou Nørrebro: bairros vivos e mais em conta que o centro; Indre By para ficar perto de tudo.",
+   "mover": "Bicicleta alugada, metrô 24 horas e trem do aeroporto ao centro em 15 min; carro não é necessário.",
+   "moeda": "Coroa dinamarquesa (DKK)",
+   "lingua": "Dinamarquês; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Quase tudo se paga com cartão, não é preciso trocar dinheiro. O Copenhagen Card compensa se forem fazer Tivoli, Rosenborg e canais no mesmo dia.",
+   "wiki": [
+    "Copenhague"
+   ]
+  }
+ },
+ {
+  "name": "Malmö",
+  "country": "Suécia",
+  "lat": 55.6,
+  "lon": 13.0,
+  "fh": 2.8,
+  "tags": "co",
+  "hi": [
+   2,
+   3,
+   6,
+   11,
+   16,
+   19,
+   22,
+   21,
+   17,
+   12,
+   7,
+   4
+  ],
+  "rain": [
+   10,
+   8,
+   8,
+   7,
+   8,
+   8,
+   8,
+   9,
+   9,
+   10,
+   11,
+   11
+  ],
+  "blurb": "Cidade sueca do outro lado da ponte de Øresund: Turning Torso, praias urbanas e fika.",
+  "risk": [],
+  "iata": "CPH",
+  "price": 150,
+  "eclipse": [
+   "p",
+   23,
+   0,
+   "11:13",
+   46
+  ],
+  "alias": "malmo malmoe",
+  "guide": {
+   "sobre": "Malmö é a terceira cidade da Suécia, do outro lado da ponte de Øresund, a 20 min de trem do aeroporto de Copenhague. É multicultural, tranquila e boa para quem quer conhecer a Suécia com praia urbana, parques e bairros de arquitetura sustentável.",
+   "fazer": [
+    "Turning Torso e Västra Hamnen: arranha-céu torcido e bairro ecológico à beira-mar",
+    "Ribersborgs Kallbadhus: banho frio e sauna num píer de 1898",
+    "Lilla Torg e Gamla Staden: praça de casas de enxaimel e centro antigo",
+    "Castelo de Malmö e Kungsparken: fortaleza renascentista e parques",
+    "Lund: cidade universitária com catedral românica, a 12 min de trem"
+   ],
+   "comer": [
+    "Fika: café com kanelbulle, a pausa sueca",
+    "Falafel de Malmö: o lanche símbolo da cidade",
+    "Spettekaka: bolo de merengue em espeto, da Escânia"
+   ],
+   "dias": "2 a 3 dias: um no centro e na orla, um com sauna em Ribersborg e Lund, e um em Copenhague se quiserem.",
+   "base": "Centro, perto de Lilla Torg, ou Västra Hamnen para ficar junto ao mar.",
+   "mover": "Voo a Copenhague e trem Øresundståg até Malmö C (20 min); a pé, de bicicleta e ônibus na cidade.",
+   "moeda": "Coroa sueca (SEK)",
+   "lingua": "Sueco; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Levem documento no trem da ponte: a Suécia faz controles de identidade de tempos em tempos. Em Ribersborg a sauna é mista em parte do dia e nu é o normal.",
+   "wiki": [
+    "Malmö"
+   ]
+  }
+ },
+ {
+  "name": "Tallinn",
+  "country": "Estônia",
+  "lat": 59.44,
+  "lon": 24.75,
+  "fh": 4,
+  "tags": "co",
+  "hi": [
+   -1,
+   -2,
+   2,
+   9,
+   15,
+   19,
+   22,
+   20,
+   15,
+   9,
+   4,
+   1
+  ],
+  "rain": [
+   11,
+   9,
+   8,
+   6,
+   6,
+   7,
+   8,
+   9,
+   9,
+   11,
+   11,
+   11
+  ],
+  "blurb": "Cidade medieval murada intacta, bairros de madeira e preços bem abaixo do resto do Báltico nórdico.",
+  "risk": [],
+  "iata": "TLL",
+  "price": 180,
+  "eclipse": [
+   "p",
+   10,
+   0,
+   "12:25",
+   47
+  ],
+  "alias": "tallin reval tallinn e helsinki",
+  "guide": {
+   "sobre": "Tallinn, capital da Estônia, tem uma das cidades medievais muradas mais bem conservadas da Europa, com torres, igrejas e o morro de Toompea. Fora das muralhas é uma capital digital e criativa, com antigas fábricas viradas em bairros de bares e galerias.",
+   "fazer": [
+    "Cidade Velha: muralhas, torres, Praça da Prefeitura e o morro de Toompea",
+    "Mirantes de Kohtuotsa e Patkuli: telhados vermelhos e o mar",
+    "Telliskivi: antiga fábrica com galerias, bares e mercado de pulgas",
+    "Kalamaja: bairro de casas de madeira e o Museu Marítimo no hangar de hidroaviões",
+    "Kadriorg: palácio barroco de Pedro, o Grande, e o museu Kumu"
+   ],
+   "comer": [
+    "Pão de centeio estoniano: escuro e levemente adocicado",
+    "Kiluvõileib: sanduíche de espadilha em pão preto",
+    "Kama: mistura de cereais tomada com coalhada"
+   ],
+   "dias": "3 dias: um na Cidade Velha, um em Kalamaja e Telliskivi, um em Kadriorg; com mais um, bate-volta de ferry a Helsinki.",
+   "base": "Dentro ou ao lado da Cidade Velha; Kalamaja para algo mais local.",
+   "mover": "A pé no centro, bonde e ônibus gratuitos para moradores e baratos para visitantes; aeroporto a 15 min de bonde.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Estoniano; inglês excelente, russo comum.",
+   "fuso": 1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "No verão o centro lota com cruzeiros durante o dia: passeiem cedo e à noite. Dezembro tem mercado de Natal na Praça da Prefeitura.",
+   "wiki": [
+    "Tallinn"
+   ]
+  }
+ },
+ {
+  "name": "Helsinki",
+  "country": "Finlândia",
+  "lat": 60.17,
+  "lon": 24.94,
+  "fh": 4,
+  "tags": "c",
+  "hi": [
+   -1,
+   -2,
+   2,
+   8,
+   15,
+   19,
+   22,
+   20,
+   15,
+   9,
+   4,
+   1
+  ],
+  "rain": [
+   11,
+   9,
+   8,
+   6,
+   6,
+   7,
+   8,
+   10,
+   9,
+   11,
+   11,
+   11
+  ],
+  "blurb": "Capital nórdica de design, saunas públicas à beira-mar e a fortaleza-ilha de Suomenlinna.",
+  "risk": [],
+  "iata": "HEL",
+  "price": 180,
+  "eclipse": [
+   "p",
+   9,
+   0,
+   "12:26",
+   46
+  ],
+  "alias": "helsinque helsingfors",
+  "guide": {
+   "sobre": "Helsinki é uma capital de design e arquitetura no Báltico, cercada de ilhas e com saunas públicas para os locais e visitantes. É calma, verde e fácil, boa para conhecer a cultura finlandesa num fim de semana.",
+   "fazer": [
+    "Suomenlinna: fortaleza em ilhas, a 15 min de barco da Praça do Mercado",
+    "Sauna Löyly: sauna pública de design à beira-mar, com mergulho no Báltico",
+    "Catedral de Helsinki e Praça do Senado: o cartão-postal neoclássico",
+    "Oodi e Kiasma: biblioteca central e museu de arte contemporânea",
+    "Temppeliaukio: igreja escavada na rocha"
+   ],
+   "comer": [
+    "Lohikeitto: sopa finlandesa de salmão com creme",
+    "Karjalanpiirakka: pastel de centeio com arroz",
+    "Korvapuusti: pão doce de canela finlandês"
+   ],
+   "dias": "3 dias: um no centro e Design District, um em Suomenlinna e um de saunas; com mais um, ferry de 2h a Tallinn.",
+   "base": "Kamppi ou Design District, perto da Esplanadi.",
+   "mover": "Trem do aeroporto ao centro em 30 min; a pé, bonde e barcos com o bilhete HSL.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Finlandês e sueco; inglês excelente.",
+   "fuso": 1,
+   "custo": 3,
+   "schengen": true,
+   "dica": "O barco para Suomenlinna usa o bilhete comum do transporte público. Reservem a Löyly com antecedência no verão e levem roupa de banho.",
+   "wiki": [
+    "Helsinque"
+   ]
+  }
+ },
+ {
+  "name": "Bruxelas",
+  "country": "Bélgica",
+  "lat": 50.85,
+  "lon": 4.35,
+  "fh": 2,
+  "tags": "c",
+  "hi": [
+   6,
+   7,
+   11,
+   15,
+   18,
+   21,
+   23,
+   23,
+   19,
+   15,
+   10,
+   6
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   9,
+   10,
+   9,
+   9,
+   9,
+   9,
+   10,
+   12,
+   12
+  ],
+  "blurb": "Grand-Place, art nouveau, quadrinhos, cerveja trapista, chocolate e waffles na capital europeia.",
+  "risk": [],
+  "iata": "BRU",
+  "price": 80,
+  "eclipse": [
+   "p",
+   44,
+   0,
+   "11:08",
+   46
+  ],
+  "alias": "brussels bruxelles brussel bruxelas gante e bruges",
+  "guide": {
+   "sobre": "Bruxelas é a capital da Bélgica e da União Europeia, com a Grand-Place, bairros art nouveau e uma vida de cervejaria que é parte da cultura. É a base mais prática para conhecer o país: Gante, Bruges e Antuérpia ficam a menos de 1 hora de trem.",
+   "fazer": [
+    "Grand-Place e Galerias Saint-Hubert: a praça mais bonita da Europa",
+    "Museu Magritte e Museus Reais de Belas-Artes no Mont des Arts",
+    "Atomium: o átomo gigante da Expo de 1958",
+    "Rota dos quadrinhos: murais de Tintim e outros personagens pelo centro",
+    "Saint-Gilles e Ixelles: casas art nouveau de Horta e o Museu Horta"
+   ],
+   "comer": [
+    "Moules-frites: mexilhões com batatas fritas",
+    "Carbonnade flamande: carne cozida na cerveja",
+    "Waffle de Liège: waffle denso e caramelizado"
+   ],
+   "dias": "3 dias: dois no centro e bairros art nouveau, um de bate-volta a Gante ou Antuérpia.",
+   "base": "Centro perto da Grand-Place, ou Saint-Gilles e Ixelles para bares e preços melhores.",
+   "mover": "Trem do aeroporto ao centro em 20 min; metrô, bonde e a pé no centro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês e holandês; inglês muito bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Nas ruas ao lado da Grand-Place os restaurantes de moules com garçom na porta são armadilha de turista. Dezembro tem mercado de Natal e luzes na praça.",
+   "wiki": [
+    "Bruxelas"
+   ]
+  }
+ },
+ {
+  "name": "Gante",
+  "country": "Bélgica",
+  "lat": 51.05,
+  "lon": 3.72,
+  "fh": 2,
+  "tags": "c",
+  "hi": [
+   6,
+   7,
+   11,
+   15,
+   18,
+   21,
+   23,
+   23,
+   20,
+   15,
+   10,
+   6
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   9,
+   9,
+   9,
+   9,
+   9,
+   10,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Cidade medieval viva e universitária: Graslei, castelo dos Condes e o Retábulo de van Eyck.",
+  "risk": [],
+  "iata": "BRU",
+  "price": 80,
+  "eclipse": [
+   "p",
+   44,
+   0,
+   "11:08",
+   45
+  ],
+  "alias": "ghent gent gand",
+  "guide": {
+   "sobre": "Gante tem cais góticos, um castelo medieval no meio da cidade e o Retábulo do Cordeiro Místico, mas é uma cidade universitária de verdade, menos tomada por excursões que Bruges. À noite, com os prédios iluminados, é das mais bonitas de Flandres.",
+   "fazer": [
+    "Graslei e Korenlei: cais de casas de guildas sobre o rio Lys",
+    "Gravensteen: castelo dos Condes de Flandres no centro",
+    "Catedral de São Bavão: o Retábulo de Gante dos irmãos van Eyck",
+    "Campanário (Belfort): subida para vista dos três torreões",
+    "Patershol e Werregarenstraat: vielas de restaurantes e a rua dos grafites"
+   ],
+   "comer": [
+    "Waterzooi: ensopado cremoso de frango ou peixe de Gante",
+    "Cuberdon: bala em forma de nariz com recheio de framboesa",
+    "Cerveja Gruut: cervejaria local que usa ervas em vez de lúpulo"
+   ],
+   "dias": "2 a 3 dias: um no centro medieval, um de museus (MSK e SMAK) e barco, e um de bate-volta a Bruges (25 min).",
+   "base": "Centro histórico ou Patershol.",
+   "mover": "Trem de Bruxelas Aeroporto (40 min) até Gent-Sint-Pieters e bonde ao centro; tudo a pé ou de bicicleta.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Holandês (flamengo); inglês excelente.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Retábulo tem ingresso e horário próprios na catedral: comprem online. As Gentse Feesten, em julho, enchem a cidade de música por dez dias.",
+   "wiki": [
+    "Gante"
+   ]
+  }
+ },
+ {
+  "name": "Bruges",
+  "country": "Bélgica",
+  "lat": 51.21,
+  "lon": 3.22,
+  "fh": 2,
+  "tags": "c",
+  "hi": [
+   6,
+   7,
+   10,
+   14,
+   17,
+   20,
+   22,
+   22,
+   19,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   9,
+   9,
+   9,
+   9,
+   9,
+   10,
+   11,
+   13,
+   13
+  ],
+  "blurb": "A cidade medieval mais preservada de Flandres: canais, beguinário, campanário e chocolate.",
+  "risk": [],
+  "iata": "BRU",
+  "price": 80,
+  "eclipse": [
+   "p",
+   44,
+   0,
+   "11:08",
+   45
+  ],
+  "alias": "brugge bruges e gante",
+  "guide": {
+   "sobre": "Bruges é uma cidade medieval quase intacta, com canais, praças de casas de guilda e o beguinário, patrimônio da UNESCO. De dia lota com excursões; dormir lá permite vê-la vazia e iluminada.",
+   "fazer": [
+    "Markt e Belfort: praça central e subida de 366 degraus ao campanário",
+    "Barco pelos canais: meia hora entre pontes e casas medievais",
+    "Beguinário e Minnewater: o canto mais tranquilo, cedo de manhã",
+    "Damme: vila a 7 km pela ciclovia ao lado do canal",
+    "Groeningemuseum: pintura flamenga de van Eyck e Memling"
+   ],
+   "comer": [
+    "Moules-frites: mexilhões com batata frita",
+    "Chocolate belga: pralinés das chocolatarias artesanais",
+    "Cerveja Zot e Straffe Hendrik: da cervejaria De Halve Maan, no centro"
+   ],
+   "dias": "2 a 3 dias: um no centro e canais, um de bicicleta até Damme, e um na costa belga (Ostende) ou em Gante.",
+   "base": "Dentro do centro histórico, perto do Markt ou do beguinário.",
+   "mover": "Trem de Bruxelas Aeroporto (1h30) ou de Bruxelas centro (1h); tudo a pé ou de bicicleta.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Holandês (flamengo); inglês excelente.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Durmam em Bruges: os grupos de excursão saem às 17h e a cidade fica de vocês. Barcos dos canais param em parte do inverno.",
+   "wiki": [
+    "Bruges"
+   ]
+  }
+ },
+ {
+  "name": "Highlands",
+  "country": "Reino Unido",
+  "lat": 57.3,
+  "lon": -5.0,
+  "fh": 2.3,
+  "tags": "no",
+  "hi": [
+   7,
+   7,
+   9,
+   11,
+   14,
+   17,
+   19,
+   18,
+   16,
+   12,
+   9,
+   7
+  ],
+  "rain": [
+   14,
+   11,
+   13,
+   10,
+   10,
+   10,
+   11,
+   12,
+   12,
+   14,
+   14,
+   14
+  ],
+  "blurb": "A Escócia selvagem: Glencoe, Loch Ness, castelos e estradas vazias entre vales e lagos.",
+  "risk": [],
+  "iata": "EDI",
+  "price": 90,
+  "eclipse": [
+   "p",
+   22,
+   0,
+   "09:58",
+   42
+  ],
+  "alias": "scottish highlands terras altas inverness glencoe highlands e ilha de skye",
+  "guide": {
+   "sobre": "As Terras Altas são a Escócia selvagem: vales profundos, lagos, castelos e estradas de pista única quase vazias. Dá para rodar de carro entre Glencoe, Fort William e Inverness com caminhadas curtas e destilarias no caminho.",
+   "fazer": [
+    "Glencoe: vale de montanhas com trilhas curtas e longas",
+    "Loch Ness e Urquhart Castle: ruínas à beira do lago",
+    "Eilean Donan: castelo numa ilhota, na estrada para Skye",
+    "Viaduto de Glenfinnan: o trem a vapor Jacobite que aparece em Harry Potter",
+    "Ben Nevis: a montanha mais alta do Reino Unido, com trilha ou teleférico em Nevis Range"
+   ],
+   "comer": [
+    "Haggis com neeps and tatties: bucho recheado com nabo e batata",
+    "Cullen skink: sopa de hadoque defumado",
+    "Uísque single malt: destilarias de Speyside e Oban"
+   ],
+   "dias": "4 a 5 dias: carro de Edimburgo ou Inverness por Glencoe, Fort William e Loch Ness.",
+   "base": "Inverness como base, com noites em Fort William ou Glencoe.",
+   "mover": "Voo a Edimburgo (ou Inverness com conexão em Londres) e carro alugado: mão inglesa e estradas de pista única com recuos. Trem West Highland de Glasgow a Fort William.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês; gaélico em placas.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Levem repelente para os midges (junho a agosto) e capa de chuva sempre.",
+   "wiki": [
+    "Terras Altas da Escócia",
+    "Glencoe"
+   ]
+  }
+ },
+ {
+  "name": "Ilha de Skye",
+  "country": "Reino Unido",
+  "lat": 57.41,
+  "lon": -6.2,
+  "fh": 2.3,
+  "tags": "n",
+  "hi": [
+   7,
+   7,
+   8,
+   10,
+   13,
+   15,
+   17,
+   17,
+   15,
+   12,
+   9,
+   7
+  ],
+  "rain": [
+   20,
+   16,
+   18,
+   13,
+   12,
+   12,
+   14,
+   16,
+   17,
+   19,
+   19,
+   20
+  ],
+  "blurb": "Pináculos do Old Man of Storr, falésias do Quiraing e piscinas de fadas na ilha mais dramática da Escócia.",
+  "risk": [],
+  "iata": "EDI",
+  "price": 90,
+  "eclipse": [
+   "p",
+   23,
+   0,
+   "09:57",
+   41
+  ],
+  "alias": "isle of skye skye an t-eilean sgitheanach",
+  "guide": {
+   "sobre": "A Ilha de Skye tem algumas das paisagens mais dramáticas da Europa: pináculos de rocha, falésias, cachoeiras e o mar por todo lado. É para caminhar, dirigir devagar e dormir em vilarejos de pescadores como Portree.",
+   "fazer": [
+    "Old Man of Storr: trilha de 1h até os pináculos de rocha",
+    "Quiraing: crista de falésias no norte da ilha",
+    "Fairy Pools: piscinas de água azul ao pé das Cuillin",
+    "Neist Point: farol no extremo oeste, pôr do sol e baleias às vezes",
+    "Talisker: destilaria à beira do Loch Harport"
+   ],
+   "comer": [
+    "Frutos do mar de Portree: vieiras, lagostins e mexilhões",
+    "Cullen skink: sopa de hadoque defumado",
+    "Uísque Talisker: o single malt da ilha"
+   ],
+   "dias": "3 dias: um no norte (Storr e Quiraing), um nas Cuillin e Fairy Pools, um no oeste com Neist Point.",
+   "base": "Portree, ou casas de hóspedes em Broadford e Dunvegan.",
+   "mover": "Voo a Edimburgo ou Glasgow e carro (5h a 6h) pela ponte de Kyle of Lochalsh; ou trem até Mallaig e ferry a Armadale. Na ilha, só carro.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês; gaélico em placas.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Hospedagem em Skye esgota meses antes no verão: reservem primeiro. Precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar.",
+   "wiki": [
+    "Ilha de Skye"
+   ]
+  }
+ },
+ {
+  "name": "Bath",
+  "country": "Reino Unido",
+  "lat": 51.38,
+  "lon": -2.36,
+  "fh": 2.1,
+  "tags": "c",
+  "hi": [
+   8,
+   9,
+   11,
+   14,
+   17,
+   20,
+   22,
+   22,
+   19,
+   15,
+   11,
+   8
+  ],
+  "rain": [
+   12,
+   10,
+   10,
+   9,
+   9,
+   8,
+   8,
+   9,
+   9,
+   12,
+   12,
+   12
+  ],
+  "blurb": "Termas romanas, Royal Crescent e casas georgianas de pedra cor de mel.",
+  "risk": [],
+  "iata": "BRS",
+  "price": 70,
+  "eclipse": [
+   "p",
+   45,
+   0,
+   "09:56",
+   44
+  ],
+  "alias": "bath e cotswolds",
+  "guide": {
+   "sobre": "Bath é uma cidade georgiana de pedra cor de mel construída sobre termas romanas, patrimônio da UNESCO. É pequena, elegante e ótima para um fim de semana de spa, Jane Austen e pubs.",
+   "fazer": [
+    "Roman Baths: termas romanas no centro",
+    "Thermae Bath Spa: piscina termal na cobertura com vista dos telhados",
+    "Royal Crescent e The Circus: semicírculo de casas georgianas",
+    "Pulteney Bridge e abadia de Bath: ponte com lojas e a abadia gótica",
+    "Castle Combe: vilarejo de pedra a 30 min de carro"
+   ],
+   "comer": [
+    "Cream tea: scones com clotted cream e geleia",
+    "Sally Lunn bun: pão doce da casa mais antiga de Bath",
+    "Sunday roast: assado com Yorkshire pudding no pub"
+   ],
+   "dias": "2 a 3 dias: um nas termas e no centro, um no spa e no Royal Crescent, e um de bate-volta a Castle Combe ou Wells.",
+   "base": "Centro de Bath, perto da abadia.",
+   "mover": "Voo a Bristol e ônibus A4 (1h) ou trem de Bristol Temple Meads (15 min); a pé na cidade.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Reservem horário no Thermae Bath Spa: nos fins de semana há fila.",
+   "wiki": [
+    "Bath"
+   ]
+  }
+ },
+ {
+  "name": "Cotswolds",
+  "country": "Reino Unido",
+  "lat": 51.93,
+  "lon": -1.77,
+  "fh": 2.1,
+  "tags": "n",
+  "hi": [
+   7,
+   8,
+   11,
+   14,
+   17,
+   20,
+   22,
+   21,
+   19,
+   14,
+   10,
+   7
+  ],
+  "rain": [
+   12,
+   10,
+   10,
+   9,
+   9,
+   8,
+   8,
+   9,
+   9,
+   12,
+   12,
+   12
+  ],
+  "blurb": "Colinas verdes e vilarejos de pedra dourada: Bibury, Bourton-on-the-Water, pubs com lareira e jardins.",
+  "risk": [],
+  "iata": "BRS",
+  "price": 70,
+  "eclipse": [
+   "p",
+   44,
+   0,
+   "09:56",
+   45
+  ],
+  "alias": "cotswold hills",
+  "guide": {
+   "sobre": "Os Cotswolds são colinas no coração da Inglaterra cheias de vilarejos de casas de pedra cor de mel, igrejas de lã medievais, pubs e jardins. É o interior inglês de cartão-postal, para dirigir devagar, caminhar entre vilas e dormir num pub com quartos.",
+   "fazer": [
+    "Bibury: Arlington Row, fileira de casas de tecelões do século XIV",
+    "Bourton-on-the-Water: a vila das pontes baixas sobre o rio Windrush",
+    "Stow-on-the-Wold e Chipping Campden: praças de mercado, antiquários e pubs",
+    "Cotswold Way: trilha entre vilarejos, com trechos de 2 a 3 horas",
+    "Blenheim Palace ou Sudeley Castle: palácios e jardins nas bordas da região"
+   ],
+   "comer": [
+    "Cream tea: scones com clotted cream e geleia",
+    "Sunday roast: assado com Yorkshire pudding no pub",
+    "Double Gloucester: queijo local, às vezes de fazenda"
+   ],
+   "dias": "3 dias: um no norte (Chipping Campden, Broadway, Stow), um no centro (Bourton, Bibury) e um de caminhada ou palácio.",
+   "base": "Pub com quartos ou B&B em Stow-on-the-Wold, Chipping Campden ou Burford.",
+   "mover": "Voo a Bristol ou Londres e carro alugado (mão inglesa); trem de Londres a Moreton-in-Marsh, mas entre as vilas os ônibus são raros.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Cheguem cedo a Bibury e Bourton: estacionar ao meio-dia no verão é difícil.",
+   "wiki": [
+    "Cotswolds",
+    "Bibury"
+   ]
+  }
+ },
+ {
+  "name": "Collioure",
+  "country": "França",
+  "lat": 42.53,
+  "lon": 3.08,
+  "fh": 1.0,
+  "tags": "cp",
+  "hi": [
+   13,
+   13,
+   16,
+   18,
+   21,
+   25,
+   28,
+   28,
+   25,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   5,
+   4,
+   5,
+   6,
+   5,
+   3,
+   2,
+   3,
+   4,
+   6,
+   5,
+   5
+  ],
+  "blurb": "Vila de pescadores e pintores na Côte Vermeille: igreja-farol, castelo à beira d'água e vinhos de Banyuls.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 50,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "10:55",
+   46
+  ],
+  "alias": "cotlliure perpignan e collioure",
+  "guide": {
+   "sobre": "Collioure é uma vila de pescadores catalã com igreja-farol, castelo real e casas coloridas à beira d'água que encantaram Matisse e Derain. Fica a 2h de Barcelona, entre vinhedos em terraços e enseadas da Côte Vermeille.",
+   "fazer": [
+    "Notre-Dame-des-Anges: igreja com campanário-farol sobre a praia",
+    "Château Royal e Chemin du Fauvisme: castelo e o percurso dos quadros de Matisse e Derain",
+    "Fort Saint-Elme: forte no morro com vista da costa",
+    "Banyuls-sur-Mer: adegas de vinho doce e trilha subaquática na reserva marinha de Cerbère-Banyuls",
+    "Trilha costeira até Port-Vendres: enseadas e vinhedos sobre o mar"
+   ],
+   "comer": [
+    "Anchovas de Collioure: salgadas artesanalmente desde a Idade Média",
+    "Banyuls: vinho doce natural, ótimo com chocolate",
+    "Bouillinade: ensopado catalão de peixe e batata"
+   ],
+   "dias": "2 a 3 dias: um na vila e no forte, um em Banyuls com mergulho ou adegas, e um de trilha ou em Perpignan.",
+   "base": "Na própria Collioure, perto do porto; ou Banyuls e Port-Vendres, mais baratos.",
+   "mover": "Trem de Barcelona a Portbou ou Cerbère e TER até Collioure (2h a 2h30); ou carro (2h). A pé na vila.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês, com algum catalão; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em julho e agosto Collioure lota e estacionar é quase impossível: vão de trem. Primavera e setembro são a melhor época.",
+   "wiki": [
+    "Collioure",
+    "Banyuls-sur-Mer"
+   ]
+  }
+ },
+ {
+  "name": "Perpignan",
+  "country": "França",
+  "lat": 42.7,
+  "lon": 2.9,
+  "fh": 0.9,
+  "tags": "c",
+  "hi": [
+   13,
+   14,
+   16,
+   18,
+   22,
+   26,
+   29,
+   29,
+   25,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   5,
+   4,
+   5,
+   6,
+   5,
+   4,
+   2,
+   3,
+   4,
+   6,
+   5,
+   5
+  ],
+  "blurb": "Antiga capital do Reino de Maiorca: palácio gótico, centro catalão e trem para a Côte Vermeille.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 50,
+  "eclipse": [
+   "p",
+   77,
+   0,
+   "10:55",
+   46
+  ],
+  "alias": "perpinya perpinhã",
+  "guide": {
+   "sobre": "Perpignan foi capital do Reino de Maiorca e ainda é catalã no sotaque, na comida e nas festas. É uma cidade de bom preço, com centro antigo animado e trem para as praias de Collioure e os castelos cátaros.",
+   "fazer": [
+    "Palais des Rois de Majorque: palácio gótico no alto da cidade",
+    "Le Castillet: torre-portão de tijolo e museu catalão",
+    "Catedral de Saint-Jean-Baptiste e Campo Santo: claustro-cemitério gótico",
+    "Mercados da Place de la République e bairro de Saint-Jacques",
+    "Castelo de Salses ou Peyrepertuse: fortalezas na fronteira com os castelos cátaros"
+   ],
+   "comer": [
+    "Rousquilles: biscoito em anel com glacê, típico do Roussillon",
+    "Cargolade: caracóis na brasa, da tradição catalã",
+    "Muscat de Rivesaltes: vinho doce da região"
+   ],
+   "dias": "2 dias: um no centro e no palácio, um de bate-volta a Collioure ou aos castelos cátaros.",
+   "base": "Centro, perto do Castillet ou da Place de la Loge.",
+   "mover": "TGV/AVE de Barcelona (1h20) ou carro (2h); a pé no centro e trem regional para a costa.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês, com algum catalão; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Na Semana Santa há a procissão da Sanch, com capuzes vermelhos e pretos. Para ver castelos cátaros, carro é indispensável.",
+   "wiki": [
+    "Perpinhã"
+   ]
+  }
+ },
+ {
+  "name": "Coimbra",
+  "country": "Portugal",
+  "lat": 40.21,
+  "lon": -8.43,
+  "fh": 1.8,
+  "tags": "c",
+  "hi": [
+   14,
+   16,
+   19,
+   20,
+   23,
+   27,
+   29,
+   30,
+   28,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   11,
+   9,
+   8,
+   10,
+   8,
+   4,
+   2,
+   2,
+   5,
+   10,
+   10,
+   11
+  ],
+  "blurb": "Universidade medieval, Biblioteca Joanina e fado estudantil na antiga capital de Portugal.",
+  "risk": [],
+  "iata": "OPO",
+  "price": 70,
+  "eclipse": [
+   "p",
+   87,
+   0,
+   "09:45",
+   37
+  ],
+  "alias": "coimbra e aveiro",
+  "guide": {
+   "sobre": "Coimbra foi capital de Portugal e tem uma das universidades mais antigas da Europa, com a Biblioteca Joanina e vida estudantil intensa. A cidade sobe o morro do rio Mondego até a universidade, com fado de Coimbra à noite.",
+   "fazer": [
+    "Universidade de Coimbra: Paço das Escolas, Biblioteca Joanina e torre",
+    "Sé Velha e Alta: ruas íngremes medievais e as repúblicas estudantis",
+    "Mosteiro de Santa Cruz: túmulos dos primeiros reis de Portugal",
+    "Fado ao Centro ou À Capella: fado de Coimbra, cantado por homens de capa",
+    "Conímbriga: ruínas romanas com mosaicos, a 20 min"
+   ],
+   "comer": [
+    "Leitão à Bairrada: leitão assado com pele crocante, na Mealhada",
+    "Chanfana: cabrito cozido no vinho tinto",
+    "Pastéis de Santa Clara: doce conventual de amêndoa e ovos"
+   ],
+   "dias": "2 a 3 dias: um na universidade e Alta, um na Baixa e Santa Cruz, e um em Conímbriga ou na Mealhada.",
+   "base": "Baixa de Coimbra, perto do rio.",
+   "mover": "Voo ao Porto e trem Alfa Pendular até Coimbra-B (1h), ou de Lisboa (1h45); a pé e de elevador entre Baixa e Alta.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "A Biblioteca Joanina tem entradas por horário e esgota: reservem o bilhete da universidade online. A Queima das Fitas, em maio, enche a cidade de estudantes.",
+   "wiki": [
+    "Coimbra",
+    "Universidade de Coimbra"
+   ]
+  }
+ },
+ {
+  "name": "Aveiro",
+  "country": "Portugal",
+  "lat": 40.64,
+  "lon": -8.65,
+  "fh": 1.8,
+  "tags": "cp",
+  "hi": [
+   14,
+   15,
+   17,
+   18,
+   20,
+   23,
+   24,
+   25,
+   24,
+   21,
+   17,
+   15
+  ],
+  "rain": [
+   12,
+   10,
+   9,
+   10,
+   8,
+   4,
+   2,
+   2,
+   5,
+   11,
+   11,
+   12
+  ],
+  "blurb": "Canais com barcos moliceiros, ovos moles, salinas e as casas listradas da Costa Nova.",
+  "risk": [],
+  "iata": "OPO",
+  "price": 70,
+  "eclipse": [
+   "p",
+   86,
+   0,
+   "09:45",
+   37
+  ],
+  "alias": "aveiro costa nova",
+  "guide": {
+   "sobre": "Aveiro é a cidade dos canais, dos barcos moliceiros pintados e dos ovos moles, com fachadas art nouveau. A 15 min ficam as salinas, a Praia da Barra e as casas listradas coloridas da Costa Nova.",
+   "fazer": [
+    "Canais de Aveiro: passeio de moliceiro entre casas art nouveau",
+    "Costa Nova: casas listradas coloridas, mercado de peixe e praia",
+    "Praia da Barra: farol mais alto de Portugal",
+    "Salinas de Aveiro: passeio entre os tanques de sal e banho de lama",
+    "Museu de Aveiro: convento de Jesus com talha dourada"
+   ],
+   "comer": [
+    "Ovos moles: doce de gema em hóstias com forma de concha",
+    "Caldeirada de enguias: ensopado da ria",
+    "Tripas de Aveiro: crepe doce recheado"
+   ],
+   "dias": "2 dias: um na cidade e canais, um na Costa Nova e Barra; com mais tempo, bate-volta a Coimbra.",
+   "base": "Centro de Aveiro junto aos canais, ou na Costa Nova no verão.",
+   "mover": "Voo ao Porto e trem até Aveiro (45 min a 1h); a pé no centro, ônibus ou bicicleta até a Costa Nova.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Os barcos de moliceiro param no fim da tarde: façam o passeio cedo. O mar na Costa Nova é frio e tem correnteza; prefiram as praias com salva-vidas.",
+   "wiki": [
+    "Aveiro",
+    "Costa Nova"
+   ]
+  }
+ },
+ {
+  "name": "Óbidos",
+  "country": "Portugal",
+  "lat": 39.36,
+  "lon": -9.16,
+  "fh": 2,
+  "tags": "c",
+  "hi": [
+   15,
+   16,
+   18,
+   19,
+   21,
+   24,
+   26,
+   26,
+   25,
+   22,
+   18,
+   16
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   9,
+   7,
+   3,
+   1,
+   1,
+   4,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Vila branca dentro de muralhas medievais, ginjinha em copo de chocolate e mosteiros góticos ao lado.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   90,
+   0,
+   "09:44",
+   36
+  ],
+  "alias": "obidos obidos e nazare",
+  "guide": {
+   "sobre": "Óbidos é uma vila branca de flores e ruas de pedra inteira dentro de muralhas medievais, a 1 h de Lisboa. Dormir dentro das muralhas, quando os ônibus de excursão vão embora, é o melhor programa.",
+   "fazer": [
+    "Muralhas de Óbidos: volta completa no alto, com vista dos telhados",
+    "Rua Direita e Igreja de Santa Maria: ginjinha e azulejos",
+    "Livraria de Santiago: livraria dentro de igreja",
+    "Mosteiro de Alcobaça: túmulos de Pedro e Inês, a 40 min",
+    "Lagoa de Óbidos e Foz do Arelho: praia de lagoa e de mar a 15 min"
+   ],
+   "comer": [
+    "Ginjinha de Óbidos: licor de ginja servido em copinho de chocolate",
+    "Pão de ló de Alfeizerão: bolo úmido de ovos",
+    "Caldeirada: ensopado de peixes da costa"
+   ],
+   "dias": "2 dias: um na vila e muralhas, um entre Alcobaça, Batalha ou a lagoa; dá para juntar Nazaré e Peniche.",
+   "base": "Dentro das muralhas, numa casa antiga ou na pousada do castelo.",
+   "mover": "Ônibus Rápida Verde de Lisboa (1h) ou carro; a pé na vila. Para os mosteiros, carro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "De dia a Rua Direita lota: passeiem cedo e à noite. O Festival do Chocolate (primavera) e a Vila Natal (dezembro) enchem a vila.",
+   "wiki": [
+    "Óbidos",
+    "Muralhas de Óbidos"
+   ]
+  }
+ },
+ {
+  "name": "Nazaré",
+  "country": "Portugal",
+  "lat": 39.6,
+  "lon": -9.07,
+  "fh": 2,
+  "tags": "p",
+  "hi": [
+   15,
+   16,
+   17,
+   18,
+   20,
+   22,
+   24,
+   24,
+   24,
+   21,
+   18,
+   16
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   9,
+   7,
+   3,
+   1,
+   1,
+   4,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Praia de pescadores e as maiores ondas surfadas do mundo, com o mosteiro de Alcobaça ao lado.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   89,
+   0,
+   "09:44",
+   36
+  ],
+  "alias": "nazare praia do norte",
+  "guide": {
+   "sobre": "A Nazaré mistura praia de pescadores, mulheres de sete saias e as maiores ondas surfadas do mundo na Praia do Norte. No verão é praia familiar; no inverno, espetáculo de surfe de ondas gigantes.",
+   "fazer": [
+    "Forte de São Miguel Arcanjo: farol e mirante das ondas gigantes na Praia do Norte",
+    "Sítio da Nazaré: funicular até o mirante sobre a praia",
+    "Praia da Nazaré: areal largo com barcos e peixe secando ao sol",
+    "Mosteiro de Alcobaça: cozinha monumental e túmulos de Pedro e Inês, a 15 min",
+    "Mosteiro da Batalha: gótico manuelino e as Capelas Imperfeitas, a 30 min"
+   ],
+   "comer": [
+    "Caldeirada da Nazaré: ensopado de peixes variados",
+    "Peixe seco: carapau seco ao sol na praia",
+    "Sardinhas assadas: nas tascas da marginal no verão"
+   ],
+   "dias": "2 a 3 dias: um na praia e no Sítio, um no forte e na Praia do Norte, e um para Alcobaça e Batalha.",
+   "base": "Perto da praia, na marginal, ou no Sítio com vista.",
+   "mover": "Ônibus Rede Expressos de Lisboa (1h45) ou carro; funicular entre a praia e o Sítio.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "As ondas gigantes aparecem de outubro a março, com swell grande: acompanhem as previsões e vão ao forte cedo. No verão o mar tem correnteza forte; respeitem as bandeiras.",
+   "wiki": [
+    "Nazaré (Portugal)",
+    "Praia do Norte"
+   ]
+  }
+ },
+ {
+  "name": "Comporta",
+  "country": "Portugal",
+  "lat": 38.38,
+  "lon": -8.78,
+  "fh": 2,
+  "tags": "pno",
+  "hi": [
+   15,
+   16,
+   19,
+   20,
+   23,
+   27,
+   29,
+   29,
+   27,
+   23,
+   19,
+   16
+  ],
+  "rain": [
+   9,
+   8,
+   6,
+   7,
+   5,
+   2,
+   0,
+   0,
+   3,
+   7,
+   8,
+   9
+  ],
+  "blurb": "Praias imensas, arrozais, dunas e casas de palha: o refúgio discreto a 1 h de Lisboa.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   94,
+   0,
+   "09:44",
+   36
+  ],
+  "alias": "comporta carvalhal comporta e costa vicentina",
+  "guide": {
+   "sobre": "A Comporta é uma faixa de praias imensas, arrozais, dunas e casas de palha, refúgio discreto a 1 h de Lisboa. É lugar de praia longa, restaurante de areia e pôr do sol, sem prédios.",
+   "fazer": [
+    "Praia da Comporta e Carvalhal: areia sem fim e restaurantes de praia",
+    "Cais Palafítico da Carrasqueira: cais de madeira sobre estacas dos pescadores",
+    "Pego e Brejos da Carregueira: praias mais vazias e dunas",
+    "Passeio a cavalo: pela praia e pelos arrozais",
+    "Reserva Natural do Estuário do Sado: golfinhos de barco desde Setúbal ou Troia"
+   ],
+   "comer": [
+    "Arroz de lingueirão: arroz malandro de mariscos",
+    "Choco frito: lula frita típica de Setúbal",
+    "Ameijoas à Bulhão Pato: amêijoas com alho e coentros"
+   ],
+   "dias": "3 dias: dois de praia entre Comporta, Carvalhal e Pego, e um para Carrasqueira e golfinhos no Sado.",
+   "base": "Casas de campo e hotéis rurais em Comporta, Carvalhal ou Brejos.",
+   "mover": "Carro de Lisboa (1h) ou ferry Setúbal–Troia e estrada; sem carro é difícil chegar às praias.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Em julho e agosto a Comporta enche de lisboetas e os preços sobem: junho e setembro são ideais. Reservem mesa nos restaurantes de praia no fim de semana.",
+   "wiki": [
+    "Comporta"
+   ]
+  }
+ },
+ {
+  "name": "Costa Vicentina",
+  "country": "Portugal",
+  "lat": 37.72,
+  "lon": -8.78,
+  "fh": 2,
+  "tags": "pno",
+  "hi": [
+   16,
+   17,
+   18,
+   19,
+   21,
+   23,
+   25,
+   25,
+   25,
+   22,
+   19,
+   17
+  ],
+  "rain": [
+   8,
+   7,
+   6,
+   6,
+   4,
+   1,
+   0,
+   0,
+   2,
+   6,
+   7,
+   8
+  ],
+  "blurb": "Falésias, enseadas vazias e a Rota Vicentina a pé na costa mais selvagem de Portugal.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   95,
+   0,
+   "09:43",
+   36
+  ],
+  "alias": "rota vicentina milfontes zambujeira odeceixe",
+  "guide": {
+   "sobre": "A Costa Vicentina é um parque natural de falésias e enseadas quase sem construção no sudoeste de Portugal, entre o Alentejo e o Algarve. É lugar de caminhar o Trilho dos Pescadores, surfar e dormir em vilas brancas como Vila Nova de Milfontes.",
+   "fazer": [
+    "Vila Nova de Milfontes: foz do rio Mira e praias de rio e de mar",
+    "Trilho dos Pescadores: trecho da Rota Vicentina entre Almograve e Zambujeira",
+    "Zambujeira do Mar: vila sobre a falésia e a praia de Carvalhal",
+    "Odeceixe: praia na foz do rio entre o Alentejo e o Algarve",
+    "Cabo de São Vicente e Sagres: o fim da Europa, a 1h30 ao sul"
+   ],
+   "comer": [
+    "Percebes: cracas do Atlântico apanhadas nas rochas",
+    "Polvo assado: de Odemira, com batata a murro",
+    "Medronho: aguardente do fruto do medronheiro"
+   ],
+   "dias": "3 a 4 dias: dois em Milfontes com o trilho e um ou dois em Zambujeira e Odeceixe.",
+   "base": "Vila Nova de Milfontes ou Zambujeira do Mar.",
+   "mover": "Voo a Lisboa e carro (2h30) ou ônibus Rede Expressos até Milfontes; carro para as praias, ou a pé pela Rota Vicentina.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O mar é frio e de ondas fortes mesmo no verão: respeitem as bandeiras. Primavera é a melhor época para a Rota Vicentina; no verão o sol nas falésias é duro.",
+   "wiki": [
+    "Parque Natural do Sudoeste Alentejano e Costa Vicentina",
+    "Vila Nova de Milfontes"
+   ]
+  }
+ },
+ {
+  "name": "Tomar",
+  "country": "Portugal",
+  "lat": 39.6,
+  "lon": -8.41,
+  "fh": 2,
+  "tags": "co",
+  "hi": [
+   14,
+   16,
+   19,
+   21,
+   24,
+   29,
+   32,
+   32,
+   29,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   11,
+   9,
+   8,
+   10,
+   7,
+   3,
+   1,
+   1,
+   4,
+   10,
+   10,
+   12
+  ],
+  "blurb": "Convento de Cristo dos Templários, centro antigo à beira do Nabão e o castelo de Almourol no Tejo.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   89,
+   0,
+   "09:44",
+   36
+  ],
+  "alias": "tomar e fatima",
+  "guide": {
+   "sobre": "Tomar foi a sede da Ordem dos Templários em Portugal, e o Convento de Cristo é um dos monumentos mais ricos do país. A cidade é calma, com centro antigo à beira do rio Nabão e boa comida a preço baixo.",
+   "fazer": [
+    "Convento de Cristo: charola templária e a janela manuelina",
+    "Praça da República e Igreja de São João Baptista: centro antigo",
+    "Sinagoga de Tomar: uma das mais antigas de Portugal, do século XV",
+    "Mata dos Sete Montes e Parque do Mouchão: jardins junto ao rio",
+    "Castelo de Almourol: castelo templário numa ilha do Tejo, a 25 min"
+   ],
+   "comer": [
+    "Fatias de Tomar: doce de gemas cozido em banho-maria",
+    "Queijo do Rabaçal: de cabra e ovelha",
+    "Cabrito assado: com batata no forno a lenha"
+   ],
+   "dias": "2 dias: um no convento e no centro, um em Almourol e Fátima ou nas grutas de Mira de Aire.",
+   "base": "Centro de Tomar, perto da Praça da República.",
+   "mover": "Trem de Lisboa até Tomar (2h); a pé na cidade e carro para Almourol e grutas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "A Festa dos Tabuleiros acontece a cada quatro anos, em julho, e lota a cidade. O convento fecha em alguns feriados: confiram antes.",
+   "wiki": [
+    "Tomar",
+    "Convento de Cristo"
+   ]
+  }
+ },
+ {
+  "name": "Fátima",
+  "country": "Portugal",
+  "lat": 39.63,
+  "lon": -8.67,
+  "fh": 2,
+  "tags": "co",
+  "hi": [
+   13,
+   14,
+   17,
+   18,
+   21,
+   25,
+   28,
+   28,
+   26,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   12,
+   11,
+   9,
+   11,
+   8,
+   4,
+   1,
+   1,
+   5,
+   11,
+   12,
+   13
+  ],
+  "blurb": "Um dos maiores santuários marianos do mundo, procissão das velas e grutas de Mira de Aire ao lado.",
+  "risk": [],
+  "iata": "LIS",
+  "price": 80,
+  "eclipse": [
+   "p",
+   89,
+   0,
+   "09:44",
+   36
+  ],
+  "alias": "fatima cova da iria",
+  "guide": {
+   "sobre": "Fátima é um dos maiores santuários marianos do mundo, onde em 1917 três pastorinhos disseram ter visto Nossa Senhora. Além da peregrinação, é base para as grutas da serra de Aire e para os mosteiros de Batalha e Alcobaça.",
+   "fazer": [
+    "Santuário de Fátima: Capelinha das Aparições, basílicas e a procissão das velas à noite",
+    "Aljustrel: casas dos pastorinhos e o caminho dos Valinhos",
+    "Grutas de Mira de Aire: maior gruta visitável de Portugal",
+    "Pegadas de Dinossáurios da Serra de Aire: trilhos de saurópodes numa pedreira",
+    "Mosteiro da Batalha: gótico manuelino a 20 min"
+   ],
+   "comer": [
+    "Cabrito assado: com batata no forno a lenha",
+    "Queijo do Rabaçal: de cabra e ovelha",
+    "Pastéis de Fátima: doces conventuais vendidos junto ao santuário"
+   ],
+   "dias": "2 dias: um no santuário com a procissão das velas, um nas grutas e em Batalha ou Tomar.",
+   "base": "Hotéis e casas de peregrinos perto do santuário, ou Tomar para algo mais calmo.",
+   "mover": "Ônibus Rede Expressos de Lisboa (1h30); a pé no santuário e carro para grutas e mosteiros.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Português; inglês bom no turismo, espanhol entendido.",
+   "fuso": -1,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Em 12 e 13 de maio e de outubro chegam centenas de milhares de peregrinos: reservem com meses de antecedência ou evitem essas datas. A procissão das velas acontece todas as noites de abril a outubro.",
+   "wiki": [
+    "Fátima (Portugal)",
+    "Santuário de Fátima"
+   ]
+  }
+ },
+ {
+  "name": "Montpellier",
+  "country": "França",
+  "lat": 43.61,
+  "lon": 3.88,
+  "fh": 1.6,
+  "tags": "c",
+  "hi": [
+   12,
+   13,
+   16,
+   18,
+   22,
+   27,
+   29,
+   29,
+   25,
+   20,
+   15,
+   12
+  ],
+  "rain": [
+   5,
+   4,
+   4,
+   6,
+   5,
+   3,
+   2,
+   3,
+   4,
+   6,
+   6,
+   5
+  ],
+  "blurb": "Cidade universitária jovem e elegante, centro medieval de pedra clara e praias e ostras a 20 min.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 70,
+  "eclipse": [
+   "p",
+   73,
+   0,
+   "10:55",
+   43
+  ],
+  "alias": "montpelhier montpellier e camargue",
+  "guide": {
+   "sobre": "Montpellier é uma cidade universitária animada, com centro medieval de pedra clara, praças com terraços e bairros novos de arquitetura ousada. O Mediterrâneo fica a 20 min e Sète e o lago de Thau completam um fim de semana de comida e mar.",
+   "fazer": [
+    "Place de la Comédie e Écusson: centro histórico de vielas e praças",
+    "Promenade du Peyrou e Arco do Triunfo: jardim com aqueduto do século XVIII",
+    "Musée Fabre: um dos melhores museus de belas-artes do sul da França",
+    "Antigone e Port Marianne: bairros de arquitetura contemporânea",
+    "Sète: canais, porto de pesca e o cemitério marinho, a 30 min de trem"
+   ],
+   "comer": [
+    "Tielle sétoise: torta de polvo com tomate, de Sète",
+    "Ostras de Bouzigues: do lago de Thau",
+    "Grisettes de Montpellier: balinhas de mel e alcaçuz"
+   ],
+   "dias": "2 a 3 dias: dois no centro e no Fabre, um em Sète com ostras no lago de Thau.",
+   "base": "Écusson, o centro histórico, ou perto da Comédie.",
+   "mover": "Trem de Barcelona (3h, direto); bonde e a pé na cidade; bonde e ônibus até as praias.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O centro é quase todo para pedestres: deixem o carro fora. Em agosto a cidade esvazia de estudantes e muitos restaurantes tiram férias.",
+   "wiki": [
+    "Montpellier"
+   ]
+  }
+ },
+ {
+  "name": "Camargue",
+  "country": "França",
+  "lat": 43.45,
+  "lon": 4.43,
+  "fh": 1.8,
+  "tags": "pno",
+  "hi": [
+   12,
+   13,
+   16,
+   18,
+   22,
+   26,
+   29,
+   29,
+   25,
+   20,
+   15,
+   12
+  ],
+  "rain": [
+   5,
+   4,
+   4,
+   6,
+   5,
+   3,
+   2,
+   3,
+   4,
+   6,
+   6,
+   5
+  ],
+  "blurb": "Delta do Ródano com flamingos, cavalos brancos, touros, salinas rosadas e a cidade murada de Aigues-Mortes.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 70,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "10:56",
+   44
+  ],
+  "alias": "camarga camargue saintes-maries-de-la-mer",
+  "guide": {
+   "sobre": "A Camargue é o delta do Ródano: lagoas, salinas rosadas, flamingos, touros negros e cavalos brancos montados pelos gardians. Tem praias selvagens e vilas como Saintes-Maries-de-la-Mer e a medieval Aigues-Mortes.",
+   "fazer": [
+    "Parc Ornithologique du Pont de Gau: flamingos de perto",
+    "Saintes-Maries-de-la-Mer: praia, igreja-fortaleza e passeio a cavalo",
+    "Aigues-Mortes: muralhas do século XIII e salinas cor-de-rosa",
+    "Plage de Beauduc ou Piémanson: praias selvagens no fim de estradas de terra",
+    "Arles: anfiteatro romano e os lugares de Van Gogh, na porta do delta"
+   ],
+   "comer": [
+    "Gardiane de taureau: guisado de touro com arroz da Camargue",
+    "Arroz vermelho da Camargue: cultivado no delta",
+    "Flor de sal de Aigues-Mortes: no peixe e nos caramelos"
+   ],
+   "dias": "2 a 3 dias: um em Saintes-Maries com cavalos e flamingos, um em Aigues-Mortes e salinas, e um em Arles.",
+   "base": "Mas (fazendas) com quartos na Camargue, Saintes-Maries-de-la-Mer ou Aigues-Mortes.",
+   "mover": "Trem de Barcelona a Montpellier, Nîmes ou Arles e carro alugado; há ônibus de Arles a Saintes-Maries, mas carro ou bicicleta é bem melhor.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Mosquitos no verão são muitos: repelente forte. A romaria cigana de Saintes-Maries, em 24 e 25 de maio, lota a vila.",
+   "wiki": [
+    "Camargue",
+    "Aigues-Mortes"
+   ]
+  }
+ },
+ {
+  "name": "Toulouse",
+  "country": "França",
+  "lat": 43.6,
+  "lon": 1.44,
+  "fh": 1.7,
+  "tags": "c",
+  "hi": [
+   10,
+   12,
+   15,
+   17,
+   21,
+   25,
+   28,
+   28,
+   25,
+   20,
+   13,
+   10
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   10,
+   10,
+   7,
+   5,
+   6,
+   6,
+   8,
+   9,
+   9
+  ],
+  "blurb": "A cidade rosa da Airbus e do cassoulet: tijolos, Saint-Sernin, Canal du Midi e a Cité de l'Espace.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   73,
+   0,
+   "10:53",
+   42
+  ],
+  "alias": "tolosa toulouse e carcassonne",
+  "guide": {
+   "sobre": "Toulouse é a quarta cidade da França, de tijolos rosados, estudantes e indústria aeroespacial, com o rio Garona e o Canal du Midi. É uma cidade de praças com terraços, mercados e cozinha do sudoeste.",
+   "fazer": [
+    "Capitole e Basílica de Saint-Sernin: praça central e maior igreja românica da Europa",
+    "Couvent des Jacobins: a palmeira gótica de pedra",
+    "Cité de l'Espace e Aeroscopia: foguetes, estação Mir e o Concorde",
+    "Canal du Midi: passeio de bicicleta ou barco sob os plátanos",
+    "Marché Victor Hugo: mercado coberto com restaurantes no andar de cima"
+   ],
+   "comer": [
+    "Cassoulet: feijão branco com pato confitado e linguiça de Toulouse",
+    "Violetas cristalizadas: doce de Toulouse",
+    "Magret de pato: do sudoeste, grelhado"
+   ],
+   "dias": "2 a 3 dias: dois no centro e na Cité de l'Espace, um de bate-volta a Carcassonne ou Albi.",
+   "base": "Carmes ou Saint-Étienne, no centro.",
+   "mover": "Carro (3h30) ou trem via Narbonne; metrô, bonde e bicicletas na cidade.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O passe Pass Tourisme dá transporte e museus por 1 a 3 dias. Almocem no Marché Victor Hugo: comida boa e barata.",
+   "wiki": [
+    "Toulouse"
+   ]
+  }
+ },
+ {
+  "name": "Carcassonne",
+  "country": "França",
+  "lat": 43.21,
+  "lon": 2.35,
+  "fh": 1.5,
+  "tags": "c",
+  "hi": [
+   10,
+   12,
+   15,
+   17,
+   21,
+   26,
+   29,
+   29,
+   25,
+   20,
+   14,
+   11
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   9,
+   8,
+   6,
+   4,
+   5,
+   6,
+   7,
+   8,
+   8
+  ],
+  "blurb": "A Cité de Carcassonne, maior cidadela medieval murada da Europa, e os castelos cátaros em volta.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 70,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "10:54",
+   43
+  ],
+  "alias": "carcassona carcasona",
+  "guide": {
+   "sobre": "A Cité de Carcassonne é uma cidadela de 52 torres e muralha dupla, restaurada no século XIX, sobre a cidade baixa e o Canal du Midi. É a porta de entrada para os castelos cátaros e os vinhos do Languedoc.",
+   "fazer": [
+    "Cité de Carcassonne: muralhas, lices e a cidade de noite",
+    "Château Comtal: castelo condal e o passeio pelas muralhas",
+    "Basílica de Saint-Nazaire: vitrais e rosáceas góticas",
+    "Bastide Saint-Louis e Canal du Midi: cidade baixa e passeio de barco",
+    "Castelos cátaros: Peyrepertuse, Quéribus ou Lastours, a 1h"
+   ],
+   "comer": [
+    "Cassoulet de Carcassonne: com pato e às vezes perdiz",
+    "Vinhos do Languedoc: Minervois e Corbières",
+    "Blanquette de Limoux: espumante mais antigo da França"
+   ],
+   "dias": "2 dias: um na Cité, dormindo lá ou ao lado, e um nos castelos cátaros ou no Canal du Midi.",
+   "base": "Dentro da Cité para a magia, ou na Bastide Saint-Louis pelo preço.",
+   "mover": "Carro de Barcelona (3h) ou trem via Narbonne (3h30); a pé entre a Cité e a cidade baixa (20 min). Carro para os castelos.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Vejam a Cité à noite ou bem cedo: de dia está lotada. Em 14 de julho há fogos sobre as muralhas, um dos maiores da França.",
+   "wiki": [
+    "Carcassonne",
+    "Cité de Carcassonne"
+   ]
+  }
+ },
+ {
+  "name": "Avignon",
+  "country": "França",
+  "lat": 43.95,
+  "lon": 4.81,
+  "fh": 2.1,
+  "tags": "c",
+  "hi": [
+   10,
+   12,
+   16,
+   19,
+   23,
+   28,
+   31,
+   30,
+   26,
+   20,
+   14,
+   10
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   6,
+   6,
+   4,
+   2,
+   3,
+   5,
+   7,
+   7,
+   6
+  ],
+  "blurb": "Palácio dos Papas, a ponte cortada sobre o Ródano e o festival de teatro de julho.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 90,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "10:57",
+   44
+  ],
+  "alias": "avinhao avignon e luberon",
+  "guide": {
+   "sobre": "Avignon foi sede do papado no século XIV e ainda tem muralhas inteiras, o maior palácio gótico do mundo e o festival de teatro de julho. É base prática para a Provença: Châteauneuf-du-Pape, Pont du Gard e Luberon ficam a menos de 1 h.",
+   "fazer": [
+    "Palais des Papes: palácio gótico dos papas",
+    "Pont Saint-Bénézet: a ponte cortada da canção",
+    "Rocher des Doms: jardim no alto com vista do Ródano",
+    "Les Halles: mercado coberto com parede verde",
+    "Châteauneuf-du-Pape: degustação de vinho nas adegas, a 20 min"
+   ],
+   "comer": [
+    "Tian provençal: legumes assados em camadas",
+    "Châteauneuf-du-Pape: tinto encorpado da vila ao lado",
+    "Papalines d'Avignon: bombons de chocolate com licor de ervas"
+   ],
+   "dias": "2 a 3 dias: um no palácio e centro, um em Châteauneuf-du-Pape ou Pont du Gard, e um em Villeneuve-lès-Avignon.",
+   "base": "Intramuros, dentro das muralhas.",
+   "mover": "Carro de Barcelona (4h) ou trem via Montpellier ou Nîmes; a pé dentro das muralhas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Festival d'Avignon em julho lota tudo: reservem cedo ou evitem. O Avignon City Pass compensa para palácio, ponte e museus.",
+   "wiki": [
+    "Avinhão",
+    "Palácio dos Papas"
+   ]
+  }
+ },
+ {
+  "name": "Luberon",
+  "country": "França",
+  "lat": 43.83,
+  "lon": 5.3,
+  "fh": 2.2,
+  "tags": "no",
+  "hi": [
+   10,
+   11,
+   15,
+   18,
+   22,
+   27,
+   30,
+   30,
+   25,
+   19,
+   13,
+   10
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   7,
+   6,
+   4,
+   2,
+   3,
+   5,
+   7,
+   7,
+   6
+  ],
+  "blurb": "A Provença das vilas no alto dos morros: Gordes, Roussillon, Ménerbes, lavanda e mercados.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 90,
+  "eclipse": [
+   "p",
+   72,
+   0,
+   "10:57",
+   44
+  ],
+  "alias": "luberon gordes roussillon",
+  "guide": {
+   "sobre": "O Luberon é a Provença das vilas de pedra no alto dos morros, lavandas, vinhedos, falésias de ocre e mercados semanais. É para dirigir devagar entre vilas, almoçar em terraços e dormir num mas ou chambre d'hôte.",
+   "fazer": [
+    "Gordes e Abbaye de Sénanque: vila em cascata e lavanda na abadia (fim de junho e julho)",
+    "Roussillon e Sentier des Ocres: trilha entre falésias vermelhas e laranja",
+    "Bonnieux, Ménerbes e Lacoste: vilas no alto com vista do vale",
+    "L'Isle-sur-la-Sorgue: mercado de antiguidades de domingo e rodas d'água",
+    "Colorado Provençal: antigas minas de ocre em Rustrel"
+   ],
+   "comer": [
+    "Tapenade e azeite de Nyons: de azeitona preta",
+    "Melão de Cavaillon: doce, no verão",
+    "Vinho Côtes du Luberon: rosé e tinto das vilas"
+   ],
+   "dias": "3 dias: um em Gordes e Sénanque, um em Roussillon e no Colorado, e um de mercado e vilas do sul (Lourmarin, Bonnieux).",
+   "base": "Gordes, Bonnieux, Ménerbes ou Lourmarin, em chambres d'hôtes ou mas.",
+   "mover": "Carro de Barcelona (4h) ou trem até Avignon e carro alugado; sem carro não dá.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Os mercados semanais são o programa: Gordes terça, Lourmarin sexta, Apt sábado. A lavanda floresce do fim de junho a meados de julho.",
+   "wiki": [
+    "Luberon",
+    "Gordes"
+   ]
+  }
+ },
+ {
+  "name": "Roterdã",
+  "country": "Países Baixos",
+  "lat": 51.92,
+  "lon": 4.48,
+  "fh": 2.1,
+  "tags": "c",
+  "hi": [
+   6,
+   7,
+   10,
+   14,
+   18,
+   20,
+   23,
+   23,
+   19,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   13,
+   10,
+   11,
+   9,
+   9,
+   10,
+   10,
+   10,
+   11,
+   12,
+   13,
+   13
+  ],
+  "blurb": "Arquitetura ousada do maior porto da Europa: Markthal, casas-cubo, Depot Boijmans e os moinhos de Kinderdijk.",
+  "risk": [],
+  "iata": "RTM",
+  "price": 90,
+  "eclipse": [
+   "p",
+   40,
+   0,
+   "11:08",
+   45
+  ],
+  "alias": "rotterdam roterda e haia",
+  "guide": {
+   "sobre": "Roterdã foi reconstruída depois da guerra como laboratório de arquitetura moderna, com casas-cubo, o Markthal e a ponte Erasmus sobre o maior porto da Europa. É uma cidade jovem, de bares, museus e comida de rua, diferente de Amsterdã.",
+   "fazer": [
+    "Markthal e casas-cubo: mercado coberto em arco e casas inclinadas de Piet Blom",
+    "Depot Boijmans: armazém de arte espelhado com terraço no telhado",
+    "Ponte Erasmus e Hotel New York: Kop van Zuid e o antigo terminal de transatlânticos",
+    "Kinderdijk: 19 moinhos do século XVIII, de waterbus",
+    "Delfshaven: porto antigo de onde partiram os Pais Peregrinos"
+   ],
+   "comer": [
+    "Kibbeling: pedaços de peixe empanado com molho de alho",
+    "Haring: arenque cru com cebola, comido na barraca",
+    "Stroopwafel: biscoito de calda quente, melhor no mercado"
+   ],
+   "dias": "2 a 3 dias: um no centro e Markthal, um em Kinderdijk e Delfshaven, e um de bate-volta a Delft e Haia.",
+   "base": "Centro, Kop van Zuid ou Witte de With.",
+   "mover": "Aeroporto de Roterdã a 20 min do centro, ou Schiphol a 25 min de trem; metrô, bonde e bicicleta.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Holandês; inglês excelente.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Paguem trem e metrô passando o cartão sem contato (OVpay). O Depot Boijmans exige reserva de horário.",
+   "wiki": [
+    "Roterdã",
+    "Kinderdijk"
+   ]
+  }
+ },
+ {
+  "name": "Haia",
+  "country": "Países Baixos",
+  "lat": 52.08,
+  "lon": 4.3,
+  "fh": 2.2,
+  "tags": "cp",
+  "hi": [
+   6,
+   6,
+   9,
+   13,
+   17,
+   19,
+   22,
+   22,
+   19,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   13,
+   10,
+   11,
+   9,
+   9,
+   10,
+   10,
+   10,
+   11,
+   12,
+   13,
+   13
+  ],
+  "blurb": "Vermeer no Mauritshuis, o Binnenhof, a praia de Scheveningen e Delft ao lado.",
+  "risk": [],
+  "iata": "RTM",
+  "price": 90,
+  "eclipse": [
+   "p",
+   39,
+   0,
+   "11:08",
+   45
+  ],
+  "alias": "the hague den haag la haye s-gravenhage",
+  "guide": {
+   "sobre": "Haia é a sede do governo holandês e dos tribunais internacionais, uma cidade elegante de palácios, embaixadas e museus. Tem praia própria em Scheveningen e Delft a 15 min de bonde.",
+   "fazer": [
+    "Mauritshuis: a Moça com Brinco de Pérola de Vermeer e Rembrandt",
+    "Binnenhof e Hofvijver: complexo do parlamento à beira do lago",
+    "Kunstmuseum Den Haag: a maior coleção de Mondrian do mundo",
+    "Scheveningen: praia, píer e peixarias",
+    "Delft: canais, a cerâmica azul e a Nieuwe Kerk"
+   ],
+   "comer": [
+    "Haring: arenque cru com cebola, em Scheveningen",
+    "Kibbeling: peixe empanado frito",
+    "Bitterballen: croquete de carne para o fim de tarde no café"
+   ],
+   "dias": "2 a 3 dias: um nos museus e no centro, um em Scheveningen e um em Delft.",
+   "base": "Centro, perto do Binnenhof, ou Scheveningen para ficar na praia.",
+   "mover": "Trem de Schiphol (30 min) ou de Roterdã (25 min); bonde até a praia e Delft.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Holandês; inglês excelente.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Binnenhof está em reforma até o fim da década: vejam por fora pelo lago. No verão Scheveningen tem pavilhões de praia com música até tarde.",
+   "wiki": [
+    "Haia",
+    "Delft"
+   ]
+  }
+ },
+ {
+  "name": "Liverpool",
+  "country": "Reino Unido",
+  "lat": 53.41,
+  "lon": -2.98,
+  "fh": 2.3,
+  "tags": "c",
+  "hi": [
+   8,
+   8,
+   10,
+   13,
+   16,
+   18,
+   20,
+   20,
+   18,
+   14,
+   11,
+   8
+  ],
+  "rain": [
+   13,
+   10,
+   11,
+   9,
+   9,
+   9,
+   9,
+   10,
+   10,
+   13,
+   13,
+   13
+  ],
+  "blurb": "Beatles, docas reformadas à beira do Mersey, Anfield e uma vida noturna das mais animadas do país.",
+  "risk": [],
+  "iata": "LPL",
+  "price": 70,
+  "eclipse": [
+   "p",
+   37,
+   0,
+   "09:58",
+   43
+  ],
+  "alias": "liverpool e manchester",
+  "guide": {
+   "sobre": "Liverpool é a cidade dos Beatles e do futebol, com as docas de tijolo reformadas à beira do Mersey e uma vida noturna das mais animadas do Reino Unido. Tem museus gratuitos, duas catedrais imensas e gente simpática.",
+   "fazer": [
+    "Royal Albert Dock e The Beatles Story: docas à beira do Mersey",
+    "Cavern Club e Mathew Street: o porão onde os Beatles começaram",
+    "Anfield ou Goodison: tour do estádio ou jogo da Premier League",
+    "Catedral Anglicana: a maior do Reino Unido, com subida à torre",
+    "Museu de Liverpool e Tate Liverpool: gratuitos, nas docas"
+   ],
+   "comer": [
+    "Scouse: ensopado de carne e batata que deu nome aos de Liverpool",
+    "Fish and chips: peixe empanado com batata",
+    "Pub lunch no Philharmonic: pub vitoriano famoso"
+   ],
+   "dias": "2 a 3 dias: um nas docas e museus, um de Beatles e futebol, e um em Manchester ou no Chester.",
+   "base": "Ropewalks ou Baltic Triangle, perto do centro.",
+   "mover": "Voo direto a Liverpool e ônibus 500 ao centro (30 min); a pé no centro e trem Merseyrail.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Ingressos de Premier League vendem quase só para sócios: busquem pacotes oficiais de hospitalidade ou jogos de copa.",
+   "wiki": [
+    "Liverpool"
+   ]
+  }
+ },
+ {
+  "name": "Manchester",
+  "country": "Reino Unido",
+  "lat": 53.48,
+  "lon": -2.24,
+  "fh": 2.3,
+  "tags": "c",
+  "hi": [
+   7,
+   8,
+   10,
+   13,
+   16,
+   19,
+   20,
+   20,
+   18,
+   14,
+   10,
+   8
+  ],
+  "rain": [
+   14,
+   11,
+   12,
+   10,
+   10,
+   10,
+   10,
+   11,
+   11,
+   14,
+   14,
+   14
+  ],
+  "blurb": "Cidade da revolução industrial, do Oasis e de dois gigantes do futebol: Northern Quarter, museus e pubs.",
+  "risk": [],
+  "iata": "MAN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   36,
+   0,
+   "09:58",
+   43
+  ],
+  "alias": "manchester city united",
+  "guide": {
+   "sobre": "Manchester foi a primeira cidade industrial do mundo e hoje é a capital criativa do norte da Inglaterra, com museus gratuitos, armazéns de tijolo virados em bares e a cena musical do Joy Division e do Oasis. É também a cidade do City e do United.",
+   "fazer": [
+    "Northern Quarter: bares, lojas de discos, cafés e grafites",
+    "Science and Industry Museum: fábricas e a primeira estação de trem de passageiros",
+    "Old Trafford ou Etihad: tour do estádio ou jogo da Premier League",
+    "John Rylands Library: biblioteca neogótica de leitura deslumbrante",
+    "Ancoats e Castlefield: antigos moinhos e canais com restaurantes"
+   ],
+   "comer": [
+    "Curry Mile: restaurantes indianos e paquistaneses em Rusholme",
+    "Manchester tart: torta de creme e geleia com coco",
+    "Pie and peas: torta de carne com ervilhas no pub"
+   ],
+   "dias": "2 a 3 dias: um no centro e museus, um de futebol e Northern Quarter, e um em Liverpool (50 min de trem) ou no Peak District.",
+   "base": "Northern Quarter ou Ancoats.",
+   "mover": "Trem do aeroporto ao centro em 15 min; a pé, ônibus grátis no centro e bonde Metrolink.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 2,
+   "schengen": false,
+   "dica": "Precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Muitos museus são gratuitos; o Mackie Mayor, em Ancoats, é o mercado de comida mais legal para almoçar.",
+   "wiki": [
+    "Manchester"
+   ]
+  }
+ },
+ {
+  "name": "Oxford",
+  "country": "Reino Unido",
+  "lat": 51.75,
+  "lon": -1.26,
+  "fh": 2.1,
+  "tags": "c",
+  "hi": [
+   8,
+   9,
+   12,
+   15,
+   18,
+   21,
+   23,
+   23,
+   20,
+   15,
+   11,
+   8
+  ],
+  "rain": [
+   11,
+   9,
+   9,
+   9,
+   9,
+   8,
+   8,
+   8,
+   8,
+   11,
+   11,
+   11
+  ],
+  "blurb": "Cidade universitária de colleges góticos, a Bodleian, a Radcliffe Camera e o salão que inspirou Hogwarts.",
+  "risk": [],
+  "iata": "LHR",
+  "price": 90,
+  "eclipse": [
+   "p",
+   43,
+   0,
+   "09:57",
+   44
+  ],
+  "alias": "oxford e cambridge",
+  "guide": {
+   "sobre": "Oxford é a universidade mais antiga do mundo anglófono, com dezenas de colleges, cada um com capela, pátio e jardim, no meio de uma cidade de pedra dourada. É mais urbana que Cambridge, com pubs históricos e Blenheim Palace e os Cotswolds ao lado.",
+   "fazer": [
+    "Bodleian Library e Radcliffe Camera: bibliotecas históricas (visita guiada)",
+    "Christ Church: college e o salão que inspirou Hogwarts",
+    "Ashmolean e Pitt Rivers: museus gratuitos de arte e antropologia",
+    "Punting no Cherwell: barco a vara a partir da Magdalen Bridge",
+    "Blenheim Palace: palácio onde nasceu Churchill, a 20 min"
+   ],
+   "comer": [
+    "Afternoon tea: scones e sanduíches de pepino",
+    "Pub lunch no Turf Tavern ou no Eagle and Child",
+    "Fish and chips: peixe empanado com batata"
+   ],
+   "dias": "2 a 3 dias: um nos colleges e bibliotecas, um em museus e punting, e um em Blenheim ou nos Cotswolds.",
+   "base": "Centro de Oxford ou Jericho.",
+   "mover": "Voo a Londres e ônibus direto (Heathrow 1h30, Gatwick 2h) ou trem de Londres Paddington (1h); a pé na cidade.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Os colleges fecham em semanas de provas (maio e junho): confiram horários no site de cada um.",
+   "wiki": [
+    "Oxford",
+    "Universidade de Oxford"
+   ]
+  }
+ },
+ {
+  "name": "Cambridge",
+  "country": "Reino Unido",
+  "lat": 52.2,
+  "lon": 0.12,
+  "fh": 2.1,
+  "tags": "c",
+  "hi": [
+   7,
+   8,
+   12,
+   15,
+   18,
+   21,
+   23,
+   23,
+   20,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   10,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   9,
+   10,
+   10
+  ],
+  "blurb": "Colleges à beira do rio Cam, a capela do King's College e barcos punt pelos Backs.",
+  "risk": [],
+  "iata": "STN",
+  "price": 70,
+  "eclipse": [
+   "p",
+   40,
+   0,
+   "09:58",
+   45
+  ],
+  "alias": "cambridge university",
+  "guide": {
+   "sobre": "Cambridge é uma cidade universitária medieval mais verde e tranquila que Oxford, com colleges cujos jardins descem até o rio Cam. Dá para fazer tudo a pé ou de bicicleta e passar a tarde num barco punt.",
+   "fazer": [
+    "King's College Chapel: abóbada em leque e coro famoso",
+    "Punting no Cam: barco a vara pelos Backs, entre jardins dos colleges",
+    "Trinity College e Wren Library: biblioteca de Christopher Wren",
+    "Fitzwilliam Museum: arte e antiguidades, gratuito",
+    "Grantchester: caminhada pelos prados até o chá no Orchard"
+   ],
+   "comer": [
+    "Chelsea bun da Fitzbillies: pão doce pegajoso de canela",
+    "Pub lunch no The Eagle: pub onde anunciaram o DNA",
+    "Afternoon tea no Orchard de Grantchester"
+   ],
+   "dias": "2 dias: um nos colleges e punting, um no Fitzwilliam e em Grantchester; com mais um, Ely e sua catedral.",
+   "base": "Centro histórico ou perto do Jesus Green.",
+   "mover": "Voo a Stansted e trem direto (35 min); a pé e de bicicleta na cidade.",
+   "moeda": "Libra esterlina (GBP)",
+   "lingua": "Inglês.",
+   "fuso": -1,
+   "custo": 3,
+   "schengen": false,
+   "dica": "Precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Evitem os punts com vendedores de rua: os oficiais na Mill Pond ou na Quayside saem mais em conta se pegarem no início do dia.",
+   "wiki": [
+    "Cambridge",
+    "Universidade de Cambridge"
+   ]
+  }
+ },
+ {
+  "name": "Nancy",
+  "country": "França",
+  "lat": 48.69,
+  "lon": 6.18,
+  "fh": 1.8,
+  "tags": "co",
+  "hi": [
+   5,
+   7,
+   12,
+   15,
+   19,
+   23,
+   25,
+   25,
+   21,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   11,
+   10,
+   10,
+   9,
+   11,
+   9,
+   9,
+   8,
+   8,
+   10,
+   11,
+   12
+  ],
+  "blurb": "Place Stanislas dourada, berço do art nouveau francês e macarons na Lorena.",
+  "risk": [],
+  "iata": "CDG",
+  "price": 90,
+  "eclipse": [
+   "p",
+   52,
+   0,
+   "11:03",
+   45
+  ],
+  "alias": "nancy e metz",
+  "guide": {
+   "sobre": "Nancy, capital histórica da Lorena, tem uma das praças mais bonitas da Europa e é berço do art nouveau francês da Escola de Nancy. É uma cidade elegante e tranquila, boa para um fim de semana de arquitetura e doces.",
+   "fazer": [
+    "Place Stanislas: praça do século XVIII com portões dourados, iluminada à noite",
+    "Musée de l'École de Nancy: art nouveau de Gallé e Majorelle",
+    "Villa Majorelle: casa art nouveau restaurada",
+    "Parc de la Pépinière e Place de la Carrière: jardins e praça ao lado",
+    "Metz: catedral de vitrais e Centre Pompidou, a 40 min de trem"
+   ],
+   "comer": [
+    "Quiche lorraine: a original, com bacon e creme",
+    "Macarons de Nancy: das Sœurs Macarons",
+    "Bergamotes de Nancy: balinhas de bergamota"
+   ],
+   "dias": "2 dias: um na Place Stanislas e centro, um em art nouveau; com mais um, Metz.",
+   "base": "Perto da Place Stanislas.",
+   "mover": "Voo a Paris e TGV de CDG ou Paris Est (1h30); a pé e bonde na cidade.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em dezembro há mercados de Natal e a festa de São Nicolau, padroeiro da Lorena. O passe de museus Nancy Pass compensa para dois ou mais.",
+   "wiki": [
+    "Nancy",
+    "Praça Stanislas"
+   ]
+  }
+ },
+ {
+  "name": "Metz",
+  "country": "França",
+  "lat": 49.12,
+  "lon": 6.18,
+  "fh": 2,
+  "tags": "co",
+  "hi": [
+   5,
+   7,
+   11,
+   15,
+   19,
+   22,
+   25,
+   24,
+   20,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   11,
+   10,
+   10,
+   9,
+   10,
+   9,
+   9,
+   8,
+   8,
+   10,
+   11,
+   12
+  ],
+  "blurb": "Catedral gótica de vitrais imensos, Centre Pompidou-Metz e cais sobre o Mosela.",
+  "risk": [],
+  "iata": "LUX",
+  "price": 100,
+  "eclipse": [
+   "p",
+   50,
+   0,
+   "11:04",
+   45
+  ],
+  "alias": "metz",
+  "guide": {
+   "sobre": "Metz é uma cidade de pedra amarela sobre o rio Mosela, com uma catedral gótica de vitrais imensos e a filial do Pompidou. Tem um bairro imperial alemão do início do século XX e mercado coberto ótimo.",
+   "fazer": [
+    "Catedral de Saint-Étienne: vitrais de oito séculos, inclusive de Chagall",
+    "Centre Pompidou-Metz: museu de arte moderna sob telhado de madeira",
+    "Marché Couvert: mercado num antigo palácio episcopal",
+    "Quartier Impérial e estação de trem: arquitetura alemã de 1900",
+    "Temple Neuf e Plan d'Eau: igreja na ilha e passeio pelo Mosela"
+   ],
+   "comer": [
+    "Quiche lorraine: com bacon e creme",
+    "Mirabelle: ameixa amarela em tortas e aguardente",
+    "Potée lorraine: cozido de porco e legumes"
+   ],
+   "dias": "2 dias: um na catedral, mercado e centro, um no Pompidou e bairro imperial; com mais um, Nancy.",
+   "base": "Centro, perto da catedral.",
+   "mover": "Voo a Luxemburgo e ônibus ou trem a Metz (1h), ou TGV de Paris (1h25); a pé na cidade.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em agosto há as Fêtes de la Mirabelle e em dezembro mercados de Natal. O Pompidou-Metz fecha às terças.",
+   "wiki": [
+    "Metz",
+    "Catedral de Metz"
+   ]
+  }
+ },
+ {
+  "name": "Baía de Somme",
+  "country": "França",
+  "lat": 50.18,
+  "lon": 1.63,
+  "fh": 1.8,
+  "tags": "pno",
+  "hi": [
+   7,
+   8,
+   10,
+   13,
+   16,
+   19,
+   21,
+   22,
+   19,
+   15,
+   10,
+   8
+  ],
+  "rain": [
+   12,
+   10,
+   11,
+   9,
+   9,
+   8,
+   8,
+   8,
+   9,
+   12,
+   13,
+   13
+  ],
+  "blurb": "Focas, marés imensas, o trem a vapor de Saint-Valery e vilas de pescadores no norte da França.",
+  "risk": [],
+  "iata": "CDG",
+  "price": 90,
+  "eclipse": [
+   "p",
+   46,
+   0,
+   "11:02",
+   44
+  ],
+  "alias": "baie de somme saint-valery baia de somme e amiens",
+  "guide": {
+   "sobre": "A Baía de Somme é um grande estuário de areia e marés no norte da França, com colônias de focas, aves e vilas de pescadores como Saint-Valery e Le Crotoy. É para caminhar, pedalar e comer cordeiro de pré-salé.",
+   "fazer": [
+    "Saint-Valery-sur-Somme: vila de muralhas e casas de marinheiros",
+    "Pointe du Hourdel: focas na maré baixa",
+    "Chemin de Fer de la Baie de Somme: trem a vapor ao redor da baía",
+    "Le Crotoy: praia virada para o sul e passeios pela baía",
+    "Parc du Marquenterre: reserva de aves com trilhas e observatórios"
+   ],
+   "comer": [
+    "Cordeiro de pré-salé: criado nas pradarias salgadas da baía",
+    "Mexilhões da baía: com batata frita",
+    "Ficelle picarde: crepe de presunto e cogumelos gratinado"
+   ],
+   "dias": "2 a 3 dias: um em Saint-Valery com o trem a vapor, um no Hourdel e Marquenterre, e um em Le Crotoy ou Amiens.",
+   "base": "Saint-Valery-sur-Somme ou Le Crotoy.",
+   "mover": "Voo a Paris e trem até Abbeville ou Noyelles (2h a 2h30) com bicicleta ou carro; carro dá mais liberdade.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Vejam as focas com guia ou de longe. A travessia da baía a pé só com guia, por causa das marés rápidas.",
+   "wiki": [
+    "Baía de Somme",
+    "Saint-Valery-sur-Somme"
+   ]
+  }
+ },
+ {
+  "name": "Amiens",
+  "country": "França",
+  "lat": 49.89,
+  "lon": 2.3,
+  "fh": 1.8,
+  "tags": "co",
+  "hi": [
+   7,
+   8,
+   11,
+   14,
+   18,
+   21,
+   23,
+   24,
+   20,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   11,
+   9,
+   10,
+   9,
+   9,
+   8,
+   8,
+   7,
+   8,
+   10,
+   11,
+   11
+  ],
+  "blurb": "A maior catedral gótica da França, hortas flutuantes de barco e a casa de Júlio Verne.",
+  "risk": [],
+  "iata": "CDG",
+  "price": 90,
+  "eclipse": [
+   "p",
+   47,
+   0,
+   "11:02",
+   44
+  ],
+  "alias": "amiens",
+  "guide": {
+   "sobre": "Amiens tem a maior catedral gótica da França e os hortillonnages, jardins e hortas flutuantes cortados por canais. É a cidade de Júlio Verne e um fim de semana tranquilo a 1 h de Paris.",
+   "fazer": [
+    "Catedral de Amiens: maior catedral gótica da França, com projeção colorida no verão",
+    "Hortillonnages: hortas flutuantes de barco",
+    "Quartier Saint-Leu: canais e casas coloridas com bares",
+    "Maison de Jules Verne: casa do escritor",
+    "Baía de Somme: focas e trem a vapor, a 1 h"
+   ],
+   "comer": [
+    "Macarons d'Amiens: de amêndoa e mel",
+    "Ficelle picarde: crepe de presunto e cogumelos gratinado",
+    "Pâté de canard d'Amiens: patê de pato em massa"
+   ],
+   "dias": "2 dias: um na catedral e Saint-Leu, um nos hortillonnages e na casa de Júlio Verne; ou um dia na Baía de Somme.",
+   "base": "Saint-Leu ou perto da catedral.",
+   "mover": "Voo a Paris e trem de Paris Nord (1h10) ou TGV via Haute Picardie; a pé na cidade.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Francês; inglês razoável no turismo, menos no interior.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A projeção de cores na fachada da catedral acontece nas noites de verão e em dezembro. Os barcos dos hortillonnages funcionam de abril a outubro.",
+   "wiki": [
+    "Amiens",
+    "Catedral de Amiens"
+   ]
+  }
+ },
+ {
+  "name": "Trondheim",
+  "country": "Noruega",
+  "lat": 63.43,
+  "lon": 10.4,
+  "fh": 5,
+  "tags": "co",
+  "hi": [
+   1,
+   2,
+   4,
+   8,
+   13,
+   16,
+   19,
+   18,
+   14,
+   9,
+   4,
+   2
+  ],
+  "rain": [
+   13,
+   11,
+   12,
+   10,
+   9,
+   10,
+   11,
+   11,
+   13,
+   13,
+   12,
+   14
+  ],
+  "blurb": "Primeira capital da Noruega: catedral de Nidaros e armazéns de madeira coloridos sobre o rio.",
+  "risk": [],
+  "iata": "TRD",
+  "price": 250,
+  "eclipse": [
+   "p",
+   8,
+   0,
+   "11:20",
+   42
+  ],
+  "alias": "trondhjem nidaros trondheim e roros",
+  "guide": {
+   "sobre": "Trondheim foi a primeira capital da Noruega e tem a catedral de Nidaros, destino de peregrinação medieval, e armazéns de madeira coloridos sobre o rio Nidelva. É uma cidade universitária, compacta e boa de bicicleta.",
+   "fazer": [
+    "Catedral de Nidaros: maior igreja medieval da Escandinávia",
+    "Bakklandet: ruas de madeira, cafés e a ponte Gamle Bybro",
+    "Rockheim: museu do pop e rock norueguês",
+    "Fortaleza de Kristiansten: vista da cidade e do fiorde",
+    "Munkholmen: ilha-fortaleza de barco no verão"
+   ],
+   "comer": [
+    "Sodd: sopa de carne e bolinhos de Trøndelag",
+    "Svele: panqueca grossa com manteiga e açúcar",
+    "Peixe do fiorde: bacalhau e salmão no Ravnkloa"
+   ],
+   "dias": "2 a 3 dias: um na catedral e Bakklandet, um em Rockheim e Kristiansten, e um em Munkholmen ou Røros.",
+   "base": "Bakklandet ou Midtbyen, no centro.",
+   "mover": "Voo via Oslo ou Copenhague e trem ou ônibus ao centro (35 min); a pé e de bicicleta, com o elevador de bicicletas de Brubakken.",
+   "moeda": "Coroa norueguesa (NOK)",
+   "lingua": "Norueguês; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "O festival de Santo Olavo (Olavsfestdagene), no fim de julho, enche a catedral e a cidade. Cerveja e vinho são caros e só vendidos em lojas Vinmonopolet.",
+   "wiki": [
+    "Trondheim",
+    "Catedral de Nidaros"
+   ]
+  }
+ },
+ {
+  "name": "Røros",
+  "country": "Noruega",
+  "lat": 62.57,
+  "lon": 11.38,
+  "fh": 5,
+  "tags": "cno",
+  "hi": [
+   -7,
+   -6,
+   -2,
+   3,
+   9,
+   14,
+   16,
+   15,
+   10,
+   4,
+   -2,
+   -5
+  ],
+  "rain": [
+   8,
+   7,
+   7,
+   6,
+   7,
+   9,
+   11,
+   10,
+   9,
+   9,
+   8,
+   9
+  ],
+  "blurb": "Vila mineira de casas de madeira intactas, UNESCO, mágica com neve, trenós e −20 °C.",
+  "risk": [],
+  "iata": "TRD",
+  "price": 250,
+  "eclipse": [
+   "p",
+   8,
+   0,
+   "11:20",
+   43
+  ],
+  "alias": "roros roeros bergstaden",
+  "guide": {
+   "sobre": "Røros é uma cidade mineira de cobre com casas de madeira intactas desde o século XVII, patrimônio da UNESCO, numa das áreas mais frias da Noruega. No inverno, com neve, trenós e luzes nas janelas, parece cenário de conto.",
+   "fazer": [
+    "Centro histórico: ruas Bergmannsgata e Kjerkgata de casas de madeira",
+    "Igreja de Røros: igreja barroca de pedra de 1784",
+    "Olavsgruva: visita à mina de cobre a 13 km",
+    "Trenó de cães ou de cavalos: passeios no inverno",
+    "Slegghaugan: montes de escória da mina e vista da vila"
+   ],
+   "comer": [
+    "Produtos de Røros: laticínios orgânicos e iogurte local",
+    "Carne de rena: de fazendas sami da região",
+    "Rømmegrøt: mingau de creme azedo com canela"
+   ],
+   "dias": "2 dias: um na vila e na igreja, um na mina e em trenó; ou junto com Trondheim.",
+   "base": "Hotéis e casas de madeira no centro histórico.",
+   "mover": "Voo a Trondheim e trem pela Rørosbanen (2h30), ou voo de Oslo ao aeroporto de Røros; tudo a pé na vila.",
+   "moeda": "Coroa norueguesa (NOK)",
+   "lingua": "Norueguês; inglês excelente.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "O mercado de inverno (Rørosmartnan), no fim de fevereiro, tem trenós e −20 °C: levem roupa térmica de verdade. Reservem hospedagem com antecedência nessa semana.",
+   "wiki": [
+    "Røros"
+   ]
+  }
+ }
+]

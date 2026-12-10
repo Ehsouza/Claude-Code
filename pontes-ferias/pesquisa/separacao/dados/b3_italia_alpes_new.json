@@ -1,0 +1,4430 @@
+[
+ {
+  "name": "Nápoles",
+  "country": "Itália",
+  "lat": 40.85,
+  "lon": 14.27,
+  "fh": 2,
+  "tags": "c",
+  "hi": [
+   13,
+   14,
+   16,
+   19,
+   23,
+   28,
+   31,
+   31,
+   27,
+   22,
+   17,
+   14
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   8,
+   6,
+   3,
+   2,
+   3,
+   6,
+   8,
+   11,
+   11
+  ],
+  "blurb": "Berço da pizza, centro histórico caótico e tombado, com Pompeia e o Vesúvio logo ao lado.",
+  "risk": [],
+  "iata": "NAP",
+  "price": 80,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "11:13",
+   55
+  ],
+  "alias": "naples napoli napoles e amalfi",
+  "guide": {
+   "sobre": "Nápoles é uma cidade intensa e cheia de vida, berço da pizza, com um centro histórico tombado pela Unesco e igrejas repletas de arte. Pompeia, Herculano e o Vesúvio ficam a menos de uma hora de trem.",
+   "fazer": [
+    "Spaccanapoli e centro histórico: igrejas, presépios da Via San Gregorio Armeno e Cappella Sansevero com o Cristo Velado",
+    "Museu Arqueológico Nacional: mosaicos e afrescos tirados de Pompeia",
+    "Pompeia: cidade romana soterrada pelo Vesúvio, a 35 min de Circumvesuviana",
+    "Vesúvio: trilha curta até a borda da cratera",
+    "Lungomare e Castel dell'Ovo: passeio à beira-mar com vista do golfo"
+   ],
+   "comer": [
+    "Pizza napoletana: massa macia em forno a lenha, na Da Michele ou Sorbillo",
+    "Sfogliatella: folhado em concha com ricota e laranja",
+    "Cuoppo: cone de frituras de peixe e legumes"
+   ],
+   "dias": "3 a 4 dias: dois no centro histórico e museus, um em Pompeia e Vesúvio e um em Herculano ou Capri.",
+   "base": "Centro histórico ou Chiaia, mais tranquilo; perto da Garibaldi se forem fazer muitos bate-voltas de trem.",
+   "mover": "Metrô, funiculares e a pé no centro; Circumvesuviana para Pompeia e Sorrento; ferries do Molo Beverello para Capri e Ischia.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano e napolitano; inglês limitado fora dos hotéis.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Cuidado com celular e bolsa no metrô e na Garibaldi. Comprem Pompeia online e cheguem na abertura: depois das 11h lota e não há sombra.",
+   "wiki": [
+    "Nápoles",
+    "Pompeia"
+   ]
+  }
+ },
+ {
+  "name": "Costa Amalfitana",
+  "country": "Itália",
+  "lat": 40.63,
+  "lon": 14.6,
+  "fh": 2,
+  "tags": "pn",
+  "hi": [
+   14,
+   14,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   8,
+   5,
+   3,
+   2,
+   3,
+   6,
+   8,
+   11,
+   11
+  ],
+  "blurb": "Vilarejos em penhascos sobre o mar: Positano, Amalfi e Ravello, com Capri a um ferry de distância.",
+  "risk": [
+   1,
+   2
+  ],
+  "iata": "NAP",
+  "price": 80,
+  "eclipse": [
+   "p",
+   81,
+   0,
+   "11:13",
+   55
+  ],
+  "alias": "amalfi coast costiera amalfitana positano ravello capri",
+  "guide": {
+   "sobre": "A Costa Amalfitana é um trecho de penhascos ao sul de Nápoles com vilarejos coloridos em cascata, limoeiros e enseadas de água transparente. É um dos litorais mais bonitos da Europa, e Capri fica a meia hora de barco.",
+   "fazer": [
+    "Positano: vila em cascata, praia Spiaggia Grande e passeio de barco pela costa",
+    "Amalfi: Duomo de Sant'Andrea e o Vale dos Moinhos de papel",
+    "Ravello: jardins da Villa Rufolo e Villa Cimbrone sobre o mar",
+    "Sentiero degli Dei: trilha panorâmica de Agerola (Bomerano) a Nocelle",
+    "Capri: Gruta Azul, Anacapri e teleférico do Monte Solaro"
+   ],
+   "comer": [
+    "Scialatielli ai frutti di mare: massa fresca com frutos do mar",
+    "Delizia al limone: bolinho com creme de limão da costa",
+    "Limoncello: licor dos limões sfusato amalfitano"
+   ],
+   "dias": "3 a 5 dias: um em Positano, um em Amalfi e Ravello, um na trilha dos Deuses e um em Capri.",
+   "base": "Positano para o charme, Amalfi ou Minori para preço e transporte, ou Sorrento como base mais barata.",
+   "mover": "Ferries entre as vilas e para Capri de abril a outubro; ônibus SITA o ano todo. De NAP, ônibus ao porto de Sorrento ou Salerno e ferry; carro é um estresse sem estacionamento.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês bom no turismo.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "De novembro a março muitos hotéis fecham e os ferries quase param. No verão comprem os ônibus SITA antes e prefiram o barco, que evita a estrada engarrafada.",
+   "wiki": [
+    "Costa Amalfitana",
+    "Positano",
+    "Capri"
+   ]
+  }
+ },
+ {
+  "name": "Viena",
+  "country": "Áustria",
+  "lat": 48.21,
+  "lon": 16.37,
+  "fh": 2.3,
+  "tags": "c",
+  "hi": [
+   3,
+   6,
+   11,
+   16,
+   21,
+   24,
+   27,
+   26,
+   21,
+   15,
+   8,
+   4
+  ],
+  "rain": [
+   7,
+   7,
+   8,
+   7,
+   9,
+   9,
+   9,
+   8,
+   7,
+   6,
+   8,
+   8
+  ],
+  "blurb": "Palácios Habsburgo, cafés tradicionais e música clássica numa das capitais mais elegantes da Europa.",
+  "risk": [],
+  "iata": "VIE",
+  "price": 90,
+  "eclipse": [
+   "p",
+   49,
+   0,
+   "11:15",
+   48
+  ],
+  "alias": "vienna wien viena e bratislava",
+  "guide": {
+   "sobre": "Viena foi a capital do Império Habsburgo e ainda tem palácios, museus de primeira e uma vida de cafés e concertos única. É organizada, segura e fácil de andar.",
+   "fazer": [
+    "Palácio de Schönbrunn: residência imperial de verão com jardins e a Gloriette",
+    "Hofburg e Museu de História da Arte: palácio imperial e a coleção Habsburgo",
+    "Belvedere: palácio barroco com O Beijo de Klimt",
+    "Ópera de Viena: ingressos de pé baratos vendidos no dia",
+    "Naschmarkt e MuseumsQuartier: mercado de rua e museus modernos"
+   ],
+   "comer": [
+    "Wiener Schnitzel: escalope de vitela empanado",
+    "Sachertorte: torta de chocolate com damasco do Hotel Sacher",
+    "Tafelspitz: carne cozida com raiz-forte e maçã"
+   ],
+   "dias": "3 a 4 dias: um entre Hofburg e museus, um em Schönbrunn e Belvedere, um de cafés e Naschmarkt e, se quiserem, um bate-volta a Bratislava.",
+   "base": "Innere Stadt (1º distrito) ou Neubau e Mariahilf (7º e 6º), perto do metrô.",
+   "mover": "Metrô, bonde e a pé; do aeroporto, trem S7 ou CAT. Passe de 24 a 72 h compensa.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Em dezembro os mercados de Natal (Rathausplatz, Spittelberg) são lindos e lotados. Para a Ópera, a fila do ingresso de pé abre cerca de 80 min antes.",
+   "wiki": [
+    "Viena"
+   ]
+  }
+ },
+ {
+  "name": "Bratislava",
+  "country": "Eslováquia",
+  "lat": 48.15,
+  "lon": 17.11,
+  "fh": 2.5,
+  "tags": "co",
+  "hi": [
+   3,
+   6,
+   11,
+   17,
+   22,
+   25,
+   27,
+   27,
+   22,
+   15,
+   8,
+   3
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   6,
+   8,
+   8,
+   7,
+   7,
+   6,
+   6,
+   8,
+   8
+  ],
+  "blurb": "Capital pequena no Danúbio: castelo branco, centro antigo de pedestres e vinhos dos Pequenos Cárpatos.",
+  "risk": [],
+  "iata": "VIE",
+  "price": 90,
+  "eclipse": [
+   "p",
+   50,
+   0,
+   "11:15",
+   48
+  ],
+  "alias": "bratislava pressburg pozsony",
+  "guide": {
+   "sobre": "Bratislava, capital da Eslováquia, tem um centro antigo compacto aos pés de um castelo sobre o Danúbio. É mais barata e tranquila que Viena, a uma hora de distância.",
+   "fazer": [
+    "Castelo de Bratislava: vista do Danúbio e de três países",
+    "Centro antigo: Portão de São Miguel, Praça Principal e estátua do Čumil",
+    "Igreja Azul: igreja art nouveau de Santa Isabel",
+    "Castelo de Devín: ruína na confluência dos rios Danúbio e Morava",
+    "Pequenos Cárpatos: adegas de Svätý Jur, Pezinok e Modra"
+   ],
+   "comer": [
+    "Bryndzové halušky: nhoque de batata com queijo de ovelha e bacon",
+    "Kapustnica: sopa de chucrute com linguiça",
+    "Bratislavské rožky: croissant recheado de nozes ou papoula"
+   ],
+   "dias": "2 a 3 dias: um no centro e castelo, um em Devín ou nas vinícolas dos Pequenos Cárpatos.",
+   "base": "Centro antigo (Staré Mesto), tudo se faz a pé.",
+   "mover": "Do aeroporto de Viena, ônibus direto em 1 h (ou trem de Viena em 1 h); na cidade, a pé e bonde. Barco no Danúbio até Devín no verão.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Eslovaco; inglês bom entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Vale checar voos para BTS (aeroporto de Bratislava), que às vezes tem low cost. Barcos Twin City Liner ligam Viena e Bratislava em 1h15 de abril a outubro.",
+   "wiki": [
+    "Bratislava"
+   ]
+  }
+ },
+ {
+  "name": "Liubliana",
+  "country": "Eslovênia",
+  "lat": 46.05,
+  "lon": 14.51,
+  "fh": 2.5,
+  "tags": "cno",
+  "hi": [
+   3,
+   6,
+   11,
+   16,
+   21,
+   25,
+   27,
+   27,
+   22,
+   16,
+   9,
+   4
+  ],
+  "rain": [
+   10,
+   9,
+   11,
+   13,
+   14,
+   13,
+   10,
+   10,
+   10,
+   11,
+   13,
+   12
+  ],
+  "blurb": "Capital verde e pequena, de pontes sobre o rio, perto do Lago de Bled e da caverna de Postojna.",
+  "risk": [],
+  "iata": "TRS",
+  "price": 120,
+  "eclipse": [
+   "p",
+   57,
+   0,
+   "11:13",
+   50
+  ],
+  "alias": "ljubljana laibach liubliana e trieste",
+  "guide": {
+   "sobre": "Liubliana é uma capital pequena e verde, com centro de pedestres ao longo do rio Ljubljanica e pontes do arquiteto Plečnik. Fica a uma hora de Bled e de Postojna, então serve de base para conhecer o país.",
+   "fazer": [
+    "Ponte Tríplice e Prešernov trg: centro e mercado central de Plečnik",
+    "Castelo de Liubliana: funicular e vista dos Alpes",
+    "Metelkova: antigo quartel virado centro alternativo de arte",
+    "Caverna de Postojna e Castelo de Predjama: trem subterrâneo e castelo na rocha",
+    "Lago de Bled: ilha com igreja e barco pletna, a 1 h de ônibus"
+   ],
+   "comer": [
+    "Štruklji: rolinhos de massa recheados de queijo",
+    "Kranjska klobasa: linguiça defumada da Carníola",
+    "Kremšnita de Bled: torta de creme e massa folhada"
+   ],
+   "dias": "3 a 4 dias: um em Liubliana, um em Postojna e Predjama e um em Bled.",
+   "base": "Centro antigo à beira do rio, ou perto da estação para os bate-voltas.",
+   "mover": "A pé no centro, que é de pedestres; ônibus para Bled e Postojna. Voo para Trieste e ônibus de 1h30, ou para LJU com conexão.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Esloveno; inglês muito bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Para dirigir nas rodovias eslovenas é obrigatória a vinheta eletrônica comprada online. Postojna lota no verão: comprem horário com antecedência.",
+   "wiki": [
+    "Liubliana"
+   ]
+  }
+ },
+ {
+  "name": "Trieste",
+  "country": "Itália",
+  "lat": 45.65,
+  "lon": 13.78,
+  "fh": 2,
+  "tags": "co",
+  "hi": [
+   9,
+   10,
+   13,
+   17,
+   22,
+   26,
+   29,
+   29,
+   24,
+   19,
+   14,
+   10
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   9,
+   9,
+   9,
+   6,
+   7,
+   8,
+   9,
+   10,
+   9
+  ],
+  "blurb": "Porto austro-húngaro no Adriático: cafés literários, a Piazza Unità sobre o mar e o castelo de Miramare.",
+  "risk": [],
+  "iata": "TRS",
+  "price": 120,
+  "eclipse": [
+   "p",
+   59,
+   0,
+   "11:13",
+   50
+  ],
+  "alias": "trieste triest trst",
+  "guide": {
+   "sobre": "Trieste foi o porto do Império Austro-Húngaro e tem cara de Viena à beira do Adriático, com cafés históricos e a maior praça da Europa aberta para o mar. É pouco turística e fica a um passo da Eslovênia e da Ístria.",
+   "fazer": [
+    "Piazza Unità d'Italia: praça monumental aberta para o mar",
+    "Castelo de Miramare: castelo branco de Maximiliano sobre o golfo",
+    "Caffè San Marco e Caffè degli Specchi: cafés literários de Joyce e Svevo",
+    "Grotta Gigante: caverna enorme no planalto do Carso",
+    "Strada Napoleonica: trilha panorâmica no Carso até Prosecco"
+   ],
+   "comer": [
+    "Capo in b: café com leite em copinho, pedido do jeito triestino",
+    "Buffet triestino: porco cozido com mostarda e raiz-forte",
+    "Presnitz: doce enrolado de nozes e passas"
+   ],
+   "dias": "2 a 3 dias: um no centro e cafés, um em Miramare e no Carso, e um bate-volta a Liubliana ou Piran.",
+   "base": "Centro, entre a Piazza Unità e o bairro Borgo Teresiano.",
+   "mover": "A pé no centro; ônibus 6 para Miramare e Barcola; ônibus do aeroporto em 50 min.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Quando sopra a bora, o vento pode passar de 100 km/h: cordas nas calçadas ajudam a andar. Em agosto os triestinos tomam sol nos calçadões de Barcola.",
+   "wiki": [
+    "Trieste"
+   ]
+  }
+ },
+ {
+  "name": "Lago de Garda",
+  "country": "Itália",
+  "lat": 45.6,
+  "lon": 10.65,
+  "fh": 1.6,
+  "tags": "np",
+  "hi": [
+   7,
+   10,
+   15,
+   19,
+   24,
+   28,
+   30,
+   30,
+   25,
+   19,
+   12,
+   8
+  ],
+  "rain": [
+   6,
+   5,
+   7,
+   9,
+   10,
+   8,
+   6,
+   7,
+   6,
+   8,
+   8,
+   6
+  ],
+  "blurb": "Maior lago da Itália: vilas como Sirmione e Malcesine, barcos, Monte Baldo e esportes de vento em Riva.",
+  "risk": [],
+  "iata": "VRN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   57,
+   0,
+   "11:11",
+   50
+  ],
+  "alias": "lake garda lago di garda gardasee sirmione lago de garda e verona",
+  "guide": {
+   "sobre": "O Lago de Garda é o maior da Itália, com clima quase mediterrâneo, oliveiras e limoeiros ao sul e montanhas ao norte. Tem vilas charmosas na beira da água, barcos entre elas e muita atividade ao ar livre.",
+   "fazer": [
+    "Sirmione: castelo Scaligero e as Grotte di Catullo na ponta da península",
+    "Malcesine: teleférico giratório até o Monte Baldo",
+    "Riva del Garda: cachoeira Cascata del Varone e windsurf",
+    "Limone sul Garda: limonaias e ciclovia suspensa sobre o lago",
+    "Bardolino e Lazise: vinho e passeio na orla"
+   ],
+   "comer": [
+    "Lavarello do Garda: peixe do lago grelhado",
+    "Bigoli con le sarde: massa grossa com sardinha de lago",
+    "Bardolino Chiaretto: rosé leve da margem leste"
+   ],
+   "dias": "3 a 4 dias: um em Sirmione, um em Malcesine e Monte Baldo, um no norte entre Riva e Limone e, se quiserem, um bate-volta a Verona.",
+   "base": "Sirmione ou Desenzano no sul, Malcesine ou Riva no norte.",
+   "mover": "Barcos Navigarda entre as vilas; ônibus do aeroporto de Verona a Peschiera e Desenzano em 20 a 40 min; carro ajuda no norte.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano e alemão no norte; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em agosto as estradas da margem ficam engarrafadas: usem o barco. Sirmione é fechada a carros, estacionem fora da vila.",
+   "wiki": [
+    "Lago de Garda",
+    "Sirmione"
+   ]
+  }
+ },
+ {
+  "name": "Verona",
+  "country": "Itália",
+  "lat": 45.44,
+  "lon": 10.99,
+  "fh": 1.6,
+  "tags": "c",
+  "hi": [
+   6,
+   10,
+   15,
+   19,
+   24,
+   28,
+   31,
+   30,
+   25,
+   19,
+   12,
+   7
+  ],
+  "rain": [
+   6,
+   5,
+   7,
+   9,
+   9,
+   8,
+   5,
+   6,
+   6,
+   7,
+   8,
+   6
+  ],
+  "blurb": "Cidade de Romeu e Julieta, com arena romana e ópera ao ar livre no verão, entre Garda e Valpolicella.",
+  "risk": [],
+  "iata": "VRN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   58,
+   0,
+   "11:11",
+   50
+  ],
+  "alias": "verona",
+  "guide": {
+   "sobre": "Verona é uma cidade romana e medieval bem conservada às margens do Adige, com uma arena onde se assiste ópera no verão. É compacta, elegante e perto do Lago de Garda e das vinícolas de Valpolicella.",
+   "fazer": [
+    "Arena di Verona: anfiteatro romano e ópera ao ar livre de junho a setembro",
+    "Casa de Julieta e Piazza delle Erbe: centro medieval",
+    "Castelvecchio e Ponte Scaligero: fortaleza e museu de arte",
+    "Castel San Pietro: mirante do pôr do sol sobre a cidade",
+    "Valpolicella: degustação de Amarone em vinícolas a 20 min"
+   ],
+   "comer": [
+    "Risotto all'Amarone: risoto com o tinto de Valpolicella",
+    "Pastissada de caval: cozido tradicional veronês",
+    "Pandoro: bolo de Natal nascido em Verona"
+   ],
+   "dias": "2 a 3 dias: um no centro e na arena, um em Valpolicella ou no Lago de Garda.",
+   "base": "Centro histórico (Città Antica) ou Veronetta, do outro lado do rio.",
+   "mover": "A pé; ônibus do aeroporto em 15 min; trem de 15 min para Peschiera del Garda.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Ingressos da ópera na Arena devem ser comprados antes; os lugares de pedra são baratos, levem almofada. O VeronaCard cobre arena e museus.",
+   "wiki": [
+    "Verona"
+   ]
+  }
+ },
+ {
+  "name": "Salzburgo",
+  "country": "Áustria",
+  "lat": 47.8,
+  "lon": 13.04,
+  "fh": 2,
+  "tags": "c",
+  "hi": [
+   3,
+   5,
+   10,
+   15,
+   20,
+   23,
+   25,
+   25,
+   20,
+   15,
+   8,
+   4
+  ],
+  "rain": [
+   11,
+   10,
+   12,
+   12,
+   14,
+   15,
+   15,
+   14,
+   11,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Cidade de Mozart e da Noviça Rebelde: centro barroco, fortaleza sobre o rio e Alpes logo ao lado.",
+  "risk": [],
+  "iata": "MUC",
+  "price": 90,
+  "eclipse": [
+   "p",
+   49,
+   0,
+   "11:12",
+   48
+  ],
+  "alias": "salzburg salzburgo e hallstatt",
+  "guide": {
+   "sobre": "Salzburgo é uma cidade barroca às margens do rio Salzach, dominada pela fortaleza Hohensalzburg, terra natal de Mozart e cenário da Noviça Rebelde. Fica na porta dos Alpes e dos lagos do Salzkammergut.",
+   "fazer": [
+    "Fortaleza Hohensalzburg: funicular e vista da cidade e dos Alpes",
+    "Getreidegasse: rua das placas de ferro e a casa natal de Mozart",
+    "Jardins Mirabell: palácio e jardins da Noviça Rebelde",
+    "Catedral e Residenz: praças barrocas do centro",
+    "Palácio de Hellbrunn: fontes-surpresa do príncipe-arcebispo"
+   ],
+   "comer": [
+    "Salzburger Nockerl: suflê doce em forma de montes",
+    "Kaiserschmarrn: panqueca picada com compota de ameixa",
+    "Mozartkugel: bombom de marzipã e pistache"
+   ],
+   "dias": "2 a 3 dias: um no centro e fortaleza, um em Hellbrunn e Mirabell e um bate-volta a Hallstatt, Berchtesgaden ou Untersberg.",
+   "base": "Altstadt ou do lado de Linzergasse, do outro lado do rio.",
+   "mover": "A pé e de ônibus urbano; trem de Munique em cerca de 1h40 (ou voo com conexão para SZG).",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "O Salzburg Card cobre fortaleza, museus, Hellbrunn e transporte. O Festival de Salzburgo (fim de julho a agosto) esgota hotéis: reservem cedo.",
+   "wiki": [
+    "Salzburgo"
+   ]
+  }
+ },
+ {
+  "name": "Hallstatt",
+  "country": "Áustria",
+  "lat": 47.56,
+  "lon": 13.65,
+  "fh": 2,
+  "tags": "no",
+  "hi": [
+   1,
+   3,
+   8,
+   13,
+   18,
+   21,
+   23,
+   23,
+   19,
+   14,
+   7,
+   2
+  ],
+  "rain": [
+   13,
+   11,
+   13,
+   13,
+   15,
+   16,
+   16,
+   15,
+   12,
+   10,
+   12,
+   13
+  ],
+  "blurb": "Vila de cartão-postal num lago alpino, com a mina de sal mais antiga do mundo e o Dachstein ao lado.",
+  "risk": [],
+  "iata": "MUC",
+  "price": 90,
+  "eclipse": [
+   "p",
+   50,
+   0,
+   "11:13",
+   48
+  ],
+  "alias": "hallstatt salzkammergut",
+  "guide": {
+   "sobre": "Hallstatt é uma vila minúscula espremida entre um lago e as montanhas do Salzkammergut, com casas de madeira refletidas na água. Dormir lá permite ver a vila vazia, antes e depois dos ônibus de excursão.",
+   "fazer": [
+    "Salzwelten: mina de sal mais antiga do mundo, com escorregadores de madeira",
+    "Skywalk Welterbeblick: mirante suspenso sobre o lago",
+    "Dachstein: Cavernas de Gelo e plataforma 5Fingers",
+    "Gosausee: lago com a geleira do Dachstein refletida",
+    "Wolfgangsee: barco e trem de cremalheira ao Schafberg"
+   ],
+   "comer": [
+    "Reinanke: peixe do lago defumado ou grelhado",
+    "Kaiserschmarrn: panqueca picada com compota",
+    "Kasnocken: nhoque de queijo com cebola frita"
+   ],
+   "dias": "2 a 3 dias: um na vila e mina de sal, um no Dachstein e Gosausee e um em Wolfgangsee ou Bad Ischl.",
+   "base": "Hallstatt mesmo (poucos hotéis, reservar cedo) ou Obertraun e Bad Goisern, mais baratos.",
+   "mover": "Trem de Salzburgo via Attnang-Puchheim até a estação de Hallstatt e barquinho até a vila; de Munique são cerca de 3h30. Carro ajuda nos lagos.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "A vila lota entre 10h e 16h: durmam lá ou cheguem cedo. No inverno a mina e o Dachstein reduzem horários; confiram antes.",
+   "wiki": [
+    "Hallstatt",
+    "Salzkammergut"
+   ]
+  }
+ },
+ {
+  "name": "Zurique",
+  "country": "Suíça",
+  "lat": 47.37,
+  "lon": 8.54,
+  "fh": 1.6,
+  "tags": "c",
+  "hi": [
+   3,
+   5,
+   10,
+   14,
+   19,
+   22,
+   24,
+   24,
+   19,
+   14,
+   8,
+   4
+  ],
+  "rain": [
+   10,
+   9,
+   11,
+   11,
+   12,
+   12,
+   11,
+   11,
+   9,
+   9,
+   10,
+   10
+  ],
+  "blurb": "Maior cidade suíça: centro antigo à beira do lago, banho nas Badis e museus de primeira.",
+  "risk": [],
+  "iata": "ZRH",
+  "price": 100,
+  "eclipse": [
+   "p",
+   48,
+   0,
+   "11:09",
+   49
+  ],
+  "alias": "zurich zuerich zurique e lucerna",
+  "guide": {
+   "sobre": "Zurique é a maior cidade da Suíça, com centro antigo nos dois lados do rio Limmat e um lago limpo onde se nada no verão. É cara, mas organizada, cheia de museus e com vida noturna animada em Zürich-West.",
+   "fazer": [
+    "Altstadt: Niederdorf, Grossmünster e os vitrais de Chagall no Fraumünster",
+    "Lago de Zurique: banho nas Badis como a Frauenbad ou passeio de barco",
+    "Museu Nacional Suíço e Kunsthaus: história e arte",
+    "Uetliberg: montanha da cidade com vista dos Alpes, a 20 min de trem",
+    "Zürich-West: Im Viadukt, Frau Gerold e bares em antigas fábricas"
+   ],
+   "comer": [
+    "Zürcher Geschnetzeltes: tiras de vitela ao creme com rösti",
+    "Fondue de queijo: melhor no inverno",
+    "Luxemburgerli: macarons pequenos da Sprüngli"
+   ],
+   "dias": "2 a 3 dias: um no centro e lago, um de museus e Zürich-West, e um bate-volta a Lucerna ou ao Reno em Schaffhausen.",
+   "base": "Altstadt, Niederdorf ou Kreis 4 e 5 (mais baratos e boêmios).",
+   "mover": "Bonde e a pé; trem de 10 min do aeroporto ao centro. Passe ZürichCard inclui transporte e museus.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão suíço; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Tudo é caro: supermercados Coop e Migros salvam no almoço. No verão, levem roupa de banho: nadar no rio e no lago faz parte da cidade.",
+   "wiki": [
+    "Zurique"
+   ]
+  }
+ },
+ {
+  "name": "Lucerna",
+  "country": "Suíça",
+  "lat": 47.05,
+  "lon": 8.31,
+  "fh": 1.6,
+  "tags": "cn",
+  "hi": [
+   4,
+   6,
+   10,
+   14,
+   19,
+   22,
+   24,
+   24,
+   19,
+   14,
+   8,
+   4
+  ],
+  "rain": [
+   10,
+   9,
+   11,
+   12,
+   13,
+   13,
+   13,
+   12,
+   10,
+   9,
+   10,
+   10
+  ],
+  "blurb": "Ponte de madeira medieval, lago entre montanhas e trens de cremalheira ao Pilatus e ao Rigi.",
+  "risk": [],
+  "iata": "ZRH",
+  "price": 100,
+  "eclipse": [
+   "p",
+   49,
+   0,
+   "11:09",
+   49
+  ],
+  "alias": "lucerne luzern",
+  "guide": {
+   "sobre": "Lucerna é uma cidade pequena e bonita na ponta do Lago dos Quatro Cantões, com pontes cobertas medievais e montanhas logo acima. É a base clássica para subir Pilatus, Rigi e Titlis sem trocar de hotel.",
+   "fazer": [
+    "Kapellbrücke: ponte coberta de madeira do século XIV",
+    "Monte Pilatus: barco, trem de cremalheira mais íngreme do mundo e teleférico",
+    "Monte Rigi: rainha das montanhas, com trem desde Vitznau",
+    "Museu Suíço dos Transportes: o mais visitado do país",
+    "Monumento do Leão e muralha Musegg: torres sobre a cidade"
+   ],
+   "comer": [
+    "Luzerner Chügelipastete: vol-au-vent típico de Lucerna",
+    "Rösti: batata ralada e dourada",
+    "Peixe do lago: perca (Egli) frita com limão"
+   ],
+   "dias": "3 dias: um na cidade, um no Pilatus e um no Rigi ou Titlis.",
+   "base": "Centro antigo ou perto da estação, na margem do lago.",
+   "mover": "Trem de Zurique ou do aeroporto em cerca de 1 h; barcos no lago; a pé no centro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão suíço; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "O Swiss Half Fare Card ou o Tell-Pass compensam se forem subir montanhas. Pilatus em cremalheira só funciona de maio a novembro.",
+   "wiki": [
+    "Lucerna",
+    "Pilatus (montanha)"
+   ]
+  }
+ },
+ {
+  "name": "Colônia",
+  "country": "Alemanha",
+  "lat": 50.94,
+  "lon": 6.96,
+  "fh": 2.1,
+  "tags": "c",
+  "hi": [
+   6,
+   7,
+   11,
+   15,
+   19,
+   22,
+   24,
+   24,
+   20,
+   15,
+   10,
+   6
+  ],
+  "rain": [
+   11,
+   9,
+   10,
+   9,
+   10,
+   10,
+   10,
+   10,
+   9,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Catedral gótica gigante, cervejarias de Kölsch, museus e o melhor Carnaval da Alemanha.",
+  "risk": [],
+  "iata": "CGN",
+  "price": 70,
+  "eclipse": [
+   "p",
+   32,
+   0,
+   "11:08",
+   45
+  ],
+  "alias": "cologne koeln koln colonia e vale do reno",
+  "guide": {
+   "sobre": "Colônia é uma cidade alegre às margens do Reno, dominada por uma das maiores catedrais góticas do mundo. Tem museus fortes, cervejarias tradicionais e um Carnaval famoso.",
+   "fazer": [
+    "Catedral de Colônia: subida de 533 degraus à torre sul",
+    "Museu Ludwig: Picasso e pop art ao lado da catedral",
+    "Altstadt e margem do Reno: cervejarias e a ponte Hohenzollern dos cadeados",
+    "Museu do Chocolate: fábrica e fonte de chocolate",
+    "Belgisches Viertel e Ehrenfeld: bairros de bares e lojas"
+   ],
+   "comer": [
+    "Kölsch: cerveja clara servida em copo pequeno de 200 ml",
+    "Halve Hahn: pão de centeio com queijo e mostarda",
+    "Himmel un Ääd: purê de batata e maçã com chouriço"
+   ],
+   "dias": "2 a 3 dias: um no centro e catedral, um de museus e bairros, e um bate-volta a Bonn, Aachen ou ao vale do Reno.",
+   "base": "Altstadt, perto da catedral, ou Belgisches Viertel.",
+   "mover": "Metrô e bonde; trem S-Bahn de 15 min do aeroporto à estação central.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "No Carnaval (11/11 e a semana antes da Quarta de Cinzas) os hotéis triplicam de preço. O garçom traz Kölsch sem parar até vocês porem o porta-copo em cima do copo.",
+   "wiki": [
+    "Colônia (Alemanha)"
+   ]
+  }
+ },
+ {
+  "name": "Vale do Reno",
+  "country": "Alemanha",
+  "lat": 50.06,
+  "lon": 7.77,
+  "fh": 2,
+  "tags": "nc",
+  "hi": [
+   5,
+   7,
+   11,
+   16,
+   20,
+   23,
+   25,
+   25,
+   20,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   8,
+   9,
+   9,
+   9,
+   9,
+   8,
+   9,
+   9,
+   10
+  ],
+  "blurb": "Trecho do Reno com castelos em cada curva, vinhedos em encostas e o rochedo de Loreley.",
+  "risk": [],
+  "iata": "FRA",
+  "price": 90,
+  "eclipse": [
+   "p",
+   36,
+   0,
+   "11:09",
+   46
+  ],
+  "alias": "rhine valley mittelrhein middle rhine rheintal bacharach loreley",
+  "guide": {
+   "sobre": "O Médio Reno, entre Bingen e Koblenz, é um vale estreito com vinhedos em terraço, vilas de enxaimel e mais de 40 castelos, tombado pela Unesco. Pede ritmo lento: barco, trem à beira do rio e trilhas.",
+   "fazer": [
+    "Barco KD de Bingen a St. Goar: castelos e o rochedo de Loreley",
+    "Bacharach: vila de enxaimel com muralha e o castelo Stahleck",
+    "Castelo de Marksburg: único castelo do vale nunca destruído",
+    "Burg Eltz: castelo de conto de fadas num vale do Mosela, perto de Koblenz",
+    "Rheinsteig: trilha nas encostas com vista do rio"
+   ],
+   "comer": [
+    "Riesling do Reno: branco das encostas de ardósia",
+    "Rheinischer Sauerbraten: carne marinada em molho agridoce",
+    "Federweisser com Zwiebelkuchen: vinho novo e torta de cebola no outono"
+   ],
+   "dias": "2 a 3 dias: um de barco entre Bingen e St. Goar, um em Marksburg e Koblenz e um em Rüdesheim ou Burg Eltz.",
+   "base": "Bacharach, St. Goar ou Boppard, em hotel de vila à beira do rio.",
+   "mover": "Trem regional dos dois lados do rio e barcos KD de abril a outubro; balsas cruzam o rio. Do aeroporto de Frankfurt, 1 h de trem até Bingen.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Fora de abril a outubro os barcos param e muitos restaurantes fecham. Na primavera e no outono, festas do vinho nas vilas e o show de fogos Rhein in Flammen.",
+   "wiki": [
+    "Vale do Reno Médio",
+    "Bacharach"
+   ]
+  }
+ },
+ {
+  "name": "Varsóvia",
+  "country": "Polônia",
+  "lat": 52.23,
+  "lon": 21.01,
+  "fh": 2.9,
+  "tags": "c",
+  "hi": [
+   0,
+   2,
+   7,
+   14,
+   20,
+   23,
+   25,
+   24,
+   19,
+   13,
+   6,
+   2
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   7,
+   9,
+   9,
+   9,
+   8,
+   8,
+   8,
+   9,
+   10
+  ],
+  "blurb": "Capital reconstruída depois da guerra: centro antigo, museus marcantes, vida noturna e preços baixos.",
+  "risk": [],
+  "iata": "WAW",
+  "price": 100,
+  "eclipse": [
+   "p",
+   35,
+   0,
+   "11:18",
+   44
+  ],
+  "alias": "warsaw warszawa varsovia e gdansk",
+  "guide": {
+   "sobre": "Varsóvia foi quase destruída na Segunda Guerra e reconstruiu o centro antigo tijolo por tijolo, hoje tombado pela Unesco. É uma capital moderna, barata, com museus de história fortes e muita vida noturna.",
+   "fazer": [
+    "Cidade Velha e Castelo Real: centro reconstruído e Praça do Mercado",
+    "Museu da Insurreição de Varsóvia: a revolta de 1944",
+    "Museu POLIN: mil anos de história dos judeus poloneses",
+    "Parque Łazienki: Palácio sobre a Água e concertos de Chopin no verão",
+    "Palácio da Cultura e Ciência: mirante do 30º andar"
+   ],
+   "comer": [
+    "Pierogi: pastéis cozidos de batata e queijo, carne ou frutas",
+    "Żurek: sopa azeda de centeio com ovo e linguiça",
+    "Pączki: sonhos recheados de geleia de rosa"
+   ],
+   "dias": "3 dias: um no centro antigo, um de museus e um em Łazienki e Praga, o bairro do outro lado do Vístula.",
+   "base": "Śródmieście ou perto da Nowy Świat; Praga para bares.",
+   "mover": "Metrô, bonde e a pé; trem do aeroporto em 25 min. Uber e Bolt baratos.",
+   "moeda": "Złoty (PLN)",
+   "lingua": "Polonês; inglês bom entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Os concertos de Chopin no Łazienki são grátis aos domingos de maio a setembro. Paguem em złoty, não em euro, para não perder no câmbio.",
+   "wiki": [
+    "Varsóvia"
+   ]
+  }
+ },
+ {
+  "name": "Gdańsk",
+  "country": "Polônia",
+  "lat": 54.35,
+  "lon": 18.65,
+  "fh": 3,
+  "tags": "cp",
+  "hi": [
+   1,
+   2,
+   6,
+   11,
+   16,
+   20,
+   22,
+   22,
+   18,
+   12,
+   6,
+   3
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   7,
+   7,
+   8,
+   9,
+   9,
+   9,
+   9,
+   10,
+   10
+  ],
+  "blurb": "Porto hanseático no Báltico: casas coloridas, guindaste medieval, âmbar e praias em Sopot.",
+  "risk": [],
+  "iata": "GDN",
+  "price": 90,
+  "eclipse": [
+   "p",
+   24,
+   0,
+   "11:16",
+   42
+  ],
+  "alias": "gdansk danzig",
+  "guide": {
+   "sobre": "Gdańsk é uma cidade portuária no Báltico com casas estreitas coloridas, igrejas de tijolo e tradição de comércio de âmbar. Foi onde começou a Segunda Guerra e o movimento Solidariedade, e tem praias a 20 min em Sopot.",
+   "fazer": [
+    "Długi Targ e Rua Mariacka: casas hanseáticas e lojas de âmbar",
+    "Basílica de Santa Maria: maior igreja de tijolo do mundo, com mirante",
+    "Museu da Segunda Guerra Mundial e Westerplatte",
+    "Centro Europeu de Solidariedade: estaleiro onde nasceu o Solidarność",
+    "Sopot: píer de madeira mais longo da Europa e praia"
+   ],
+   "comer": [
+    "Pierogi: pastéis recheados, cozidos ou fritos",
+    "Arenque do Báltico: em conserva com creme e cebola",
+    "Goldwasser: licor com flocos de ouro criado em Gdańsk"
+   ],
+   "dias": "3 dias: um no centro, um de museus e um em Sopot ou no castelo de Malbork.",
+   "base": "Główne Miasto (cidade principal) ou Wyspa Spichrzów, a ilha dos armazéns.",
+   "mover": "A pé no centro; trem SKM para Sopot e Gdynia; ônibus ou trem do aeroporto em 30 min.",
+   "moeda": "Złoty (PLN)",
+   "lingua": "Polonês; inglês bom.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Malbork, a 45 min de trem, é o maior castelo de tijolo do mundo e vale o dia. O Báltico é frio: banho de mar só de julho a meados de agosto.",
+   "wiki": [
+    "Gdańsk"
+   ]
+  }
+ },
+ {
+  "name": "Ustica",
+  "country": "Itália",
+  "lat": 38.71,
+  "lon": 13.19,
+  "fh": 2,
+  "tags": "pnmo",
+  "hi": [
+   14,
+   14,
+   16,
+   18,
+   22,
+   26,
+   29,
+   29,
+   26,
+   23,
+   19,
+   15
+  ],
+  "rain": [
+   9,
+   8,
+   7,
+   5,
+   3,
+   1,
+   1,
+   2,
+   4,
+   7,
+   8,
+   9
+  ],
+  "blurb": "Ilhota vulcânica com a primeira reserva marinha da Itália: água muito clara, grutas e meros.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "PMO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   88,
+   0,
+   "11:12",
+   57
+  ],
+  "alias": "ustica ustica e palermo",
+  "guide": {
+   "sobre": "Ustica é uma ilhota vulcânica a 1h15 de hidrofólio de Palermo, com a reserva marinha mais antiga da Itália e visibilidade de 30 m ou mais. É tranquila, sem grandes hotéis, e gira em torno do mergulho e dos barcos.",
+   "fazer": [
+    "Scoglio del Medico: rochedo com túneis e cardumes de barracudas",
+    "Secca della Colombara: gorgônias vermelhas e meros na zona mais protegida",
+    "Punta Gavazzi: trilha submersa com ânforas e âncoras antigas",
+    "Volta de barco na ilha: Grotta Azzurra e paradas para snorkel",
+    "Trilha da Falconiera e do farol de Punta Spalmatore: vista e pôr do sol"
+   ],
+   "comer": [
+    "Lentilhas de Ustica: pequenininhas, protegidas pelo Slow Food",
+    "Pasta con i ricci: massa com ouriço-do-mar",
+    "Granita siciliana: com brioche no café da manhã"
+   ],
+   "dias": "3 a 4 dias: dois mergulhos por dia, uma volta de barco e uma tarde de trilha, com uma noite em Palermo na chegada ou na volta.",
+   "base": "Vila de Ustica, perto do porto e dos centros de mergulho.",
+   "mover": "Hidrofólio Liberty Lines (1h15) ou ferry Siremar (2h30) desde Palermo; a ilha se faz a pé, de scooter ou micro-ônibus.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês básico.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Reservem o hidrofólio com antecedência em agosto e confiram a previsão: com vento forte as travessias são canceladas. Muitos centros de mergulho fecham de novembro a abril.",
+   "wiki": [
+    "Ústica"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Scoglio del Medico, Secca della Colombara, Grotta dei Gamberi e a trilha arqueológica submersa de Punta Gavazzi; meros, barracudas e gorgônias vermelhas",
+   "agua": 25
+  }
+ },
+ {
+  "name": "Palermo",
+  "country": "Itália",
+  "lat": 38.12,
+  "lon": 13.36,
+  "fh": 2,
+  "tags": "c",
+  "hi": [
+   15,
+   15,
+   17,
+   20,
+   24,
+   28,
+   31,
+   31,
+   28,
+   24,
+   20,
+   16
+  ],
+  "rain": [
+   9,
+   8,
+   7,
+   6,
+   3,
+   1,
+   1,
+   2,
+   4,
+   7,
+   8,
+   9
+  ],
+  "blurb": "Capital da Sicília: mercados de rua, igrejas árabe-normandas, comida de rua e a praia de Mondello.",
+  "risk": [],
+  "iata": "PMO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   91,
+   0,
+   "11:13",
+   58
+  ],
+  "alias": "palermo palermu",
+  "guide": {
+   "sobre": "Palermo é uma cidade intensa e um pouco decadente, com mercados árabes, igrejas árabe-normandas tombadas pela Unesco e a melhor comida de rua da Itália. Tem praia a 20 min em Mondello e os mosaicos de Monreale logo acima.",
+   "fazer": [
+    "Mercados de Ballarò e Vucciria: comida de rua e barulho",
+    "Capela Palatina e Palácio dos Normandos: mosaicos dourados do século XII",
+    "Catedral de Palermo e terraços do telhado",
+    "Monreale: catedral com mosaicos bizantinos, a 30 min de ônibus",
+    "Mondello: praia de areia clara e água turquesa"
+   ],
+   "comer": [
+    "Arancina: bolinho frito de arroz recheado",
+    "Pane con la milza: sanduíche de baço, comida de rua clássica",
+    "Cannolo: casquinha frita com ricota de ovelha"
+   ],
+   "dias": "3 a 4 dias: dois no centro e mercados, um em Monreale e Mondello e um em Cefalù ou Ustica.",
+   "base": "Centro histórico entre Quattro Canti, Kalsa e Via Maqueda.",
+   "mover": "A pé no centro; trem Trinacria Express ou ônibus Prestia e Comandè do aeroporto em 45 min; ônibus para Mondello e Monreale.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano e siciliano; inglês limitado.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Cuidado com scooters e trânsito caótico; evitem alugar carro só para a cidade. Em agosto o calor passa de 35 °C: mercados de manhã e Mondello à tarde.",
+   "wiki": [
+    "Palermo",
+    "Monreale"
+   ]
+  }
+ },
+ {
+  "name": "Turim",
+  "country": "Itália",
+  "lat": 45.07,
+  "lon": 7.69,
+  "fh": 1.4,
+  "tags": "c",
+  "hi": [
+   6,
+   9,
+   14,
+   17,
+   22,
+   26,
+   29,
+   28,
+   23,
+   17,
+   11,
+   7
+  ],
+  "rain": [
+   5,
+   5,
+   7,
+   10,
+   11,
+   8,
+   5,
+   7,
+   6,
+   8,
+   7,
+   5
+  ],
+  "blurb": "Antiga capital do reino, de arcadas e cafés históricos, com o Museu Egípcio e os Alpes no horizonte.",
+  "risk": [],
+  "iata": "TRN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   57,
+   0,
+   "11:09",
+   51
+  ],
+  "alias": "turin torino turim e langhe",
+  "guide": {
+   "sobre": "Turim foi a primeira capital da Itália unificada e tem avenidas com arcadas, palácios barrocos e cafés históricos. É menos turística que outras cidades italianas, com museus fortes e ótima comida piemontesa.",
+   "fazer": [
+    "Museu Egípcio: a segunda maior coleção egípcia do mundo",
+    "Mole Antonelliana: Museu do Cinema e elevador de vidro até o mirante",
+    "Piazza San Carlo e Via Po: arcadas e cafés como o Al Bicerin",
+    "Palácio Real e Museus Reais: residência da casa de Savoia",
+    "Basílica de Superga: vista dos Alpes sobre a cidade, de bondinho"
+   ],
+   "comer": [
+    "Bicerin: café, chocolate e creme em camadas",
+    "Vitello tonnato: vitela fria com molho de atum",
+    "Gianduiotto: chocolate de avelã nascido em Turim"
+   ],
+   "dias": "2 a 3 dias: um no centro e Museu Egípcio, um na Mole e no Palácio Real e um em Superga ou nas Langhe.",
+   "base": "Centro, entre Piazza Castello e Porta Nuova, ou San Salvario para bares.",
+   "mover": "A pé, metrô e bonde; ônibus do aeroporto em 45 min.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Torino+Piemonte Card cobre a maioria dos museus. No aperitivo (18h às 21h) muitos bares servem bufê com a bebida.",
+   "wiki": [
+    "Turim"
+   ]
+  }
+ },
+ {
+  "name": "Langhe",
+  "country": "Itália",
+  "lat": 44.6,
+  "lon": 8.0,
+  "fh": 1.4,
+  "tags": "nco",
+  "hi": [
+   6,
+   9,
+   14,
+   17,
+   22,
+   26,
+   29,
+   28,
+   23,
+   17,
+   11,
+   7
+  ],
+  "rain": [
+   5,
+   5,
+   7,
+   10,
+   11,
+   8,
+   5,
+   7,
+   6,
+   8,
+   7,
+   5
+  ],
+  "blurb": "Colinas de vinhedos de Barolo e Barbaresco, vilas medievais e a trufa branca de Alba no outono.",
+  "risk": [],
+  "iata": "TRN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:09",
+   51
+  ],
+  "alias": "langhe barolo alba roero",
+  "guide": {
+   "sobre": "As Langhe são colinas do Piemonte cobertas de vinhedos e vilas medievais no alto dos morros, terra do Barolo, do Barbaresco e da trufa branca de Alba. São patrimônio da Unesco e pedem dias lentos entre cantinas e mesas longas.",
+   "fazer": [
+    "Barolo e La Morra: degustação nas cantinas e o mirante sobre os vinhedos",
+    "Alba: centro de torres e a feira internacional da trufa branca em outubro e novembro",
+    "Barbaresco e Neive: vilas no topo dos morros e enotecas",
+    "Grinzane Cavour: castelo com enoteca regional",
+    "Capela do Barolo: capela pintada de cores vivas no meio dos vinhedos"
+   ],
+   "comer": [
+    "Tajarin ao tartufo: massa fina de gema com trufa branca ralada",
+    "Plin: raviolinho de carne servido no guardanapo",
+    "Barolo: tinto de Nebbiolo, o rei dos vinhos italianos"
+   ],
+   "dias": "3 dias: um em Alba, um entre Barolo e La Morra e um em Barbaresco e Neive.",
+   "base": "Agriturismo ou B&B entre os vinhedos; Alba se não forem dirigir.",
+   "mover": "Carro é quase indispensável (1h15 de Turim); sem carro, trem até Alba e tours de cantina com motorista.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano e piemontês; inglês razoável nas cantinas.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Outubro e novembro são a temporada das trufas e da vindima: reservem as cantinas com antecedência, muitas só recebem com hora marcada. Quem dirige pode cuspir na degustação.",
+   "wiki": [
+    "Langhe",
+    "Barolo (Itália)",
+    "Alba (Itália)"
+   ]
+  }
+ },
+ {
+  "name": "Gênova",
+  "country": "Itália",
+  "lat": 44.41,
+  "lon": 8.93,
+  "fh": 1.3,
+  "tags": "c",
+  "hi": [
+   12,
+   13,
+   15,
+   17,
+   21,
+   25,
+   28,
+   28,
+   25,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   8,
+   7,
+   5,
+   3,
+   4,
+   6,
+   9,
+   10,
+   8
+  ],
+  "blurb": "Porto histórico de vielas medievais, palácios renascentistas, pesto e focaccia, entre mar e montanha.",
+  "risk": [],
+  "iata": "GOA",
+  "price": 70,
+  "eclipse": [
+   "p",
+   61,
+   0,
+   "11:10",
+   51
+  ],
+  "alias": "genoa genova genes genova e portofino",
+  "guide": {
+   "sobre": "Gênova foi uma república marítima poderosa e guarda um dos maiores centros medievais da Europa, cheio de vielas estreitas (caruggi) e palácios renascentistas. É autêntica, pouco turística e a porta de entrada da Riviera.",
+   "fazer": [
+    "Via Garibaldi e Palazzi dei Rolli: palácios renascentistas patrimônio da Unesco",
+    "Caruggi e Catedral de San Lorenzo: o labirinto medieval do centro",
+    "Aquário de Gênova: um dos maiores da Europa, no Porto Antico",
+    "Boccadasse: vila de pescadores colorida dentro da cidade",
+    "Spianata Castelletto: elevador e mirante sobre os telhados"
+   ],
+   "comer": [
+    "Pesto alla genovese: com trofie, manjericão de Prà",
+    "Focaccia genovese: oleosa e salgada, molhada no cappuccino",
+    "Farinata: panqueca fina de grão de bico em forno a lenha"
+   ],
+   "dias": "2 a 3 dias: dois no centro e no porto, e um bate-volta a Camogli e Portofino ou às Cinque Terre.",
+   "base": "Centro histórico perto da Via Garibaldi ou da Piazza De Ferrari.",
+   "mover": "A pé, elevadores e funiculares públicos; ônibus Volabus do aeroporto em 30 min; trens frequentes pela Riviera.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano e genovês; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Nos caruggi perto do porto, à noite, prefiram as ruas principais. As focaccerias abrem cedo e vendem em pedaços por peso.",
+   "wiki": [
+    "Génova"
+   ]
+  }
+ },
+ {
+  "name": "Portofino",
+  "country": "Itália",
+  "lat": 44.3,
+  "lon": 9.21,
+  "fh": 1.3,
+  "tags": "pn",
+  "hi": [
+   12,
+   13,
+   15,
+   17,
+   21,
+   25,
+   28,
+   28,
+   25,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   8,
+   7,
+   5,
+   3,
+   4,
+   6,
+   9,
+   10,
+   8
+  ],
+  "blurb": "Promontório da Riviera: porto de luxo, abadia de San Fruttuoso, Camogli colorida e trilhas sobre o mar.",
+  "risk": [],
+  "iata": "GOA",
+  "price": 70,
+  "eclipse": [
+   "p",
+   62,
+   0,
+   "11:10",
+   52
+  ],
+  "alias": "portofino tigullio santa margherita ligure camogli",
+  "guide": {
+   "sobre": "Portofino é um porto minúsculo e famoso no fim de um promontório verde da Riviera, protegido como parque natural. Ao redor estão Santa Margherita, Camogli e a enseada da abadia de San Fruttuoso, ótimas para dormir e caminhar.",
+   "fazer": [
+    "Portofino: porto, Castello Brown e trilha até o farol",
+    "San Fruttuoso: abadia numa enseada, de barco ou a pé desde Camogli",
+    "Camogli: casas coloridas na praia e focaccia de recco",
+    "Trilha Santa Margherita a Portofino: caminho costeiro de 1h30",
+    "Cristo degli Abissi: estátua submersa em San Fruttuoso, para snorkel e mergulho"
+   ],
+   "comer": [
+    "Focaccia di Recco: massa fininha recheada de queijo stracchino",
+    "Trofie al pesto: massa torcida com pesto genovês",
+    "Acciughe: anchovas fritas ou marinadas"
+   ],
+   "dias": "3 dias: um em Portofino, um em Camogli e San Fruttuoso e um de praia ou bate-volta às Cinque Terre.",
+   "base": "Santa Margherita Ligure ou Camogli, bem mais baratas que Portofino.",
+   "mover": "Trem de Gênova em 30 a 40 min até Santa Margherita ou Camogli; ônibus 82 e barcos até Portofino, onde quase não há estacionamento.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Portofino é caro e cheio ao meio-dia: cheguem cedo. A trilha Camogli-San Fruttuoso leva 2h30 e tem trechos com correntes; voltem de barco.",
+   "wiki": [
+    "Portofino",
+    "Camogli"
+   ]
+  }
+ },
+ {
+  "name": "Parma",
+  "country": "Itália",
+  "lat": 44.8,
+  "lon": 10.33,
+  "fh": 1.7,
+  "tags": "co",
+  "hi": [
+   5,
+   8,
+   13,
+   18,
+   23,
+   27,
+   30,
+   29,
+   24,
+   18,
+   10,
+   6
+  ],
+  "rain": [
+   6,
+   5,
+   7,
+   9,
+   9,
+   7,
+   4,
+   5,
+   6,
+   8,
+   8,
+   6
+  ],
+  "blurb": "Capital da comida italiana: prosciutto, Parmigiano, ópera de Verdi e afrescos de Correggio.",
+  "risk": [],
+  "iata": "BLQ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   60,
+   0,
+   "11:10",
+   51
+  ],
+  "alias": "parma parma e modena",
+  "guide": {
+   "sobre": "Parma é uma cidade elegante e tranquila da Emília, famosa no mundo pelo presunto e pelo Parmigiano Reggiano. Tem um centro bonito, tradição de ópera ligada a Verdi e é fácil de andar a pé ou de bicicleta.",
+   "fazer": [
+    "Duomo e Batistério: afrescos de Correggio e mármore rosa",
+    "Palazzo della Pilotta: Teatro Farnese de madeira e Galleria Nazionale",
+    "Queijaria de Parmigiano Reggiano: produção vista de manhã cedo",
+    "Langhirano: museu e fábricas de presunto nas colinas",
+    "Teatro Regio: ópera e o Festival Verdi em outubro"
+   ],
+   "comer": [
+    "Prosciutto di Parma e culatello: provem lado a lado",
+    "Anolini in brodo: massa recheada em caldo de carne",
+    "Torta fritta: pão frito servido com frios"
+   ],
+   "dias": "2 a 3 dias: um no centro, um nas queijarias e presuntarias e um no castelo de Torrechiara ou em Modena.",
+   "base": "Centro histórico, perto da Piazza Garibaldi.",
+   "mover": "A pé ou de bicicleta; trem de Bolonha em 1 h ou de Milão em 1h15.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "As queijarias só mostram a produção de manhã, entre 8h e 10h: reservem pelo consórcio ou com tour. Muita coisa fecha na segunda-feira.",
+   "wiki": [
+    "Parma"
+   ]
+  }
+ },
+ {
+  "name": "Modena",
+  "country": "Itália",
+  "lat": 44.65,
+  "lon": 10.93,
+  "fh": 1.7,
+  "tags": "co",
+  "hi": [
+   5,
+   8,
+   13,
+   18,
+   23,
+   27,
+   30,
+   29,
+   24,
+   18,
+   10,
+   6
+  ],
+  "rain": [
+   6,
+   5,
+   7,
+   9,
+   9,
+   7,
+   4,
+   5,
+   6,
+   8,
+   8,
+   6
+  ],
+  "blurb": "Vinagre balsâmico, Ferrari e Pavarotti: centro românico tombado e uma das mesas mais famosas do mundo.",
+  "risk": [],
+  "iata": "BLQ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   61,
+   0,
+   "11:11",
+   51
+  ],
+  "alias": "modena",
+  "guide": {
+   "sobre": "Modena é uma cidade rica e calma da Emília, terra do vinagre balsâmico, da Ferrari e de Pavarotti. Tem uma praça românica tombada pela Unesco e é um paraíso para quem viaja pela comida.",
+   "fazer": [
+    "Piazza Grande, Duomo e Torre Ghirlandina: românico patrimônio da Unesco",
+    "Acetaia: degustação de balsâmico envelhecido 12 e 25 anos",
+    "Mercato Albinelli: mercado coberto liberty",
+    "Museu Ferrari em Maranello e Casa Enzo Ferrari",
+    "Casa Museu Pavarotti: casa do tenor no campo"
+   ],
+   "comer": [
+    "Tortellini in brodo: massa recheada em caldo de carne",
+    "Tigelle e gnocco fritto: pãezinhos e pão frito com frios",
+    "Zampone e cotechino: embutidos cozidos com lentilhas"
+   ],
+   "dias": "2 dias: um no centro e mercado, um em acetaias e no circuito Ferrari, com bate-volta a Parma ou Bolonha.",
+   "base": "Centro histórico, perto da Piazza Grande.",
+   "mover": "A pé no centro; trem de Bolonha em 25 min; ônibus para Maranello.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A Osteria Francescana abre reservas meses antes; as trattorias do centro são ótimas e baratas. Visitas a acetaias são grátis ou baratas com hora marcada.",
+   "wiki": [
+    "Modena"
+   ]
+  }
+ },
+ {
+  "name": "Lucca",
+  "country": "Itália",
+  "lat": 43.84,
+  "lon": 10.5,
+  "fh": 1.5,
+  "tags": "c",
+  "hi": [
+   12,
+   13,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   22,
+   16,
+   12
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   9,
+   7,
+   5,
+   3,
+   4,
+   6,
+   9,
+   11,
+   10
+  ],
+  "blurb": "Cidade toscana dentro de muralhas inteiras, percorridas de bicicleta, com praças, torres e igrejas românicas.",
+  "risk": [],
+  "iata": "PSA",
+  "price": 60,
+  "eclipse": [
+   "p",
+   64,
+   0,
+   "11:11",
+   52
+  ],
+  "alias": "lucca lucca e pisa",
+  "guide": {
+   "sobre": "Lucca é uma cidade toscana tranquila, cercada por muralhas renascentistas inteiras que viraram um parque de 4 km. Dentro há praças medievais, torres e igrejas românicas, sem a multidão de Florença.",
+   "fazer": [
+    "Muralhas: 4 km de bicicleta no topo, em volta da cidade",
+    "Piazza dell'Anfiteatro: praça oval sobre o antigo anfiteatro romano",
+    "Torre Guinigi: torre com carvalhos no telhado",
+    "San Michele in Foro e Duomo de San Martino: fachadas românicas",
+    "Garfagnana: vila de Barga e a Ponte della Maddalena ao norte"
+   ],
+   "comer": [
+    "Tordelli lucchesi: massa recheada de carne com ragu",
+    "Buccellato: pão doce de passas e anis",
+    "Zuppa di farro: sopa de espelta da Garfagnana"
+   ],
+   "dias": "2 a 3 dias: um na cidade e muralhas, um na Garfagnana ou nas villas de Lucca e meio em Pisa.",
+   "base": "Dentro das muralhas.",
+   "mover": "A pé e de bicicleta; trem de Pisa em 30 min e de Florença em 1h20. Ônibus do aeroporto de Pisa.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "No fim de outubro o Lucca Comics lota a cidade, e em julho o Summer Festival traz shows grandes. Nas noites de verão, concertos de Puccini, que nasceu aqui.",
+   "wiki": [
+    "Lucca"
+   ]
+  }
+ },
+ {
+  "name": "Pisa",
+  "country": "Itália",
+  "lat": 43.72,
+  "lon": 10.4,
+  "fh": 1.5,
+  "tags": "c",
+  "hi": [
+   12,
+   13,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   22,
+   16,
+   12
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   9,
+   7,
+   5,
+   3,
+   4,
+   6,
+   9,
+   11,
+   10
+  ],
+  "blurb": "Torre Inclinada, Piazza dei Miracoli e uma cidade universitária às margens do Arno, com aeroporto ao lado.",
+  "risk": [],
+  "iata": "PSA",
+  "price": 60,
+  "eclipse": [
+   "p",
+   65,
+   0,
+   "11:11",
+   52
+  ],
+  "alias": "pisa",
+  "guide": {
+   "sobre": "Pisa é famosa pela Torre Inclinada, mas é também uma cidade universitária viva às margens do Arno, com palácios e igrejas fora da rota dos ônibus. O aeroporto fica a 5 min do centro, o que faz dela uma boa porta para a Toscana.",
+   "fazer": [
+    "Piazza dei Miracoli: Torre Inclinada, Duomo, Batistério e Camposanto",
+    "Lungarni: passeio ao longo do Arno ao pôr do sol",
+    "Piazza dei Cavalieri: praça renascentista da Scuola Normale",
+    "Santa Maria della Spina: igrejinha gótica na beira do rio",
+    "Parque de San Rossore e Marina di Pisa: natureza e mar a 20 min"
+   ],
+   "comer": [
+    "Cecina: torta fina de grão de bico, servida em pão",
+    "Baccalà alla pisana: bacalhau com tomate",
+    "Torta co' bischeri: torta de arroz e chocolate"
+   ],
+   "dias": "1 a 2 dias: um na Piazza dei Miracoli e no centro; com mais tempo, bate-voltas a Lucca e Livorno.",
+   "base": "Perto do Borgo Stretto ou dos Lungarni.",
+   "mover": "A pé; o PisaMover liga o aeroporto à estação em 5 min; trens para Florença (1 h) e Lucca (30 min).",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Reservem a subida à Torre com horário marcado pelo site oficial. Cuidado com vendedores ambulantes e batedores de carteira na praça.",
+   "wiki": [
+    "Pisa"
+   ]
+  }
+ },
+ {
+  "name": "Siena",
+  "country": "Itália",
+  "lat": 43.32,
+  "lon": 11.33,
+  "fh": 1.6,
+  "tags": "c",
+  "hi": [
+   10,
+   11,
+   15,
+   18,
+   23,
+   28,
+   31,
+   31,
+   26,
+   20,
+   14,
+   10
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   9,
+   7,
+   5,
+   3,
+   4,
+   6,
+   8,
+   9,
+   8
+  ],
+  "blurb": "Cidade gótica no alto da Toscana: Piazza del Campo em concha, catedral listrada e a corrida do Palio.",
+  "risk": [],
+  "iata": "FLR",
+  "price": 80,
+  "eclipse": [
+   "p",
+   67,
+   0,
+   "11:11",
+   53
+  ],
+  "alias": "siena sienna val d'orcia e siena",
+  "guide": {
+   "sobre": "Siena é uma cidade medieval de tijolos no alto de três colinas, com a Piazza del Campo em forma de concha e uma catedral gótica de mármore listrado. Duas vezes por ano a praça vira pista do Palio, a corrida de cavalos entre bairros.",
+   "fazer": [
+    "Piazza del Campo e Torre del Mangia: subida de 400 degraus",
+    "Duomo de Siena: piso de mármore e Biblioteca Piccolomini",
+    "Santa Maria della Scala: antigo hospital virado museu",
+    "Contradas: fontes e símbolos dos 17 bairros",
+    "Monteriggioni e San Gimignano: vilas muradas a 20 e 45 min"
+   ],
+   "comer": [
+    "Pici: espaguete grosso feito à mão, com ragu ou cacio e pepe",
+    "Panforte: doce de frutas secas e mel",
+    "Ricciarelli: biscoitos macios de amêndoa"
+   ],
+   "dias": "2 a 3 dias: um no centro, um em San Gimignano e Monteriggioni e um no Chianti ou Val d'Orcia.",
+   "base": "Dentro dos muros, perto do Campo.",
+   "mover": "A pé; ônibus de Florença em 1h15 (mais prático que o trem); carro só para o campo.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Palio é em 2 de julho e 16 de agosto: hotéis esgotam meses antes. Cuidado com as ZTL: entrar de carro no centro gera multa automática.",
+   "wiki": [
+    "Siena"
+   ]
+  }
+ },
+ {
+  "name": "Val d'Orcia",
+  "country": "Itália",
+  "lat": 43.06,
+  "lon": 11.62,
+  "fh": 1.6,
+  "tags": "no",
+  "hi": [
+   10,
+   11,
+   15,
+   18,
+   23,
+   28,
+   31,
+   31,
+   26,
+   20,
+   14,
+   10
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   9,
+   7,
+   5,
+   3,
+   4,
+   6,
+   8,
+   9,
+   8
+  ],
+  "blurb": "Colinas de cartão-postal com ciprestes, Brunello, pecorino e águas termais no sul da Toscana.",
+  "risk": [],
+  "iata": "FLR",
+  "price": 80,
+  "eclipse": [
+   "p",
+   68,
+   0,
+   "11:11",
+   53
+  ],
+  "alias": "val d'orcia valdorcia pienza montalcino montepulciano",
+  "guide": {
+   "sobre": "O Val d'Orcia é o vale das fotos clássicas da Toscana: colinas suaves, estradas com ciprestes e vilas renascentistas no alto dos morros. Tombado pela Unesco, junta vinho, queijo e banhos termais.",
+   "fazer": [
+    "Pienza: vila ideal do Renascimento e queijo pecorino",
+    "Montalcino: fortaleza e degustação de Brunello",
+    "Montepulciano: adegas subterrâneas do Vino Nobile",
+    "Bagno Vignoni e Bagni San Filippo: piscina termal na vila e cascatas brancas de cálcio",
+    "Capela de Vitaleta e ciprestes de San Quirico: mirantes do pôr do sol"
+   ],
+   "comer": [
+    "Pecorino di Pienza: queijo de ovelha fresco ou curado",
+    "Brunello di Montalcino: tinto de Sangiovese",
+    "Pici all'aglione: massa grossa com molho de tomate e alho"
+   ],
+   "dias": "3 a 4 dias: um em Pienza, um em Montalcino, um em Montepulciano e um de termas.",
+   "base": "Agriturismo no campo, ou Pienza e San Quirico d'Orcia.",
+   "mover": "Carro é indispensável: cerca de 2 h de Florença ou 1 h de Siena.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Cuidado com as ZTL: entrar de carro nos centros históricos gera multa automática. Maio, junho e outubro têm a melhor luz e menos calor.",
+   "wiki": [
+    "Val d'Orcia",
+    "Pienza"
+   ]
+  }
+ },
+ {
+  "name": "Urbino",
+  "country": "Itália",
+  "lat": 43.73,
+  "lon": 12.64,
+  "fh": 1.7,
+  "tags": "co",
+  "hi": [
+   7,
+   8,
+   12,
+   16,
+   21,
+   25,
+   28,
+   28,
+   24,
+   18,
+   12,
+   8
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   9,
+   8,
+   6,
+   4,
+   5,
+   6,
+   8,
+   9,
+   9
+  ],
+  "blurb": "Joia do Renascimento nas colinas das Marcas: o palácio ducal de Federico e a cidade de Rafael.",
+  "risk": [],
+  "iata": "BLQ",
+  "price": 80,
+  "eclipse": [
+   "p",
+   66,
+   0,
+   "11:12",
+   52
+  ],
+  "alias": "urbino urbino e conero",
+  "guide": {
+   "sobre": "Urbino é uma cidade universitária de tijolo no alto das colinas das Marcas, centro de uma das cortes mais refinadas do Renascimento. O Palazzo Ducale e a casa de Rafael ficam num centro quase sem turismo de massa.",
+   "fazer": [
+    "Palazzo Ducale: Galleria Nazionale delle Marche e o studiolo de Federico",
+    "Casa de Rafael: casa natal do pintor",
+    "Oratório de San Giovanni: afrescos góticos coloridos",
+    "Fortezza Albornoz: parque e vista dos telhados",
+    "San Leo e San Marino: fortalezas nas rochas a 1 h"
+   ],
+   "comer": [
+    "Crescia sfogliata: pão folhado recheado de frios e verduras",
+    "Casciotta d'Urbino: queijo de leite misto",
+    "Vincisgrassi: lasanha rica das Marcas"
+   ],
+   "dias": "2 dias: um na cidade e no palácio, um em San Leo ou nas praias do Conero.",
+   "base": "Centro histórico dentro dos muros.",
+   "mover": "Carro ou ônibus de Pesaro (1 h), onde chega o trem de Bolonha (2h). Centro a pé, com ladeiras.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês limitado.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Urbino é íngreme: levem tênis. Em julho e agosto, sem estudantes, fica calma; no ano letivo, mais viva e barata para comer.",
+   "wiki": [
+    "Urbino"
+   ]
+  }
+ },
+ {
+  "name": "Riviera del Conero",
+  "country": "Itália",
+  "lat": 43.53,
+  "lon": 13.62,
+  "fh": 1.7,
+  "tags": "pno",
+  "hi": [
+   10,
+   11,
+   14,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   21,
+   15,
+   11
+  ],
+  "rain": [
+   7,
+   6,
+   7,
+   7,
+   6,
+   5,
+   3,
+   4,
+   6,
+   7,
+   8,
+   8
+  ],
+  "blurb": "Promontório verde sobre o Adriático com enseadas de seixos brancos, Sirolo e Numana, perto de Ancona.",
+  "risk": [
+   6
+  ],
+  "iata": "BLQ",
+  "price": 80,
+  "eclipse": [
+   "p",
+   68,
+   0,
+   "11:13",
+   52
+  ],
+  "alias": "conero monte conero sirolo numana portonovo",
+  "guide": {
+   "sobre": "A Riviera del Conero é o único trecho alto e rochoso do Adriático italiano, com um monte coberto de mata caindo em praias de seixos brancos e água azul. É frequentada sobretudo por italianos e tem vilas pequenas e bons restaurantes de peixe.",
+   "fazer": [
+    "Spiaggia delle Due Sorelle: praia acessível só de barco desde Numana",
+    "Sirolo: vila sobre o mar e praia de San Michele",
+    "Portonovo: baía com igreja românica e restaurantes de mexilhão",
+    "Trilhas do Monte Conero: Passo del Lupo e mirantes",
+    "Grotte di Frasassi: cavernas enormes com estalactites, a 1 h"
+   ],
+   "comer": [
+    "Moscioli selvatici: mexilhões selvagens de Portonovo",
+    "Brodetto all'anconetana: ensopado de peixes",
+    "Rosso Conero: tinto de Montepulciano"
+   ],
+   "dias": "3 dias: um em Sirolo e praias, um de barco às Due Sorelle e um em Frasassi ou Loreto.",
+   "base": "Sirolo ou Numana; Portonovo para dormir à beira-mar.",
+   "mover": "Carro ajuda; trem até Ancona (2h de Bolonha) e ônibus Conerobus para Sirolo e Numana.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês limitado.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "As praias lotam em agosto e o barco para Due Sorelle esgota: reservem na véspera. Junho e setembro são ideais.",
+   "wiki": [
+    "Monte Conero",
+    "Sirolo"
+   ]
+  }
+ },
+ {
+  "name": "Heidelberg",
+  "country": "Alemanha",
+  "lat": 49.41,
+  "lon": 8.69,
+  "fh": 2.1,
+  "tags": "c",
+  "hi": [
+   4,
+   6,
+   11,
+   16,
+   20,
+   23,
+   26,
+   25,
+   21,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   8,
+   10,
+   10,
+   9,
+   9,
+   8,
+   8,
+   9,
+   10
+  ],
+  "blurb": "Cidade universitária romântica no rio Neckar, com castelo em ruínas sobre os telhados vermelhos.",
+  "risk": [],
+  "iata": "FRA",
+  "price": 90,
+  "eclipse": [
+   "p",
+   39,
+   0,
+   "11:09",
+   46
+  ],
+  "alias": "heidelberg heidelberg e rota romantica",
+  "guide": {
+   "sobre": "Heidelberg é a cidade universitária mais antiga da Alemanha, espremida entre o rio Neckar e a montanha, com um castelo vermelho em ruínas acima do centro. É o retrato da Alemanha romântica e fica a 1 h do aeroporto de Frankfurt.",
+   "fazer": [
+    "Castelo de Heidelberg: ruínas renascentistas e o barril gigante de vinho",
+    "Caminho dos Filósofos: trilha na margem norte com a vista clássica",
+    "Ponte Velha e Hauptstrasse: centro de pedestres",
+    "Studentenkarzer: prisão de estudantes com grafites antigos",
+    "Königstuhl: funicular até o topo da montanha"
+   ],
+   "comer": [
+    "Maultaschen: pastas recheadas de carne e espinafre",
+    "Heidelberger Studentenkuss: bombom de chocolate da cidade",
+    "Flammkuchen: massa fina com creme, cebola e bacon"
+   ],
+   "dias": "2 dias: um no centro e castelo, um no Caminho dos Filósofos e Königstuhl; mais um para Speyer ou Schwetzingen.",
+   "base": "Altstadt, perto da Hauptstrasse.",
+   "mover": "A pé e de bonde; ônibus direto de Frankfurt em cerca de 1 h, ou trem via Mannheim.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O castelo tem três shows de fogos no verão (junho, julho e setembro). Vão cedo ao castelo: depois das 11h chegam os grupos.",
+   "wiki": [
+    "Heidelberg"
+   ]
+  }
+ },
+ {
+  "name": "Rothenburg ob der Tauber",
+  "country": "Alemanha",
+  "lat": 49.38,
+  "lon": 10.18,
+  "fh": 2.1,
+  "tags": "co",
+  "hi": [
+   2,
+   4,
+   9,
+   14,
+   18,
+   22,
+   24,
+   24,
+   19,
+   13,
+   7,
+   3
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   9,
+   11,
+   11,
+   10,
+   10,
+   8,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Cidade medieval inteira dentro da muralha, joia da Rota Romântica, com mercado de Natal famoso.",
+  "risk": [],
+  "iata": "FRA",
+  "price": 90,
+  "eclipse": [
+   "p",
+   40,
+   0,
+   "11:10",
+   47
+  ],
+  "alias": "rothenburg romantic road romantische strasse rota romantica",
+  "guide": {
+   "sobre": "Rothenburg ob der Tauber é a cidade medieval mais bem conservada da Alemanha, com muralha completa, torres e casas de enxaimel. É a parada mais famosa da Rota Romântica, perto de Würzburg e Nördlingen.",
+   "fazer": [
+    "Muralha: volta completa pelo caminho coberto",
+    "Ronda do vigia noturno: passeio teatral à noite pela cidade",
+    "Plönlein e Marktplatz: esquina de cartão-postal e prefeitura",
+    "Museu do Crime Medieval: instrumentos de tortura e justiça",
+    "Residência de Würzburg e Nördlingen: palácio barroco e cidade dentro de uma cratera"
+   ],
+   "comer": [
+    "Schneeball: bola de massa frita com açúcar",
+    "Fränkische Bratwurst: linguiça franconiana com chucrute",
+    "Vinho da Francônia: branco servido no Bocksbeutel"
+   ],
+   "dias": "2 a 3 dias: um em Rothenburg, um em Würzburg e um em Dinkelsbühl ou Nördlingen.",
+   "base": "Dentro das muralhas de Rothenburg.",
+   "mover": "Trem de Würzburg ou Nuremberg com conexão em Steinach (cerca de 1h15); carro ajuda para seguir pela Rota Romântica.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Durmam dentro das muralhas: depois das 17h os ônibus de excursão vão embora e a cidade fica vazia. Em dezembro o mercado de Natal é lindo e lotado.",
+   "wiki": [
+    "Rothenburg ob der Tauber",
+    "Estrada Romântica"
+   ]
+  }
+ },
+ {
+  "name": "Nuremberg",
+  "country": "Alemanha",
+  "lat": 49.45,
+  "lon": 11.08,
+  "fh": 2.2,
+  "tags": "c",
+  "hi": [
+   3,
+   5,
+   10,
+   15,
+   19,
+   23,
+   25,
+   25,
+   20,
+   14,
+   8,
+   4
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   9,
+   10,
+   11,
+   10,
+   10,
+   8,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Castelo imperial, cidade velha murada, a história dos julgamentos e o mercado de Natal mais famoso da Alemanha.",
+  "risk": [],
+  "iata": "NUE",
+  "price": 100,
+  "eclipse": [
+   "p",
+   41,
+   0,
+   "11:11",
+   46
+  ],
+  "alias": "nuremberg nurnberg nuernberg nuremberg e bamberg",
+  "guide": {
+   "sobre": "Nuremberg é a grande cidade da Francônia, com muralha medieval, castelo imperial e igrejas góticas reconstruídas depois da guerra. Também conta a história do nazismo e dos julgamentos de 1945, e tem o mercado de Natal mais famoso do país.",
+   "fazer": [
+    "Kaiserburg: castelo imperial no alto da cidade velha",
+    "Centro de Documentação: museu no antigo campo de comícios nazistas",
+    "Sala 600: tribunal dos Julgamentos de Nuremberg",
+    "Casa de Albrecht Dürer: casa e ateliê do pintor",
+    "Museu Nacional Germânico: o maior museu de cultura alemã"
+   ],
+   "comer": [
+    "Nürnberger Rostbratwurst: linguicinhas grelhadas, três no pão",
+    "Lebkuchen: pão de mel de Nuremberg",
+    "Schäufele: paleta de porco assada com bolinho de batata"
+   ],
+   "dias": "2 a 3 dias: um na cidade velha, um de museus de história e um bate-volta a Bamberg.",
+   "base": "Altstadt, dentro da muralha.",
+   "mover": "Metrô do aeroporto em 12 min; centro a pé; trem regional para Bamberg em 40 min.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O Christkindlesmarkt vai do fim de novembro ao Natal e lota nos fins de semana: prefiram um dia de semana. O Bayern-Ticket cobre um dia de trem regional para até 5 pessoas.",
+   "wiki": [
+    "Nuremberga"
+   ]
+  }
+ },
+ {
+  "name": "Bamberg",
+  "country": "Alemanha",
+  "lat": 49.89,
+  "lon": 10.89,
+  "fh": 2.2,
+  "tags": "co",
+  "hi": [
+   3,
+   5,
+   10,
+   15,
+   19,
+   23,
+   25,
+   25,
+   20,
+   14,
+   8,
+   4
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   9,
+   10,
+   11,
+   10,
+   10,
+   8,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Cidade medieval intacta sobre sete colinas e um rio, com prefeitura na ponte e cerveja defumada.",
+  "risk": [],
+  "iata": "NUE",
+  "price": 100,
+  "eclipse": [
+   "p",
+   39,
+   0,
+   "11:11",
+   46
+  ],
+  "alias": "bamberg",
+  "guide": {
+   "sobre": "Bamberg escapou dos bombardeios e mantém um centro medieval e barroco inteiro, tombado pela Unesco, sobre ilhas e colinas do rio Regnitz. É também a capital da cerveja artesanal da Francônia, com dezenas de cervejarias.",
+   "fazer": [
+    "Altes Rathaus: prefeitura pintada no meio do rio Regnitz",
+    "Pequena Veneza: casas de pescadores na beira do rio",
+    "Catedral e Neue Residenz: o Cavaleiro de Bamberg e roseiral com vista",
+    "Schlenkerla: taverna histórica da cerveja defumada",
+    "Michaelsberg: mosteiro no alto e vista dos telhados"
+   ],
+   "comer": [
+    "Rauchbier: cerveja defumada, servida da barrica",
+    "Schäufele: paleta de porco assada",
+    "Bamberger Zwiebel: cebola recheada de carne com molho de cerveja"
+   ],
+   "dias": "2 dias: um no centro e na catedral, um de cervejarias e Michaelsberg; dá para combinar com Nuremberg.",
+   "base": "Centro, na ilha ou na Sandstrasse.",
+   "mover": "Trem de Nuremberg em 40 min; centro a pé.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Muitas cervejarias fecham cedo e algumas não abrem num dia da semana: confiram antes. No verão, os Bierkeller nas colinas são jardins de cerveja ao ar livre.",
+   "wiki": [
+    "Bamberg"
+   ]
+  }
+ },
+ {
+  "name": "Weimar",
+  "country": "Alemanha",
+  "lat": 50.98,
+  "lon": 11.33,
+  "fh": 2.5,
+  "tags": "co",
+  "hi": [
+   2,
+   4,
+   9,
+   14,
+   18,
+   21,
+   24,
+   24,
+   19,
+   13,
+   7,
+   3
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   8,
+   9,
+   10,
+   9,
+   9,
+   8,
+   8,
+   9,
+   10
+  ],
+  "blurb": "Cidade de Goethe e Schiller e berço da Bauhaus: pequena, cultural e cheia de parques.",
+  "risk": [],
+  "iata": "BER",
+  "price": 70,
+  "eclipse": [
+   "p",
+   34,
+   0,
+   "11:11",
+   45
+  ],
+  "alias": "weimar weimar e erfurt",
+  "guide": {
+   "sobre": "Weimar é uma cidade pequena da Turíngia que concentrou o classicismo alemão de Goethe e Schiller e depois a escola Bauhaus. Tem parques, palácios e um peso histórico grande, com o memorial de Buchenwald ao lado.",
+   "fazer": [
+    "Casa de Goethe: onde o poeta viveu 50 anos, com museu ao lado",
+    "Biblioteca Duquesa Anna Amalia: salão rococó (ingressos limitados)",
+    "Museu Bauhaus: a escola de design que nasceu em Weimar",
+    "Parque do Ilm: casa de jardim de Goethe",
+    "Memorial de Buchenwald: antigo campo de concentração a 20 min"
+   ],
+   "comer": [
+    "Thüringer Rostbratwurst: linguiça grelhada da Turíngia",
+    "Thüringer Klöße: bolinhos de batata com assado",
+    "Zwiebelkuchen: torta de cebola, na feira da cebola em outubro"
+   ],
+   "dias": "2 dias: um nos museus de Goethe, Schiller e Bauhaus, um em Buchenwald e no Parque do Ilm; meio dia em Erfurt.",
+   "base": "Centro, perto da Theaterplatz.",
+   "mover": "Trem de Berlim em 2h20 (via Erfurt) ou de Leipzig em 1 h; tudo a pé.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Reservem online os ingressos da Biblioteca Anna Amalia, que tem cota diária. A Zwiebelmarkt, feira da cebola, enche a cidade no segundo fim de semana de outubro.",
+   "wiki": [
+    "Weimar"
+   ]
+  }
+ },
+ {
+  "name": "Erfurt",
+  "country": "Alemanha",
+  "lat": 50.98,
+  "lon": 11.03,
+  "fh": 2.5,
+  "tags": "co",
+  "hi": [
+   2,
+   4,
+   9,
+   14,
+   18,
+   21,
+   24,
+   24,
+   19,
+   13,
+   7,
+   3
+  ],
+  "rain": [
+   9,
+   8,
+   9,
+   8,
+   9,
+   10,
+   9,
+   9,
+   8,
+   8,
+   9,
+   10
+  ],
+  "blurb": "Capital da Turíngia com ponte medieval habitada, catedral no alto da escadaria e centro de enxaimel.",
+  "risk": [],
+  "iata": "BER",
+  "price": 70,
+  "eclipse": [
+   "p",
+   34,
+   0,
+   "11:11",
+   45
+  ],
+  "alias": "erfurt",
+  "guide": {
+   "sobre": "Erfurt é a capital da Turíngia, uma cidade medieval bem conservada com dezenas de igrejas e a Krämerbrücke, uma ponte coberta de casas. É um nó de trens rápidos, prática para explorar Weimar, Eisenach e a floresta da Turíngia.",
+   "fazer": [
+    "Krämerbrücke: ponte medieval com lojas e casas",
+    "Catedral e Severikirche: dupla gótica no alto da escadaria da Domplatz",
+    "Cidadela de Petersberg: fortaleza barroca e túneis",
+    "Sinagoga Velha: tesouro judeu medieval",
+    "Castelo de Wartburg: onde Lutero traduziu a Bíblia, em Eisenach"
+   ],
+   "comer": [
+    "Thüringer Rostbratwurst: linguiça grelhada da Turíngia",
+    "Thüringer Klöße: bolinhos de batata",
+    "Erfurter Schittchen: pão doce de Natal"
+   ],
+   "dias": "2 dias: um no centro e Petersberg, um em Weimar ou no Wartburg.",
+   "base": "Centro antigo, perto da Fischmarkt ou da Domplatz.",
+   "mover": "ICE de Berlim em 2 h e de Frankfurt em 2h20; centro a pé e de bonde.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Alemão; inglês razoável.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "O mercado de Natal na Domplatz é um dos mais bonitos da Alemanha. Erfurt é base mais barata que Weimar e está a 15 min de trem dela.",
+   "wiki": [
+    "Erfurt",
+    "Castelo de Wartburg"
+   ]
+  }
+ },
+ {
+  "name": "Karlovy Vary",
+  "country": "Tchéquia",
+  "lat": 50.23,
+  "lon": 12.87,
+  "fh": 2.3,
+  "tags": "co",
+  "hi": [
+   1,
+   3,
+   8,
+   13,
+   18,
+   21,
+   23,
+   23,
+   18,
+   13,
+   6,
+   2
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   9,
+   10,
+   11,
+   10,
+   10,
+   8,
+   9,
+   10,
+   11
+  ],
+  "blurb": "Cidade termal da belle époque: colunatas, fontes quentes, licor Becherovka e festival de cinema.",
+  "risk": [],
+  "iata": "PRG",
+  "price": 80,
+  "eclipse": [
+   "p",
+   38,
+   0,
+   "11:12",
+   46
+  ],
+  "alias": "karlovy vary karlsbad carlsbad karlovy vary e marianske lazne",
+  "guide": {
+   "sobre": "Karlovy Vary é a cidade termal mais famosa da Tchéquia, com colunatas, hotéis belle époque e fontes quentes ao longo de um vale estreito. Recebe um festival de cinema em julho e é ótima para alguns dias de spa.",
+   "fazer": [
+    "Colunata do Mlýn: fontes termais de temperaturas diferentes",
+    "Gêiser Vřídlo: jato de água a 73 °C",
+    "Mirante Diana: funicular e vista sobre o vale do Teplá",
+    "Museu Becherovka: história e degustação do licor",
+    "Castelo de Loket: castelo sobre o rio Ohře, a 20 min"
+   ],
+   "comer": [
+    "Becherovka: licor de ervas inventado aqui",
+    "Oplatky: bolachas finas termais",
+    "Svíčková: carne com molho de creme e bolinhos de pão"
+   ],
+   "dias": "2 a 3 dias: um nas colunatas, um de spa e um em Loket ou Mariánské Lázně.",
+   "base": "Hotéis termais na margem do Teplá, perto das colunatas.",
+   "mover": "Ônibus de Praga em 2h15; centro a pé e funiculares.",
+   "moeda": "Coroa tcheca (CZK)",
+   "lingua": "Tcheco; inglês e alemão no turismo, russo comum.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Comprem a caneca de beber (lázeňský pohárek) e provem as fontes com moderação: a água é laxante. O Festival de Cinema em julho lota os hotéis.",
+   "wiki": [
+    "Karlovy Vary"
+   ]
+  }
+ },
+ {
+  "name": "Mariánské Lázně",
+  "country": "Tchéquia",
+  "lat": 49.96,
+  "lon": 12.7,
+  "fh": 2.3,
+  "tags": "cno",
+  "hi": [
+   0,
+   2,
+   6,
+   12,
+   17,
+   20,
+   22,
+   22,
+   17,
+   12,
+   5,
+   1
+  ],
+  "rain": [
+   11,
+   10,
+   11,
+   10,
+   11,
+   12,
+   11,
+   11,
+   9,
+   9,
+   11,
+   12
+  ],
+  "blurb": "Estância termal pequena e calma, com parque e colunata cantante, rodeada de florestas.",
+  "risk": [],
+  "iata": "PRG",
+  "price": 80,
+  "eclipse": [
+   "p",
+   39,
+   0,
+   "11:12",
+   46
+  ],
+  "alias": "marianske lazne marienbad",
+  "guide": {
+   "sobre": "Mariánské Lázně, a antiga Marienbad, é uma estância termal menor e mais calma que Karlovy Vary, montada em volta de um grande parque com florestas ao redor. Frequentada por Goethe e Eduardo VII, hoje é barata e boa para spa e caminhadas.",
+   "fazer": [
+    "Colunata e Fonte Cantante: fonte com música a cada hora ímpar",
+    "Parque termal: jardins ingleses e fontes como Křížový pramen",
+    "Trilhas da floresta: mirantes e o minigolf de modelos Boheminium",
+    "Mosteiro de Teplá: abadia premonstratense a 15 km",
+    "Plzeň: fábrica da Pilsner Urquell, a 1 h"
+   ],
+   "comer": [
+    "Oplatky: bolachas finas termais",
+    "Pilsner Urquell: cerveja da vizinha Plzeň",
+    "Knedlíky: bolinhos de pão com molho"
+   ],
+   "dias": "2 dias: um de spa e parque, um de trilhas ou bate-volta a Karlovy Vary ou Plzeň.",
+   "base": "Hotéis termais da avenida Hlavní, de frente para o parque.",
+   "mover": "Trem de Praga em cerca de 3 h, via Plzeň; centro a pé.",
+   "moeda": "Coroa tcheca (CZK)",
+   "lingua": "Tcheco e alemão; inglês razoável nos hotéis.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Os pacotes de spa com tratamentos são bem mais baratos que na Europa Ocidental; reservem direto com o hotel. No inverno a cidade fica quieta e com neve.",
+   "wiki": [
+    "Mariánské Lázně"
+   ]
+  }
+ },
+ {
+  "name": "Toruń",
+  "country": "Polônia",
+  "lat": 53.01,
+  "lon": 18.6,
+  "fh": 3,
+  "tags": "co",
+  "hi": [
+   1,
+   3,
+   7,
+   14,
+   19,
+   22,
+   24,
+   24,
+   18,
+   13,
+   6,
+   2
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   7,
+   8,
+   9,
+   9,
+   8,
+   8,
+   8,
+   9,
+   10
+  ],
+  "blurb": "Cidade gótica de tijolo no Vístula, terra de Copérnico e do pão de mel, tranquila e barata.",
+  "risk": [],
+  "iata": "WAW",
+  "price": 100,
+  "eclipse": [
+   "p",
+   30,
+   0,
+   "11:16",
+   43
+  ],
+  "alias": "torun thorn torun e poznan",
+  "guide": {
+   "sobre": "Toruń é uma cidade gótica de tijolo às margens do Vístula, tombada pela Unesco, onde nasceu Copérnico. É pequena, estudantil e quase sem excursões estrangeiras.",
+   "fazer": [
+    "Cidade velha: prefeitura, casas góticas e Torre Inclinada",
+    "Museu do Pão de Mel: oficina de piernik",
+    "Casa de Copérnico: museu na casa natal do astrônomo",
+    "Ruínas do Castelo Teutônico: castelo dos cavaleiros",
+    "Margem do Vístula: passeio e vista da cidade da outra margem"
+   ],
+   "comer": [
+    "Piernik: pão de mel de Toruń",
+    "Pierogi: pastéis recheados",
+    "Żurek: sopa azeda de centeio"
+   ],
+   "dias": "2 dias: um no centro e museus, um em bate-volta a Chełmno ou Malbork.",
+   "base": "Cidade velha.",
+   "mover": "Trem de Varsóvia em cerca de 2h30 ou de Gdańsk em 2h; tudo a pé.",
+   "moeda": "Złoty (PLN)",
+   "lingua": "Polonês; inglês bom entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Toruń é ótima em dias de semana, sem excursões. Em agosto, o festival de luzes Skyway ilumina a cidade velha.",
+   "wiki": [
+    "Toruń"
+   ]
+  }
+ },
+ {
+  "name": "Poznań",
+  "country": "Polônia",
+  "lat": 52.41,
+  "lon": 16.93,
+  "fh": 2.7,
+  "tags": "co",
+  "hi": [
+   1,
+   3,
+   8,
+   14,
+   19,
+   22,
+   25,
+   24,
+   19,
+   13,
+   7,
+   3
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   7,
+   8,
+   8,
+   9,
+   8,
+   7,
+   8,
+   9,
+   9
+  ],
+  "blurb": "Praça do mercado colorida, bodes mecânicos ao meio-dia e a catedral onde nasceu a Polônia.",
+  "risk": [],
+  "iata": "POZ",
+  "price": 100,
+  "eclipse": [
+   "p",
+   31,
+   0,
+   "11:15",
+   43
+  ],
+  "alias": "poznan posen",
+  "guide": {
+   "sobre": "Poznań é uma das cidades mais antigas da Polônia, com praça do mercado de casas coloridas e a ilha da catedral onde o país foi fundado. É universitária, animada e barata.",
+   "fazer": [
+    "Stary Rynek: casas coloridas e os bodes da prefeitura ao meio-dia",
+    "Ostrów Tumski: catedral mais antiga da Polônia",
+    "Brama Poznania: centro interativo sobre a origem do país",
+    "Palácio Imperial: castelo do kaiser virado centro cultural Zamek",
+    "Lago Malta: passeio, piscinas e trenzinho"
+   ],
+   "comer": [
+    "Rogal świętomarciński: croissant de São Martinho recheado",
+    "Pyry z gzikiem: batata com requeijão de cebolinha",
+    "Cerveja Lech: produzida na cidade"
+   ],
+   "dias": "2 dias: um no centro e na ilha da catedral, um em Malta ou no castelo de Kórnik.",
+   "base": "Stary Rynek ou perto da estação Poznań Główny.",
+   "mover": "Ônibus do aeroporto em 20 min; centro a pé e bonde; trem para Berlim em 3 h.",
+   "moeda": "Złoty (PLN)",
+   "lingua": "Polonês; inglês bom entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Os bodes da prefeitura saem ao meio-dia em ponto: cheguem antes. Em 11 de novembro, o Dia de São Martinho tem desfile e croissants por toda parte.",
+   "wiki": [
+    "Poznań"
+   ]
+  }
+ },
+ {
+  "name": "Eger",
+  "country": "Hungria",
+  "lat": 47.9,
+  "lon": 20.38,
+  "fh": 2.6,
+  "tags": "co",
+  "hi": [
+   2,
+   5,
+   11,
+   17,
+   22,
+   25,
+   28,
+   28,
+   22,
+   16,
+   8,
+   3
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   7,
+   9,
+   9,
+   7,
+   7,
+   6,
+   6,
+   8,
+   8
+  ],
+  "blurb": "Cidade barroca de vinho e termas: castelo contra os otomanos, minarete e o Vale das Belas Mulheres.",
+  "risk": [],
+  "iata": "BUD",
+  "price": 90,
+  "eclipse": [
+   "p",
+   53,
+   0,
+   "11:18",
+   48
+  ],
+  "alias": "eger erlau eger e tokaj",
+  "guide": {
+   "sobre": "Eger é uma cidade barroca no norte da Hungria, famosa pela resistência do castelo aos otomanos em 1552 e pelo tinto Egri Bikavér. Junta adegas baratas, banhos termais e um centro bonito e pequeno.",
+   "fazer": [
+    "Szépasszony-völgy: vale com dezenas de adegas abertas para degustar",
+    "Castelo de Eger: fortaleza que resistiu aos otomanos",
+    "Minarete de Eger: o mais setentrional do antigo império",
+    "Banhos Turcos de Eger: termas do século XVII",
+    "Basílica e Liceu: catedral e observatório com câmara escura"
+   ],
+   "comer": [
+    "Egri Bikavér: 'sangue de touro', corte tinto de Eger",
+    "Gulyás: sopa de carne com páprica",
+    "Lángos: pão frito com creme azedo e queijo"
+   ],
+   "dias": "2 a 3 dias: um no centro e castelo, um nas adegas e banhos, e um bate-volta a Tokaj ou às montanhas Bükk.",
+   "base": "Centro barroco, perto da Praça Dobó.",
+   "mover": "Trem de Budapeste em 2 h; centro a pé e trenzinho ou táxi até o vale das adegas.",
+   "moeda": "Florim húngaro (HUF)",
+   "lingua": "Húngaro; inglês razoável entre jovens.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Nas adegas do vale, prova e taça custam poucos euros: vão a pé ou de táxi. A vindima e as festas do vinho são em setembro e outubro.",
+   "wiki": [
+    "Eger"
+   ]
+  }
+ },
+ {
+  "name": "Tokaj",
+  "country": "Hungria",
+  "lat": 48.12,
+  "lon": 21.41,
+  "fh": 2.6,
+  "tags": "no",
+  "hi": [
+   1,
+   4,
+   10,
+   17,
+   22,
+   25,
+   27,
+   27,
+   22,
+   16,
+   8,
+   2
+  ],
+  "rain": [
+   7,
+   7,
+   7,
+   7,
+   9,
+   9,
+   8,
+   7,
+   6,
+   6,
+   8,
+   8
+  ],
+  "blurb": "Região de vinho doce histórico, com adegas escavadas no vulcão e vilas na beira do rio Tisza.",
+  "risk": [],
+  "iata": "BUD",
+  "price": 90,
+  "eclipse": [
+   "p",
+   53,
+   0,
+   "11:18",
+   48
+  ],
+  "alias": "tokaj tokaji tokay",
+  "guide": {
+   "sobre": "Tokaj é uma região de colinas vulcânicas no nordeste da Hungria, berço do Tokaji Aszú, o vinho doce chamado de rei dos vinhos e vinho dos reis. As vilas são pequenas e calmas, com adegas subterrâneas cobertas de mofo nobre.",
+   "fazer": [
+    "Adega Rákóczi: túneis do século XV sob a vila de Tokaj",
+    "Disznókő e Oremus: vinícolas modernas com degustação de Aszú",
+    "Tállya e Mád: vilas de vinhedos e sinagoga restaurada em Mád",
+    "Sárospatak: castelo Rákóczi e cidade universitária",
+    "Rio Tisza e Bodrog: passeio de barco ou caiaque"
+   ],
+   "comer": [
+    "Tokaji Aszú: vinho doce de uvas botritizadas",
+    "Furmint seco: branco mineral da região",
+    "Halászlé: sopa de peixe de rio com páprica"
+   ],
+   "dias": "2 a 3 dias: um na vila de Tokaj, um nas vinícolas de Mád e Tállya e um em Sárospatak.",
+   "base": "Pousada na vila de Tokaj ou de Mád.",
+   "mover": "Trem de Budapeste em cerca de 2h30 até Tokaj; carro ou motorista para as vinícolas.",
+   "moeda": "Florim húngaro (HUF)",
+   "lingua": "Húngaro; inglês nas vinícolas maiores.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Levem motorista ou combinem com a pousada: as degustações são generosas. Reservem as vinícolas antes, muitas só recebem com hora marcada.",
+   "wiki": [
+    "Tokaj"
+   ]
+  }
+ },
+ {
+  "name": "Ischia",
+  "country": "Itália",
+  "lat": 40.73,
+  "lon": 13.9,
+  "fh": 2,
+  "tags": "pn",
+  "hi": [
+   14,
+   14,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   7,
+   5,
+   2,
+   2,
+   3,
+   6,
+   8,
+   11,
+   11
+  ],
+  "blurb": "Ilha vulcânica de termas e jardins no golfo de Nápoles, com praias, castelo e ritmo calmo.",
+  "risk": [],
+  "iata": "NAP",
+  "price": 80,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "11:13",
+   55
+  ],
+  "alias": "ischia ischia e procida",
+  "guide": {
+   "sobre": "Ischia é a maior ilha do golfo de Nápoles, vulcânica e verde, famosa pelas águas termais em parques sobre o mar. É mais tranquila e acessível que Capri e funciona bem para alguns dias de banho e descanso.",
+   "fazer": [
+    "Giardini Poseidon: parque termal com 20 piscinas sobre o mar",
+    "Castello Aragonese: fortaleza numa ilhota ligada por ponte",
+    "Giardini La Mortella: jardim tropical do compositor William Walton",
+    "Baía de Sorgeto: piscina termal natural no mar, de graça",
+    "Monte Epomeo: trilha até o topo da ilha"
+   ],
+   "comer": [
+    "Coniglio all'ischitana: coelho cozido com tomate e ervas",
+    "Spaghetti alle vongole: com mariscos da baía",
+    "Rucolino: licor de rúcula da ilha"
+   ],
+   "dias": "3 a 4 dias: um em Ischia Ponte e no castelo, um em parque termal, um em Sant'Angelo e Sorgeto e meio dia em Procida.",
+   "base": "Ischia Porto, Forio ou Sant'Angelo.",
+   "mover": "Aliscafo do porto de Nápoles (Molo Beverello) em 50 min ou ferry de Pozzuoli; ônibus e táxi na ilha.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês e alemão no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "As termas funcionam de abril a outubro. Evitem chegar no domingo de agosto, quando os barcos de Nápoles lotam.",
+   "wiki": [
+    "Ischia"
+   ]
+  }
+ },
+ {
+  "name": "Procida",
+  "country": "Itália",
+  "lat": 40.76,
+  "lon": 14.02,
+  "fh": 2,
+  "tags": "po",
+  "hi": [
+   14,
+   14,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   23,
+   18,
+   15
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   7,
+   5,
+   2,
+   2,
+   3,
+   6,
+   8,
+   11,
+   11
+  ],
+  "blurb": "Ilhota de casas coloridas de pescadores no golfo de Nápoles, autêntica e sem multidões.",
+  "risk": [],
+  "iata": "NAP",
+  "price": 80,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "11:13",
+   55
+  ],
+  "alias": "procida",
+  "guide": {
+   "sobre": "Procida é a menor ilha do golfo de Nápoles, com portinhos de casas pastel, limoeiros e quase nenhum hotel grande. Foi Capital Italiana da Cultura em 2022 e continua sendo uma ilha de pescadores, calma e fotogênica.",
+   "fazer": [
+    "Marina Corricella: vila de pescadores colorida",
+    "Terra Murata: vila fortificada e abadia de San Michele no alto",
+    "Praia de Chiaiolella e ilhota de Vivara: banho e reserva natural",
+    "Praia do Pozzo Vecchio: cenário do filme O Carteiro e o Poeta",
+    "Volta de barco: grutas e enseadas em volta da ilha"
+   ],
+   "comer": [
+    "Lingua di Procida: doce folhado recheado de creme de limão",
+    "Insalata di limoni: salada de limão com hortelã e alho",
+    "Peixe do dia na Corricella: grelhado ou all'acqua pazza"
+   ],
+   "dias": "2 a 3 dias: um na Corricella e Terra Murata, um de praia e barco e meio dia em Ischia.",
+   "base": "Corricella, Marina Grande ou Chiaiolella.",
+   "mover": "Aliscafo de Nápoles em 40 min ou ferry de Pozzuoli; na ilha, a pé, microtáxi ou ônibus.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês básico.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Visitantes não residentes não podem levar carro no verão. Reservem com antecedência, há poucos quartos.",
+   "wiki": [
+    "Procida"
+   ]
+  }
+ },
+ {
+  "name": "Pantelleria",
+  "country": "Itália",
+  "lat": 36.79,
+  "lon": 11.99,
+  "fh": 3.5,
+  "tags": "pnmo",
+  "hi": [
+   15,
+   15,
+   17,
+   19,
+   23,
+   27,
+   30,
+   31,
+   28,
+   24,
+   20,
+   17
+  ],
+  "rain": [
+   8,
+   7,
+   6,
+   4,
+   2,
+   1,
+   0,
+   1,
+   3,
+   6,
+   7,
+   8
+  ],
+  "blurb": "Ilha vulcânica entre a Sicília e a Tunísia: casas dammusi, lago termal, passito e mergulho em lava.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "PNL",
+  "price": 220,
+  "eclipse": [
+   "p",
+   96,
+   0,
+   "11:12",
+   59
+  ],
+  "alias": "pantelleria pantelleria e lampedusa",
+  "guide": {
+   "sobre": "Pantelleria é uma ilha vulcânica de pedra negra mais perto da Tunísia que da Sicília, com casas de pedra chamadas dammusi, vinhedos baixos e alcaparras. Não tem praias de areia: banha-se nas rochas, em fontes termais e num lago de cratera.",
+   "fazer": [
+    "Specchio di Venere: lago termal de lama e água azul",
+    "Arco dell'Elefante e Cala Gadir: rocha em forma de elefante e banhos termais no mar",
+    "Volta de barco à ilha: enseadas e grutas acessíveis só por mar",
+    "Montagna Grande: trilhas e Bagno Asciutto, sauna natural",
+    "Mergulho em Punta Spadillo e Cala Levante: paredões de lava e garoupas"
+   ],
+   "comer": [
+    "Passito di Pantelleria: vinho doce de uva zibibbo passificada",
+    "Insalata pantesca: batata, tomate, alcaparra, cebola e azeitona",
+    "Cuscus di pesce: com influência tunisiana"
+   ],
+   "dias": "4 a 5 dias: um de volta de barco, dois de mergulho, um de trilhas e termas e um de vinícolas.",
+   "base": "Dammuso alugado no campo ou na região de Scauri ou Khamma.",
+   "mover": "Voo a Palermo ou Trapani e conexão até PNL (ou ferry noturno de Trapani); na ilha, carro pequeno ou scooter.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês básico.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Com o vento forte as saídas de barco e mergulho são canceladas: deixem margem de um dia. Muita coisa fecha de novembro a março.",
+   "wiki": [
+    "Pantelleria"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "nivel": "intermediário",
+   "destaques": "Cala Gadir, Punta Spadillo, Cala Levante e paredões de lava; garoupas, meros, barracudas e ânforas antigas",
+   "agua": 26
+  }
+ },
+ {
+  "name": "Lampedusa",
+  "country": "Itália",
+  "lat": 35.5,
+  "lon": 12.6,
+  "fh": 3.5,
+  "tags": "pmo",
+  "hi": [
+   17,
+   16,
+   18,
+   20,
+   23,
+   27,
+   30,
+   31,
+   29,
+   25,
+   21,
+   18
+  ],
+  "rain": [
+   7,
+   6,
+   5,
+   3,
+   1,
+   0,
+   0,
+   1,
+   3,
+   5,
+   6,
+   7
+  ],
+  "blurb": "A ilha mais ao sul da Itália: Praia dos Coelhos, água turquesa, tartarugas-marinhas e mergulho.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "LMP",
+  "price": 220,
+  "eclipse": [
+   "p",
+   97,
+   0,
+   "11:12",
+   60
+  ],
+  "alias": "lampedusa linosa",
+  "guide": {
+   "sobre": "Lampedusa é a ilha mais ao sul da Itália, já perto da África, plana e árida mas cercada de água turquesa muito clara. A Praia dos Coelhos é uma das mais bonitas da Europa e é local de desova de tartarugas-marinhas.",
+   "fazer": [
+    "Isola dei Conigli: praia de areia branca e água rasa turquesa",
+    "Volta de barco: Cala Pulcino, Tabaccara e grutas",
+    "Cala Pozzolana di Ponente: enseada de rochas para snorkel",
+    "Centro de Resgate de Tartarugas Marinhas: visita guiada",
+    "Mergulho na Secca di Levante e Capo Ponente: garoupas, meros e tartarugas"
+   ],
+   "comer": [
+    "Cuscus di pesce: cuscuz de peixe de influência tunisiana",
+    "Pasta con la bottarga: massa com ova de atum",
+    "Cannolo siciliano: casquinha frita com ricota"
+   ],
+   "dias": "4 a 5 dias: um na Praia dos Coelhos, um de volta de barco, dois de mergulho e um de snorkel nas enseadas.",
+   "base": "Centro da vila de Lampedusa, perto da Via Roma.",
+   "mover": "Voo a Palermo ou Catânia e conexão até LMP; na ilha, scooter ou carro pequeno.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês básico.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A Praia dos Coelhos tem acesso limitado e fecha à noite no verão pela desova das tartarugas. Não há ligação com Pantelleria: combinar exige voltar à Sicília.",
+   "wiki": [
+    "Lampedusa"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "nivel": "iniciante a avançado",
+   "destaques": "Secca di Levante, Capo Ponente, Isola dei Conigli e Cala Pulcino; tartarugas-marinhas, garoupas, barracudas e golfinhos",
+   "agua": 26
+  }
+ },
+ {
+  "name": "Mântua",
+  "country": "Itália",
+  "lat": 45.16,
+  "lon": 10.79,
+  "fh": 1.6,
+  "tags": "co",
+  "hi": [
+   5,
+   9,
+   14,
+   18,
+   23,
+   28,
+   30,
+   30,
+   25,
+   18,
+   11,
+   6
+  ],
+  "rain": [
+   6,
+   5,
+   7,
+   8,
+   8,
+   7,
+   5,
+   5,
+   6,
+   7,
+   7,
+   6
+  ],
+  "blurb": "Cidade dos Gonzaga cercada por lagos: afrescos de Mantegna, Palazzo Te e risoto à moda local.",
+  "risk": [],
+  "iata": "VRN",
+  "price": 80,
+  "eclipse": [
+   "p",
+   59,
+   0,
+   "11:11",
+   51
+  ],
+  "alias": "mantua mantova mantua e cremona",
+  "guide": {
+   "sobre": "Mântua foi a corte dos Gonzaga, uma das mais ricas do Renascimento, e fica numa península cercada por três lagos formados pelo rio Mincio. Tem palácios com afrescos de Mantegna e Giulio Romano e um centro calmo e elegante.",
+   "fazer": [
+    "Palazzo Ducale: Camera degli Sposi de Mantegna",
+    "Palazzo Te: Sala dei Giganti de Giulio Romano",
+    "Piazza delle Erbe e Rotonda di San Lorenzo: centro medieval",
+    "Sabbioneta: cidade ideal renascentista patrimônio da Unesco",
+    "Lagos do Mincio: passeio de barco entre flores de lótus"
+   ],
+   "comer": [
+    "Tortelli di zucca: massa recheada de abóbora e mostarda",
+    "Risotto alla pilota: risoto com linguiça",
+    "Sbrisolona: torta esfarelada de amêndoa"
+   ],
+   "dias": "2 dias: um no Palazzo Ducale e centro, um no Palazzo Te e Sabbioneta ou nos lagos.",
+   "base": "Centro histórico.",
+   "mover": "Trem de Verona em 45 min; a pé e de bicicleta.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Reservem a Camera degli Sposi com hora marcada, o acesso é limitado. Em setembro o Festivaletteratura enche a cidade.",
+   "wiki": [
+    "Mântua",
+    "Sabbioneta"
+   ]
+  }
+ },
+ {
+  "name": "Cremona",
+  "country": "Itália",
+  "lat": 45.13,
+  "lon": 10.02,
+  "fh": 1.5,
+  "tags": "co",
+  "hi": [
+   5,
+   9,
+   14,
+   18,
+   23,
+   28,
+   30,
+   30,
+   25,
+   18,
+   11,
+   6
+  ],
+  "rain": [
+   6,
+   5,
+   7,
+   8,
+   8,
+   7,
+   5,
+   5,
+   6,
+   7,
+   7,
+   6
+  ],
+  "blurb": "Capital do violino: oficinas de luthiers, Stradivari no museu, praça medieval e torrone.",
+  "risk": [],
+  "iata": "BGY",
+  "price": 50,
+  "eclipse": [
+   "p",
+   59,
+   0,
+   "11:10",
+   51
+  ],
+  "alias": "cremona",
+  "guide": {
+   "sobre": "Cremona é a cidade de Stradivari e ainda tem mais de cem oficinas de luthiers, com tradição tombada pela Unesco. A praça da catedral e o campanário de tijolo mais alto da Itália formam um centro pequeno e agradável.",
+   "fazer": [
+    "Museo del Violino: Stradivari e audições ao vivo",
+    "Torrazzo: subida ao campanário de tijolo mais alto da Itália",
+    "Catedral e Batistério: praça medieval do centro",
+    "Oficina de luthier: visita a artesãos de violino",
+    "Rio Pó: ciclovia e barcos no verão"
+   ],
+   "comer": [
+    "Torrone de Cremona: nougat de amêndoa e mel",
+    "Mostarda di Cremona: frutas cristalizadas com mostarda",
+    "Marubini: massa recheada em caldo"
+   ],
+   "dias": "1 a 2 dias: um no centro e museu do violino; combinem com Mântua ou Bérgamo.",
+   "base": "Centro, perto da Piazza del Comune.",
+   "mover": "Trem de Milão em 1 h; ônibus do aeroporto de Bérgamo com conexão; centro a pé.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês limitado.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A Festa do Torrone, no fim de novembro, enche a cidade de doces. Confiram o calendário do museu para audições com os Stradivari.",
+   "wiki": [
+    "Cremona"
+   ]
+  }
+ },
+ {
+  "name": "Ravena",
+  "country": "Itália",
+  "lat": 44.42,
+  "lon": 12.2,
+  "fh": 1.7,
+  "tags": "co",
+  "hi": [
+   6,
+   8,
+   13,
+   17,
+   22,
+   27,
+   30,
+   29,
+   25,
+   19,
+   12,
+   7
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   7,
+   7,
+   6,
+   4,
+   5,
+   6,
+   7,
+   8,
+   7
+  ],
+  "blurb": "Capital dos mosaicos bizantinos: oito monumentos da Unesco, o túmulo de Dante e praias do Adriático perto.",
+  "risk": [],
+  "iata": "BLQ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   63,
+   0,
+   "11:12",
+   51
+  ],
+  "alias": "ravenna ravena ravena e ferrara",
+  "guide": {
+   "sobre": "Ravena foi capital do Império Romano do Ocidente e do reino ostrogodo, e guarda os mosaicos bizantinos mais bonitos do mundo em oito monumentos tombados. É uma cidade calma de bicicleta, a 10 km do mar.",
+   "fazer": [
+    "Basílica de San Vitale e Mausoléu de Gala Placídia: mosaicos dourados e azul-noite",
+    "Sant'Apollinare Nuovo: procissões de santos em mosaico",
+    "Sant'Apollinare in Classe: basílica com mosaico verde da abside",
+    "Túmulo de Dante: onde o poeta morreu no exílio",
+    "Delta do Pó e Comacchio: lagunas, flamingos e canais"
+   ],
+   "comer": [
+    "Piadina romagnola: pão achatado com squacquerone e rúcula",
+    "Cappelletti in brodo: massa recheada em caldo",
+    "Sangiovese di Romagna: tinto da região"
+   ],
+   "dias": "2 dias: um nos mosaicos do centro, um em Classe e no Delta do Pó ou na praia.",
+   "base": "Centro histórico, perto da Piazza del Popolo.",
+   "mover": "Trem de Bolonha em 1h20; a pé e de bicicleta; ônibus para Classe e as praias.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Comprem o bilhete combinado dos monumentos. Em setembro há leituras de Dante, e em junho e julho o Ravenna Festival traz concertos nas basílicas.",
+   "wiki": [
+    "Ravena"
+   ]
+  }
+ },
+ {
+  "name": "Ferrara",
+  "country": "Itália",
+  "lat": 44.84,
+  "lon": 11.62,
+  "fh": 1.7,
+  "tags": "co",
+  "hi": [
+   5,
+   8,
+   13,
+   18,
+   23,
+   27,
+   30,
+   30,
+   25,
+   18,
+   11,
+   6
+  ],
+  "rain": [
+   6,
+   5,
+   7,
+   8,
+   8,
+   7,
+   5,
+   5,
+   6,
+   7,
+   8,
+   6
+  ],
+  "blurb": "Cidade renascentista dos Este, plana e murada, para andar de bicicleta entre castelo e palácios.",
+  "risk": [],
+  "iata": "BLQ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   61,
+   0,
+   "11:11",
+   51
+  ],
+  "alias": "ferrara",
+  "guide": {
+   "sobre": "Ferrara foi a corte da família Este e tem um centro renascentista planejado, tombado pela Unesco, cercado por 9 km de muralhas. É plana, tranquila e é a cidade das bicicletas na Itália.",
+   "fazer": [
+    "Castello Estense: castelo com fosso no centro da cidade",
+    "Palazzo dei Diamanti: fachada de pontas de mármore e exposições",
+    "Catedral e Via delle Volte: rua medieval coberta de arcos",
+    "Muralhas: 9 km de bicicleta em volta da cidade",
+    "Delta do Pó e Comacchio: canais, lagunas e enguias"
+   ],
+   "comer": [
+    "Cappellacci di zucca: massa recheada de abóbora",
+    "Salama da sugo: embutido cozido servido com purê",
+    "Coppia ferrarese: pão em forma de X"
+   ],
+   "dias": "2 dias: um no castelo e centro, um de bicicleta nas muralhas ou no Delta do Pó.",
+   "base": "Centro, perto do Castello Estense.",
+   "mover": "Trem de Bolonha em 30 min; bicicleta alugada em todo canto.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "No fim de agosto o Ferrara Buskers Festival enche as ruas de músicos. A cidade é plana: aluguem bicicleta logo na chegada.",
+   "wiki": [
+    "Ferrara"
+   ]
+  }
+ },
+ {
+  "name": "Pádua",
+  "country": "Itália",
+  "lat": 45.41,
+  "lon": 11.88,
+  "fh": 1.7,
+  "tags": "c",
+  "hi": [
+   6,
+   9,
+   14,
+   18,
+   23,
+   27,
+   30,
+   29,
+   25,
+   19,
+   12,
+   7
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   9,
+   9,
+   8,
+   6,
+   6,
+   6,
+   7,
+   8,
+   6
+  ],
+  "blurb": "Capela de Giotto, praças de mercado, Santo Antônio e universidade antiga, a 30 min de Veneza.",
+  "risk": [],
+  "iata": "VCE",
+  "price": 70,
+  "eclipse": [
+   "p",
+   59,
+   0,
+   "11:12",
+   50
+  ],
+  "alias": "padua padova padua e vicenza",
+  "guide": {
+   "sobre": "Pádua é uma cidade universitária viva no Vêneto, com a Capela Scrovegni pintada por Giotto e a basílica de Santo Antônio. Tem praças de mercado animadas e é base mais barata que Veneza.",
+   "fazer": [
+    "Capela Scrovegni: afrescos de Giotto, visita de 15 min com hora marcada",
+    "Palazzo della Ragione e Piazza delle Erbe: mercados e o salão medieval",
+    "Basílica de Santo Antônio: túmulo do santo e Donatello",
+    "Orto Botanico: o jardim botânico universitário mais antigo do mundo",
+    "Palazzo Bo: teatro anatômico da universidade de Galileu"
+   ],
+   "comer": [
+    "Bigoli in salsa: massa grossa com molho de anchova e cebola",
+    "Spritz: nasceu no Vêneto, peçam com Select ou Aperol",
+    "Torta pazientina: bolo de amêndoa e zabaione"
+   ],
+   "dias": "2 dias: um na Scrovegni e centro, um no Santo e Orto Botanico; mais um para Veneza ou Vicenza.",
+   "base": "Centro, entre as praças e a universidade.",
+   "mover": "Trem de Veneza em 30 min e ônibus do aeroporto de Veneza; centro a pé e de bonde.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês bom.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A Capela Scrovegni esgota: reservem com dias de antecedência. O aperitivo nas praças das Erbe e dei Signori é o melhor horário da cidade.",
+   "wiki": [
+    "Pádua",
+    "Capela dos Scrovegni"
+   ]
+  }
+ },
+ {
+  "name": "Vicenza",
+  "country": "Itália",
+  "lat": 45.55,
+  "lon": 11.55,
+  "fh": 1.7,
+  "tags": "co",
+  "hi": [
+   6,
+   9,
+   14,
+   18,
+   23,
+   27,
+   30,
+   29,
+   25,
+   19,
+   12,
+   7
+  ],
+  "rain": [
+   6,
+   6,
+   7,
+   9,
+   9,
+   8,
+   6,
+   6,
+   6,
+   7,
+   8,
+   6
+  ],
+  "blurb": "Cidade de Palladio: teatro olímpico, basílica e as villas que inspiraram a arquitetura do mundo.",
+  "risk": [],
+  "iata": "VCE",
+  "price": 70,
+  "eclipse": [
+   "p",
+   58,
+   0,
+   "11:11",
+   50
+  ],
+  "alias": "vicenza",
+  "guide": {
+   "sobre": "Vicenza é a cidade do arquiteto Andrea Palladio, com palácios e villas renascentistas tombados pela Unesco que influenciaram de Londres a Washington. É rica, calma e pouco visitada.",
+   "fazer": [
+    "Teatro Olimpico: cenário fixo em perspectiva",
+    "Basilica Palladiana e Piazza dei Signori: terraço com vista",
+    "Villa La Rotonda: a villa mais famosa de Palladio",
+    "Villa Valmarana ai Nani: afrescos de Tiepolo",
+    "Bassano del Grappa e Marostica: ponte de madeira e grappa a 40 min"
+   ],
+   "comer": [
+    "Baccalà alla vicentina: bacalhau cozido no leite com polenta",
+    "Bigoli all'anatra: massa grossa com ragu de pato",
+    "Grappa: destilado de Bassano"
+   ],
+   "dias": "2 dias: um no centro e Teatro Olimpico, um nas villas e em Bassano del Grappa.",
+   "base": "Centro histórico, perto do Corso Palladio.",
+   "mover": "Trem de Veneza em 45 min ou de Verona em 30 min; a pé no centro; carro ou bicicleta para as villas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O bilhete Vicenza Card cobre o Teatro Olimpico e os museus. As villas abrem em dias e horários restritos: confiram antes.",
+   "wiki": [
+    "Vicenza"
+   ]
+  }
+ },
+ {
+  "name": "Ponza",
+  "country": "Itália",
+  "lat": 40.9,
+  "lon": 12.96,
+  "fh": 1.8,
+  "tags": "pno",
+  "hi": [
+   14,
+   14,
+   16,
+   18,
+   22,
+   26,
+   29,
+   29,
+   26,
+   22,
+   18,
+   15
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   6,
+   4,
+   2,
+   1,
+   2,
+   5,
+   8,
+   10,
+   10
+  ],
+  "blurb": "Ilha vulcânica dos romanos: enseadas turquesa, grutas e barco até Palmarola, a ilha deserta vizinha.",
+  "risk": [
+   12,
+   1,
+   2
+  ],
+  "iata": "FCO",
+  "price": 70,
+  "eclipse": [
+   "p",
+   79,
+   0,
+   "11:12",
+   55
+  ],
+  "alias": "ponza pontine ponza e circeo",
+  "guide": {
+   "sobre": "Ponza é a maior das ilhas Pontinas, entre Roma e Nápoles, com falésias brancas, grutas e enseadas só acessíveis de barco. É o refúgio de verão dos romanos e quase desconhecida para estrangeiros.",
+   "fazer": [
+    "Volta de barco: Chiaia di Luna, piscinas naturais e Grotte di Pilato",
+    "Palmarola: ilha vizinha desabitada de rocha vulcânica",
+    "Cala Feola: piscinas naturais para banho",
+    "Ventotene: ilha pequena com porto romano escavado na rocha",
+    "Porto de Ponza: casas coloridas e passeio ao pôr do sol"
+   ],
+   "comer": [
+    "Spaghetti con i ricci: com ouriço-do-mar",
+    "Totani ripieni: lulas recheadas",
+    "Lenticchie di Ponza: lentilhas da ilha"
+   ],
+   "dias": "3 a 4 dias: um de volta de barco, um em Palmarola, um de enseadas e um em Ventotene.",
+   "base": "Porto de Ponza ou Le Forna.",
+   "mover": "Trem ou carro de Roma até Anzio, Terracina ou Formia (1h30) e ferry ou hidrofólio; na ilha, scooter e barco.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês básico.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Aluguem um gommone (bote) sem habilitação para rodar a ilha. Em agosto Ponza lota com romanos; fora do verão quase tudo fecha.",
+   "wiki": [
+    "Ponza",
+    "Palmarola"
+   ]
+  }
+ },
+ {
+  "name": "Circeo",
+  "country": "Itália",
+  "lat": 41.24,
+  "lon": 13.06,
+  "fh": 1.8,
+  "tags": "pno",
+  "hi": [
+   13,
+   14,
+   16,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   23,
+   18,
+   14
+  ],
+  "rain": [
+   9,
+   8,
+   8,
+   7,
+   5,
+   2,
+   1,
+   2,
+   5,
+   8,
+   10,
+   10
+  ],
+  "blurb": "Parque nacional entre Roma e Nápoles: dunas e praias de Sabaudia, lagos costeiros e o monte da feiticeira Circe.",
+  "risk": [],
+  "iata": "FCO",
+  "price": 70,
+  "eclipse": [
+   "p",
+   77,
+   0,
+   "11:12",
+   55
+  ],
+  "alias": "circeo sabaudia san felice circeo",
+  "guide": {
+   "sobre": "O Parque Nacional do Circeo protege um promontório rochoso, dunas, lagos costeiros e uma floresta de planície no litoral do Lácio. As praias de Sabaudia e a vila de San Felice Circeo são o fim de semana dos romanos, sem turismo estrangeiro.",
+   "fazer": [
+    "Sabaudia: dunas e praia de 20 km diante do lago",
+    "Monte Circeo: trilha ao topo e a Gruta da Maga Circe",
+    "San Felice Circeo: vila medieval sobre o mar",
+    "Lago di Paola e floresta do parque: bicicleta e observação de aves",
+    "Terracina: Templo de Júpiter Anxur sobre a cidade"
+   ],
+   "comer": [
+    "Mozzarella de búfala de Fondi e Latina",
+    "Spaghetti alle vongole: com mariscos do litoral",
+    "Moscato di Terracina: vinho branco aromático"
+   ],
+   "dias": "2 a 3 dias: um de praia em Sabaudia, um de trilha no monte e San Felice e um em Terracina ou Sperlonga.",
+   "base": "San Felice Circeo ou Sabaudia.",
+   "mover": "Carro de Roma em 1h30 (ou trem até Priverno-Fossanova e ônibus); bicicleta no parque.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Italiano; inglês básico.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em agosto as praias e o estacionamento lotam com romanos: cheguem cedo. De Terracina saem barcos para Ponza no verão.",
+   "wiki": [
+    "Parque Nacional do Circeo",
+    "Sabaudia"
+   ]
+  }
+ },
+ {
+  "name": "Genebra",
+  "country": "Suíça",
+  "lat": 46.2,
+  "lon": 6.15,
+  "fh": 1.3,
+  "tags": "c",
+  "hi": [
+   4,
+   6,
+   11,
+   15,
+   19,
+   23,
+   26,
+   25,
+   21,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   9,
+   11,
+   9,
+   8,
+   8,
+   8,
+   10,
+   10,
+   10
+  ],
+  "blurb": "Cidade internacional no lago Léman: jato d'água, cidade velha calvinista, CERN e vista do Mont Blanc.",
+  "risk": [],
+  "iata": "GVA",
+  "price": 80,
+  "eclipse": [
+   "p",
+   52,
+   0,
+   "11:08",
+   50
+  ],
+  "alias": "geneva geneve genf genebra e lausanne",
+  "guide": {
+   "sobre": "Genebra é uma cidade cosmopolita na ponta do lago Léman, sede da ONU e da Cruz Vermelha, com uma cidade velha no alto da colina. É cara, mas bonita, com banho de lago no verão e Alpes no horizonte.",
+   "fazer": [
+    "Jet d'Eau e Bains des Pâquis: o jato de 140 m e banho de lago",
+    "Cidade velha: Catedral de São Pedro e o Muro dos Reformadores",
+    "Palácio das Nações e Museu da Cruz Vermelha",
+    "CERN: centro de visitantes e exposição gratuita",
+    "Salève: teleférico na França com vista da cidade e do Mont Blanc"
+   ],
+   "comer": [
+    "Fondue moitié-moitié: gruyère e vacherin fribourgeois",
+    "Filets de perche: filés de perca do lago com fritas",
+    "Longeole: linguiça de porco com erva-doce"
+   ],
+   "dias": "2 a 3 dias: um na cidade velha e no lago, um de museus e CERN e um bate-volta a Lausanne, Annecy ou Montreux.",
+   "base": "Pâquis (perto da estação e mais barato) ou Eaux-Vives.",
+   "mover": "Trem de 7 min do aeroporto ao centro; bonde, ônibus e barquinhos Mouettes no lago.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Francês; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Hotéis dão cartão de transporte grátis: peçam no check-in. No aeroporto peguem o bilhete grátis de trem na área de bagagem.",
+   "wiki": [
+    "Genebra"
+   ]
+  }
+ },
+ {
+  "name": "Lausanne",
+  "country": "Suíça",
+  "lat": 46.52,
+  "lon": 6.63,
+  "fh": 1.3,
+  "tags": "cn",
+  "hi": [
+   4,
+   6,
+   11,
+   15,
+   19,
+   23,
+   26,
+   25,
+   21,
+   15,
+   9,
+   5
+  ],
+  "rain": [
+   10,
+   9,
+   10,
+   9,
+   11,
+   10,
+   9,
+   9,
+   8,
+   10,
+   10,
+   10
+  ],
+  "blurb": "Cidade em ladeiras sobre o lago Léman, com catedral gótica, vinhedos de Lavaux e o castelo de Chillon.",
+  "risk": [],
+  "iata": "GVA",
+  "price": 80,
+  "eclipse": [
+   "p",
+   51,
+   0,
+   "11:08",
+   49
+  ],
+  "alias": "lausanne lausana",
+  "guide": {
+   "sobre": "Lausanne é uma cidade universitária construída em ladeiras sobre o lago Léman, com catedral gótica, museu olímpico e vida noturna animada. Ao lado estão os vinhedos em terraços de Lavaux e a Riviera de Montreux.",
+   "fazer": [
+    "Catedral de Lausanne: o vigia ainda grita as horas à noite",
+    "Ouchy e Museu Olímpico: orla do lago e história dos jogos",
+    "Lavaux: trilha entre Lutry e Saint-Saphorin com degustação de chasselas",
+    "Castelo de Chillon: castelo sobre a água perto de Montreux",
+    "Montreux: cais com a estátua de Freddie Mercury"
+   ],
+   "comer": [
+    "Malakoff: bolinho de queijo frito do Vaud",
+    "Papet vaudois: purê de alho-poró com linguiça",
+    "Chasselas: branco leve de Lavaux"
+   ],
+   "dias": "2 a 3 dias: um na cidade, um em Lavaux e um em Montreux e Chillon.",
+   "base": "Centro (Flon) ou Ouchy, à beira do lago.",
+   "mover": "Trem do aeroporto de Genebra em 45 min; metrô M2 vence as ladeiras; barcos CGN de pás no lago.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Francês; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Hotéis dão o Lausanne Transport Card grátis. O Montreux Jazz Festival, em julho, lota a Riviera.",
+   "wiki": [
+    "Lausana",
+    "Lavaux"
+   ]
+  }
+ },
+ {
+  "name": "Berna",
+  "country": "Suíça",
+  "lat": 46.95,
+  "lon": 7.45,
+  "fh": 1.6,
+  "tags": "c",
+  "hi": [
+   2,
+   4,
+   9,
+   13,
+   18,
+   21,
+   24,
+   23,
+   19,
+   13,
+   7,
+   3
+  ],
+  "rain": [
+   10,
+   9,
+   11,
+   11,
+   13,
+   12,
+   11,
+   11,
+   9,
+   9,
+   10,
+   10
+  ],
+  "blurb": "Capital suíça medieval de arcadas, relógio astronômico e banho na correnteza do rio Aare.",
+  "risk": [],
+  "iata": "ZRH",
+  "price": 100,
+  "eclipse": [
+   "p",
+   49,
+   0,
+   "11:08",
+   49
+  ],
+  "alias": "bern berne berna e interlaken",
+  "guide": {
+   "sobre": "Berna é a capital da Suíça, com centro medieval de arcadas cobertas e fontes coloridas, tombado pela Unesco, dentro de uma curva do rio Aare. É pequena, calma e tem um costume único: nadar descendo o rio no verão.",
+   "fazer": [
+    "Altstadt: Zytglogge, arcadas e o Münster com torre",
+    "Nadar no Aare: entrar no Marzili e deixar a correnteza levar",
+    "Centro Paul Klee: museu do pintor em prédio de Renzo Piano",
+    "Casa de Einstein: onde escreveu a teoria da relatividade",
+    "Rosengarten: roseiral com vista dos telhados"
+   ],
+   "comer": [
+    "Berner Platte: travessa de carnes e linguiças com chucrute",
+    "Rösti: batata ralada dourada",
+    "Bärner Haselnusslebkuchen: pão de mel de avelã"
+   ],
+   "dias": "2 dias: um no centro, um de museus e do Aare; bate-volta a Interlaken, Thun ou Gruyères.",
+   "base": "Altstadt.",
+   "mover": "Trem de Zurique em 1 h ou do aeroporto de Genebra em 2 h; bonde e a pé.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Alemão suíço; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Nadar no Aare só para quem nada bem: saiam nas escadas marcadas. A feira da cebola Zibelemärit, na quarta segunda-feira de novembro, é a festa da cidade.",
+   "wiki": [
+    "Berna"
+   ]
+  }
+ },
+ {
+  "name": "Interlaken",
+  "country": "Suíça",
+  "lat": 46.69,
+  "lon": 7.86,
+  "fh": 1.6,
+  "tags": "n",
+  "hi": [
+   2,
+   5,
+   10,
+   14,
+   19,
+   22,
+   24,
+   24,
+   19,
+   14,
+   7,
+   3
+  ],
+  "rain": [
+   10,
+   9,
+   11,
+   11,
+   13,
+   14,
+   14,
+   13,
+   10,
+   9,
+   10,
+   10
+  ],
+  "blurb": "Base entre dois lagos aos pés de Eiger, Mönch e Jungfrau: trens de montanha, parapente e trilhas.",
+  "risk": [],
+  "iata": "ZRH",
+  "price": 100,
+  "eclipse": [
+   "p",
+   51,
+   0,
+   "11:09",
+   49
+  ],
+  "alias": "interlaken jungfrau region berner oberland",
+  "guide": {
+   "sobre": "Interlaken fica entre os lagos de Thun e Brienz, no coração do Oberland bernês, aos pés de Eiger, Mönch e Jungfrau. É a base clássica para trens de montanha, trilhas, lagos azuis e esportes de aventura.",
+   "fazer": [
+    "Jungfraujoch: trem até a estação mais alta da Europa e a geleira de Aletsch",
+    "Harder Kulm: funicular com vista para Eiger, Mönch e Jungfrau",
+    "Lauterbrunnen e Mürren: vale de 72 cachoeiras e vila sem carros",
+    "Barco no Lago de Brienz: Iseltwald e as Cataratas de Giessbach",
+    "Schynige Platte: trem de cremalheira antigo e jardim alpino"
+   ],
+   "comer": [
+    "Rösti: batata ralada dourada",
+    "Älplermagronen: macarrão com batata, queijo e compota de maçã",
+    "Meringues de Meiringen com chantilly"
+   ],
+   "dias": "3 a 4 dias: um no Jungfraujoch, um em Lauterbrunnen e Mürren, um nos lagos e um em Grindelwald ou First.",
+   "base": "Interlaken, ou Lauterbrunnen e Wengen para ficar dentro do vale.",
+   "mover": "Trem de Zurique em 2 h; trens de montanha e barcos. Swiss Travel Pass ou Half Fare Card compensam.",
+   "moeda": "Franco suíço (CHF)",
+   "lingua": "Alemão suíço; inglês muito bom.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "O Jungfraujoch é caríssimo e some nas nuvens: confiram as webcams antes de subir. Junho a setembro é a época, com barcos dos lagos em operação completa.",
+   "wiki": [
+    "Interlaken",
+    "Jungfrau"
+   ]
+  }
+ }
+]

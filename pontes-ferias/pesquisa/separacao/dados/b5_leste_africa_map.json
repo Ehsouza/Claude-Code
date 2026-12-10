@@ -1,0 +1,274 @@
+{
+ "split": [
+  {
+   "old": "Dubrovnik e Kotor",
+   "primary": "Dubrovnik",
+   "parts": [
+    "Dubrovnik",
+    "Kotor"
+   ]
+  },
+  {
+   "old": "Sofia e Plovdiv",
+   "primary": "Sofia",
+   "parts": [
+    "Sofia",
+    "Plovdiv"
+   ]
+  },
+  {
+   "old": "Fez e Chefchaouen",
+   "primary": "Fez",
+   "parts": [
+    "Fez",
+    "Chefchaouen"
+   ]
+  },
+  {
+   "old": "Naxos e Milos",
+   "primary": "Naxos",
+   "parts": [
+    "Naxos",
+    "Milos"
+   ]
+  },
+  {
+   "old": "Split e Hvar",
+   "primary": "Split",
+   "parts": [
+    "Split",
+    "Hvar"
+   ]
+  },
+  {
+   "old": "Zagreb e Plitvice",
+   "primary": "Zagreb",
+   "parts": [
+    "Zagreb",
+    "Plitvice"
+   ]
+  },
+  {
+   "old": "Meteora e Tessalônica",
+   "primary": "Meteora",
+   "parts": [
+    "Meteora",
+    "Tessalônica"
+   ]
+  },
+  {
+   "old": "Bucareste e Delta do Danúbio",
+   "primary": "Bucareste",
+   "parts": [
+    "Bucareste",
+    "Delta do Danúbio"
+   ]
+  },
+  {
+   "old": "Dakar e Saloum",
+   "primary": "Dakar",
+   "parts": [
+    "Dakar",
+    "Delta do Saloum"
+   ]
+  },
+  {
+   "old": "Serengeti e Kilimanjaro",
+   "primary": "Serengeti",
+   "parts": [
+    "Serengeti",
+    "Kilimanjaro"
+   ]
+  },
+  {
+   "old": "Dahab e Sharm el-Sheikh",
+   "primary": "Sharm el-Sheikh",
+   "parts": [
+    "Dahab",
+    "Sharm el-Sheikh"
+   ]
+  },
+  {
+   "old": "Casablanca e Rabat",
+   "primary": "Casablanca",
+   "parts": [
+    "Casablanca",
+    "Rabat"
+   ]
+  },
+  {
+   "old": "Sibiu e Maramureș",
+   "primary": "Sibiu",
+   "parts": [
+    "Sibiu",
+    "Maramureș"
+   ]
+  },
+  {
+   "old": "Varna e Nessebar",
+   "primary": "Varna",
+   "parts": [
+    "Varna",
+    "Nessebar"
+   ]
+  },
+  {
+   "old": "Krk e Cres",
+   "primary": "Krk",
+   "parts": [
+    "Krk",
+    "Cres"
+   ]
+  },
+  {
+   "old": "Korčula e Mljet",
+   "primary": "Korčula",
+   "parts": [
+    "Korčula",
+    "Mljet"
+   ]
+  },
+  {
+   "old": "Mar Morto e Aqaba",
+   "primary": "Mar Morto",
+   "parts": [
+    "Mar Morto",
+    "Aqaba"
+   ]
+  },
+  {
+   "old": "Diani e Watamu",
+   "primary": "Diani",
+   "parts": [
+    "Diani",
+    "Watamu"
+   ]
+  },
+  {
+   "old": "Amboseli e Tsavo",
+   "primary": "Amboseli",
+   "parts": [
+    "Amboseli",
+    "Tsavo"
+   ]
+  },
+  {
+   "old": "Nyerere e Ruaha",
+   "primary": "Nyerere",
+   "parts": [
+    "Nyerere",
+    "Ruaha"
+   ]
+  },
+  {
+   "old": "Zakynthos e Cefalônia",
+   "primary": "Zakynthos",
+   "parts": [
+    "Zakynthos",
+    "Cefalônia"
+   ]
+  },
+  {
+   "old": "Hydra e Egina",
+   "primary": "Hydra",
+   "parts": [
+    "Hydra",
+    "Egina"
+   ]
+  },
+  {
+   "old": "Sifnos e Folegandros",
+   "primary": "Sifnos",
+   "parts": [
+    "Sifnos",
+    "Folegandros"
+   ]
+  },
+  {
+   "old": "Tinos e Andros",
+   "primary": "Tinos",
+   "parts": [
+    "Tinos",
+    "Andros"
+   ]
+  },
+  {
+   "old": "Patmos e Leros",
+   "primary": "Patmos",
+   "parts": [
+    "Patmos",
+    "Leros"
+   ]
+  },
+  {
+   "old": "Ikaria e Samos",
+   "primary": "Samos",
+   "parts": [
+    "Ikaria",
+    "Samos"
+   ]
+  },
+  {
+   "old": "Skiathos e Skopelos",
+   "primary": "Skiathos",
+   "parts": [
+    "Skiathos",
+    "Skopelos"
+   ]
+  },
+  {
+   "old": "Éfeso e Pamukkale",
+   "primary": "Éfeso",
+   "parts": [
+    "Éfeso",
+    "Pamukkale"
+   ]
+  },
+  {
+   "old": "Izmir e Alaçatı",
+   "primary": "Izmir",
+   "parts": [
+    "Izmir",
+    "Alaçatı"
+   ]
+  },
+  {
+   "old": "Mardin e Göbekli Tepe",
+   "primary": "Mardin",
+   "parts": [
+    "Mardin",
+    "Şanlıurfa"
+   ]
+  }
+ ],
+ "keep": [
+  "Petra e Wadi Rum",
+  "Tbilisi e Cáucaso",
+  "Túnis e Sidi Bou Said",
+  "Martil e Tetuão",
+  "Durmitor e Montenegro interior",
+  "Cairo e Gizé",
+  "Merzouga e Saara",
+  "Agadir e Taghazout",
+  "Ouarzazate e Alto Atlas",
+  "Ifrane e Médio Atlas",
+  "Asilah e Larache",
+  "El Jadida e Oualidia",
+  "Tozeur e oásis de montanha",
+  "Kairouan e El Jem",
+  "Cluj e Apuseni",
+  "Pirin e Melnik",
+  "Zadar e Kornati",
+  "Šibenik e Krka",
+  "Budva e Sveti Stefan",
+  "Assuã e Abu Simbel",
+  "Alexandria e El Alamein",
+  "Hurghada e El Gouna",
+  "Amã e Jerash",
+  "Paros e Antiparos",
+  "Zagori e Epiro",
+  "Saint-Louis e Lompoul",
+  "Trabzon e Kaçkar",
+  "Batumi e Adjara"
+ ]
+}

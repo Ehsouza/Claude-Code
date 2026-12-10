@@ -1,0 +1,364 @@
+{
+ "split": [
+  {
+   "old": "Tóquio e Kyoto",
+   "primary": "Tóquio",
+   "parts": [
+    "Tóquio",
+    "Kyoto"
+   ]
+  },
+  {
+   "old": "Hanói e Ha Long",
+   "primary": "Hanói",
+   "parts": [
+    "Hanói",
+    "Baía de Ha Long"
+   ]
+  },
+  {
+   "old": "Seul e Tóquio",
+   "primary": "Seul",
+   "parts": [
+    "Seul",
+    "Tóquio"
+   ]
+  },
+  {
+   "old": "Sarajevo e Mostar",
+   "primary": "Sarajevo",
+   "parts": [
+    "Sarajevo",
+    "Mostar"
+   ]
+  },
+  {
+   "old": "Vilnius e Riga",
+   "primary": "Vilnius",
+   "parts": [
+    "Vilnius",
+    "Riga"
+   ]
+  },
+  {
+   "old": "Tânger e Tarifa",
+   "primary": "Tânger",
+   "parts": [
+    "Tânger",
+    "Tarifa"
+   ]
+  },
+  {
+   "old": "Alsácia e Floresta Negra",
+   "primary": "Alsácia",
+   "parts": [
+    "Alsácia",
+    "Floresta Negra"
+   ]
+  },
+  {
+   "old": "Lago de Como e Lugano",
+   "primary": "Lago de Como",
+   "parts": [
+    "Lago de Como",
+    "Lugano"
+   ]
+  },
+  {
+   "old": "Samarcanda e Bukhara",
+   "primary": "Samarcanda",
+   "parts": [
+    "Samarcanda",
+    "Bukhara"
+   ]
+  },
+  {
+   "old": "San Marino e Rimini",
+   "primary": "Rimini",
+   "parts": [
+    "Rimini",
+    "San Marino"
+   ]
+  },
+  {
+   "old": "Prizren e Pristina",
+   "primary": "Prizren",
+   "parts": [
+    "Prizren",
+    "Pristina"
+   ]
+  },
+  {
+   "old": "São Tomé e Príncipe",
+   "primary": "São Tomé",
+   "parts": [
+    "São Tomé",
+    "Ilha do Príncipe"
+   ]
+  },
+  {
+   "old": "Hong Kong e Macau",
+   "primary": "Hong Kong",
+   "parts": [
+    "Hong Kong",
+    "Macau"
+   ]
+  },
+  {
+   "old": "Kuala Lumpur e Langkawi",
+   "primary": "Kuala Lumpur",
+   "parts": [
+    "Kuala Lumpur",
+    "Langkawi"
+   ]
+  },
+  {
+   "old": "Katmandu e Pokhara",
+   "primary": "Katmandu",
+   "parts": [
+    "Katmandu",
+    "Pokhara"
+   ]
+  },
+  {
+   "old": "Bangkok e Chiang Mai",
+   "primary": "Bangkok",
+   "parts": [
+    "Bangkok",
+    "Chiang Mai"
+   ]
+  },
+  {
+   "old": "Hoi An e Hue",
+   "primary": "Hoi An",
+   "parts": [
+    "Hoi An",
+    "Hue"
+   ]
+  },
+  {
+   "old": "Takayama e Kanazawa",
+   "primary": "Takayama",
+   "parts": [
+    "Takayama",
+    "Kanazawa"
+   ]
+  },
+  {
+   "old": "Hakone e Nikko",
+   "primary": "Hakone",
+   "parts": [
+    "Hakone",
+    "Nikko"
+   ]
+  },
+  {
+   "old": "Busan e Jeju",
+   "primary": "Busan",
+   "parts": [
+    "Busan",
+    "Jeju"
+   ]
+  },
+  {
+   "old": "Maastricht e Aachen",
+   "primary": "Maastricht",
+   "parts": [
+    "Maastricht",
+    "Aachen"
+   ]
+  },
+  {
+   "old": "Jersey e Guernsey",
+   "primary": "Jersey",
+   "parts": [
+    "Jersey",
+    "Guernsey"
+   ]
+  },
+  {
+   "old": "Berat e Gjirokastër",
+   "primary": "Berat",
+   "parts": [
+    "Berat",
+    "Gjirokastër"
+   ]
+  },
+  {
+   "old": "Lalibela e Adis Abeba",
+   "primary": "Lalibela",
+   "parts": [
+    "Lalibela",
+    "Adis Abeba"
+   ]
+  },
+  {
+   "old": "Tofo e Bazaruto",
+   "primary": "Tofo",
+   "parts": [
+    "Tofo",
+    "Bazaruto"
+   ]
+  },
+  {
+   "old": "Xi'an e Chengdu",
+   "primary": "Xi'an",
+   "parts": [
+    "Xi'an",
+    "Chengdu"
+   ]
+  },
+  {
+   "old": "Hangzhou e Suzhou",
+   "primary": "Hangzhou",
+   "parts": [
+    "Hangzhou",
+    "Suzhou"
+   ]
+  },
+  {
+   "old": "Krabi e Koh Lanta",
+   "primary": "Krabi",
+   "parts": [
+    "Krabi",
+    "Koh Lanta"
+   ]
+  },
+  {
+   "old": "Koh Samui e Koh Tao",
+   "primary": "Koh Samui",
+   "parts": [
+    "Koh Samui",
+    "Koh Tao"
+   ]
+  },
+  {
+   "old": "Chiang Rai e Pai",
+   "primary": "Chiang Rai",
+   "parts": [
+    "Chiang Rai",
+    "Pai"
+   ]
+  },
+  {
+   "old": "Ha Giang e Sapa",
+   "primary": "Ha Giang",
+   "parts": [
+    "Ha Giang",
+    "Sapa"
+   ]
+  },
+  {
+   "old": "Liechtenstein e Vorarlberg",
+   "primary": "Liechtenstein",
+   "parts": [
+    "Liechtenstein",
+    "Vorarlberg"
+   ]
+  },
+  {
+   "old": "Santo Antão e São Vicente",
+   "primary": "Santo Antão",
+   "parts": [
+    "Santo Antão",
+    "São Vicente"
+   ]
+  },
+  {
+   "old": "Acra e Cape Coast",
+   "primary": "Acra",
+   "parts": [
+    "Acra",
+    "Cape Coast"
+   ]
+  },
+  {
+   "old": "Ouidah e Lomé",
+   "primary": "Ouidah",
+   "parts": [
+    "Ouidah",
+    "Lomé"
+   ]
+  },
+  {
+   "old": "Yogyakarta e Bromo",
+   "primary": "Yogyakarta",
+   "parts": [
+    "Yogyakarta",
+    "Monte Bromo"
+   ]
+  },
+  {
+   "old": "Lombok e Gili",
+   "primary": "Lombok",
+   "parts": [
+    "Lombok",
+    "Ilhas Gili"
+   ]
+  },
+  {
+   "old": "Bukit Lawang e Lago Toba",
+   "primary": "Bukit Lawang",
+   "parts": [
+    "Bukit Lawang",
+    "Lago Toba"
+   ]
+  },
+  {
+   "old": "Cebu e Bohol",
+   "primary": "Cebu",
+   "parts": [
+    "Cebu",
+    "Bohol"
+   ]
+  },
+  {
+   "old": "Delhi e Agra",
+   "primary": "Delhi",
+   "parts": [
+    "Delhi",
+    "Agra"
+   ]
+  },
+  {
+   "old": "Darjeeling e Sikkim",
+   "primary": "Darjeeling",
+   "parts": [
+    "Darjeeling",
+    "Sikkim"
+   ]
+  }
+ ],
+ "keep": [
+  "Phuket e ilhas",
+  "Angkor e Siem Reap",
+  "Komodo e Flores",
+  "Sipadan e Bornéu",
+  "Paraíso Eslovaco e Spiš",
+  "Argel e Tipasa",
+  "Osaka e Nara",
+  "Hiroshima e Miyajima",
+  "Cork e Kinsale",
+  "Chișinău e vinícolas",
+  "Tara e Zlatibor",
+  "Jajce e Una",
+  "Skopje e Matka",
+  "Riad e Diriyah",
+  "Salalah e Dhofar",
+  "Bwindi e Queen Elizabeth",
+  "Guilin e Yangshuo",
+  "Lhasa e Tibete",
+  "Kampot e Kep",
+  "Saigon e Delta do Mekong",
+  "Skagen e Jutlândia",
+  "Kruger e Panorama Route",
+  "Banjul e rio Gâmbia",
+  "Abidjan e Assinie",
+  "Bunaken e Lembeh",
+  "Turku e arquipélago",
+  "Sigulda e Gauja",
+  "Sheki e Cáucaso azeri",
+  "Rishikesh e Haridwar",
+  "Charyn e Kolsai"
+ ]
+}

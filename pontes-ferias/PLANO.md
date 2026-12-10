@@ -148,3 +148,9 @@ Relatório completo em `REVISAO-RESULTADO.md`.
 - **Metas por região:** r1 Espanha 48, r2 Portugal e França 45, r3 Itália, Alpes e Malta 45, r4 Norte da Europa 45, r5 Leste, Bálcãs, Grécia e Turquia 50, r6 África e Oriente Médio 42, r7 Ásia 50, r8 América do Norte e Caribe 45, r9 América do Sul e Oceania 40.
 - **Filtros e pesos:** proposta em `FILTROS-PROPOSTA.md` (objetivo da viagem no lugar dos chips, faixas de dois pontos, variedade por país na exibição, "Por que N" que soma exato). Decidir com o Edu depois que os destinos entrarem.
 - **Neve real das estações:** `pesquisa/leva3/ferramentas/calc.py`, `apply.py` e `map.json` (destino → estações do snow-forecast.com, `hindcast_history/<slug>.json`).
+
+## Um destino = um lugar (dez/2026)
+- 195 destinos agrupados de cidades diferentes foram separados em 386 lugares; 197 "lugar + entorno" ficaram como estão. O app tem 984 destinos.
+- `RENAME` (no index.html) leva o nome antigo para a parte principal; `migJ` aplica isso ao estado local, à base de sync e ao que vem do Firestore, então planos, votos e o diário antigos continuam funcionando. Nomes que são também nome de país (São Tomé e Príncipe) ficam fora do RENAME.
+- Lista de casos no limite e todas as separações: `pesquisa/separacao/README.md`. Ferramentas: `pesquisa/separacao/ferramentas/` (m_split.py acrescenta os novos, rm.js remove os antigos e reescreve PROP/REC27/ECL/ILHA/OJ/ALIAS/RENAME).
+- Próximo: viagens com várias paradas (escolher um lugar principal e somar paradas que cabem nos dias), junto com a revisão dos filtros (FILTROS-PROPOSTA.md). Pensar já em uso público: partida de qualquer cidade, várias contas.

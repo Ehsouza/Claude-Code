@@ -1,0 +1,209 @@
+{
+ "split": [
+  {
+   "old": "Copenhague e Malmö",
+   "primary": "Copenhague",
+   "parts": [
+    "Copenhague",
+    "Malmö"
+   ]
+  },
+  {
+   "old": "Tallinn e Helsinki",
+   "primary": "Tallinn",
+   "parts": [
+    "Tallinn",
+    "Helsinki"
+   ]
+  },
+  {
+   "old": "Bruxelas, Gante e Bruges",
+   "primary": "Bruxelas",
+   "parts": [
+    "Bruxelas",
+    "Gante",
+    "Bruges"
+   ]
+  },
+  {
+   "old": "Highlands e Ilha de Skye",
+   "primary": "Highlands",
+   "parts": [
+    "Highlands",
+    "Ilha de Skye"
+   ]
+  },
+  {
+   "old": "Bath e Cotswolds",
+   "primary": "Bath",
+   "parts": [
+    "Bath",
+    "Cotswolds"
+   ]
+  },
+  {
+   "old": "Perpignan e Collioure",
+   "primary": "Collioure",
+   "parts": [
+    "Collioure",
+    "Perpignan"
+   ]
+  },
+  {
+   "old": "Coimbra e Aveiro",
+   "primary": "Coimbra",
+   "parts": [
+    "Coimbra",
+    "Aveiro"
+   ]
+  },
+  {
+   "old": "Óbidos e Nazaré",
+   "primary": "Óbidos",
+   "parts": [
+    "Óbidos",
+    "Nazaré"
+   ]
+  },
+  {
+   "old": "Comporta e Costa Vicentina",
+   "primary": "Comporta",
+   "parts": [
+    "Comporta",
+    "Costa Vicentina"
+   ]
+  },
+  {
+   "old": "Tomar e Fátima",
+   "primary": "Tomar",
+   "parts": [
+    "Tomar",
+    "Fátima"
+   ]
+  },
+  {
+   "old": "Montpellier e Camargue",
+   "primary": "Montpellier",
+   "parts": [
+    "Montpellier",
+    "Camargue"
+   ]
+  },
+  {
+   "old": "Toulouse e Carcassonne",
+   "primary": "Toulouse",
+   "parts": [
+    "Toulouse",
+    "Carcassonne"
+   ]
+  },
+  {
+   "old": "Avignon e Luberon",
+   "primary": "Avignon",
+   "parts": [
+    "Avignon",
+    "Luberon"
+   ]
+  },
+  {
+   "old": "Bruges e Gante",
+   "primary": "Bruges",
+   "parts": [
+    "Bruges",
+    "Gante"
+   ]
+  },
+  {
+   "old": "Roterdã e Haia",
+   "primary": "Roterdã",
+   "parts": [
+    "Roterdã",
+    "Haia"
+   ]
+  },
+  {
+   "old": "Liverpool e Manchester",
+   "primary": "Liverpool",
+   "parts": [
+    "Liverpool",
+    "Manchester"
+   ]
+  },
+  {
+   "old": "Oxford e Cambridge",
+   "primary": "Oxford",
+   "parts": [
+    "Oxford",
+    "Cambridge"
+   ]
+  },
+  {
+   "old": "Nancy e Metz",
+   "primary": "Nancy",
+   "parts": [
+    "Nancy",
+    "Metz"
+   ]
+  },
+  {
+   "old": "Baía de Somme e Amiens",
+   "primary": "Baía de Somme",
+   "parts": [
+    "Baía de Somme",
+    "Amiens"
+   ]
+  },
+  {
+   "old": "Trondheim e Røros",
+   "primary": "Trondheim",
+   "parts": [
+    "Trondheim",
+    "Røros"
+   ]
+  }
+ ],
+ "keep": [
+  "Bergen e fiordes",
+  "Nice e Mônaco",
+  "Estocolmo e arquipélago",
+  "Évora e Alentejo",
+  "Normandia e Mont Saint-Michel",
+  "Sintra e Cascais",
+  "Minho e Gerês",
+  "Setúbal e Arrábida",
+  "Ericeira e Mafra",
+  "Peniche e Berlengas",
+  "Aldeias do Xisto e Piódão",
+  "Marvão e Castelo de Vide",
+  "Bragança e Montesinho",
+  "Marselha e Calanques",
+  "Biarritz e País Basco francês",
+  "Dordogne e Périgord",
+  "Cannes e Antibes",
+  "La Rochelle e Ilha de Ré",
+  "Auvergne e vulcões",
+  "Lourdes e Gavarnie",
+  "Albi e Cordes-sur-Ciel",
+  "Nîmes e Pont du Gard",
+  "Arles e Alpilles",
+  "Rocamadour e vale do Lot",
+  "Gers e Armagnac",
+  "Giethoorn e Frísia",
+  "Brighton e Sete Irmãs",
+  "Dorset e Jurassic Coast",
+  "Snowdonia e Norte de Gales",
+  "Belfast e Calçada dos Gigantes",
+  "Glasgow e Loch Lomond",
+  "Porquerolles e Ilhas de Hyères",
+  "Évian e Lago Léman",
+  "Jura e Besançon",
+  "Grenoble e Vercors",
+  "Gorges du Tarn e Cévennes",
+  "Golfo do Morbihan e Carnac",
+  "Stavanger e Preikestolen",
+  "Ålesund e Geirangerfjord",
+  "Gotemburgo e costa oeste",
+  "Akureyri e Mývatn",
+  "Jökulsárlón e Skaftafell"
+ ]
+}

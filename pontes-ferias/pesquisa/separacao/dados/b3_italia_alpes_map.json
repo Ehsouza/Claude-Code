@@ -1,0 +1,264 @@
+{
+ "split": [
+  {
+   "old": "Nápoles e Amalfi",
+   "primary": "Nápoles",
+   "parts": [
+    "Nápoles",
+    "Costa Amalfitana"
+   ]
+  },
+  {
+   "old": "Viena e Bratislava",
+   "primary": "Viena",
+   "parts": [
+    "Viena",
+    "Bratislava"
+   ]
+  },
+  {
+   "old": "Liubliana e Trieste",
+   "primary": "Liubliana",
+   "parts": [
+    "Liubliana",
+    "Trieste"
+   ]
+  },
+  {
+   "old": "Lago de Garda e Verona",
+   "primary": "Lago de Garda",
+   "parts": [
+    "Lago de Garda",
+    "Verona"
+   ]
+  },
+  {
+   "old": "Salzburgo e Hallstatt",
+   "primary": "Salzburgo",
+   "parts": [
+    "Salzburgo",
+    "Hallstatt"
+   ]
+  },
+  {
+   "old": "Zurique e Lucerna",
+   "primary": "Zurique",
+   "parts": [
+    "Zurique",
+    "Lucerna"
+   ]
+  },
+  {
+   "old": "Colônia e vale do Reno",
+   "primary": "Colônia",
+   "parts": [
+    "Colônia",
+    "Vale do Reno"
+   ]
+  },
+  {
+   "old": "Varsóvia e Gdańsk",
+   "primary": "Varsóvia",
+   "parts": [
+    "Varsóvia",
+    "Gdańsk"
+   ]
+  },
+  {
+   "old": "Ustica e Palermo",
+   "primary": "Ustica",
+   "parts": [
+    "Ustica",
+    "Palermo"
+   ]
+  },
+  {
+   "old": "Turim e Langhe",
+   "primary": "Turim",
+   "parts": [
+    "Turim",
+    "Langhe"
+   ]
+  },
+  {
+   "old": "Gênova e Portofino",
+   "primary": "Gênova",
+   "parts": [
+    "Gênova",
+    "Portofino"
+   ]
+  },
+  {
+   "old": "Parma e Modena",
+   "primary": "Parma",
+   "parts": [
+    "Parma",
+    "Modena"
+   ]
+  },
+  {
+   "old": "Lucca e Pisa",
+   "primary": "Lucca",
+   "parts": [
+    "Lucca",
+    "Pisa"
+   ]
+  },
+  {
+   "old": "Val d'Orcia e Siena",
+   "primary": "Siena",
+   "parts": [
+    "Siena",
+    "Val d'Orcia"
+   ]
+  },
+  {
+   "old": "Urbino e Conero",
+   "primary": "Urbino",
+   "parts": [
+    "Urbino",
+    "Riviera del Conero"
+   ]
+  },
+  {
+   "old": "Heidelberg e Rota Romântica",
+   "primary": "Heidelberg",
+   "parts": [
+    "Heidelberg",
+    "Rothenburg ob der Tauber"
+   ]
+  },
+  {
+   "old": "Nuremberg e Bamberg",
+   "primary": "Nuremberg",
+   "parts": [
+    "Nuremberg",
+    "Bamberg"
+   ]
+  },
+  {
+   "old": "Weimar e Erfurt",
+   "primary": "Weimar",
+   "parts": [
+    "Weimar",
+    "Erfurt"
+   ]
+  },
+  {
+   "old": "Karlovy Vary e Mariánské Lázně",
+   "primary": "Karlovy Vary",
+   "parts": [
+    "Karlovy Vary",
+    "Mariánské Lázně"
+   ]
+  },
+  {
+   "old": "Toruń e Poznań",
+   "primary": "Toruń",
+   "parts": [
+    "Toruń",
+    "Poznań"
+   ]
+  },
+  {
+   "old": "Eger e Tokaj",
+   "primary": "Eger",
+   "parts": [
+    "Eger",
+    "Tokaj"
+   ]
+  },
+  {
+   "old": "Ischia e Procida",
+   "primary": "Ischia",
+   "parts": [
+    "Ischia",
+    "Procida"
+   ]
+  },
+  {
+   "old": "Pantelleria e Lampedusa",
+   "primary": "Pantelleria",
+   "parts": [
+    "Pantelleria",
+    "Lampedusa"
+   ]
+  },
+  {
+   "old": "Mântua e Cremona",
+   "primary": "Mântua",
+   "parts": [
+    "Mântua",
+    "Cremona"
+   ]
+  },
+  {
+   "old": "Ravena e Ferrara",
+   "primary": "Ravena",
+   "parts": [
+    "Ravena",
+    "Ferrara"
+   ]
+  },
+  {
+   "old": "Pádua e Vicenza",
+   "primary": "Pádua",
+   "parts": [
+    "Pádua",
+    "Vicenza"
+   ]
+  },
+  {
+   "old": "Ponza e Circeo",
+   "primary": "Ponza",
+   "parts": [
+    "Ponza",
+    "Circeo"
+   ]
+  },
+  {
+   "old": "Genebra e Lausanne",
+   "primary": "Genebra",
+   "parts": [
+    "Genebra",
+    "Lausanne"
+   ]
+  },
+  {
+   "old": "Berna e Interlaken",
+   "primary": "Berna",
+   "parts": [
+    "Berna",
+    "Interlaken"
+   ]
+  }
+ ],
+ "keep": [
+  "Florença e Toscana",
+  "Rügen e Báltico",
+  "Sylt e Frísia do Norte",
+  "Harz e Quedlinburg",
+  "Brno e Morávia",
+  "Pécs e Villány",
+  "Matera e Basilicata",
+  "Tropea e Calábria",
+  "Siracusa e Val di Noto",
+  "Cilento e Paestum",
+  "Gargano e Ilhas Tremiti",
+  "Trapani e Ilhas Égadi",
+  "Agrigento e Scala dei Turchi",
+  "Bérgamo e Franciacorta",
+  "Aosta e Gran Paradiso",
+  "Maremma e Argentario",
+  "Merano e Vale Venosta",
+  "Viterbo e Civita di Bagnoregio",
+  "Appenzell e St. Gallen",
+  "Vale Verzasca e Maggia",
+  "Aletsch e Valais",
+  "Graz e Estíria",
+  "Caríntia e Wörthersee",
+  "Grossglockner e Hohe Tauern",
+  "Bled e Bohinj",
+  "Maribor e Ptuj"
+ ]
+}

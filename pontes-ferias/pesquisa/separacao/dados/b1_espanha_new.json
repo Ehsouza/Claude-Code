@@ -1,0 +1,3014 @@
+[
+ {
+  "name": "San Sebastián",
+  "country": "Espanha",
+  "lat": 43.32,
+  "lon": -1.98,
+  "fh": 1.2,
+  "tags": "cp",
+  "hi": [
+   12,
+   13,
+   15,
+   16,
+   19,
+   22,
+   24,
+   24,
+   23,
+   20,
+   15,
+   13
+  ],
+  "rain": [
+   14,
+   12,
+   12,
+   14,
+   12,
+   9,
+   8,
+   9,
+   10,
+   12,
+   14,
+   14
+  ],
+  "blurb": "Pintxos na Parte Vieja, a praia de La Concha, Monte Igueldo e a costa basca de Getaria.",
+  "risk": [],
+  "iata": "BIO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   74,
+   0,
+   "10:54",
+   41
+  ],
+  "alias": "donostia san sebastian sebastian e bilbao",
+  "guide": {
+   "sobre": "Cidade basca de praia em volta da baía de La Concha, com a maior concentração de bares de pintxos e restaurantes estrelados da Espanha. Dá para alternar praia, comida e caminhadas costeiras sem pegar carro.",
+   "fazer": [
+    "Parte Vieja: rota de bares de pintxos entre a Calle 31 de Agosto e a Plaza de la Constitución",
+    "La Concha e Ondarreta: praia urbana com passeio até o Peine del Viento",
+    "Monte Igueldo: funicular de 1912 e mirante sobre a baía",
+    "Monte Urgull e Aquarium: trilha até o Cristo e o porto de pescadores",
+    "Getaria e Zarautz: vila do txakoli e praia de surfe a 25 min"
+   ],
+   "comer": [
+    "Gilda: espeto de anchova, azeitona e pimenta",
+    "Txuleta: costela de boi na brasa",
+    "Tarta de queso: cheesecake queimado de La Viña"
+   ],
+   "dias": "3 a 4 dias: dois de praia e pintxos na cidade, um em Getaria e na costa, um bate-volta a Bilbao ou Hondarribia.",
+   "base": "Parte Vieja para ficar perto dos bares, ou Gros, mais barato e ao lado da praia de surfe de Zurriola.",
+   "mover": "Ônibus Pesa ou Lurraldebus do aeroporto de Bilbao (1h15); na cidade, a pé e de ônibus Dbus. Carro só para a costa.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e basco; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 3,
+   "schengen": true,
+   "dica": "Hotel em San Sebastián é caro e esgota no verão e no Festival de Cinema (setembro): reserve cedo. Nos bares, peça no balcão e pague no fim; muitos fecham às segundas.",
+   "wiki": [
+    "San Sebastián"
+   ]
+  }
+ },
+ {
+  "name": "Bilbao",
+  "country": "Espanha",
+  "lat": 43.26,
+  "lon": -2.93,
+  "fh": 1.1,
+  "tags": "c",
+  "hi": [
+   13,
+   15,
+   17,
+   18,
+   21,
+   24,
+   26,
+   26,
+   25,
+   22,
+   16,
+   14
+  ],
+  "rain": [
+   13,
+   11,
+   11,
+   13,
+   11,
+   7,
+   6,
+   7,
+   8,
+   11,
+   13,
+   13
+  ],
+  "blurb": "Museu Guggenheim, Casco Viejo com pintxos e San Juan de Gaztelugatxe na costa a 40 min.",
+  "risk": [],
+  "iata": "BIO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   76,
+   0,
+   "10:54",
+   42
+  ],
+  "alias": "bilbo bilbau",
+  "guide": {
+   "sobre": "Antiga cidade industrial do País Basco que se reinventou em volta do Guggenheim e da ria do Nervión. Tem bares de pintxos tão bons quanto os de San Sebastián, preços menores e a costa de Biscaia perto.",
+   "fazer": [
+    "Museu Guggenheim: arte contemporânea no prédio de Frank Gehry e o cachorro Puppy",
+    "Casco Viejo e Plaza Nueva: as Siete Calles e os bares de pintxos",
+    "Mercado de la Ribera: maior mercado coberto da Europa, com balcões de pintxos",
+    "Ponte de Biscaia: ponte transbordadora de 1893 em Portugalete",
+    "San Juan de Gaztelugatxe: ermida em ilhota ligada por escadaria"
+   ],
+   "comer": [
+    "Bacalao al pil-pil: bacalhau em emulsão de azeite e alho",
+    "Pintxos de Plaza Nueva: gildas, croquetas e txangurro",
+    "Txakoli: vinho branco levemente frisante servido do alto"
+   ],
+   "dias": "2 a 3 dias: um no Guggenheim e na ria, um no Casco Viejo, um na costa com Gaztelugatxe e Bermeo.",
+   "base": "Casco Viejo para a vida noturna ou Abando e Indautxu, perto do metrô e do museu.",
+   "mover": "Ônibus Bizkaibus do aeroporto (20 min); metrô e bonde na cidade. Ônibus ou carro para Gaztelugatxe.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e basco; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Para descer a San Juan de Gaztelugatxe de junho a outubro é preciso reserva online gratuita. O cartão Barik vale para metrô, bonde e ônibus.",
+   "wiki": [
+    "Bilbau"
+   ]
+  }
+ },
+ {
+  "name": "Sevilha",
+  "country": "Espanha",
+  "lat": 37.39,
+  "lon": -5.99,
+  "fh": 1.5,
+  "tags": "c",
+  "hi": [
+   16,
+   18,
+   22,
+   24,
+   28,
+   33,
+   36,
+   36,
+   32,
+   26,
+   20,
+   17
+  ],
+  "rain": [
+   6,
+   5,
+   4,
+   6,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   6,
+   7
+  ],
+  "blurb": "Real Alcázar, catedral e Giralda, Praça de Espanha, Triana e flamenco de verdade.",
+  "risk": [],
+  "iata": "SVQ",
+  "price": 60,
+  "eclipse": [
+   "p",
+   99,
+   0,
+   "10:47",
+   55
+  ],
+  "alias": "sevilla seville sevilha e cordoba",
+  "guide": {
+   "sobre": "Capital da Andaluzia, com o Alcázar mudéjar, a maior catedral gótica do mundo e bairros onde o flamenco ainda é coisa de bairro. Primavera e outono são perfeitos; no verão passa de 40°.",
+   "fazer": [
+    "Real Alcázar: palácio mudéjar e jardins, cenário de Game of Thrones",
+    "Catedral e Giralda: subida pela rampa da torre",
+    "Praça de Espanha e Parque María Luisa: azulejos e barcos no canal",
+    "Triana: cerâmica, mercado e tablaos às margens do Guadalquivir",
+    "Setas de Sevilla: passarela de madeira com vista dos telhados ao pôr do sol"
+   ],
+   "comer": [
+    "Salmorejo: creme frio de tomate, pão e azeite",
+    "Pringá e montadito: sanduíche de carnes de cozido",
+    "Espinacas con garbanzos: tapa de espinafre e grão-de-bico com cominho"
+   ],
+   "dias": "3 a 4 dias: um para Alcázar e catedral, um para Santa Cruz e Praça de Espanha, um para Triana, e um bate-volta a Córdoba ou Carmona.",
+   "base": "Santa Cruz ou Arenal, perto dos monumentos; Triana ou Alameda para algo mais local.",
+   "mover": "Ônibus EA do aeroporto (35 min); centro a pé, bonde e bicicleta Sevici. Trem AVE para Córdoba (45 min).",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Reserve o Alcázar e a catedral no site oficial com dias de antecedência. Evite julho e agosto; abril tem Semana Santa e Feria, com hotéis caríssimos.",
+   "wiki": [
+    "Sevilha"
+   ]
+  }
+ },
+ {
+  "name": "Córdoba",
+  "country": "Espanha",
+  "lat": 37.88,
+  "lon": -4.78,
+  "fh": 1.5,
+  "tags": "c",
+  "hi": [
+   15,
+   17,
+   21,
+   23,
+   28,
+   33,
+   37,
+   36,
+   32,
+   25,
+   19,
+   15
+  ],
+  "rain": [
+   6,
+   5,
+   4,
+   6,
+   4,
+   1,
+   0,
+   0,
+   2,
+   5,
+   6,
+   7
+  ],
+  "blurb": "Mesquita-Catedral, Judería, pátios floridos de maio e as ruínas de Medina Azahara.",
+  "risk": [],
+  "iata": "SVQ",
+  "price": 60,
+  "eclipse": [
+   "p",
+   97,
+   0,
+   "10:47",
+   56
+  ],
+  "alias": "cordoba cordova",
+  "guide": {
+   "sobre": "Antiga capital do califado de Al-Andalus, com a Mesquita-Catedral, uma judería de vielas brancas e pátios cheios de vasos de flores. É menor e mais tranquila que Sevilha, ótima para dois ou três dias a pé.",
+   "fazer": [
+    "Mesquita-Catedral: floresta de arcos vermelhos e brancos, com visita noturna",
+    "Judería e Sinagoga: vielas, Calleja de las Flores e Zoco",
+    "Palácio de Viana: doze pátios floridos",
+    "Alcázar de los Reyes Cristianos: jardins com espelhos d'água",
+    "Medina Azahara: ruínas da cidade palaciana do califa a 8 km"
+   ],
+   "comer": [
+    "Salmorejo: creme frio de tomate, pão e azeite, nasceu aqui",
+    "Flamenquín: rolo de presunto e lombo empanado",
+    "Rabo de toro: cozido de rabada no vinho tinto"
+   ],
+   "dias": "2 a 3 dias: um na Mesquita e na Judería, um nos pátios e no Alcázar, meio dia em Medina Azahara.",
+   "base": "Judería ou arredores da Mesquita, tudo a pé.",
+   "mover": "Voo até Sevilha e AVE até Córdoba (45 min); também há AVE direto de Barcelona (cerca de 4h30). Ônibus turístico para Medina Azahara.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Na primeira quinzena de maio é o Festival de los Patios, com casas particulares abertas: lota, mas vale. A Mesquita tem entrada grátis de manhã cedo (8h30 a 9h30) exceto domingos.",
+   "wiki": [
+    "Córdoba (Espanha)"
+   ]
+  }
+ },
+ {
+  "name": "Cádiz",
+  "country": "Espanha",
+  "lat": 36.53,
+  "lon": -6.29,
+  "fh": 1.6,
+  "tags": "pc",
+  "hi": [
+   16,
+   17,
+   19,
+   21,
+   23,
+   26,
+   28,
+   29,
+   27,
+   24,
+   20,
+   17
+  ],
+  "rain": [
+   6,
+   5,
+   4,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   6,
+   7
+  ],
+  "blurb": "Cidade antiga cercada de mar, praia de La Caleta, Costa de la Luz e totalidade do eclipse de 2027.",
+  "risk": [],
+  "iata": "XRY",
+  "price": 80,
+  "eclipse": [
+   "t",
+   100,
+   250,
+   "10:45",
+   55
+  ],
+  "alias": "cadiz cadis cadiz e jerez",
+  "guide": {
+   "sobre": "Uma das cidades mais antigas da Europa, numa península cercada de Atlântico, com praias urbanas e bairros populares cheios de bares. Dali se chega às praias da Costa de la Luz e aos vilarejos brancos.",
+   "fazer": [
+    "Bairro de La Viña e praia de La Caleta: pôr do sol entre dois castelos",
+    "Torre Tavira e catedral: câmara escura e cúpula dourada",
+    "Mercado Central: frituras de peixe e ostras no balcão",
+    "Playa de la Victoria: praia urbana de areia fina",
+    "Vejer de la Frontera e Bolonia: vilarejo branco e duna com ruínas romanas"
+   ],
+   "comer": [
+    "Tortillitas de camarones: panqueca crocante de camarãozinho",
+    "Atum de almadraba: atum vermelho de Barbate",
+    "Pescaíto frito: peixe frito em cone de papel"
+   ],
+   "dias": "3 a 4 dias: dois na cidade, um em Vejer e Bolonia, um bate-volta a Jerez ou El Puerto de Santa María.",
+   "base": "Casco antigo (La Viña, Santa María) ou Playa de la Victoria para praia.",
+   "mover": "Trem de 40 min do aeroporto de Jerez; cidade a pé. Carro para as praias da Costa de la Luz.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "No eclipse de 2/8/2027 Cádiz tem cerca de 4 min de totalidade e vai lotar: reserve já. O vento levante pode estragar dias de praia; confira a previsão.",
+   "wiki": [
+    "Cádis"
+   ]
+  }
+ },
+ {
+  "name": "Jerez de la Frontera",
+  "country": "Espanha",
+  "lat": 36.69,
+  "lon": -6.14,
+  "fh": 1.6,
+  "tags": "co",
+  "hi": [
+   16,
+   18,
+   21,
+   23,
+   26,
+   31,
+   34,
+   34,
+   31,
+   26,
+   20,
+   17
+  ],
+  "rain": [
+   6,
+   5,
+   4,
+   5,
+   3,
+   1,
+   0,
+   0,
+   2,
+   5,
+   6,
+   7
+  ],
+  "blurb": "Bodegas de xerez, cavalos andaluzes, flamenco de raiz e totalidade do eclipse de 2027.",
+  "risk": [],
+  "iata": "XRY",
+  "price": 80,
+  "eclipse": [
+   "t",
+   100,
+   240,
+   "10:45",
+   55
+  ],
+  "alias": "jerez xerez sherry",
+  "guide": {
+   "sobre": "Cidade andaluza do vinho de xerez, dos cavalos cartuxos e de um flamenco que se ouve nas peñas do bairro de Santiago. Tem aeroporto próprio e fica a 30 min das praias de Cádiz e El Puerto.",
+   "fazer": [
+    "Bodegas de Jerez: visita e degustação na Tío Pepe, Lustau ou Fundador",
+    "Real Escuela Andaluza del Arte Ecuestre: espetáculo Cómo Bailan los Caballos",
+    "Alcázar de Jerez: fortaleza almôada com câmara escura",
+    "Bairro de Santiago: tabancos e peñas de flamenco",
+    "Sanlúcar de Barrameda: manzanilla e langostinos na foz do Guadalquivir"
+   ],
+   "comer": [
+    "Riñones al jerez: rim de vitela no molho de xerez",
+    "Fino ou oloroso em tabanco: vinho servido do barril",
+    "Langostinos de Sanlúcar: camarões com manzanilla"
+   ],
+   "dias": "2 a 3 dias: um de bodegas e centro, um dos cavalos e flamenco, um em Sanlúcar ou nas praias.",
+   "base": "Centro histórico, perto da Calle Larga e da Plaza del Arenal.",
+   "mover": "Aeroporto a 10 min de trem; centro a pé. Trem para Cádiz (35 min); carro para Sanlúcar.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Maio tem a Feria del Caballo e o GP de MotoGP: hotéis triplicam. O espetáculo de cavalos é só em alguns dias da semana; confira e compre antes.",
+   "wiki": [
+    "Jerez de la Frontera"
+   ]
+  }
+ },
+ {
+  "name": "Madri",
+  "country": "Espanha",
+  "lat": 40.42,
+  "lon": -3.7,
+  "fh": 1.3,
+  "tags": "c",
+  "hi": [
+   10,
+   12,
+   16,
+   18,
+   22,
+   28,
+   32,
+   31,
+   26,
+   19,
+   13,
+   10
+  ],
+  "rain": [
+   6,
+   5,
+   4,
+   6,
+   6,
+   3,
+   1,
+   1,
+   3,
+   6,
+   6,
+   6
+  ],
+  "blurb": "Prado, Reina Sofía, Retiro, tapas no La Latina e noite que vai até tarde.",
+  "risk": [],
+  "iata": "MAD",
+  "price": 60,
+  "eclipse": [
+   "p",
+   90,
+   0,
+   "10:48",
+   52
+  ],
+  "alias": "madrid madri e toledo",
+  "guide": {
+   "sobre": "Capital da Espanha, com três dos grandes museus da Europa a poucos quarteirões e uma vida de bar que começa tarde e não para. Toledo, Segóvia e El Escorial ficam a menos de 1h de trem.",
+   "fazer": [
+    "Museu do Prado: Velázquez, Goya e El Bosco",
+    "Museu Reina Sofía: Guernica de Picasso",
+    "Parque do Retiro: Palácio de Cristal e barco no lago",
+    "Palácio Real e Plaza Mayor: centro dos Áustrias",
+    "La Latina e El Rastro: feira de domingo e tapas na Cava Baja"
+   ],
+   "comer": [
+    "Cocido madrileño: cozido de grão-de-bico servido em três etapas",
+    "Bocadillo de calamares: sanduíche de lula frita",
+    "Churros com chocolate: na San Ginés, a qualquer hora"
+   ],
+   "dias": "3 a 4 dias: um para Prado e Retiro, um para centro e Palácio Real, um para Reina Sofía e Malasaña, e um bate-volta a Toledo ou Segóvia.",
+   "base": "Centro (Sol, Huertas, La Latina) ou Malasaña e Chueca para a noite.",
+   "mover": "Metrô do aeroporto (30 min) ou ônibus Exprés; metrô cobre tudo. Trens Avant e AVE para os bate-voltas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Prado e Reina Sofía têm entrada grátis nas últimas duas horas, com fila. Jante depois das 21h e reserve os restaurantes populares no fim de semana.",
+   "wiki": [
+    "Madrid"
+   ]
+  }
+ },
+ {
+  "name": "Toledo",
+  "country": "Espanha",
+  "lat": 39.86,
+  "lon": -4.03,
+  "fh": 1.3,
+  "tags": "c",
+  "hi": [
+   11,
+   14,
+   18,
+   20,
+   25,
+   31,
+   35,
+   34,
+   29,
+   22,
+   15,
+   11
+  ],
+  "rain": [
+   5,
+   5,
+   4,
+   6,
+   6,
+   3,
+   1,
+   1,
+   3,
+   5,
+   6,
+   6
+  ],
+  "blurb": "Cidade das três culturas sobre o Tejo: catedral, sinagogas, El Greco e o mirante do Valle.",
+  "risk": [],
+  "iata": "MAD",
+  "price": 60,
+  "eclipse": [
+   "p",
+   92,
+   0,
+   "10:48",
+   53
+  ],
+  "alias": "toledo",
+  "guide": {
+   "sobre": "Cidade medieval murada num morro cercado pelo rio Tejo, onde conviveram cristãos, judeus e muçulmanos. De dia lota de excursões vindas de Madri; à noite fica silenciosa e muito bonita.",
+   "fazer": [
+    "Catedral Primaz: sacristia com El Greco e o Transparente barroco",
+    "Santa María la Blanca e Sinagoga do Tránsito: herança judaica",
+    "Igreja de Santo Tomé: O Enterro do Conde de Orgaz",
+    "Mirador del Valle: vista clássica da cidade ao pôr do sol",
+    "Alcázar e Puerta de Bisagra: muralhas e museu do Exército"
+   ],
+   "comer": [
+    "Carcamusas: cozido de carne com tomate e ervilhas",
+    "Perdiz estofada: perdiz ensopada à moda toledana",
+    "Mazapán: maçapão de amêndoa da Santo Tomé"
+   ],
+   "dias": "2 dias: um nos monumentos do centro, um para sinagogas, muralha e mirante, com uma noite na cidade.",
+   "base": "Dentro do casco histórico, perto da Plaza de Zocodover.",
+   "mover": "Voo até Madri e trem Avant de Atocha (33 min) ou ônibus de Plaza Elíptica. Na cidade, a pé e escadas rolantes do Recaredo.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Compre a pulseira turística que dá entrada em seis monumentos. Durma uma noite para ver Toledo sem as excursões; leve sapato confortável, é tudo ladeira.",
+   "wiki": [
+    "Toledo (Espanha)"
+   ]
+  }
+ },
+ {
+  "name": "Santiago de Compostela",
+  "country": "Espanha",
+  "lat": 42.88,
+  "lon": -8.54,
+  "fh": 1.7,
+  "tags": "c",
+  "hi": [
+   11,
+   13,
+   15,
+   17,
+   19,
+   23,
+   25,
+   25,
+   23,
+   18,
+   14,
+   12
+  ],
+  "rain": [
+   16,
+   13,
+   12,
+   13,
+   12,
+   6,
+   5,
+   5,
+   8,
+   15,
+   15,
+   16
+  ],
+  "blurb": "Catedral do fim do Caminho, botafumeiro, Mercado de Abastos e frutos do mar baratos.",
+  "risk": [],
+  "iata": "SCQ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   79,
+   0,
+   "10:40",
+   50
+  ],
+  "alias": "santiago compostela santiago de compostela e rias baixas",
+  "guide": {
+   "sobre": "Cidade de pedra granítica onde termina o Caminho de Santiago, com uma catedral românica impressionante e um centro histórico cheio de tavernas. É a porta de entrada para as rías galegas e a Costa da Morte.",
+   "fazer": [
+    "Catedral de Santiago: Pórtico da Glória, telhados e o botafumeiro",
+    "Praza do Obradoiro: chegada dos peregrinos",
+    "Mercado de Abastos: comprar frutos do mar e comer na hora",
+    "Rúa do Franco e Raíña: tapas e vinho galego",
+    "Monte Pedroso e Parque da Alameda: vistas da cidade"
+   ],
+   "comer": [
+    "Polbo á feira: polvo cozido com páprica e azeite",
+    "Pimentos de Padrón: uns picam e outros não",
+    "Torta de Santiago: torta de amêndoa com a cruz em açúcar"
+   ],
+   "dias": "2 a 3 dias: um na catedral e no centro, um no mercado e nos arredores, um bate-volta às rías ou a Fisterra.",
+   "base": "Dentro da zona velha ou perto da Praza de Galicia.",
+   "mover": "Ônibus do aeroporto (20 min); centro a pé. Trem para Pontevedra e Vigo; ônibus ou carro para a costa.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e galego; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Chove muito de outubro a abril: leve guarda-chuva mesmo no verão. O botafumeiro só balança em missas especiais; confira o calendário da catedral.",
+   "wiki": [
+    "Santiago de Compostela"
+   ]
+  }
+ },
+ {
+  "name": "Rías Baixas",
+  "country": "Espanha",
+  "lat": 42.43,
+  "lon": -8.82,
+  "fh": 1.7,
+  "tags": "pn",
+  "hi": [
+   14,
+   15,
+   17,
+   18,
+   20,
+   24,
+   26,
+   26,
+   24,
+   20,
+   16,
+   14
+  ],
+  "rain": [
+   14,
+   12,
+   11,
+   12,
+   10,
+   5,
+   4,
+   4,
+   7,
+   13,
+   14,
+   15
+  ],
+  "blurb": "Ilhas Cíes, vinho albariño em Cambados, Combarro e praias de água fria e transparente.",
+  "risk": [],
+  "iata": "VGO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   81,
+   0,
+   "10:40",
+   51
+  ],
+  "alias": "rias baixas rias bajas sanxenxo cambados pontevedra",
+  "guide": {
+   "sobre": "Litoral do sul da Galícia recortado por rías, com praias de areia branca, vilarejos de pescadores e a região do vinho albariño. As Ilhas Cíes, parque nacional, têm algumas das praias mais bonitas da Espanha.",
+   "fazer": [
+    "Ilhas Cíes: praia de Rodas e trilha ao farol de Monte Faro",
+    "Cambados: rota do albariño e adegas como Martín Códax",
+    "Combarro: hórreos e cruzeiros de pedra à beira-mar",
+    "Pontevedra: centro histórico sem carros",
+    "O Grove e A Toxa: passeio de barco pelos viveiros de mexilhão"
+   ],
+   "comer": [
+    "Mariscada: vieiras, percebes, navalhas e berbigão",
+    "Mexilhões da ría: no vapor ou à vinagrete",
+    "Albariño: vinho branco fresco da região"
+   ],
+   "dias": "3 a 5 dias: um nas Cíes, um em Cambados e O Grove, um em Combarro e Pontevedra, e dias de praia.",
+   "base": "Pontevedra para centro com restaurantes, ou Sanxenxo e Cambados para praia.",
+   "mover": "Voo até Vigo (ou Santiago); carro é o mais prático. Barcos para as Cíes saem de Vigo, Baiona e Cangas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e galego; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "As Ilhas Cíes exigem autorização gratuita da Xunta além da passagem de barco; reserve semanas antes no verão. A água fica em 17 a 19° mesmo em agosto.",
+   "wiki": [
+    "Rías Baixas"
+   ]
+  }
+ },
+ {
+  "name": "Girona",
+  "country": "Espanha",
+  "lat": 41.98,
+  "lon": 2.82,
+  "fh": 0.6,
+  "tags": "c",
+  "hi": [
+   13,
+   14,
+   17,
+   19,
+   22,
+   27,
+   30,
+   29,
+   26,
+   21,
+   16,
+   13
+  ],
+  "rain": [
+   5,
+   5,
+   5,
+   7,
+   7,
+   5,
+   3,
+   5,
+   5,
+   6,
+   6,
+   5
+  ],
+  "blurb": "Bairro judeu, casas coloridas sobre o Onyar, muralhas e restaurantes famosos a 40 min de trem.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 30,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "10:56",
+   54
+  ],
+  "alias": "gerona girona e garrotxa",
+  "guide": {
+   "sobre": "Cidade medieval catalã com um dos bairros judeus mais bem preservados da Europa, muralhas caminháveis e uma cena gastronômica forte. É perto o bastante para um fim de semana sem pressa e serve de base para a Costa Brava.",
+   "fazer": [
+    "Força Vella e Call jueu: vielas medievais e Museu de História dos Judeus",
+    "Catedral: escadaria barroca e a nave gótica mais larga do mundo",
+    "Passeig de la Muralla: volta pelas muralhas com vista dos telhados",
+    "Pont de les Peixateries: casas coloridas sobre o rio Onyar",
+    "Banys Àrabs e Sant Pere de Galligants: românico e banhos medievais"
+   ],
+   "comer": [
+    "Xuixo: doce frito recheado de creme",
+    "Botifarra amb mongetes: linguiça catalã com feijão branco",
+    "Menu de El Celler de Can Roca ou dos bistrôs da Plaça de la Independència"
+   ],
+   "dias": "2 a 3 dias: um na cidade velha, um nas muralhas e museus, um bate-volta a Besalú, Peratallada ou à Costa Brava.",
+   "base": "Barri Vell, perto da catedral, ou Mercadal, perto da estação.",
+   "mover": "Trem Avant ou Rodalies de Barcelona (40 min a 1h20). Cidade a pé; carro para Besalú e a costa.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Catalão e espanhol; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em maio, o festival Temps de Flors enche a cidade de instalações florais: lindo, mas lotado. O Celler de Can Roca exige reserva com meses de antecedência.",
+   "wiki": [
+    "Girona"
+   ]
+  }
+ },
+ {
+  "name": "Garrotxa",
+  "country": "Espanha",
+  "lat": 42.18,
+  "lon": 2.49,
+  "fh": 0.8,
+  "tags": "no",
+  "hi": [
+   11,
+   13,
+   15,
+   17,
+   20,
+   25,
+   28,
+   27,
+   24,
+   19,
+   14,
+   11
+  ],
+  "rain": [
+   5,
+   6,
+   6,
+   9,
+   10,
+   7,
+   5,
+   7,
+   6,
+   7,
+   6,
+   6
+  ],
+  "blurb": "Vulcões adormecidos, Fageda d'en Jordà, Castellfollit de la Roca e a ponte medieval de Besalú.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 30,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "10:56",
+   54
+  ],
+  "alias": "garrotxa olot besalu",
+  "guide": {
+   "sobre": "Comarca de vulcões extintos cobertos de bosque no interior de Girona, com vilarejos de pedra e uma cozinha de produtos locais. É destino de casas rurais, trilhas leves e passeios de balão.",
+   "fazer": [
+    "Vulcão Santa Margarida: trilha até a ermida dentro da cratera",
+    "Fageda d'en Jordà: faial sobre lava, lindo no outono",
+    "Besalú: ponte românica fortificada e bairro judeu",
+    "Castellfollit de la Roca: vilarejo na beira de um penhasco de basalto",
+    "Balão sobre a zona vulcânica: voo ao amanhecer"
+   ],
+   "comer": [
+    "Cuina volcànica: pratos com batata de Olot e fesols de Santa Pau",
+    "Ratafia: licor de ervas e nozes",
+    "Iogurte da Fageda: cooperativa dentro do bosque"
+   ],
+   "dias": "2 a 3 dias: um nos vulcões e na Fageda, um em Besalú e Castellfollit, um de trilha ou balão.",
+   "base": "Olot ou casa rural perto de Santa Pau.",
+   "mover": "Carro desde Barcelona (1h30); ônibus Teisa até Olot. Na região, carro ou bicicleta pela Via Verde.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Catalão e espanhol; inglês limitado.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Outono (fim de outubro e novembro) é a melhor época para as cores da Fageda. Não é permitido sair das trilhas marcadas dentro do parque natural.",
+   "wiki": [
+    "Garrotxa"
+   ]
+  }
+ },
+ {
+  "name": "Tarragona",
+  "country": "Espanha",
+  "lat": 41.12,
+  "lon": 1.25,
+  "fh": 0.5,
+  "tags": "cp",
+  "hi": [
+   14,
+   15,
+   17,
+   19,
+   22,
+   26,
+   29,
+   29,
+   26,
+   22,
+   17,
+   15
+  ],
+  "rain": [
+   4,
+   3,
+   4,
+   5,
+   5,
+   3,
+   1,
+   3,
+   5,
+   5,
+   4,
+   4
+  ],
+  "blurb": "Anfiteatro romano à beira-mar, muralhas, Balcó del Mediterrani e praias da Costa Daurada.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 30,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "10:55",
+   56
+  ],
+  "alias": "tarraco tarragona e delta do ebro",
+  "guide": {
+   "sobre": "Antiga Tarraco, capital romana da Hispânia, com anfiteatro debruçado sobre o Mediterrâneo e um centro medieval em cima das ruínas. Tem praias urbanas e fica a 1h de Barcelona.",
+   "fazer": [
+    "Anfiteatro romano: arena sobre o mar",
+    "Passeig Arqueològic: muralhas romanas",
+    "Catedral e Part Alta: gótico e ruas medievais",
+    "Balcó del Mediterrani e Rambla Nova: passeio até o mar",
+    "Platja del Miracle e Cala Fonda: praias perto do centro"
+   ],
+   "comer": [
+    "Romesco: molho de pimentão, amêndoa e avelã",
+    "Arròs negre: arroz com tinta de lula no Serrallo",
+    "Calçots: cebolinhas na brasa com romesco (jan a mar)"
+   ],
+   "dias": "2 dias: um no circuito romano e na Part Alta, um de praia ou bate-volta a Poblet ou Reus.",
+   "base": "Part Alta ou perto da Rambla Nova.",
+   "mover": "Trem Rodalies ou regional de Barcelona (1h); centro a pé.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Catalão e espanhol; inglês razoável.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em setembro tem Santa Tecla com castells (torres humanas): vale planejar. Compre o ingresso combinado dos monumentos romanos.",
+   "wiki": [
+    "Tarragona"
+   ]
+  }
+ },
+ {
+  "name": "Delta do Ebro",
+  "country": "Espanha",
+  "lat": 40.72,
+  "lon": 0.75,
+  "fh": 0.9,
+  "tags": "npo",
+  "hi": [
+   14,
+   15,
+   17,
+   19,
+   23,
+   27,
+   30,
+   30,
+   27,
+   22,
+   17,
+   14
+  ],
+  "rain": [
+   3,
+   3,
+   3,
+   5,
+   5,
+   3,
+   1,
+   2,
+   5,
+   5,
+   4,
+   4
+  ],
+  "blurb": "Arrozais, flamingos, lagoas e praias desertas no maior delta da Catalunha.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 30,
+  "eclipse": [
+   "p",
+   82,
+   0,
+   "10:55",
+   57
+  ],
+  "alias": "delta del ebro delta de l'ebre deltebre",
+  "guide": {
+   "sobre": "Planície de arrozais, lagoas e praias selvagens onde o Ebro chega ao mar, com milhares de aves. É plano, tranquilo e perfeito para bicicleta e para comer arroz e ostras.",
+   "fazer": [
+    "Bicicleta pelos arrozais: verde em junho, alagados no outono",
+    "Lagoa da Encanyissada e Tancada: flamingos e garças em observatórios",
+    "Platja del Trabucador: faixa de areia entre o mar e a baía",
+    "Ilha de Buda e foz: barco desde Deltebre",
+    "Ostras e mexilhões de L'Ampolla: viveiros com degustação"
+   ],
+   "comer": [
+    "Arròs del Delta: arroz com enguia ou pato",
+    "Ostras da Badia del Fangar: provadas no viveiro",
+    "Llagostins de Sant Carles de la Ràpita"
+   ],
+   "dias": "2 a 3 dias: um de bicicleta e lagoas, um de praias e foz, um de barco e frutos do mar.",
+   "base": "Deltebre ou Sant Carles de la Ràpita.",
+   "mover": "Carro desde Barcelona (2h) ou trem até L'Aldea-Amposta e bicicleta. Na região, bicicleta ou carro.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Catalão e espanhol; inglês limitado.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Leve repelente de maio a setembro: os mosquitos são fortes ao entardecer. Primavera e outono são melhores para aves e para pedalar sem calor.",
+   "wiki": [
+    "Delta do Ebro"
+   ]
+  }
+ },
+ {
+  "name": "Albarracín",
+  "country": "Espanha",
+  "lat": 40.41,
+  "lon": -1.44,
+  "fh": 2.3,
+  "tags": "co",
+  "hi": [
+   8,
+   10,
+   13,
+   15,
+   20,
+   25,
+   29,
+   28,
+   23,
+   17,
+   11,
+   8
+  ],
+  "rain": [
+   4,
+   4,
+   4,
+   6,
+   7,
+   5,
+   3,
+   3,
+   4,
+   5,
+   5,
+   5
+  ],
+  "blurb": "Vilarejo medieval cor-de-rosa pendurado sobre o Guadalaviar, muralhas e pinturas rupestres.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 50,
+  "eclipse": [
+   "p",
+   86,
+   0,
+   "10:52",
+   56
+  ],
+  "alias": "albarracin teruel e albarracin",
+  "guide": {
+   "sobre": "Um dos vilarejos mais bonitos da Espanha, de casas avermelhadas, muralha subindo pela montanha e ruas de pedra sem carros. Em volta há pinhais com pedras de arenito e pinturas rupestres.",
+   "fazer": [
+    "Muralhas: subida até a Torre del Andador",
+    "Centro histórico: Casa de la Julianeta, catedral e Plaza Mayor",
+    "Pinares de Rodeno: trilhas entre pedras vermelhas e pinturas rupestres",
+    "Mirador del Portal de Molina: vista do vilarejo ao entardecer",
+    "Teruel: torres mudéjares e Mausoléu dos Amantes a 40 min"
+   ],
+   "comer": [
+    "Jamón de Teruel: presunto com denominação de origem",
+    "Migas: pão frito com alho e linguiça",
+    "Ternasco de Aragón: cordeiro assado"
+   ],
+   "dias": "2 dias: um no vilarejo e nas muralhas, um nos Pinares de Rodeno ou em Teruel.",
+   "base": "Hospedagem dentro do vilarejo, em casas rurais de pedra.",
+   "mover": "Carro desde Barcelona (4h30) é o melhor; ou trem até Teruel e ônibus (pouca frequência).",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "No inverno faz muito frio e neva às vezes: leve casaco. Nos fins de semana de primavera e outono, reserve: o vilarejo é pequeno.",
+   "wiki": [
+    "Albarracín"
+   ]
+  }
+ },
+ {
+  "name": "Teruel",
+  "country": "Espanha",
+  "lat": 40.34,
+  "lon": -1.11,
+  "fh": 2,
+  "tags": "co",
+  "hi": [
+   10,
+   12,
+   15,
+   17,
+   21,
+   27,
+   31,
+   30,
+   25,
+   19,
+   13,
+   10
+  ],
+  "rain": [
+   3,
+   3,
+   4,
+   6,
+   7,
+   5,
+   3,
+   3,
+   4,
+   5,
+   4,
+   4
+  ],
+  "blurb": "Torres mudéjares de cerâmica, o Mausoléu dos Amantes e o parque de dinossauros Dinópolis.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 50,
+  "eclipse": [
+   "p",
+   85,
+   0,
+   "10:52",
+   56
+  ],
+  "alias": "teruel",
+  "guide": {
+   "sobre": "Pequena capital de província aragonesa com um conjunto mudéjar Patrimônio da Unesco e a lenda dos Amantes de Teruel. Combina bem com Albarracín e com a Sierra de Gúdar.",
+   "fazer": [
+    "Torres mudéjares: San Martín, El Salvador e catedral com teto pintado",
+    "Mausoléu dos Amantes: túmulos de alabastro da lenda",
+    "Escalinata: escadaria neomudéjar até a estação",
+    "Plaza del Torico: centro e aljibes medievais",
+    "Dinópolis: museu e parque de dinossauros"
+   ],
+   "comer": [
+    "Jamón de Teruel: presunto curado no frio da serra",
+    "Trufa negra de Sarrión: no inverno",
+    "Sopa de ajo: sopa de alho com pão e ovo"
+   ],
+   "dias": "2 dias: um no centro mudéjar, um em Albarracín ou no Dinópolis.",
+   "base": "Centro, perto da Plaza del Torico.",
+   "mover": "Carro desde Barcelona (4h) ou trem regional. Centro a pé.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Em fevereiro, as Bodas de Isabel de Segura enchem a cidade de festa medieval. O Dinópolis fecha boa parte do inverno; confira as datas.",
+   "wiki": [
+    "Teruel"
+   ]
+  }
+ },
+ {
+  "name": "Ordesa",
+  "country": "Espanha",
+  "lat": 42.65,
+  "lon": -0.06,
+  "fh": 2.2,
+  "tags": "n",
+  "hi": [
+   7,
+   8,
+   11,
+   13,
+   17,
+   22,
+   25,
+   25,
+   21,
+   16,
+   10,
+   7
+  ],
+  "rain": [
+   8,
+   7,
+   8,
+   11,
+   12,
+   9,
+   6,
+   7,
+   7,
+   9,
+   9,
+   9
+  ],
+  "blurb": "Cânion de Ordesa, Cola de Caballo, Monte Perdido e vilarejos de pedra do Pirineu aragonês.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 50,
+  "eclipse": [
+   "p",
+   77,
+   0,
+   "10:54",
+   55
+  ],
+  "alias": "ordesa monte perdido torla ordesa e huesca",
+  "guide": {
+   "sobre": "Parque nacional no Pirineu aragonês, com um vale glaciar de paredes de calcário, cachoeiras e o maciço do Monte Perdido. Torla e Broto são bases de pedra e ardósia com bons restaurantes de montanha.",
+   "fazer": [
+    "Pradera de Ordesa à Cola de Caballo: trilha clássica de 17 km pelo vale",
+    "Faja de Pelay: trilha alta pela parede do cânion",
+    "Cânion de Añisclo: garganta estreita com poças verdes",
+    "Mirador de Monte Perdido em Fanlo: vista do maciço",
+    "Aínsa: vilarejo medieval com praça porticada"
+   ],
+   "comer": [
+    "Ternasco de Aragón: cordeiro assado",
+    "Migas de pastor: pão frito com toucinho e uvas",
+    "Crespillos: folhas de borragem empanadas e doces"
+   ],
+   "dias": "3 a 4 dias: um na trilha da Cola de Caballo, um em Añisclo, um na Faja de Pelay e meio em Aínsa.",
+   "base": "Torla-Ordesa ou Broto; Aínsa para mais restaurantes.",
+   "mover": "Carro desde Barcelona (4h30). No verão e feriados a estrada para a Pradera fecha e só sobe ônibus desde Torla.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "De julho a meados de outubro, use o ônibus de Torla à Pradera: a estrada fica fechada a carros. Comece cedo e leve água; no inverno várias trilhas exigem equipamento de neve.",
+   "wiki": [
+    "Parque Nacional de Ordesa e Monte Perdido"
+   ]
+  }
+ },
+ {
+  "name": "Huesca",
+  "country": "Espanha",
+  "lat": 42.14,
+  "lon": -0.41,
+  "fh": 1.4,
+  "tags": "cno",
+  "hi": [
+   10,
+   13,
+   16,
+   18,
+   23,
+   28,
+   31,
+   30,
+   26,
+   20,
+   14,
+   10
+  ],
+  "rain": [
+   4,
+   4,
+   4,
+   6,
+   7,
+   5,
+   3,
+   3,
+   4,
+   5,
+   5,
+   5
+  ],
+  "blurb": "Castelo de Loarre, Mallos de Riglos, Alquézar e a Sierra de Guara a partir de uma capital tranquila.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 50,
+  "eclipse": [
+   "p",
+   79,
+   0,
+   "10:54",
+   56
+  ],
+  "alias": "huesca uesca loarre alquezar",
+  "guide": {
+   "sobre": "Pequena capital aragonesa ao pé do Pirineu, com catedral gótica e boa cena de tapas, cercada por alguns dos cenários mais fortes de Aragão. É base para castelos, cânions e paredões de pedra.",
+   "fazer": [
+    "Castelo de Loarre: fortaleza românica sobre a planície",
+    "Mallos de Riglos: paredões vermelhos de 300 m com abutres",
+    "Alquézar: vilarejo e passarelas do rio Vero",
+    "Sierra de Guara: cânions para canyoning e poças",
+    "Catedral de Huesca e San Pedro el Viejo: claustro românico"
+   ],
+   "comer": [
+    "Trenza de Almudévar: trança doce folhada",
+    "Ternasco de Aragón: cordeiro assado",
+    "Vinhos do Somontano: tintos e brancos de Barbastro"
+   ],
+   "dias": "3 dias: um em Huesca e Loarre, um em Riglos, um em Alquézar com as passarelas.",
+   "base": "Centro de Huesca, ou Alquézar para ficar no meio da natureza.",
+   "mover": "Carro desde Barcelona (3h) ou AVE até Saragoça e trem/ônibus. Carro indispensável para os arredores.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "As passarelas de Alquézar e o canyoning da Guara são melhores de maio a outubro; no verão as poças salvam do calor. Loarre abre todos os dias, mas tem horário reduzido no inverno.",
+   "wiki": [
+    "Huesca"
+   ]
+  }
+ },
+ {
+  "name": "Pamplona",
+  "country": "Espanha",
+  "lat": 42.81,
+  "lon": -1.64,
+  "fh": 2,
+  "tags": "c",
+  "hi": [
+   9,
+   11,
+   15,
+   16,
+   20,
+   25,
+   28,
+   28,
+   25,
+   19,
+   13,
+   10
+  ],
+  "rain": [
+   10,
+   9,
+   8,
+   10,
+   9,
+   6,
+   3,
+   4,
+   5,
+   8,
+   10,
+   10
+  ],
+  "blurb": "San Fermín, Casco Viejo com pintxos, Ciudadela e o Caminho de Santiago passando pela cidade.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 60,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "10:54",
+   48
+  ],
+  "alias": "pamplona iruna iruña pamplona e bardenas reales",
+  "guide": {
+   "sobre": "Capital de Navarra, famosa pelos encierros de San Fermín, mas agradável o ano todo pelo Casco Viejo compacto, as muralhas e a comida navarra. É base para os Pirineus de Navarra e para as Bardenas.",
+   "fazer": [
+    "Casco Viejo e Calle Estafeta: percurso do encierro e bares de pintxos",
+    "Plaza del Castillo e Café Iruña: o café de Hemingway",
+    "Muralhas e Ciudadela: fortaleza em forma de estrela e parques",
+    "Catedral de Santa María: claustro gótico",
+    "Olite: castelo-palácio dos reis de Navarra a 40 min"
+   ],
+   "comer": [
+    "Pochas: feijão branco fresco navarro",
+    "Espárragos de Navarra: aspargos brancos",
+    "Chistorra: linguiça fina frita"
+   ],
+   "dias": "2 a 3 dias: um no Casco Viejo e muralhas, um em Olite e vinícolas, um nas Bardenas ou no Pirineu.",
+   "base": "Casco Viejo ou Ensanche, perto da Plaza del Castillo.",
+   "mover": "Trem Alvia direto de Barcelona (cerca de 4h); centro a pé. Carro para Olite e as Bardenas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e basco; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em San Fermín (6 a 14 de julho) os hotéis custam o triplo e esgotam um ano antes; fora disso a cidade é calma e barata. Bares de pintxos fazem concurso em setembro.",
+   "wiki": [
+    "Pamplona"
+   ]
+  }
+ },
+ {
+  "name": "Bardenas Reales",
+  "country": "Espanha",
+  "lat": 42.19,
+  "lon": -1.49,
+  "fh": 1.8,
+  "tags": "no",
+  "hi": [
+   10,
+   13,
+   17,
+   19,
+   24,
+   29,
+   32,
+   31,
+   27,
+   21,
+   14,
+   10
+  ],
+  "rain": [
+   4,
+   4,
+   4,
+   6,
+   6,
+   4,
+   2,
+   2,
+   3,
+   5,
+   5,
+   5
+  ],
+  "blurb": "Deserto de argila em Navarra com o Castildetierra, trilhas de bicicleta e a cidade de Tudela.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 60,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "10:54",
+   56
+  ],
+  "alias": "bardenas bardenas reales tudela",
+  "guide": {
+   "sobre": "Parque natural semidesértico no sul de Navarra, com mesetas, cânions e chaminés de argila que parecem outro planeta. Tudela, ao lado, tem catedral, bairro judeu e a melhor horta da Espanha.",
+   "fazer": [
+    "Castildetierra: chaminé de argila símbolo do parque",
+    "Bardena Blanca: circuito de carro ou bicicleta por pistas de terra",
+    "Pista de los Aviones e El Rallón: mirantes da meseta",
+    "Tudela: catedral, Plaza de los Fueros e casco antigo",
+    "Olite: castelo-palácio e vinícolas a 40 min"
+   ],
+   "comer": [
+    "Menestra de verduras: legumes da horta de Tudela",
+    "Alcachofa de Tudela: alcachofra com denominação de origem",
+    "Cogollos de Tudela: miolo de alface com anchova"
+   ],
+   "dias": "2 dias: um nas Bardenas de manhã e ao pôr do sol, um em Tudela e Olite.",
+   "base": "Tudela, ou Arguedas para dormir na porta do parque.",
+   "mover": "Carro desde Barcelona (3h30) é essencial: dentro do parque só pistas de terra e sem transporte.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "O parque fecha à noite e tem áreas militares interditadas: siga as pistas autorizadas. No verão passa de 38°; vá na primavera ou outono, leve água e combustível.",
+   "wiki": [
+    "Bardenas Reales"
+   ]
+  }
+ },
+ {
+  "name": "Logroño",
+  "country": "Espanha",
+  "lat": 42.47,
+  "lon": -2.45,
+  "fh": 2,
+  "tags": "c",
+  "hi": [
+   10,
+   12,
+   16,
+   18,
+   22,
+   27,
+   30,
+   30,
+   26,
+   19,
+   13,
+   10
+  ],
+  "rain": [
+   6,
+   5,
+   5,
+   7,
+   7,
+   5,
+   3,
+   3,
+   4,
+   6,
+   6,
+   7
+  ],
+  "blurb": "Calle Laurel e seus bares de pintxos, capital do vinho de La Rioja e vinícolas a 20 min.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 60,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "10:53",
+   57
+  ],
+  "alias": "logrono logrono e haro",
+  "guide": {
+   "sobre": "Capital de La Rioja e cidade do Caminho de Santiago, conhecida pela Calle Laurel, onde cada bar tem um pintxo de assinatura. É base fácil para as vinícolas de La Rioja e da Rioja Alavesa.",
+   "fazer": [
+    "Calle Laurel e San Juan: rota de pintxos e crianza em taça",
+    "Concatedral de La Redonda: torres gêmeas barrocas",
+    "Puente de Piedra e Caminho de Santiago: passeio à beira do Ebro",
+    "Bodegas Franco-Españolas e Ontañón: vinícolas dentro da cidade",
+    "San Millán de la Cogolla: mosteiros de Yuso e Suso, berço do espanhol escrito"
+   ],
+   "comer": [
+    "Champis: cogumelos na chapa do Bar Soriano",
+    "Patatas a la riojana: batata com chouriço",
+    "Chuletillas al sarmiento: costeletas de cordeiro na brasa de videira"
+   ],
+   "dias": "2 a 3 dias: um na cidade e na Calle Laurel, um de vinícolas, um em San Millán ou na Rioja Alavesa.",
+   "base": "Centro, perto do Espolón e da Calle Laurel.",
+   "mover": "Trem ou carro desde Barcelona (cerca de 4h); centro a pé. Carro ou tour para as vinícolas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Na semana de San Mateo (setembro) é a festa da vindima, com pisa da uva. Reserve visitas às vinícolas antes; muitas fecham aos domingos e segundas.",
+   "wiki": [
+    "Logroño"
+   ]
+  }
+ },
+ {
+  "name": "Haro",
+  "country": "Espanha",
+  "lat": 42.58,
+  "lon": -2.85,
+  "fh": 1.2,
+  "tags": "co",
+  "hi": [
+   9,
+   11,
+   15,
+   17,
+   21,
+   25,
+   28,
+   28,
+   25,
+   19,
+   13,
+   9
+  ],
+  "rain": [
+   7,
+   6,
+   6,
+   8,
+   8,
+   5,
+   3,
+   3,
+   4,
+   7,
+   7,
+   8
+  ],
+  "blurb": "Bairro da Estação com as grandes vinícolas de La Rioja, Batalha do Vinho e vilarejos de Rioja Alta.",
+  "risk": [],
+  "iata": "BIO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   79,
+   0,
+   "10:53",
+   56
+  ],
+  "alias": "haro rioja alta",
+  "guide": {
+   "sobre": "Pequena cidade que é a capital do vinho de Rioja Alta: em volta da estação de trem ficam sete vinícolas centenárias, uma ao lado da outra. É para quem quer dormir no meio dos vinhedos e visitar adegas a pé.",
+   "fazer": [
+    "Barrio de la Estación: López de Heredia, CVNE, La Rioja Alta e Muga",
+    "Centro de Haro: Plaza de la Paz e bares da Herradura",
+    "Briones: vilarejo murado e Museu Vivanco da cultura do vinho",
+    "Ezcaray: vilarejo de montanha e restaurante Echaurren",
+    "Batalha do Vinho: festa de 29 de junho em que todos se molham de tinto"
+   ],
+   "comer": [
+    "Pimientos rellenos: pimentões recheados com carne",
+    "Caparrones: feijão vermelho com chouriço",
+    "Rioja Reserva: provado na própria adega"
+   ],
+   "dias": "2 a 3 dias: um no Barrio de la Estación, um em Briones e vinícolas próximas, um em Ezcaray ou Laguardia.",
+   "base": "Centro de Haro ou hotel de vinícola em Briones.",
+   "mover": "Voo até Bilbao e 1h10 de carro; há trem regional de Logroño e Bilbao. Vinícolas da estação a pé.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Reserve as visitas às vinícolas centenárias com antecedência e escolha uma com almoço. Quem dirige: tenha um motorista designado, a fiscalização é frequente.",
+   "wiki": [
+    "Haro (La Rioja)"
+   ]
+  }
+ },
+ {
+  "name": "Vitória-Gasteiz",
+  "country": "Espanha",
+  "lat": 42.85,
+  "lon": -2.67,
+  "fh": 1.2,
+  "tags": "co",
+  "hi": [
+   8,
+   10,
+   14,
+   15,
+   19,
+   23,
+   26,
+   26,
+   23,
+   18,
+   12,
+   9
+  ],
+  "rain": [
+   11,
+   10,
+   9,
+   12,
+   11,
+   6,
+   4,
+   5,
+   6,
+   9,
+   11,
+   11
+  ],
+  "blurb": "Capital verde do País Basco: casco medieval, catedral em obras visitável e pintxos sem multidão.",
+  "risk": [],
+  "iata": "BIO",
+  "price": 60,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "10:54",
+   48
+  ],
+  "alias": "vitoria gasteiz vitoria-gasteiz vitoria e rioja alavesa",
+  "guide": {
+   "sobre": "Capital administrativa do País Basco, uma cidade tranquila, verde e pouco turística, com casco medieval em forma de amêndoa. Fica a 45 min da Rioja Alavesa e de Bilbao.",
+   "fazer": [
+    "Catedral de Santa María: visita guiada às obras de restauro",
+    "Casco medieval: Cantón de la Soledad e murais",
+    "Plaza de la Virgen Blanca: centro da cidade",
+    "Anel Verde e Salburua: parque com aves e cervos",
+    "Artium: museu basco de arte contemporânea"
+   ],
+   "comer": [
+    "Pintxos da Calle Cuchillería",
+    "Goxua: sobremesa de creme, pão de ló e caramelo",
+    "Bacalao a la vizcaína: bacalhau com molho de pimentão choricero"
+   ],
+   "dias": "2 dias: um no casco medieval e na catedral, um na Rioja Alavesa ou no Salburua.",
+   "base": "Casco medieval ou Ensanche.",
+   "mover": "Ônibus do aeroporto de Bilbao (1h); cidade a pé, bonde e bicicleta. Carro para a Rioja Alavesa.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e basco; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "A visita à catedral em restauro (que inspirou Ken Follett) precisa de reserva. No começo de agosto são as festas da Virgen Blanca.",
+   "wiki": [
+    "Vitoria-Gasteiz"
+   ]
+  }
+ },
+ {
+  "name": "Rioja Alavesa",
+  "country": "Espanha",
+  "lat": 42.55,
+  "lon": -2.59,
+  "fh": 1.2,
+  "tags": "co",
+  "hi": [
+   9,
+   11,
+   15,
+   17,
+   21,
+   26,
+   29,
+   29,
+   25,
+   19,
+   13,
+   9
+  ],
+  "rain": [
+   7,
+   6,
+   6,
+   8,
+   8,
+   5,
+   3,
+   3,
+   4,
+   7,
+   7,
+   8
+  ],
+  "blurb": "Laguardia murada, vinícolas de arquitetura como Ysios e Marqués de Riscal e vinhedos sem fim.",
+  "risk": [],
+  "iata": "BIO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "10:53",
+   57
+  ],
+  "alias": "rioja alavesa laguardia elciego",
+  "guide": {
+   "sobre": "Região basca do vinho de Rioja, ao pé da Sierra de Cantabria, com vilarejos medievais entre vinhedos e vinícolas de arquitetos famosos. Laguardia, murada e cheia de adegas subterrâneas, é a base.",
+   "fazer": [
+    "Laguardia: vilarejo murado e pórtico policromado de Santa María de los Reyes",
+    "Bodegas Ysios: vinícola de Calatrava com teto ondulado",
+    "Marqués de Riscal: hotel de Frank Gehry em Elciego",
+    "Dólmenes e Poblado de La Hoya: pré-história entre vinhedos",
+    "Labastida e Samaniego: vinícolas familiares e mirantes"
+   ],
+   "comer": [
+    "Chuletillas al sarmiento: cordeiro na brasa de videira",
+    "Patatas a la riojana: batata com chouriço",
+    "Vinho jovem de maceração carbônica: o tinto da região"
+   ],
+   "dias": "2 a 3 dias: um em Laguardia e suas adegas, um nas vinícolas de arquitetura, um em Labastida ou Haro.",
+   "base": "Laguardia ou hotel de vinícola em Elciego.",
+   "mover": "Voo até Bilbao e 1h20 de carro; carro é indispensável entre os vilarejos.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e basco; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Visitas a vinícolas precisam de reserva, sobretudo nos fins de semana. Setembro e outubro, na vindima, são os meses mais bonitos.",
+   "wiki": [
+    "Rioja Alavesa"
+   ]
+  }
+ },
+ {
+  "name": "Baztán",
+  "country": "Espanha",
+  "lat": 43.14,
+  "lon": -1.51,
+  "fh": 1.2,
+  "tags": "no",
+  "hi": [
+   11,
+   12,
+   15,
+   16,
+   19,
+   22,
+   24,
+   25,
+   23,
+   19,
+   14,
+   11
+  ],
+  "rain": [
+   14,
+   12,
+   12,
+   14,
+   13,
+   9,
+   7,
+   8,
+   9,
+   12,
+   14,
+   14
+  ],
+  "blurb": "Vale verde do Pirineu navarro: casarões de pedra, Elizondo, Zugarramurdi e suas cavernas de bruxas.",
+  "risk": [],
+  "iata": "BIO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   74,
+   0,
+   "10:54",
+   46
+  ],
+  "alias": "baztan baztán elizondo zugarramurdi baztan e selva de irati",
+  "guide": {
+   "sobre": "Vale úmido e muito verde no norte de Navarra, colado na França, com vilarejos de casarões brasonados e prados de vacas. É cenário dos romances da Trilogia do Baztán e tem trilhas tranquilas o ano todo.",
+   "fazer": [
+    "Elizondo: casarões sobre o rio e a doceria Malkorra",
+    "Cavernas de Zugarramurdi: caverna das bruxas e museu",
+    "Cavernas de Urdax e mosteiro: grutas de estalactites",
+    "Cachoeira de Xorroxin: trilha curta até a queda d'água",
+    "Señorío de Bertiz: jardim botânico e bosque de faias"
+   ],
+   "comer": [
+    "Txuleta de vaca velha: costela na brasa",
+    "Truchas a la navarra: truta com presunto",
+    "Urrakin egina: chocolate artesanal do Baztán"
+   ],
+   "dias": "2 a 3 dias: um em Elizondo e Xorroxin, um em Zugarramurdi e Urdax, um em Bertiz ou no lado francês (Ainhoa, Espelette).",
+   "base": "Elizondo ou casa rural no vale.",
+   "mover": "Voo até Bilbao (2h de carro) ou Biarritz; carro é indispensável.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e basco; inglês limitado.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Chove muito, mas por isso é tão verde: leve capa. Zugarramurdi lota em agosto; vá cedo. O lado francês fica a 15 min.",
+   "wiki": [
+    "Baztan"
+   ]
+  }
+ },
+ {
+  "name": "Selva de Irati",
+  "country": "Espanha",
+  "lat": 42.98,
+  "lon": -1.13,
+  "fh": 2.4,
+  "tags": "no",
+  "hi": [
+   7,
+   8,
+   11,
+   13,
+   17,
+   21,
+   24,
+   24,
+   21,
+   16,
+   10,
+   7
+  ],
+  "rain": [
+   12,
+   11,
+   11,
+   13,
+   13,
+   9,
+   6,
+   7,
+   8,
+   11,
+   12,
+   12
+  ],
+  "blurb": "Segundo maior faial da Europa, laranja e vermelho no outono, com vilarejos de Ochagavía e Orbaizeta.",
+  "risk": [],
+  "iata": "BCN",
+  "price": 60,
+  "eclipse": [
+   "p",
+   75,
+   0,
+   "10:54",
+   48
+  ],
+  "alias": "irati selva de irati ochagavia",
+  "guide": {
+   "sobre": "Floresta enorme de faias e abetos no Pirineu de Navarra, famosa pelas cores de outono e pelo silêncio. Ochagavía, vilarejo de pedra com ponte medieval, é a porta de entrada.",
+   "fazer": [
+    "Embalse de Irabia: volta de 8 km em volta do lago",
+    "Cascada del Cubo: trilha fácil pelo bosque",
+    "Ochagavía: ponte medieval e casas de pedra",
+    "Fábrica de Armas de Orbaizeta: ruínas no meio da floresta",
+    "Pico Orhi: primeiro 2.000 do Pirineu, com vista para a França"
+   ],
+   "comer": [
+    "Queijo Roncal: queijo de ovelha curado do vale vizinho",
+    "Migas de pastor: pão frito com toucinho",
+    "Cordero en chilindrón: cordeiro com pimentão"
+   ],
+   "dias": "2 a 3 dias: um no lago de Irabia, um na Cascada del Cubo e Orbaizeta, um no Orhi ou no vale de Roncal.",
+   "base": "Ochagavía ou Orbaizeta.",
+   "mover": "Carro desde Barcelona (4h30) ou via Pamplona (1h30). Estacionamentos pagos nas entradas da floresta.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e basco; inglês limitado.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Do fim de outubro ao início de novembro é o auge das cores, e os estacionamentos lotam no fim de semana: vá cedo. No inverno pode haver neve na estrada.",
+   "wiki": [
+    "Selva de Irati"
+   ]
+  }
+ },
+ {
+  "name": "Burgos",
+  "country": "Espanha",
+  "lat": 42.34,
+  "lon": -3.7,
+  "fh": 1.2,
+  "tags": "c",
+  "hi": [
+   7,
+   9,
+   13,
+   14,
+   18,
+   23,
+   27,
+   27,
+   23,
+   16,
+   11,
+   8
+  ],
+  "rain": [
+   9,
+   8,
+   7,
+   10,
+   10,
+   6,
+   3,
+   3,
+   5,
+   8,
+   9,
+   9
+  ],
+  "blurb": "Catedral gótica Patrimônio da Unesco, Cartuja de Miraflores e o sítio pré-histórico de Atapuerca.",
+  "risk": [],
+  "iata": "BIO",
+  "price": 80,
+  "eclipse": [
+   "p",
+   81,
+   0,
+   "10:51",
+   54
+  ],
+  "alias": "burgos burgos e leon",
+  "guide": {
+   "sobre": "Cidade castelhana do Caminho de Santiago com uma das catedrais góticas mais impressionantes da Europa. Tem a melhor morcilla da Espanha e é porta para Atapuerca e o Museu da Evolução Humana.",
+   "fazer": [
+    "Catedral de Burgos: rendilhado gótico e túmulo do Cid",
+    "Museu da Evolução Humana: achados de Atapuerca",
+    "Jazidas de Atapuerca: visita guiada aos sítios pré-históricos",
+    "Cartuja de Miraflores e Monastério de las Huelgas",
+    "Castelo e mirante: vista da catedral"
+   ],
+   "comer": [
+    "Morcilla de Burgos: chouriço de sangue com arroz",
+    "Lechazo asado: cordeiro de leite no forno a lenha",
+    "Queso de Burgos: queijo fresco"
+   ],
+   "dias": "2 dias: um na catedral e no centro, um em Atapuerca e no museu.",
+   "base": "Centro, perto da catedral e do Espolón.",
+   "mover": "Voo até Bilbao e ônibus (1h45), ou trem desde Madri (2h30). Centro a pé.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "O inverno é muito frio (perto de 0° de manhã). As visitas a Atapuerca saem do museu e precisam de reserva.",
+   "wiki": [
+    "Burgos"
+   ]
+  }
+ },
+ {
+  "name": "León",
+  "country": "Espanha",
+  "lat": 42.6,
+  "lon": -5.57,
+  "fh": 1.5,
+  "tags": "c",
+  "hi": [
+   7,
+   10,
+   13,
+   15,
+   19,
+   24,
+   28,
+   27,
+   23,
+   17,
+   11,
+   8
+  ],
+  "rain": [
+   7,
+   6,
+   5,
+   8,
+   8,
+   5,
+   2,
+   2,
+   4,
+   7,
+   8,
+   8
+  ],
+  "blurb": "Catedral com os melhores vitrais da Espanha, Casa Botines de Gaudí e tapas grátis no Barrio Húmedo.",
+  "risk": [],
+  "iata": "LEN",
+  "price": 120,
+  "eclipse": [
+   "p",
+   80,
+   0,
+   "10:49",
+   52
+  ],
+  "alias": "leon",
+  "guide": {
+   "sobre": "Cidade do Caminho de Santiago com uma catedral famosa pelos vitrais, uma basílica românica com afrescos e um bairro de bares onde cada bebida vem com tapa grátis. Compacta e ótima para um fim de semana.",
+   "fazer": [
+    "Catedral de León: quase 1.800 m² de vitrais medievais",
+    "Real Colegiata de San Isidoro: Panteão dos Reis com afrescos românicos",
+    "Casa Botines: prédio de Gaudí no centro",
+    "Barrio Húmedo e Barrio Romántico: tapas grátis com cada vinho",
+    "Hostal de San Marcos e MUSAC: fachada plateresca e arte contemporânea"
+   ],
+   "comer": [
+    "Cecina: carne de vaca curada",
+    "Morcilla de León: chouriço de sangue com cebola",
+    "Cocido maragato: cozido servido ao contrário, carnes primeiro"
+   ],
+   "dias": "2 dias: um na catedral e em San Isidoro, um no centro e San Marcos, com tapas nas duas noites.",
+   "base": "Centro histórico, perto da catedral.",
+   "mover": "Voo direto para León ou AVE desde Madri (2h). Tudo a pé.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Visite a catedral em dia de sol, de manhã, para ver os vitrais acesos. Peça um vinho no Húmedo e escolha a tapa: é grátis.",
+   "wiki": [
+    "León (Espanha)"
+   ]
+  }
+ },
+ {
+  "name": "Segóvia",
+  "country": "Espanha",
+  "lat": 40.95,
+  "lon": -4.12,
+  "fh": 1.3,
+  "tags": "c",
+  "hi": [
+   8,
+   10,
+   14,
+   15,
+   20,
+   25,
+   29,
+   29,
+   24,
+   17,
+   11,
+   8
+  ],
+  "rain": [
+   6,
+   5,
+   4,
+   7,
+   7,
+   4,
+   2,
+   2,
+   3,
+   6,
+   6,
+   6
+  ],
+  "blurb": "Aqueduto romano, Alcázar de conto de fadas, catedral e o leitão assado de Cándido.",
+  "risk": [],
+  "iata": "MAD",
+  "price": 60,
+  "eclipse": [
+   "p",
+   88,
+   0,
+   "10:49",
+   52
+  ],
+  "alias": "segovia segovia e avila",
+  "guide": {
+   "sobre": "Cidade castelhana com um aqueduto romano de 2.000 anos atravessando o centro, um Alcázar que parece castelo da Disney e uma catedral gótica tardia. Fica a 30 min de Madri de trem-bala.",
+   "fazer": [
+    "Aqueduto de Segóvia: 167 arcos sem argamassa",
+    "Alcázar: torre de Juan II e vista para os campos",
+    "Catedral: a última grande catedral gótica da Espanha",
+    "Bairro judeu e muralha: passeio pelo perímetro",
+    "La Granja de San Ildefonso: palácio e fontes a 20 min"
+   ],
+   "comer": [
+    "Cochinillo asado: leitão cortado com prato",
+    "Judiones de La Granja: feijão branco gigante com carnes",
+    "Ponche segoviano: bolo de marzipã e creme"
+   ],
+   "dias": "2 dias: um no aqueduto, catedral e Alcázar, um em La Granja ou na Sierra de Guadarrama.",
+   "base": "Centro histórico, entre a Plaza Mayor e o aqueduto.",
+   "mover": "Voo até Madri e AVE de Chamartín (30 min) mais ônibus urbano; ou ônibus de Moncloa (1h15).",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Durma uma noite para ver o aqueduto iluminado sem excursões. As fontes de La Granja funcionam só em alguns dias de primavera e verão.",
+   "wiki": [
+    "Segóvia"
+   ]
+  }
+ },
+ {
+  "name": "Ávila",
+  "country": "Espanha",
+  "lat": 40.66,
+  "lon": -4.7,
+  "fh": 1.3,
+  "tags": "c",
+  "hi": [
+   7,
+   9,
+   12,
+   14,
+   18,
+   24,
+   28,
+   28,
+   23,
+   16,
+   10,
+   7
+  ],
+  "rain": [
+   6,
+   5,
+   4,
+   7,
+   7,
+   4,
+   2,
+   2,
+   3,
+   6,
+   6,
+   6
+  ],
+  "blurb": "A muralha medieval mais completa da Europa, Santa Teresa e o chuletón de Ávila.",
+  "risk": [],
+  "iata": "MAD",
+  "price": 60,
+  "eclipse": [
+   "p",
+   89,
+   0,
+   "10:49",
+   53
+  ],
+  "alias": "avila",
+  "guide": {
+   "sobre": "Cidade murada a 1.130 m de altitude, com 2,5 km de muralhas românicas caminháveis e 87 torres. Ligada a Santa Teresa, é pequena, fria no inverno e muito tranquila à noite.",
+   "fazer": [
+    "Muralha de Ávila: passeio por cima das muralhas",
+    "Catedral de Ávila: a abside é uma torre da muralha",
+    "Basílica de San Vicente: românico com cenotáfio esculpido",
+    "Convento de Santa Teresa e Mosteiro da Encarnação",
+    "Cuatro Postes: mirante com a cidade inteira murada"
+   ],
+   "comer": [
+    "Chuletón de Ávila: bife de raça avileña",
+    "Judías de El Barco: feijão com chouriço",
+    "Yemas de Santa Teresa: docinhos de gema"
+   ],
+   "dias": "2 dias: um nas muralhas e catedral, um nos conventos ou na Sierra de Gredos.",
+   "base": "Dentro das muralhas.",
+   "mover": "Voo até Madri e trem de Chamartín (1h20 a 1h50) ou ônibus. Tudo a pé.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Suba na muralha ao fim da tarde e veja a iluminação à noite dos Cuatro Postes. Leve agasalho: é uma das capitais mais frias da Espanha.",
+   "wiki": [
+    "Ávila"
+   ]
+  }
+ },
+ {
+  "name": "Valladolid",
+  "country": "Espanha",
+  "lat": 41.65,
+  "lon": -4.72,
+  "fh": 1.3,
+  "tags": "co",
+  "hi": [
+   8,
+   11,
+   15,
+   17,
+   21,
+   26,
+   30,
+   30,
+   25,
+   18,
+   12,
+   9
+  ],
+  "rain": [
+   7,
+   6,
+   4,
+   7,
+   7,
+   4,
+   2,
+   2,
+   3,
+   6,
+   7,
+   7
+  ],
+  "blurb": "Museu Nacional de Escultura, tapas premiadas, casa de Cervantes e vinícolas da Ribera e Rueda.",
+  "risk": [],
+  "iata": "MAD",
+  "price": 60,
+  "eclipse": [
+   "p",
+   84,
+   0,
+   "10:49",
+   53
+  ],
+  "alias": "valladolid pucela valladolid e ribera del duero",
+  "guide": {
+   "sobre": "Antiga capital da corte espanhola, com escultura barroca de primeira e a fama de ter os melhores concursos de tapas do país. É base para as vinícolas de Rueda, Cigales e Ribera del Duero.",
+   "fazer": [
+    "Museu Nacional de Escultura: talhas policromadas no Colégio de San Gregorio",
+    "Plaza Mayor e rota de tapas premiadas",
+    "Casa de Cervantes e Casa de Colón",
+    "Campo Grande: parque com pavões no centro",
+    "Peñafiel: castelo-museu do vinho a 1h"
+   ],
+   "comer": [
+    "Lechazo asado: cordeiro de leite no forno a lenha",
+    "Tapas de concurso: miniaturas de alta cozinha nos bares",
+    "Verdejo de Rueda: vinho branco local"
+   ],
+   "dias": "2 a 3 dias: um no museu e centro, um de tapas e Semana Santa ou parques, um de vinícolas.",
+   "base": "Centro, entre a Plaza Mayor e a catedral.",
+   "mover": "Voo até Madri e AVE de Chamartín (1h). Centro a pé; carro ou tour para as vinícolas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "A Semana Santa de Valladolid tem as procissões com esculturas do museu: vale planejar. Em novembro é o Concurso Nacional de Pinchos.",
+   "wiki": [
+    "Valladolid"
+   ]
+  }
+ },
+ {
+  "name": "Ribera del Duero",
+  "country": "Espanha",
+  "lat": 41.6,
+  "lon": -4.05,
+  "fh": 1.3,
+  "tags": "no",
+  "hi": [
+   8,
+   10,
+   14,
+   16,
+   20,
+   25,
+   29,
+   29,
+   24,
+   18,
+   12,
+   8
+  ],
+  "rain": [
+   7,
+   6,
+   5,
+   7,
+   8,
+   4,
+   2,
+   2,
+   4,
+   6,
+   7,
+   7
+  ],
+  "blurb": "Vinícolas de Vega Sicilia a Protos, castelo de Peñafiel e adegas subterrâneas em Aranda.",
+  "risk": [],
+  "iata": "MAD",
+  "price": 60,
+  "eclipse": [
+   "p",
+   84,
+   0,
+   "10:50",
+   53
+  ],
+  "alias": "ribera del duero penafiel aranda de duero",
+  "guide": {
+   "sobre": "Região de tintos potentes às margens do Duero, entre Peñafiel e Aranda, com vinícolas de arquitetura moderna e quilômetros de adegas medievais escavadas debaixo das cidades. Ótima para enoturismo com cordeiro assado.",
+   "fazer": [
+    "Castelo de Peñafiel: castelo-navio com Museu Provincial do Vinho",
+    "Protos e Pago de Carraovejas: vinícolas com visita e almoço",
+    "Adegas subterrâneas de Aranda de Duero: túneis medievais sob o centro",
+    "Plaza del Coso de Peñafiel: praça medieval de touros",
+    "Mosteiro de Santa María de Valbuena: mosteiro cisterciense entre vinhedos"
+   ],
+   "comer": [
+    "Lechazo asado: cordeiro de leite no forno a lenha",
+    "Morcilla de Burgos: chouriço de sangue com arroz",
+    "Tinto fino de Ribera: provado na adega"
+   ],
+   "dias": "2 a 3 dias: um em Peñafiel e vinícolas próximas, um em Aranda e adegas, um em Valladolid ou Burgos.",
+   "base": "Peñafiel, Aranda de Duero ou hotel de vinícola.",
+   "mover": "Voo até Madri e 2h de carro; carro indispensável entre as vinícolas.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Reserve as vinícolas com antecedência; muitas exigem visita marcada. Combine um motorista ou tour se for provar muito.",
+   "wiki": [
+    "Ribera del Duero"
+   ]
+  }
+ },
+ {
+  "name": "Zamora",
+  "country": "Espanha",
+  "lat": 41.5,
+  "lon": -5.75,
+  "fh": 1.3,
+  "tags": "co",
+  "hi": [
+   9,
+   12,
+   16,
+   18,
+   22,
+   27,
+   31,
+   30,
+   26,
+   19,
+   13,
+   9
+  ],
+  "rain": [
+   6,
+   5,
+   4,
+   6,
+   6,
+   3,
+   1,
+   1,
+   3,
+   6,
+   6,
+   6
+  ],
+  "blurb": "Capital do românico, com 24 igrejas do século XII, catedral de cúpula escamada e o Duero aos pés.",
+  "risk": [],
+  "iata": "MAD",
+  "price": 60,
+  "eclipse": [
+   "p",
+   85,
+   0,
+   "10:48",
+   52
+  ],
+  "alias": "zamora zamora e sanabria",
+  "guide": {
+   "sobre": "Pequena cidade castelhana sobre um penhasco do rio Duero com a maior concentração de igrejas românicas da Europa. É calma, barata e tem uma Semana Santa das mais solenes da Espanha.",
+   "fazer": [
+    "Catedral de Zamora: cúpula bizantina de escamas e tapeçarias flamengas",
+    "Rota do românico: San Pedro y San Ildefonso, La Magdalena, Santiago del Burgo",
+    "Castelo e muralha: vista do Duero",
+    "Ponte de Piedra e aceñas: moinhos medievais na margem",
+    "Modernismo zamorano: fachadas da Calle Santa Clara"
+   ],
+   "comer": [
+    "Arroz a la zamorana: arroz com carne de porco e orelha",
+    "Queso zamorano: queijo de ovelha curado",
+    "Bacalao a la tranca: bacalhau com pimentão e alho"
+   ],
+   "dias": "2 dias: um no românico e catedral, um nas margens do Duero ou bate-volta a Toro.",
+   "base": "Casco antigo, perto da Plaza Mayor.",
+   "mover": "Voo até Madri e AVE (1h30). Centro a pé.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Na Semana Santa as procissões noturnas em silêncio são impressionantes, e os hotéis esgotam. Toro, a 30 min, tem vinícolas e uma colegiata com pórtico policromado.",
+   "wiki": [
+    "Zamora (Espanha)"
+   ]
+  }
+ },
+ {
+  "name": "Sanabria",
+  "country": "Espanha",
+  "lat": 42.12,
+  "lon": -6.72,
+  "fh": 1.4,
+  "tags": "no",
+  "hi": [
+   7,
+   9,
+   12,
+   13,
+   17,
+   22,
+   26,
+   26,
+   22,
+   15,
+   10,
+   7
+  ],
+  "rain": [
+   12,
+   10,
+   9,
+   10,
+   9,
+   5,
+   3,
+   3,
+   6,
+   10,
+   11,
+   12
+  ],
+  "blurb": "Maior lago glaciar da Península, aldeias de pedra e a vila medieval de Puebla de Sanabria.",
+  "risk": [],
+  "iata": "MAD",
+  "price": 60,
+  "eclipse": [
+   "p",
+   83,
+   0,
+   "10:47",
+   52
+  ],
+  "alias": "sanabria lago de sanabria puebla de sanabria",
+  "guide": {
+   "sobre": "Comarca de montanha no noroeste de Zamora com um lago glaciar de águas frias, praias de rio e aldeias de ardósia e pedra. Puebla de Sanabria, com castelo e casas brasonadas, é uma das vilas mais bonitas de Castela.",
+   "fazer": [
+    "Lago de Sanabria: praias de Custa Llago e Los Enanos",
+    "Puebla de Sanabria: castelo dos Condes de Benavente e centro medieval",
+    "Laguna de los Peces e Lagunas de Sanabria: trilha pelos circos glaciares",
+    "San Martín de Castañeda: mosteiro e mirante do lago",
+    "Ribadelago e cascata de Sotillo: aldeias e cachoeira"
+   ],
+   "comer": [
+    "Ternera de Aliste: vitela local na brasa",
+    "Pulpo a la sanabresa: polvo à moda local",
+    "Trucha del Tera: truta do rio"
+   ],
+   "dias": "3 dias: um em Puebla de Sanabria, um no lago, um de trilha às lagoas altas.",
+   "base": "Puebla de Sanabria ou casa rural perto do lago.",
+   "mover": "Voo até Madri e AVE até Sanabria AV (cerca de 1h45) mais táxi; carro ajuda muito.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "A água do lago é fria, mesmo em agosto. No inverno pode nevar nas estradas altas; julho a setembro é a melhor época.",
+   "wiki": [
+    "Lago de Sanabria"
+   ]
+  }
+ },
+ {
+  "name": "Valle del Jerte",
+  "country": "Espanha",
+  "lat": 40.17,
+  "lon": -5.88,
+  "fh": 1.3,
+  "tags": "no",
+  "hi": [
+   11,
+   13,
+   17,
+   19,
+   23,
+   29,
+   33,
+   32,
+   28,
+   21,
+   15,
+   11
+  ],
+  "rain": [
+   8,
+   7,
+   6,
+   8,
+   7,
+   3,
+   1,
+   1,
+   3,
+   8,
+   9,
+   9
+  ],
+  "blurb": "Cerejeiras em flor em março, gargantas com poças naturais e cerejas em junho no norte da Extremadura.",
+  "risk": [],
+  "iata": "MAD",
+  "price": 60,
+  "eclipse": [
+   "p",
+   89,
+   0,
+   "10:48",
+   54
+  ],
+  "alias": "jerte valle del jerte vale do jerte monfrague e valle del jerte",
+  "guide": {
+   "sobre": "Vale de montanha no norte da Extremadura com mais de um milhão de cerejeiras em terraços, que florescem juntas no fim de março. No verão, as gargantas viram piscinas naturais de água fria.",
+   "fazer": [
+    "Garganta de los Infiernos: reserva natural com os Pilones, poças esculpidas na rocha",
+    "Floração das cerejeiras: festa do Cerezo en Flor (fim de março)",
+    "Cascada del Caozo: cachoeira de 25 m",
+    "Cabezuela del Valle e Navaconcejo: vilarejos de pedra e madeira",
+    "Plasencia: catedral dupla e Plaza Mayor a 30 min"
+   ],
+   "comer": [
+    "Cereja picota do Jerte: a cereja sem cabo, em junho e julho",
+    "Migas extremeñas: pão frito com pimentão e toucinho",
+    "Pimentón de la Vera: páprica defumada do vale vizinho"
+   ],
+   "dias": "2 a 3 dias: um de trilha à Garganta de los Infiernos, um pelos vilarejos e cachoeiras, um em Plasencia ou Monfragüe.",
+   "base": "Casa rural no vale (Cabezuela, Jerte) ou Plasencia.",
+   "mover": "Voo até Madri e 2h45 de carro; carro indispensável.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "A floração dura cerca de 10 a 15 dias e muda de ano a ano: acompanhe o site de turismo do vale. Nos Pilones, nade só no verão; no inverno o rio vem forte.",
+   "wiki": [
+    "Valle del Jerte"
+   ]
+  }
+ },
+ {
+  "name": "Monfragüe",
+  "country": "Espanha",
+  "lat": 39.85,
+  "lon": -6.03,
+  "fh": 1.3,
+  "tags": "no",
+  "hi": [
+   12,
+   14,
+   18,
+   20,
+   25,
+   31,
+   34,
+   34,
+   29,
+   22,
+   16,
+   12
+  ],
+  "rain": [
+   7,
+   6,
+   5,
+   7,
+   6,
+   3,
+   1,
+   1,
+   3,
+   7,
+   8,
+   8
+  ],
+  "blurb": "Parque nacional de abutres, águias imperiais e cegonhas-pretas sobre o Tejo, perto de Trujillo.",
+  "risk": [],
+  "iata": "MAD",
+  "price": 60,
+  "eclipse": [
+   "p",
+   91,
+   0,
+   "10:48",
+   55
+  ],
+  "alias": "monfrague",
+  "guide": {
+   "sobre": "Parque nacional de montado e penhascos sobre o rio Tejo, um dos melhores lugares da Europa para ver grandes aves de rapina. Villarreal de San Carlos é a base, e Trujillo e Plasencia ficam a 30 min.",
+   "fazer": [
+    "Salto del Gitano: penhasco com centenas de abutres",
+    "Castelo de Monfragüe: mirante sobre o parque",
+    "Portilla del Tiétar: águias e cegonhas-pretas ao entardecer",
+    "Rota roja de Villarreal: trilha pelo montado",
+    "Trujillo: vila de conquistadores e Plaza Mayor"
+   ],
+   "comer": [
+    "Torta del Casar: queijo de ovelha cremoso",
+    "Jamón ibérico de bellota: da dehesa extremenha",
+    "Cordero a la caldereta: ensopado de cordeiro"
+   ],
+   "dias": "2 dias: um nos mirantes do parque, um em Trujillo ou Plasencia.",
+   "base": "Villarreal de San Carlos, Torrejón el Rubio ou Trujillo.",
+   "mover": "Voo até Madri e 2h30 de carro; carro indispensável.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Leve binóculos e vá cedo ou no fim da tarde, quando as aves voam. Evite julho e agosto: passa de 38°.",
+   "wiki": [
+    "Parque Nacional de Monfragüe"
+   ]
+  }
+ },
+ {
+  "name": "A Coruña",
+  "country": "Espanha",
+  "lat": 43.37,
+  "lon": -8.4,
+  "fh": 1.6,
+  "tags": "cp",
+  "hi": [
+   13,
+   14,
+   15,
+   16,
+   18,
+   20,
+   22,
+   23,
+   22,
+   19,
+   16,
+   14
+  ],
+  "rain": [
+   14,
+   12,
+   11,
+   12,
+   10,
+   6,
+   5,
+   5,
+   7,
+   12,
+   14,
+   15
+  ],
+  "blurb": "Torre de Hércules, galerias envidraçadas da Marina, praia de Riazor e frutos do mar baratos.",
+  "risk": [],
+  "iata": "LCG",
+  "price": 80,
+  "eclipse": [
+   "p",
+   77,
+   0,
+   "10:40",
+   50
+  ],
+  "alias": "coruna la coruna a coruna corunha a coruna e costa da morte",
+  "guide": {
+   "sobre": "Cidade galega à beira do Atlântico com o farol romano mais antigo em funcionamento, praias urbanas e um calçadão de 13 km. Come-se marisco de primeira por preço justo.",
+   "fazer": [
+    "Torre de Hércules: farol romano e parque de esculturas",
+    "Avenida da Marina: galerias envidraçadas brancas",
+    "Praias de Riazor e Orzán: praia urbana e surfe",
+    "Calçadão marítimo: 13 km de bicicleta à beira-mar",
+    "Monte de San Pedro: elevador panorâmico e vista da cidade"
+   ],
+   "comer": [
+    "Polbo á feira: polvo com páprica e azeite",
+    "Percebes e centolla: na rua da Estrela",
+    "Empanada galega: torta de atum ou vieira"
+   ],
+   "dias": "2 a 3 dias: um no centro e na Marina, um na Torre e no calçadão, um bate-volta a Betanzos ou à Costa da Morte.",
+   "base": "Cidade Velha ou Ensanche, perto da praia.",
+   "mover": "Ônibus do aeroporto (25 min); cidade a pé, ônibus e bicicleta. Carro para a costa.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e galego; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "O vento e a chuva mudam rápido; leve casaco mesmo no verão. Em agosto, a cidade faz as Festas de María Pita com shows gratuitos.",
+   "wiki": [
+    "Corunha"
+   ]
+  }
+ },
+ {
+  "name": "Costa da Morte",
+  "country": "Espanha",
+  "lat": 43.05,
+  "lon": -9.15,
+  "fh": 1.7,
+  "tags": "pno",
+  "hi": [
+   13,
+   13,
+   15,
+   16,
+   18,
+   20,
+   22,
+   22,
+   21,
+   19,
+   15,
+   13
+  ],
+  "rain": [
+   15,
+   13,
+   12,
+   13,
+   11,
+   6,
+   5,
+   5,
+   8,
+   13,
+   15,
+   16
+  ],
+  "blurb": "Cabo Fisterra, Muxía, faróis sobre o Atlântico, praias selvagens e a cascata do Ézaro no mar.",
+  "risk": [],
+  "iata": "SCQ",
+  "price": 70,
+  "eclipse": [
+   "p",
+   78,
+   0,
+   "10:39",
+   49
+  ],
+  "alias": "costa da morte costa de la muerte fisterra finisterre muxia",
+  "guide": {
+   "sobre": "Litoral bravo do noroeste da Galícia, batizado pelos naufrágios, com faróis, praias enormes e quase vazias e vilarejos de pescadores. É o fim do mundo dos romanos e destino final de muitos peregrinos.",
+   "fazer": [
+    "Cabo Fisterra: farol e pôr do sol no km 0 do Caminho",
+    "Muxía: santuário da Virxe da Barca sobre as rochas",
+    "Fervenza do Ézaro: cachoeira que cai direto no mar",
+    "Camiño dos Faros: trilha costeira entre Malpica e Fisterra",
+    "Praia de Carnota e Monte Pindo: praia de 7 km e granito rosa"
+   ],
+   "comer": [
+    "Percebes: os mais caros e famosos da Espanha",
+    "Polvo e peixe do dia: nas tavernas do porto",
+    "Queixo do Casar e filloas: crepes galegos"
+   ],
+   "dias": "3 dias: um em Fisterra e Ézaro, um em Muxía e Camariñas, um em trecho do Camiño dos Faros ou Carnota.",
+   "base": "Fisterra, Muxía ou Corcubión.",
+   "mover": "Voo até Santiago e 1h15 de carro; ônibus Monbus chegam a Fisterra e Muxía, mas carro é bem mais prático.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol e galego; inglês limitado.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "O mar é perigoso: não nade fora das praias protegidas. A cascata do Ézaro tem descargas grandes só em alguns horários; confira.",
+   "wiki": [
+    "Costa da Morte"
+   ]
+  }
+ },
+ {
+  "name": "Cabo de Gata",
+  "country": "Espanha",
+  "lat": 36.78,
+  "lon": -2.08,
+  "fh": 1.2,
+  "tags": "pnm",
+  "hi": [
+   17,
+   17,
+   19,
+   21,
+   23,
+   27,
+   30,
+   30,
+   28,
+   24,
+   20,
+   17
+  ],
+  "rain": [
+   3,
+   3,
+   2,
+   3,
+   2,
+   1,
+   0,
+   0,
+   1,
+   3,
+   3,
+   3
+  ],
+  "blurb": "Calas vulcânicas de água transparente, snorkel em posidônia e vilarejos brancos sem prédios.",
+  "risk": [],
+  "iata": "LEI",
+  "price": 70,
+  "eclipse": [
+   "p",
+   96,
+   0,
+   "10:52",
+   57
+  ],
+  "alias": "cabo de gata nijar san jose almeria e cabo de gata",
+  "guide": {
+   "sobre": "Parque natural de origem vulcânica no canto mais seco da Europa, com calas sem construções, água transparente e vilarejos brancos baixinhos. É o melhor snorkel e mergulho fácil do Mediterrâneo espanhol.",
+   "fazer": [
+    "Playa de Mónsul e Los Genoveses: calas com dunas, sem construções",
+    "Cala de San Pedro: só a pé ou de barco desde Las Negras",
+    "Snorkel na Isleta del Moro e Cala del Plomo: pradarias de posidônia",
+    "Arrecife de las Sirenas e farol: mirante vulcânico",
+    "Níjar: vilarejo de cerâmica e tecidos"
+   ],
+   "comer": [
+    "Gurullos: massa caseira com coelho",
+    "Gambas rojas de Garrucha: camarão vermelho na chapa",
+    "Tomate RAF: o tomate mais doce de Almería"
+   ],
+   "dias": "3 a 4 dias: um em Mónsul e Genoveses, um de mergulho ou snorkel, um em San Pedro, um em Níjar ou Almería.",
+   "base": "San José, Las Negras ou Agua Amarga.",
+   "mover": "Voo até Almería e 40 min de carro; carro é indispensável. No verão, ônibus de San José às praias.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 2,
+   "schengen": true,
+   "dica": "Em julho e agosto o acesso de carro a Mónsul e Genoveses é limitado: cheguem cedo ou usem o ônibus. Não há sombra: levem guarda-sol e água.",
+   "wiki": [
+    "Parque Natural de Cabo de Gata-Níjar"
+   ]
+  },
+  "dive": {
+   "temporada": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "nivel": "iniciante a intermediário",
+   "destaques": "Isleta del Moro, Cala de San Pedro, Los Escullos, Arrecife de las Sirenas; posidônia, meros, polvos, cavalas e formações vulcânicas",
+   "agua": 24
+  }
+ },
+ {
+  "name": "Almería",
+  "country": "Espanha",
+  "lat": 36.84,
+  "lon": -2.46,
+  "fh": 1.2,
+  "tags": "cp",
+  "hi": [
+   17,
+   17,
+   19,
+   21,
+   23,
+   27,
+   30,
+   31,
+   28,
+   24,
+   20,
+   17
+  ],
+  "rain": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   1,
+   3,
+   3,
+   3
+  ],
+  "blurb": "Alcazaba árabe, tapas grátis com cada bebida, deserto de Tabernas e praias quentes quase o ano todo.",
+  "risk": [],
+  "iata": "LEI",
+  "price": 70,
+  "eclipse": [
+   "p",
+   96,
+   0,
+   "10:52",
+   57
+  ],
+  "alias": "almeria",
+  "guide": {
+   "sobre": "Cidade andaluza ensolarada com uma enorme fortaleza árabe, um centro tranquilo e a tradição de servir tapa grátis com cada bebida. Perto ficam o deserto de Tabernas, cenário de faroestes, e o Cabo de Gata.",
+   "fazer": [
+    "Alcazaba de Almería: fortaleza árabe com jardins e vista",
+    "Refúgios da Guerra Civil: túneis sob o centro",
+    "Cable Inglés e Paseo Marítimo: passeio à beira-mar",
+    "Desierto de Tabernas: Fort Bravo e cenários de faroeste",
+    "Cabo de Gata: praias de Mónsul e Genoveses a 40 min"
+   ],
+   "comer": [
+    "Tapas grátis: cada bebida vem com tapa à escolha",
+    "Gurullos: massa caseira com coelho",
+    "Gambas rojas de Garrucha: camarão vermelho na chapa"
+   ],
+   "dias": "2 a 3 dias: um na Alcazaba e centro, um em Tabernas, um de praia no Cabo de Gata.",
+   "base": "Centro, perto da Puerta de Purchena ou do Paseo de Almería.",
+   "mover": "Ônibus do aeroporto (20 min); centro a pé. Carro para Tabernas e o Cabo de Gata.",
+   "moeda": "Euro (EUR)",
+   "lingua": "Espanhol; inglês razoável no turismo.",
+   "fuso": 0,
+   "custo": 1,
+   "schengen": true,
+   "dica": "Inverno ameno (17°) faz de Almería um bom destino de sol entre novembro e março. Em Tabernas leve água e chapéu: é deserto mesmo.",
+   "wiki": [
+    "Almeria"
+   ]
+  }
+ }
+]

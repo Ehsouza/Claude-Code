@@ -1,0 +1,194 @@
+{
+ "split": [
+  {
+   "old": "San Sebastián e Bilbao",
+   "primary": "San Sebastián",
+   "parts": [
+    "San Sebastián",
+    "Bilbao"
+   ]
+  },
+  {
+   "old": "Sevilha e Córdoba",
+   "primary": "Sevilha",
+   "parts": [
+    "Sevilha",
+    "Córdoba"
+   ]
+  },
+  {
+   "old": "Cádiz e Jerez",
+   "primary": "Cádiz",
+   "parts": [
+    "Cádiz",
+    "Jerez de la Frontera"
+   ]
+  },
+  {
+   "old": "Madri e Toledo",
+   "primary": "Madri",
+   "parts": [
+    "Madri",
+    "Toledo"
+   ]
+  },
+  {
+   "old": "Santiago de Compostela e Rías Baixas",
+   "primary": "Santiago de Compostela",
+   "parts": [
+    "Santiago de Compostela",
+    "Rías Baixas"
+   ]
+  },
+  {
+   "old": "Girona e Garrotxa",
+   "primary": "Girona",
+   "parts": [
+    "Girona",
+    "Garrotxa"
+   ]
+  },
+  {
+   "old": "Tarragona e Delta do Ebro",
+   "primary": "Tarragona",
+   "parts": [
+    "Tarragona",
+    "Delta do Ebro"
+   ]
+  },
+  {
+   "old": "Teruel e Albarracín",
+   "primary": "Albarracín",
+   "parts": [
+    "Albarracín",
+    "Teruel"
+   ]
+  },
+  {
+   "old": "Ordesa e Huesca",
+   "primary": "Ordesa",
+   "parts": [
+    "Ordesa",
+    "Huesca"
+   ]
+  },
+  {
+   "old": "Pamplona e Bardenas Reales",
+   "primary": "Pamplona",
+   "parts": [
+    "Pamplona",
+    "Bardenas Reales"
+   ]
+  },
+  {
+   "old": "Logroño e Haro",
+   "primary": "Logroño",
+   "parts": [
+    "Logroño",
+    "Haro"
+   ]
+  },
+  {
+   "old": "Vitória e Rioja Alavesa",
+   "primary": "Vitória-Gasteiz",
+   "parts": [
+    "Vitória-Gasteiz",
+    "Rioja Alavesa"
+   ]
+  },
+  {
+   "old": "Baztán e Selva de Irati",
+   "primary": "Baztán",
+   "parts": [
+    "Baztán",
+    "Selva de Irati"
+   ]
+  },
+  {
+   "old": "Burgos e León",
+   "primary": "Burgos",
+   "parts": [
+    "Burgos",
+    "León"
+   ]
+  },
+  {
+   "old": "Segóvia e Ávila",
+   "primary": "Segóvia",
+   "parts": [
+    "Segóvia",
+    "Ávila"
+   ]
+  },
+  {
+   "old": "Valladolid e Ribera del Duero",
+   "primary": "Valladolid",
+   "parts": [
+    "Valladolid",
+    "Ribera del Duero"
+   ]
+  },
+  {
+   "old": "Zamora e Sanabria",
+   "primary": "Zamora",
+   "parts": [
+    "Zamora",
+    "Sanabria"
+   ]
+  },
+  {
+   "old": "Monfragüe e Valle del Jerte",
+   "primary": "Valle del Jerte",
+   "parts": [
+    "Valle del Jerte",
+    "Monfragüe"
+   ]
+  },
+  {
+   "old": "A Coruña e Costa da Morte",
+   "primary": "A Coruña",
+   "parts": [
+    "A Coruña",
+    "Costa da Morte"
+   ]
+  },
+  {
+   "old": "Almería e Cabo de Gata",
+   "primary": "Cabo de Gata",
+   "parts": [
+    "Cabo de Gata",
+    "Almería"
+   ]
+  }
+ ],
+ "keep": [
+  "Málaga e Costa del Sol",
+  "Astúrias e Picos de Europa",
+  "Costa Brava e Illes Medes",
+  "Cabo de Palos e Cartagena",
+  "Priorat e Montsant",
+  "Vall d'Aran e Aigüestortes",
+  "Matarranya e Terra Alta",
+  "Sitges e Penedès",
+  "Berguedà e Pedraforca",
+  "Cerdanya e Vall de Núria",
+  "Tarazona e Moncayo",
+  "Bierzo e Las Médulas",
+  "Sigüenza e Atienza",
+  "Aranjuez e Chinchón",
+  "Almagro e Lagunas de Ruidera",
+  "Cáceres e Trujillo",
+  "Sierra de Francia e Las Hurdes",
+  "Santander e Santillana",
+  "Ribeira Sacra e Lugo",
+  "Rías Altas e Praia das Catedrais",
+  "Ronda e Pueblos Blancos",
+  "Úbeda e Baeza",
+  "Alicante e Costa Blanca",
+  "Peñíscola e Castelló",
+  "Doñana e Huelva",
+  "Nerja e Frigiliana",
+  "Antequera e Caminito del Rey",
+  "Guadix e Gorafe"
+ ]
+}
