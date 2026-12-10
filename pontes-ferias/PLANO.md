@@ -117,3 +117,10 @@ Apps de planejar viagem existem muitos (Wanderlog, TripIt, o "explorar" do Skysc
 - Testar com o dedo de verdade: arrastar as abas no iPhone e tocar nas bolinhas do mapa.
 - O "Baixar estado.json" na aba Plano ficou redundante depois da cópia pública automática: pode sair.
 - O nome **Bora?** foi escolhido. Conferir se ninguém usa a marca antes de abrir ao público.
+
+## Deploy automático (configurado em 10/12/2026)
+
+- Push numa branch `claude/**` que mexe em `pontes-ferias/public/` publica no **site de teste**: https://pontes-ferias--teste-nr8d6w7a.web.app (canal "teste", que se renova a cada deploy).
+- Push na `main` publica no site oficial: https://pontes-ferias.web.app
+- Workflow: `.github/workflows/bora-deploy.yml`. Secret: `FIREBASE_SERVICE_ACCOUNT_PONTES_FERIAS`. Publica só o hosting; as regras do Firestore continuam manuais.
+- O site de teste usa os mesmos dados do Firestore que o oficial.
