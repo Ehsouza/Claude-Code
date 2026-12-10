@@ -24,7 +24,7 @@ Ideia central: para cada ponte do ano, o app mostra quantos dias de folga dá, q
 | **Plano** | O plano de 2027 e 2028 (que destino em que ponte), férias já marcadas, datas ocupadas, orçamento, copiar o plano, "Baixar estado.json". |
 | **Feriados** | Lista dos feriados de Barcelona e da Catalunha. |
 
-Extras: eclipse total de 12/08/2027 (a Espanha está na faixa da totalidade; há uma ponte "Eclipse" com a cobertura e o horário calculados para cada destino), modo claro e escuro, versão para celular com abas embaixo.
+Extras: eclipse total de 2/08/2027 (a Espanha está na faixa da totalidade; há uma ponte "Eclipse" com a cobertura e o horário calculados para cada destino), modo claro e escuro, versão para celular com abas embaixo.
 
 ## 3. Como funciona por dentro (para entender as limitações)
 
