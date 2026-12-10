@@ -1,6 +1,6 @@
 // Bora?: cache simples para abrir sem internet.
 // Página: rede primeiro, cache se offline. Bibliotecas e fontes de CDN: cache primeiro, atualiza em segundo plano.
-const C='bora-v1';
+const C='bora-v2';
 const CDN=/cdnjs\.cloudflare\.com|www\.gstatic\.com\/firebasejs|fonts\.googleapis\.com|fonts\.gstatic\.com/;
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','manifest.webmanifest','icon-192.png']).catch(()=>{})));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
