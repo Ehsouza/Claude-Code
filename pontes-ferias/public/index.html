@@ -913,16 +913,135 @@ a{text-underline-offset:3px}
 .tabs .ti svg{width:22px;height:22px;display:block;margin:0 auto 1px}
 .tsr a svg{width:20px;height:20px;vertical-align:-4px;margin-right:8px}
 @media(max-width:600px){
- .topbar .in{gap:4px 8px;padding-top:10px}
- .brand{order:1}.sync{order:2;margin-left:auto;padding:4px 11px}
- .ctx{order:3;flex:1 1 0;font-size:13px;line-height:24px;min-height:24px;padding-bottom:8px}
- .hbud{order:4;padding:2px 10px;align-self:flex-start}
  #osel{max-width:118px}
  .tabs a[aria-current=page],.tmore.on{border-top-color:var(--acc);color:var(--acc)}
  .cdn{grid-template-columns:minmax(0,1fr) 96px}.cdn::before,.cdn::after{right:96px}.cdc{width:96px}
  .cdn .cdm>b{font-size:28px}.cdc .cdd{font-size:32px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+/* ---- Reimaginação: cabeçalho de uma linha, 4 áreas, linha do ano, ficha da ponte ---- */
+.ctx{display:none!important}
+.topbar .in{padding:0 max(5vw,16px);min-height:62px;flex-wrap:nowrap}
+.topbar .in .tabs{order:2;flex:1;justify-content:center;padding:0;margin:0;max-width:none;gap:2px;overflow:visible;display:flex}
+.topbar .in .tabs a{display:inline-flex;align-items:center;gap:8px;padding:20px 14px 18px;font-size:15px;font-weight:500;color:var(--mut);border-bottom:2px solid transparent}
+.topbar .in .tabs a:hover{color:var(--ink)}
+.topbar .in .tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc)}
+.topbar .in .tabs .ti{display:inline-flex;font-style:normal}.topbar .in .tabs .ti svg{width:19px;height:19px;margin:0}
+.tmore,.tsheet{display:none!important}
+.brand{order:1}.hbud{order:3}.sync{order:4}
+.subnav{padding:18px max(5vw,16px) 0}
+.snin{max-width:1180px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.subnav a{flex:none;padding:7px 15px;border-radius:999px;font-size:14px;font-weight:500;color:var(--mut);text-decoration:none;border:1px solid var(--bd)}
+.subnav a:hover{color:var(--ink);border-color:var(--sub)}
+.subnav a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+/* Ano */
+.anw{padding:clamp(24px,4vw,52px) max(5vw,16px) 96px}
+.anin{max-width:1060px;margin:0 auto}
+.anin .wel{margin-bottom:28px}
+.anh{display:grid;gap:14px}
+.anhy{display:flex;flex-wrap:wrap;align-items:flex-end;gap:4px 24px;margin:0}
+.any{font-family:var(--disp);font-weight:700;font-size:clamp(88px,15vw,176px);line-height:.8;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+.anc{font-family:Geist,system-ui,sans-serif;font-weight:500;font-size:clamp(17px,2vw,21px);letter-spacing:-.01em;color:var(--mut);padding-bottom:.35em;max-width:18ch;line-height:1.25}
+.ans{font-size:17px;color:var(--mut);max-width:62ch}.ans b{color:var(--ink);font-weight:600}
+.anr{margin-top:14px}
+.anrm{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));font-size:12px;color:var(--mut)}
+.anrm span{border-left:1px solid var(--bd);padding:0 0 6px 6px}
+.anrt{position:relative;height:46px;border-radius:12px;background:var(--pan)}
+.anrs{position:absolute;top:9px;bottom:9px;border:0;padding:0;border-radius:6px;background:var(--sub);cursor:pointer;min-width:7px;transition:transform .15s ease-out}
+.anrs:hover,.anrs:focus-visible{transform:scaleY(1.25)}
+.anrs.pl{background:var(--acc)}.anrs.rc{background:var(--sun)}.anrs.rc.pl{background:var(--acc);box-shadow:inset 0 -4px 0 var(--sun)}.anrs.ps{opacity:.35}
+.anrn{position:absolute;top:-5px;bottom:-5px;width:2px;margin-left:-1px;background:var(--warn);border-radius:2px}
+.anrl{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px;font-size:13px;color:var(--mut)}
+.anrl i{display:inline-block;width:12px;height:12px;border-radius:4px;background:var(--sub);margin-right:6px;vertical-align:-1px}
+.anrl i.pl{background:var(--acc)}.anrl i.rc{background:var(--sun)}.anrl i.nw{width:2px;background:var(--warn)}
+.anx{margin-top:34px}
+.anl{margin-top:30px}
+.anm{position:sticky;top:var(--toph,62px);z-index:2;background:var(--bg);font-family:var(--disp);font-weight:700;font-size:22px;letter-spacing:-.02em;margin:26px 0 8px;padding:10px 0 6px}
+.anm::first-letter{text-transform:uppercase}
+.apr{display:grid;grid-template-columns:62px minmax(0,1fr) minmax(0,290px);gap:18px;align-items:center;padding:14px 14px 14px 10px;border-radius:20px;border:1px solid var(--bd);margin-bottom:10px;cursor:pointer;background:var(--bg);transition:border-color .15s ease-out,box-shadow .2s ease-out}
+.apr:hover{border-color:var(--sub);box-shadow:0 8px 24px rgb(19 33 47/.08)}
+.apr.flash{box-shadow:0 0 0 3px var(--sun)}
+.apr.rc{border-color:color-mix(in srgb,var(--sun) 75%,var(--bd))}
+.apr.ps{opacity:.6}
+.apd{text-align:center;line-height:1}
+.apd b{display:block;font-family:var(--disp);font-size:36px;font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.apd span{font-size:14px;color:var(--mut)}
+.apm h3{font-size:20px}
+.apv{color:var(--mut);font-size:14px;margin-top:4px}
+.apk{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.apk span{font-size:13px;line-height:1.3;padding:4px 10px;border-radius:999px;background:var(--pan)}
+.apk .k2{background:var(--tint);color:var(--acc)}
+.apk .k3{background:color-mix(in srgb,var(--warn) 12%,var(--bg));color:var(--warn)}
+.apk .k4{background:color-mix(in srgb,var(--sun) 40%,var(--bg))}
+.apx{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.apdst{flex:1;min-height:96px;border-radius:14px;background:var(--acc) center/cover no-repeat;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 14px;color:#fff}
+.apdst::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgb(0 0 0/0) 25%,rgb(0 0 0/.62))}
+.apdst>*{position:relative}.apdst span{font-size:12px;opacity:.92}.apdst b{font-family:var(--disp);font-size:21px;font-weight:700;line-height:1.1}
+.apsg{display:flex;flex-direction:column;font-size:14px}
+.apsg>span{font-size:12px;color:var(--mut);margin-bottom:2px}
+.apsg b{font-weight:500;display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--bd)}
+.apsg b:last-child{border-bottom:0}
+.apsg em{font-style:normal;font-variant-numeric:tabular-nums;color:var(--acc);font-weight:600}
+.anp{margin-top:26px}.anp summary{cursor:pointer;color:var(--mut);font-weight:500;padding:8px 0}
+.ane{color:var(--mut);padding:20px 0}
+.anf{margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.anf a{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border-radius:18px;background:var(--pan);color:inherit;text-decoration:none;transition:background .15s ease-out}
+.anf a:hover{background:var(--tint)}.anf b{font-weight:600}.anf span{font-size:14px;color:var(--mut)}
+/* ficha da ponte */
+.pnt{border:0;padding:0;margin:auto;width:min(780px,100vw - 24px);max-height:min(92dvh,920px);border-radius:26px;background:var(--bg);color:var(--ink);box-shadow:0 30px 80px rgb(0 0 0/.35);overflow:hidden}
+.pnt::backdrop{background:rgb(12 22 32/.55)}
+.pnt[open]{animation:pnin .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes pnin{from{opacity:0;transform:translateY(16px)}}
+.pnts{padding:22px 24px 26px;display:grid;gap:18px;overflow:auto;max-height:min(92dvh,920px)}
+.pnh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.pnk{color:var(--mut);font-size:15px;margin-bottom:4px}
+.pnh h2{font-size:clamp(30px,5vw,42px)}
+.pnx{flex:none;border:0;background:var(--pan);border-radius:999px;width:42px;height:42px;font-size:24px;line-height:1;color:var(--mut)}
+.pnv{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:-24px;padding-inline:24px}
+.pnv button{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;border:1px solid var(--bd);background:var(--bg);border-radius:16px;padding:10px 14px;min-width:160px}
+.pnv button span{font-size:13px;color:var(--mut)}.pnv em{font-style:normal;font-size:12px;color:var(--warn)}
+.pnv button[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc);background:var(--tint)}
+.pnn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pnn div{background:var(--pan);border-radius:16px;padding:12px 14px}
+.pnn b{display:block;font-family:var(--disp);font-size:32px;font-weight:700;line-height:1.1;letter-spacing:-.03em}
+.pnn span{font-size:13px;color:var(--mut);line-height:1.3;display:block}
+.pnt0{color:var(--mut);max-width:65ch}
+.pnw{color:var(--warn);font-weight:500}
+.pnr{border-radius:16px;padding:14px 16px;background:color-mix(in srgb,var(--sun) 30%,var(--bg))}.pnr p{font-size:14px;margin-top:4px}
+.pnp{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;border-radius:16px;padding:14px 16px;background:var(--tint)}
+.pnp span{color:var(--acc);font-size:13px;font-weight:600;width:100%}.pnp b{font-family:var(--disp);font-size:24px;font-weight:700;flex:1 1 auto}
+.pnp button{border:1px solid color-mix(in srgb,var(--acc) 40%,transparent);background:var(--bg);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500}
+.pnh3{font-size:18px;margin-top:4px}
+.pnd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pdt{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;border:1px solid var(--bd)}
+.pdph{position:relative;aspect-ratio:4/3;border:0;padding:0;background:var(--pan) center/cover no-repeat;cursor:pointer}
+.pds{position:absolute;right:8px;top:8px;background:var(--bg);color:var(--ink);font-weight:700;font-size:13px;border-radius:999px;padding:2px 9px;font-variant-numeric:tabular-nums}
+.pdb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:2px;flex:1}
+.pdb h4{margin:0;font-size:16px;font-weight:600}.pdb p{font-size:13px;color:var(--mut)}
+.pdpl{margin-top:10px;align-self:flex-start;border:1px solid var(--acc);background:transparent;color:var(--acc);border-radius:999px;padding:6px 14px;font-weight:500;font-size:14px}
+.pdpl.on{background:var(--acc);color:var(--on)}
+.pnf{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
+.pnf a,.pnf button{border-radius:999px;padding:10px 16px;font-weight:500;font-size:14px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);text-decoration:none}
+.pnf a:first-child{background:var(--acc);border-color:var(--acc);color:var(--on)}
+@media(max-width:900px){.topbar .in .tabs a{padding-inline:10px}.hbud{display:none}}
+@media(max-width:700px){.apr{grid-template-columns:50px minmax(0,1fr);gap:12px;padding:12px}.apx{grid-column:1/-1}.apx:empty{display:none}.apdst{min-height:130px}
+ .apsg{flex-direction:row;flex-wrap:wrap;gap:6px}.apsg>span{width:100%;margin:0}.apsg b{border:1px solid var(--bd);border-radius:999px;padding:3px 10px;gap:6px}.apsg b:last-child{border-bottom:1px solid var(--bd)}
+ .pnd{grid-template-columns:repeat(2,minmax(0,1fr))}.pnn b{font-size:26px}}
+@media(max-width:600px){
+ .topbar .in{min-height:54px;gap:8px}.sync{margin-left:auto}
+ .topbar .in .tabs{position:fixed;left:0;right:0;bottom:0;justify-content:stretch;gap:0;padding:0 0 env(safe-area-inset-bottom,0px);background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--bd);z-index:30}
+ .topbar .in .tabs a{flex:1;flex-direction:column;gap:3px;padding:9px 2px 8px;font-size:11.5px;border-bottom:0;border-top:2px solid transparent}
+ .topbar .in .tabs a[aria-current=page]{color:var(--acc);border-top-color:var(--acc)}
+ .topbar .in .tabs .ti svg{width:23px;height:23px}
+ main{padding-bottom:70px}
+ .subnav{padding-top:14px}
+ .anw{padding-top:20px}.any{font-size:96px}.anc{max-width:none;padding-bottom:0;font-size:16px}
+ .anrm span{font-size:10px;padding-left:3px}.anrt{height:38px}
+ .pnt{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:24px 24px 0 0;max-height:94dvh}
+ .pnts{padding:18px 16px 28px;max-height:94dvh}.pnv{margin-inline:-16px;padding-inline:16px}
+ .pnt[open]{animation-name:pnup}@keyframes pnup{from{transform:translateY(40px);opacity:.4}}
+}
+@media(prefers-reduced-motion:reduce){.pnt[open]{animation:none}.anrs,.apr{transition:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -930,16 +1049,23 @@ a{text-underline-offset:3px}
 <header class="topbar">
  <div class="in">
   <span class="brand"><a href="#pontes" data-go="pontes">Bora?</a> <button type="button" id="osel" aria-label="Saindo de" title="Saindo de (partida padrão)"></button><select id="ysel" aria-label="Ano"><option value="2027">2027</option><option value="2028">2028</option></select></span>
+ <nav class="tabs" aria-label="Seções"><a href="#ano" data-go="ano"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17h20"/><path d="M3 17c2-6 5-9 9-9s7 3 9 9"/><path d="M7 17v-4.5M12 17V8M17 17v-4.5"/></svg></i><span>Ano</span></a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></i><span>Explorar</span></a><a href="#viagens" data-go="viagens"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M9 11v5M15 11v5"/></svg></i><span>Viagens</span></a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3M9 7h6"/></svg></i><span>Diário</span></a><button type="button" class="tmore" hidden aria-expanded="false" aria-controls="tsheet">Mais</button></nav>
   <a class="ctx" id="hctx" href="#pontes" data-go="pontes"></a>
   <a class="hbud" id="hbud" href="#plano" data-go="plano"></a>
   <button class="sync out" id="sync" type="button" title="Sua conta e grupo"><i></i><span>Entrar</span></button>
  </div>
- <nav class="tabs" aria-label="Seções">
-  <a href="#grupos" data-go="grupos"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="16.5" cy="9" r="2.6"/><path d="M16 14.2c2.4.1 4 1.7 4.5 4.8"/></svg></i>Grupos</a><a href="#pontes" data-go="pontes"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17h20"/><path d="M3 17c2-6 5-9 9-9s7 3 9 9"/><path d="M7 17v-4.5M12 17V8M17 17v-4.5"/></svg></i>Pontes</a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></i>Destinos</a><a href="#viagens" data-go="viagens"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M9 11v5M15 11v5"/></svg></i>Viagens</a><a href="#roteiros" data-go="roteiros"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg></i>Roteiros</a><a href="#claude" data-go="claude"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.3 2.7 6.4 7 7-4.3.6-6.4 2.7-7 7-.6-4.3-2.7-6.4-7-7 4.3-.6 6.4-2.7 7-7z"/><path d="M19 16.5c.2 1.4.9 2.1 2.3 2.3-1.4.2-2.1.9-2.3 2.3-.2-1.4-.9-2.1-2.3-2.3 1.4-.2 2.1-.9 2.3-2.3z"/></svg></i><span class="lg">Recomendado pelo Claude</span><span class="sm">Claude</span></a><a href="#plano" data-go="plano"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></i>Plano</a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3M9 7h6"/></svg></i>Diário</a><a href="#feriados" data-go="feriados"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></i>Feriados</a><button type="button" class="tmore" aria-expanded="false" aria-controls="tsheet"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="18.5" cy="12" r="1.2"/></svg></i>Mais</button>
- </nav>
  <div class="tsheet" id="tsheet" hidden></div>
 </header>
 <main>
+<nav class="subnav" id="subnav" aria-label="Partes desta área" hidden></nav>
+<div data-tab="ano" hidden>
+<section class="anw">
+ <div class="anin">
+  <div class="wel" id="wel" hidden><b>Bem-vindo ao Bora?</b><ol><li><b>Diga de onde são seus feriados</b>: <select id="calsel3" aria-label="Feriados de qual lugar"></select></li><li><b>Escolha uma ponte</b> na linha do ano: feriado + fim de semana + poucos dias de férias.</li><li><b>Veja os destinos</b> que combinam com a época, com clima, voo e preço.</li><li><b>Monte o plano do ano</b> e, depois de viajar, guarde tudo no diário.</li></ol><p class="note">Sem conta, tudo fica salvo só neste aparelho. Entrando com Google, dá para planejar em grupo. <a href="privacidade.html">Privacidade</a></p><div class="welb"><button type="button" class="mapb" data-welok>Entendi</button><button type="button" class="mapb" data-welin hidden>Entrar com Google</button></div></div>
+  <div id="ano"></div>
+ </div>
+</section>
+</div>
 <div data-tab="grupos" hidden>
 <section class="band top">
  <div class="wrap">
@@ -954,7 +1080,6 @@ a{text-underline-offset:3px}
 <div data-tab="pontes">
 <section class="band top">
  <div class="wrap">
-  <div class="wel" id="wel" hidden><b>Bem-vindo ao Bora?</b><ol><li><b>Diga de onde são seus feriados</b>: <select id="calsel3" aria-label="Feriados de qual lugar"></select></li><li><b>Escolha uma ponte</b> no calendário: feriado + fim de semana + poucos dias de férias.</li><li><b>Veja os destinos</b> que combinam com a época, com clima, voo e preço.</li><li><b>Monte o plano do ano</b> e, depois de viajar, guarde tudo no diário.</li></ol><p class="note">Sem conta, tudo fica salvo só neste aparelho. Entrando com Google, dá para planejar em grupo. <a href="privacidade.html">Privacidade</a></p><div class="welb"><button type="button" class="mapb" data-welok>Entendi</button><button type="button" class="mapb" data-welin hidden>Entrar com Google</button></div></div>
   <h1>Pontes de <span class="yr">2027</span> em <span class="calnm">Barcelona</span></h1>
   <p class="calp"><label>Feriados de <select id="calsel" aria-label="Feriados de qual lugar"></select></label></p>
   <p class="lede"><b>Ponte</b> = feriado colado no fim de semana, mais poucos dias de férias para emendar. <span id="ynote"></span>Os <span id="hcount">14</span> feriados de <span class="calnm">Barcelona</span> e quanto cada ponte custa em dias de férias. Toquem numa ponte para ver os detalhes e os destinos.</p>
@@ -1141,6 +1266,7 @@ a{text-underline-offset:3px}
 </div>
 </main>
 <dialog id="acct" class="acd" aria-label="Conta e grupo"><div class="acs0" id="acts"></div></dialog>
+<dialog id="pnt" class="pnt" aria-labelledby="pntt"><div class="pnts" id="pnts"></div></dialog>
 <dialog id="dd" class="ddw" aria-labelledby="ddt"><div class="dds" id="dds"></div></dialog>
 <dialog id="vgd" class="vgd" aria-label="Criar viagem"><div class="vgds" id="vgds"></div></dialog>
 <dialog id="cmpd" class="cmpd" aria-label="Comparar destinos"><div class="cmps" id="cmps"></div></dialog>
@@ -2923,31 +3049,78 @@ $('#copy').addEventListener('click',async()=>{const txt=planText();
 function renderHol(){$('#hol tbody').innerHTML=HOL.map(h=>{const d=P(h[0]),we=d.getDay()%6===0;return`<tr><td class="nw">${fmt(d)}</td><td><b>${esc(h[1])}</b>${h[2]&&h[2]!==h[1]?`<br><span style="color:var(--mut)">${esc(h[2])}</span>`:''}</td><td><span class="pill ${h[3]==='loc'||h[3]==='fx'?'loc':''}">${{loc:'Local Barcelona',cat:'Catalunya',nac:'Nacional',reg:'Regional',fac:'Ponto facultativo',fx:'Feriado de vocês'}[h[3]]||''}</span>${we?' <span class="pill we">cai no fim de semana</span>':''}</td></tr>`}).join('');}
 renderHol();
 
-const TABS=['grupos','pontes','destinos','viagens','roteiros','claude','plano','diario','feriados'];
+const TABS=['ano','grupos','pontes','destinos','viagens','roteiros','claude','plano','diario','feriados'];
 // ordem das abas: fica neste aparelho; segurar uma aba e arrastar muda a ordem
 const TABO=()=>['grupos',...TABO_()];const TABO_=()=>{const o=(st.tabo||[]).filter(t=>TABS.includes(t)&&t!=='grupos');if(o.length&&!o.includes('viagens')){const k=o.indexOf('destinos');o.splice(k<0?1:k+1,0,'viagens')}return[...o,...['diario',...TABS.filter(t=>t!=='grupos')].filter((t,i,a)=>a.indexOf(t)===i&&!o.includes(t))]};
 var TBAR=4;
-function applyTabs(){const n=$('.tabs'),o=TABO();o.forEach((t,i)=>{const a=n.querySelector(`[data-go="${t}"]`);if(a){n.appendChild(a);a.classList.toggle('tx',i>=TBAR)}});n.appendChild(n.querySelector('.tmore'));const cur=(location.hash||'').slice(1).split('?')[0];$('.tmore').classList.toggle('on',o.indexOf(cur)>=TBAR)}
+function applyTabs(){}// as 4 áreas são fixas; a ordem personalizável das 9 abas saiu com a reimaginação
 function moreSheet(open){const sh=$('#tsheet'),b=$('.tmore');if(open===undefined)open=sh.hidden;if(!open){sh.hidden=true;b.setAttribute('aria-expanded','false');return}
  const o=TABO(),N={grupos:'Grupos',pontes:'Pontes',destinos:'Destinos',viagens:'Viagens',roteiros:'Roteiros',claude:'Recomendado pelo Claude',plano:'Plano',diario:'Diário',feriados:'Feriados'};
- const ic=t=>$(`.tabs [data-go="${t}"] .ti`).innerHTML;
+ const ic=t=>{const a=$(`.tabs [data-go="${t}"] .ti`);return a?a.innerHTML:''};
  sh.innerHTML=o.slice(TBAR).map(t=>`<div class="tsr"><a href="#${t}" data-go="${t}" data-sheet>${ic(t)} ${N[t]}</a><button type="button" class="tsup" data-tup="${t}">pôr na barra</button></div>`).join('')+`<p class="tsh">Na barra ficam as ${TBAR} primeiras abas. Para mudar a ordem, segurem uma aba da barra e arrastem.</p>`;
  sh.hidden=false;b.setAttribute('aria-expanded','true')}
 document.addEventListener('click',e=>{if(e.target.closest('.tmore')){moreSheet();return}const u=e.target.closest('[data-tup]');if(u){const o=TABO().filter(t=>t!==u.dataset.tup);o.splice(TBAR-1,0,u.dataset.tup);st.tabo=o;save();applyTabs();moreSheet(true);return}if(!$('#tsheet').hidden&&(e.target.closest('[data-sheet]')||!e.target.closest('#tsheet')))moreSheet(false)});
 applyTabs();
-(()=>{const n=$('.tabs');let tm=null,drag=null,sx=0,sy=0,eat=false;
- n.querySelectorAll('[data-go]').forEach(a=>{a.title='Segure e arraste para mudar a ordem das abas';a.draggable=false});n.addEventListener('dragstart',e=>e.preventDefault());
- const end=()=>{clearTimeout(tm);tm=null;if(drag){drag.classList.remove('tdrag');n.classList.remove('tdragging');st.tabo=[...n.querySelectorAll('[data-go]')].map(a=>a.dataset.go);save();applyTabs();drag=null;eat=true;setTimeout(()=>eat=false,350)}};
- n.addEventListener('pointerdown',e=>{const a=e.target.closest('[data-go]');if(!a)return;sx=e.clientX;sy=e.clientY;clearTimeout(tm);tm=setTimeout(()=>{drag=a;a.classList.add('tdrag');n.classList.add('tdragging');if(navigator.vibrate)navigator.vibrate(15)},450)});
- n.addEventListener('pointermove',e=>{if(!drag){if(tm&&Math.hypot(e.clientX-sx,e.clientY-sy)>8){clearTimeout(tm);tm=null}return}
-  e.preventDefault();const o=document.elementFromPoint(e.clientX,e.clientY),b=o&&o.closest('.tabs [data-go]');if(!b||b===drag)return;const r=b.getBoundingClientRect();n.insertBefore(drag,e.clientX<r.left+r.width/2?b:b.nextSibling)});
- n.addEventListener('touchmove',e=>{if(drag)e.preventDefault()},{passive:false});
- ['pointerup','pointercancel'].forEach(k=>addEventListener(k,end));
- n.addEventListener('contextmenu',e=>{if(e.target.closest('[data-go]'))e.preventDefault()});
- n.addEventListener('click',e=>{if(eat){e.preventDefault();e.stopImmediatePropagation()}},true)})();
-function show(t){if(!TABS.includes(t))t=!(st.tabo||[]).length&&!(st.trips||[]).length?'pontes':TABO_()[0];CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const b=$('.tmore');if(b)b.classList.toggle('on',TABO().indexOf(t)>=TBAR)}
+function show(t){if(!TABS.includes(t))t='ano';CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);if(t==='ano')try{renderAno()}catch(e){}document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);const ar=areaOf(t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===ar?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));subnav(t)}
 var SCR={},CURT=null,HIGN=false;try{history.scrollRestoration='manual'}catch(e){}
 function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0);if(t==='viagens')vgTab();if(t==='destinos')brCenter()}
+
+// ---- Reimaginação: 4 áreas, linha do ano e ficha da ponte ----
+const AREA={ano:['ano','pontes','claude','feriados'],destinos:['destinos'],viagens:['viagens','roteiros','plano'],diario:['diario','grupos']};
+const SUBN={ano:'Linha do ano',pontes:'Calendário',claude:'Datas especiais',feriados:'Feriados',viagens:'Viagens',roteiros:'Roteiros',plano:'Plano e férias',diario:'Diário',grupos:'Grupos'};
+function areaOf(t){return Object.keys(AREA).find(a=>AREA[a].includes(t))||'ano'}
+function subnav(t){const l=AREA[areaOf(t)],n=document.getElementById('subnav');if(!n)return;n.hidden=l.length<2;n.innerHTML=l.length<2?'':`<div class="snin">${l.map(x=>`<a href="#${x}" data-go="${x}"${x===t?' aria-current="page"':''}>${SUBN[x]}</a>`).join('')}</div>`}
+const apRank=(w,v)=>withO(wOrig(w),()=>rank(w,v));
+const apDias=n=>n+(n===1?' dia':' dias');
+function renderAno(){const box=document.getElementById('ano');if(!box)return;
+ const t0=new Date();t0.setHours(0,0,0,0);
+ const yA=new Date(Y,0,1),yB=new Date(Y+1,0,1),sp=yB-yA,pc=d=>Math.max(0,Math.min(100,(d-yA)/sp*100));
+ const recs=RECY();
+ const it=WIN.map(w=>{const pl=st.plan[w.id],k=pl?Math.min(pl.v,w.v.length-1):vi(w),v=w.v[k],s=stats(v);return{w,k,v,s,pl,rec:recs.find(o=>o.w===w.id),cs:conf(v),past:s.b<t0}}).sort((a,b)=>a.s.a-b.s.a);
+ const rows=planRows(),P2=PEOPLE().map(p=>({n:p.nome,used:rows.filter(r=>counts(r,p.id)).reduce((t,r)=>t+r.s.vac,0),b:budOf(p.id)}));
+ const fu=it.filter(x=>!x.past),pa=it.filter(x=>x.past),nPl=fu.filter(x=>x.pl).length,nx=rows.find(r=>r.s.a>=t0),dd=nx?Math.round((nx.s.a-t0)/864e5):0;
+ const lugar=calName();
+ let h=`<header class="anh"><h1 class="anhy"><span class="any">${Y}</span><span class="anc">Pontes e viagens saindo de ${esc(lugar)}</span></h1>
+ <p class="ans"><b>${fu.length} ${fu.length===1?'ponte':'pontes'}</b> pela frente, <b>${nPl} com destino</b>. ${P2.map(p=>`${NP()>1?esc(p.n)+': ':''}${p.used} de ${p.b} dias de férias no plano`).join(' · ')}.</p>
+ <div class="anr"><div class="anrm" aria-hidden="true">${MES.map(m=>`<span>${m}</span>`).join('')}</div><div class="anrt">${it.map(x=>`<button type="button" class="anrs${x.pl?' pl':''}${x.w.rec?' rc':''}${x.past?' ps':''}" style="left:${pc(x.s.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.s.b+864e5))-pc(x.s.a)).toFixed(2)}%" data-apgo="${x.w.id}" aria-label="${esc(x.w.n)}, ${fmt(x.s.a)}"></button>`).join('')}${t0>=yA&&t0<yB?`<i class="anrn" style="left:${pc(t0).toFixed(2)}%"></i>`:''}</div>
+ <p class="anrl"><span><i class="pl"></i>com destino</span><span><i></i>ponte livre</span><span><i class="rc"></i>data especial</span>${t0>=yA&&t0<yB?'<span><i class="nw"></i>hoje</span>':''}</p></div></header>`;
+ if(nx)h+=`<div class="cdn anx"><div class="cdm"><span class="cdk">Próxima viagem</span><b>${esc(nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d))}</b><span>${fmt(nx.s.a)} → ${fmt(nx.s.b)}${nx.ex==null?' · '+esc(nx.w.n):''}</span></div><div class="cdc">${dd===0?'<b class="cdd">Hoje</b><span>bora!</span>':dd===1?'<b class="cdd">Amanhã</b><span>bora!</span>':`<b class="cdd">${dd}</b><span>dias</span>`}</div></div>`;
+ const row=x=>{const sg=!x.pl&&!x.past?apRank(x.w,x.v).out.slice(0,3):[];
+  return`<article class="apr${x.pl?' pl':''}${x.past?' ps':''}${x.w.rec?' rc':''}" id="ap-${x.w.id}" data-apw="${x.w.id}" tabindex="0" role="button" aria-label="${esc(x.w.n)}: abrir a ponte">
+  <div class="apd"><b>${x.s.a.getDate()}</b><span>${MES[x.s.a.getMonth()]}</span></div>
+  <div class="apm"><h3>${esc(x.w.n)}</h3><p class="apv">${esc(x.v[0])} · ${fmt(x.s.a)} → ${fmt(x.s.b)}</p>
+  <p class="apk"><span>${x.s.off} dias livres</span><span class="k2">${x.s.vac?apDias(x.s.vac)+' de férias':'sem gastar férias'}</span>${x.cs.length?'<span class="k3">choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">${esc(x.rec.t)}</span>`:''}</p></div>
+  <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':`<div class="apsg"><span>Melhores destinos agora</span>${sg.map(o=>`<b>${esc(D[o.i][0])}<em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
+ </article>`};
+ h+='<section class="anl" aria-label="Pontes do ano">';let lm=-1;
+ fu.forEach(x=>{const m=x.s.a.getMonth();if(m!==lm){h+=`<h2 class="anm">${x.s.a.toLocaleDateString('pt-BR',{month:'long'})}</h2>`;lm=m}h+=row(x)});
+ if(!fu.length)h+=`<p class="ane">As pontes de ${Y} já passaram. Troquem o ano lá em cima para planejar o próximo.</p>`;
+ if(pa.length)h+=`<details class="anp"><summary>Já passaram (${pa.length})</summary>${pa.map(row).join('')}</details>`;
+ h+=`</section><nav class="anf" aria-label="Mais sobre o ano"><a href="#pontes" data-go="pontes"><b>Calendário do ano</b><span>todos os dias, feriados e pontes</span></a><a href="#feriados" data-go="feriados"><b>Feriados de ${esc(lugar)}</b><span>${HOL.length} no ano, e dá para pôr os da sua cidade</span></a><a href="#claude" data-go="claude"><b>Datas especiais</b><span>eclipse, festas e estações no auge</span></a><a href="#plano" data-go="plano"><b>Plano e férias</b><span>dias de cada um, alertas de preço, agenda</span></a></nav>`;
+ box.innerHTML=h;try{photoObs()}catch(e){}}
+function openPonte(id){if(!WIN.some(w=>w.id===id))return;st.w=id;st.sel=null;save();render();fillPonte();const d=document.getElementById('pnt');if(!d.open)d.showModal();document.getElementById('pnts').scrollTop=0}
+function fillPonte(){const w=win(st.w),k=vi(w),v=w.v[k],s=stats(v),pl=st.plan[w.id],cs=conf(v),rec=RECY().find(o=>o.w===w.id),top=apRank(w,v).out.slice(0,6);
+ document.getElementById('pnts').innerHTML=`<header class="pnh"><div><p class="pnk">${fmt(s.a)} → ${fmt(s.b)}${s.b.getFullYear()>Y?' de '+(Y+1):''}</p><h2 id="pntt">${esc(w.n)}</h2></div><button type="button" class="pnx" data-apx aria-label="Fechar">×</button></header>
+ ${w.v.length>1?`<div class="pnv" role="group" aria-label="Versões da ponte">${w.v.map((x,i)=>{const t=stats(x);return`<button type="button" data-apv="${i}" aria-pressed="${i===k}"><b>${esc(x[0])}</b><span>${fmt(t.a)} → ${fmt(t.b)}</span><span>${t.off} dias · ${t.vac?apDias(t.vac)+' de férias':'sem férias'}</span>${conf(x).length?'<em>choca com datas ocupadas</em>':''}</button>`}).join('')}</div>`:''}
+ <div class="pnn"><div><b>${s.off}</b><span>dias livres seguidos</span></div><div><b>${s.vac}</b><span>${s.vac===1?'dia de férias':'dias de férias'}</span></div><div><b>${s.vac?nf(s.off/s.vac)+'×':'grátis'}</b><span>${s.vac?'dias livres por dia de férias':'não gasta férias'}</span></div></div>
+ ${w.t?`<p class="pnt0">${esc(w.t)}</p>`:''}
+ ${cs.length?`<p class="pnw">Choca com ${cs.map(c=>esc(c.t||'uma data ocupada')).join(', ')}.</p>`:''}
+ ${rec?`<div class="pnr"><b>Recomendado pelo Claude: ${esc(rec.t)}</b><p>${esc(rec.why)}</p></div>`:''}
+ ${pl?`<div class="pnp"><span>No plano</span><b>${esc(vgChain(pl)||pl.d)}</b><button type="button" data-apd="${esc(pl.d)}">Ver destino</button><button type="button" data-aprm>Tirar do plano</button></div>`:''}
+ <h3 class="pnh3">${pl?'Outras ideias para essas datas':'Melhores destinos para essas datas'}</h3>
+ <div class="pnd">${top.map(o=>{const d=D[o.i],inp=inPlanQ(w.id,k,d[0]);return`<article class="pdt"><button type="button" class="pdph" data-ph="${esc(d[0])}" data-apd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}"><span class="pds">${nf(o.sc)}</span></button><div class="pdb"><h4>${esc(d[0])}</h4><p>${esc(ctry(d).join(', '))}</p><p>${o.hi}° · ${hrs(d[4])} h de voo · €${o.pr}</p><button type="button" class="pdpl${inp?' on':''}" data-app="${esc(d[0])}" aria-pressed="${inp}">${inp?'No plano':'Pôr no plano'}</button></div></article>`}).join('')}</div>
+ <div class="pnf"><a href="#destinos" data-go="destinos" data-apclose>Ver todos os destinos</a><button type="button" data-vgnew="ponte">Montar viagem com várias paradas</button><a href="#pontes" data-go="pontes" data-apclose>Ver no calendário</a></div>`;
+ try{photoObs()}catch(e){}}
+document.addEventListener('click',e=>{const T=e.target;
+ const g=T.closest('[data-apgo]');if(g){const el=document.getElementById('ap-'+g.dataset.apgo);if(el){const dt=el.closest('details');if(dt)dt.open=true;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1400)}return}
+ const v=T.closest('[data-apv]');if(v){st.v[st.w]=+v.dataset.apv;save();render();fillPonte();return}
+ const d=T.closest('[data-apd]');if(d){openDest(d.dataset.apd);return}
+ const p=T.closest('[data-app]');if(p){const w=win(st.w);togglePlan(w.id,vi(w),p.dataset.app);fillPonte();return}
+ if(T.closest('[data-aprm]')){delete st.plan[st.w];save();render();fillPonte();return}
+ if(T.closest('[data-apx],[data-apclose]')){const x=document.getElementById('pnt');if(x.open)x.close();return}
+ const r=T.closest('[data-apw]');if(r){openPonte(r.dataset.apw)}});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-apw]')){e.preventDefault();openPonte(e.target.dataset.apw)}});
+document.getElementById('dd').addEventListener('close',()=>{if(document.getElementById('pnt').open)fillPonte()});
 function brCenter(){const c=$('#dbr'),on=c&&c.querySelector('[aria-pressed=true]');if(on)c.scrollLeft=on.offsetLeft-c.offsetLeft-(c.clientWidth-on.offsetWidth)/2}
 addEventListener('popstate',()=>{if(HIGN){HIGN=false;return}const od=[...document.querySelectorAll('dialog')].find(x=>x.open);if(od){od.close();return}if(CURT)SCR[CURT]=scrollY;const t=location.hash.slice(1);show(t);window.scrollTo(0,SCR[CURT]||0)});
 document.querySelectorAll('dialog').forEach(d=>{const o=d.showModal.bind(d);d.showModal=()=>{o();try{history.pushState({dlg:d.id},'',location.href)}catch(e){}};d.addEventListener('close',()=>setTimeout(()=>{if(![...document.querySelectorAll('dialog')].some(x=>x.open)&&history.state&&history.state.dlg===d.id){HIGN=true;history.back()}},0))});
@@ -2975,7 +3148,7 @@ function applyYear(){document.querySelectorAll('.yr').forEach(e=>e.textContent=Y
 const safe=f=>{try{f()}catch(e){console.error('render',f.name||'',e)}};
 function render(){safe(syncMe);safe(mapsDerive);{const m=$('#mbtn');if(m)m.hidden=NP()<2}safe(()=>applyOrig(curOrig()));
  [renderBusy,renderChips,drawRib,renderSel,renderSeen,renderList,drawMap,renderProps,renderRec,renderEcl,renderPlan].forEach(safe);
- if(DIARY_ON)safe(renderDiary);if(CURT==='grupos')try{grRender()}catch(e){}}// a 1ª chamada vem antes de USER existir
+ if(DIARY_ON)safe(renderDiary);if(CURT==='grupos')try{grRender()}catch(e){}if(CURT==='ano')safe(renderAno)}// a 1ª chamada vem antes de USER existir
 $('#ysel').addEventListener('change',e=>setYear(e.target.value));applyYear();
 const setTop=()=>{const t=document.querySelector('.topbar');if(t)document.documentElement.style.setProperty('--toph',(innerWidth<=600?t.offsetHeight:t.offsetHeight)+'px')};setTop();addEventListener('resize',setTop);
 window.NEU={"Maior ilha das Baleares, a 45 minutos de voo de Barcelona. Combina calas de água transparente, vilarejos de pedra na Serra de Tramuntana e uma Palma com catedral gótica sobre o mar.": "Maior ilha das Baleares. Combina calas de água transparente, vilarejos de pedra na Serra de Tramuntana e uma Palma com catedral gótica sobre o mar.", "Capital da França, com museus de primeira linha, arquitetura haussmanniana e bairros com personalidade própria. Dá para ir de TGV direto de Barcelona-Sants, em cerca de 6h30.": "Capital da França, com museus de primeira linha, arquitetura haussmanniana e bairros com personalidade própria. Tem TGV direto para Barcelona, Lyon, Marselha e boa parte da Europa.", "O Louvre fecha às terças e o Orsay às segundas; reserve horário nos dois. Os bilhetes de TGV Barcelona–Paris saem bem mais baratos comprados com meses de antecedência.": "O Louvre fecha às terças e o Orsay às segundas; reserve horário nos dois. Os bilhetes de TGV saem bem mais baratos comprados com meses de antecedência.", "Cidade imperial do Marrocos, aos pés do Atlas, com medina murada e souks labirínticos. A praça Jemaa el-Fna, os riads e o deserto pedregoso de Agafay ficam a poucas horas de voo de Barcelona.": "Cidade imperial do Marrocos, aos pés do Atlas, com medina murada e souks labirínticos, a praça Jemaa el-Fna, os riads e o deserto pedregoso de Agafay.", "Pequeno principado nos Pireneus, a cerca de 3 horas de carro de Barcelona. No inverno é um grande destino de esqui e no verão oferece trilhas, lagos de montanha e compras sem IVA.": "Pequeno principado nos Pireneus, sem aeroporto: chega-se de carro ou ônibus desde Barcelona ou Toulouse. No inverno é um grande destino de esqui e no verão oferece trilhas, lagos de montanha e compras sem IVA.", "Carro próprio é o mais prático desde Barcelona; há ônibus diretos, mas no interior são limitados.": "Carro é o mais prático; há ônibus diretos dos aeroportos de Barcelona e Toulouse, mas no interior são limitados.", "Os estacionamentos de Macarella e Turqueta fecham quando lotam, muitas vezes antes das 10h no verão; chegue cedo ou vá de ônibus de Ciutadella. De Barcelona há ferry noturno que leva o carro.": "Os estacionamentos de Macarella e Turqueta fecham quando lotam, muitas vezes antes das 10h no verão; chegue cedo ou vá de ônibus de Ciutadella. Há ferry noturno de Barcelona que leva o carro.", "Ilha vulcânica das Canárias, com campos de lava, crateras e praias de areia preta e dourada. César Manrique moldou a ilha com obras integradas à paisagem e regras que evitaram prédios altos. Tem sol o ano todo e fica a menos de 3h de voo de Barcelona.": "Ilha vulcânica das Canárias, com campos de lava, crateras e praias de areia preta e dourada. César Manrique moldou a ilha com obras integradas à paisagem e regras que evitaram prédios altos. Tem sol o ano todo.", "Segunda maior ilha do Mediterrâneo, com algumas das águas mais claras da Europa e um interior pastoril cheio de torres nurágicas da Idade do Bronze. Alghero conserva um dialeto catalão, o que dá um laço curioso com Barcelona.": "Segunda maior ilha do Mediterrâneo, com algumas das águas mais claras da Europa e um interior pastoril cheio de torres nurágicas da Idade do Bronze. Alghero ainda fala um dialeto catalão.", "La Pelosa exige reserva online paga no verão e proíbe toalhas sem esteira. Há ferry noturno de Barcelona para Porto Torres, bom para levar o próprio carro.": "La Pelosa exige reserva online paga no verão e proíbe toalhas sem esteira. Há ferries noturnos de Barcelona, Gênova e Civitavecchia, bons para levar o próprio carro.", "Terceira cidade da Espanha, com centro histórico gótico, a arquitetura futurista de Calatrava e praias largas a poucos minutos. É a pátria da paella e fica a 3 h de trem de Barcelona.": "Terceira cidade da Espanha, com centro histórico gótico, a arquitetura futurista de Calatrava e praias largas a poucos minutos. É a pátria da paella.", "Metrô, tram e bicicleta Valenbisi; trem Euromed ou Iryo desde Barcelona em cerca de 3 h.": "Metrô, tram e bicicleta Valenbisi; trens rápidos para Madri (1h50) e Barcelona (3 h).", "De Barcelona o trem costuma ser melhor que o avião. Las Fallas (15 a 19 de março) são espetaculares mas lotadas e barulhentas.": "Saindo de Madri ou Barcelona, o trem costuma ser melhor que o avião. Las Fallas (15 a 19 de março) são espetaculares mas lotadas e barulhentas.", "Carro desde Barcelona (cerca de 4 h); no verão o acesso à Pradera de Ordesa é só por ônibus desde Torla.": "Carro é o mais prático; no verão o acesso à Pradera de Ordesa é só por ônibus desde Torla.", "Metrô e tram; a pé no centro; TGV desde Barcelona em 5 h.": "Metrô e tram; a pé no centro; TGV para Paris (2 h), Marselha e Barcelona.", "TGV desde Barcelona; trens regionais entre as cidades; carro para o Luberon.": "TGV até Avignon ou Marselha; trens regionais entre as cidades; carro para o Luberon.", "Não há voo direto de Barcelona para Podgorica: costuma ter conexão em Viena ou Belgrado, ou voe para Dubrovnik e alugue carro. De novembro a abril há neve e o rafting para.": "Podgorica tem poucos voos diretos: costuma ter conexão em Viena ou Belgrado, ou voe para Dubrovnik e alugue carro. De novembro a abril há neve e o rafting para.", "Em julho e agosto chegue a Lindos de manhã cedo: a subida à acrópole é sem sombra e lota de excursões. Voos diretos de Barcelona são sazonais; fora do verão há conexão em Atenas.": "Em julho e agosto chegue a Lindos de manhã cedo: a subida à acrópole é sem sombra e lota de excursões. Muitos voos diretos são só de verão; fora dele há conexão em Atenas.", "Carro desde Barcelona (1h45 pela AP-7); os barcos saem do porto de L'Estartit.": "Carro pela AP-7; os barcos saem do porto de L'Estartit.", "La Molina e Masella formam o domínio Alp 2500, na Cerdanya, a apenas 2h de Barcelona. Não é destino para uma semana, e sim o bate e volta ou fim de semana barato: com Andorra a 3h, vale mais pela proximidade que pela neve.": "La Molina e Masella formam o domínio Alp 2500, na Cerdanya, a 2h de Barcelona. Não é destino para uma semana, e sim o bate e volta ou fim de semana barato de quem mora perto: vale mais pela proximidade que pela neve.", "Trem R3 de Barcelona: dá para ir sem carro e descer direto na estação": "Trem R3 desde Barcelona: dá para ir sem carro e descer direto na estação", "Puigcerdà ou Alp, ou volte no mesmo dia para Barcelona.": "Puigcerdà ou Alp; de Barcelona dá para ir e voltar no mesmo dia.", "O lado francês dos Pireneus tem estações médias, baratas e cheias de vida local, a cerca de 5h de Barcelona pelo túnel de Vielha. O Grand Tourmalet é o maior domínio da vertente francesa e dá acesso ao Pic du Midi, um observatório com fora de pista mítico.": "O lado francês dos Pireneus tem estações médias, baratas e cheias de vida local; os aeroportos mais perto são Lourdes, Pau e Toulouse. O Grand Tourmalet é o maior domínio da vertente francesa e dá acesso ao Pic du Midi, um observatório com fora de pista mítico.", "Font-Romeu fica num planalto da Cerdanya francesa com mais de 300 dias de sol por ano e foi centro de treinamento de altitude para os Jogos de 1968. Les Angles, no vizinho Capcir, tem pistas no bosque e um lago congelado, e as duas ficam a menos de 3h de Barcelona.": "Font-Romeu fica num planalto da Cerdanya francesa com mais de 300 dias de sol por ano e foi centro de treinamento de altitude para os Jogos de 1968. Les Angles, no vizinho Capcir, tem pistas no bosque e um lago congelado; os aeroportos mais perto são Perpignan e Barcelona.", "2 a 3 dias: 1 ou 2 em Font-Romeu e 1 em Les Angles, saindo de Barcelona na sexta.": "2 a 3 dias: 1 ou 2 em Font-Romeu e 1 em Les Angles.", "Carro desde Barcelona (4 h); dentro do parque só entram táxis 4x4 oficiais de Boí e Espot.": "Carro é o mais prático; dentro do parque só entram táxis 4x4 oficiais de Boí e Espot.", "Carro desde Barcelona (2h30); não há transporte público útil.": "Carro é essencial; não há transporte público útil.", "O Berguedà é o pré-Pirineu a 1h30 de Barcelona, dominado pela dupla agulha do Pedraforca. Tem gargantas, nascentes como as Fonts del Llobregat, vilas de montanha e um patrimônio industrial curioso, quase só frequentado por catalães.": "O Berguedà é o pré-Pirineu catalão, dominado pela dupla agulha do Pedraforca. Tem gargantas, nascentes como as Fonts del Llobregat, vilas de montanha e um patrimônio industrial curioso, quase só frequentado por catalães.", "Carro desde Barcelona (1h30); ônibus só até Berga.": "Carro é o mais prático; ônibus só até Berga.", "Não há voo direto de Barcelona: combinem com a Madeira e façam a ida de ferry e a volta de avião. A melhor época vai de junho a outubro, com a água a 22 a 23°.": "Quase não há voos diretos de fora de Portugal: combinem com a Madeira e façam a ida de ferry e a volta de avião. A melhor época vai de junho a outubro, com a água a 22 a 23°.", "AVE ou Ouigo desde Barcelona (1h30); a pé, bonde e bicicleta na cidade.": "AVE ou Ouigo para Madri e Barcelona (1h30 cada); a pé, bonde e bicicleta na cidade.", "Carro desde Barcelona (3h30) ou via Saragoça.": "Carro, ou trem até Saragoça e ônibus.", "Carro desde Barcelona (4h30) via Saragoça.": "Carro é o mais prático; trem e ônibus via Saragoça ou Madri.", "Trem regional de Madri (1h30) ou carro desde Barcelona (4h30); carro para os pueblos.": "Trem regional de Madri (1h30); carro para os pueblos.", "TGV ou carro de Barcelona (4h30); metrô e ônibus na cidade; ônibus até Luminy para as trilhas e barcos do Vieux-Port.": "Metrô e ônibus na cidade; ônibus até Luminy para as trilhas e barcos do Vieux-Port.", "Carro de Barcelona (5h30) ou trem via San Sebastián e Hendaye; ônibus Txik Txak entre as cidades da costa.": "Aeroporto de Biarritz ou trem via San Sebastián e Hendaye; ônibus Txik Txak entre as cidades da costa.", "Carro de Barcelona (5 h) é o mais prático; trem até Lourdes via Toulouse; carro para os vales.": "Aeroporto de Lourdes-Tarbes ou trem até Lourdes via Toulouse; carro para os vales.", "Carro de Barcelona (4 h) ou trem via Toulouse (1 h de Toulouse a Albi); carro para Cordes.": "Trem via Toulouse (1 h de Toulouse a Albi); carro para Cordes.", "Carro de Barcelona (3h30) ou trem via Montpellier; carro ou ônibus para o Pont du Gard.": "Trem via Montpellier ou Avignon; carro ou ônibus para o Pont du Gard.", "Carro de Barcelona (4 h) ou trem até Arles; carro para as Alpilles.": "Trem até Arles; carro para as Alpilles.", "Carro de Barcelona (5 h) ou voo a Bordeaux; carro é essencial.": "Voo a Brive, Toulouse ou Bordeaux; carro é essencial.", "Carro de Barcelona (4h30); carro é essencial.": "Carro é essencial.", "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Se não houver voo direto, voem a Dublin, que tem muitos voos de Barcelona, e sigam de ônibus ou trem.": "Europeus e brasileiros precisam da ETA britânica (autorização eletrônica, pedida pelo app UK ETA) antes de embarcar. Se não houver voo direto, voem a Dublin, que tem muitos voos, e sigam de ônibus ou trem.", "Etihad voa direto de Barcelona. Na mesquita, roupas longas e véu para mulheres (emprestam na entrada); reserve horário online.": "Na mesquita, roupas longas e véu para mulheres (emprestam na entrada); reserve horário online.", "Trem ou carro de Barcelona via Marselha (5h30); barcos TLV saindo da Tour Fondue em Giens.": "Trem até Toulon ou Hyères; barcos TLV saindo da Tour Fondue em Giens.", "Carro de Barcelona (4 h pela autoestrada A75); carro é essencial.": "Carro é essencial (autoestrada A75).", "Há poucos voos diretos de Barcelona: em geral a conexão é via Madri ou Tenerife Norte. Façam a astronomia em noite sem lua, com guia certificado Starlight.": "Há poucos voos diretos de fora da Espanha: em geral a conexão é via Madri ou Tenerife Norte. Façam a astronomia em noite sem lua, com guia certificado Starlight.", "Voo até Sevilha e AVE até Córdoba (45 min); também há AVE direto de Barcelona (cerca de 4h30). Ônibus turístico para Medina Azahara.": "Voo até Sevilha ou Málaga e AVE até Córdoba (45 min); há AVE direto de Madri (1h45). Ônibus turístico para Medina Azahara.", "Trem Avant ou Rodalies de Barcelona (40 min a 1h20). Cidade a pé; carro para Besalú e a costa.": "Aeroporto próprio ou trem desde Barcelona (40 min). Cidade a pé; carro para Besalú e a costa.", "Carro desde Barcelona (1h30); ônibus Teisa até Olot. Na região, carro ou bicicleta pela Via Verde.": "Ônibus Teisa até Olot. Na região, carro ou bicicleta pela Via Verde.", "Antiga Tarraco, capital romana da Hispânia, com anfiteatro debruçado sobre o Mediterrâneo e um centro medieval em cima das ruínas. Tem praias urbanas e fica a 1h de Barcelona.": "Antiga Tarraco, capital romana da Hispânia, com anfiteatro debruçado sobre o Mediterrâneo e um centro medieval em cima das ruínas. Tem praias urbanas.", "Trem Rodalies ou regional de Barcelona (1h); centro a pé.": "Trem desde Barcelona (1h) ou AVE até Camp de Tarragona; centro a pé.", "Carro desde Barcelona (2h) ou trem até L'Aldea-Amposta e bicicleta. Na região, bicicleta ou carro.": "Trem até L'Aldea-Amposta e bicicleta. Na região, bicicleta ou carro.", "Carro desde Barcelona (4h30) é o melhor; ou trem até Teruel e ônibus (pouca frequência).": "Carro é o melhor; ou trem até Teruel e ônibus (pouca frequência).", "Carro desde Barcelona (4h) ou trem regional. Centro a pé.": "Carro ou trem regional. Centro a pé.", "Carro desde Barcelona (4h30). No verão e feriados a estrada para a Pradera fecha e só sobe ônibus desde Torla.": "Carro é o mais prático. No verão e feriados a estrada para a Pradera fecha e só sobe ônibus desde Torla.", "Carro desde Barcelona (3h) ou AVE até Saragoça e trem/ônibus. Carro indispensável para os arredores.": "AVE até Saragoça e trem ou ônibus. Carro indispensável para os arredores.", "Trem Alvia direto de Barcelona (cerca de 4h); centro a pé. Carro para Olite e as Bardenas.": "Aeroporto próprio ou trem Alvia de Madri e Barcelona; centro a pé. Carro para Olite e as Bardenas.", "Carro desde Barcelona (3h30) é essencial: dentro do parque só pistas de terra e sem transporte.": "Carro é essencial: dentro do parque só pistas de terra e sem transporte.", "Trem ou carro desde Barcelona (cerca de 4h); centro a pé. Carro ou tour para as vinícolas.": "Trem desde Madri ou Barcelona; centro a pé. Carro ou tour para as vinícolas.", "Carro desde Barcelona (4h30) ou via Pamplona (1h30). Estacionamentos pagos nas entradas da floresta.": "Carro via Pamplona (1h30). Estacionamentos pagos nas entradas da floresta.", "Collioure é uma vila de pescadores catalã com igreja-farol, castelo real e casas coloridas à beira d'água que encantaram Matisse e Derain. Fica a 2h de Barcelona, entre vinhedos em terraços e enseadas da Côte Vermeille.": "Collioure é uma vila de pescadores catalã com igreja-farol, castelo real e casas coloridas à beira d'água que encantaram Matisse e Derain, entre vinhedos em terraços e enseadas da Côte Vermeille.", "Trem de Barcelona a Portbou ou Cerbère e TER até Collioure (2h a 2h30); ou carro (2h). A pé na vila.": "TER desde Perpignan (25 min) ou trem até Portbou ou Cerbère. A pé na vila.", "TGV/AVE de Barcelona (1h20) ou carro (2h); a pé no centro e trem regional para a costa.": "TGV/AVE para Barcelona e Paris; a pé no centro e trem regional para a costa.", "Trem de Barcelona (3h, direto); bonde e a pé na cidade; bonde e ônibus até as praias.": "TGV para Paris e Barcelona; bonde e a pé na cidade; bonde e ônibus até as praias.", "Trem de Barcelona a Montpellier, Nîmes ou Arles e carro alugado; há ônibus de Arles a Saintes-Maries, mas carro ou bicicleta é bem melhor.": "Trem até Montpellier, Nîmes ou Arles e carro alugado; há ônibus de Arles a Saintes-Maries, mas carro ou bicicleta é bem melhor.", "Carro de Barcelona (3h) ou trem via Narbonne (3h30); a pé entre a Cité e a cidade baixa (20 min). Carro para os castelos.": "Aeroporto próprio ou trem via Narbonne ou Toulouse; a pé entre a Cité e a cidade baixa (20 min). Carro para os castelos.", "Carro de Barcelona (4h) ou trem via Montpellier ou Nîmes; a pé dentro das muralhas.": "TGV direto de Paris (2h40); a pé dentro das muralhas.", "Carro de Barcelona (4h) ou trem até Avignon e carro alugado; sem carro não dá.": "Trem até Avignon e carro alugado; sem carro não dá.", "Boston é a cidade mais antiga e europeia dos EUA, com bairros de tijolinho, universidades famosas e a história da independência para fazer a pé. Tem voo direto de Barcelona no verão e é boa porta para a Nova Inglaterra.": "Boston é a cidade mais antiga e europeia dos EUA, com bairros de tijolinho, universidades famosas e a história da independência para fazer a pé. É boa porta para a Nova Inglaterra.", "A pé no centro e bonde; táxi do aeroporto em 20 min. Voos de Barcelona com conexão em Viena, Istambul ou Zagreb.": "A pé no centro e bonde; táxi do aeroporto em 20 min. Muitos voos têm conexão em Viena, Istambul ou Zagreb.", "De Barcelona, voar a Rennes ou Nantes e pegar o ferry de Saint-Malo evita passar pelo Reino Unido. Chequem a tabela de marés antes de qualquer caminhada na areia.": "Voar a Rennes ou Nantes e pegar o ferry de Saint-Malo evita passar pelo Reino Unido. Chequem a tabela de marés antes de qualquer caminhada na areia.", "Três horas de carro desde Barcelona: esqui no inverno, trilhas e lagos no verão.": "Principado nos Pireneus: esqui no inverno, trilhas e lagos no verão.", "Reserva marinha das Illes Medes com meros enormes e calas de snorkel a 1h45 de carro de Barcelona.": "Reserva marinha das Illes Medes com meros enormes e calas de snorkel.", "A neve mais perto de Barcelona: duas estações ligadas pela Tosa d'Alp, ótimas para um bate e volta.": "Duas estações da Cerdanya ligadas pela Tosa d'Alp, ótimas para um bate e volta de quem mora perto.", "Esqui ao sol da Cerdanya francesa, a menos de 3h de Barcelona, com o Trem Amarelo e o forno solar.": "Esqui ao sol da Cerdanya francesa, com o Trem Amarelo e o forno solar.", "Praias e casas de indianos em Sitges e as adegas de cava do Penedès, a 40 min de Barcelona.": "Praias e casas de indianos em Sitges e as adegas de cava do Penedès."};
@@ -3888,6 +4061,7 @@ function whoAsk(){const free=PEOPLE().filter(p=>!p.uid);$('#acts').innerHTML=`<d
  });
 }catch(e){console.warn('sync off',e)}})();
 }
+try{if(CURT==='ano')renderAno()}catch(e){}
 </script>
 </body>
 </html>
