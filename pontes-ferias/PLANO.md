@@ -18,7 +18,7 @@
 
 ## Redesign (dez/2026, branch `claude/confident-noether-yj1nz7`)
 
-**Comece por aqui:** `PRODUCT.md` (para quem é, os trabalhos, mapa das funções, marca, limites técnicos, dores e roteiro) e `HANDOFF-REDESIGN.md` (o que o chat do redesign fez e o que o dono achou).
+**Comece por aqui:** `PRODUCT.md` (para quem é, os trabalhos, mapa das funções, marca, limites técnicos, dores e roteiro) e `redesign/HANDOFF-REDESIGN.md` (o que o chat do redesign fez e o que o dono achou).
 
 **Veredito do Edu sobre a primeira rodada:** "só mudou as cores, o layout é o mesmo". A marca e as cores atuais ficam (desfazer a paleta "mar i sol" na primeira mudança); os emojis ficam; claro e escuro valem igual. O pedido de verdade é reimaginar a **experiência**, a começar pelo **primeiro acesso**. Próximos passos no chat do redesign: `shape` (briefing de uma página, aprovar com o Edu) → `onboard` (primeiro acesso e jornada, sem código) → 2 ou 3 direções em mockup, na marca atual, claro e escuro → só então código.
 

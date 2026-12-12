@@ -1,6 +1,6 @@
 # Bora? · documento de produto (norte para o redesign)
 
-> Escrito em 12/12/2026 pelo chat de desenvolvimento ("Firebase Deployment"), em resposta a `HANDOFF-REDESIGN.md`.
+> Escrito em 12/12/2026 pelo chat de desenvolvimento ("Firebase Deployment"), em resposta a `redesign/HANDOFF-REDESIGN.md`.
 > Descreve o app como ele está na linha principal (`claude/wizardly-ramanujan-6s7i7r`, site de teste). O que está marcado **[confirmar com o Edu]** é leitura nossa, ainda sem a palavra do dono: vale validar no `shape`.
 
 ## 1. Para quem é

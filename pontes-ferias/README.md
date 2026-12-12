@@ -4,7 +4,7 @@ App estático (um único `public/index.html`, com `d3.min.js`, o Firebase em `pu
 
 ## Onde está cada coisa
 - `PRODUCT.md`: documento de produto (público, trabalhos, mapa das funções, marca, limites, dores, roteiro). **Norte para qualquer redesign.**
-- `HANDOFF-REDESIGN.md`: passagem do chat do redesign.
+- `redesign/HANDOFF-REDESIGN.md`: passagem do chat do redesign.
 - `PLANO.md`: plano, histórico e o que está em andamento, incluindo **branches e sites** (teste, redesign, oficial).
 - `GRUPOS.md`: contas, grupos, convites e regras do Firestore.
 - `REVISAO.md` / `REVISAO-RESULTADO.md`: como o app funciona por dentro e a revisão de experiência.
