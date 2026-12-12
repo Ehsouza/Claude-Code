@@ -1,0 +1,176 @@
+diff --git a/pontes-ferias/public/index.html b/pontes-ferias/public/index.html
+index d93b0e7..7497b73 100644
+--- a/pontes-ferias/public/index.html
++++ b/pontes-ferias/public/index.html
+@@ -1081,6 +1081,83 @@ a{text-underline-offset:3px}
+  .pnf{position:sticky;bottom:0;margin-inline:-16px;padding:12px 16px calc(14px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--bd);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .pnf a,.pnf button{flex:none;min-height:44px;display:inline-flex;align-items:center}
+ }
++/* ---- Experiência imersiva: abertura em tela cheia, cartazes das pontes ---- */
++.anw{padding:0 0 110px}
++.anin{max-width:none}
++.anin>.wel,#ano>.wel{max-width:1060px;margin:20px auto 0}
++.asec{max-width:1120px;margin:0 auto;padding:40px max(5vw,16px) 0}
++.ash{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;margin-bottom:16px}
++.ash h2{font-size:clamp(24px,3vw,32px)}.ash p{color:var(--mut);font-size:15px}
++/* fundo de cartaz: sol + mar na paleta da estação, foto por cima quando carrega */
++.ahero,.pst,.pncov{position:relative;overflow:hidden;color:#fff;isolation:isolate;
++ background:radial-gradient(circle at 78% 24%,color-mix(in srgb,var(--g2) 55%,#fff) 0 11%,transparent 11.4%),linear-gradient(165deg,var(--g2) 0%,var(--g1) 72%)}
++.ahbg,.pstbg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:opacity .4s ease-out}
++.ahbg.noph,.pstbg.noph{opacity:0}
++.ahero::after,.pst::after,.pncov::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgb(0 0 0/.08) 0%,rgb(0 0 0/0) 35%,rgb(0 0 0/.62) 100%)}
++.ahe,.pste{position:absolute;z-index:-1;line-height:1;filter:drop-shadow(0 8px 24px rgb(0 0 0/.25))}
++.ahero{min-height:min(74vh,600px);display:flex;align-items:flex-end}
++.ahe{right:max(5vw,16px);top:28px;font-size:clamp(84px,14vw,150px)}
++.ahin{width:100%;max-width:1120px;margin:0 auto;padding:40px max(5vw,16px) 40px}
++.ahero .angr{color:#fff;font-family:var(--disp);font-weight:700;font-size:20px;margin-bottom:auto}
++.ahk{margin-top:18px;font-size:15px;font-weight:500;opacity:.9}
++.aht{font-family:var(--disp);font-weight:700;font-size:clamp(44px,8vw,92px);line-height:.95;letter-spacing:-.035em;margin:6px 0 10px;text-wrap:balance;text-shadow:0 2px 24px rgb(0 0 0/.25)}
++.ahc{font-size:18px}.ahc b{font-family:var(--disp);font-size:clamp(40px,6vw,64px);font-weight:700;color:var(--sun);line-height:1;margin-right:6px;font-variant-numeric:tabular-nums}
++.ahs{font-size:16px;opacity:.92;margin-top:4px}
++.ahch,.pstk{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
++.ahch span,.pstk span{font-size:13px;padding:5px 10px;border-radius:999px;background:rgb(255 255 255/.18);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
++.ahch .w,.pstk .w{background:rgb(255 255 255/.92);color:var(--warn)}
++.ahsg{margin-top:14px;font-size:16px}.ahsg b{font-weight:600}
++.ahb{margin-top:22px;border:0;border-radius:999px;padding:14px 26px;font-weight:600;font-size:16px;background:#fff;color:#13212f;box-shadow:0 10px 30px rgb(0 0 0/.25)}
++.ahb:active{transform:scale(.97)}
++/* carrossel de cartazes */
++.acar{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*max(5vw,16px));padding:4px max(5vw,16px) 18px;scroll-padding-inline:max(5vw,16px)}
++.acar::-webkit-scrollbar{display:none}
++.pst{flex:0 0 270px;height:380px;border-radius:26px;scroll-snap-align:start;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;padding:16px;box-shadow:0 14px 30px rgb(19 33 47/.18);transition:transform .2s ease-out}
++.pst:active{transform:scale(.98)}
++.pst.flash{outline:3px solid var(--sun);outline-offset:3px}
++.pste{right:14px;bottom:118px;font-size:76px}
++.pstt{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
++.pstt span{font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px;background:rgb(255 255 255/.92);color:#13212f;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
++.pstt .pd{background:var(--sun);color:#13212f}
++.pstt .pr{background:rgb(19 33 47/.55);color:#fff;backdrop-filter:blur(6px)}
++.pstd{font-size:16px;opacity:.95}.pstd b{font-family:var(--disp);font-size:46px;font-weight:700;letter-spacing:-.04em;line-height:1;margin-right:4px}
++.pstb h3{font-family:var(--disp);font-weight:700;font-size:26px;line-height:1.05;margin-top:2px;letter-spacing:-.02em}
++/* falta decidir */
++.adec{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
++.adec li{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:18px;background:var(--pan);cursor:pointer;min-height:64px}
++.adec li:active{transform:scale(.99)}
++.ade{font-size:30px;line-height:1;flex:none;width:40px;text-align:center}
++.adec div{flex:1;display:flex;flex-direction:column}.adec b{font-weight:600}.adec div span{font-size:13px;color:var(--mut)}
++.adec em{font-style:normal;font-weight:600;font-size:14px;color:var(--acc);flex:none}
++.anf i{font-style:normal;font-size:22px;line-height:1;margin-bottom:6px}
++.anf{margin-top:34px}
++.anp .adec{margin-top:8px}
++/* ficha com capa */
++.pncov{height:190px;margin:-22px -24px 0;display:flex;align-items:flex-end;padding:14px 24px}
++.pncov .pste{right:22px;top:20px;bottom:auto;font-size:64px}
++.pncl{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgb(255 255 255/.92);color:#13212f}
++.pncov .pngrab{position:absolute;top:10px;left:50%;margin:0 0 0 -21px;background:rgb(255 255 255/.7)}
++@media(max-width:600px){
++ .subnav{display:none}
++ .ahero{min-height:calc(100svh - 54px - 84px)}
++ .ahin{padding:22px 20px 28px;display:flex;flex-direction:column;min-height:inherit}
++ .ahero .angr{font-size:19px}
++ .ahe{top:64px;right:18px;font-size:96px}
++ .aht{font-size:52px}
++ .ahb{width:100%;padding:16px}
++ .asec{padding:32px 16px 0}
++ .pst{flex-basis:76vw;height:min(62vh,470px)}
++ .pste{font-size:84px}
++ .adec{grid-template-columns:minmax(0,1fr)}
++ .anf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
++ /* barra flutuante */
++ .topbar .in .tabs{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));padding:5px;border:0;border-radius:24px;background:color-mix(in srgb,var(--ink) 94%,transparent);box-shadow:0 12px 32px rgb(0 0 0/.28)}
++ .topbar .in .tabs a{color:color-mix(in srgb,var(--bg) 70%,transparent);border-top:0;border-radius:19px;padding:8px 2px 7px}
++ .topbar .in .tabs a[aria-current=page]{color:var(--bg);background:color-mix(in srgb,var(--bg) 14%,transparent)}
++ main{padding-bottom:96px}
++ .pncov{height:200px;margin:-18px -16px 0;padding:14px 16px}
++}
++@media(prefers-reduced-motion:reduce){.pst,.ahbg,.pstbg{transition:none}}
+ </style>
+ <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+ </head>
+@@ -3111,35 +3188,58 @@ function areaOf(t){return Object.keys(AREA).find(a=>AREA[a].includes(t))||'ano'}
+ function subnav(t){const l=AREA[areaOf(t)],n=document.getElementById('subnav');if(!n)return;n.hidden=l.length<2;n.innerHTML=l.length<2?'':`<div class="snin">${l.map(x=>`<a href="#${x}" data-go="${x}"${x===t?' aria-current="page"':''}>${SUBN[x]}</a>`).join('')}</div>`}
+ const apRank=(w,v)=>withO(wOrig(w),()=>rank(w,v));
+ const apDias=n=>n+(n===1?' dia':' dias');
++const APE={reis:'👑',carnaval:'🎭',santa:'🌸',pente:'🌼',maig:'🌹',joan:'🔥',eclipse:'🌑',eclau:'🌑',agost:'🏖️',diada:'🎗️',merce:'🎉',pilar:'🍂',tots:'🍁',const:'❄️',natal:'🎄'};
++const APM=['❄️','🎭','🌸','🌷','🌼','☀️','🏖️','🌊','🍇','🍂','🍁','🎄'];
++const APG=[['#1b2a4a','#4b6fa5'],['#3b1f4a','#9a5a8c'],['#24453a','#6fa883'],['#2f4f2f','#8fb86a'],['#3e5a2a','#c9a83a'],['#0b4f6c','#e8a33d'],['#0d5c56','#e9b52f'],['#123060','#e5823a'],['#5a2a20','#d9744f'],['#4a2c1d','#c27a37'],['#2b2b3a','#8a6a5c'],['#14213d','#4d6ea3']];
++function apEmo(w){return APE[w.id]||APM[stats(w.v[0]).a.getMonth()]}
++function apG(d){const g=APG[d.getMonth()];return`--g1:${g[0]};--g2:${g[1]}`}
+ function renderAno(){const box=document.getElementById('ano');if(!box)return;
++ const wl=document.getElementById('wel');if(wl&&box.contains(wl))box.parentNode.insertBefore(wl,box);
+  const t0=new Date();t0.setHours(0,0,0,0);
+- const yA=new Date(Y,0,1),yB=new Date(Y+1,0,1),sp=yB-yA,pc=d=>Math.max(0,Math.min(100,(d-yA)/sp*100));
++ const yA=new Date(Y,0,1),yB=new Date(Y+1,0,1),sp=yB-yA,pc=d=>Math.max(0,Math.min(100,(d-yA)/sp*100)),em=d=>Math.round((d-t0)/864e5);
+  const recs=RECY();
+  const it=WIN.map(w=>{const pl=st.plan[w.id],k=pl?Math.min(pl.v,w.v.length-1):vi(w),v=w.v[k],s=stats(v);return{w,k,v,s,pl,rec:recs.find(o=>o.w===w.id),cs:conf(v),past:s.b<t0}}).sort((a,b)=>a.s.a-b.s.a);
+  const rows=planRows(),P2=PEOPLE().map(p=>({n:p.nome,used:rows.filter(r=>counts(r,p.id)).reduce((t,r)=>t+r.s.vac,0),b:budOf(p.id)}));
+- const fu=it.filter(x=>!x.past),pa=it.filter(x=>x.past),nPl=fu.filter(x=>x.pl).length,nx=rows.find(r=>r.s.a>=t0),dd=nx?Math.round((nx.s.a-t0)/864e5):0;
++ const fu=it.filter(x=>!x.past),pa=it.filter(x=>x.past),nPl=fu.filter(x=>x.pl).length,nx=rows.find(r=>r.s.a>=t0);
++ fu.forEach(x=>{if(!x.pl){const o=apRank(x.w,x.v).out[0];x.sug=o?{n:D[o.i][0],sc:o.sc}:null}});
+  const lugar=calName(),hr=new Date().getHours(),eu=(PEOPLE().find(q=>q.id===me)||(NP()===1?PEOPLE()[0]:null)),nome=eu&&eu.nome&&eu.nome!=='Eu'?eu.nome:'',sau=(hr<5?'Boa noite':hr<12?'Bom dia':hr<19?'Boa tarde':'Boa noite')+(nome?', '+esc(nome):'')+' 👋';
+- let h=`<header class="anh"><p class="angr">${sau}</p><h1 class="anhy"><span class="any">${Y}</span><span class="anc">Pontes e viagens saindo de ${esc(lugar)}</span></h1>
+- <p class="ans"><b>${fu.length} ${fu.length===1?'ponte':'pontes'}</b> pela frente, <b>${nPl} com destino</b>. ${P2.map(p=>`${NP()>1?esc(p.n)+': ':''}${p.used} de ${p.b} dias de férias no plano`).join(' · ')}.</p>
++ const ch=x=>`<span>🏖️ ${x.s.off} dias</span><span>${x.s.vac?'🗓️ '+apDias(x.s.vac)+' de férias':'🎉 sem férias'}</span>${x.cs.length?'<span class="w">⚠️ choca</span>':''}`;
++ let h='';
++ // abertura em tela cheia
++ if(nx){const dn=nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d),dd=em(nx.s.a),wx=nx.ex==null?it.find(x=>x.w.id===nx.w.id):null;
++  h+=`<section class="ahero" style="${apG(nx.s.a)}"><div class="ahbg" data-ph="${esc(nx.d)}"></div><span class="ahe" aria-hidden="true">${wx?apEmo(wx.w):'✈️'}</span><div class="ahin">
++   <p class="angr">${sau}</p><p class="ahk">Próxima viagem</p><h1 class="aht">${esc(dn)}</h1>
++   <p class="ahc">${dd===0?'<b>Hoje</b> bora!':dd===1?'<b>Amanhã</b> bora!':`<b>${dd}</b> dias`}</p>
++   <p class="ahs">${fmt(nx.s.a)} → ${fmt(nx.s.b)}${wx?' · '+esc(wx.w.n):''}</p>
++   ${wx?`<button type="button" class="ahb" data-apw="${wx.w.id}">Ver a viagem</button>`:''}</div></section>`}
++ else{const x=fu.find(x=>!x.pl)||fu[0];
++  if(x){const dd=em(x.s.a);h+=`<section class="ahero" style="${apG(x.s.a)}">${x.sug?`<div class="ahbg" data-ph="${esc(x.sug.n)}"></div>`:''}<span class="ahe" aria-hidden="true">${apEmo(x.w)}</span><div class="ahin">
++   <p class="angr">${sau}</p><p class="ahk">Próxima ponte${dd>0?` · em ${dd} dias`:''}</p><h1 class="aht">${esc(x.w.n)}</h1>
++   <p class="ahs">${fmt(x.s.a)} → ${fmt(x.s.b)}</p><p class="ahch">${ch(x)}</p>
++   ${x.sug?`<p class="ahsg">💡 Que tal <b>${esc(x.sug.n)}</b>? ⭐ ${nf(x.sug.sc)}</p>`:''}
++   <button type="button" class="ahb" data-apw="${x.w.id}">${x.pl?'Ver a ponte':'✨ Escolher destino'}</button></div></section>`}
++  else h+=`<section class="ahero" style="${apG(yA)}"><span class="ahe" aria-hidden="true">🗓️</span><div class="ahin"><p class="angr">${sau}</p><h1 class="aht">${Y}</h1><p class="ahs">As pontes de ${Y} já passaram. Troquem o ano lá em cima.</p></div></section>`}
++ // cartazes das pontes
++ if(fu.length)h+=`<section class="asec"><div class="ash"><h2>Suas pontes de ${Y}</h2><p>${fu.length} pela frente · ${nPl} com destino</p></div>
++ <div class="acar" role="list">${fu.map(x=>{const dn=x.pl?(vgChain(x.pl)||x.pl.d):x.sug?x.sug.n:'';return`<article class="pst${x.pl?' pl':''}${x.w.rec?' rc':''}" role="listitem" style="${apG(x.s.a)}" data-apw="${x.w.id}" id="ap-${x.w.id}" tabindex="0" aria-label="${esc(x.w.n)}, ${fmt(x.s.a)}: abrir">
++  ${dn?`<div class="pstbg" data-ph="${esc(x.pl?x.pl.d:x.sug.n)}"></div>`:''}<span class="pste" aria-hidden="true">${apEmo(x.w)}</span>
++  <p class="pstt">${x.pl?`<span class="pd">✈️ ${esc(dn)}</span>`:dn?`<span>💡 ${esc(dn)}</span>`:''}${x.rec?`<span class="pr">✨ ${esc(x.rec.t)}</span>`:''}</p>
++  <div class="pstb"><p class="pstd"><b>${x.s.a.getDate()}</b> ${MES[x.s.a.getMonth()]}</p><h3>${esc(x.w.n)}</h3><p class="pstk">${ch(x)}</p></div></article>`}).join('')}</div></section>`;
++ // falta decidir
++ const und=fu.filter(x=>!x.pl);
++ if(und.length)h+=`<section class="asec"><div class="ash"><h2>Falta decidir</h2><p>${und.length} ${und.length===1?'ponte sem destino':'pontes sem destino'}</p></div><ul class="adec">${und.map(x=>`<li data-apw="${x.w.id}" tabindex="0" role="button"><span class="ade" aria-hidden="true">${apEmo(x.w)}</span><div><b>${esc(x.w.n)}</b><span>${fmt(x.s.a)} · ${x.s.off} dias · ${x.s.vac?apDias(x.s.vac)+' de férias':'sem férias'}</span></div><em>Escolher</em></li>`).join('')}</ul></section>`;
++ // o ano inteiro
++ h+=`<section class="asec"><div class="ash"><h2>O ano inteiro</h2><p>${P2.map(p=>`${NP()>1?esc(p.n)+': ':''}${p.used} de ${p.b} dias de férias no plano`).join(' · ')}</p></div>
+  <div class="anr"><div class="anrm" aria-hidden="true">${MES.map(m=>`<span>${m}</span>`).join('')}</div><div class="anrt">${it.map(x=>`<button type="button" class="anrs${x.pl?' pl':''}${x.w.rec?' rc':''}${x.past?' ps':''}" style="left:${pc(x.s.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.s.b+864e5))-pc(x.s.a)).toFixed(2)}%" data-apgo="${x.w.id}" aria-label="${esc(x.w.n)}, ${fmt(x.s.a)}"></button>`).join('')}${t0>=yA&&t0<yB?`<i class="anrn" style="left:${pc(t0).toFixed(2)}%"></i>`:''}</div>
+- <p class="anrl"><span><i class="pl"></i>com destino</span><span><i></i>ponte livre</span><span><i class="rc"></i>data especial</span>${t0>=yA&&t0<yB?'<span><i class="nw"></i>hoje</span>':''}</p></div></header>`;
+- if(nx)h+=`<div class="cdn anx"><div class="cdm"><span class="cdk">Próxima viagem</span><b>${esc(nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d))}</b><span>${fmt(nx.s.a)} → ${fmt(nx.s.b)}${nx.ex==null?' · '+esc(nx.w.n):''}</span></div><div class="cdc">${dd===0?'<b class="cdd">Hoje</b><span>bora!</span>':dd===1?'<b class="cdd">Amanhã</b><span>bora!</span>':`<b class="cdd">${dd}</b><span>dias</span>`}</div></div>`;
+- const row=x=>{const sg=!x.pl&&!x.past?apRank(x.w,x.v).out.slice(0,3):[];
+-  return`<article class="apr${x.pl?' pl':''}${x.past?' ps':''}${x.w.rec?' rc':''}" id="ap-${x.w.id}" data-apw="${x.w.id}" tabindex="0" role="button" aria-label="${esc(x.w.n)}: abrir a ponte">
+-  <div class="apd"><b>${x.s.a.getDate()}</b><span>${MES[x.s.a.getMonth()]}</span></div>
+-  <div class="apm"><h3>${esc(x.w.n)}</h3><p class="apv">${esc(x.v[0])} · ${fmt(x.s.a)} → ${fmt(x.s.b)}</p>
+-  <p class="apk"><span>🏖️ ${x.s.off} dias livres</span><span class="k2">${x.s.vac?'🗓️ '+apDias(x.s.vac)+' de férias':'🎉 sem gastar férias'}</span>${x.cs.length?'<span class="k3">⚠️ choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">✨ ${esc(x.rec.t)}</span>`:''}</p></div>
+-  <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>✈️ No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':`<div class="apsg"><span>🧭 Melhores destinos agora</span>${sg.map(o=>`<b>${esc(D[o.i][0])}<em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
+- </article>`};
+- h+='<section class="anl" aria-label="Pontes do ano">';let lm=-1;
+- fu.forEach(x=>{const m=x.s.a.getMonth();if(m!==lm){h+=`<h2 class="anm">${x.s.a.toLocaleDateString('pt-BR',{month:'long'})}</h2>`;lm=m}h+=row(x)});
+- if(!fu.length)h+=`<p class="ane">As pontes de ${Y} já passaram. Troquem o ano lá em cima para planejar o próximo.</p>`;
+- if(pa.length)h+=`<details class="anp"><summary>Já passaram (${pa.length})</summary>${pa.map(row).join('')}</details>`;
+- h+=`</section><nav class="anf" aria-label="Mais sobre o ano"><a href="#pontes" data-go="pontes"><b>Calendário do ano</b><span>todos os dias, feriados e pontes</span></a><a href="#feriados" data-go="feriados"><b>Feriados de ${esc(lugar)}</b><span>${HOL.length} no ano, e dá para pôr os da sua cidade</span></a><a href="#claude" data-go="claude"><b>Datas especiais</b><span>eclipse, festas e estações no auge</span></a><a href="#plano" data-go="plano"><b>Plano e férias</b><span>dias de cada um, alertas de preço, agenda</span></a></nav>`;
+- box.innerHTML=h;try{photoObs()}catch(e){}}
++ <p class="anrl"><span><i class="pl"></i>com destino</span><span><i></i>ponte livre</span><span><i class="rc"></i>data especial</span></p></div>
++ ${pa.length?`<details class="anp"><summary>Já passaram (${pa.length})</summary><ul class="adec">${pa.map(x=>`<li data-apw="${x.w.id}" tabindex="0" role="button"><span class="ade" aria-hidden="true">${apEmo(x.w)}</span><div><b>${esc(x.w.n)}</b><span>${fmt(x.s.a)}${x.pl?' · '+esc(x.pl.d):''}</span></div></li>`).join('')}</ul></details>`:''}
++ <nav class="anf" aria-label="Mais sobre o ano"><a href="#pontes" data-go="pontes"><i>📅</i><b>Calendário</b><span>todos os dias e pontes</span></a><a href="#feriados" data-go="feriados"><i>🎉</i><b>Feriados</b><span>${HOL.length} em ${esc(lugar)}</span></a><a href="#claude" data-go="claude"><i>✨</i><b>Datas especiais</b><span>eclipse, festas, estações</span></a><a href="#plano" data-go="plano"><i>🧾</i><b>Plano e férias</b><span>dias de cada um, agenda</span></a></nav></section>`;
++ box.innerHTML=h;
++ if(wl){const hh=box.querySelector('.ahero');if(hh)hh.after(wl)}
++ try{photoObs()}catch(e){}}
+ function openPonte(id){if(!WIN.some(w=>w.id===id))return;st.w=id;st.sel=null;save();render();fillPonte();const d=document.getElementById('pnt');if(!d.open)d.showModal();document.getElementById('pnts').scrollTop=0}
+ function fillPonte(){const w=win(st.w),k=vi(w),v=w.v[k],s=stats(v),pl=st.plan[w.id],cs=conf(v),rec=RECY().find(o=>o.w===w.id),top=apRank(w,v).out.slice(0,6);
+- document.getElementById('pnts').innerHTML=`<div class="pngrab" aria-hidden="true"></div><header class="pnh"><div><p class="pnk">${fmt(s.a)} → ${fmt(s.b)}${s.b.getFullYear()>Y?' de '+(Y+1):''}</p><h2 id="pntt">${esc(w.n)}</h2></div><button type="button" class="pnx" data-apx aria-label="Fechar">×</button></header>
++ const cov=pl?pl.d:top[0]?D[top[0].i][0]:'';document.getElementById('pnts').innerHTML=`<div class="pncov" style="${apG(s.a)}">${cov?`<div class="pstbg" data-ph="${esc(cov)}"></div>`:''}<span class="pste" aria-hidden="true">${apEmo(w)}</span><div class="pngrab" aria-hidden="true"></div>${cov?`<span class="pncl">${pl?'✈️ No plano':'💡 Sugestão'}: ${esc(pl?(vgChain(pl)||pl.d):cov)}</span>`:''}</div><header class="pnh"><div><p class="pnk">${fmt(s.a)} → ${fmt(s.b)}${s.b.getFullYear()>Y?' de '+(Y+1):''}</p><h2 id="pntt">${esc(w.n)}</h2></div><button type="button" class="pnx" data-apx aria-label="Fechar">×</button></header>
+  ${w.v.length>1?`<div class="pnv" role="group" aria-label="Versões da ponte">${w.v.map((x,i)=>{const t=stats(x);return`<button type="button" data-apv="${i}" aria-pressed="${i===k}"><b>${esc(x[0])}</b><span>${fmt(t.a)} → ${fmt(t.b)}</span><span>${t.off} dias · ${t.vac?apDias(t.vac)+' de férias':'sem férias'}</span>${conf(x).length?'<em>choca com datas ocupadas</em>':''}</button>`}).join('')}</div>`:''}
+  <div class="pnn"><div><i>🏖️</i><b>${s.off}</b><span>dias livres seguidos</span></div><div><i>🗓️</i><b>${s.vac}</b><span>${s.vac===1?'dia de férias':'dias de férias'}</span></div><div><i>⚡</i><b>${s.vac?nf(s.off/s.vac)+'×':'grátis'}</b><span>${s.vac?'dias livres por dia de férias':'não gasta férias'}</span></div></div>
+  ${w.t?`<p class="pnt0">${esc(w.t)}</p>`:''}
+@@ -3151,7 +3251,7 @@ function fillPonte(){const w=win(st.w),k=vi(w),v=w.v[k],s=stats(v),pl=st.plan[w.
+  <div class="pnf"><a href="#destinos" data-go="destinos" data-apclose>Ver todos os destinos</a><button type="button" data-vgnew="ponte">Montar viagem com várias paradas</button><a href="#pontes" data-go="pontes" data-apclose>Ver no calendário</a></div>`;
+  try{photoObs()}catch(e){}}
+ document.addEventListener('click',e=>{const T=e.target;
+- const g=T.closest('[data-apgo]');if(g){const el=document.getElementById('ap-'+g.dataset.apgo);if(el){const dt=el.closest('details');if(dt)dt.open=true;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1400)}return}
++ const g=T.closest('[data-apgo]');if(g){const el=document.getElementById('ap-'+g.dataset.apgo);if(el){el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest',inline:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1400)}else openPonte(g.dataset.apgo);return}
+  const v=T.closest('[data-apv]');if(v){st.v[st.w]=+v.dataset.apv;save();render();fillPonte();return}
+  const d=T.closest('[data-apd]');if(d){openDest(d.dataset.apd);return}
+  const p=T.closest('[data-app]');if(p){try{navigator.vibrate&&navigator.vibrate(12)}catch(e){}const w=win(st.w);togglePlan(w.id,vi(w),p.dataset.app);fillPonte();return}
