@@ -9,7 +9,7 @@ name: Bora deploy
 on:
   push:
     branches: ["claude/**", "main"]
-    paths: ["pontes-ferias/public/**", ".github/workflows/bora-deploy.yml"]
+    paths: ["pontes-ferias/public/**", "pontes-ferias/firebase.json", "pontes-ferias/csp.py", ".github/workflows/bora-deploy.yml"]
   workflow_dispatch:
     inputs:
       destino:
@@ -30,6 +30,9 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+      # recalcula a política de segurança (hash dos scripts do index.html) antes de publicar
+      - name: CSP
+        run: python3 pontes-ferias/csp.py
       - name: Deploy
         uses: FirebaseExtended/action-hosting-deploy@v0
         with:

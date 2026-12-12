@@ -173,4 +173,5 @@ Login com Google, grupos de qualquer tamanho, convite por link, grupo fixo "nos-
 
 ## Abrir ao público (dez/2026)
 - Feito: revisão de segurança (regras por grupo e por dono, proteção contra XSS com `cleanIn` e `esc`, cabeçalhos no hosting, d3 servido pelo site), apagar conta e dados, `privacidade.html`, boas-vindas para quem chega, feriados de 114 lugares com pontes automáticas, Match escondido com uma pessoa só.
+- Feito: política de segurança de conteúdo (CSP) com hash dos scripts, gerada por `pontes-ferias/csp.py` (o deploy roda sozinho; rode à mão depois de mexer num `<script>` do index.html); Firebase 10.12.2 servido pelo próprio site em `public/fb/`; dados de outras pessoas conferidos item por item (`cleanIn`) e cada parte da tela desenhada isolada (`safe` em `render`), para um dado estranho não derrubar a página.
 - Falta (do Edu): colar as regras novas do Firestore; um contato para a página de privacidade; tela de consentimento OAuth em produção com o link da política; Travelpayouts (token) para preços reais; conferir a marca "Bora?".
