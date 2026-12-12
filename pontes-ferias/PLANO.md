@@ -115,7 +115,6 @@ Apps de planejar viagem existem muitos (Wanderlog, TripIt, o "explorar" do Skysc
 ## Pendências pequenas e ideias soltas
 
 - Testar com o dedo de verdade: arrastar as abas no iPhone e tocar nas bolinhas do mapa.
-- O "Baixar estado.json" na aba Plano ficou redundante depois da cópia pública automática: pode sair.
 - O nome **Bora?** foi escolhido. Conferir se ninguém usa a marca antes de abrir ao público.
 
 ## Deploy automático (configurado em 10/12/2026)
@@ -170,4 +169,8 @@ Relatório completo em `REVISAO-RESULTADO.md`.
 
 
 ## Contas e grupos (dez/2026)
-Login com Google, grupos de qualquer tamanho, convite por link, migração do plano antigo. Detalhes e passo a passo das regras em `GRUPOS.md`.
+Login com Google, grupos de qualquer tamanho, convite por link, grupo fixo "nos-dois" para o plano antigo, mapa-múndi pessoal combinado no grupo, aba Grupos. Detalhes e passo a passo das regras em `GRUPOS.md`.
+
+## Abrir ao público (dez/2026)
+- Feito: revisão de segurança (regras por grupo e por dono, proteção contra XSS com `cleanIn` e `esc`, cabeçalhos no hosting, d3 servido pelo site), apagar conta e dados, `privacidade.html`, boas-vindas para quem chega, feriados de 114 lugares com pontes automáticas, Match escondido com uma pessoa só.
+- Falta (do Edu): colar as regras novas do Firestore; um contato para a página de privacidade; tela de consentimento OAuth em produção com o link da política; Travelpayouts (token) para preços reais; conferir a marca "Bora?".
