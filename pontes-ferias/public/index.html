@@ -58,6 +58,10 @@ button{cursor:pointer}
 .grc h3{margin:0;font-size:18px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}.grc h3 small{font-size:12px;color:var(--acc);font-weight:600;white-space:nowrap}
 .grc .grp{color:var(--mut);font-size:14px}.grc .grs{font-size:13px;color:var(--mut)}.grc .grb{display:flex;flex-wrap:wrap;gap:6px}.grc .grb .mapb{margin:4px 0 0;min-height:38px}
 .grn{border-style:dashed;place-content:center;justify-items:center;min-height:140px;color:var(--mut)}.grn b{font-size:28px;line-height:1;color:var(--acc)}
+.grx{margin-top:26px;border:1px solid var(--bd);border-radius:14px;padding:18px;background:var(--pan)}.grx h3{margin:0 0 6px;font-size:20px}
+.grx2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:4px 24px}.grx .acp ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}.grx .acp li{display:flex;justify-content:space-between;align-items:center;min-height:36px}
+.grx .acp input{font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--ink);min-height:40px}
+.grac{margin-top:14px}.grac .acf{border-top:0;padding-top:0}
 .grm{margin-top:22px;border-top:1px solid var(--bd);padding-top:16px;color:var(--mut);font-size:14px}.grm b{color:var(--ink)}
 .acw{display:grid;gap:4px}.acw .mapb{margin:6px 0 0}.acs{font-size:12px}
 .sync{max-width:180px;overflow:hidden;text-overflow:ellipsis;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;border:1px solid var(--bd);background:var(--bg);border-radius:999px;padding:5px 12px;white-space:nowrap}
@@ -888,6 +892,7 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
   <h2>Grupos</h2>
   <p class="lede" id="grl0">Cada grupo tem o próprio plano, viagens e diário. Escolha um para entrar.</p>
   <div class="grl" id="grl"></div>
+  <div id="grpan"></div>
   <p class="grm" id="grm"></p>
  </div>
 </section>
@@ -3607,37 +3612,43 @@ function grRender(){const el=$('#grl');if(!el)return;const P_=PEOPLE(),nm=a=>a.l
    +(FB?`<button type="button" class="grc grn" data-grin><b>G</b>Entrar com Google</button>`:'')}
  else{$('#grl0').textContent='Cada grupo tem o próprio plano, viagens e diário. Escolha um para entrar.';
   h=GROUPS.map(g=>{const on=g.id===GID,pes=on?P_.map(p=>p.nome):(g.pes||[]),nt=on?st.trips.length:(g.nt||0),np=on?npl(st):(g.np||0);
-   return`<div class="grc${on?' on':''}" role="button" tabindex="0" data-grgo="${esc(g.id)}"><h3>${esc(g.nome||'Grupo')}${on?'<small>aberto</small>':''}</h3><span class="grp">${pes.length?esc(nm(pes)):(g.n||1)+(g.n>1?' pessoas':' pessoa')}</span><span class="grs">${stat(nt,np)}</span>${on?`<span class="grb"><button type="button" class="mapb" data-grcv>Convidar e pessoas</button></span>`:''}</div>`}).join('')
+   return`<div class="grc${on?' on':''}" role="button" tabindex="0" data-grgo="${esc(g.id)}"><h3>${esc(g.nome||'Grupo')}${on?'<small>aberto</small>':''}</h3><span class="grp">${pes.length?esc(nm(pes)):(g.n||1)+(g.n>1?' pessoas':' pessoa')}</span><span class="grs">${stat(nt,np)}</span></div>`}).join('')
    +`<button type="button" class="grc grn" data-grmk><b>+</b>Criar grupo</button>`}
- el.innerHTML=h;
+ el.innerHTML=h;{const pn=$('#grpan'),f=document.activeElement;if(!(f&&pn.contains(f)&&f.tagName==='INPUT'))pn.innerHTML=grPanel()}
  const mm=USER&&MYMAP?MYMAP.length:0;$('#grm').innerHTML=USER?`Seu mapa-múndi é seu: <b>${mm} ${mm===1?'país':'países'}</b>. Ele vai junto para todos os seus grupos e, no diário de cada um, aparece combinado com o das outras pessoas.`:''}
 document.addEventListener('click',e=>{const b=e.target.closest('#grl [data-grgo],#grl [data-grmk],#grl [data-grin],#grl [data-grcv]');if(!b)return;const D_=b.dataset;
  if(D_.grcv!==undefined){e.stopPropagation();acctOpen();return}
  if(D_.grin!==undefined){if(FB)FB.login();return}
  if(D_.grmk!==undefined){const n=prompt('Nome do novo grupo',`Viagens de ${pname(me)}`);if(n!=null&&FB)FB.create((n.trim()||'Grupo'),false).then(()=>go('diario'));return}
  if(D_.grgo!==undefined){if(FB&&USER&&D_.grgo&&D_.grgo!==GID)FB.open(D_.grgo);go('diario')}});
-document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('#grl [data-grgo]')){e.preventDefault();e.target.click()}});
-function acctOpen(){acctRender();const d=$('#acct');if(!d.open)d.showModal()}
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('#grl [data-grgo]')){e.preventDefault();e.target.click()}if(e.key==='Enter'&&e.target.id==='acadn'){e.preventDefault();$('[data-acadd]').click()}});
+// painel do grupo aberto (nome, pessoas, convite) e da conta
+function grPanel(){if(!USER){return FB?'':`<div class="grx"><div class="acp"><h4>Cópia de segurança</h4><div class="acf"><button type="button" class="mapb" data-acbk>Baixar cópia</button><button type="button" class="mapb" data-acrs>Restaurar cópia</button></div></div></div>`}
+ const g=GDOC||{},link=inviteUrl(),P_=PEOPLE(),meP=P_.find(p=>p.id===me),dono=g.dono===USER.uid,keep=(document.activeElement||{}).id;
+ const who=p=>p.id===me?' <small>(você)</small>':!p.uid?' <small>(ainda sem conta)</small>':p.uid===g.dono?' <small>(criou o grupo)</small>':'';
+ const canRm=p=>p.id!==me&&P_.length>1&&(!p.uid||dono);
+ return`<div class="grx"><h3>${esc(g.nome||'Grupo')}</h3>
+  <div class="grx2"><div class="acp"><h4>Nome do grupo</h4><input id="acgn" value="${esc(g.nome||'')}" placeholder="Ex.: Nós dois, Família, Amigos da faculdade" aria-label="Nome do grupo">
+   ${meP?`<h4>Seu nome no grupo</h4><input id="acnm" value="${esc(meP.nome)}" autocomplete="given-name" aria-label="Seu nome no grupo">`:''}</div>
+  <div class="acp"><h4>Pessoas (${P_.length})</h4><ul>${P_.map(p=>`<li><span>${esc(p.nome)}${who(p)}</span>${canRm(p)?`<button type="button" class="lnk" data-acrm="${esc(p.id)}">tirar</button>`:''}</li>`).join('')}</ul>
+   <div class="acl"><input id="acadn" placeholder="Adicionar alguém sem conta (ex.: Bia)" aria-label="Nome da pessoa"><button type="button" class="mapb" data-acadd>Adicionar</button></div></div>
+  <div class="acp"><h4>Convidar</h4><p class="note">Quem abrir este link e entrar com Google passa a ver e editar tudo deste grupo: plano, viagens, diário e notas.</p>
+   ${link?`<div class="acl"><input readonly value="${esc(link)}" aria-label="Link de convite" id="aclk"><button type="button" class="mapb" data-accp>Copiar</button>${navigator.share?'<button type="button" class="mapb" data-acsh>Enviar</button>':''}</div><button type="button" class="lnk" data-acnew>Gerar outro link (o atual para de funcionar)</button>`:'<p class="note">Conectando…</p>'}</div>
+  </div><div class="acp grac"><h4>Sua conta</h4><p class="note acs">${SYK==='ok'?'✓ Tudo salvo na nuvem':SYK==='err'?'⚠ '+esc(SYD):esc(SYT[SYK]||'')}${USER.email?' · '+esc(USER.email):''}</p>
+   <div class="acf"><button type="button" class="mapb" data-acbk>Baixar cópia</button><button type="button" class="mapb" data-acrs>Restaurar cópia</button>${GROUPS.length>1||P_.length>1?'<button type="button" class="mapb" data-aclv>Sair deste grupo</button>':''}<button type="button" class="mapb" data-acout>Sair da conta</button></div></div></div>`}
+function acctOpen(){if(USER&&FB){go('grupos');return}acctRender();const d=$('#acct');if(!d.open)d.showModal()}
 function acctRender(){const el=$('#acts');if(!el)return;const P_=PEOPLE(),meP=P_.find(p=>p.id===me);let h='';
  const head=t=>`<div class="acth"><h3>${t}</h3><button type="button" data-acx aria-label="Fechar">×</button></div>`;
  if(!FB){h=head('Sua conta')+`<p class="note">O login só funciona no site publicado. Aqui tudo fica salvo neste aparelho.</p><div class="acf"><button type="button" class="mapb" data-acbk>Baixar cópia</button><button type="button" class="mapb" data-acrs>Restaurar cópia</button></div>`}
  else if(!USER){h=head(CONV?'Convite para um grupo':'Sua conta')+(CONV?`<p>Alguém convidou você para planejar viagens junto. Entre com a sua conta Google para participar do grupo.</p>`:`<p>Sem conta, o Bora funciona inteiro, mas fica só neste aparelho. Entrando com Google, seus planos ficam salvos na nuvem e você pode montar um grupo para planejar junto com outras pessoas: casal, família ou amigos.</p>`)
   +`<button type="button" class="add" data-acin>Entrar com Google</button>`
   +(CONV?`<button type="button" class="mapb" data-acnoconv>Agora não</button>`:`<label class="acn">Seu nome<input id="acnm" value="${esc((P_[0]||{}).nome||'')}" placeholder="Seu nome" autocomplete="given-name"></label>`)}
- else{const g=GDOC||{},link=inviteUrl();
-  h=head('Grupo')+`<label class="acn">Nome do grupo<input id="acgn" value="${esc(g.nome||'')}" placeholder="Ex.: Nós dois, Família, Amigos da faculdade"></label>
-  <div class="acp"><h4>Pessoas</h4><ul>${P_.map(p=>`<li><span>${esc(p.nome)}${p.id===me?' <small>(você)</small>':p.uid?'':' <small>(ainda sem conta)</small>'}</span>${p.id!==me&&!p.uid&&P_.length>1?`<button type="button" class="lnk" data-acrm="${esc(p.id)}">tirar</button>`:''}</li>`).join('')}</ul>
-  ${meP?`<label class="acn">Seu nome no grupo<input id="acnm" value="${esc(meP.nome)}" autocomplete="given-name"></label>`:''}</div>
-  <div class="acp"><h4>Convidar</h4><p class="note">Quem abrir este link e entrar com Google passa a ver e editar tudo deste grupo: plano, viagens, diário e notas.</p>
-  ${link?`<div class="acl"><input readonly value="${esc(link)}" aria-label="Link de convite" id="aclk"><button type="button" class="mapb" data-accp>Copiar</button>${navigator.share?'<button type="button" class="mapb" data-acsh>Enviar</button>':''}</div><button type="button" class="lnk" data-acnew>Gerar outro link (o atual para de funcionar)</button>`:'<p class="note">Conectando…</p>'}</div>
-  ${GROUPS.length>1?`<div class="acp"><h4>Seus grupos</h4><ul>${GROUPS.map(x=>`<li><span>${esc(x.nome||'Grupo')}${x.id===GID?' <small>(aberto)</small>':''}</span>${x.id===GID?'':`<button type="button" class="lnk" data-acgo="${esc(x.id)}">abrir</button>`}</li>`).join('')}</ul></div>`:''}
-  <div class="acf"><button type="button" class="mapb" data-acmk>+ Criar outro grupo</button>${GROUPS.length>1||P_.length>1?'<button type="button" class="mapb" data-aclv>Sair deste grupo</button>':''}<button type="button" class="mapb" data-acout>Sair da conta</button></div>
-  <div class="acf"><button type="button" class="mapb" data-acbk>Baixar cópia</button><button type="button" class="mapb" data-acrs>Restaurar cópia</button></div>
-  <p class="note acs">${SYK==='ok'?'✓ Tudo salvo na nuvem':SYK==='err'?'⚠ '+esc(SYD):esc(SYT[SYK]||'')}${USER.email?' · '+esc(USER.email):''}</p>`}
+ else{if(el.querySelector('[data-acwho]'))return;if($('#acct').open)$('#acct').close();if(CURT!=='grupos')go('grupos');return}
  el.innerHTML=h}
-document.addEventListener('click',e=>{const b=e.target.closest('#acct button,#sync');if(!b)return;const D_=b.dataset;
- if(b.id==='sync'){if(USER&&GID&&!$('#acct').open){go('grupos');return}acctOpen();return}
+document.addEventListener('click',e=>{const b=e.target.closest('#acct button,#sync,#grpan button');if(!b)return;const D_=b.dataset;
+ if(b.id==='sync'){acctOpen();return}
  if(D_.acx!==undefined){$('#acct').close();return}
+ if(D_.acadd!==undefined){const i=$('#acadn'),n=i.value.trim();if(!n)return;if(!Array.isArray(st.pessoas)||!st.pessoas.length)st.pessoas=PEOPLE().map(x=>Object.assign({},x));let id='p'+Math.random().toString(36).slice(2,8);st.pessoas.push({id,nome:n});i.value='';save();render();grRender();toast(esc(n)+' entrou no grupo. Quando tiver conta, é só abrir o convite e dizer quem é.');return}
  if(D_.acnoconv!==undefined){CONV=null;LS.set('pontes_conv',null);$('#acct').close();return}
  if(D_.acbk!==undefined){bkDown();return}
  if(D_.acrs!==undefined){bkPick();return}
@@ -3650,12 +3661,12 @@ document.addEventListener('click',e=>{const b=e.target.closest('#acct button,#sy
  if(D_.acgo){FB.open(D_.acgo);return}
  if(D_.acmk!==undefined){const n=prompt('Nome do novo grupo',`Viagens de ${pname(me)}`);if(n!=null)FB.create((n.trim()||'Grupo'),false);return}
  if(D_.aclv!==undefined){if(confirm('Sair do grupo “'+((GDOC&&GDOC.nome)||'')+'”? Você para de ver o plano dele; os outros continuam.'))FB.leave();return}
- if(D_.acrm){const p=PEOPLE().find(x=>x.id===D_.acrm);if(p&&confirm('Tirar '+p.nome+' do grupo?')){st.pessoas=st.pessoas.filter(x=>x.id!==p.id);save();render();acctRender()}return}
+ if(D_.acrm){const p=PEOPLE().find(x=>x.id===D_.acrm);if(p&&confirm('Tirar '+p.nome+' do grupo?'+(p.uid?' Ela para de ver o plano; o que já escreveu continua.':''))){if(p.uid)FB.kick(p.uid);st.pessoas=st.pessoas.filter(x=>x.id!==p.id);save();render();grRender()}return}
  if(D_.acwho){FB.claim(D_.acwho);return}
 });
 document.addEventListener('change',e=>{const t=e.target;
- if(t.id==='acnm'){const n=t.value.trim();if(!n)return;const P_=PEOPLE();const p=P_.find(x=>x.id===me)||P_[0];if(!Array.isArray(st.pessoas)||!st.pessoas.length)st.pessoas=P_.map(x=>Object.assign({},x));const q=st.pessoas.find(x=>x.id===p.id);if(q){q.nome=n;if(q.id==='eu')st.me=n}save();render();acctRender()}
- if(t.id==='acgn'&&FB&&USER){const n=t.value.trim();if(n)FB.upd({nome:n})}});
+ if(t.id==='acnm'){const n=t.value.trim();if(!n)return;const P_=PEOPLE();const p=P_.find(x=>x.id===me)||P_[0];if(!Array.isArray(st.pessoas)||!st.pessoas.length)st.pessoas=P_.map(x=>Object.assign({},x));const q=st.pessoas.find(x=>x.id===p.id);if(q){q.nome=n;if(q.id==='eu')st.me=n}save();render();grRender()}
+ if(t.id==='acgn'&&FB&&USER){const n=t.value.trim();if(n){FB.upd({nome:n});const gi=GROUPS.find(x=>x.id===GID);if(gi)gi.nome=n;if(GDOC)GDOC.nome=n;setSync(SYK,SYD)}}});
 // quem é você no grupo: na primeira vez, escolhe uma das pessoas ainda sem conta ou entra como pessoa nova
 function whoAsk(){const free=PEOPLE().filter(p=>!p.uid);$('#acts').innerHTML=`<div class="acth"><h3>Quem é você neste grupo?</h3></div><p>O grupo “${esc((GDOC&&GDOC.nome)||'')}” já tem estas pessoas. Se uma delas é você, escolha para ficar com as suas notas e votos.</p><div class="acw">${free.map(p=>`<button type="button" class="mapb" data-acwho="${esc(p.id)}">Sou ${esc(p.nome)}</button>`).join('')}<button type="button" class="add" data-acwho="+">Sou uma pessoa nova</button></div>`;const d=$('#acct');if(!d.open)d.showModal()}
 (async()=>{try{
@@ -3717,7 +3728,7 @@ function whoAsk(){const free=PEOPLE().filter(p=>!p.uid);$('#acts').innerHTML=`<d
   await FS.updateDoc(gref(LGID),{membros:FS.arrayUnion(USER.uid)});await listGroups();return LGID};
  FB={login:async()=>{if(cfg.emu&&window.__EMUUSER){await AU.signInWithCredential(auth,AU.GoogleAuthProvider.credential(JSON.stringify(window.__EMUUSER)));return}const pv=new AU.GoogleAuthProvider();try{await AU.signInWithPopup(auth,pv)}catch(e){if(/popup|environment/.test(e.code||''))AU.signInWithRedirect(auth,pv);else setSync('err',e.code)}},
   logout:async()=>{if(unsub){unsub();unsub=null}if(unsubM){unsubM();unsubM=null}MYMAP=null;PMAPS={};LS.set('pontes_mymap',null);const gs=GROUPS.map(x=>x.id);await AU.signOut(auth);ctxSwitch('');gs.forEach(g=>{LS.set('pontes_st:'+g,null);LS.set('pontes_base:'+g,null)});GROUPS=[];GDOC=null;MEUID=null;render();acctRender()},
-  upd:o=>FS.updateDoc(gref(GID),o).catch(e=>toast('Não deu para salvar: '+esc(e.code||''))),open,create,leave,claim,putMap};
+  upd:o=>FS.updateDoc(gref(GID),o).catch(e=>toast('Não deu para salvar: '+esc(e.code||''))),open,create,leave,claim,putMap,kick:u=>FS.updateDoc(gref(GID),{membros:FS.arrayRemove(u)}).catch(e=>toast('Não deu para tirar: '+esc(e.code||'')))};
  AU.getRedirectResult(auth).catch(e=>setSync('err',e.code));
  setSync('out');
  AU.onAuthStateChanged(auth,async u=>{const u0=u;USER=u;if(unsub){unsub();unsub=null}ready=false;
