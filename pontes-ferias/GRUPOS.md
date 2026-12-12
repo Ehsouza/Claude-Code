@@ -10,20 +10,27 @@
 ## Pessoas no app
 - `st.pessoas = [{id, nome, uid?}]`, sincronizado com o grupo. `'dois'` (nome antigo) quer dizer **todo o grupo**; um id é só essa pessoa.
 - O plano antigo usa os ids `eu` (Edu) e `kiara` (Chiara); quem entra depois ganha um id próprio.
-- Orçamento de férias por pessoa em `st.bud`; votos do Match em `st.mv[id]`; notas do Diário em `trip.r[id]`; "quem conhece" em `st.seenw` (`'dois'`, um id ou lista de ids).
+- Orçamento de férias por pessoa em `st.bud`; votos do Match em `st.mv[id]`; notas do Diário em `trip.r[id]`.
+
+## Mapa-múndi pessoal
+- Cada conta tem o seu mapa (`usuarios/{uid}.mapa`, no app `MYMAP`). Ele vai junto para todos os grupos da pessoa: uma cópia em `grupos/{g}/mapas/{uid}`, que os outros membros leem (`PMAPS`).
+- No grupo, o mapa mostra todo mundo junto: `st.seen`/`st.seenw` são calculados (`mapsDerive`) juntando os mapas dos membros. Cada um só muda o próprio; tirar um país que outra pessoa também conhece tira só do seu.
+- Pessoas ainda sem conta guardam o mapa no grupo (`st.mapas[id]`). Quando a pessoa entra e diz quem é, esse mapa passa para a conta dela.
+- Sem login, os mapas ficam em `st.mapas` no aparelho, como antes.
 - Textos e preços seguem o tamanho do grupo (os dois / todos / você; voos × número de pessoas).
 
 ## Firestore
 - `grupos/{id}`: `{nome, membros:[uid], dono, convite, json, at, by, criado}`. O estado compartilhado (chaves `SH`) vai em `json`, com o mesmo merge de 3 vias de antes.
 - Regras em `firestore.rules`: só membros leem e editam; quem não é membro só pode se pôr em `membros` trazendo o código certo (`entrada == convite`).
-- **Plano antigo** (`planos/compartilhado`): no primeiro login de quem tinha acesso, vira o grupo "Nós dois" e o documento antigo ganha `migrado:{g,c}`. Quando a outra pessoa entra pela primeira vez, o app usa isso para pô-la no mesmo grupo.
+- **Plano antigo** (`planos/compartilhado`) vira o grupo de id fixo **`nos-dois`**. Só os dois e-mails de `legado()` nas regras podem criar, ler e entrar nele (sem convite). No primeiro login de um dos dois, o app grava uma cópia de segurança (`planos/copia-<data>-<uid>`) e cria o grupo com o plano antigo junto com o que estiver no aparelho. O outro, ao entrar, cai direto no mesmo grupo. O documento antigo não é mais alterado.
+- **Cópia em arquivo**: na janela da conta, "Baixar cópia" salva um JSON com o plano aberto e o seu mapa; "Restaurar cópia" põe de volta.
 - A cópia pública (`publico/estado`), que deixava qualquer um ler o plano sem login, não é mais usada e as regras novas fecham.
 
 ## Publicar as regras (manual)
 O deploy automático só publica o site. As regras vão à mão:
 1. Firebase console → projeto **pontes-ferias** → Firestore Database → **Regras**.
-2. Colar o conteúdo de `firestore.rules`, **trocando os dois e-mails de exemplo** do bloco `planos` pelos e-mails que já estão nas regras publicadas.
-3. Publicar. O site de teste e o oficial usam o mesmo Firestore.
+2. Colar o conteúdo de `firestore.rules`, **trocando os dois e-mails de exemplo** da função `legado()` pelos e-mails que já estão nas regras publicadas.
+3. Publicar **antes** de entrar no site novo. O site de teste e o oficial usam o mesmo Firestore.
 
 ## Testes
-Testado com o Firebase Emulator (Auth + Firestore com estas regras): migração do plano antigo pelos dois lados, convite por link, terceira pessoa, mudanças chegando aos outros, quem não é membro sem acesso (ler, entrar com código chutado, ler o plano antigo), sair do grupo e sair da conta. Nos testes o app recebe `emu` no `init.json` e entra com um usuário falso; no site publicado isso não existe.
+Testado com o Firebase Emulator (Auth + Firestore com estas regras): grupo "Nós dois" criado pelo primeiro e encontrado pelo segundo, cópia de segurança, plano antigo intacto, mapas pessoais (cada um só muda o seu, mapa combinado no grupo, mapa igual em outro aparelho, mapa vai junto para um grupo novo), convite por link, terceira pessoa, mudanças chegando aos outros, quem não é membro sem acesso (ler, entrar com código chutado, ler o plano antigo, ler ou escrever mapas, ler dados de outra conta), sair do grupo e sair da conta. Nos testes o app recebe `emu` no `init.json` e entra com um usuário falso; no site publicado isso não existe.

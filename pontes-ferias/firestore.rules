@@ -2,13 +2,22 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function logado() { return request.auth != null; }
+    // Vocês dois, do plano de antes dos grupos. Troquem os dois e-mails pelos de vocês.
+    function legado() {
+      return logado() && request.auth.token.email in ['SEU-EMAIL@gmail.com', 'EMAIL-DA-CHIARA@gmail.com'];
+    }
+    function membro(g) {
+      return logado() && request.auth.uid in get(/databases/$(database)/documents/grupos/$(g)).data.membros;
+    }
 
-    // Grupos: cada grupo é um documento com {nome, membros:[uid], dono, convite, json, at, by}.
-    // Só membros leem e editam. Quem não é membro só pode se pôr na lista de membros
-    // trazendo o código de convite certo (campo "entrada" igual a "convite").
+    // Grupos: {nome, membros:[uid], dono, convite, json, at, by}. Só membros leem e editam.
+    // Quem não é membro só entra trazendo o código de convite certo (campo "entrada" igual a "convite").
+    // O grupo "nos-dois" é o de vocês dois: só os e-mails do legado criam, leem e entram nele.
     match /grupos/{g} {
-      allow read: if logado() && request.auth.uid in resource.data.membros;
+      allow read: if (g == 'nos-dois' && legado())
+        || (logado() && request.auth.uid in resource.data.membros);
       allow create: if logado()
+        && (g != 'nos-dois' || legado())
         && request.resource.data.membros == [request.auth.uid]
         && request.resource.data.dono == request.auth.uid
         && request.resource.data.convite is string
@@ -17,20 +26,30 @@ service cloud.firestore {
         request.auth.uid in resource.data.membros
         || (
           request.resource.data.diff(resource.data).affectedKeys().hasOnly(['membros', 'entrada'])
-          && request.resource.data.entrada == resource.data.convite
           && request.resource.data.membros.hasAll(resource.data.membros)
           && request.resource.data.membros.size() == resource.data.membros.size() + 1
           && request.auth.uid in request.resource.data.membros
+          && (request.resource.data.entrada == resource.data.convite || (g == 'nos-dois' && legado()))
         )
       );
       allow delete: if logado() && request.auth.uid == resource.data.dono;
+
+      // Mapa-múndi de cada pessoa, espelhado no grupo para os outros membros verem combinado.
+      // Só a própria pessoa escreve o dela.
+      match /mapas/{u} {
+        allow read: if membro(g);
+        allow write: if membro(g) && request.auth.uid == u;
+      }
     }
 
-    // Sistema antigo (antes dos grupos). Fica para o primeiro login trazer o plano para um grupo.
-    // Troquem os dois e-mails abaixo pelos de vocês (os mesmos que já estão nas regras publicadas).
+    // Dados pessoais de cada conta (o mapa-múndi). Só a própria pessoa lê e escreve.
+    match /usuarios/{u} {
+      allow read, write: if logado() && request.auth.uid == u;
+    }
+
+    // Plano de antes dos grupos: o app só lê (para criar o grupo "nos-dois") e guarda cópias de segurança.
     match /planos/{id} {
-      allow read, write: if logado()
-        && request.auth.token.email in ['SEU-EMAIL@gmail.com', 'EMAIL-DA-CHIARA@gmail.com'];
+      allow read, write: if legado();
     }
     // A cópia pública do plano antigo não é mais usada: ninguém lê nem escreve.
     match /publico/{id} {
