@@ -37,3 +37,6 @@ O deploy automático só publica o site. As regras vão à mão:
 
 ## Testes
 Testado com o Firebase Emulator (Auth + Firestore com estas regras): grupo "Nós dois" criado pelo primeiro e encontrado pelo segundo, cópia de segurança, plano antigo intacto, mapas pessoais (cada um só muda o seu, mapa combinado no grupo, mapa igual em outro aparelho, mapa vai junto para um grupo novo), convite por link, terceira pessoa, mudanças chegando aos outros, quem não é membro sem acesso (ler, entrar com código chutado, ler o plano antigo, ler ou escrever mapas, ler dados de outra conta), sair do grupo e sair da conta. Nos testes o app recebe `emu` no `init.json` e entra com um usuário falso; no site publicado isso não existe.
+
+## No redesign (branch `claude/confident-noether-yj1nz7`)
+- A aba Grupos virou sub-aba do **Diário** (área 📔). O funcionamento é o mesmo: cartões dos grupos, painel com pessoas, convite, "Sua conta" (cópia, sair, apagar conta) e os botões para ir ao diário ou às pontes.

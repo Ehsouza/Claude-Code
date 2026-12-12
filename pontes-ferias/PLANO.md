@@ -1,7 +1,41 @@
 # Bora?: plano, ideias e o que está em andamento
 
-> Documento vivo com tudo o que foi conversado sobre o futuro do app. Atualizado em 10/12/2026.
+> Documento vivo com tudo o que foi conversado sobre o futuro do app. Atualizado em 12/12/2026.
 > Para o que o app faz hoje e como funciona por dentro, veja `REVISAO.md`.
+
+## Branches e sites (12/12/2026)
+
+| Branch | Para quê | Site |
+|---|---|---|
+| `claude/wizardly-ramanujan-6s7i7r` | linha principal: grupos, segurança, feriados, abrir ao público | teste: https://pontes-ferias--teste-nr8d6w7a.web.app |
+| `claude/confident-noether-yj1nz7` | **redesign** (visual e navegação novos), separado para não mexer na linha principal | redesign: https://pontes-ferias--redesign-jplo1j1n.web.app |
+| `main` | site oficial; só recebe quando o Edu diz "publica" | https://pontes-ferias.web.app |
+
+- O deploy (`.github/workflows/bora-deploy.yml`) escolhe o canal pelo branch: `main` vai para o oficial, o branch do redesign vai para o canal `redesign`, qualquer outro `claude/**` vai para o `teste`. Só o hosting é publicado; as regras do Firestore continuam manuais, coladas pelo Edu no console.
+- Os três sites usam o **mesmo Firebase** (mesmo login, mesmos grupos e dados). Mudanças no formato dos dados (`st`, chaves `SH`, `cleanIn`) feitas num branch afetam quem abre o outro: mexa só no visual e na navegação no redesign, ou combine antes.
+- O redesign partiu do commit `c1de02e` da linha principal (tudo de segurança, grupos e feriados já está nele). Se a linha principal andar, traga com `git merge origin/claude/wizardly-ramanujan-6s7i7r` para o redesign. Se o redesign for aprovado, ele volta para a linha principal (ou direto para a `main` com "publica") por merge, decidido com o Edu.
+- Mexeu num `<script>` do `index.html`? O deploy recalcula a CSP sozinho (`python3 pontes-ferias/csp.py`), mas rode à mão antes de testar localmente com o cabeçalho, ou a página não carrega o script.
+
+## Redesign "mar i sol" (dez/2026, branch `claude/confident-noether-yj1nz7`)
+
+Feito com as skills Impeccable e frontend-design, em três commits:
+
+1. **Visual "mar i sol"** (`98112af`): verde-mar (`#0d6b61`, também no `manifest.webmanifest`) para ações e ponte escolhida, amarelo-sol para feriados, contraste AA no claro e no escuro; sai o azul cobalto. Títulos em Bricolage Grotesque, sem degradê no topo. Próxima viagem vira cartão de embarque no Diário; Diário vazio mostra um convite no lugar de seis zeros.
+2. **Reimaginação: o ano como uma viagem** (`9cca541`):
+   - Nova tela inicial **Ano**: ano em destaque, faixa com as pontes dos 12 meses, cartão de embarque da próxima viagem e linha do tempo das pontes por mês (custo em férias, destino no plano com foto ou 3 sugestões, selo das datas especiais).
+   - **Ficha da ponte**: versões da ponte lado a lado, dias livres, férias e rendimento, aviso de datas ocupadas, recomendação do Claude e os 6 melhores destinos com foto e "Pôr no plano" direto.
+   - **Navegação de 9 abas para 4 áreas** (`AREA` no index.html): Ano (`ano`, `pontes`, `claude`, `feriados`), Explorar (`destinos`), Viagens (`viagens`, `roteiros`, `plano`), Diário (`diario`, `grupos`). As abas antigas viram sub-abas; os `data-tab` continuam os mesmos.
+   - Cabeçalho numa linha no computador; barra de 4 ícones no celular. Sai a reordenação manual das abas (`tabo`), que não faz sentido com 4 áreas fixas.
+3. **Celular sob medida** (`c77be6f`): emojis de volta na navegação (🌉 Ano, 🧭 Explorar, 🧳 Viagens, 📔 Diário) e nos chips das pontes (🏖️ dias livres, 🗓️ férias, ⚠️ conflito, ✨ data especial); saudação pelo horário e pelo nome; ficha da ponte vira gaveta no celular (alça, fecha arrastando, destinos em carrossel, ações fixas no rodapé); vibração leve ao pôr um destino no plano; sem hover no toque; sugestões das pontes em chips que deslizam.
+
+**Cuidados para continuar o redesign**
+- Não reintroduzir `onerror=`/`onclick=` embutidos nem `<script>` de outro site: a CSP bloqueia (o `csp.py` avisa se achar um atributo `on...=`). Firebase vem de `public/fb/`, d3 de `public/d3.min.js`.
+- Todo texto que vem do grupo vai para a tela por `esc()`; ids e números já chegam limpos por `cleanIn`. Novas telas que leem `st` devem tolerar campo faltando (o `render` desenha cada parte dentro de `safe`).
+- A aba Grupos agora fica dentro do Diário: os links "Abrir o diário →" e "Ver as pontes →" e o botão do grupo no topo continuam funcionando, mas confira o caminho no celular.
+- Fontes novas vêm de `fonts.googleapis.com`/`fonts.gstatic.com`, já liberados na CSP. Outra origem (CDN, imagens de outro site) precisa entrar no `csp.py`.
+- Os testes automáticos (Playwright + emulador do Firebase) ainda vivem fora do repositório, na pasta temporária da sessão da linha principal; ao fazer o merge, rodar de novo lá. Alguns testes antigos que clicam nas abas vão precisar ser atualizados para as 4 áreas.
+
+**Antes de abrir ao público (vale para qualquer um dos dois visuais), com o Edu:** testar o login com Google no site com a CSP; colar as regras novas do Firestore; contato na `privacidade.html`; tela de consentimento OAuth em produção com o link da política; conferir a marca "Bora?"; opcionais App Check e alerta de gastos. Depois: guardar os testes no repositório, página de apresentação, idiomas, preços reais (token do Travelpayouts).
 
 ## Em andamento agora
 

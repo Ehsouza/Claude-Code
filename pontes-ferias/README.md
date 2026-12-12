@@ -1,30 +1,21 @@
-# Pontes 2027 Barcelona
+# Bora? · pontes e viagens
 
-Site estático (um único `public/index.html`) pronto para o Firebase Hosting.
+App estático (um único `public/index.html`, com `d3.min.js`, o Firebase em `public/fb/` e os feriados em `public/feriados/`) no Firebase Hosting, projeto `pontes-ferias`.
+
+## Onde está cada coisa
+- `PLANO.md`: plano, histórico e o que está em andamento, incluindo **branches e sites** (teste, redesign, oficial).
+- `GRUPOS.md`: contas, grupos, convites e regras do Firestore.
+- `REVISAO.md` / `REVISAO-RESULTADO.md`: como o app funciona por dentro e a revisão de experiência.
+- `PARTIDA-PROPOSTA.md`, `VIAGEM-PROPOSTA.md`, `FILTROS-PROPOSTA.md`: propostas por funcionalidade.
+- `csp.py`: gera a política de segurança (CSP) no `firebase.json` a partir dos scripts do `index.html`.
+- `feriados/build.py`: gera os feriados de 114 lugares.
 
 ## Publicar
+Não se publica à mão: o GitHub Actions (`.github/workflows/bora-deploy.yml`) publica a cada push.
+- `main` → site oficial https://pontes-ferias.web.app (só quando o Edu diz "publica").
+- `claude/confident-noether-yj1nz7` → canal `redesign`.
+- outro `claude/**` → canal `teste`.
 
-1. Crie um projeto em https://console.firebase.google.com (plano gratuito Spark serve).
-2. No computador:
+O deploy roda `python3 pontes-ferias/csp.py` antes de publicar. As **regras do Firestore** (`firestore.rules`) são coladas à mão no console (Firestore Database → Regras); o arquivo do repositório tem e-mails de exemplo e os de verdade nunca vão para o repositório, que é público.
 
-```bash
-npm install -g firebase-tools
-firebase login
-cd pontes-ferias
-firebase use --add      # escolha o projeto criado
-firebase deploy --only hosting
-```
-
-O site fica em `https://<id-do-projeto>.web.app`.
-
-Para atualizar depois: troque `public/index.html` e rode `firebase deploy --only hosting` de novo.
-
-## Sincronizar entre os dois (Firestore)
-
-1. No Console do Firebase: **Firestore Database → Criar banco de dados** (modo de produção, região europe-west).
-2. **Authentication → Começar → Google → Ativar**.
-3. Em `firestore.rules`, troque os dois e-mails pelos de vocês.
-4. `firebase deploy` (publica o site e as regras).
-5. Cada um abre o site e toca em **Entrar para sincronizar**. Quem entrar primeiro sobe o plano do seu aparelho.
-
-Sem login, o app continua funcionando só no aparelho (localStorage).
+Sem login, o app funciona só no aparelho (localStorage). Com login (Google), os dados ficam no grupo, no Firestore.
