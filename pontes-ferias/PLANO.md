@@ -162,4 +162,4 @@ Relatório completo em `REVISAO-RESULTADO.md`.
 - Feito: os 4 passos do assistente, o resultado editável (trocar, fixar, já conheço, tirar, noites, adicionar parada, refazer, outro país, editar respostas, apagar) e as melhores datas.
 - Também feito: "Dia a dia" da viagem inteira (com datas, deslocamentos, o que fazer e o que comer de cada guia); "Pôr no plano" quando as datas caem numa ponte (grava a parada com mais noites e `vg` = id da viagem); travessias de mar detectadas pelo contorno dos continentes do mapa (`vgSeaF`: mar dos dois lados da linha = travessia; terra de um lado = estrada pela costa).
 - Plano e Pontes mostram a viagem inteira ("A → B → C") com link para abrir (`vgChain`).
-- Falta: horários reais de trem, ônibus e ferry; partida de outras cidades (`VG_BASE`); a aba Roteiros usar o dia a dia da viagem de várias paradas (hoje usa a parada principal).
+- Falta: horários reais de trem, ônibus e ferry; partida de outras cidades (`VG_BASE`). Roteiros já usa a viagem (`vgTrip`: dia a dia, hotel por parada, voo entrando por uma cidade e saindo por outra).
