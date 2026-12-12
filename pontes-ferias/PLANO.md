@@ -167,3 +167,7 @@ Relatório completo em `REVISAO-RESULTADO.md`.
 
 ## Próximo passo: ponto de partida
 - Plano em `PARTIDA-PROPOSTA.md`: partida no estado e no topo, feriados por lugar com pontes automáticas, textos neutros, preços reais por partida, contas para qualquer pessoa.
+
+
+## Contas e grupos (dez/2026)
+Login com Google, grupos de qualquer tamanho, convite por link, migração do plano antigo. Detalhes e passo a passo das regras em `GRUPOS.md`.
