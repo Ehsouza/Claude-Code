@@ -1042,6 +1042,45 @@ a{text-underline-offset:3px}
  .pnt[open]{animation-name:pnup}@keyframes pnup{from{transform:translateY(40px);opacity:.4}}
 }
 @media(prefers-reduced-motion:reduce){.pnt[open]{animation:none}.anrs,.apr{transition:none}}
+/* ---- Celular sob medida + emojis ---- */
+.topbar .in .tabs .ti{font-size:17px;line-height:1}
+.angr{font-size:17px;font-weight:500;color:var(--ink);margin-bottom:6px}
+.pnn i{font-style:normal;font-size:18px;display:block;margin-bottom:2px}
+.pngrab{display:none}
+@media(hover:none){.apr:hover{border-color:var(--bd);box-shadow:none}.anrs:hover{transform:none}}
+.apr:active{transform:scale(.99)}
+@media(max-width:600px){
+ .topbar .in .tabs .ti{font-size:24px}
+ .topbar .in .tabs a{font-weight:600;gap:2px}
+ .topbar .in .tabs a[aria-current=page] .ti{transform:translateY(-1px) scale(1.12)}
+ .topbar .in .tabs .ti{transition:transform .15s ease-out}
+ .angr{font-size:20px;font-family:var(--disp);font-weight:700;letter-spacing:-.01em}
+ .any{font-size:80px}.ans{font-size:16px}
+ .anm{font-size:20px;margin:20px 0 6px;padding:8px 0 4px}
+ .apr{border-radius:22px;padding:14px 14px 12px}
+ .apd b{font-size:32px}
+ .apm h3{font-size:19px}
+ .apk span{font-size:13px;padding:5px 10px}
+ .apsg{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-14px;padding-inline:14px;scroll-snap-type:x proximity}
+ .apsg>span{display:none}
+ .apsg b{flex:none;scroll-snap-align:start;padding:7px 12px;font-size:14px}
+ .apsg::before{content:'🧭';flex:none;align-self:center;font-size:16px}
+ .apdst{min-height:150px;border-radius:16px}
+ .anf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .anf a{padding:14px}
+ .subnav .snin{margin-inline:-16px;padding-inline:16px}
+ /* ficha = gaveta */
+ .pngrab{display:block;width:42px;height:5px;border-radius:3px;background:var(--sub);margin:-6px auto 2px}
+ .pnts{gap:16px;padding-bottom:0}
+ .pnh h2{font-size:30px}
+ .pnx{width:36px;height:36px;font-size:20px}
+ .pnn{gap:6px}.pnn div{padding:10px 10px}.pnn b{font-size:24px}.pnn span{font-size:12px}
+ .pnd{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-inline:-16px;padding:0 16px 4px;scrollbar-width:none}
+ .pdt{flex:0 0 74%;scroll-snap-align:start}
+ .pdpl{min-height:40px;padding:8px 16px}
+ .pnf{position:sticky;bottom:0;margin-inline:-16px;padding:12px 16px calc(14px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--bd);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+ .pnf a,.pnf button{flex:none;min-height:44px;display:inline-flex;align-items:center}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1049,7 +1088,7 @@ a{text-underline-offset:3px}
 <header class="topbar">
  <div class="in">
   <span class="brand"><a href="#pontes" data-go="pontes">Bora?</a> <button type="button" id="osel" aria-label="Saindo de" title="Saindo de (partida padrão)"></button><select id="ysel" aria-label="Ano"><option value="2027">2027</option><option value="2028">2028</option></select></span>
- <nav class="tabs" aria-label="Seções"><a href="#ano" data-go="ano"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17h20"/><path d="M3 17c2-6 5-9 9-9s7 3 9 9"/><path d="M7 17v-4.5M12 17V8M17 17v-4.5"/></svg></i><span>Ano</span></a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></i><span>Explorar</span></a><a href="#viagens" data-go="viagens"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M9 11v5M15 11v5"/></svg></i><span>Viagens</span></a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3M9 7h6"/></svg></i><span>Diário</span></a><button type="button" class="tmore" hidden aria-expanded="false" aria-controls="tsheet">Mais</button></nav>
+ <nav class="tabs" aria-label="Seções"><a href="#ano" data-go="ano"><i class="ti" aria-hidden="true">🌉</i><span>Ano</span></a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true">🧭</i><span>Explorar</span></a><a href="#viagens" data-go="viagens"><i class="ti" aria-hidden="true">🧳</i><span>Viagens</span></a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true">📔</i><span>Diário</span></a><button type="button" class="tmore" hidden aria-expanded="false" aria-controls="tsheet">Mais</button></nav>
   <a class="ctx" id="hctx" href="#pontes" data-go="pontes"></a>
   <a class="hbud" id="hbud" href="#plano" data-go="plano"></a>
   <button class="sync out" id="sync" type="button" title="Sua conta e grupo"><i></i><span>Entrar</span></button>
@@ -3079,8 +3118,8 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;
  const it=WIN.map(w=>{const pl=st.plan[w.id],k=pl?Math.min(pl.v,w.v.length-1):vi(w),v=w.v[k],s=stats(v);return{w,k,v,s,pl,rec:recs.find(o=>o.w===w.id),cs:conf(v),past:s.b<t0}}).sort((a,b)=>a.s.a-b.s.a);
  const rows=planRows(),P2=PEOPLE().map(p=>({n:p.nome,used:rows.filter(r=>counts(r,p.id)).reduce((t,r)=>t+r.s.vac,0),b:budOf(p.id)}));
  const fu=it.filter(x=>!x.past),pa=it.filter(x=>x.past),nPl=fu.filter(x=>x.pl).length,nx=rows.find(r=>r.s.a>=t0),dd=nx?Math.round((nx.s.a-t0)/864e5):0;
- const lugar=calName();
- let h=`<header class="anh"><h1 class="anhy"><span class="any">${Y}</span><span class="anc">Pontes e viagens saindo de ${esc(lugar)}</span></h1>
+ const lugar=calName(),hr=new Date().getHours(),eu=(PEOPLE().find(q=>q.id===me)||(NP()===1?PEOPLE()[0]:null)),nome=eu&&eu.nome&&eu.nome!=='Eu'?eu.nome:'',sau=(hr<5?'Boa noite':hr<12?'Bom dia':hr<19?'Boa tarde':'Boa noite')+(nome?', '+esc(nome):'')+' 👋';
+ let h=`<header class="anh"><p class="angr">${sau}</p><h1 class="anhy"><span class="any">${Y}</span><span class="anc">Pontes e viagens saindo de ${esc(lugar)}</span></h1>
  <p class="ans"><b>${fu.length} ${fu.length===1?'ponte':'pontes'}</b> pela frente, <b>${nPl} com destino</b>. ${P2.map(p=>`${NP()>1?esc(p.n)+': ':''}${p.used} de ${p.b} dias de férias no plano`).join(' · ')}.</p>
  <div class="anr"><div class="anrm" aria-hidden="true">${MES.map(m=>`<span>${m}</span>`).join('')}</div><div class="anrt">${it.map(x=>`<button type="button" class="anrs${x.pl?' pl':''}${x.w.rec?' rc':''}${x.past?' ps':''}" style="left:${pc(x.s.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.s.b+864e5))-pc(x.s.a)).toFixed(2)}%" data-apgo="${x.w.id}" aria-label="${esc(x.w.n)}, ${fmt(x.s.a)}"></button>`).join('')}${t0>=yA&&t0<yB?`<i class="anrn" style="left:${pc(t0).toFixed(2)}%"></i>`:''}</div>
  <p class="anrl"><span><i class="pl"></i>com destino</span><span><i></i>ponte livre</span><span><i class="rc"></i>data especial</span>${t0>=yA&&t0<yB?'<span><i class="nw"></i>hoje</span>':''}</p></div></header>`;
@@ -3089,8 +3128,8 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;
   return`<article class="apr${x.pl?' pl':''}${x.past?' ps':''}${x.w.rec?' rc':''}" id="ap-${x.w.id}" data-apw="${x.w.id}" tabindex="0" role="button" aria-label="${esc(x.w.n)}: abrir a ponte">
   <div class="apd"><b>${x.s.a.getDate()}</b><span>${MES[x.s.a.getMonth()]}</span></div>
   <div class="apm"><h3>${esc(x.w.n)}</h3><p class="apv">${esc(x.v[0])} · ${fmt(x.s.a)} → ${fmt(x.s.b)}</p>
-  <p class="apk"><span>${x.s.off} dias livres</span><span class="k2">${x.s.vac?apDias(x.s.vac)+' de férias':'sem gastar férias'}</span>${x.cs.length?'<span class="k3">choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">${esc(x.rec.t)}</span>`:''}</p></div>
-  <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':`<div class="apsg"><span>Melhores destinos agora</span>${sg.map(o=>`<b>${esc(D[o.i][0])}<em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
+  <p class="apk"><span>🏖️ ${x.s.off} dias livres</span><span class="k2">${x.s.vac?'🗓️ '+apDias(x.s.vac)+' de férias':'🎉 sem gastar férias'}</span>${x.cs.length?'<span class="k3">⚠️ choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">✨ ${esc(x.rec.t)}</span>`:''}</p></div>
+  <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>✈️ No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':`<div class="apsg"><span>🧭 Melhores destinos agora</span>${sg.map(o=>`<b>${esc(D[o.i][0])}<em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
  </article>`};
  h+='<section class="anl" aria-label="Pontes do ano">';let lm=-1;
  fu.forEach(x=>{const m=x.s.a.getMonth();if(m!==lm){h+=`<h2 class="anm">${x.s.a.toLocaleDateString('pt-BR',{month:'long'})}</h2>`;lm=m}h+=row(x)});
@@ -3100,27 +3139,31 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;
  box.innerHTML=h;try{photoObs()}catch(e){}}
 function openPonte(id){if(!WIN.some(w=>w.id===id))return;st.w=id;st.sel=null;save();render();fillPonte();const d=document.getElementById('pnt');if(!d.open)d.showModal();document.getElementById('pnts').scrollTop=0}
 function fillPonte(){const w=win(st.w),k=vi(w),v=w.v[k],s=stats(v),pl=st.plan[w.id],cs=conf(v),rec=RECY().find(o=>o.w===w.id),top=apRank(w,v).out.slice(0,6);
- document.getElementById('pnts').innerHTML=`<header class="pnh"><div><p class="pnk">${fmt(s.a)} → ${fmt(s.b)}${s.b.getFullYear()>Y?' de '+(Y+1):''}</p><h2 id="pntt">${esc(w.n)}</h2></div><button type="button" class="pnx" data-apx aria-label="Fechar">×</button></header>
+ document.getElementById('pnts').innerHTML=`<div class="pngrab" aria-hidden="true"></div><header class="pnh"><div><p class="pnk">${fmt(s.a)} → ${fmt(s.b)}${s.b.getFullYear()>Y?' de '+(Y+1):''}</p><h2 id="pntt">${esc(w.n)}</h2></div><button type="button" class="pnx" data-apx aria-label="Fechar">×</button></header>
  ${w.v.length>1?`<div class="pnv" role="group" aria-label="Versões da ponte">${w.v.map((x,i)=>{const t=stats(x);return`<button type="button" data-apv="${i}" aria-pressed="${i===k}"><b>${esc(x[0])}</b><span>${fmt(t.a)} → ${fmt(t.b)}</span><span>${t.off} dias · ${t.vac?apDias(t.vac)+' de férias':'sem férias'}</span>${conf(x).length?'<em>choca com datas ocupadas</em>':''}</button>`}).join('')}</div>`:''}
- <div class="pnn"><div><b>${s.off}</b><span>dias livres seguidos</span></div><div><b>${s.vac}</b><span>${s.vac===1?'dia de férias':'dias de férias'}</span></div><div><b>${s.vac?nf(s.off/s.vac)+'×':'grátis'}</b><span>${s.vac?'dias livres por dia de férias':'não gasta férias'}</span></div></div>
+ <div class="pnn"><div><i>🏖️</i><b>${s.off}</b><span>dias livres seguidos</span></div><div><i>🗓️</i><b>${s.vac}</b><span>${s.vac===1?'dia de férias':'dias de férias'}</span></div><div><i>⚡</i><b>${s.vac?nf(s.off/s.vac)+'×':'grátis'}</b><span>${s.vac?'dias livres por dia de férias':'não gasta férias'}</span></div></div>
  ${w.t?`<p class="pnt0">${esc(w.t)}</p>`:''}
  ${cs.length?`<p class="pnw">Choca com ${cs.map(c=>esc(c.t||'uma data ocupada')).join(', ')}.</p>`:''}
- ${rec?`<div class="pnr"><b>Recomendado pelo Claude: ${esc(rec.t)}</b><p>${esc(rec.why)}</p></div>`:''}
+ ${rec?`<div class="pnr"><b>✨ Recomendado pelo Claude: ${esc(rec.t)}</b><p>${esc(rec.why)}</p></div>`:''}
  ${pl?`<div class="pnp"><span>No plano</span><b>${esc(vgChain(pl)||pl.d)}</b><button type="button" data-apd="${esc(pl.d)}">Ver destino</button><button type="button" data-aprm>Tirar do plano</button></div>`:''}
  <h3 class="pnh3">${pl?'Outras ideias para essas datas':'Melhores destinos para essas datas'}</h3>
- <div class="pnd">${top.map(o=>{const d=D[o.i],inp=inPlanQ(w.id,k,d[0]);return`<article class="pdt"><button type="button" class="pdph" data-ph="${esc(d[0])}" data-apd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}"><span class="pds">${nf(o.sc)}</span></button><div class="pdb"><h4>${esc(d[0])}</h4><p>${esc(ctry(d).join(', '))}</p><p>${o.hi}° · ${hrs(d[4])} h de voo · €${o.pr}</p><button type="button" class="pdpl${inp?' on':''}" data-app="${esc(d[0])}" aria-pressed="${inp}">${inp?'No plano':'Pôr no plano'}</button></div></article>`}).join('')}</div>
+ <div class="pnd">${top.map(o=>{const d=D[o.i],inp=inPlanQ(w.id,k,d[0]);return`<article class="pdt"><button type="button" class="pdph" data-ph="${esc(d[0])}" data-apd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}"><span class="pds">⭐ ${nf(o.sc)}</span></button><div class="pdb"><h4>${esc(d[0])}</h4><p>${esc(ctry(d).join(', '))}</p><p>${o.hi}° · ${hrs(d[4])} h de voo · €${o.pr}</p><button type="button" class="pdpl${inp?' on':''}" data-app="${esc(d[0])}" aria-pressed="${inp}">${inp?'✓ No plano':'Pôr no plano'}</button></div></article>`}).join('')}</div>
  <div class="pnf"><a href="#destinos" data-go="destinos" data-apclose>Ver todos os destinos</a><button type="button" data-vgnew="ponte">Montar viagem com várias paradas</button><a href="#pontes" data-go="pontes" data-apclose>Ver no calendário</a></div>`;
  try{photoObs()}catch(e){}}
 document.addEventListener('click',e=>{const T=e.target;
  const g=T.closest('[data-apgo]');if(g){const el=document.getElementById('ap-'+g.dataset.apgo);if(el){const dt=el.closest('details');if(dt)dt.open=true;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1400)}return}
  const v=T.closest('[data-apv]');if(v){st.v[st.w]=+v.dataset.apv;save();render();fillPonte();return}
  const d=T.closest('[data-apd]');if(d){openDest(d.dataset.apd);return}
- const p=T.closest('[data-app]');if(p){const w=win(st.w);togglePlan(w.id,vi(w),p.dataset.app);fillPonte();return}
+ const p=T.closest('[data-app]');if(p){try{navigator.vibrate&&navigator.vibrate(12)}catch(e){}const w=win(st.w);togglePlan(w.id,vi(w),p.dataset.app);fillPonte();return}
  if(T.closest('[data-aprm]')){delete st.plan[st.w];save();render();fillPonte();return}
  if(T.closest('[data-apx],[data-apclose]')){const x=document.getElementById('pnt');if(x.open)x.close();return}
  const r=T.closest('[data-apw]');if(r){openPonte(r.dataset.apw)}});
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-apw]')){e.preventDefault();openPonte(e.target.dataset.apw)}});
 document.getElementById('dd').addEventListener('close',()=>{if(document.getElementById('pnt').open)fillPonte()});
+(()=>{const dl=document.getElementById('pnt'),sc=document.getElementById('pnts');let y0=null,dy=0;
+ dl.addEventListener('touchstart',e=>{if(innerWidth>600||sc.scrollTop>0||e.target.closest('.pnv,.pnd'))return;y0=e.touches[0].clientY;dy=0;dl.style.transition='none'},{passive:true});
+ dl.addEventListener('touchmove',e=>{if(y0==null)return;dy=Math.max(0,e.touches[0].clientY-y0);dl.style.transform=dy?`translateY(${dy}px)`:''},{passive:true});
+ dl.addEventListener('touchend',()=>{if(y0==null)return;y0=null;dl.style.transition='transform .2s ease-out';if(dy>110){dl.style.transform='translateY(100%)';setTimeout(()=>{dl.close();dl.style.transform='';dl.style.transition=''},180)}else dl.style.transform=''})})();
 function brCenter(){const c=$('#dbr'),on=c&&c.querySelector('[aria-pressed=true]');if(on)c.scrollLeft=on.offsetLeft-c.offsetLeft-(c.clientWidth-on.offsetWidth)/2}
 addEventListener('popstate',()=>{if(HIGN){HIGN=false;return}const od=[...document.querySelectorAll('dialog')].find(x=>x.open);if(od){od.close();return}if(CURT)SCR[CURT]=scrollY;const t=location.hash.slice(1);show(t);window.scrollTo(0,SCR[CURT]||0)});
 document.querySelectorAll('dialog').forEach(d=>{const o=d.showModal.bind(d);d.showModal=()=>{o();try{history.pushState({dlg:d.id},'',location.href)}catch(e){}};d.addEventListener('close',()=>setTimeout(()=>{if(![...document.querySelectorAll('dialog')].some(x=>x.open)&&history.state&&history.state.dlg===d.id){HIGN=true;history.back()}},0))});
