@@ -1,6 +1,8 @@
 # Deploy do app "Bora?" (pontes-ferias) no Firebase Hosting.
 # - Push em branch claude/** que mexe em pontes-ferias/public -> site de TESTE (canal "teste").
 # - Push na main que mexe em pontes-ferias/public -> site OFICIAL (no ar).
+# - Push no branch do redesign (claude/confident-noether-yj1nz7) -> canal próprio "redesign",
+#   separado do teste e do oficial.
 # - Também dá para rodar à mão (workflow_dispatch).
 # Publica só o hosting: as regras do Firestore continuam manuais.
 # Secret: FIREBASE_SERVICE_ACCOUNT_PONTES_FERIAS (criado com firebase init hosting:github).
@@ -20,7 +22,7 @@ on:
         options: ["teste", "no-ar"]
 
 concurrency:
-  group: bora-deploy-${{ github.ref_name == 'main' && 'no-ar' || github.event.inputs.destino || 'teste' }}
+  group: bora-deploy-${{ github.ref_name == 'main' && 'no-ar' || (github.ref_name == 'claude/confident-noether-yj1nz7' && 'redesign') || github.event.inputs.destino || 'teste' }}
   cancel-in-progress: true
 
 jobs:
@@ -39,5 +41,5 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_PONTES_FERIAS }}
           projectId: pontes-ferias
           entryPoint: pontes-ferias
-          channelId: ${{ (github.ref_name == 'main' || github.event.inputs.destino == 'no-ar') && 'live' || 'teste' }}
+          channelId: ${{ (github.ref_name == 'main' || github.event.inputs.destino == 'no-ar') && 'live' || (github.ref_name == 'claude/confident-noether-yj1nz7' && 'redesign') || 'teste' }}
           expires: 30d

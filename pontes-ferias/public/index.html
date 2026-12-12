@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Bora?"><meta name="theme-color" content="#2450e6">
+<link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Bora?"><meta name="theme-color" content="#0d6b61">
 <title>Bora? · Pontes 2027 Barcelona</title>
 <meta name="claude:search" content="Planejador de viagens para os feriados e pontes de 2027 em Barcelona. Escolha uma ponte no calendário do ano, veja quantos dias de férias ela custa, e um mapa-múndi classifica destinos pelo clima daquela época, distância de voo e estilo de viagem. Mostra preço estimado do voo, permite esconder países já visitados e destaca combos de dois países vizinhos. Marca datas ocupadas e avisa quando uma ponte choca com elas. Organizado em abas (Pontes, Destinos, Roteiros, Recomendado pelo Claude, Plano, Feriados), incluindo datas especiais como o eclipse total de 2 de agosto de 2027, com cabeçalho fixo. Traz roteiros prontos dia a dia (Viena e Bratislava; Coreia e Japão) e um plano anual com orçamento de dias de férias, que dá para copiar. Parece um mapa de rotas de revista de bordo com um calendário.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE calm, minimal product UI for two people planning trips
-   IDEA a quiet planning app: monochrome calendar and atlas, ink marks on paper
-   PICTURE the 2027 year line with bridges as grey bars, the chosen one in ink; a pale world map with ink dots sized by score
-   COLOUR white or near-black ground, neutral greys, cobalt for actions and best picks, a little coral for holidays and Claude picks, muted red for conflicts
-   TYPE Geist 600 for titles + Geist 400 for text
+/* VOICE calm product UI for people planning long weekends out of Barcelona
+   IDEA "mar i sol": the Mediterranean in two colours. Sea for what you choose, sun for the days off
+   PICTURE the year calendar with holidays as sun dots and the chosen ponte in sea green; the next trip as a boarding pass
+   COLOUR white or deep-night ground, sea-salt greys, sea green (--acc) for actions and the chosen ponte, sun amber (--acc2/--sun) for holidays and Claude picks, muted red for conflicts
+   TYPE Bricolage Grotesque 700 for page titles (travel-poster voice) + Geist for everything else
    LAYOUT sticky header with tabs; each tab one focused view. Phone: tabs move to a bottom bar */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0c);--ink:light-dark(#111113,#f2f2f3);--mut:light-dark(#6e6e76,#9b9ba4);--bd:light-dark(#e8e8eb,#242427);--pan:light-dark(#f7f7f8,#141416);--sub:light-dark(#d6d6db,#3b3b41);--mid:light-dark(#9a9aa2,#6b6b73);--warn:light-dark(#b42318,#f97066);--land:light-dark(#e9e9ec,#1d1d20);--ocean:light-dark(#f3f6fd,#0d1120);--brd:light-dark(#ffffff,#0b0b0c);--acc:light-dark(#2450e6,#7d9bff);--on:light-dark(#ffffff,#0b0b0c);--acc2:light-dark(#e2582c,#ff8a5c);--tint:light-dark(#eff3ff,#121a33)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1620);--ink:light-dark(#13212f,#eef2f4);--mut:light-dark(#5d6a74,#9aa7b0);--bd:light-dark(#e3e8e6,#1f2c37);--pan:light-dark(#f3f5f4,#131f2a);--sub:light-dark(#d3dbd8,#34434f);--mid:light-dark(#93a0a8,#66757f);--warn:light-dark(#b42318,#f97066);--land:light-dark(#e6ebe9,#1a2833);--ocean:light-dark(#f1f7f6,#0a1a22);--brd:light-dark(#ffffff,#0c1620);--acc:light-dark(#0d6b61,#4fd1bd);--on:light-dark(#ffffff,#0c1620);--acc2:light-dark(#a65a00,#ffb547);--sun:light-dark(#ffc940,#e0a72e);--tint:light-dark(#e4f2ef,#10292b);--disp:'Bricolage Grotesque',Geist,system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -29,7 +29,7 @@ button{cursor:pointer}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1180px;margin:0 auto}
-.top{border-bottom:1px solid var(--bd);background:linear-gradient(180deg,var(--tint),var(--bg) 85%)}
+.top{border-bottom:1px solid var(--bd);background:var(--bg)}
 .topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
 .topbar a{color:inherit;text-decoration:none}
 .topbar .in{max-width:1180px;margin:0 auto;padding:12px max(5vw,16px) 0;display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap}
@@ -182,7 +182,7 @@ dialog.gd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .dsw input{flex:1}
 #mbtn{flex:none;height:46px;border-radius:12px;border:1px solid color-mix(in srgb,var(--acc2) 40%,var(--bd));background:color-mix(in srgb,var(--acc2) 8%,var(--bg));color:var(--acc2);font-weight:600;padding:0 14px;font-size:15px}
 .dwrap{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.wbtn{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:10px 18px 10px 10px;font-weight:600;font-size:15px;color:#fff;background:linear-gradient(120deg,#2450e6,#a23ee6 55%,#e2582c)}
+.wbtn{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:10px 18px 10px 10px;font-weight:600;font-size:15px;color:var(--bg);background:var(--ink)}
 .wbtn span{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.22);font-size:12px}
 .dach{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:10px;margin-top:10px}
 .ach{border:1px solid var(--bd);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:2px;opacity:.6}
@@ -873,6 +873,56 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .vgpl{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 14px}.vgpl small{color:var(--mut)}
 
 @media(max-width:600px){dialog.vgd{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;margin:0}.vgsh{flex-wrap:wrap}.vgnt{margin-left:42px}.vgcta{margin:10px 0 0}}
+/* ---- Redesign "mar i sol" (layer on top of the rules above) ---- */
+h1,h2{font-family:var(--disp);font-weight:700;letter-spacing:-.025em}
+h1{font-size:clamp(30px,4.2vw,46px)}h2{font-size:clamp(24px,2.8vw,32px)}
+::selection{background:color-mix(in srgb,var(--sun) 55%,transparent);color:var(--ink)}
+a{text-underline-offset:3px}
+.brand::before{width:10px;height:10px;background:var(--sun);box-shadow:inset 0 -3px 0 color-mix(in srgb,var(--acc2) 45%,transparent)}
+.brand>a{font-family:var(--disp);font-weight:700;font-size:19px}
+#osel,#ysel{background:var(--pan);color:var(--ink)}
+.hbud{background:var(--pan);color:var(--ink)!important}
+.tabs a[aria-current=page]{color:var(--acc);border-bottom-color:var(--acc)}
+.wel{border-color:var(--bd);background:var(--pan)}
+.cta,.add,.copy,.seenin button,.bf button,.vgb1{border-radius:999px}
+.mapb{border-radius:999px}
+.wbtn span{background:color-mix(in srgb,var(--bg) 20%,transparent)}
+.dcp,.ddgw{background:var(--pan) center/cover no-repeat}
+.mph{background:var(--pan) center/cover}
+/* holidays read as sun */
+.cal .d.hol{color:var(--acc2)}
+.cal .d.hol::after,.rleg .hol::after{background:var(--sun);width:5px;height:5px;margin-left:-2.5px}
+/* next trip = boarding pass */
+.cdn{--tk:light-dark(#0d6b61,#12544d);--tkon:#ffffff;position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;padding:0;border-radius:18px;background:var(--tk);color:var(--tkon);overflow:hidden;max-width:620px}
+.cdn::before,.cdn::after{content:'';position:absolute;right:118px;width:22px;height:22px;border-radius:50%;background:var(--bg);transform:translateX(50%)}
+.cdn::before{top:-11px}.cdn::after{bottom:-11px}
+.cdm{display:flex;flex-direction:column;gap:2px;padding:18px 22px 20px}
+.cdk{text-transform:none;letter-spacing:0;font-size:13px;color:color-mix(in srgb,var(--tkon) 78%,transparent)}
+.cdn .cdm>b{font-family:var(--disp);font-weight:700;font-size:34px;letter-spacing:-.02em;line-height:1.05;margin:2px 0}
+.cdm>span:last-child{font-size:15px;color:color-mix(in srgb,var(--tkon) 86%,transparent)}
+.cdc{width:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:2px dashed color-mix(in srgb,var(--tkon) 45%,transparent);padding:14px 8px}
+.cdc .cdd{font-family:var(--disp);font-size:40px;font-weight:700;color:#ffc940;line-height:1;font-variant-numeric:tabular-nums}
+.cdc span{font-size:13px;color:color-mix(in srgb,var(--tkon) 80%,transparent)}
+/* diary stats */
+.dstats div{background:var(--pan);border-color:transparent}
+.dstats b{font-family:var(--disp);font-weight:700}
+.dstats.z{display:block}
+.dst0{color:var(--mut);font-size:15px;max-width:60ch;padding:14px 16px;border-radius:14px;border:1px dashed var(--sub)}
+.exbox>summary h3{color:var(--acc)}
+/* tab icons (phone bar and More sheet) */
+.tabs .ti svg{width:22px;height:22px;display:block;margin:0 auto 1px}
+.tsr a svg{width:20px;height:20px;vertical-align:-4px;margin-right:8px}
+@media(max-width:600px){
+ .topbar .in{gap:4px 8px;padding-top:10px}
+ .brand{order:1}.sync{order:2;margin-left:auto;padding:4px 11px}
+ .ctx{order:3;flex:1 1 0;font-size:13px;line-height:24px;min-height:24px;padding-bottom:8px}
+ .hbud{order:4;padding:2px 10px;align-self:flex-start}
+ #osel{max-width:118px}
+ .tabs a[aria-current=page],.tmore.on{border-top-color:var(--acc);color:var(--acc)}
+ .cdn{grid-template-columns:minmax(0,1fr) 96px}.cdn::before,.cdn::after{right:96px}.cdc{width:96px}
+ .cdn .cdm>b{font-size:28px}.cdc .cdd{font-size:32px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -885,7 +935,7 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
   <button class="sync out" id="sync" type="button" title="Sua conta e grupo"><i></i><span>Entrar</span></button>
  </div>
  <nav class="tabs" aria-label="Seções">
-  <a href="#grupos" data-go="grupos"><i class="ti" aria-hidden="true">👥</i>Grupos</a><a href="#pontes" data-go="pontes"><i class="ti" aria-hidden="true">🌉</i>Pontes</a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true">🧭</i>Destinos</a><a href="#viagens" data-go="viagens"><i class="ti" aria-hidden="true">🧳</i>Viagens</a><a href="#roteiros" data-go="roteiros"><i class="ti" aria-hidden="true">🗺️</i>Roteiros</a><a href="#claude" data-go="claude"><i class="ti" aria-hidden="true">✨</i><span class="lg">Recomendado pelo Claude</span><span class="sm">Claude</span></a><a href="#plano" data-go="plano"><i class="ti" aria-hidden="true">📅</i>Plano</a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true">📔</i>Diário</a><a href="#feriados" data-go="feriados"><i class="ti" aria-hidden="true">🎉</i>Feriados</a><button type="button" class="tmore" aria-expanded="false" aria-controls="tsheet"><i class="ti" aria-hidden="true">⋯</i>Mais</button>
+  <a href="#grupos" data-go="grupos"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="16.5" cy="9" r="2.6"/><path d="M16 14.2c2.4.1 4 1.7 4.5 4.8"/></svg></i>Grupos</a><a href="#pontes" data-go="pontes"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17h20"/><path d="M3 17c2-6 5-9 9-9s7 3 9 9"/><path d="M7 17v-4.5M12 17V8M17 17v-4.5"/></svg></i>Pontes</a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></i>Destinos</a><a href="#viagens" data-go="viagens"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M9 11v5M15 11v5"/></svg></i>Viagens</a><a href="#roteiros" data-go="roteiros"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg></i>Roteiros</a><a href="#claude" data-go="claude"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.3 2.7 6.4 7 7-4.3.6-6.4 2.7-7 7-.6-4.3-2.7-6.4-7-7 4.3-.6 6.4-2.7 7-7z"/><path d="M19 16.5c.2 1.4.9 2.1 2.3 2.3-1.4.2-2.1.9-2.3 2.3-.2-1.4-.9-2.1-2.3-2.3 1.4-.2 2.1-.9 2.3-2.3z"/></svg></i><span class="lg">Recomendado pelo Claude</span><span class="sm">Claude</span></a><a href="#plano" data-go="plano"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></i>Plano</a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3M9 7h6"/></svg></i>Diário</a><a href="#feriados" data-go="feriados"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></i>Feriados</a><button type="button" class="tmore" aria-expanded="false" aria-controls="tsheet"><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="18.5" cy="12" r="1.2"/></svg></i>Mais</button>
  </nav>
  <div class="tsheet" id="tsheet" hidden></div>
 </header>
@@ -2880,7 +2930,7 @@ var TBAR=4;
 function applyTabs(){const n=$('.tabs'),o=TABO();o.forEach((t,i)=>{const a=n.querySelector(`[data-go="${t}"]`);if(a){n.appendChild(a);a.classList.toggle('tx',i>=TBAR)}});n.appendChild(n.querySelector('.tmore'));const cur=(location.hash||'').slice(1).split('?')[0];$('.tmore').classList.toggle('on',o.indexOf(cur)>=TBAR)}
 function moreSheet(open){const sh=$('#tsheet'),b=$('.tmore');if(open===undefined)open=sh.hidden;if(!open){sh.hidden=true;b.setAttribute('aria-expanded','false');return}
  const o=TABO(),N={grupos:'Grupos',pontes:'Pontes',destinos:'Destinos',viagens:'Viagens',roteiros:'Roteiros',claude:'Recomendado pelo Claude',plano:'Plano',diario:'Diário',feriados:'Feriados'};
- const ic=t=>$(`.tabs [data-go="${t}"] .ti`).textContent;
+ const ic=t=>$(`.tabs [data-go="${t}"] .ti`).innerHTML;
  sh.innerHTML=o.slice(TBAR).map(t=>`<div class="tsr"><a href="#${t}" data-go="${t}" data-sheet>${ic(t)} ${N[t]}</a><button type="button" class="tsup" data-tup="${t}">pôr na barra</button></div>`).join('')+`<p class="tsh">Na barra ficam as ${TBAR} primeiras abas. Para mudar a ordem, segurem uma aba da barra e arrastem.</p>`;
  sh.hidden=false;b.setAttribute('aria-expanded','true')}
 document.addEventListener('click',e=>{if(e.target.closest('.tmore')){moreSheet();return}const u=e.target.closest('[data-tup]');if(u){const o=TABO().filter(t=>t!==u.dataset.tup);o.splice(TBAR-1,0,u.dataset.tup);st.tabo=o;save();applyTabs();moreSheet(true);return}if(!$('#tsheet').hidden&&(e.target.closest('[data-sheet]')||!e.target.closest('#tsheet')))moreSheet(false)});
@@ -3087,7 +3137,7 @@ function renderDiary(){
  // próxima viagem
  const nx=Object.keys(YEARS).flatMap(y=>YEARS[y].WIN.filter(w=>(st.plans[y]||{})[w.id]).map(w=>{const p=st.plans[y][w.id],v=w.v[Math.min(p.v,w.v.length-1)];return{n:p.d,a:P(v[1]),w:w.n}})).concat(st.ex.map(x=>({n:x.t,a:P(x.a),w:''}))).filter(r=>r.a>=t).sort((a,b)=>a.a-b.a)[0];
  const dd=nx?Math.round((nx.a-t)/864e5):0;
- $('#dnext').innerHTML=nx?`<div class="cdn"><span class="cdk">Próxima viagem</span><b>${esc(nx.n)}</b><span>${dd===0?'é hoje! ✈️':dd===1?'amanhã!':`em <b class="cdd">${dd}</b> dias`} · ${fmt(nx.a)}${nx.w?' · '+esc(nx.w):''}</span></div>`:'';
+ $('#dnext').innerHTML=nx?`<div class="cdn"><div class="cdm"><span class="cdk">Próxima viagem</span><b>${esc(nx.n)}</b><span>${fmt(nx.a)}${nx.w?' · '+esc(nx.w):''}</span></div><div class="cdc">${dd===0?'<b class="cdd">Hoje</b><span>bora!</span>':dd===1?'<b class="cdd">Amanhã</b><span>bora!</span>':`<b class="cdd">${dd}</b><span>dias</span>`}</div></div>`:'';
  // números
  const TJ=T.filter(z=>z.who==='dois'),vis=new Set(TJ.flatMap(tPl));
  const knows=(trips,useList)=>{const K=new Map(),add=(c,w)=>{c=pfix(c);if(!c)return;const s_=K.get(c)||new Set();whoIds(w).forEach(x=>s_.add(x));K.set(c,s_)};
@@ -3099,7 +3149,7 @@ function renderDiary(){
  $('#dmy').innerHTML=yrs.length>1?[0,...yrs].map(y=>`<button type="button" data-dy="${y}" aria-pressed="${DYR===y}">${y?'até '+y:'Tudo'}</button>`).join(''):'';$('#dmplay').hidden=yrs.length<2;
  const pts=TJ.map(tCoord).filter(Boolean),km=Math.round(pts.reduce((s,q)=>s+2*gcd(HOME,q),0)),days=TJ.reduce((s,z)=>s+tDays(z),0);
  const visC=[...vis].filter(isC),nIl=[...vis,...both,...seen].filter(c=>ILHA[c]).length,cont=new Set(visC.map(contOf).filter(Boolean));
- $('#dstats').innerHTML=[[TJ.length,TJ.length===1?'viagem juntos':'viagens juntos'],[visC.length,visC.length===1?'país':'países'],[cont.size,cont.size===1?'continente':'continentes'],[days,'dias viajando'],[km.toLocaleString('pt-BR'),'km voados'],[(km/40075).toFixed(1).replace('.',','),'voltas ao mundo']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
+ $('#dstats').classList.toggle('z',!TJ.length);$('#dstats').innerHTML=!TJ.length?'<p class="dst0">Quando registrarem a primeira viagem, aqui aparecem os países, continentes e quilômetros de vocês juntos.</p>':[[TJ.length,TJ.length===1?'viagem juntos':'viagens juntos'],[visC.length,visC.length===1?'país':'países'],[cont.size,cont.size===1?'continente':'continentes'],[days,'dias viajando'],[km.toLocaleString('pt-BR'),'km voados'],[(km/40075).toFixed(1).replace('.',','),'voltas ao mundo']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
  $('#dmap').innerHTML=diaryMap(visM,seenM,TJm.map(tCoord).filter(Boolean),bothM,KM);$('#dlgB').textContent=TodosC()+' já conhecem';$('#dlgE').textContent=pname(me||'eu');$('#dlgK').textContent=NP()===2?pname(PEOPLE().find(p=>p.id!==(me||'eu')).id):'outra pessoa';dmScale();dmFit();if(DSEL||DSELZ)dPopRender();
  $('#dpass').innerHTML=vis.size||seen.size||both.size?[...vis].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp" data-stc="${esc(c)}">${flag(c)}${esc(c)}</button>`).join('')+[...both].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp bo" data-stc="${esc(c)}" title="${TodosC()} já conhecem, mas não foram juntos">${flag(c)}${esc(c)}</button>`).join('')+[...seen].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>{const w=[...KN.get(c)];return`<button type="button" class="stp sn${w.includes(me||'eu')?'':' sk'}" data-stc="${esc(c)}" title="Só ${esc(w.map(pname).join(' e '))} ${w.length>1?'conhecem':'conhece'}">${flag(c)}${esc(c)}</button>`}).join(''):'<span class="note">Os carimbos aparecem aqui conforme vocês registram viagens.</span>';
  $('#dwant').innerHTML=(st.want||[]).length?st.want.map(pfix).sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<span class="stp wt"><button type="button" class="lnk" data-stc="${esc(c)}">⭐ ${flag(c)}${esc(c)}</button><button type="button" class="lnk" data-wun="${esc(c)}" aria-label="Tirar ${esc(c)} da lista">×</button></span>`).join(''):'<span class="note">Nenhum ainda.</span>';
