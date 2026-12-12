@@ -13,6 +13,16 @@ Hoje o app inteiro assume Barcelona. Só o Criar viagem já aceita outra cidade 
 | Textos | "de Barcelona", "a 2h de Barcelona" em blurbs, PROP/REC27, notas | ~120 menções |
 | Pessoas | Edu e Chiara fixos (`WHO`, regras do Firestore com 2 e-mails) | sync |
 
+## Feito (dez/2026)
+- **Partida no topo** (`#osel`, `st.orig`, fica neste aparelho). `applyOrig()` recalcula `d[4]` (horas) e `PR` (preço) de todos os destinos para a partida escolhida; Barcelona usa os medidos (guardados em `D0FH`/`PR0`). Ranking, notas, mapa (arcos saem da partida), clima comparado, Destinos, Roteiros, Plano, Criar viagem e links de voo usam a partida. A própria cidade de partida (até 35 km) sai da lista.
+- **Tempos reais de voo** para 54 cidades: `public/voos/<IATA>.json`, gerados por `voos/build.py` a partir de [Jonty/airline-route-data](https://github.com/Jonty/airline-route-data) (rotas diretas com duração; uma escala = soma das pernas + 1 h). Conferido com os tempos medidos de BCN: diretos batem em 97%. O app baixa só o arquivo da partida escolhida. Sem rota conhecida: estimativa pela distância.
+- **Preços** de outras partidas ainda estimados pela distância (curva calibrada em BCN).
+
+## Fontes de voos (pesquisa dez/2026)
+- Rotas e tempos: Jonty/airline-route-data (grátis, JSON, atualizado até set/2026, sem licença declarada). OpenFlights está congelado em 2014. OurAirports serve para aeroportos (domínio público).
+- Preços: Travelpayouts/Aviasales Data API é a única grátis viável (cadastro de afiliado, token no servidor, preços em cache por mês). Amadeus Self-Service foi desligado em jul/2026; Kiwi só por convite; Skyscanner só parceiros; Duffel cobra por reserva. Libs de Google Flights (fast-flights, fli) violam os termos.
+- Plano: GitHub Action semanal que roda `build.py` (rotas) e busca preços na Travelpayouts (token em secret), gravando JSON em `public/voos/`.
+
 ## Ordem proposta
 1. **Partida no estado e no topo.** Seletor "Saindo de" no cabeçalho (padrão Barcelona), guardado em `st.orig`. Funções únicas `fh(d)` e `preco(d)`: de BCN usam os dados medidos; das outras cidades, a estimativa por distância do Criar viagem. Ranking, mapa (arcos saem da cidade escolhida), Destinos, Roteiros, Plano e links passam a usar essas funções. Destinos "de carro" só valem como carro para quem sai de perto.
 2. **Feriados por lugar e pontes automáticas.** Calendário por país e região (começar por Espanha por comunidade, Portugal e Brasil por estado), e as pontes geradas sozinhas a partir dos feriados (feriado na terça ou quinta = ponte de 4 dias, etc.), em vez de escritas à mão.

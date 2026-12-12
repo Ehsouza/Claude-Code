@@ -36,6 +36,7 @@ button{cursor:pointer}
 .brand::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--acc2);margin-right:8px;vertical-align:1px}
 .brand{font-weight:600;font-size:17px;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
 .brand a{color:inherit;text-decoration:none}
+#osel{font:inherit;font-weight:500;border:0;background:var(--tint);color:var(--acc);border-radius:8px;padding:2px 4px;cursor:pointer;max-width:150px;margin-right:4px}
 #ysel{font:inherit;font-weight:600;border:0;background:var(--tint);color:var(--acc);border-radius:8px;padding:2px 4px;cursor:pointer}
 .ctx{flex:1 1 220px;font-size:14px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:32px;line-height:32px}
 .ctx b{color:var(--ink);font-weight:500}
@@ -845,7 +846,7 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 <body>
 <header class="topbar">
  <div class="in">
-  <span class="brand"><a href="#pontes" data-go="pontes">Bora?</a> <select id="ysel" aria-label="Ano"><option value="2027">2027</option><option value="2028">2028</option></select></span>
+  <span class="brand"><a href="#pontes" data-go="pontes">Bora?</a> <select id="osel" aria-label="Saindo de" title="Saindo de"></select><select id="ysel" aria-label="Ano"><option value="2027">2027</option><option value="2028">2028</option></select></span>
   <a class="ctx" id="hctx" href="#pontes" data-go="pontes"></a>
   <a class="hbud" id="hbud" href="#plano" data-go="plano"></a>
   <button class="sync" id="sync" hidden><i></i><span></span></button>
@@ -2215,6 +2216,7 @@ function rank(w,v,raw){
   const all=dtags(d).split('');
   const tags=st.vibe==='tudo'?all:st.vibe==='o'?(d[5].includes('o')?all:null):st.vibe==='k'?(SF(d,'k',m,0)>0?['k']:null):st.vibe==='v'?(neveOK(d,m)?['v']:null):d[5].includes(st.vibe)?[st.vibe]:null;
   if(!tags)return;
+  if(d.home)return;
   const sw=seenWho(d);if(seenHide(d)&&d[0]!==st.sel)return;
   const pk=Object.keys(st.plan).find(k=>k!==w.id&&st.plan[k].d===d[0]);
   if(pk)used.push([i,pk]);
@@ -2299,7 +2301,7 @@ function renderSel(){
  const cs=conf(v),free=w.v.map((x,i)=>i).filter(i=>i!==k&&!conf(w.v[i]).length);
  $('#warn').hidden=!cs.length;
  $('#warn').textContent=cs.length?`Choca com: ${cTxt(cs)}.`+(free.length?` A versão “${w.v[free[0]][0]}” fica livre.`:''):'';
- $('#bcn').textContent=`Em Barcelona nessa época: máxima de ${BCN.hi[m]}° e ${BCN.rn[m]} dias de chuva no mês, ${season([0,0,41.4],m)}.`;
+ $('#bcn').textContent=`Em ${ORIGIN&&!ORIGIN.bcn?ORIGIN.nome:'Barcelona'} nessa época: máxima de ${BCN.hi[m]}° e ${BCN.rn[m]} dias de chuva no mês, ${season([0,0,41.4],m)}.`;
  const r=s.vac?nf(s.off/s.vac)+'×':'grátis';
  $('#big').innerHTML=`<div><span class="num">${s.off}</span><small>dias livres seguidos</small></div><div><span class="num hot">${s.vac}</span><small>dias de férias</small></div><div><span class="num">${r}</span><small>dias livres por dia de férias</small></div>`;
 }
@@ -2381,7 +2383,7 @@ function autoTrip(w,pv,dn){
  const v=w.v[Math.min(pv,w.v.length-1)],s=stats(v),dd=dest(dn),g=GUIDE[dn]||{},ec=w.id==='eclipse'?ECL.find(e=>e.d===dn):null;
  const n=Math.round((s.b-s.a)/864e5)+1,h=dd[4],long=h>=7,F=(g.fazer||[]).slice(),C=(g.comer||[]).slice(),days=[];
  const hs=String(h).replace('.',','),c1=g.wiki?g.wiki[0]:dn;
- days.push([key(s.a),`Barcelona → ${c1}`,`Voo de cerca de ${hs} h${long?', chegando provavelmente no dia seguinte pelo fuso':''}.`+(!long&&F.length&&n>2?` No fim do dia: ${iname(F.shift())}.`:'')+(g.base?` Onde ficar: ${g.base}`:'')]);
+ days.push([key(s.a),`${oname()} → ${c1}`,`Voo de cerca de ${hs} h${long?', chegando provavelmente no dia seguinte pelo fuso':''}.`+(!long&&F.length&&n>2?` No fim do dia: ${iname(F.shift())}.`:'')+(g.base?` Onde ficar: ${g.base}`:'')]);
  const mid=[];for(let i=1;i<n-1;i++)mid.push(addD(s.a,i));
  const EDAY={eclipse:'2027-08-02',eclau:'2028-07-22'}[w.id],ecDay=EDAY&&(ec||dn==='Sydney')?mid.findIndex(d=>key(d)===EDAY):-1;
  const slots=mid.length-(ecDay>=0?1:0),per=slots&&F.length>slots?Math.min(2,Math.ceil(F.length/slots)):1;
@@ -2393,10 +2395,10 @@ function autoTrip(w,pv,dn){
   if(free)free[1]=d;else free=[d,d];
  });
  flush();
- const left=F.splice(0);if(n>1)days.push([key(s.b),`${c1} → Barcelona`,`Voo de volta${left.length===1?'; se der tempo antes, '+iname(left[0]):''}.`]);
- const fl=price(dd,w)*2,cost=ec?ec.cost.map(c=>[c[0]+(c[1]==='fl'?', os dois':''),c[1]==='fl'?fl:c[1]]):[['Voos BCN ⇄ '+(g.wiki?g.wiki[0]:dn)+', os dois',fl],[`Hotel: ${n-1} ${n-1>1?'noites':'noite'}, cerca de €${NIGHT[g.custo||2]} por noite`,(n-1)*NIGHT[g.custo||2]]];
- const ia=(PR[dn]||[])[0],q=encodeURIComponent(`Flights from BCN to ${ia||dn} on ${key(s.a)} through ${key(s.b)} 2 adults`);
- const links=(ia?[['Skyscanner',`https://www.skyscanner.es/transporte/vuelos/bcn/${ia.toLowerCase()}/${ymd(s.a)}/${ymd(s.b)}/?adultsv2=2`]]:[]).concat([['Google Flights','https://www.google.com/travel/flights?q='+q],['Hotéis nessas datas',hotelUrl(dd,s)]]);
+ const left=F.splice(0);if(n>1)days.push([key(s.b),`${c1} → ${oname()}`,`Voo de volta${left.length===1?'; se der tempo antes, '+iname(left[0]):''}.`]);
+ const fl=price(dd,w)*2,cost=ec?ec.cost.map(c=>[c[0]+(c[1]==='fl'?', os dois':''),c[1]==='fl'?fl:c[1]]):[['Voos '+oi()+' ⇄ '+(g.wiki?g.wiki[0]:dn)+', os dois',fl],[`Hotel: ${n-1} ${n-1>1?'noites':'noite'}, cerca de €${NIGHT[g.custo||2]} por noite`,(n-1)*NIGHT[g.custo||2]]];
+ const ia=(PR[dn]||[])[0],q=encodeURIComponent(`Flights from ${oi()} to ${ia||dn} on ${key(s.a)} through ${key(s.b)} 2 adults`);
+ const links=(ia?[['Skyscanner',`https://www.skyscanner.es/transporte/vuelos/${oi().toLowerCase()}/${ia.toLowerCase()}/${ymd(s.a)}/${ymd(s.b)}/?adultsv2=2`]]:[]).concat([['Google Flights','https://www.google.com/travel/flights?q='+q],['Hotéis nessas datas',hotelUrl(dd,s)]]);
  return{w:w.id,v:pv,d:dn,t:ec||ecDay>=0?`Eclipse em ${dn}`:dn,why:g.sobre||dd[8],days,cost,links,note:[left.length>1?'Se sobrar tempo: '+left.map(iname).join(', ')+'.':'',ec?ec.x:'',g.mover,g.dica,g.dias?'O guia sugere: '+g.dias:''].filter(Boolean).join(' '),auto:1};
 }
 function tripCard(o,k,pl){const w=win(o.w),v=w.v[Math.min(o.v,w.v.length-1)],s=stats(v),dd=dest(o.d);
@@ -2591,9 +2593,9 @@ function ddRender(){const n=DDN,d=dest(n),o=getE(n),g=GUIDE[n]||{},w=dW(),v=w.v[
   <header class="ddh"><div><h2 id="ddt">${esc(n)}</h2><p>${ctry(d).map(c=>`<span>${fl(c)}${esc(c)}</span>`).join('')}<span>${season(d,m)}</span></p><div class="dcx">${dPills(o,1)}</div></div><div class="ddsc2"><b>${nf(o.sc)}</b><span>nota para<br>${esc(w.n)}</span></div></header>
   <p class="ddab">${esc(g.sobre||d[8])}</p>
   <section class="ddnow"><h4>${w.free?'Nessas datas':'Nesta ponte'} · ${fmt(s.a)} → ${fmt(s.b)}</h4>
-   <div class="ddk"><div><b>${o.hi}°</b><span>máxima em ${MES[m]}</span></div><div><b>${o.rn}</b><span>dias de chuva</span></div><div><b>${hrs(d[4])} h</b><span>${pr[0]?'de voo':'de carro'}</span></div><div><b>${s.off}</b><span>dias, ${s.vac} de férias</span></div></div>
+   <div class="ddk"><div><b>${o.hi}°</b><span>máxima em ${MES[m]}</span></div><div><b>${o.rn}</b><span>dias de chuva</span></div><div><b>${hrs(d[4])} h</b><span>${pr[0]||ORIGIN&&!ORIGIN.bcn&&d[4]>2?'de voo'+(oDirect(d)===true?', direto':oDirect(d)===false?', com escala':ORIGIN&&!ORIGIN.bcn?' (estimado)':''):'de carro'}</span></div><div><b>${s.off}</b><span>dias, ${s.vac} de férias</span></div></div>
    <div class="ddcost"><div><span>Voos, os dois</span><b>~€${(o.pr*2).toLocaleString('pt-BR')}</b></div><div><span>Hotel, ${s_(nights,'noite','noites')}</span><b>~€${ht.toLocaleString('pt-BR')}</b></div><div class="t"><span>Total estimado</span><b>~€${tot.toLocaleString('pt-BR')}</b></div></div>
-   <p class="ddlinks">${pr[0]?`<a href="https://www.skyscanner.es/transporte/vuelos/bcn/${pr[0].toLowerCase()}/${ymd(s.a)}/${ymd(s.b)}/?adultsv2=2" target="_blank" rel="noopener">✈ Skyscanner</a><a href="https://www.google.com/travel/flights?q=${encodeURIComponent('Flights from BCN to '+pr[0]+' on '+key(s.a)+' through '+key(s.b)+' 2 adults')}" target="_blank" rel="noopener">✈ Google Flights</a>`:''}<a href="${hotelUrl(d,s)}" target="_blank" rel="noopener">🛏 Hotéis nessas datas</a><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ts.join(' '))}" target="_blank" rel="noopener">📍 Mapa</a></p>
+   <p class="ddlinks">${pr[0]?`<a href="https://www.skyscanner.es/transporte/vuelos/${oi().toLowerCase()}/${pr[0].toLowerCase()}/${ymd(s.a)}/${ymd(s.b)}/?adultsv2=2" target="_blank" rel="noopener">✈ Skyscanner</a><a href="https://www.google.com/travel/flights?q=${encodeURIComponent('Flights from BCN to '+pr[0]+' on '+key(s.a)+' through '+key(s.b)+' 2 adults')}" target="_blank" rel="noopener">✈ Google Flights</a>`:''}<a href="${hotelUrl(d,s)}" target="_blank" rel="noopener">🛏 Hotéis nessas datas</a><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ts.join(' '))}" target="_blank" rel="noopener">📍 Mapa</a></p>
    ${st.w==='eclipse'?`<p class="ddecl">${esc(eTxt(n))}</p>`:''}
   </section>
   <section><h4>Por que ${nf(o.sc)}</h4><div class="ddwhy">${SP.P.map(p=>`<div><span class="l">${p[0]}</span><span class="b"><i style="width:${p[1]/p[2]*100}%"></i></span><span class="v">${nf(p[1])}<small>/${nf(p[2]).replace(',0','')}</small></span><span class="x">${esc(p[3])}</span></div>`).join('')}
@@ -2679,7 +2681,7 @@ if(window.d3){
 }else{document.querySelector('.zb').hidden=true}
 function drawMap(){
  if(!proj||!R)return;
- const u=960/Math.max(svg.clientWidth,1)/K,gp=d3.geoPath(proj),home=[2.08,41.3];
+ const u=960/Math.max(svg.clientWidth,1)/K,gp=d3.geoPath(proj),home=ORIGIN?[ORIGIN.p[3],ORIGIN.p[2]]:[2.08,41.3];
  const sc=new Map(R.out.map((o,j)=>[o.i,{o,j}]));
  let a='';
  R.out.slice(0,5).forEach(o=>{const d=D[o.i];if(d[0]!==st.sel)a+=`<path class="arc" d="${gp({type:'LineString',coordinates:[home,[d[3],d[2]]]})}"/>`});
@@ -2709,8 +2711,8 @@ function alertLinks(dn,s){
  const pr=PR[dn];if(!pr||!pr[0])return'<span class="ps">De carro, sem voo</span>';
  const a=key(s.a),b=key(s.b),ya=ymd(s.a),yb=ymd(s.b),sk='https://www.skyscanner.es/transporte/vuelos/',gf=q=>'https://www.google.com/travel/flights?q='+encodeURIComponent(q);
  const oj=OJ[dn];
- const L=oj?[['Google Flights',gf(`Flights from BCN to ${oj[0]} on ${a} and from ${oj[2]} to BCN on ${b} 2 adults`)],['Skyscanner ida',`${sk}bcn/${oj[0].toLowerCase()}/${ya}/?adultsv2=2`],['Skyscanner volta',`${sk}${oj[1]}/bcn/${yb}/?adultsv2=2`]]
-  :[['Google Flights',gf(`Flights from BCN to ${pr[0]} on ${a} through ${b} 2 adults`)],['Skyscanner',`${sk}bcn/${pr[0].toLowerCase()}/${ya}/${yb}/?adultsv2=2`]];
+ const L=oj?[['Google Flights',gf(`Flights from ${oi()} to ${oj[0]} on ${a} and from ${oj[2]} to ${oi()} on ${b} 2 adults`)],['Skyscanner ida',`${sk}${oi().toLowerCase()}/${oj[0].toLowerCase()}/${ya}/?adultsv2=2`],['Skyscanner volta',`${sk}${oj[1]}/${oi().toLowerCase()}/${yb}/?adultsv2=2`]]
+  :[['Google Flights',gf(`Flights from ${oi()} to ${pr[0]||dn} on ${a} through ${b} 2 adults`)],['Skyscanner',`${sk}${oi().toLowerCase()}/${(pr[0]||'').toLowerCase()}/${ya}/${yb}/?adultsv2=2`]];
  return`<span class="al">${L.map(l=>`<a href="${l[1]}">${l[0]}</a>`).join('')}</span>`;
 }
 function planRows(){return WIN.filter(w=>st.plan[w.id]).map(w=>{const p=st.plan[w.id],v=w.v[Math.min(p.v,w.v.length-1)],s=stats(v);const dd=D.find(x=>x[0]===p.d);return{w,v,s,d:p.d,c:dd?price(dd,w)*2:0}}).concat(st.ex.map((x,i)=>{const v=['Férias já marcadas',x.a,x.b];return{w:{n:x.t,id:'ex'+i},v,s:stats(v),d:x.t,c:0,ex:i}}).filter(r=>r.s.a.getFullYear()===Y)).sort((a,b)=>a.s.a-b.s.a)}
@@ -2800,6 +2802,31 @@ function applyYear(){document.querySelectorAll('.yr').forEach(e=>e.textContent=Y
 function render(){renderBusy();renderChips();drawRib();renderSel();renderSeen();renderList();drawMap();renderProps();renderRec();renderEcl();renderPlan();if(DIARY_ON)renderDiary()}
 $('#ysel').addEventListener('change',e=>setYear(e.target.value));applyYear();
 const setTop=()=>{const t=document.querySelector('.topbar');if(t)document.documentElement.style.setProperty('--toph',(innerWidth<=600?t.offsetHeight:t.offsetHeight)+'px')};setTop();addEventListener('resize',setTop);
+var VG_ORIG=[['Barcelona','BCN',41.30,2.08],['Madri','MAD',40.47,-3.56],['Valência','VLC',39.49,-.48],['Málaga','AGP',36.67,-4.5],['Sevilha','SVQ',37.42,-5.89],['Palma','PMI',39.55,2.73],['Bilbao','BIO',43.3,-2.91],['Lisboa','LIS',38.77,-9.13],['Porto','OPO',41.24,-8.68],['Paris','CDG',49.01,2.55],['Londres','LHR',51.47,-.45],['Dublin','DUB',53.42,-6.27],['Amsterdã','AMS',52.31,4.76],['Bruxelas','BRU',50.9,4.48],['Frankfurt','FRA',50.03,8.57],['Munique','MUC',48.35,11.79],['Berlim','BER',52.36,13.5],['Zurique','ZRH',47.46,8.55],['Viena','VIE',48.11,16.57],['Milão','MXP',45.63,8.72],['Roma','FCO',41.8,12.25],['Atenas','ATH',37.94,23.94],['Istambul','IST',41.26,28.74],['Copenhague','CPH',55.62,12.65],['Estocolmo','ARN',59.65,17.92],['Oslo','OSL',60.19,11.1],['Helsinque','HEL',60.32,24.96],['Varsóvia','WAW',52.17,20.97],['Praga','PRG',50.1,14.26],['Budapeste','BUD',47.44,19.26],['São Paulo','GRU',-23.43,-46.47],['Rio de Janeiro','GIG',-22.81,-43.25],['Belo Horizonte','CNF',-19.62,-43.97],['Brasília','BSB',-15.87,-47.92],['Porto Alegre','POA',-29.99,-51.17],['Curitiba','CWB',-25.53,-49.18],['Florianópolis','FLN',-27.67,-48.55],['Salvador','SSA',-12.91,-38.33],['Recife','REC',-8.13,-34.92],['Fortaleza','FOR',-3.78,-38.53],['Buenos Aires','EZE',-34.82,-58.54],['Santiago','SCL',-33.39,-70.79],['Lima','LIM',-12.02,-77.11],['Bogotá','BOG',4.7,-74.15],['Cidade do México','MEX',19.44,-99.07],['Nova York','JFK',40.64,-73.78],['Miami','MIA',25.8,-80.29],['Los Angeles','LAX',33.94,-118.41],['Toronto','YYZ',43.68,-79.63],['Dubai','DXB',25.25,55.36],['Joanesburgo','JNB',-26.14,28.24],['Tóquio','HND',35.55,139.78],['Singapura','SIN',1.36,103.99],['Sydney','SYD',-33.94,151.18]];
+var VG_FH=[[0,.8],[636,1.5],[1076,2],[1981,3.3],[3256,5.5],[6146,10.5],[8662,14],[11714,18],[19000,26]],VG_PRC=[[0,50],[636,80],[1076,90],[1981,120],[3256,300],[6146,700],[8662,800],[11714,950],[19000,1300]];
+// ===== partida: de onde a pessoa sai. Barcelona usa voos medidos (fh e PR); as outras cidades, estimativa pela distância =====
+var D0FH=null,PR0=null,BCN0=null,ORIGIN=null;
+function origRec(ia){const o=VG_ORIG.find(x=>x[1]===(ia||'BCN'))||VG_ORIG[0];return{nome:o[0],iata:o[1],p:[o[0],'',o[2],o[3]],bcn:o[1]==='BCN'}}
+function oname(){return(ORIGIN||origRec(st.orig)).nome}
+function oi(){return(ORIGIN||origRec(st.orig)).iata}
+// tempos reais de voo por cidade de partida (voos/<IATA>.json, gerado de rotas abertas: horas; negativo = com uma escala)
+var FHT={},FHL={};
+function loadFH(ia){if(ia==='BCN'||FHL[ia])return;FHL[ia]=1;fetch('voos/'+ia+'.json').then(r=>r.ok?r.json():null).then(j=>{if(!j)return;FHT[ia]=j;applyOrig();if(typeof VGCAND!=='undefined')VGCAND=null;render();if(typeof vgTab==='function'&&CURT==='viagens')vgTab()}).catch(()=>{})}
+function fhReal(o,d){const t=FHT[o.iata];if(t===undefined){loadFH(o.iata);return null}const p=PR0&&PR0.get(d[0]),ia=p&&p[0];return ia&&ia!=='BCN'&&t[ia]!=null?t[ia]:null}
+function estFh(o,d){const km=vgKm(o.p,d);if(km<350)return Math.max(.5,Math.round((.3+km*1.25/80)/2*2)/2);const r=fhReal(o,d);if(r!=null)return Math.max(.5,Math.round(Math.abs(r)*2)/2);return Math.max(.5,Math.round(vgLerp(VG_FH,km)*2)/2)}
+function oDirect(d){const o=ORIGIN;if(!o||o.bcn)return null;const r=fhReal(o,d);return r==null?null:r>0}
+function estPr(o,d){const km=vgKm(o.p,d);if(km<350)return Math.max(20,Math.round(km*.25/10)*10);return Math.round(vgLerp(VG_PRC,km)/10)*10}
+function applyOrig(){if(!D0FH){D0FH=new Map(D.map(d=>[d[0],d[4]]));PR0=new Map(Object.entries(PR).map(([k,v])=>[k,v.slice()]));BCN0={hi:BCN.hi.slice(),rn:BCN.rn.slice()}}
+ const o=origRec(st.orig);ORIGIN=o;
+ D.forEach(d=>{const p0=PR0.get(d[0])||['',300];if(o.bcn){d[4]=D0FH.get(d[0]);PR[d[0]]=p0.slice();d.home=0;return}
+  const km=vgKm(o.p,d);d.home=km<35?1:0;d[4]=estFh(o,d);PR[d[0]]=[p0[0]==='BCN'||km<350?'':p0[0],estPr(o,d)]});
+ // clima de casa para comparar: o destino mais perto da partida
+ if(o.bcn){BCN.hi=BCN0.hi.slice();BCN.rn=BCN0.rn.slice()}else{const n=D.reduce((b,d)=>{const k=vgKm(o.p,d);return!b||k<b.k?{d,k}:b},null);BCN.hi=n.d[6].slice();BCN.rn=n.d[7].slice()}
+ if(typeof UBK!=='undefined')UBK='';if(typeof VGSEA!=='undefined'){}}
+function vgLerp(T,x){for(let i=1;i<T.length;i++)if(x<=T[i][0]){const[a,b]=[T[i-1],T[i]];return a[1]+(b[1]-a[1])*(x-a[0])/(b[0]-a[0])}return T[T.length-1][1]}
+applyOrig();
+$('#osel').innerHTML=VG_ORIG.map(o=>`<option value="${o[1]}"${(st.orig||'BCN')===o[1]?' selected':''}>✈ ${esc(o[0])}</option>`).join('');
+$('#osel').addEventListener('change',e=>{st.orig=e.target.value;save();applyOrig();VGCAND=null;render();if(typeof vgTab==='function')vgTab();toast(e.target.value==='BCN'?'Saindo de Barcelona: voos medidos.':'Saindo de '+esc(oname())+': tempo e preço dos voos estimados pela distância.')});
 render();
 
 // diário
@@ -3170,14 +3197,12 @@ renderAch();renderWrapBtns();
 // tudo com var/function: o render inicial roda antes deste trecho
 var VG_BASE={nome:'Barcelona',iata:'BCN'};
 // partida: de Barcelona usamos os dados medidos (fh e PR); das outras cidades, tempo e preço estimados pela distância (curva calibrada com os destinos a partir de BCN)
-var VG_ORIG=[['Barcelona','BCN',41.30,2.08],['Madri','MAD',40.47,-3.56],['Valência','VLC',39.49,-.48],['Málaga','AGP',36.67,-4.5],['Sevilha','SVQ',37.42,-5.89],['Palma','PMI',39.55,2.73],['Bilbao','BIO',43.3,-2.91],['Lisboa','LIS',38.77,-9.13],['Porto','OPO',41.24,-8.68],['Paris','CDG',49.01,2.55],['Londres','LHR',51.47,-.45],['Dublin','DUB',53.42,-6.27],['Amsterdã','AMS',52.31,4.76],['Bruxelas','BRU',50.9,4.48],['Frankfurt','FRA',50.03,8.57],['Munique','MUC',48.35,11.79],['Berlim','BER',52.36,13.5],['Zurique','ZRH',47.46,8.55],['Viena','VIE',48.11,16.57],['Milão','MXP',45.63,8.72],['Roma','FCO',41.8,12.25],['Atenas','ATH',37.94,23.94],['Istambul','IST',41.26,28.74],['Copenhague','CPH',55.62,12.65],['Estocolmo','ARN',59.65,17.92],['Oslo','OSL',60.19,11.1],['Helsinque','HEL',60.32,24.96],['Varsóvia','WAW',52.17,20.97],['Praga','PRG',50.1,14.26],['Budapeste','BUD',47.44,19.26],['São Paulo','GRU',-23.43,-46.47],['Rio de Janeiro','GIG',-22.81,-43.25],['Belo Horizonte','CNF',-19.62,-43.97],['Brasília','BSB',-15.87,-47.92],['Porto Alegre','POA',-29.99,-51.17],['Curitiba','CWB',-25.53,-49.18],['Florianópolis','FLN',-27.67,-48.55],['Salvador','SSA',-12.91,-38.33],['Recife','REC',-8.13,-34.92],['Fortaleza','FOR',-3.78,-38.53],['Buenos Aires','EZE',-34.82,-58.54],['Santiago','SCL',-33.39,-70.79],['Lima','LIM',-12.02,-77.11],['Bogotá','BOG',4.7,-74.15],['Cidade do México','MEX',19.44,-99.07],['Nova York','JFK',40.64,-73.78],['Miami','MIA',25.8,-80.29],['Los Angeles','LAX',33.94,-118.41],['Toronto','YYZ',43.68,-79.63],['Dubai','DXB',25.25,55.36],['Joanesburgo','JNB',-26.14,28.24],['Tóquio','HND',35.55,139.78],['Singapura','SIN',1.36,103.99],['Sydney','SYD',-33.94,151.18]];
-var VG_FH=[[0,.8],[636,1.5],[1076,2],[1981,3.3],[3256,5.5],[6146,10.5],[8662,14],[11714,18],[19000,26]],VG_PRC=[[0,50],[636,80],[1076,90],[1981,120],[3256,300],[6146,700],[8662,800],[11714,950],[19000,1300]];
+// (VG_ORIG, VG_FH e VG_PRC ficam no bloco da partida, antes do primeiro render)
 var VGO=null;
-function vgOrig(q){const o=VG_ORIG.find(x=>x[1]===((q&&q.orig)||'BCN'))||VG_ORIG[0];return{nome:o[0],iata:o[1],p:[o[0],'',o[2],o[3]],bcn:o[1]==='BCN'}}
-function vgLerp(T,x){for(let i=1;i<T.length;i++)if(x<=T[i][0]){const[a,b]=[T[i-1],T[i]];return a[1]+(b[1]-a[1])*(x-a[0])/(b[0]-a[0])}return T[T.length-1][1]}
-function vgFh(d){const o=VGO||vgOrig();if(o.bcn)return d[4];return Math.max(.5,Math.round(vgLerp(VG_FH,vgKm(o.p,d))*2)/2)}
-function vgPr(d){const o=VGO||vgOrig();if(o.bcn)return(PR[d[0]]||[0,300])[1];return Math.round(vgLerp(VG_PRC,vgKm(o.p,d))/10)*10}
-function vgIata(d){const o=VGO||vgOrig();return o.bcn||(PR[d[0]]||[])[0]!=='BCN'?(PR[d[0]]||[])[0]||'':''}
+function vgOrig(q){const o=VG_ORIG.find(x=>x[1]===((q&&q.orig)||st.orig||'BCN'))||VG_ORIG[0];return{nome:o[0],iata:o[1],p:[o[0],'',o[2],o[3]],bcn:o[1]==='BCN'}}
+function vgFh(d){const o=VGO||vgOrig();if(o.iata===oi())return d[4];if(o.bcn)return D0FH.get(d[0]);return estFh(o,d)}
+function vgPr(d){const o=VGO||vgOrig();if(o.iata===oi())return(PR[d[0]]||[0,300])[1];if(o.bcn)return(PR0.get(d[0])||[0,300])[1];return estPr(o,d)}
+function vgIata(d){const p=PR0.get(d[0])||[];return p[0]&&p[0]!=='BCN'?p[0]:''}
 var VG=null,VGC=null,VGALT=null,VGADD=false,VGCAND=null;
 var VG_TREM=new Set(['Espanha','França','Itália','Alemanha','Suíça','Áustria','Países Baixos','Bélgica','Reino Unido','Japão','China','Coreia do Sul','Tchéquia','Polônia','Hungria','Dinamarca','Suécia','Noruega','Portugal','Eslovênia','Eslováquia','Croácia','Taiwan','Luxemburgo','Finlândia','Marrocos']);
 var VG_RIT={calmo:{n:'Calmo',p:4,t:'4 ou mais noites em cada lugar'},medio:{n:'Equilibrado',p:2.5,t:'2 a 3 noites em cada lugar'},intenso:{n:'Intenso',p:1.5,t:'1 a 2 noites, mais lugares'}};
@@ -3272,7 +3297,7 @@ function vgBest(v){const q=v.q,N=vgN(q),TS=taste(),now=new Date(),out=[];
 
 // ---------- assistente ----------
 function vgNew(pre){const w=win(st.w),s=stats(w.v[vi(w)]);
- VG={step:0,id:null,q:Object.assign({modo:'datas',a:pre==='ponte'?key(s.a):'',b:pre==='ponte'?key(s.b):'',meses:[],dias:7,paises:[],surp:false,intent:'varios',obj:'tudo',ritmo:'medio',incKnown:false,orig:st.vgOrig||'BCN'},pre&&pre.q||{})};
+ VG={step:0,id:null,q:Object.assign({modo:'datas',a:pre==='ponte'?key(s.a):'',b:pre==='ponte'?key(s.b):'',meses:[],dias:7,paises:[],surp:false,intent:'varios',obj:'tudo',ritmo:'medio',incKnown:false,orig:st.vgOrig||st.orig||'BCN'},pre&&pre.q||{})};
  if(pre&&pre.id)VG.id=pre.id;vgW();const dl=$('#vgd');if(!dl.open)dl.showModal()}
 function vgOk(){const q=VG.q;if(VG.step===0){if(q.modo==='datas'){if(!q.a||!q.b)return'Escolham a ida e a volta, ou toquem numa ponte.';if(q.b<q.a)return'A volta está antes da ida.';if(vgN(q)>60)return'Até 60 dias por viagem.'}else{if(!q.meses.length)return'Escolham pelo menos um mês.';if(!(+q.dias>=2))return'Quantos dias? Pelo menos 2.'}}
  if(VG.step===1&&!q.surp&&!q.paises.length)return'Escolham um país ou toquem em "Me surpreenda".';return''}
@@ -3281,7 +3306,7 @@ function vgW(){const q=VG.q,s=VG.step,body=[];
  if(s===0){body.push(`<h3>Quando vocês querem ir?</h3><div class="vgseg" role="group"><button type="button" data-vgset="modo:datas" aria-pressed="${q.modo==='datas'}">Datas certas</button><button type="button" data-vgset="modo:flex" aria-pressed="${q.modo==='flex'}">Sou flexível</button></div>`);
   if(q.modo==='datas'){body.push(`<div class="vgdt"><label>Ida<input type="date" id="vga" value="${q.a}"></label><label>Volta<input type="date" id="vgb" value="${q.b}"></label></div>${q.a&&q.b&&q.b>=q.a?`<p class="vgh">${vgN(q)} dias</p>`:''}<p class="vgh">Ou uma ponte de ${Y}:</p><div class="vgch">${WIN.filter(w=>!w.free).map(w=>{const v=w.v[vi(w)],on=q.a===v[1]&&q.b===v[2];return`<button type="button" data-vgw="${w.id}" aria-pressed="${on}"><b>${esc(w.n)}</b><small>${fmt(P(v[1]))} → ${fmt(P(v[2]))}</small></button>`}).join('')}</div>`)}
   else body.push(`<p class="vgh">Em que mês? Pode escolher mais de um.</p><div class="vgch vgm">${MES.map((m,i)=>`<button type="button" data-vgm="${i}" aria-pressed="${q.meses.includes(i)}">${m}</button>`).join('')}</div><p class="vgh">Quantos dias?</p><div class="vgch vgm">${[3,4,5,7,10,14,21].map(n=>`<button type="button" data-vgset="dias:${n}" aria-pressed="${+q.dias===n}">${n}</button>`).join('')}<label class="vgnum">outro<input type="number" id="vgn" min="2" max="60" value="${q.dias}"></label></div>`)}
- if(s===1){body.push(`<label class="vgor">Saindo de<select id="vgo">${VG_ORIG.map(o=>`<option value="${o[1]}"${(q.orig||'BCN')===o[1]?' selected':''}>${esc(o[0])} (${o[1]})</option>`).join('')}</select></label>${(q.orig||'BCN')!=='BCN'?'<p class="vgh">Saindo de fora de Barcelona, o tempo e o preço dos voos são estimados pela distância.</p>':''}<h3>Para onde?</h3><div class="vgpa"><input id="vgp" list="vgcl" placeholder="Digite um país (Itália, Japão…)" autocomplete="off"><datalist id="vgcl">${vgCountries().map(c=>`<option value="${esc(c)}">`).join('')}</datalist></div>
+ if(s===1){body.push(`<label class="vgor">Saindo de<select id="vgo">${VG_ORIG.map(o=>`<option value="${o[1]}"${(q.orig||st.orig||'BCN')===o[1]?' selected':''}>${esc(o[0])} (${o[1]})</option>`).join('')}</select></label>${(q.orig||'BCN')!=='BCN'?'<p class="vgh">Saindo de fora de Barcelona, o tempo e o preço dos voos são estimados pela distância.</p>':''}<h3>Para onde?</h3><div class="vgpa"><input id="vgp" list="vgcl" placeholder="Digite um país (Itália, Japão…)" autocomplete="off"><datalist id="vgcl">${vgCountries().map(c=>`<option value="${esc(c)}">`).join('')}</datalist></div>
   <div class="vgch">${q.paises.map(c=>`<button type="button" class="vgpc" data-vgpx="${esc(c)}" aria-pressed="true">${esc(c)} ✕</button>`).join('')}<button type="button" data-vgset="surp:${q.surp?0:1}" aria-pressed="${!!q.surp}">✨ Me surpreenda</button></div>
   ${q.surp?'<p class="vgh">O app escolhe o país pelo clima, pelo objetivo e pela distância. Dá para pedir outro no resultado.</p>':''}
   <p class="vgh">E a ideia é…</p><div class="vgcards">${Object.entries(VG_INT).map(([k,o])=>`<button type="button" data-vgset="intent:${k}" aria-pressed="${q.intent===k}"><b>${o.n}</b><small>${o.t}</small></button>`).join('')}</div>`)}
@@ -3362,16 +3387,16 @@ function vgTrip(w,pv,p){const v=vgGet(p.vg);VGO=vgOrig(v&&v.q);const S=v.stops.m
  const dA=i=>new Date(a0.getFullYear(),a0.getMonth(),a0.getDate()+i);const days=[],cost=[],links=[];let di=0;
  v.stops.forEach((x,i)=>{const d=S[i],g=GUIDE[d[0]]||{},F=(g.fazer||[]).slice(),C=(g.comer||[]).slice(),in0=di;
   for(let k=0;k<x.noites;k++){let t,ds;
-   if(k===0){if(i===0){t=`Barcelona → ${d[0]}`;ds=`Voo de cerca de ${vgHt(d[4])}.`}else{const hp=vgHop(S[i-1],d);t=`${S[i-1][0]} → ${d[0]}`;ds=`${hp.m.replace(/^./,c=>c.toUpperCase())}, cerca de ${vgHt(hp.h)} (${Math.round(hp.km)} km, estimado).`}
-    if(F.length&&!(i===0&&d[4]>4))ds+=` No fim do dia: ${iname(F.shift())}.`;if(g.base)ds+=` Onde ficar: ${g.base}`}
+   if(k===0){if(i===0){t=`${VGO.nome} → ${d[0]}`;ds=`Voo de cerca de ${vgHt(vgFh(d))}.`}else{const hp=vgHop(S[i-1],d);t=`${S[i-1][0]} → ${d[0]}`;ds=`${hp.m.replace(/^./,c=>c.toUpperCase())}, cerca de ${vgHt(hp.h)} (${Math.round(hp.km)} km, estimado).`}
+    if(F.length&&!(i===0&&vgFh(d)>4))ds+=` No fim do dia: ${iname(F.shift())}.`;if(g.base)ds+=` Onde ficar: ${g.base}`}
    else if(F.length){const it=F.splice(0,2);t=it.map(iname).join(' e ');ds=it.map(idesc).filter(Boolean).join('. ')+(C.length?'. Para comer: '+iname(C.shift())+'.':'.')}
    else{t='Dia livre em '+d[0];ds=g.dias?'O guia sugere: '+g.dias:'Para repetir o que mais gostaram ou fazer um bate-volta.'}
    days.push([key(dA(di++)),t,ds])}
   const nts=x.noites;cost.push([`Hotel em ${d[0]}: ${nts} ${nts>1?'noites':'noite'}, cerca de €${NIGHT[g.custo||2]} por noite`,nts*NIGHT[g.custo||2]]);
   links.push(['Hotéis em '+d[0],hotelUrl(d,{a:dA(in0),b:dA(di)})])});
- const f=S[0],l=S[S.length-1];days.push([key(dA(di)),`${l[0]} → Barcelona`,`Voo de volta, cerca de ${vgHt(l[4])}.`]);
- cost.unshift([`Voos BCN → ${f[0]} e ${l[0]} → BCN, os dois`,(PR[f[0]]||[0,0])[1]+(PR[l[0]]||[0,0])[1]]);
- const q=encodeURIComponent(`Flights from BCN to ${(PR[f[0]]||[])[0]||f[0]} on ${key(s.a)}, ${(PR[l[0]]||[])[0]||l[0]} to BCN on ${key(dA(di))}, 2 adults`);
+ const f=S[0],l=S[S.length-1];days.push([key(dA(di)),`${l[0]} → ${VGO.nome}`,`Voo de volta, cerca de ${vgHt(vgFh(l))}.`]);
+ cost.unshift([`Voos ${VGO.iata} → ${f[0]} e ${l[0]} → ${VGO.iata}, os dois`,vgPr(f)+vgPr(l)]);
+ const q=encodeURIComponent(`Flights from ${VGO.iata} to ${vgIata(f)||f[0]} on ${key(s.a)}, ${vgIata(l)||l[0]} to ${VGO.iata} on ${key(dA(di))}, 2 adults`);
  links.unshift(['Google Flights (ida e volta por cidades diferentes)','https://www.google.com/travel/flights?q='+q]);
  return{w:w.id,v:pv,d:p.d,t:v.stops.map(x=>x.n).join(' → '),why:`Viagem de ${v.stops.length} paradas montada em Viagens. ${f[8]}`,days,cost,links,note:'Deslocamentos entre as paradas são estimados pela distância; confiram horários de trem, ônibus e ferry.',auto:1,vg:v.id}}
 function vgMainStop(v){return v.stops.slice().sort((a,b)=>b.noites-a.noites)[0]}
