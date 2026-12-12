@@ -799,7 +799,7 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .vgch [aria-pressed=true] small{color:var(--acc)}
 .vgm button{min-width:58px;text-align:center}
 .vgnum{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut)}.vgnum input{width:80px}
-.vgpa{margin-bottom:10px}.vgpc{font-weight:600}
+.vgpa{margin-bottom:10px}.vgor{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mut);margin-bottom:16px}.vgor select{border:1px solid var(--bd);border-radius:10px;padding:8px;min-height:40px;background:var(--bg);font-size:15px;flex:1;max-width:280px}.vgpc{font-weight:600}
 .vgcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
 .vgcards button{border:1px solid var(--bd);background:var(--bg);border-radius:14px;padding:12px;text-align:left;display:grid;gap:4px;min-height:64px}
 .vgcards button:disabled{opacity:.45}
@@ -3168,7 +3168,16 @@ var P2_ON=true;
 renderAch();renderWrapBtns();
 // ===== Criar viagem: assistente + motor de rota (dez/2026). Ver VIAGEM-PROPOSTA.md =====
 // tudo com var/function: o render inicial roda antes deste trecho
-var VG_BASE={nome:'Barcelona',iata:'BCN'};// partida: pensado para virar escolha do usuário no app público
+var VG_BASE={nome:'Barcelona',iata:'BCN'};
+// partida: de Barcelona usamos os dados medidos (fh e PR); das outras cidades, tempo e preço estimados pela distância (curva calibrada com os destinos a partir de BCN)
+var VG_ORIG=[['Barcelona','BCN',41.30,2.08],['Madri','MAD',40.47,-3.56],['Valência','VLC',39.49,-.48],['Málaga','AGP',36.67,-4.5],['Sevilha','SVQ',37.42,-5.89],['Palma','PMI',39.55,2.73],['Bilbao','BIO',43.3,-2.91],['Lisboa','LIS',38.77,-9.13],['Porto','OPO',41.24,-8.68],['Paris','CDG',49.01,2.55],['Londres','LHR',51.47,-.45],['Dublin','DUB',53.42,-6.27],['Amsterdã','AMS',52.31,4.76],['Bruxelas','BRU',50.9,4.48],['Frankfurt','FRA',50.03,8.57],['Munique','MUC',48.35,11.79],['Berlim','BER',52.36,13.5],['Zurique','ZRH',47.46,8.55],['Viena','VIE',48.11,16.57],['Milão','MXP',45.63,8.72],['Roma','FCO',41.8,12.25],['Atenas','ATH',37.94,23.94],['Istambul','IST',41.26,28.74],['Copenhague','CPH',55.62,12.65],['Estocolmo','ARN',59.65,17.92],['Oslo','OSL',60.19,11.1],['Helsinque','HEL',60.32,24.96],['Varsóvia','WAW',52.17,20.97],['Praga','PRG',50.1,14.26],['Budapeste','BUD',47.44,19.26],['São Paulo','GRU',-23.43,-46.47],['Rio de Janeiro','GIG',-22.81,-43.25],['Belo Horizonte','CNF',-19.62,-43.97],['Brasília','BSB',-15.87,-47.92],['Porto Alegre','POA',-29.99,-51.17],['Curitiba','CWB',-25.53,-49.18],['Florianópolis','FLN',-27.67,-48.55],['Salvador','SSA',-12.91,-38.33],['Recife','REC',-8.13,-34.92],['Fortaleza','FOR',-3.78,-38.53],['Buenos Aires','EZE',-34.82,-58.54],['Santiago','SCL',-33.39,-70.79],['Lima','LIM',-12.02,-77.11],['Bogotá','BOG',4.7,-74.15],['Cidade do México','MEX',19.44,-99.07],['Nova York','JFK',40.64,-73.78],['Miami','MIA',25.8,-80.29],['Los Angeles','LAX',33.94,-118.41],['Toronto','YYZ',43.68,-79.63],['Dubai','DXB',25.25,55.36],['Joanesburgo','JNB',-26.14,28.24],['Tóquio','HND',35.55,139.78],['Singapura','SIN',1.36,103.99],['Sydney','SYD',-33.94,151.18]];
+var VG_FH=[[0,.8],[636,1.5],[1076,2],[1981,3.3],[3256,5.5],[6146,10.5],[8662,14],[11714,18],[19000,26]],VG_PRC=[[0,50],[636,80],[1076,90],[1981,120],[3256,300],[6146,700],[8662,800],[11714,950],[19000,1300]];
+var VGO=null;
+function vgOrig(q){const o=VG_ORIG.find(x=>x[1]===((q&&q.orig)||'BCN'))||VG_ORIG[0];return{nome:o[0],iata:o[1],p:[o[0],'',o[2],o[3]],bcn:o[1]==='BCN'}}
+function vgLerp(T,x){for(let i=1;i<T.length;i++)if(x<=T[i][0]){const[a,b]=[T[i-1],T[i]];return a[1]+(b[1]-a[1])*(x-a[0])/(b[0]-a[0])}return T[T.length-1][1]}
+function vgFh(d){const o=VGO||vgOrig();if(o.bcn)return d[4];return Math.max(.5,Math.round(vgLerp(VG_FH,vgKm(o.p,d))*2)/2)}
+function vgPr(d){const o=VGO||vgOrig();if(o.bcn)return(PR[d[0]]||[0,300])[1];return Math.round(vgLerp(VG_PRC,vgKm(o.p,d))/10)*10}
+function vgIata(d){const o=VGO||vgOrig();return o.bcn||(PR[d[0]]||[])[0]!=='BCN'?(PR[d[0]]||[])[0]||'':''}
 var VG=null,VGC=null,VGALT=null,VGADD=false,VGCAND=null;
 var VG_TREM=new Set(['Espanha','França','Itália','Alemanha','Suíça','Áustria','Países Baixos','Bélgica','Reino Unido','Japão','China','Coreia do Sul','Tchéquia','Polônia','Hungria','Dinamarca','Suécia','Noruega','Portugal','Eslovênia','Eslováquia','Croácia','Taiwan','Luxemburgo','Finlândia','Marrocos']);
 var VG_RIT={calmo:{n:'Calmo',p:4,t:'4 ou mais noites em cada lugar'},medio:{n:'Equilibrado',p:2.5,t:'2 a 3 noites em cada lugar'},intenso:{n:'Intenso',p:1.5,t:'1 a 2 noites, mais lugares'}};
@@ -3198,17 +3207,17 @@ function vgMeses(q){if(q.modo==='datas'&&q.a&&q.b){const a=P(q.a),b=P(q.b);retur
 function vgTags(d,o){const all=dtags(d).split('');if(o==='tudo')return all;if(o==='o')return d[5].includes('o')?all:null;if(o==='k')return SKI[d[0]]?['k']:null;if(o==='v')return d[5].includes('v')||SKI[d[0]]?['v']:null;return d[5].includes(o)?[o]:null}
 function vgSc1(d,o,m,TS){const tg=vgTags(d,o);if(!tg)return null;const hi=d[6][m],ski=SKI[d[0]];
  const t=Math.max(...tg.map(k=>k==='v'?(neveOK(d,m)?TF.v(hi):0):SF(d,k,m,hi)));
- const rn=o==='k'&&ski&&ski.chuva?ski.chuva[m]*.3:d[7][m],pr=(PR[d[0]]||[0,300])[1],pf=clamp(1-Math.log(Math.max(pr,30)/50)/Math.log(30)),risk=(d[9]||[]).includes(m+1)?2:0;
+ const rn=o==='k'&&ski&&ski.chuva?ski.chuva[m]*.3:d[7][m],pr=vgPr(d),pf=clamp(1-Math.log(Math.max(pr,30)/50)/Math.log(30)),risk=(d[9]||[]).includes(m+1)?2:0;
  let s=10*(.55*t+.3*(1-Math.min(rn,20)/20)+.15*pf)-risk;if(TS)s+=.5*tasteAdj(TS,d).b;if(isWant(d))s+=.8;return Math.max(0,Math.min(10,s))}
 function vgSc(d,q,TS){const ms=vgMeses(q);let s=0;for(const m of ms){const x=vgSc1(d,q.obj,m,TS);if(x==null)return null;s+=x}return s/ms.length}
 function vgKnown(){return new Set(st.known||[])}
 function vgCountries(){return[...new Set(D.flatMap(ctry))].sort((a,b)=>a.localeCompare(b,'pt'))}
 // candidatos: lugares dos países escolhidos (e vizinhos, se combinar países), com nota no(s) mês(es)
-function vgCand(v){const q=v.q,TS=taste(),K=vgKnown(),N=vgN(q),ex=new Set([...(q.ex||[]),...(v.skip||[])]);
- const all=D.map((d,i)=>({d,n:d[0],c:ctry(d),sc:vgSc(d,q,TS),fame:q.obj==='o'?(d[5].includes('o')?.8:0):(d[5].includes('o')?0:.5)+(i<200?.7:0)})).filter(o=>o.sc!=null&&!ex.has(o.n)&&(q.incKnown||!K.has(o.n)));
+function vgCand(v){VGO=vgOrig(v.q);const q=v.q,TS=taste(),K=vgKnown(),N=vgN(q),ex=new Set([...(q.ex||[]),...(v.skip||[])]);
+ const all=D.map((d,i)=>({d,n:d[0],c:ctry(d),sc:vgSc(d,q,TS),fame:q.obj==='o'?(d[5].includes('o')?.8:0):(d[5].includes('o')?0:.5)+(i<200?.7:0)})).filter(o=>o.sc!=null&&!ex.has(o.n)&&(VGO.bcn||vgKm(VGO.p,o.d)>60)&&(q.incKnown||!K.has(o.n)));
  let main=(q.paises||[]).slice();
  if(q.surp||!main.length){// me surpreenda: o país com os melhores lugares que dá para alcançar bem com os dias que vocês têm
-  const mh=maxH(N),byC={};all.forEach(o=>{if(o.d[4]>mh*1.3)return;o.c.forEach(c=>{(byC[c]=byC[c]||[]).push(o.sc)})});
+  const mh=maxH(N),byC={};all.forEach(o=>{if(vgFh(o.d)>mh*1.3)return;o.c.forEach(c=>{(byC[c]=byC[c]||[]).push(o.sc)})});
   const rk=Object.entries(byC).map(([c,a])=>{a.sort((x,y)=>y-x);const k=Math.min(a.length,q.intent==='um'?1:3);return[c,a.slice(0,k).reduce((x,y)=>x+y,0)/k-(k<(q.intent==='um'?1:2)?2:0)]}).sort((x,y)=>y[1]-x[1]);
   const skipC=new Set(v.skipC||[]);main=rk.filter(r=>!skipC.has(r[0])).slice(0,1).map(r=>r[0]);v.auto=main.slice()}
  const MS=new Set(main);let C=all.filter(o=>o.c.some(c=>MS.has(c)));
@@ -3220,10 +3229,10 @@ function vgCand(v){const q=v.q,TS=taste(),K=vgKnown(),N=vgN(q),ex=new Set([...(q
  C.forEach(o=>o.v=o.sc+o.fame+(o.viz?-.6:0));
  return C}
 function vgMaxHop(N){return N<=4?3:N<=7?5:N<=12?7:9}
-function vgCost(route){let h=0;for(let i=1;i<route.length;i++){h+=vgHop(route[i-1],route[i]).h;if(ctry(route[i])[0]!==ctry(route[i-1])[0])h+=2.5}return h+.5*(route[0][4]+route[route.length-1][4])}
-function vgOrder(ds){if(ds.length<=2)return ds.length===2&&ds[1][4]<ds[0][4]?[ds[1],ds[0]]:ds.slice();
+function vgCost(route){let h=0;for(let i=1;i<route.length;i++){h+=vgHop(route[i-1],route[i]).h;if(ctry(route[i])[0]!==ctry(route[i-1])[0])h+=2.5}return h+.5*(vgFh(route[0])+vgFh(route[route.length-1]))}
+function vgOrder(ds){if(ds.length<=2)return ds.length===2&&vgFh(ds[1])<vgFh(ds[0])?[ds[1],ds[0]]:ds.slice();
  if(ds.length>7){// vizinho mais próximo a partir do mais fácil de chegar
-  const r=[ds.slice().sort((a,b)=>a[4]-b[4])[0]],L=ds.filter(d=>d!==r[0]);while(L.length){const l=r[r.length-1];L.sort((a,b)=>vgKm(l,a)-vgKm(l,b));r.push(L.shift())}return r}
+  const r=[ds.slice().sort((a,b)=>vgFh(a)-vgFh(b))[0]],L=ds.filter(d=>d!==r[0]);while(L.length){const l=r[r.length-1];L.sort((a,b)=>vgKm(l,a)-vgKm(l,b));r.push(L.shift())}return r}
  let best=null,bc=1e9;const perm=(a,p)=>{if(!a.length){const c=vgCost(p);if(c<bc){bc=c;best=p}return}a.forEach((x,i)=>perm(a.filter((_,j)=>j!==i),p.concat([x])))};perm(ds,[]);return best}
 function vgNights(v){const st_=v.stops,tot=Math.max(st_.length,vgN(v.q)-1),fix=st_.filter(s=>s.fn),free=st_.filter(s=>!s.fn);
  let left=tot-fix.reduce((a,s)=>a+s.noites,0);if(!free.length)return;free.forEach(s=>s.noites=1);left-=free.length;
@@ -3238,8 +3247,8 @@ function vgGen(v){const q=v.q,N=vgN(q),C=vgCand(v);VGCAND=C;
  while(sel.length<k){let best=null,bv=-1e9;
   const needViz=q.intent==='multi'&&sel.length===k-1&&k>=2&&!sel.some(d=>(C.find(c=>c.n===d[0])||{}).viz)&&C.some(c=>c.viz);
   for(const o of C){if(used.has(o.n)||needViz&&!o.viz)continue;let val=o.v;
-   if(!sel.length)val-=.3*Math.max(0,o.d[4]-2);
-   else{const hs=sel.map(d=>vgHop(d,o.d)),hm=Math.min(...hs.map(x=>x.h)),km=Math.min(...hs.map(x=>x.km));if(hm>mh)continue;if(km<25)val-=3;else if(km<60)val-=2;else if(km<110&&k>=3)val-=.7;val-=.6*Math.max(0,hm-1.5)+(hs.every(x=>x.m==='voo')?1:0);
+   if(!sel.length)val-=.3*Math.max(0,vgFh(o.d)-2);
+   else{const hs=sel.map(d=>vgHop(d,o.d)),hm=Math.min(...hs.map(x=>x.h)),km=Math.min(...hs.map(x=>x.km));if(hm>mh)continue;if(km<25)val-=3;else if(km<60)val-=2;else if(km<110)val-=k>=3?1:1.6;val-=.6*Math.max(0,hm-1.5)+(hs.every(x=>x.m==='voo')?1:0);
     }
    if(val>bv){bv=val;best=o}}
   if(!best)break;sel.push(best.d);used.add(best.n)}
@@ -3263,7 +3272,7 @@ function vgBest(v){const q=v.q,N=vgN(q),TS=taste(),now=new Date(),out=[];
 
 // ---------- assistente ----------
 function vgNew(pre){const w=win(st.w),s=stats(w.v[vi(w)]);
- VG={step:0,id:null,q:Object.assign({modo:'datas',a:pre==='ponte'?key(s.a):'',b:pre==='ponte'?key(s.b):'',meses:[],dias:7,paises:[],surp:false,intent:'varios',obj:'tudo',ritmo:'medio',incKnown:false},pre&&pre.q||{})};
+ VG={step:0,id:null,q:Object.assign({modo:'datas',a:pre==='ponte'?key(s.a):'',b:pre==='ponte'?key(s.b):'',meses:[],dias:7,paises:[],surp:false,intent:'varios',obj:'tudo',ritmo:'medio',incKnown:false,orig:st.vgOrig||'BCN'},pre&&pre.q||{})};
  if(pre&&pre.id)VG.id=pre.id;vgW();const dl=$('#vgd');if(!dl.open)dl.showModal()}
 function vgOk(){const q=VG.q;if(VG.step===0){if(q.modo==='datas'){if(!q.a||!q.b)return'Escolham a ida e a volta, ou toquem numa ponte.';if(q.b<q.a)return'A volta está antes da ida.';if(vgN(q)>60)return'Até 60 dias por viagem.'}else{if(!q.meses.length)return'Escolham pelo menos um mês.';if(!(+q.dias>=2))return'Quantos dias? Pelo menos 2.'}}
  if(VG.step===1&&!q.surp&&!q.paises.length)return'Escolham um país ou toquem em "Me surpreenda".';return''}
@@ -3272,7 +3281,7 @@ function vgW(){const q=VG.q,s=VG.step,body=[];
  if(s===0){body.push(`<h3>Quando vocês querem ir?</h3><div class="vgseg" role="group"><button type="button" data-vgset="modo:datas" aria-pressed="${q.modo==='datas'}">Datas certas</button><button type="button" data-vgset="modo:flex" aria-pressed="${q.modo==='flex'}">Sou flexível</button></div>`);
   if(q.modo==='datas'){body.push(`<div class="vgdt"><label>Ida<input type="date" id="vga" value="${q.a}"></label><label>Volta<input type="date" id="vgb" value="${q.b}"></label></div>${q.a&&q.b&&q.b>=q.a?`<p class="vgh">${vgN(q)} dias</p>`:''}<p class="vgh">Ou uma ponte de ${Y}:</p><div class="vgch">${WIN.filter(w=>!w.free).map(w=>{const v=w.v[vi(w)],on=q.a===v[1]&&q.b===v[2];return`<button type="button" data-vgw="${w.id}" aria-pressed="${on}"><b>${esc(w.n)}</b><small>${fmt(P(v[1]))} → ${fmt(P(v[2]))}</small></button>`}).join('')}</div>`)}
   else body.push(`<p class="vgh">Em que mês? Pode escolher mais de um.</p><div class="vgch vgm">${MES.map((m,i)=>`<button type="button" data-vgm="${i}" aria-pressed="${q.meses.includes(i)}">${m}</button>`).join('')}</div><p class="vgh">Quantos dias?</p><div class="vgch vgm">${[3,4,5,7,10,14,21].map(n=>`<button type="button" data-vgset="dias:${n}" aria-pressed="${+q.dias===n}">${n}</button>`).join('')}<label class="vgnum">outro<input type="number" id="vgn" min="2" max="60" value="${q.dias}"></label></div>`)}
- if(s===1){body.push(`<h3>Para onde?</h3><div class="vgpa"><input id="vgp" list="vgcl" placeholder="Digite um país (Itália, Japão…)" autocomplete="off"><datalist id="vgcl">${vgCountries().map(c=>`<option value="${esc(c)}">`).join('')}</datalist></div>
+ if(s===1){body.push(`<label class="vgor">Saindo de<select id="vgo">${VG_ORIG.map(o=>`<option value="${o[1]}"${(q.orig||'BCN')===o[1]?' selected':''}>${esc(o[0])} (${o[1]})</option>`).join('')}</select></label>${(q.orig||'BCN')!=='BCN'?'<p class="vgh">Saindo de fora de Barcelona, o tempo e o preço dos voos são estimados pela distância.</p>':''}<h3>Para onde?</h3><div class="vgpa"><input id="vgp" list="vgcl" placeholder="Digite um país (Itália, Japão…)" autocomplete="off"><datalist id="vgcl">${vgCountries().map(c=>`<option value="${esc(c)}">`).join('')}</datalist></div>
   <div class="vgch">${q.paises.map(c=>`<button type="button" class="vgpc" data-vgpx="${esc(c)}" aria-pressed="true">${esc(c)} ✕</button>`).join('')}<button type="button" data-vgset="surp:${q.surp?0:1}" aria-pressed="${!!q.surp}">✨ Me surpreenda</button></div>
   ${q.surp?'<p class="vgh">O app escolhe o país pelo clima, pelo objetivo e pela distância. Dá para pedir outro no resultado.</p>':''}
   <p class="vgh">E a ideia é…</p><div class="vgcards">${Object.entries(VG_INT).map(([k,o])=>`<button type="button" data-vgset="intent:${k}" aria-pressed="${q.intent===k}"><b>${o.n}</b><small>${o.t}</small></button>`).join('')}</div>`)}
@@ -3306,6 +3315,7 @@ document.addEventListener('change',e=>{if(!VG)return;const q=VG.q,t=e.target;
  if(t.id==='vga'){q.a=t.value;if(!q.b||q.b<q.a)q.b=q.a;vgW()}else if(t.id==='vgb'){q.b=t.value;vgW()}
  else if(t.id==='vgn'){q.dias=Math.max(2,Math.min(60,+t.value||7));vgW()}
  else if(t.id==='vgik')q.incKnown=t.checked;
+ else if(t.id==='vgo'){q.orig=t.value;st.vgOrig=t.value;save();vgW()}
  else if(t.id==='vgp'){const c=vgCountries().find(x=>norm(x)===norm(t.value));if(c&&!q.paises.includes(c)){q.paises.push(c);q.surp=false;vgW();setTimeout(()=>{const i=$('#vgp');if(i)i.focus()},0)}}});
 document.addEventListener('keydown',e=>{if(VG&&e.key==='Enter'&&e.target.id==='vgp'){e.preventDefault();e.target.dispatchEvent(new Event('change',{bubbles:true}))}});
 
@@ -3317,10 +3327,10 @@ function vgGap(S,d,skip){const ks=S.filter((x,j)=>x&&j!==skip).map(x=>vgKm(x,d))
 function vgAlts(v,i,C){const S=v.stops.map(s=>vgD(s.n)),pv=S[i-1],nx=S[i+1],used=new Set(v.stops.map(s=>s.n));
  return C.filter(o=>!used.has(o.n)).map(o=>{const add=(pv?vgHop(pv,o.d).h:0)+(nx?vgHop(o.d,nx).h:0)-(pv&&nx?vgHop(pv,nx).h:0);return{o,add,val:o.v-.7*Math.max(0,add-1)-vgGap(S,o.d,i)}}).sort((a,b)=>b.val-a.val).slice(0,6)}
 function vgIns(v,C){const S=v.stops.map(s=>vgD(s.n)),used=new Set(v.stops.map(s=>s.n));
- return C.filter(o=>!used.has(o.n)).map(o=>{let bp=0,ba=1e9;for(let p=0;p<=S.length;p++){const a=S[p-1],b=S[p];const add=(a?vgHop(a,o.d).h:o.d[4]*.5)+(b?vgHop(o.d,b).h:o.d[4]*.5)-(a&&b?vgHop(a,b).h:a?a[4]*.5:b?b[4]*.5:0);if(add<ba){ba=add;bp=p}}return{o,p:bp,add:ba,val:o.v-.7*Math.max(0,ba-1)-vgGap(S,o.d,-1)}}).sort((a,b)=>b.val-a.val).slice(0,8)}
-function vgShow(v){const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMeses(q)[0],N=vgN(q),C=VGCAND&&VGCAND._id===v.id?VGCAND:(VGCAND=Object.assign(vgCand(JSON.parse(JSON.stringify(v))),{_id:v.id}));
+ return C.filter(o=>!used.has(o.n)).map(o=>{let bp=0,ba=1e9;for(let p=0;p<=S.length;p++){const a=S[p-1],b=S[p];const add=(a?vgHop(a,o.d).h:vgFh(o.d)*.5)+(b?vgHop(o.d,b).h:vgFh(o.d)*.5)-(a&&b?vgHop(a,b).h:a?vgFh(a)*.5:b?vgFh(b)*.5:0);if(add<ba){ba=add;bp=p}}return{o,p:bp,add:ba,val:o.v-.7*Math.max(0,ba-1)-vgGap(S,o.d,-1)}}).sort((a,b)=>b.val-a.val).slice(0,8)}
+function vgShow(v){VGO=vgOrig(v.q);const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMeses(q)[0],N=vgN(q),C=VGCAND&&VGCAND._id===v.id?VGCAND:(VGCAND=Object.assign(vgCand(JSON.parse(JSON.stringify(v))),{_id:v.id}));
  const hops=S.map((d,i)=>i&&d&&S[i-1]?vgHop(S[i-1],d):null),th=hops.reduce((a,h)=>a+(h?h.h:0),0),nt=v.stops.reduce((a,s)=>a+s.noites,0);
- const first=S[0],last=S[S.length-1],pr=first?Math.round(((PR[first[0]]||[0,0])[1]+(PR[last[0]]||[0,0])[1])/20)*10:0;
+ const first=S[0],last=S[S.length-1],pr=first?Math.round((vgPr(first)+vgPr(last))/20)*10:0;
  const bd=q.modo==='flex'&&v.stops.length?vgBest(v):[];const K=vgKnown();
  const stop=(s,i)=>{const d=S[i];if(!d)return'';const sc=vgSc1(d,q.obj,m,taste()),pa=PR[d[0]]||['',0],alt=VGALT===i?vgAlts(v,i,C):null;
   return`<li class="vgst${s.fix?' fx':''}"><div class="vgsh"><span class="vgnu">${i+1}</span><div class="vgsn"><button type="button" class="vgnm" data-vgdd="${esc(d[0])}">${esc(d[0])}</button><small>${esc(d[1])}${K.has(d[0])?' · já conhecem':''}</small>
@@ -3333,12 +3343,12 @@ function vgShow(v){const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMeses(q)[0],N=vgN(
  const ins=VGADD?vgIns(v,C):null;
  $('#vgr').innerHTML=`<div class="vgtop"><button type="button" class="vgbk" data-vgback>← Viagens</button>
   <h2 class="vgti">${esc(v.nome||vgName(v))} <button type="button" class="vgren" data-vgren aria-label="Renomear">✏️</button></h2>
-  <p class="vgwh">${esc(vgWhen(q))} · ${esc(q.surp?'surpresa: '+(v.auto||[]).join(', '):(q.paises||[]).join(', '))}${v.viz&&v.viz.length?' + vizinhos ('+esc(v.viz.join(', '))+')':''} · ${esc(VG_INT[q.intent]?VG_INT[q.intent].n:'')} · ${esc((VIBES.find(x=>x[0]===q.obj)||['','Tudo'])[1])}</p></div>
+  <p class="vgwh">${(q.orig||'BCN')!=='BCN'?'saindo de '+esc(vgOrig(q).nome)+' · ':''}${esc(vgWhen(q))} · ${esc(q.surp?'surpresa: '+(v.auto||[]).join(', '):(q.paises||[]).join(', '))}${v.viz&&v.viz.length?' + vizinhos ('+esc(v.viz.join(', '))+')':''} · ${esc(VG_INT[q.intent]?VG_INT[q.intent].n:'')} · ${esc((VIBES.find(x=>x[0]===q.obj)||['','Tudo'])[1])}</p></div>
  ${bd.length?`<section class="vgbd2"><h4>Melhores datas</h4><p class="vgh">Clima das paradas e quantos dias de férias cada opção custa (fins de semana e feriados de Barcelona não contam).</p><div class="vgch">${bd.map(b=>`<button type="button" data-vgbd="${b.a}|${b.b}"><b>${fmt(P(b.a))} → ${fmt(P(b.b))}</b><small>${b.vac} ${b.vac===1?'dia':'dias'} de férias · clima ${nf(b.cs)}${b.cf?' · choca com algo marcado':''}</small></button>`).join('')}</div></section>`:''}
  ${!S.length?`<p class="note">Não achamos lugares para essas respostas${q.incKnown?'':' (talvez porque vocês já conhecem os lugares daqui)'}. Tentem outro objetivo, outro mês ou outro país.</p>`:`<ol class="vgtl">
-  <li class="vgfly"><span>✈️</span>${esc(VG_BASE.nome)} → ${esc(first[0])} · ~${vgHt(first[4])}${(PR[first[0]]||[])[0]?' · '+PR[first[0]][0]:''}</li>
+  <li class="vgfly"><span>✈️</span>${esc(VGO.nome)} → ${esc(first[0])} · ~${vgHt(vgFh(first))}${vgIata(first)?' · '+vgIata(first):''}${VGO.bcn?'':' <small>estimado</small>'}</li>
   ${v.stops.map((s,i)=>hop(hops[i])+stop(s,i)).join('')}
-  <li class="vgfly"><span>✈️</span>${esc(last[0])} → ${esc(VG_BASE.nome)} · ~${vgHt(last[4])}</li></ol>`}
+  <li class="vgfly"><span>✈️</span>${esc(last[0])} → ${esc(VGO.nome)} · ~${vgHt(vgFh(last))}</li></ol>`}
  <div class="vgadd"><button type="button" class="vgb2" data-vgadd aria-expanded="${VGADD}">+ Adicionar parada</button>${ins?`<div class="vgalt">${ins.length?ins.map(a=>`<button type="button" data-vgins="${a.p}|${esc(a.o.n)}"><b>${esc(a.o.n)}</b><small>${esc(a.o.d[1])} · ${nf(a.o.sc)} · ${a.add>.4?'+'+vgHt(a.add):'no caminho'}</small></button>`).join(''):'<p class="vgh">Nada mais nos países escolhidos.</p>'}</div>`:''}</div>
  <div class="vgsum"><div><b>${N}</b>dias</div><div><b>${nt}</b>noites${nt!==N-1&&q.modo==='datas'?` <i class="vgw">(${nt>N-1?'passa':'sobram'} ${Math.abs(nt-(N-1))})</i>`:''}</div><div><b>${v.stops.length}</b>${v.stops.length===1?'lugar':'lugares'}</div><div><b>${vgHt(th)}</b>entre paradas</div><div><b>~€${pr}</b>voos por pessoa</div></div>
  ${S.length?(()=>{const dd=vgDias(v);return`<details class="vgdd"${v.ddOpen?' open':''}><summary>Dia a dia · ${dd.length} dias</summary><ol>${dd.map(x=>`<li><b>${esc(x.t)}</b> <small>${esc(x.p)}</small><ul>${x.it.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></li>`).join('')}</ol><p class="vgh">Montado com o "o que fazer" e o "o que comer" do guia de cada lugar.</p></details>`})():''}
@@ -3348,7 +3358,7 @@ function vgShow(v){const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMeses(q)[0],N=vgN(
 function vgPonte(q){if(q.modo!=='datas'||!q.a)return null;let best=null;WIN.forEach(w=>{if(w.free||w.id==='livre')return;w.v.forEach((v,j)=>{const a=v[1]>q.a?v[1]:q.a,b=v[2]<q.b?v[2]:q.b;if(a>b)return;const ov=(P(b)-P(a))/864e5+1,un=(Math.max(+P(v[2]),+P(q.b))-Math.min(+P(v[1]),+P(q.a)))/864e5+1,s=ov/un;if(!best||s>best.s)best={w,j,s}})});return best}
 function vgChain(p){const v=p&&p.vg&&vgGet(p.vg);return v&&v.stops.length>1?v.stops.map(s=>s.n).join(' → '):null}
 // roteiro (aba Roteiros) de uma viagem de várias paradas, nas datas da ponte do plano
-function vgTrip(w,pv,p){const v=vgGet(p.vg),S=v.stops.map(s=>vgD(s.n));if(S.some(x=>!x))return null;const wv=w.v[Math.min(pv,w.v.length-1)],s=stats(wv),a0=s.a;
+function vgTrip(w,pv,p){const v=vgGet(p.vg);VGO=vgOrig(v&&v.q);const S=v.stops.map(s=>vgD(s.n));if(S.some(x=>!x))return null;const wv=w.v[Math.min(pv,w.v.length-1)],s=stats(wv),a0=s.a;
  const dA=i=>new Date(a0.getFullYear(),a0.getMonth(),a0.getDate()+i);const days=[],cost=[],links=[];let di=0;
  v.stops.forEach((x,i)=>{const d=S[i],g=GUIDE[d[0]]||{},F=(g.fazer||[]).slice(),C=(g.comer||[]).slice(),in0=di;
   for(let k=0;k<x.noites;k++){let t,ds;
@@ -3365,16 +3375,16 @@ function vgTrip(w,pv,p){const v=vgGet(p.vg),S=v.stops.map(s=>vgD(s.n));if(S.some
  links.unshift(['Google Flights (ida e volta por cidades diferentes)','https://www.google.com/travel/flights?q='+q]);
  return{w:w.id,v:pv,d:p.d,t:v.stops.map(x=>x.n).join(' → '),why:`Viagem de ${v.stops.length} paradas montada em Viagens. ${f[8]}`,days,cost,links,note:'Deslocamentos entre as paradas são estimados pela distância; confiram horários de trem, ônibus e ferry.',auto:1,vg:v.id}}
 function vgMainStop(v){return v.stops.slice().sort((a,b)=>b.noites-a.noites)[0]}
-function vgDias(v){const q=v.q,S=v.stops.map(s=>vgD(s.n)),out=[];if(!S.length||S.some(d=>!d))return out;const a0=q.modo==='datas'&&q.a?P(q.a):null;
+function vgDias(v){VGO=vgOrig(v.q);const q=v.q,S=v.stops.map(s=>vgD(s.n)),out=[];if(!S.length||S.some(d=>!d))return out;const a0=q.modo==='datas'&&q.a?P(q.a):null;
  const dt=i=>a0?fmt(new Date(a0.getFullYear(),a0.getMonth(),a0.getDate()+i)):'Dia '+(i+1);let di=0;
  v.stops.forEach((s,i)=>{const d=S[i],g=GUIDE[d[0]]||{},F=(g.fazer||[]).map(x=>x.split(':')[0]),C=g.comer||[];let fi=0;const take=n=>{const r=F.slice(fi,fi+n);fi+=n;return r};
   for(let k=0;k<s.noites;k++){const it=[];
-   if(k===0){if(i===0)it.push(`✈️ Voo ${VG_BASE.nome} → ${d[0]} (~${vgHt(d[4])})`);else{const h=vgHop(S[i-1],d);it.push(`${h.ic} ${S[i-1][0]} → ${d[0]}, ${h.m} ~${vgHt(h.h)}`)}it.push(...take(h0(i,d)))}
+   if(k===0){if(i===0)it.push(`✈️ Voo ${VGO.nome} → ${d[0]} (~${vgHt(vgFh(d))})`);else{const h=vgHop(S[i-1],d);it.push(`${h.ic} ${S[i-1][0]} → ${d[0]}, ${h.m} ~${vgHt(h.h)}`)}it.push(...take(h0(i,d)))}
    else{const t=take(2);it.push(...(t.length?t:['Dia livre ou bate-volta'+(g.dias?': '+g.dias.replace(/^[^:]*:\s*/,''):'')]))}
    if(C[k%Math.max(1,C.length)]&&k<C.length)it.push('🍽 '+C[k].split(':')[0]);
    out.push({t:dt(di++),p:d[0],it})}});
- const l=S[S.length-1];out.push({t:dt(di),p:l[0],it:[`✈️ Voo de volta ${l[0]} → ${VG_BASE.nome} (~${vgHt(l[4])})`]});return out}
-function h0(i,d){return i===0&&d[4]>4?0:1}
+ const l=S[S.length-1];out.push({t:dt(di),p:l[0],it:[`✈️ Voo de volta ${l[0]} → ${VGO.nome} (~${vgHt(vgFh(l))})`]});return out}
+function h0(i,d){return i===0&&vgFh(d)>4?0:1}
 function vgMut(fn){const v=vgGet(VGC);if(!v)return;fn(v);v.at=Date.now();if(!v.nomeU)v.nome=vgName(v);save();VGCAND=null;vgTab()}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-vgopen],[data-vgback],[data-vgren],[data-vgnm],[data-vgnp],[data-vgsw],[data-vgfx],[data-vgkn],[data-vgrm],[data-vgpick],[data-vgadd],[data-vgins],[data-vgredo],[data-vgoc],[data-vgedit],[data-vgdel],[data-vgbd],[data-vgdd],[data-vgplan]');if(!t)return;const ds=t.dataset;
  if(ds.vgplan){const[w,j]=ds.vgplan.split('|'),v=vgGet(VGC),p=st.plan[w];if(p&&p.vg===v.id){delete st.plan[w];save();render();vgTab();return}const m=vgMainStop(v);st.plan[w]={v:+j,d:m.n,vg:v.id};st.v[w]=+j;save();render();vgTab();toast('Viagem no plano: '+esc(win(w).n)+' com '+esc(v.stops.map(s=>s.n).join(' → ')));return}
