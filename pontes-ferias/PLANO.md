@@ -154,3 +154,10 @@ Relatório completo em `REVISAO-RESULTADO.md`.
 - `RENAME` (no index.html) leva o nome antigo para a parte principal; `migJ` aplica isso ao estado local, à base de sync e ao que vem do Firestore, então planos, votos e o diário antigos continuam funcionando. Nomes que são também nome de país (São Tomé e Príncipe) ficam fora do RENAME.
 - Lista de casos no limite e todas as separações: `pesquisa/separacao/README.md`. Ferramentas: `pesquisa/separacao/ferramentas/` (m_split.py acrescenta os novos, rm.js remove os antigos e reescreve PROP/REC27/ECL/ILHA/OJ/ALIAS/RENAME).
 - Próximo: viagens com várias paradas (escolher um lugar principal e somar paradas que cabem nos dias), junto com a revisão dos filtros (FILTROS-PROPOSTA.md). Pensar já em uso público: partida de qualquer cidade, várias contas.
+
+## Criar viagem (dez/2026)
+- Aba "Viagens" (🧳) + botão "Criar viagem nessa ponte" em Pontes. Proposta completa e ordem do build: `VIAGEM-PROPOSTA.md`.
+- Estado sincronizado: `st.viagens` (lista com id; cada uma tem `q` = respostas, `stops` = [{n, noites, fix, fn}]) e `st.known` (lugares que já conhecem).
+- Motor no index.html (procure "Criar viagem"): `vgCand` (candidatos e nota no mês, com peso de "clássico"), `vgGen` (escolhe paradas e respeita as fixadas), `vgOrder` (ordem que minimiza deslocamento e trocas de país), `vgHop` (deslocamento estimado pela distância), `vgNights`, `vgBest` (melhores datas no modo flexível).
+- Feito: os 4 passos do assistente, o resultado editável (trocar, fixar, já conheço, tirar, noites, adicionar parada, refazer, outro país, editar respostas, apagar) e as melhores datas.
+- Falta: horários reais de trem, ônibus e ferry (hoje é estimativa, e erra em travessias de mar como Hurghada–Sharm); partida de outras cidades (`VG_BASE`); levar a viagem para Roteiros (dia a dia) e para o Plano.

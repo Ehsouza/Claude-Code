@@ -770,6 +770,69 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:600px){.sc10{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.sc10 button{min-height:44px;font-size:16px}.stb button{font-size:28px;padding:4px 3px}.stp [data-wun],.stp [data-sun]{min-width:36px;min-height:36px}.stack td .al{justify-content:end}.topbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}.tabs .lg{display:none}.tabs .sm{display:inline}.tabs{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--bd);padding:0 0 env(safe-area-inset-bottom,0px);gap:0;z-index:30;overflow:visible}.tabs a,.tmore{flex:1;text-align:center;font-size:11px;letter-spacing:-.01em;padding:7px 1px 6px;border-bottom:0;border-top:2px solid transparent}.tabs .ti{display:block;font-style:normal;font-size:19px;line-height:1.1;margin-bottom:2px}.tabs a.tx{display:none}.tmore{display:block;border-left:0;border-right:0;border-bottom:0;background:none;color:var(--mut);font:inherit;font-size:11px;font-weight:500}.tmore.on{border-top-color:var(--acc);color:var(--acc)}.tsheet:not([hidden]){display:block;position:fixed;left:8px;right:8px;bottom:calc(64px + env(safe-area-inset-bottom,0px));z-index:31;background:var(--bg);border:1px solid var(--bd);border-radius:16px;box-shadow:0 12px 30px rgb(0 0 0/.25);padding:6px 6px 10px}.tsr{display:flex;align-items:center;justify-content:space-between}.tsr a{flex:1;padding:14px 12px;font-size:16px;color:var(--ink)}.tsup{border:0;background:none;color:var(--acc);font-size:13px;padding:12px}.tsh{font-size:12px;color:var(--mut);margin:4px 12px 0}.tabs a[aria-current=page]{border-top-color:var(--acc);color:var(--acc)}body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}html{scroll-padding-top:90px}.topbar .in{padding-bottom:10px}.ctx{flex-basis:100%;order:3;font-size:13px;min-height:0;line-height:1.3}[data-tab=pontes] .top h1{font-size:24px;margin-bottom:4px}[data-tab=pontes] .top .lede{margin-top:0}.days li{grid-template-columns:minmax(0,1fr);gap:0}.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.chip span{white-space:normal}table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--bd)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}}
 @media(max-width:600px){.cal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:-16px;padding:0 16px 8px;scroll-padding-inline:16px}.mo{flex:0 0 calc(50% - 8px);scroll-snap-align:start}.cal.one .mo{flex-basis:100%}.calbar{flex-wrap:nowrap}.calbar .lab{display:none}.calbar button{flex:1;padding:0 8px;font-size:13px;min-height:38px}.cal.one .d{font-size:14px}.calhint{display:block}.cal .d{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.meter i,.chip{transition:none}}
+/* Criar viagem */
+.vghead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.vgb1{background:var(--acc);color:var(--on);border:0;border-radius:12px;padding:11px 18px;font-weight:600;min-height:44px}
+.vgb2{background:var(--bg);color:var(--ink);border:1px solid var(--bd);border-radius:12px;padding:10px 16px;min-height:44px}
+.vgb2:hover{border-color:var(--mid)}.vgdel{color:var(--warn)}
+.vgcta{display:inline-block;margin-left:10px;background:var(--bg);color:var(--acc);border:1px solid var(--acc);border-radius:12px;padding:10px 14px;font-weight:600}
+dialog.vgd{border:0;padding:0;margin:auto;width:min(640px,100vw - 24px);height:min(760px,100dvh - 24px);border-radius:18px;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgb(0 0 0/.35)}
+dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
+.vgds{display:flex;flex-direction:column;height:100%}
+.vghd{display:flex;align-items:center;gap:8px;padding:14px 16px;border-bottom:1px solid var(--bd)}
+.vgpr{flex:1;display:flex;gap:6px}.vgpr span{flex:1;font-size:12px;color:var(--mut);border-top:3px solid var(--bd);padding-top:6px}
+.vgpr .ok{border-color:var(--acc);color:var(--ink)}.vgpr .on{border-color:var(--acc);color:var(--acc);font-weight:600}
+.vgx{border:0;background:none;font-size:20px;color:var(--mut);width:40px;height:40px}
+.vgbd{flex:1;overflow:auto;padding:18px 18px 8px}.vgbd h3{font-size:22px;margin-bottom:14px}
+.vgft{display:flex;justify-content:space-between;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--bd)}.vgft .vgb1{margin-left:auto;min-width:150px}
+.vgh{color:var(--mut);font-size:14px;margin:14px 0 8px}
+.vger{color:var(--warn);font-size:14px;min-height:20px;margin-top:10px}
+.vgseg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--pan);border-radius:14px;padding:4px}
+.vgseg button{border:0;background:none;border-radius:10px;padding:10px;min-height:44px;font-weight:500}
+.vgseg [aria-pressed=true]{background:var(--bg);color:var(--acc);font-weight:600;box-shadow:0 1px 4px rgb(0 0 0/.12)}
+.vgdt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.vgdt label{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+.vgdt input,.vgpa input,.vgnum input{border:1px solid var(--bd);border-radius:10px;padding:10px;min-height:44px;background:var(--bg);font-size:16px;width:100%}
+.vgch{display:flex;flex-wrap:wrap;gap:6px}
+.vgch button,.vgalt button{border:1px solid var(--bd);background:var(--bg);border-radius:12px;padding:8px 12px;min-height:40px;text-align:left;display:grid;gap:1px}
+.vgch button small,.vgalt button small,.vgcards small{color:var(--mut);font-size:12px}
+.vgch [aria-pressed=true],.vgcards [aria-pressed=true]{border-color:var(--acc);background:var(--tint);color:var(--acc)}
+.vgch [aria-pressed=true] small{color:var(--acc)}
+.vgm button{min-width:58px;text-align:center}
+.vgnum{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut)}.vgnum input{width:80px}
+.vgpa{margin-bottom:10px}.vgpc{font-weight:600}
+.vgcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
+.vgcards button{border:1px solid var(--bd);background:var(--bg);border-radius:14px;padding:12px;text-align:left;display:grid;gap:4px;min-height:64px}
+.vgcards button:disabled{opacity:.45}
+.vgct{margin:16px 0 8px;font-size:15px}.vgct small{color:var(--mut);font-weight:400}
+.vgck{display:flex;gap:8px;align-items:center;margin-top:18px;font-size:14px}
+.vgli{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.vgcard{border:1px solid var(--bd);background:var(--bg);border-radius:16px;padding:14px;text-align:left;display:grid;gap:4px}
+.vgcard:hover{border-color:var(--mid)}.vgcard small{color:var(--mut)}.vgcard span{font-size:14px}
+.vgtop{margin-bottom:8px}.vgbk{border:0;background:none;color:var(--acc);padding:6px 0;min-height:40px}
+.vgti{display:flex;align-items:center;gap:6px}.vgren{border:0;background:none;font-size:16px}
+.vgwh{color:var(--mut);font-size:14px;margin-top:6px}
+.vgbd2{margin:16px 0;padding:14px;border:1px solid var(--bd);border-radius:16px;background:var(--pan)}.vgbd2 h4{margin:0}
+.vgtl{list-style:none;margin:16px 0;padding:0;display:grid;gap:0}
+.vgfly,.vghop{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:14px;padding:10px 4px 10px 6px;border-left:2px dashed var(--sub);margin-left:15px;padding-left:18px}
+.vgfly span,.vghop span{font-size:16px}.vghop small{color:var(--mid)}
+.vgst{border:1px solid var(--bd);border-radius:16px;padding:14px;background:var(--bg)}
+.vgst.fx{border-color:var(--acc)}
+.vgsh{display:flex;gap:12px;align-items:flex-start}
+.vgnu{flex:none;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:600;font-size:14px}
+.vgsn{flex:1 1 180px}.vgsn small{display:block;color:var(--mut);font-size:13px}
+.vgnm{border:0;background:none;padding:0;font-weight:600;font-size:18px;text-align:left;color:var(--ink);text-decoration:underline;text-decoration-color:var(--sub);text-underline-offset:3px}
+.vgsm{font-size:13px;margin-top:4px}.vgw{color:var(--warn);font-style:normal}
+.vgnt{display:flex;align-items:center;gap:6px;flex:none}.vgnt b{font-size:18px;min-width:18px;text-align:center}.vgnt span{font-size:12px;color:var(--mut)}
+.vgnt button{width:36px;height:36px;border-radius:50%;border:1px solid var(--bd);background:var(--bg);font-size:18px;line-height:1}
+.vgbl{font-size:14px;color:var(--mut);margin:10px 0}
+.vgac{display:flex;flex-wrap:wrap;gap:6px}.vgac button{border:1px solid var(--bd);background:var(--bg);border-radius:10px;padding:6px 10px;font-size:14px;min-height:36px}
+.vgac [aria-pressed=true],.vgac [aria-expanded=true]{border-color:var(--acc);color:var(--acc);background:var(--tint)}
+.vgalt{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px;margin-top:10px}.vgalt .vgh{grid-column:1/-1;margin:4px 0}
+.vgadd{margin:6px 0 18px}
+.vgsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:10px 0 16px}
+.vgsum div{background:var(--pan);border-radius:14px;padding:12px;font-size:13px;color:var(--mut)}.vgsum b{display:block;font-size:20px;color:var(--ink)}
+.vgbtns{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:600px){dialog.vgd{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;margin:0}.vgsh{flex-wrap:wrap}.vgnt{margin-left:42px}.vgcta{margin:10px 0 0}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -782,7 +845,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <button class="sync" id="sync" hidden><i></i><span></span></button>
  </div>
  <nav class="tabs" aria-label="Seções">
-  <a href="#pontes" data-go="pontes"><i class="ti" aria-hidden="true">🌉</i>Pontes</a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true">🧭</i>Destinos</a><a href="#roteiros" data-go="roteiros"><i class="ti" aria-hidden="true">🗺️</i>Roteiros</a><a href="#claude" data-go="claude"><i class="ti" aria-hidden="true">✨</i><span class="lg">Recomendado pelo Claude</span><span class="sm">Claude</span></a><a href="#plano" data-go="plano"><i class="ti" aria-hidden="true">📅</i>Plano</a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true">📔</i>Diário</a><a href="#feriados" data-go="feriados"><i class="ti" aria-hidden="true">🎉</i>Feriados</a><button type="button" class="tmore" aria-expanded="false" aria-controls="tsheet"><i class="ti" aria-hidden="true">⋯</i>Mais</button>
+  <a href="#pontes" data-go="pontes"><i class="ti" aria-hidden="true">🌉</i>Pontes</a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true">🧭</i>Destinos</a><a href="#viagens" data-go="viagens"><i class="ti" aria-hidden="true">🧳</i>Viagens</a><a href="#roteiros" data-go="roteiros"><i class="ti" aria-hidden="true">🗺️</i>Roteiros</a><a href="#claude" data-go="claude"><i class="ti" aria-hidden="true">✨</i><span class="lg">Recomendado pelo Claude</span><span class="sm">Claude</span></a><a href="#plano" data-go="plano"><i class="ti" aria-hidden="true">📅</i>Plano</a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true">📔</i>Diário</a><a href="#feriados" data-go="feriados"><i class="ti" aria-hidden="true">🎉</i>Feriados</a><button type="button" class="tmore" aria-expanded="false" aria-controls="tsheet"><i class="ti" aria-hidden="true">⋯</i>Mais</button>
  </nav>
  <div class="tsheet" id="tsheet" hidden></div>
 </header>
@@ -819,7 +882,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
    <p class="note" id="wnote"></p>
    <p class="bcn" id="bcn"></p>
   </div>
-  <div><div class="big" id="big"></div><a class="cta" href="#destinos" data-go="destinos">Ver destinos para essa ponte</a></div>
+  <div><div class="big" id="big"></div><a class="cta" href="#destinos" data-go="destinos">Ver destinos para essa ponte</a><button type="button" class="vgcta" data-vgnew="ponte">✈️ Criar viagem nessa ponte</button></div>
  </div>
 </section>
 </div>
@@ -860,6 +923,14 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <p class="note" style="margin-top:6px" id="rtsum">Um roteiro dia a dia para cada viagem do plano, com custos estimados para os dois. Muda sozinho quando vocês escolhem ou trocam um destino.</p>
   <div class="props" id="props"></div>
   <div id="propx"></div>
+ </div>
+</section>
+</div>
+<div data-tab="viagens" hidden>
+<section class="band top">
+ <div class="wrap">
+  <div class="vghead"><div><h2>Viagens</h2><p class="note" style="margin-top:6px">Digam quando, para onde e o estilo: o app monta a viagem com uma ou várias paradas, o caminho entre elas e as noites em cada lugar. Tudo dá para trocar.</p></div><button type="button" class="vgb1" data-vgnew>✈️ Criar viagem</button></div>
+  <div id="vgr"></div>
  </div>
 </section>
 </div>
@@ -968,6 +1039,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 </div>
 </main>
 <dialog id="dd" class="ddw" aria-labelledby="ddt"><div class="dds" id="dds"></div></dialog>
+<dialog id="vgd" class="vgd" aria-label="Criar viagem"><div class="vgds" id="vgds"></div></dialog>
 <dialog id="cmpd" class="cmpd" aria-label="Comparar destinos"><div class="cmps" id="cmps"></div></dialog>
 <div class="cmpbar" id="cmpbar" hidden></div>
 <dialog id="wrap" class="wrapd" aria-label="Retrospectiva"></dialog>
@@ -2681,13 +2753,13 @@ $('#copy').addEventListener('click',async()=>{const txt=planText();
 function renderHol(){$('#hol tbody').innerHTML=HOL.map(h=>{const d=P(h[0]),we=d.getDay()%6===0;return`<tr><td class="nw">${fmt(d)}</td><td><b>${esc(h[1])}</b><br><span style="color:var(--mut)">${esc(h[2])}</span></td><td><span class="pill ${h[3]==='loc'?'loc':''}">${h[3]==='loc'?'Local Barcelona':'Catalunya'}</span>${we?' <span class="pill we">cai no fim de semana</span>':''}</td></tr>`}).join('');}
 renderHol();
 
-const TABS=['pontes','destinos','roteiros','claude','plano','diario','feriados'];
+const TABS=['pontes','destinos','viagens','roteiros','claude','plano','diario','feriados'];
 // ordem das abas: fica neste aparelho; segurar uma aba e arrastar muda a ordem
-const TABO=()=>{const o=(st.tabo||[]).filter(t=>TABS.includes(t));return[...o,...['diario',...TABS].filter((t,i,a)=>a.indexOf(t)===i&&!o.includes(t))]};
+const TABO=()=>{const o=(st.tabo||[]).filter(t=>TABS.includes(t));if(o.length&&!o.includes('viagens')){const k=o.indexOf('destinos');o.splice(k<0?1:k+1,0,'viagens')}return[...o,...['diario',...TABS].filter((t,i,a)=>a.indexOf(t)===i&&!o.includes(t))]};
 var TBAR=4;
 function applyTabs(){const n=$('.tabs'),o=TABO();o.forEach((t,i)=>{const a=n.querySelector(`[data-go="${t}"]`);if(a){n.appendChild(a);a.classList.toggle('tx',i>=TBAR)}});n.appendChild(n.querySelector('.tmore'));const cur=(location.hash||'').slice(1).split('?')[0];$('.tmore').classList.toggle('on',o.indexOf(cur)>=TBAR)}
 function moreSheet(open){const sh=$('#tsheet'),b=$('.tmore');if(open===undefined)open=sh.hidden;if(!open){sh.hidden=true;b.setAttribute('aria-expanded','false');return}
- const o=TABO(),N={pontes:'Pontes',destinos:'Destinos',roteiros:'Roteiros',claude:'Recomendado pelo Claude',plano:'Plano',diario:'Diário',feriados:'Feriados'};
+ const o=TABO(),N={pontes:'Pontes',destinos:'Destinos',viagens:'Viagens',roteiros:'Roteiros',claude:'Recomendado pelo Claude',plano:'Plano',diario:'Diário',feriados:'Feriados'};
  const ic=t=>$(`.tabs [data-go="${t}"] .ti`).textContent;
  sh.innerHTML=o.slice(TBAR).map(t=>`<div class="tsr"><a href="#${t}" data-go="${t}" data-sheet>${ic(t)} ${N[t]}</a><button type="button" class="tsup" data-tup="${t}">pôr na barra</button></div>`).join('')+`<p class="tsh">Na barra ficam as ${TBAR} primeiras abas. Para mudar a ordem, segurem uma aba da barra e arrastem.</p>`;
  sh.hidden=false;b.setAttribute('aria-expanded','true')}
@@ -2703,9 +2775,9 @@ applyTabs();
  ['pointerup','pointercancel'].forEach(k=>addEventListener(k,end));
  n.addEventListener('contextmenu',e=>{if(e.target.closest('[data-go]'))e.preventDefault()});
  n.addEventListener('click',e=>{if(eat){e.preventDefault();e.stopImmediatePropagation()}},true)})();
-function show(t){if(!TABS.includes(t))t=TABO()[0];CURT=t;document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const b=$('.tmore');if(b)b.classList.toggle('on',TABO().indexOf(t)>=TBAR)}
+function show(t){if(!TABS.includes(t))t=TABO()[0];CURT=t;if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const b=$('.tmore');if(b)b.classList.toggle('on',TABO().indexOf(t)>=TBAR)}
 var SCR={},CURT=null,HIGN=false;try{history.scrollRestoration='manual'}catch(e){}
-function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0);if(t==='destinos')brCenter()}
+function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0);if(t==='viagens')vgTab();if(t==='destinos')brCenter()}
 function brCenter(){const c=$('#dbr'),on=c&&c.querySelector('[aria-pressed=true]');if(on)c.scrollLeft=on.offsetLeft-c.offsetLeft-(c.clientWidth-on.offsetWidth)/2}
 addEventListener('popstate',()=>{if(HIGN){HIGN=false;return}const od=[...document.querySelectorAll('dialog')].find(x=>x.open);if(od){od.close();return}if(CURT)SCR[CURT]=scrollY;const t=location.hash.slice(1);show(t);window.scrollTo(0,SCR[CURT]||0)});
 document.querySelectorAll('dialog').forEach(d=>{const o=d.showModal.bind(d);d.showModal=()=>{o();try{history.pushState({dlg:d.id},'',location.href)}catch(e){}};d.addEventListener('close',()=>setTimeout(()=>{if(![...document.querySelectorAll('dialog')].some(x=>x.open)&&history.state&&history.state.dlg===d.id){HIGN=true;history.back()}},0))});
@@ -3088,8 +3160,202 @@ $('#mbtn').addEventListener('click',openMatch);
 var P2_ON=true;
 
 renderAch();renderWrapBtns();
+// ===== Criar viagem: assistente + motor de rota (dez/2026). Ver VIAGEM-PROPOSTA.md =====
+// tudo com var/function: o render inicial roda antes deste trecho
+var VG_BASE={nome:'Barcelona',iata:'BCN'};// partida: pensado para virar escolha do usuário no app público
+var VG=null,VGC=null,VGALT=null,VGADD=false,VGCAND=null;
+var VG_TREM=new Set(['Espanha','França','Itália','Alemanha','Suíça','Áustria','Países Baixos','Bélgica','Reino Unido','Japão','China','Coreia do Sul','Tchéquia','Polônia','Hungria','Dinamarca','Suécia','Noruega','Portugal','Eslovênia','Eslováquia','Croácia','Taiwan','Luxemburgo','Finlândia','Marrocos']);
+var VG_RIT={calmo:{n:'Calmo',p:4,t:'4 ou mais noites em cada lugar'},medio:{n:'Equilibrado',p:2.5,t:'2 a 3 noites em cada lugar'},intenso:{n:'Intenso',p:1.5,t:'1 a 2 noites, mais lugares'}};
+var VG_INT={um:{n:'Um lugar só',t:'Ficar num lugar e aproveitar com calma'},varios:{n:'Vários lugares no país',t:'Rodar pelo país, cidade a cidade'},multi:{n:'Combinar países',t:'Somar países vizinhos na mesma viagem'}};
+function vgRad(x){return x*Math.PI/180}
+function vgKm(a,b){const dl=vgRad(b[2]-a[2]),dn=vgRad(b[3]-a[3]),h=Math.sin(dl/2)**2+Math.cos(vgRad(a[2]))*Math.cos(vgRad(b[2]))*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(Math.min(1,h)))}
+function vgIsl(d){return!!(ILHA&&ILHA[d[0]])}
+function vgHop(a,b){const km=vgKm(a,b),isl=(vgIsl(a)||vgIsl(b))&&km>40,ca=ctry(a)[0],cb=ctry(b)[0];
+ if(km>700||isl&&km>350)return{m:'voo',ic:'✈️',h:Math.round((2.5+km/750)*2)/2,km};
+ if(isl)return{m:'ferry',ic:'⛴️',h:Math.round((1+km/40)*2)/2,km};
+ const rd=km*1.25,tr=VG_TREM.has(ca)&&VG_TREM.has(cb)&&km>60,h=tr?.6+rd/105:.3+rd/75;
+ return{m:tr?'trem':km<150?'carro ou ônibus':'carro',ic:tr?'🚆':'🚗',h:Math.max(.5,Math.round(h*2)/2),km}}
+function vgHt(h){const H=Math.floor(h),M=Math.round((h-H)*60);return H?(H+'h'+(M?String(M).padStart(2,'0'):'')):M+' min'}
+function vgD(n){return D.find(x=>x[0]===n)}
+function vgN(q){if(q.modo==='datas'&&q.a&&q.b)return Math.round((P(q.b)-P(q.a))/864e5)+1;return+q.dias||7}
+function vgMeses(q){if(q.modo==='datas'&&q.a&&q.b){const a=P(q.a),b=P(q.b);return[new Date((+a+ +b)/2).getMonth()]}return q.meses&&q.meses.length?q.meses:[new Date().getMonth()]}
+function vgTags(d,o){const all=dtags(d).split('');if(o==='tudo')return all;if(o==='o')return d[5].includes('o')?all:null;if(o==='k')return SKI[d[0]]?['k']:null;if(o==='v')return d[5].includes('v')||SKI[d[0]]?['v']:null;return d[5].includes(o)?[o]:null}
+function vgSc1(d,o,m,TS){const tg=vgTags(d,o);if(!tg)return null;const hi=d[6][m],ski=SKI[d[0]];
+ const t=Math.max(...tg.map(k=>k==='v'?(neveOK(d,m)?TF.v(hi):0):SF(d,k,m,hi)));
+ const rn=o==='k'&&ski&&ski.chuva?ski.chuva[m]*.3:d[7][m],pr=(PR[d[0]]||[0,300])[1],pf=clamp(1-Math.log(Math.max(pr,30)/50)/Math.log(30)),risk=(d[9]||[]).includes(m+1)?2:0;
+ let s=10*(.55*t+.3*(1-Math.min(rn,20)/20)+.15*pf)-risk;if(TS)s+=.5*tasteAdj(TS,d).b;if(isWant(d))s+=.8;return Math.max(0,Math.min(10,s))}
+function vgSc(d,q,TS){const ms=vgMeses(q);let s=0;for(const m of ms){const x=vgSc1(d,q.obj,m,TS);if(x==null)return null;s+=x}return s/ms.length}
+function vgKnown(){return new Set(st.known||[])}
+function vgCountries(){return[...new Set(D.flatMap(ctry))].sort((a,b)=>a.localeCompare(b,'pt'))}
+// candidatos: lugares dos países escolhidos (e vizinhos, se combinar países), com nota no(s) mês(es)
+function vgCand(v){const q=v.q,TS=taste(),K=vgKnown(),N=vgN(q),ex=new Set([...(q.ex||[]),...(v.skip||[])]);
+ const all=D.map((d,i)=>({d,n:d[0],c:ctry(d),sc:vgSc(d,q,TS),fame:q.obj==='o'?(d[5].includes('o')?.8:0):(d[5].includes('o')?0:.5)+(i<200?.7:0)})).filter(o=>o.sc!=null&&!ex.has(o.n)&&(q.incKnown||!K.has(o.n)));
+ let main=(q.paises||[]).slice();
+ if(q.surp||!main.length){// me surpreenda: o país com os melhores lugares que dá para alcançar bem com os dias que vocês têm
+  const mh=maxH(N),byC={};all.forEach(o=>{if(o.d[4]>mh*1.3)return;o.c.forEach(c=>{(byC[c]=byC[c]||[]).push(o.sc)})});
+  const rk=Object.entries(byC).map(([c,a])=>{a.sort((x,y)=>y-x);const k=Math.min(a.length,q.intent==='um'?1:3);return[c,a.slice(0,k).reduce((x,y)=>x+y,0)/k-(k<(q.intent==='um'?1:2)?2:0)]}).sort((x,y)=>y[1]-x[1]);
+  const skipC=new Set(v.skipC||[]);main=rk.filter(r=>!skipC.has(r[0])).slice(0,1).map(r=>r[0]);v.auto=main.slice()}
+ const MS=new Set(main);let C=all.filter(o=>o.c.some(c=>MS.has(c)));
+ v.viz=[];
+ if(q.intent==='multi'&&C.length){const good=C.filter(o=>o.sc>=4.5),byC={};
+  all.forEach(o=>{if(o.c.some(c=>MS.has(c)))return;const dm=Math.min(...good.map(g=>vgKm(g.d,o.d)));if(dm>650)return;o.c.forEach(c=>{(byC[c]=byC[c]||[]).push(o.sc-dm/400)})});
+  v.viz=Object.entries(byC).map(([c,a])=>[c,Math.max(...a)]).sort((x,y)=>y[1]-x[1]).slice(0,3).map(x=>x[0]);
+  const VZ=new Set(v.viz);C=C.concat(all.filter(o=>!o.c.some(c=>MS.has(c))&&o.c.some(c=>VZ.has(c))).map(o=>Object.assign({},o,{viz:1})))}
+ C.forEach(o=>o.v=o.sc+o.fame+(o.viz?-.6:0));
+ return C}
+function vgMaxHop(N){return N<=4?3:N<=7?5:N<=12?7:9}
+function vgCost(route){let h=0;for(let i=1;i<route.length;i++){h+=vgHop(route[i-1],route[i]).h;if(ctry(route[i])[0]!==ctry(route[i-1])[0])h+=2.5}return h+.5*(route[0][4]+route[route.length-1][4])}
+function vgOrder(ds){if(ds.length<=2)return ds.length===2&&ds[1][4]<ds[0][4]?[ds[1],ds[0]]:ds.slice();
+ if(ds.length>7){// vizinho mais próximo a partir do mais fácil de chegar
+  const r=[ds.slice().sort((a,b)=>a[4]-b[4])[0]],L=ds.filter(d=>d!==r[0]);while(L.length){const l=r[r.length-1];L.sort((a,b)=>vgKm(l,a)-vgKm(l,b));r.push(L.shift())}return r}
+ let best=null,bc=1e9;const perm=(a,p)=>{if(!a.length){const c=vgCost(p);if(c<bc){bc=c;best=p}return}a.forEach((x,i)=>perm(a.filter((_,j)=>j!==i),p.concat([x])))};perm(ds,[]);return best}
+function vgNights(v){const st_=v.stops,tot=Math.max(st_.length,vgN(v.q)-1),fix=st_.filter(s=>s.fn),free=st_.filter(s=>!s.fn);
+ let left=tot-fix.reduce((a,s)=>a+s.noites,0);if(!free.length)return;free.forEach(s=>s.noites=1);left-=free.length;
+ const w=free.map(s=>{const d=vgD(s.n);return d?Math.max(.5,(s.sc||6)/7)*(d[5].includes('c')?1.15:1):1}),W=w.reduce((a,b)=>a+b,0);
+ if(left>0){const add=w.map(x=>left*x/W),fl=add.map(Math.floor);let r=left-fl.reduce((a,b)=>a+b,0);const ord=add.map((x,i)=>[x-fl[i],i]).sort((a,b)=>b[0]-a[0]);ord.forEach(([_,i])=>{if(r>0){fl[i]++;r--}});free.forEach((s,i)=>s.noites+=fl[i])}}
+// monta (ou refaz) a viagem: fixados ficam, o resto é escolhido de novo
+function vgGen(v){const q=v.q,N=vgN(q),C=vgCand(v);VGCAND=C;
+ const per=(VG_RIT[q.ritmo]||VG_RIT.medio).p,nights=Math.max(1,N-1);
+ let k=q.intent==='um'?1:Math.max(q.intent?2:1,Math.round(nights/(per+.35)));k=Math.min(k,nights,8);
+ const keep=(v.stops||[]).filter(s=>s.fix&&vgD(s.n));const sel=keep.map(s=>vgD(s.n)),mh=vgMaxHop(N);
+ const used=new Set(sel.map(d=>d[0]));
+ while(sel.length<k){let best=null,bv=-1e9;
+  const needViz=q.intent==='multi'&&sel.length===k-1&&k>=2&&!sel.some(d=>(C.find(c=>c.n===d[0])||{}).viz)&&C.some(c=>c.viz);
+  for(const o of C){if(used.has(o.n)||needViz&&!o.viz)continue;let val=o.v;
+   if(!sel.length)val-=.3*Math.max(0,o.d[4]-2);
+   else{const hs=sel.map(d=>vgHop(d,o.d)),hm=Math.min(...hs.map(x=>x.h)),km=Math.min(...hs.map(x=>x.km));if(hm>mh)continue;if(km<25)val-=3;else if(km<60)val-=2;else if(km<110&&k>=3)val-=.7;val-=.6*Math.max(0,hm-1.5)+(hs.every(x=>x.m==='voo')?1:0);
+    }
+   if(val>bv){bv=val;best=o}}
+  if(!best)break;sel.push(best.d);used.add(best.n)}
+ const ord=vgOrder(sel),old=Object.fromEntries((v.stops||[]).map(s=>[s.n,s]));
+ v.stops=ord.map(d=>{const o=old[d[0]],c=C.find(x=>x.n===d[0]);return{n:d[0],noites:o&&o.fn?o.noites:1,fix:o?o.fix:0,fn:o?o.fn:0,sc:c?c.sc:null}});
+ vgNights(v);v.at=Date.now();return v}
+function vgName(v){const cs=[...new Set(v.stops.flatMap(s=>{const d=vgD(s.n);return d?ctry(d):[]}))];const q=v.q;
+ const t=q.modo==='datas'&&q.a?MES[P(q.a).getMonth()]+' '+P(q.a).getFullYear():(q.meses||[]).map(m=>MES[m]).join('/');
+ return(cs.slice(0,3).join(', ')||'Viagem')+(t?' · '+t:'')}
+function vgWhen(q){const N=vgN(q);if(q.modo==='datas'&&q.a&&q.b)return`${fmt(P(q.a))} → ${fmt(P(q.b))} · ${N} dias`;return`${N} dias em ${(q.meses||[]).map(m=>MES[m]).join(', ')||'qualquer mês'} · datas flexíveis`}
+function vgSave(v){st.viagens=st.viagens||[];const i=st.viagens.findIndex(x=>x.id===v.id);const o=JSON.parse(JSON.stringify(v));if(i<0)st.viagens.unshift(o);else st.viagens[i]=o;save()}
+function vgGet(id){return(st.viagens||[]).find(x=>x.id===id)}
+// melhores datas no modo flexível: clima das paradas no mês e quantos dias de férias custa (feriados ajudam)
+function vgBest(v){const q=v.q,N=vgN(q),TS=taste(),now=new Date(),out=[];
+ (q.meses||[]).forEach(m=>{let y=now.getFullYear();if(new Date(y,m+1,0)<now)y++;
+  const ms=v.stops.map(s=>vgD(s.n)).filter(Boolean),cs=ms.length?ms.reduce((a,d)=>a+(vgSc1(d,q.obj,m,TS)||0),0)/ms.length:5;
+  for(let dd=1;dd<=new Date(y,m+1,0).getDate();dd++){const a=new Date(y,m,dd);if(a<now)continue;const b=new Date(y,m,dd+N-1);let vac=0;
+   for(let x=new Date(a);x<=b;x.setDate(x.getDate()+1))if(x.getDay()%6&&!HS.has(key(x)))vac++;
+   const cf=(st.busy||[]).some(z=>z.a<=key(b)&&z.b>=key(a));out.push({a:key(a),b:key(b),vac,cs,s:cs-.35*vac-(cf?3:0),cf})}});
+ out.sort((x,y)=>y.s-x.s);const r=[];for(const o of out){if(r.some(x=>!(o.b<x.a||o.a>x.b)))continue;r.push(o);if(r.length>=4)break}return r}
+
+// ---------- assistente ----------
+function vgNew(pre){const w=win(st.w),s=stats(w.v[vi(w)]);
+ VG={step:0,id:null,q:Object.assign({modo:'datas',a:pre==='ponte'?key(s.a):'',b:pre==='ponte'?key(s.b):'',meses:[],dias:7,paises:[],surp:false,intent:'varios',obj:'tudo',ritmo:'medio',incKnown:false},pre&&pre.q||{})};
+ if(pre&&pre.id)VG.id=pre.id;vgW();const dl=$('#vgd');if(!dl.open)dl.showModal()}
+function vgOk(){const q=VG.q;if(VG.step===0){if(q.modo==='datas'){if(!q.a||!q.b)return'Escolham a ida e a volta, ou toquem numa ponte.';if(q.b<q.a)return'A volta está antes da ida.';if(vgN(q)>60)return'Até 60 dias por viagem.'}else{if(!q.meses.length)return'Escolham pelo menos um mês.';if(!(+q.dias>=2))return'Quantos dias? Pelo menos 2.'}}
+ if(VG.step===1&&!q.surp&&!q.paises.length)return'Escolham um país ou toquem em "Me surpreenda".';return''}
+var VG_STEPS=['Quando','Para onde','Estilo','Já conhecem'];
+function vgW(){const q=VG.q,s=VG.step,body=[];
+ if(s===0){body.push(`<h3>Quando vocês querem ir?</h3><div class="vgseg" role="group"><button type="button" data-vgset="modo:datas" aria-pressed="${q.modo==='datas'}">Datas certas</button><button type="button" data-vgset="modo:flex" aria-pressed="${q.modo==='flex'}">Sou flexível</button></div>`);
+  if(q.modo==='datas'){body.push(`<div class="vgdt"><label>Ida<input type="date" id="vga" value="${q.a}"></label><label>Volta<input type="date" id="vgb" value="${q.b}"></label></div>${q.a&&q.b&&q.b>=q.a?`<p class="vgh">${vgN(q)} dias</p>`:''}<p class="vgh">Ou uma ponte de ${Y}:</p><div class="vgch">${WIN.filter(w=>!w.free).map(w=>{const v=w.v[vi(w)],on=q.a===v[1]&&q.b===v[2];return`<button type="button" data-vgw="${w.id}" aria-pressed="${on}"><b>${esc(w.n)}</b><small>${fmt(P(v[1]))} → ${fmt(P(v[2]))}</small></button>`}).join('')}</div>`)}
+  else body.push(`<p class="vgh">Em que mês? Pode escolher mais de um.</p><div class="vgch vgm">${MES.map((m,i)=>`<button type="button" data-vgm="${i}" aria-pressed="${q.meses.includes(i)}">${m}</button>`).join('')}</div><p class="vgh">Quantos dias?</p><div class="vgch vgm">${[3,4,5,7,10,14,21].map(n=>`<button type="button" data-vgset="dias:${n}" aria-pressed="${+q.dias===n}">${n}</button>`).join('')}<label class="vgnum">outro<input type="number" id="vgn" min="2" max="60" value="${q.dias}"></label></div>`)}
+ if(s===1){body.push(`<h3>Para onde?</h3><div class="vgpa"><input id="vgp" list="vgcl" placeholder="Digite um país (Itália, Japão…)" autocomplete="off"><datalist id="vgcl">${vgCountries().map(c=>`<option value="${esc(c)}">`).join('')}</datalist></div>
+  <div class="vgch">${q.paises.map(c=>`<button type="button" class="vgpc" data-vgpx="${esc(c)}" aria-pressed="true">${esc(c)} ✕</button>`).join('')}<button type="button" data-vgset="surp:${q.surp?0:1}" aria-pressed="${!!q.surp}">✨ Me surpreenda</button></div>
+  ${q.surp?'<p class="vgh">O app escolhe o país pelo clima, pelo objetivo e pela distância. Dá para pedir outro no resultado.</p>':''}
+  <p class="vgh">E a ideia é…</p><div class="vgcards">${Object.entries(VG_INT).map(([k,o])=>`<button type="button" data-vgset="intent:${k}" aria-pressed="${q.intent===k}"><b>${o.n}</b><small>${o.t}</small></button>`).join('')}</div>`)}
+ if(s===2){body.push(`<h3>Que tipo de viagem?</h3><div class="vgch">${VIBES.map(([k,n])=>`<button type="button" data-vgset="obj:${k}" aria-pressed="${q.obj===k}">${n}</button>`).join('')}</div>
+  <p class="vgh">Ritmo</p><div class="vgcards">${Object.entries(VG_RIT).map(([k,o])=>`<button type="button" data-vgset="ritmo:${k}" aria-pressed="${q.ritmo===k}"${q.intent==='um'?' disabled':''}><b>${o.n}</b><small>${o.t}</small></button>`).join('')}</div>${q.intent==='um'?'<p class="vgh">Com "um lugar só" o ritmo não muda nada.</p>':''}`)}
+ if(s===3){const K=vgKnown(),cs=q.surp?[]:q.paises,dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean));
+  const L=D.filter(d=>ctry(d).some(c=>cs.includes(c))).sort((a,b)=>a[0].localeCompare(b[0],'pt'));
+  body.push(`<h3>Que lugares vocês já conhecem?</h3>${!L.length?'<p class="vgh">Como o país vai ser surpresa, marquem no resultado: cada parada tem "Já conheço".</p>':`<p class="vgh">Toquem nos lugares onde já foram. Fica salvo para as próximas viagens.</p>${cs.map(c=>{const l=L.filter(d=>ctry(d).includes(c));return`<h4 class="vgct">${esc(c)} <small>${l.length} lugares</small></h4><div class="vgch">${l.map(d=>`<button type="button" data-vgk="${esc(d[0])}" aria-pressed="${K.has(d[0])||dia.has(d[0])}">${esc(d[0])}</button>`).join('')}</div>`}).join('')}`}
+  <label class="vgck"><input type="checkbox" id="vgik"${q.incKnown?' checked':''}> Pode sugerir lugares que já conhecemos</label>`)}
+ $('#vgds').innerHTML=`<div class="vghd"><div class="vgpr">${VG_STEPS.map((n,i)=>`<span class="${i<s?'ok':i===s?'on':''}">${n}</span>`).join('')}</div><button type="button" class="vgx" data-vgclose aria-label="Fechar">✕</button></div>
+ <div class="vgbd">${body.join('')}<p class="vger" id="vger" role="alert"></p></div>
+ <div class="vgft"><button type="button" class="vgb2" data-vgprev ${s?'':'hidden'}>Voltar</button><button type="button" class="vgb1" data-vgnext>${s===3?(VG.id?'Refazer viagem':'Montar viagem'):'Próximo'}</button></div>`}
+function vgFinish(){const q=VG.q;const dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean));
+ // o que foi tocado no passo 4 vai para st.known; o que veio pré-marcado do diário também
+ let v=VG.id&&vgGet(VG.id);v=v?JSON.parse(JSON.stringify(v)):{id:tid(),stops:[]};v.q=JSON.parse(JSON.stringify(q));v.skip=[];v.skipC=[];
+ if(!VG.id)v.stops=[];vgGen(v);if(!v.nomeU)v.nome=vgName(v);vgSave(v);VG=null;$('#vgd').close();VGC=v.id;VGALT=null;VGADD=false;go('viagens');vgTab()}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-vgnew],[data-vgclose],[data-vgprev],[data-vgnext],[data-vgset],[data-vgw],[data-vgm],[data-vgpx],[data-vgk]');if(!t)return;
+ if(t.dataset.vgnew!==undefined){e.preventDefault();vgNew(t.dataset.vgnew||null);return}
+ if(!VG){return}
+ const q=VG.q,ds=t.dataset;
+ if(ds.vgclose!==undefined){VG=null;$('#vgd').close();return}
+ if(ds.vgprev!==undefined){VG.step=Math.max(0,VG.step-1);vgW();return}
+ if(ds.vgnext!==undefined){const m=vgOk();if(m){$('#vger').textContent=m;return}if(VG.step===3){vgFinish();return}VG.step++;if(VG.step===3&&q.surp){vgFinish();return}vgW();$('#vgds .vgbd').scrollTop=0;return}
+ if(ds.vgset){const[k,x]=ds.vgset.split(':');q[k]=k==='dias'?+x:k==='surp'?!!+x:x;vgW();return}
+ if(ds.vgw){const w=win(ds.vgw),v=w.v[vi(w)];q.a=v[1];q.b=v[2];vgW();return}
+ if(ds.vgm){const m=+ds.vgm;q.meses=q.meses.includes(m)?q.meses.filter(x=>x!==m):q.meses.concat(m).sort((a,b)=>a-b);vgW();return}
+ if(ds.vgpx){q.paises=q.paises.filter(c=>c!==ds.vgpx);vgW();return}
+ if(ds.vgk){const n=ds.vgk,K=new Set(st.known||[]),on=t.getAttribute('aria-pressed')==='true';if(on)K.delete(n);else K.add(n);st.known=[...K];save();t.setAttribute('aria-pressed',String(!on));return}
+});
+document.addEventListener('change',e=>{if(!VG)return;const q=VG.q,t=e.target;
+ if(t.id==='vga'){q.a=t.value;if(!q.b||q.b<q.a)q.b=q.a;vgW()}else if(t.id==='vgb'){q.b=t.value;vgW()}
+ else if(t.id==='vgn'){q.dias=Math.max(2,Math.min(60,+t.value||7));vgW()}
+ else if(t.id==='vgik')q.incKnown=t.checked;
+ else if(t.id==='vgp'){const c=vgCountries().find(x=>norm(x)===norm(t.value));if(c&&!q.paises.includes(c)){q.paises.push(c);q.surp=false;vgW();setTimeout(()=>{const i=$('#vgp');if(i)i.focus()},0)}}});
+document.addEventListener('keydown',e=>{if(VG&&e.key==='Enter'&&e.target.id==='vgp'){e.preventDefault();e.target.dispatchEvent(new Event('change',{bubbles:true}))}});
+
+// ---------- aba Viagens: lista e resultado ----------
+function vgTab(){const el=$('#vgr');if(!el)return;const v=VGC&&vgGet(VGC);if(!v){VGC=null;vgList();return}vgShow(v)}
+function vgList(){const L=st.viagens||[];
+ $('#vgr').innerHTML=`<div class="vgli">${L.length?L.map(v=>`<button type="button" class="vgcard" data-vgopen="${v.id}"><b>${esc(v.nome||vgName(v))}</b><small>${esc(vgWhen(v.q))}</small><span>${v.stops.map(s=>esc(s.n)).join(' → ')||'sem paradas'}</span></button>`).join(''):'<p class="note">Nenhuma viagem ainda. Respondam quatro perguntas e o app monta uma, com uma ou várias paradas, que dá para ajustar.</p>'}</div>`}
+function vgGap(S,d,skip){const ks=S.filter((x,j)=>x&&j!==skip).map(x=>vgKm(x,d));const k=ks.length?Math.min(...ks):1e9;return k<60?2:k<110?.7:0}
+function vgAlts(v,i,C){const S=v.stops.map(s=>vgD(s.n)),pv=S[i-1],nx=S[i+1],used=new Set(v.stops.map(s=>s.n));
+ return C.filter(o=>!used.has(o.n)).map(o=>{const add=(pv?vgHop(pv,o.d).h:0)+(nx?vgHop(o.d,nx).h:0)-(pv&&nx?vgHop(pv,nx).h:0);return{o,add,val:o.v-.7*Math.max(0,add-1)-vgGap(S,o.d,i)}}).sort((a,b)=>b.val-a.val).slice(0,6)}
+function vgIns(v,C){const S=v.stops.map(s=>vgD(s.n)),used=new Set(v.stops.map(s=>s.n));
+ return C.filter(o=>!used.has(o.n)).map(o=>{let bp=0,ba=1e9;for(let p=0;p<=S.length;p++){const a=S[p-1],b=S[p];const add=(a?vgHop(a,o.d).h:o.d[4]*.5)+(b?vgHop(o.d,b).h:o.d[4]*.5)-(a&&b?vgHop(a,b).h:a?a[4]*.5:b?b[4]*.5:0);if(add<ba){ba=add;bp=p}}return{o,p:bp,add:ba,val:o.v-.7*Math.max(0,ba-1)-vgGap(S,o.d,-1)}}).sort((a,b)=>b.val-a.val).slice(0,8)}
+function vgShow(v){const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMeses(q)[0],N=vgN(q),C=VGCAND&&VGCAND._id===v.id?VGCAND:(VGCAND=Object.assign(vgCand(JSON.parse(JSON.stringify(v))),{_id:v.id}));
+ const hops=S.map((d,i)=>i&&d&&S[i-1]?vgHop(S[i-1],d):null),th=hops.reduce((a,h)=>a+(h?h.h:0),0),nt=v.stops.reduce((a,s)=>a+s.noites,0);
+ const first=S[0],last=S[S.length-1],pr=first?Math.round(((PR[first[0]]||[0,0])[1]+(PR[last[0]]||[0,0])[1])/20)*10:0;
+ const bd=q.modo==='flex'&&v.stops.length?vgBest(v):[];const K=vgKnown();
+ const stop=(s,i)=>{const d=S[i];if(!d)return'';const sc=vgSc1(d,q.obj,m,taste()),pa=PR[d[0]]||['',0],alt=VGALT===i?vgAlts(v,i,C):null;
+  return`<li class="vgst${s.fix?' fx':''}"><div class="vgsh"><span class="vgnu">${i+1}</span><div class="vgsn"><button type="button" class="vgnm" data-vgdd="${esc(d[0])}">${esc(d[0])}</button><small>${esc(d[1])}${K.has(d[0])?' · já conhecem':''}</small>
+   <div class="vgsm">${sc!=null?`<b>${nf(sc)}</b> em ${MES[m]}`:''} · ${d[6][m]}° · ${d[7][m]} dias de chuva${(d[9]||[]).includes(m+1)?' · <span class="vgw">época de risco</span>':''}</div></div>
+   <div class="vgnt" aria-label="Noites"><button type="button" data-vgnm="${i}" aria-label="Menos uma noite">−</button><b>${s.noites}</b><span>${s.noites===1?'noite':'noites'}</span><button type="button" data-vgnp="${i}" aria-label="Mais uma noite">+</button></div></div>
+   <p class="vgbl">${esc(d[8])}</p>
+   <div class="vgac"><button type="button" data-vgsw="${i}" aria-expanded="${VGALT===i}">Trocar</button><button type="button" data-vgfx="${i}" aria-pressed="${!!s.fix}">📌 ${s.fix?'Fixado':'Fixar'}</button><button type="button" data-vgkn="${i}">Já conheço</button><button type="button" data-vgrm="${i}">Tirar</button></div>
+   ${alt?`<div class="vgalt"><p class="vgh">Trocar ${esc(d[0])} por:</p>${alt.length?alt.map(a=>`<button type="button" data-vgpick="${i}|${esc(a.o.n)}"><b>${esc(a.o.n)}</b><small>${esc(a.o.d[1])} · ${nf(a.o.sc)} · ${a.add>.4?'+'+vgHt(a.add)+' de estrada':'no caminho'}</small></button>`).join(''):'<p class="vgh">Nada mais nos países escolhidos.</p>'}</div>`:''}</li>`};
+ const hop=h=>h?`<li class="vghop"><span>${h.ic}</span>${h.m} · ~${vgHt(h.h)} · ${Math.round(h.km)} km <small>estimado</small></li>`:'';
+ const ins=VGADD?vgIns(v,C):null;
+ $('#vgr').innerHTML=`<div class="vgtop"><button type="button" class="vgbk" data-vgback>← Viagens</button>
+  <h2 class="vgti">${esc(v.nome||vgName(v))} <button type="button" class="vgren" data-vgren aria-label="Renomear">✏️</button></h2>
+  <p class="vgwh">${esc(vgWhen(q))} · ${esc(q.surp?'surpresa: '+(v.auto||[]).join(', '):(q.paises||[]).join(', '))}${v.viz&&v.viz.length?' + vizinhos ('+esc(v.viz.join(', '))+')':''} · ${esc(VG_INT[q.intent]?VG_INT[q.intent].n:'')} · ${esc((VIBES.find(x=>x[0]===q.obj)||['','Tudo'])[1])}</p></div>
+ ${bd.length?`<section class="vgbd2"><h4>Melhores datas</h4><p class="vgh">Clima das paradas e quantos dias de férias cada opção custa (fins de semana e feriados de Barcelona não contam).</p><div class="vgch">${bd.map(b=>`<button type="button" data-vgbd="${b.a}|${b.b}"><b>${fmt(P(b.a))} → ${fmt(P(b.b))}</b><small>${b.vac} ${b.vac===1?'dia':'dias'} de férias · clima ${nf(b.cs)}${b.cf?' · choca com algo marcado':''}</small></button>`).join('')}</div></section>`:''}
+ ${!S.length?`<p class="note">Não achamos lugares para essas respostas${q.incKnown?'':' (talvez porque vocês já conhecem os lugares daqui)'}. Tentem outro objetivo, outro mês ou outro país.</p>`:`<ol class="vgtl">
+  <li class="vgfly"><span>✈️</span>${esc(VG_BASE.nome)} → ${esc(first[0])} · ~${vgHt(first[4])}${(PR[first[0]]||[])[0]?' · '+PR[first[0]][0]:''}</li>
+  ${v.stops.map((s,i)=>hop(hops[i])+stop(s,i)).join('')}
+  <li class="vgfly"><span>✈️</span>${esc(last[0])} → ${esc(VG_BASE.nome)} · ~${vgHt(last[4])}</li></ol>`}
+ <div class="vgadd"><button type="button" class="vgb2" data-vgadd aria-expanded="${VGADD}">+ Adicionar parada</button>${ins?`<div class="vgalt">${ins.length?ins.map(a=>`<button type="button" data-vgins="${a.p}|${esc(a.o.n)}"><b>${esc(a.o.n)}</b><small>${esc(a.o.d[1])} · ${nf(a.o.sc)} · ${a.add>.4?'+'+vgHt(a.add):'no caminho'}</small></button>`).join(''):'<p class="vgh">Nada mais nos países escolhidos.</p>'}</div>`:''}</div>
+ <div class="vgsum"><div><b>${N}</b>dias</div><div><b>${nt}</b>noites${nt!==N-1&&q.modo==='datas'?` <i class="vgw">(${nt>N-1?'passa':'sobram'} ${Math.abs(nt-(N-1))})</i>`:''}</div><div><b>${v.stops.length}</b>${v.stops.length===1?'lugar':'lugares'}</div><div><b>${vgHt(th)}</b>entre paradas</div><div><b>~€${pr}</b>voos por pessoa</div></div>
+ <div class="vgbtns"><button type="button" class="vgb1" data-vgredo>Refazer com outras opções</button>${q.surp?'<button type="button" class="vgb2" data-vgoc>Outro país</button>':''}<button type="button" class="vgb2" data-vgedit>Editar respostas</button><button type="button" class="vgb2 vgdel" data-vgdel>Apagar</button></div>
+ <p class="vgh">Salva automaticamente e sincronizada entre os celulares. Os deslocamentos são estimados pela distância.</p>`}
+function vgMut(fn){const v=vgGet(VGC);if(!v)return;fn(v);v.at=Date.now();if(!v.nomeU)v.nome=vgName(v);save();VGCAND=null;vgTab()}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-vgopen],[data-vgback],[data-vgren],[data-vgnm],[data-vgnp],[data-vgsw],[data-vgfx],[data-vgkn],[data-vgrm],[data-vgpick],[data-vgadd],[data-vgins],[data-vgredo],[data-vgoc],[data-vgedit],[data-vgdel],[data-vgbd],[data-vgdd]');if(!t)return;const ds=t.dataset;
+ if(ds.vgopen){VGC=ds.vgopen;VGALT=null;VGADD=false;VGCAND=null;vgTab();scrollTo(0,0);return}
+ if(ds.vgback!==undefined){VGC=null;vgTab();return}
+ if(ds.vgdd){openDest(ds.vgdd);return}
+ const i=+(ds.vgnm||ds.vgnp||ds.vgsw||ds.vgfx||ds.vgkn||ds.vgrm||0);
+ if(ds.vgren!==undefined){const v=vgGet(VGC),n=prompt('Nome da viagem',v.nome||'');if(n!=null){vgMut(v=>{v.nome=n.trim()||vgName(v);v.nomeU=!!n.trim()})}return}
+ if(ds.vgnm||ds.vgnp){vgMut(v=>{const s=v.stops[i],up=!!ds.vgnp;if(!up&&s.noites<=1)return;
+   if(v.q.modo==='flex'){s.noites+=up?1:-1;v.q.dias=Math.max(2,v.q.dias+(up?1:-1))}
+   else{const o=v.stops.map((x,j)=>[x,j]).filter(([x,j])=>j!==i&&(up?x.noites>1:true)).sort((a,b)=>up?b[0].noites-a[0].noites:a[0].noites-b[0].noites)[0];if(o){s.noites+=up?1:-1;o[0].noites+=up?-1:1}else if(!up){s.noites--}else s.noites++}
+   s.fn=1});return}
+ if(ds.vgsw){VGALT=VGALT===i?null:i;VGADD=false;vgTab();return}
+ if(ds.vgfx){vgMut(v=>{v.stops[i].fix=v.stops[i].fix?0:1});return}
+ if(ds.vgkn){const n=vgGet(VGC).stops[i].n;st.known=[...new Set([...(st.known||[]),n])];vgMut(v=>{const al=vgAlts(v,i,vgCand(JSON.parse(JSON.stringify(v)))).filter(a=>!new Set(st.known).has(a.o.n));if(al[0])v.stops[i]=Object.assign({},v.stops[i],{n:al[0].o.n,sc:al[0].o.sc,fix:0});else v.stops.splice(i,1);vgNights(v)});return}
+ if(ds.vgrm){vgMut(v=>{if(v.stops.length<=1)return;v.stops.splice(i,1);v.stops.forEach(s=>s.fn=0);vgNights(v)});VGALT=null;return}
+ if(ds.vgpick){const[j,n]=ds.vgpick.split(/\|(.*)/);VGALT=null;vgMut(v=>{const c=VGCAND&&VGCAND.find(x=>x.n===n);v.stops[+j]=Object.assign({},v.stops[+j],{n,sc:c?c.sc:null,fix:1});const S=v.stops.map(s=>vgD(s.n)),o=vgOrder(S);v.stops=o.map(d=>v.stops.find(s=>s.n===d[0]))});return}
+ if(ds.vgadd!==undefined){VGADD=!VGADD;VGALT=null;vgTab();return}
+ if(ds.vgins){const[p,n]=ds.vgins.split(/\|(.*)/);VGADD=false;vgMut(v=>{const c=VGCAND&&VGCAND.find(x=>x.n===n);v.stops.splice(+p,0,{n,noites:1,fix:1,fn:0,sc:c?c.sc:null});if(v.q.modo==='flex')v.q.dias=+v.q.dias+Math.round((VG_RIT[v.q.ritmo]||VG_RIT.medio).p);v.stops.forEach(s=>s.fn=0);vgNights(v)});return}
+ if(ds.vgredo!==undefined){vgMut(v=>{v.skip=[...new Set([...(v.skip||[]),...v.stops.filter(s=>!s.fix).map(s=>s.n)])];vgGen(v);if(!v.stops.length||v.stops.every(s=>s.fix)&&v.skip.length){v.skip=v.stops.filter(s=>!s.fix).map(s=>s.n);vgGen(v)}});return}
+ if(ds.vgoc!==undefined){vgMut(v=>{v.skipC=[...new Set([...(v.skipC||[]),...(v.auto||[])])];v.skip=[];v.stops=[];vgGen(v)});return}
+ if(ds.vgedit!==undefined){const v=vgGet(VGC);vgNew({id:v.id,q:JSON.parse(JSON.stringify(v.q))});return}
+ if(ds.vgdel!==undefined){if(!confirm('Apagar esta viagem?'))return;st.viagens=(st.viagens||[]).filter(x=>x.id!==VGC);VGC=null;save();vgTab();return}
+ if(ds.vgbd){const[a,b]=ds.vgbd.split('|');vgMut(v=>{v.q.flex={meses:v.q.meses,dias:v.q.dias};v.q.modo='datas';v.q.a=a;v.q.b=b});return}
+});
+vgTab();
+document.getElementById('vgd').addEventListener('close',()=>{VG=null});
+
 // sync with Firestore (only when served by Firebase Hosting)
-const SH=['plans','mv','busy','ex','seen','seenw','want','budget','budget2','me','m2','m3','trips','tripsx'];
+const SH=['viagens','known','plans','mv','busy','ex','seen','seenw','want','budget','budget2','me','m2','m3','trips','tripsx'];
 const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,st[k]===undefined?null:st[k]])));
 // estado padrão: num navegador sem nada salvo, começa pelo estado.json publicado com o site (até o login trazer o sincronizado)
 function applyShared(o){delete o._salvo;if(o.plan&&!o.plans){o.plans=Object.assign({},st.plans,{2027:o.plan});delete o.plan}Object.assign(st,o);if(!st.me||st.me==='Eu')st.me='Edu';normPlans()}
