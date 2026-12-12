@@ -58,6 +58,8 @@ button{cursor:pointer}
 .grc h3{margin:0;font-size:18px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}.grc h3 small{font-size:12px;color:var(--acc);font-weight:600;white-space:nowrap}
 .grc .grp{color:var(--mut);font-size:14px}.grc .grs{font-size:13px;color:var(--mut)}.grc .grb{display:flex;flex-wrap:wrap;gap:6px}.grc .grb .mapb{margin:4px 0 0;min-height:38px}
 .grn{border-style:dashed;place-content:center;justify-items:center;min-height:140px;color:var(--mut)}.grn b{font-size:28px;line-height:1;color:var(--acc)}
+.wel{border:1px solid var(--acc);border-radius:14px;padding:14px 16px;margin:0 0 18px;background:var(--pan)}.wel ol{margin:8px 0;padding-left:20px;display:grid;gap:4px}.welb{display:flex;gap:6px;flex-wrap:wrap}.welb .mapb{margin:4px 0 0}
+.acdel{color:var(--warn,#c0392b)!important}
 .grxh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}.grgo{display:flex;gap:6px;flex-wrap:wrap}.grgo .mapb{margin:0}.grgo .mapb:first-child{background:var(--acc);color:#fff;border-color:var(--acc)}
 .grx{margin-top:26px;border:1px solid var(--bd);border-radius:14px;padding:18px;background:var(--pan)}.grx h3{margin:0 0 6px;font-size:20px}
 .grx2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:4px 24px}.grx .acp ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}.grx .acp li{display:flex;justify-content:space-between;align-items:center;min-height:36px}
@@ -901,6 +903,7 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 <div data-tab="pontes">
 <section class="band top">
  <div class="wrap">
+  <div class="wel" id="wel" hidden><b>Bem-vindo ao Bora?</b><ol><li><b>Escolha uma ponte</b> no calendário: feriado + fim de semana + poucos dias de férias.</li><li><b>Veja os destinos</b> que combinam com a época, com clima, voo e preço.</li><li><b>Monte o plano do ano</b> e, depois de viajar, guarde tudo no diário.</li></ol><p class="note">Sem conta, tudo fica salvo só neste aparelho. Entrando com Google, dá para planejar em grupo. <a href="privacidade.html">Privacidade</a></p><div class="welb"><button type="button" class="mapb" data-welok>Entendi</button><button type="button" class="mapb" data-welin hidden>Entrar com Google</button></div></div>
   <h1>Pontes de <span class="yr">2027</span> em Barcelona</h1>
   <p class="lede"><b>Ponte</b> = feriado colado no fim de semana, mais poucos dias de férias para emendar. <span id="ynote"></span>Os <span id="hcount">14</span> feriados da cidade e quanto cada ponte custa em dias de férias. Toquem numa ponte para ver os detalhes e os destinos.</p>
   <div class="calbar vars" id="calv" role="group" aria-label="Como ver o calendário"><span class="lab">Calendário</span><button data-cv="ano">Ano todo</button><button data-cv="ponte">Só a ponte</button><button data-cv="off">Esconder</button></div>
@@ -2851,7 +2854,7 @@ applyTabs();
  ['pointerup','pointercancel'].forEach(k=>addEventListener(k,end));
  n.addEventListener('contextmenu',e=>{if(e.target.closest('[data-go]'))e.preventDefault()});
  n.addEventListener('click',e=>{if(eat){e.preventDefault();e.stopImmediatePropagation()}},true)})();
-function show(t){if(!TABS.includes(t))t=TABO_()[0];CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const b=$('.tmore');if(b)b.classList.toggle('on',TABO().indexOf(t)>=TBAR)}
+function show(t){if(!TABS.includes(t))t=!(st.tabo||[]).length&&!(st.trips||[]).length?'pontes':TABO_()[0];CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const b=$('.tmore');if(b)b.classList.toggle('on',TABO().indexOf(t)>=TBAR)}
 var SCR={},CURT=null,HIGN=false;try{history.scrollRestoration='manual'}catch(e){}
 function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0);if(t==='viagens')vgTab();if(t==='destinos')brCenter()}
 function brCenter(){const c=$('#dbr'),on=c&&c.querySelector('[aria-pressed=true]');if(on)c.scrollLeft=on.offsetLeft-c.offsetLeft-(c.clientWidth-on.offsetWidth)/2}
@@ -3595,11 +3598,14 @@ const SYT={out:'Entrar',loading:'Conectando…',ok:'',saving:'Salvando…',err:'
 let SYK='out',SYD='';
 function setSync(k,detail){SYK=k;SYD=detail||'';const b=$('#sync');b.hidden=false;b.className='sync '+k;const gn=GDOC&&GDOC.nome;b.querySelector('span').textContent=k==='ok'?(gn||'Conta'):k==='err'&&detail==='permission-denied'?'Sem permissão':SYT[k];
  b.title=k==='ok'?'Salvo na nuvem e compartilhado com o grupo'+(gn?' “'+gn+'”':'')+'. Toque para ver o grupo e convidar pessoas.':k==='err'?'Erro: '+(detail||''):k==='out'?'Entrar com Google para salvar na nuvem e planejar em grupo':'';
- if($('#acct').open)acctRender();if(CURT==='grupos')grRender()}
+ if($('#acct').open)acctRender();if(CURT==='grupos')grRender();welShow()}
 const firstName=u=>((u&&u.displayName)||'').trim().split(/\s+/)[0]||'Eu';
 const newCode=()=>Array.from(crypto.getRandomValues(new Uint8Array(9)),b=>'abcdefghijkmnpqrstuvwxyz23456789'[b%32]).join('');
 const inviteUrl=()=>GDOC&&GDOC.convite?location.origin+'/?g='+encodeURIComponent(GID)+'&c='+encodeURIComponent(GDOC.convite):'';
 let FB=null;// funções do Firebase, quando carregado
+function welShow(){const w=$('#wel');if(!w)return;let ok=false;try{ok=!!localStorage.getItem('pontes_wel')}catch(e){}w.hidden=ok||!!USER||(st.trips||[]).length>0;const b=w.querySelector('[data-welin]');if(b)b.hidden=!FB}
+document.addEventListener('click',e=>{if(e.target.closest('[data-welok]')){LS.set('pontes_wel','1');welShow()}else if(e.target.closest('[data-welin]')&&FB){LS.set('pontes_wel','1');FB.login()}});
+setTimeout(welShow,0);
 setTimeout(()=>{if(CURT==='grupos')grRender()},0);
 // cópia de segurança: um arquivo com tudo do grupo aberto (ou do aparelho) e o seu mapa
 function bkDown(){const o={app:'bora',versao:1,quando:new Date().toISOString(),grupo:(GDOC&&GDOC.nome)||'',estado:JSON.parse(shared()),mapa:MYMAP};
@@ -3622,7 +3628,7 @@ function grRender(){const el=$('#grl');if(!el)return;const P_=PEOPLE(),nm=a=>a.l
    return`<div class="grc${on?' on':''}" role="button" tabindex="0" data-grgo="${esc(g.id)}"><h3>${esc(g.nome||'Grupo')}${on?'<small>aberto</small>':''}</h3><span class="grp">${pes.length?esc(nm(pes)):(g.n||1)+(g.n>1?' pessoas':' pessoa')}</span><span class="grs">${stat(nt,np)}</span></div>`}).join('')
    +`<button type="button" class="grc grn" data-grmk><b>+</b>Criar grupo</button>`}
  el.innerHTML=h;{const pn=$('#grpan'),f=document.activeElement;if(!(f&&pn.contains(f)&&f.tagName==='INPUT'))pn.innerHTML=grPanel()}
- const mm=USER&&MYMAP?MYMAP.length:0;$('#grm').innerHTML=USER?`Seu mapa-múndi é seu: <b>${mm} ${mm===1?'país':'países'}</b>. Ele vai junto para todos os seus grupos e, no diário de cada um, aparece combinado com o das outras pessoas.`:''}
+ const mm=USER&&MYMAP?MYMAP.length:0;$('#grm').innerHTML=USER?`Seu mapa-múndi é seu: <b>${mm} ${mm===1?'país':'países'}</b>. Ele vai junto para todos os seus grupos e, no diário de cada um, aparece combinado com o das outras pessoas. · <a href="privacidade.html">Privacidade</a>`:'<a href="privacidade.html">Privacidade</a>'}
 document.addEventListener('click',e=>{const b=e.target.closest('#grl [data-grgo],#grl [data-grmk],#grl [data-grin],#grpan [data-grto]');if(!b)return;const D_=b.dataset;
  if(D_.grto){go(D_.grto);return}
  if(D_.grcv!==undefined){e.stopPropagation();acctOpen();return}
@@ -3643,13 +3649,14 @@ function grPanel(){if(!USER){return`<div class="grx"><div class="grxh"><h3>${esc
   <div class="acp"><h4>Convidar</h4><p class="note">Quem abrir este link e entrar com Google passa a ver e editar tudo deste grupo: plano, viagens, diário e notas.</p>
    ${link?`<div class="acl"><input readonly value="${esc(link)}" aria-label="Link de convite" id="aclk"><button type="button" class="mapb" data-accp>Copiar</button>${navigator.share?'<button type="button" class="mapb" data-acsh>Enviar</button>':''}</div><button type="button" class="lnk" data-acnew>Gerar outro link (o atual para de funcionar)</button>`:'<p class="note">Conectando…</p>'}</div>
   </div><div class="acp grac"><h4>Sua conta</h4><p class="note acs">${SYK==='ok'?'✓ Tudo salvo na nuvem':SYK==='err'?'⚠ '+esc(SYD):esc(SYT[SYK]||'')}${USER.email?' · '+esc(USER.email):''}</p>
-   <div class="acf"><button type="button" class="mapb" data-acbk>Baixar cópia</button><button type="button" class="mapb" data-acrs>Restaurar cópia</button>${GROUPS.length>1||P_.length>1?'<button type="button" class="mapb" data-aclv>Sair deste grupo</button>':''}<button type="button" class="mapb" data-acout>Sair da conta</button></div></div></div>`}
+   <div class="acf"><button type="button" class="mapb" data-acbk>Baixar cópia</button><button type="button" class="mapb" data-acrs>Restaurar cópia</button>${GROUPS.length>1||P_.length>1?'<button type="button" class="mapb" data-aclv>Sair deste grupo</button>':''}<button type="button" class="mapb" data-acout>Sair da conta</button></div>
+   <p class="note"><button type="button" class="lnk acdel" data-acdel>Apagar minha conta e meus dados</button></p></div></div>`}
 function acctOpen(){if(USER&&FB){go('grupos');return}acctRender();const d=$('#acct');if(!d.open)d.showModal()}
 function acctRender(){const el=$('#acts');if(!el)return;const P_=PEOPLE(),meP=P_.find(p=>p.id===me);let h='';
  const head=t=>`<div class="acth"><h3>${t}</h3><button type="button" data-acx aria-label="Fechar">×</button></div>`;
  if(!FB){h=head('Sua conta')+`<p class="note">O login só funciona no site publicado. Aqui tudo fica salvo neste aparelho.</p><div class="acf"><button type="button" class="mapb" data-acbk>Baixar cópia</button><button type="button" class="mapb" data-acrs>Restaurar cópia</button></div>`}
  else if(!USER){h=head(CONV?'Convite para um grupo':'Sua conta')+(CONV?`<p>Alguém convidou você para planejar viagens junto. Entre com a sua conta Google para participar do grupo.</p>`:`<p>Sem conta, o Bora funciona inteiro, mas fica só neste aparelho. Entrando com Google, seus planos ficam salvos na nuvem e você pode montar um grupo para planejar junto com outras pessoas: casal, família ou amigos.</p>`)
-  +`<button type="button" class="add" data-acin>Entrar com Google</button>`
+  +`<button type="button" class="add" data-acin>Entrar com Google</button><p class="note">Ao entrar, você concorda com a <a href="privacidade.html" target="_blank" rel="noopener">política de privacidade</a>.</p>`
   +(CONV?`<button type="button" class="mapb" data-acnoconv>Agora não</button>`:`<label class="acn">Seu nome<input id="acnm" value="${esc((P_[0]||{}).nome||'')}" placeholder="Seu nome" autocomplete="given-name"></label>`)}
  else{if(el.querySelector('[data-acwho]'))return;if($('#acct').open)$('#acct').close();if(CURT!=='grupos')go('grupos');return}
  el.innerHTML=h}
@@ -3659,6 +3666,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('#acct button,#sy
  if(D_.acadd!==undefined){const i=$('#acadn'),n=i.value.trim();if(!n)return;if(!Array.isArray(st.pessoas)||!st.pessoas.length)st.pessoas=PEOPLE().map(x=>Object.assign({},x));let id='p'+Math.random().toString(36).slice(2,8);st.pessoas.push({id,nome:n});i.value='';save();render();grRender();toast(esc(n)+' entrou no grupo. Quando tiver conta, é só abrir o convite e dizer quem é.');return}
  if(D_.acnoconv!==undefined){CONV=null;LS.set('pontes_conv',null);$('#acct').close();return}
  if(D_.acbk!==undefined){bkDown();return}
+ if(D_.acdel!==undefined){const n=GROUPS.filter(x=>(x.n||1)>1).length;const t=prompt('Apagar sua conta? Isto não tem volta.\n\n• Seu mapa-múndi e os grupos em que só você está são apagados.\n• Nos grupos com outras pessoas'+(n?' ('+n+')':'')+', você sai e seu nome vira “Ex-membro”; as viagens e notas continuam para os outros.\n• Os dados deste aparelho são apagados.\n\nPara confirmar, escreva APAGAR.');if(t&&t.trim().toUpperCase()==='APAGAR'&&FB)FB.deleteAccount();return}
  if(D_.acrs!==undefined){bkPick();return}
  if(!FB)return;
  if(D_.acin!==undefined){FB.login();return}
@@ -3734,9 +3742,20 @@ function whoAsk(){const free=PEOPLE().filter(p=>!p.uid);$('#acts').innerHTML=`<d
    const Rm=JSON.parse(window.migJ(lg.json||'{}'));applying=true;try{if(GID){ctxSwitch(LGID);applyShared(Rm)}else{const L=JSON.parse(shared());applyShared(merge3(SBASE,L,Rm))}}finally{applying=false}
    try{await create('Nós dois',true,null,LGID);return'criado'}catch(e){console.warn('criar nos-dois',e.code);FRESH=true}}
   await FS.updateDoc(gref(LGID),{membros:FS.arrayUnion(USER.uid)});await listGroups();return LGID};
+ // apagar a conta: sai de cada grupo (ou apaga o grupo, se só você está nele), apaga o mapa e a conta, limpa o aparelho
+ const deleteAccount=async()=>{if(!USER)return;const uid=USER.uid;setSync('saving');toast('Apagando…');if(unsub){unsub();unsub=null}if(unsubM){unsubM();unsubM=null}ready=false;clearTimeout(pushT);clearTimeout(mapT);
+  try{await listGroups()}catch(e){}
+  for(const g of GROUPS){await FS.deleteDoc(FS.doc(db,'grupos',g.id,'mapas',uid)).catch(()=>{});const ref=gref(g.id);
+   try{await FS.runTransaction(db,async tx=>{const d=await tx.get(ref);if(!d.exists())return;const x=d.data(),mem=x.membros||[];if(mem.length<=1){tx.delete(ref);return}
+    let o={};try{o=JSON.parse(x.json||'{}')}catch(e){}if(Array.isArray(o.pessoas))o.pessoas=o.pessoas.map(p=>p&&p.uid===uid?{id:p.id,nome:'Ex-membro'}:p);
+    const up={json:J_(o),membros:mem.filter(m=>m!==uid),at:Date.now(),by:uid};if(x.dono===uid)up.dono=mem.find(m=>m!==uid);tx.update(ref,up)})}catch(e){console.warn('apagar grupo',g.id,e.code)}}
+  await FS.deleteDoc(FS.doc(db,'usuarios',uid)).catch(()=>{});
+  try{await USER.delete()}catch(e){if(e.code==='auth/requires-recent-login'){try{await AU.reauthenticateWithPopup(USER,new AU.GoogleAuthProvider());await USER.delete()}catch(e2){await AU.signOut(auth).catch(()=>{})}}else await AU.signOut(auth).catch(()=>{})}
+  try{Object.keys(localStorage).filter(k=>/^pontes/.test(k)).forEach(k=>localStorage.removeItem(k))}catch(e){}
+  location.replace(location.pathname+'#pontes');setTimeout(()=>location.reload(),50)};
  FB={login:async()=>{if(cfg.emu&&window.__EMUUSER){await AU.signInWithCredential(auth,AU.GoogleAuthProvider.credential(JSON.stringify(window.__EMUUSER)));return}const pv=new AU.GoogleAuthProvider();try{await AU.signInWithPopup(auth,pv)}catch(e){if(/popup|environment/.test(e.code||''))AU.signInWithRedirect(auth,pv);else setSync('err',e.code)}},
   logout:async()=>{if(unsub){unsub();unsub=null}if(unsubM){unsubM();unsubM=null}MYMAP=null;PMAPS={};LS.set('pontes_mymap',null);const gs=GROUPS.map(x=>x.id);await AU.signOut(auth);ctxSwitch('');gs.forEach(g=>{LS.set('pontes_st:'+g,null);LS.set('pontes_base:'+g,null)});GROUPS=[];GDOC=null;MEUID=null;render();acctRender()},
-  upd:o=>FS.updateDoc(gref(GID),o).catch(e=>toast('Não deu para salvar: '+esc(e.code||''))),open,create,leave,claim,putMap,kick:u=>FS.updateDoc(gref(GID),{membros:FS.arrayRemove(u),convite:newCode()}).then(()=>FS.deleteDoc(FS.doc(db,'grupos',GID,'mapas',u)).catch(()=>{})).catch(e=>toast('Não deu para tirar: '+esc(e.code||'')))};
+  upd:o=>FS.updateDoc(gref(GID),o).catch(e=>toast('Não deu para salvar: '+esc(e.code||''))),open,create,leave,claim,putMap,deleteAccount,kick:u=>FS.updateDoc(gref(GID),{membros:FS.arrayRemove(u),convite:newCode()}).then(()=>FS.deleteDoc(FS.doc(db,'grupos',GID,'mapas',u)).catch(()=>{})).catch(e=>toast('Não deu para tirar: '+esc(e.code||'')))};
  AU.getRedirectResult(auth).catch(e=>setSync('err',e.code));
  setSync('out');
  AU.onAuthStateChanged(auth,async u=>{const u0=u;USER=u;if(unsub){unsub();unsub=null}ready=false;

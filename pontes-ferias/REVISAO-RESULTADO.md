@@ -8,7 +8,7 @@ O app já tem alma. A ideia de "quanto rende cada ponte" é clara e única. O pa
 
 Os 3 maiores problemas:
 
-1. **Um navegador novo herda a vida de vocês.** Os blocos `st.m2` e `st.m3` e o `estado.json` injetam casamentos, Viena, Seul, Hungria e Sérvia, e os nomes Edu e Chiara aparecem por toda parte. Um casal amigo não entende de quem é aquele plano, e isso também é um problema de privacidade.
+1. **Um navegador novo herda a vida de vocês.** Os blocos `st.m2` e `st.m3` e o `estado.json` injetam datas ocupadas, viagens e países pessoais, e os nomes Edu e Chiara aparecem por toda parte. Um casal amigo não entende de quem é aquele plano, e isso também é um problema de privacidade.
 2. **A primeira tela de quem chega é o Diário cheio de zeros.** A palavra "ponte" não é explicada em lugar nenhum, e no celular o título da aba Pontes está escondido.
 3. **Pequenas quebras que corroem a confiança.** Uma pílula preta vazia flutua em todas as telas. A explicação da nota às vezes não bate ("19° é ideal para praia"). Uma viagem digitada à mão some do mapa sem aviso. E a sincronização grava o estado inteiro: quem salvar por último vence.
 
@@ -22,9 +22,9 @@ Os 3 maiores problemas:
 - **Sugestão:** acrescentar `[hidden]{display:none!important}` no começo do CSS. Isso conserta as duas de uma vez.
 - **Impacto:** alto · **Esforço:** P
 
-**2. Quem chega herda o plano, os casamentos e os países de vocês**
-- **Onde:** o estado inicial `let st={…seen:['Hungria','Sérvia']…}`, os blocos `if(!st.m2)` (põem Viena e Seul no plano) e `if(!st.m3)` (põem "Casamento no Brasil", "Casamento em Nápoles"…), o `fetch('estado.json')` e o `publico/estado`.
-- **Problema:** um casal amigo abre o app e vê "Próxima viagem: Viena e Bratislava em 196 dias", 4 datas ocupadas com casamentos e "Já conhecemos: 2 lugares". A pessoa não sabe o que é dela e o que é exemplo. Além disso, as lembranças, as notas e as datas de vocês ficam públicas.
+**2. Quem chega herda o plano, as datas e os países de vocês**
+- **Onde:** o estado inicial `let st={…seen:[…]…}`, os blocos `if(!st.m2)` (põem Viena e Seul no plano) e `if(!st.m3)` (põem datas ocupadas pessoais), o `fetch('estado.json')` e o `publico/estado`.
+- **Problema:** um casal amigo abre o app e vê "Próxima viagem: Viena e Bratislava em 196 dias", 4 datas ocupadas pessoais e "Já conhecemos: 2 lugares". A pessoa não sabe o que é dela e o que é exemplo. Além disso, as lembranças, as notas e as datas de vocês ficam públicas.
 - **Sugestão:** separar "nosso estado" de "estado novo". Só aplicar `m2`, `m3` e `estado.json` quando `?g=` ou o login for de vocês. Para um visitante, começar com `seen:[]`, `busy:[]` e o plano vazio. Se quiserem, ofereçam um botão "ver um exemplo" que carrega um plano fictício marcado como exemplo.
 - **Impacto:** alto · **Esforço:** P
 
@@ -118,7 +118,7 @@ Os 3 maiores problemas:
 **15. Textos "do Claude" que ficam velhos ou pessoais**
 - **Onde:**
   - aba Claude, card "Cerejeiras no Japão": "Vocês já têm Coreia e Japão em novembro";
-  - Roteiros, Viena: "Dezembro saiu por causa do casamento em Nápoles".
+  - Roteiros: um texto que citava um compromisso pessoal de vocês.
 - **Problema:** são textos fixos. Se tirarem Seul do plano, o texto continua dizendo que está lá. E para outra pessoa não fazem sentido.
 - **Sugestão:** gerar essas notas a partir do estado (`planIn('Seul e Tóquio')`) ou escondê-las quando a condição não vale mais.
 - **Impacto:** médio · **Esforço:** P
@@ -285,7 +285,7 @@ Os 3 maiores problemas:
 ## 4. Riscos: o que precisa estar resolvido antes de abrir para outras pessoas
 
 1. **Privacidade dos dados atuais:**
-   - `publico/estado` e `estado.json` expõem o estado inteiro (lembranças, notas, datas de casamentos, países, nomes) para qualquer pessoa com o link, **já hoje**;
+   - `publico/estado` e `estado.json` expõem o estado inteiro (lembranças, notas, datas pessoais, países, nomes) para qualquer pessoa com o link, **já hoje**;
    - os blocos `m2` e `m3` e o `seen` inicial gravam dados pessoais no código.
    Tudo isso tem que sair antes do primeiro amigo (itens 2 e 19).
 2. **Isolamento por grupo:** as regras do Firestore precisam ser por grupo (membros do grupo leem e escrevem só `grupos/{id}`). Um "link secreto" sem regra vira um documento público adivinhável. Conferir também o limite de 1 MiB por documento, porque o estado inteiro fica num campo só: notas e gastos de vários anos e de grupos maiores crescem.

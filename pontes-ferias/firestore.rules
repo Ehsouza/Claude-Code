@@ -38,8 +38,9 @@ service cloud.firestore {
         // membro editando o grupo: não muda o dono nem põe outras pessoas
         (
           eu() in antes().membros
-          && d().diff(antes()).affectedKeys().hasOnly(['nome', 'json', 'at', 'by', 'convite', 'membros'])
-          && d().dono == antes().dono
+          && d().diff(antes()).affectedKeys().hasOnly(['nome', 'json', 'at', 'by', 'convite', 'membros', 'dono'])
+          // o dono só muda quando quem criou sai e passa para alguém que fica
+          && (d().dono == antes().dono || (eu() == antes().dono && !(eu() in d().membros) && d().dono in d().membros))
           && camposOk()
           && (
             d().membros == antes().membros
