@@ -22,6 +22,9 @@
 ## Firestore
 - `grupos/{id}`: `{nome, membros:[uid], dono, convite, json, at, by, criado}`. O estado compartilhado (chaves `SH`) vai em `json`, com o mesmo merge de 3 vias de antes.
 - Regras em `firestore.rules`: só membros leem e editam; quem não é membro só pode se pôr em `membros` trazendo o código certo (`entrada == convite`).
+  - Um membro não troca o dono, não põe outras pessoas no grupo e só se tira a si mesmo; quem criou o grupo pode tirar os outros (e o link de convite muda).
+  - Campos e tamanhos limitados (nome até 80, estado até ~900 KB, mapas como lista de até 400 países).
+- **Conteúdo de outras pessoas**: tudo o que chega do grupo passa por `cleanIn` (só as chaves de `SH`, sem `__proto__`, ids só com `[\w-]`, notas e gastos como número) e todo texto vai para a tela por `esc()`.
 - **Plano antigo** (`planos/compartilhado`) vira o grupo de id fixo **`nos-dois`**. Só os dois e-mails de `legado()` nas regras podem criar, ler e entrar nele (sem convite). No primeiro login de um dos dois, o app grava uma cópia de segurança (`planos/copia-<data>-<uid>`) e cria o grupo com o plano antigo junto com o que estiver no aparelho. O outro, ao entrar, cai direto no mesmo grupo. O documento antigo não é mais alterado.
 - **Cópia em arquivo**: na janela da conta, "Baixar cópia" salva um JSON com o plano aberto e o seu mapa; "Restaurar cópia" põe de volta.
 - A cópia pública (`publico/estado`), que deixava qualquer um ler o plano sem login, não é mais usada e as regras novas fecham.

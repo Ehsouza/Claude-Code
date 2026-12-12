@@ -14,37 +14,70 @@ service cloud.firestore {
     // Quem não é membro só entra trazendo o código de convite certo (campo "entrada" igual a "convite").
     // O grupo "nos-dois" é o de vocês dois: só os e-mails do legado criam, leem e entram nele.
     match /grupos/{g} {
+      function d() { return request.resource.data; }
+      function antes() { return resource.data; }
+      function eu() { return request.auth.uid; }
+      // campos de texto com tamanho limitado (o documento inteiro tem limite de 1 MiB)
+      function camposOk() {
+        return d().nome is string && d().nome.size() <= 80
+          && d().json is string && d().json.size() <= 900000
+          && d().convite is string && d().convite.size() >= 8 && d().convite.size() <= 64;
+      }
+
       allow read: if (g == 'nos-dois' && legado())
-        || (logado() && request.auth.uid in resource.data.membros);
+        || (logado() && eu() in antes().membros);
+
       allow create: if logado()
         && (g != 'nos-dois' || legado())
-        && request.resource.data.membros == [request.auth.uid]
-        && request.resource.data.dono == request.auth.uid
-        && request.resource.data.convite is string
-        && request.resource.data.convite.size() >= 8;
+        && d().keys().hasOnly(['nome', 'membros', 'dono', 'convite', 'json', 'at', 'by', 'criado'])
+        && d().membros == [eu()]
+        && d().dono == eu()
+        && camposOk();
+
       allow update: if logado() && (
-        request.auth.uid in resource.data.membros
+        // membro editando o grupo: não muda o dono nem põe outras pessoas
+        (
+          eu() in antes().membros
+          && d().diff(antes()).affectedKeys().hasOnly(['nome', 'json', 'at', 'by', 'convite', 'membros'])
+          && d().dono == antes().dono
+          && camposOk()
+          && (
+            d().membros == antes().membros
+            // sair do grupo: tira só a si mesmo
+            || d().membros == antes().membros.removeAll([eu()])
+            // quem criou o grupo pode tirar outras pessoas (e continua nele)
+            || (eu() == antes().dono && antes().membros.hasAll(d().membros) && eu() in d().membros)
+          )
+        )
+        // entrar: só se pôr na lista, trazendo o código do convite
         || (
-          request.resource.data.diff(resource.data).affectedKeys().hasOnly(['membros', 'entrada'])
-          && request.resource.data.membros.hasAll(resource.data.membros)
-          && request.resource.data.membros.size() == resource.data.membros.size() + 1
-          && request.auth.uid in request.resource.data.membros
-          && (request.resource.data.entrada == resource.data.convite || (g == 'nos-dois' && legado()))
+          !(eu() in antes().membros)
+          && d().diff(antes()).affectedKeys().hasOnly(['membros', 'entrada'])
+          && d().membros == antes().membros.concat([eu()])
+          && (d().get('entrada', '') == antes().convite || (g == 'nos-dois' && legado()))
         )
       );
-      allow delete: if logado() && request.auth.uid == resource.data.dono;
+
+      allow delete: if logado() && eu() == antes().dono;
 
       // Mapa-múndi de cada pessoa, espelhado no grupo para os outros membros verem combinado.
-      // Só a própria pessoa escreve o dela.
+      // Só a própria pessoa escreve o dela; quem criou o grupo pode apagar o de quem saiu.
       match /mapas/{u} {
         allow read: if membro(g);
-        allow write: if membro(g) && request.auth.uid == u;
+        allow create, update: if membro(g) && request.auth.uid == u
+          && request.resource.data.keys().hasOnly(['mapa', 'at'])
+          && request.resource.data.mapa is list && request.resource.data.mapa.size() <= 400;
+        allow delete: if logado() && (request.auth.uid == u
+          || request.auth.uid == get(/databases/$(database)/documents/grupos/$(g)).data.dono);
       }
     }
 
     // Dados pessoais de cada conta (o mapa-múndi). Só a própria pessoa lê e escreve.
     match /usuarios/{u} {
-      allow read, write: if logado() && request.auth.uid == u;
+      allow read, delete: if logado() && request.auth.uid == u;
+      allow create, update: if logado() && request.auth.uid == u
+        && request.resource.data.keys().hasOnly(['mapa', 'at'])
+        && request.resource.data.mapa is list && request.resource.data.mapa.size() <= 400;
     }
 
     // Plano de antes dos grupos: o app só lê (para criar o grupo "nos-dois") e guarda cópias de segurança.
