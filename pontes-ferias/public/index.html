@@ -3657,10 +3657,10 @@ function whoAsk(){const free=PEOPLE().filter(p=>!p.uid);$('#acts').innerHTML=`<d
   },e=>setSync('err',e.code))};
  const open=g=>{ctxSwitch(g);MEUID=null;subscribe(g);if($('#acct').open)acctRender()};
  // cria um grupo: com o que já está neste aparelho (primeiro login) ou vazio
- const create=async(nome,keep,extra,fixed)=>{const id=fixed||FS.doc(FS.collection(db,'grupos')).id;
+ const create=async(nome,keep,extra,fixed)=>{const id=fixed||FS.doc(FS.collection(db,'grupos')).id;let rollback=null;const g0=GID;
   if(!keep){ctxSwitch(id);st.pessoas=[{id:'eu',nome:firstName(USER),uid:USER.uid}]}
-  else{if(!GID){LS.set('pontes_st:',null);LS.set('pontes_base:',null)}GID=id;LS.set('pontes_g',id);const P_=st.pessoas||[];if(!P_.some(p=>p.uid===USER.uid)&&P_.filter(p=>!p.uid).length===1){const p=P_.find(x=>!x.uid);p.uid=USER.uid;if(!p.nome||p.nome==='Eu')p.nome=firstName(USER)}}
-  const j=shared(),convite=newCode();await FS.setDoc(gref(id),Object.assign({nome,membros:[USER.uid],dono:USER.uid,convite,json:j,at:Date.now(),by:USER.uid,criado:Date.now()},extra||{}));
+  else{rollback=()=>{GID=g0;LS.set('pontes_g',g0||null)};GID=id;LS.set('pontes_g',id);const P_=st.pessoas||[];if(!P_.some(p=>p.uid===USER.uid)&&P_.filter(p=>!p.uid).length===1){const p=P_.find(x=>!x.uid);p.uid=USER.uid;if(!p.nome||p.nome==='Eu')p.nome=firstName(USER)}}
+  const j=shared(),convite=newCode();try{await FS.setDoc(gref(id),Object.assign({nome,membros:[USER.uid],dono:USER.uid,convite,json:j,at:Date.now(),by:USER.uid,criado:Date.now()},extra||{}))}catch(e){if(rollback)rollback();throw e}if(keep&&!g0){LS.set('pontes_st:',null);LS.set('pontes_base:',null)}
   setBase(j);lastJ='';GROUPS.push({id,nome,n:1});FRESH=false;MEUID=null;subscribe(id);toast('Grupo “'+esc(nome)+'” criado. Convide quem vai planejar com você.');return{id,convite}};
  const join=async(g,c)=>{try{await FS.updateDoc(gref(g),{membros:FS.arrayUnion(USER.uid),entrada:c});await listGroups().catch(()=>{});CONV=null;LS.set('pontes_conv',null);open(g);toast('Você entrou no grupo.');return true}
   catch(e){CONV=null;LS.set('pontes_conv',null);toast('Esse convite não vale mais. Peça um link novo.');return false}};
