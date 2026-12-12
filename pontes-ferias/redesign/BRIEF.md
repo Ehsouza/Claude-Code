@@ -1,4 +1,4 @@
-# Bora? · briefing do redesign (shape) · rascunho para aprovar
+# Bora? · briefing do redesign (shape)
 
 > 12/12/2026. Base: `PRODUCT.md` e as respostas do Edu no chat do redesign.
 > Ainda sem código. Depois da aprovação vêm o fluxo e o esboço (`onboard`) e as 2 ou 3 direções em mockup.
@@ -72,6 +72,6 @@ O tour não é um carrossel de textos. Cada passo usa os **dados reais** da cida
 
 ## 7. Decisões em aberto (o Edu decide)
 
-1. **Quanto perguntar antes do primeiro resultado.** Pela proposta, **só a cidade**; dias de férias e com quem viaja ficam para quando fizerem diferença. A outra opção é 3 passos curtos: cidade, dias de férias e com quem viaja.
+1. ~~Quanto perguntar antes do primeiro resultado.~~ **Decidido: só a cidade.** Depois dela, o tour é com cores e animações (pedido do Edu). Protótipos em `public/tour/` (direção A, Histórias; direção B, Calendário vivo).
 2. **Login com Google:** oferecer no fim do tour (proposta) ou só quando a pessoa quiser guardar ou compartilhar.
 3. **Nome e tom da abertura:** a frase-promessa é provisória.

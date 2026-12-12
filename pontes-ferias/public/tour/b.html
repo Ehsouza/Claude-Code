@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Bora? · primeiro acesso · direção B (Calendário vivo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --acc:light-dark(#2450e6,#7d9bff);--acc2:light-dark(#e2582c,#ff8a5c);--tint:light-dark(#eff3ff,#121a33);--bg:light-dark(#fff,#0b0b0c);--ink:light-dark(#111113,#f2f2f3);
+ --mut:light-dark(#6e6e76,#9b9ba4);--bd:light-dark(#e8e8eb,#242427);--pan:light-dark(#f7f7f8,#141416);
+ --dot:light-dark(#d9d9de,#2c2c31);--fds:light-dark(#8e8e96,#64646c);
+ font-family:Geist,system-ui,sans-serif}
+:root.esc{color-scheme:dark}:root.cla{color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:var(--bg);color:var(--ink);overflow:hidden;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.app{position:fixed;inset:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top) + 12px) 16px 4px;z-index:3}
+.marca{font-weight:600;letter-spacing:-.03em;font-size:17px;display:flex;align-items:center;gap:6px}.marca b{width:7px;height:7px;border-radius:50%;background:var(--acc2)}
+.dots{display:flex;gap:5px;margin-left:auto}.dots i{width:6px;height:6px;border-radius:6px;background:var(--bd);transition:all .3s}.dots i.on{width:18px;background:var(--ink)}
+.lnk{font-size:14px;font-weight:500;color:var(--mut);padding:6px 4px}
+.tema{width:30px;height:30px;border-radius:50%;font-size:15px;color:var(--mut)}
+/* o calendário vivo: o mesmo desenho do ano em todos os passos */
+.cena{flex:1;min-height:0;position:relative;display:flex;align-items:center;justify-content:center;padding:0 10px}
+svg#ano{width:100%;height:100%;max-width:760px;overflow:hidden;transition:opacity .5s}
+svg#ano.dim{opacity:.32}
+.d{fill:var(--dot);transition:fill .45s,r .45s,opacity .5s;opacity:0}
+.d.vis{opacity:1}.zoom .d.vis:not(.foco){opacity:.18}.zoom .bar:not(.foco){opacity:.05}.d.fds{fill:var(--fds)}.d.fer{fill:var(--acc2)}.d.vac{fill:var(--acc)}
+.mlab{font-size:4.2px;fill:var(--mut);font-weight:500;opacity:0;transition:opacity .5s}.mlab.vis{opacity:1}
+.num{font-size:2.6px;fill:var(--bg);font-weight:600;text-anchor:middle;dominant-baseline:central;opacity:0;transition:opacity .4s;pointer-events:none}
+.zoom .num.on{opacity:1}
+.zl{font-size:2.2px;fill:var(--mut);text-anchor:middle;opacity:0;transition:opacity .4s}.zoom .zl.on{opacity:1}
+.bar{fill:var(--acc);opacity:0;transition:opacity .4s,width .7s cubic-bezier(.3,.8,.3,1)}
+.bar.vis{opacity:.16}.bar.sel{opacity:.32}
+.fl{font-size:3.6px;font-weight:600;fill:var(--ink);opacity:0;transition:opacity .4s}.fl.vis{opacity:1}
+.pin{opacity:0;transition:opacity .5s .2s}.pin.vis{opacity:1}
+/* painel de texto embaixo */
+.painel{padding:6px 22px calc(env(safe-area-inset-bottom) + 18px);max-width:560px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.troca{display:flex;flex-direction:column;gap:10px;animation:entra .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}}
+.kick{font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+h1{font-size:clamp(32px,8.6vw,44px);line-height:1.03;letter-spacing:-.035em;font-weight:600}
+h2{font-size:clamp(25px,6.8vw,34px);line-height:1.08;letter-spacing:-.03em;font-weight:600}
+.sub{font-size:16px;line-height:1.45;color:var(--mut)}
+.sub b{color:var(--ink);font-weight:600}
+.big{display:flex;align-items:baseline;gap:10px;font-weight:600}.big big{font-size:56px;letter-spacing:-.05em;line-height:1;color:var(--acc)}.big span{font-size:17px}
+.pe{display:flex;gap:10px}
+.cta{flex:1;height:54px;border-radius:16px;font-weight:600;font-size:17px;background:var(--ink);color:var(--bg);transition:transform .15s}.cta:active{transform:scale(.97)}
+.cta.az{background:var(--acc);color:#fff}:root.esc .cta.az{color:#0b0b0c}
+.volta{width:54px;height:54px;border-radius:16px;border:1.5px solid var(--bd);font-size:20px}
+.busca{height:54px;border-radius:16px;border:1.5px solid var(--bd);background:var(--pan);padding:0 18px;font:inherit;font-size:18px;color:var(--ink);width:100%;outline:none}.busca:focus{border-color:var(--acc)}
+.lista{display:flex;flex-direction:column;max-height:28vh;overflow:auto}
+.cid{display:flex;gap:10px;padding:11px 8px;border-radius:12px;text-align:left;font-size:17px}.cid:hover,.cid:focus-visible{background:var(--pan)}.cid small{color:var(--mut);margin-left:auto;font-size:13px}
+.leg{display:flex;gap:14px;font-size:13px;color:var(--mut)}.leg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.nums{display:flex;gap:22px}.nums div{display:flex;flex-direction:column}.nums b{font-size:30px;letter-spacing:-.04em;font-weight:600}.nums small{font-size:13px;color:var(--mut)}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:0 -22px;padding:0 22px 2px;scrollbar-width:none}
+.chip{flex:none;padding:9px 13px;border-radius:14px;border:1.5px solid var(--bd);font-size:14px;font-weight:500;text-align:left;line-height:1.3}
+.chip small{display:block;color:var(--mut);font-size:12px}.chip.sel{border-color:var(--acc);background:var(--tint)}
+.dest{display:flex;flex-direction:column;gap:8px}
+.dl{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:16px;background:var(--pan);animation:entra .5s backwards}
+.dl:nth-child(2){animation-delay:.12s}.dl:nth-child(3){animation-delay:.24s}
+.dl .e{font-size:30px;width:50px;height:50px;border-radius:12px;background:var(--bg);display:flex;align-items:center;justify-content:center;flex:none}
+.dl b{font-size:16px;display:block}.dl small{font-size:13px;color:var(--mut)}
+.pp{margin-left:auto;height:38px;padding:0 14px;border-radius:12px;background:var(--acc);color:#fff;font-weight:600;font-size:14px;flex:none;transition:all .25s}
+:root.esc .pp{color:#0b0b0c}.pp.ok{background:var(--ink);color:var(--bg)}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mc{padding:12px;border-radius:16px;background:var(--pan);animation:entra .5s backwards}.mc .e{font-size:24px}.mc b{display:block;font-size:15px;margin-top:4px}.mc small{font-size:12.5px;color:var(--mut);line-height:1.35;display:block}
+.mc:nth-child(2){animation-delay:.1s}.mc:nth-child(3){animation-delay:.2s}.mc:nth-child(4){animation-delay:.3s}
+.goog{font-size:14.5px;color:var(--mut);text-decoration:underline;text-underline-offset:3px;padding:4px}
+.burst{position:fixed;pointer-events:none;font-size:22px;z-index:9;animation:voa 1s ease-out forwards}
+@keyframes voa{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+@media (min-width:900px){.app{flex-direction:row}.top{position:absolute;left:0;right:0}.cena{flex:1.3}.painel{flex:1;justify-content:center;max-width:480px;margin:0 40px 0 0}}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+ <div class="top"><span class="marca"><b></b>Bora?</span><span class="dots" id="dots"></span><button class="tema" id="tema" aria-label="Claro ou escuro">☾</button><button class="lnk" id="pula">Pular</button></div>
+ <div class="cena"><svg id="ano" viewBox="0 0 330 128" role="img" aria-label="O ano em pontos, um por dia"></svg></div>
+ <div class="painel" id="painel"></div>
+</div>
+<script src="dados.js"></script>
+<script src="b.js"></script>
+</body>
+</html>
