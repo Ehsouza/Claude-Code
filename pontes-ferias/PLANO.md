@@ -16,11 +16,15 @@
 - O redesign partiu do commit `c1de02e` da linha principal (tudo de segurança, grupos e feriados já está nele). Se a linha principal andar, traga com `git merge origin/claude/wizardly-ramanujan-6s7i7r` para o redesign. Se o redesign for aprovado, ele volta para a linha principal (ou direto para a `main` com "publica") por merge, decidido com o Edu.
 - Mexeu num `<script>` do `index.html`? O deploy recalcula a CSP sozinho (`python3 pontes-ferias/csp.py`), mas rode à mão antes de testar localmente com o cabeçalho, ou a página não carrega o script.
 
-## Redesign "mar i sol" (dez/2026, branch `claude/confident-noether-yj1nz7`)
+## Redesign (dez/2026, branch `claude/confident-noether-yj1nz7`)
 
-Feito com as skills Impeccable e frontend-design, em três commits:
+**Comece por aqui:** `PRODUCT.md` (para quem é, os trabalhos, mapa das funções, marca, limites técnicos, dores e roteiro) e `HANDOFF-REDESIGN.md` (o que o chat do redesign fez e o que o dono achou).
 
-1. **Visual "mar i sol"** (`98112af`): verde-mar (`#0d6b61`, também no `manifest.webmanifest`) para ações e ponte escolhida, amarelo-sol para feriados, contraste AA no claro e no escuro; sai o azul cobalto. Títulos em Bricolage Grotesque, sem degradê no topo. Próxima viagem vira cartão de embarque no Diário; Diário vazio mostra um convite no lugar de seis zeros.
+**Veredito do Edu sobre a primeira rodada:** "só mudou as cores, o layout é o mesmo". A marca e as cores atuais ficam (desfazer a paleta "mar i sol" na primeira mudança); os emojis ficam; claro e escuro valem igual. O pedido de verdade é reimaginar a **experiência**, a começar pelo **primeiro acesso**. Próximos passos no chat do redesign: `shape` (briefing de uma página, aprovar com o Edu) → `onboard` (primeiro acesso e jornada, sem código) → 2 ou 3 direções em mockup, na marca atual, claro e escuro → só então código.
+
+O que já está no branch, em três commits (feitos com as skills Impeccable e frontend-design):
+
+1. **Visual "mar i sol"** (`98112af`, **rejeitado pelo Edu: voltar às cores originais**): verde-mar (`#0d6b61`, também no `manifest.webmanifest`) para ações e ponte escolhida, amarelo-sol para feriados, contraste AA no claro e no escuro; sai o azul cobalto. Títulos em Bricolage Grotesque, sem degradê no topo. Próxima viagem vira cartão de embarque no Diário; Diário vazio mostra um convite no lugar de seis zeros.
 2. **Reimaginação: o ano como uma viagem** (`9cca541`):
    - Nova tela inicial **Ano**: ano em destaque, faixa com as pontes dos 12 meses, cartão de embarque da próxima viagem e linha do tempo das pontes por mês (custo em férias, destino no plano com foto ou 3 sugestões, selo das datas especiais).
    - **Ficha da ponte**: versões da ponte lado a lado, dias livres, férias e rendimento, aviso de datas ocupadas, recomendação do Claude e os 6 melhores destinos com foto e "Pôr no plano" direto.
