@@ -75,3 +75,9 @@ O tour não é um carrossel de textos. Cada passo usa os **dados reais** da cida
 1. ~~Quanto perguntar antes do primeiro resultado.~~ **Decidido: só a cidade.** Depois dela, o tour é com cores e animações (pedido do Edu). Protótipos em `public/tour/` (direção A, Histórias; direção B, Calendário vivo).
 2. **Login com Google:** oferecer no fim do tour (proposta) ou só quando a pessoa quiser guardar ou compartilhar.
 3. **Nome e tom da abertura:** a frase-promessa é provisória.
+
+## 8. Decisão (12/12/2026)
+
+- **Direção escolhida: A · Histórias.** Nas palavras do Edu: "fica mais pessoal"; o Bora? deve ser "um lugar que as pessoas iriam se sentir bem de cultivar e estar dentro".
+- A abertura (a semana que vira ponte) "capta muito bem a ideia de trazer uma experiência": manter.
+- Próximo: levar o tour para dentro do app no lugar da caixa "Bem-vindo", com as cores originais; depois, a tela inicial na mesma linguagem (um lugar para cultivar).
