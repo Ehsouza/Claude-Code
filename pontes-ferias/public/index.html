@@ -832,6 +832,11 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .vgsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:10px 0 16px}
 .vgsum div{background:var(--pan);border-radius:14px;padding:12px;font-size:13px;color:var(--mut)}.vgsum b{display:block;font-size:20px;color:var(--ink)}
 .vgbtns{display:flex;flex-wrap:wrap;gap:8px}
+.vgdd{margin:4px 0 16px;border:1px solid var(--bd);border-radius:16px;padding:12px 14px}.vgdd summary{font-weight:600;cursor:pointer;min-height:28px}
+.vgdd ol{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}.vgdd ol>li{border-left:3px solid var(--tint);padding-left:10px}.vgdd small{color:var(--mut)}
+.vgdd ul{margin:4px 0 0;padding-left:18px;font-size:14px;color:var(--mut)}
+.vgpl{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 14px}.vgpl small{color:var(--mut)}
+
 @media(max-width:600px){dialog.vgd{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;margin:0}.vgsh{flex-wrap:wrap}.vgnt{margin-left:42px}.vgcta{margin:10px 0 0}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -3170,7 +3175,17 @@ var VG_INT={um:{n:'Um lugar só',t:'Ficar num lugar e aproveitar com calma'},var
 function vgRad(x){return x*Math.PI/180}
 function vgKm(a,b){const dl=vgRad(b[2]-a[2]),dn=vgRad(b[3]-a[3]),h=Math.sin(dl/2)**2+Math.cos(vgRad(a[2]))*Math.cos(vgRad(b[2]))*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(Math.min(1,h)))}
 function vgIsl(d){return!!(ILHA&&ILHA[d[0]])}
-function vgHop(a,b){const km=vgKm(a,b),isl=(vgIsl(a)||vgIsl(b))&&km>40,ca=ctry(a)[0],cb=ctry(b)[0];
+var VGLAND=null,VGSEA=new Map();
+// fração do caminho (0 a 1) que passa sobre o mar, pelo contorno dos continentes do mapa (19 pontos, sem as pontas)
+function vgSeaF(a,b){if(typeof proj==='undefined'||!proj||!MAP||!MAP.land)return 0;const k=a[0]+'|'+b[0];if(VGSEA.has(k))return VGSEA.get(k);
+ if(!VGLAND)VGLAND={p:new Path2D(MAP.land),c:document.createElement('canvas').getContext('2d')};let w=0;
+ const W=(lo,la)=>{const xy=proj([lo,la]);return!!xy&&!VGLAND.c.isPointInPath(VGLAND.p,xy[0],xy[1])};
+ let dx=b[3]-a[3],dy=b[2]-a[2];const L=Math.hypot(dx,dy)||1;dx/=L;dy/=L;const o=.5;// mar dos dois lados (~55 km) = travessia; terra de um lado = estrada pela costa
+ for(let i=1;i<=19;i++){const t=i/20,lo=a[3]+(b[3]-a[3])*t,la=a[2]+(b[2]-a[2])*t;if(W(lo,la)&&W(lo-dy*o,la+dx*o)&&W(lo+dy*o,la-dx*o))w++}
+ const r=w/19;VGSEA.set(k,r);VGSEA.set(b[0]+'|'+a[0],r);return r}
+function vgSea(a,b){return vgSeaF(a,b)>=VG_SEAMIN}
+var VG_SEAMIN=.25;
+function vgHop(a,b){const km=vgKm(a,b),isl=((vgIsl(a)||vgIsl(b))&&km>40)||km>30&&km<=700&&vgSea(a,b),ca=ctry(a)[0],cb=ctry(b)[0];
  if(km>700||isl&&km>350)return{m:'voo',ic:'✈️',h:Math.round((2.5+km/750)*2)/2,km};
  if(isl)return{m:'ferry',ic:'⛴️',h:Math.round((1+km/40)*2)/2,km};
  const rd=km*1.25,tr=VG_TREM.has(ca)&&VG_TREM.has(cb)&&km>60,h=tr?.6+rd/105:.3+rd/75;
@@ -3325,10 +3340,25 @@ function vgShow(v){const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMeses(q)[0],N=vgN(
   <li class="vgfly"><span>✈️</span>${esc(last[0])} → ${esc(VG_BASE.nome)} · ~${vgHt(last[4])}</li></ol>`}
  <div class="vgadd"><button type="button" class="vgb2" data-vgadd aria-expanded="${VGADD}">+ Adicionar parada</button>${ins?`<div class="vgalt">${ins.length?ins.map(a=>`<button type="button" data-vgins="${a.p}|${esc(a.o.n)}"><b>${esc(a.o.n)}</b><small>${esc(a.o.d[1])} · ${nf(a.o.sc)} · ${a.add>.4?'+'+vgHt(a.add):'no caminho'}</small></button>`).join(''):'<p class="vgh">Nada mais nos países escolhidos.</p>'}</div>`:''}</div>
  <div class="vgsum"><div><b>${N}</b>dias</div><div><b>${nt}</b>noites${nt!==N-1&&q.modo==='datas'?` <i class="vgw">(${nt>N-1?'passa':'sobram'} ${Math.abs(nt-(N-1))})</i>`:''}</div><div><b>${v.stops.length}</b>${v.stops.length===1?'lugar':'lugares'}</div><div><b>${vgHt(th)}</b>entre paradas</div><div><b>~€${pr}</b>voos por pessoa</div></div>
+ ${S.length?(()=>{const dd=vgDias(v);return`<details class="vgdd"${v.ddOpen?' open':''}><summary>Dia a dia · ${dd.length} dias</summary><ol>${dd.map(x=>`<li><b>${esc(x.t)}</b> <small>${esc(x.p)}</small><ul>${x.it.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></li>`).join('')}</ol><p class="vgh">Montado com o "o que fazer" e o "o que comer" do guia de cada lugar.</p></details>`})():''}
+ ${(()=>{if(!S.length)return'';const pn=vgPonte(q);if(!pn)return q.modo==='datas'?'<p class="vgh">Essas datas não caem em nenhuma ponte do calendário de '+Y+'.</p>':'<p class="vgh">Escolham uma das melhores datas acima para poder pôr no plano.</p>';const p=st.plan[pn.w.id],on=p&&p.vg===v.id;return`<div class="vgpl"><button type="button" class="${on?'vgb2':'vgb1'}" data-vgplan="${pn.w.id}|${pn.j}">${on?'✓ No plano de ':'📅 Pôr no plano: '}${esc(pn.w.n)}</button>${p&&!on?`<small>Hoje o plano dessa ponte é ${esc(p.d)}; vai ser trocado.</small>`:''}</div>`})()}
  <div class="vgbtns"><button type="button" class="vgb1" data-vgredo>Refazer com outras opções</button>${q.surp?'<button type="button" class="vgb2" data-vgoc>Outro país</button>':''}<button type="button" class="vgb2" data-vgedit>Editar respostas</button><button type="button" class="vgb2 vgdel" data-vgdel>Apagar</button></div>
  <p class="vgh">Salva automaticamente e sincronizada entre os celulares. Os deslocamentos são estimados pela distância.</p>`}
+function vgPonte(q){if(q.modo!=='datas'||!q.a)return null;let best=null;WIN.forEach(w=>{if(w.free||w.id==='livre')return;w.v.forEach((v,j)=>{const a=v[1]>q.a?v[1]:q.a,b=v[2]<q.b?v[2]:q.b;if(a>b)return;const ov=(P(b)-P(a))/864e5+1,un=(Math.max(+P(v[2]),+P(q.b))-Math.min(+P(v[1]),+P(q.a)))/864e5+1,s=ov/un;if(!best||s>best.s)best={w,j,s}})});return best}
+function vgMainStop(v){return v.stops.slice().sort((a,b)=>b.noites-a.noites)[0]}
+function vgDias(v){const q=v.q,S=v.stops.map(s=>vgD(s.n)),out=[];if(!S.length||S.some(d=>!d))return out;const a0=q.modo==='datas'&&q.a?P(q.a):null;
+ const dt=i=>a0?fmt(new Date(a0.getFullYear(),a0.getMonth(),a0.getDate()+i)):'Dia '+(i+1);let di=0;
+ v.stops.forEach((s,i)=>{const d=S[i],g=GUIDE[d[0]]||{},F=(g.fazer||[]).map(x=>x.split(':')[0]),C=g.comer||[];let fi=0;const take=n=>{const r=F.slice(fi,fi+n);fi+=n;return r};
+  for(let k=0;k<s.noites;k++){const it=[];
+   if(k===0){if(i===0)it.push(`✈️ Voo ${VG_BASE.nome} → ${d[0]} (~${vgHt(d[4])})`);else{const h=vgHop(S[i-1],d);it.push(`${h.ic} ${S[i-1][0]} → ${d[0]}, ${h.m} ~${vgHt(h.h)}`)}it.push(...take(h0(i,d)))}
+   else{const t=take(2);it.push(...(t.length?t:['Dia livre ou bate-volta'+(g.dias?': '+g.dias.replace(/^[^:]*:\s*/,''):'')]))}
+   if(C[k%Math.max(1,C.length)]&&k<C.length)it.push('🍽 '+C[k].split(':')[0]);
+   out.push({t:dt(di++),p:d[0],it})}});
+ const l=S[S.length-1];out.push({t:dt(di),p:l[0],it:[`✈️ Voo de volta ${l[0]} → ${VG_BASE.nome} (~${vgHt(l[4])})`]});return out}
+function h0(i,d){return i===0&&d[4]>4?0:1}
 function vgMut(fn){const v=vgGet(VGC);if(!v)return;fn(v);v.at=Date.now();if(!v.nomeU)v.nome=vgName(v);save();VGCAND=null;vgTab()}
-document.addEventListener('click',e=>{const t=e.target.closest('[data-vgopen],[data-vgback],[data-vgren],[data-vgnm],[data-vgnp],[data-vgsw],[data-vgfx],[data-vgkn],[data-vgrm],[data-vgpick],[data-vgadd],[data-vgins],[data-vgredo],[data-vgoc],[data-vgedit],[data-vgdel],[data-vgbd],[data-vgdd]');if(!t)return;const ds=t.dataset;
+document.addEventListener('click',e=>{const t=e.target.closest('[data-vgopen],[data-vgback],[data-vgren],[data-vgnm],[data-vgnp],[data-vgsw],[data-vgfx],[data-vgkn],[data-vgrm],[data-vgpick],[data-vgadd],[data-vgins],[data-vgredo],[data-vgoc],[data-vgedit],[data-vgdel],[data-vgbd],[data-vgdd],[data-vgplan]');if(!t)return;const ds=t.dataset;
+ if(ds.vgplan){const[w,j]=ds.vgplan.split('|'),v=vgGet(VGC),p=st.plan[w];if(p&&p.vg===v.id){delete st.plan[w];save();render();vgTab();return}const m=vgMainStop(v);st.plan[w]={v:+j,d:m.n,vg:v.id};st.v[w]=+j;save();render();vgTab();toast('Viagem no plano: '+esc(win(w).n)+' com '+esc(v.stops.map(s=>s.n).join(' → ')));return}
  if(ds.vgopen){VGC=ds.vgopen;VGALT=null;VGADD=false;VGCAND=null;vgTab();scrollTo(0,0);return}
  if(ds.vgback!==undefined){VGC=null;vgTab();return}
  if(ds.vgdd){openDest(ds.vgdd);return}
@@ -3353,6 +3383,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-vgopen],[d
 });
 vgTab();
 document.getElementById('vgd').addEventListener('close',()=>{VG=null});
+document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList.contains('vgdd')){const v=vgGet(VGC);if(v)v.ddOpen=e.target.open}},true);
 
 // sync with Firestore (only when served by Firebase Hosting)
 const SH=['viagens','known','plans','mv','busy','ex','seen','seenw','want','budget','budget2','me','m2','m3','trips','tripsx'];
