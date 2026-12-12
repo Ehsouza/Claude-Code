@@ -164,3 +164,6 @@ Relatório completo em `REVISAO-RESULTADO.md`.
 - Plano e Pontes mostram a viagem inteira ("A → B → C") com link para abrir (`vgChain`).
 - Partida de outras cidades: seletor "Saindo de" no assistente (`VG_ORIG`, 55 aeroportos; `st.vgOrig` lembra neste aparelho). De BCN usa fh/PR medidos; das outras, `vgFh`/`vgPr` estimam pela distância com a curva calibrada nos destinos a partir de BCN (`VG_FH`, `VG_PRC`).
 - Falta: horários reais de trem, ônibus e ferry; o resto do app (Destinos, Pontes, feriados) ainda é de Barcelona. Roteiros já usa a viagem (`vgTrip`: dia a dia, hotel por parada, voo entrando por uma cidade e saindo por outra).
+
+## Próximo passo: ponto de partida
+- Plano em `PARTIDA-PROPOSTA.md`: partida no estado e no topo, feriados por lugar com pontes automáticas, textos neutros, preços reais por partida, contas para qualquer pessoa.
