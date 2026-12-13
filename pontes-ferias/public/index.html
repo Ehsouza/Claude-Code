@@ -4605,7 +4605,7 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
  exLimpa(O);const RM=6200,Rd=Math.min(R1,RM),cir=r=>d3.geoCircle().center([O.lon,O.lat]).radius(r/111.2)(),geo=cir(Rd),bb=EXG.bounds(geo);exPaisFim();
  exAneis(O,mh,R1,RM);exQ('.exreach').classList.toggle('longe',R1>RM);
  const R0=Math.min(EX.R||R1*.2,RM),t0=performance.now();const g=t=>{if(id!==EX.run)return;const q=Math.max(0,Math.min(1,(t-t0)/900)),r=R0+(Rd-R0)*(1-(1-q)**3);exQ('.exreach').setAttribute('d',EXG(cir(r)));if(q<1)requestAnimationFrame(g)};requestAnimationFrame(g);EX.R=Rd;
- exCam(bb,900);
+ exCam(R1>2600&&out.length?[O,...out.slice(0,6).map(x=>({lat:x.d[2],lon:x.d[3]}))]:bb,900);
  exQ('.extr').innerHTML=out.map((x,i)=>{const d=x.d,on=inPlanQ(w.id,k,d[0]);return`<article class="excd" data-i="${i}"><button type="button" class="exph" data-ph="${esc(d[0])}" data-exd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}"><span>⭐ ${nf(x.o.sc)}</span></button><div class="exbd"><span class="exn">${i+1} de ${out.length}</span><b>${esc(d[0])}</b><small>${esc(ctry(d).join(', '))}</small><small>✈️ ${hrs(x.h)} h · ☀️ ${x.o.hi}° · ~€${x.o.pr}</small><div class="exbt"><button type="button" class="exmt" data-exm="${i}">Montar viagem</button><button type="button" class="expl exic${on?' on':''}" data-exp="${esc(d[0])}" aria-label="Pôr no plano" title="Pôr no plano">${on?'✓':'📌'}</button></div></div></article>`}).join('')
   ||'<article class="excd on"><div class="exbd"><b>Nenhum destino para esses filtros</b><small>Troque o estilo ou a ponte.</small></div></article>';
  setTimeout(()=>{try{brCenter()}catch(e){}},80);exQ('.expt').innerHTML=out.map(()=>'<i></i>').join('');exQ('.extr').scrollLeft=0;exQ('.exrota').hidden=true;
