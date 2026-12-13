@@ -1752,6 +1752,7 @@ html.trab,html.trab body{overflow:hidden}
 .cvseg button{font:inherit;font-size:.82rem;font-weight:600;border:0;background:none;color:var(--mut);padding:8px 14px;border-radius:999px;cursor:pointer}
 .cvseg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.12)}
 .apso{margin:2px 0 0;font-size:.78rem;font-weight:600;color:var(--acc2,var(--acc))}
+.expais .exbt{flex-wrap:wrap;row-gap:6px}
 /* celular: área de toque mínima ~44px sem mudar o desenho (a área extra é invisível) */
 @media (pointer:coarse){
  .brand>a,#osel,#ysel,.sync,.pcbtn,.dmz button,.gmais,.dxmais,.links a,#calsel,#wosel,.ml button,.stp .lnk,.exseg button,.exflt button,.exbt button:not(.exic),.dxctl button,.gseg button{position:relative;touch-action:manipulation}
@@ -5331,11 +5332,12 @@ async function exAtiva(i){if(i===EX.at||!EX.it[i]||EX.mode)return;EX.at=i;const 
  exAt(x.o.i);exQ('svg').classList.add('foco');
  exLimpa(O);await exCam([O,B],700);if(id!==EX.run)return;const hp={m:'voo',ic:'✈️',km:exKm([O.lat,O.lon],[B.lat,B.lon])};await exAnda(exSeg(O,B,hp),hp.ic,900,id);if(id!==EX.run)return;exDot(B,'expin');exLab(B,B.nome,`${hp.ic} ${hrs(x.h)} h`)}
 // montar: a ideia escolhida e paradas vizinhas (60 a 450 km, tempo bom no mês), como no Criar viagem
-function exVizinhas(stops,m){const a=stops[stops.length-1],us=new Set(stops.map(p=>p.nome));
- return D.filter(d=>!us.has(d[0])).map(d=>({d,k:exKm([a.lat,a.lon],[d[2],d[3]])})).filter(x=>x.k>=60&&x.k<=450&&stops.every(p=>exKm([p.lat,p.lon],[x.d[2],x.d[3]])>60))
+const exNoPais=(d,c)=>ILHA[c]?d[0]===c:!ILHA[d[0]]&&ctry(d).map(cfix).includes(c);
+function exVizinhas(stops,m,pais){const a=stops[stops.length-1],us=new Set(stops.map(p=>p.nome));
+ return D.filter(d=>!us.has(d[0])&&(!pais||exNoPais(d,pais))).map(d=>({d,k:exKm([a.lat,a.lon],[d[2],d[3]])})).filter(x=>x.k>=60&&x.k<=450&&stops.every(p=>exKm([p.lat,p.lon],[x.d[2],x.d[3]])>60))
   .sort((x,y)=>((y.d[6][m]>=15&&y.d[6][m]<=32)-(x.d[6][m]>=15&&x.d[6][m]<=32))||(x.k-y.k)).slice(0,1).map(x=>({nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3],d:x.d}))}
 async function exMonta(i,xo){const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=xo||EX.it[i],m=s.mid.getMonth();if(!x)return;exMundo(0,1);
- const stops=[{nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3],d:x.d}],n=s.off>=14?4:s.off>=9?3:s.off>=5?2:1;while(stops.length<n){const v=exVizinhas(stops,m);if(!v.length)break;stops.push(v[0])}
+ const mp=EX.mpais||null;EX.mpais=null;const stops=[{nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3],d:x.d}],n=s.off>=14?4:s.off>=9?3:s.off>=5?2:1;while(stops.length<n){const v=exVizinhas(stops,m,mp);if(!v.length)break;stops.push(v[0])}
  EX.mode=1;EX.stops=stops;const box=document.getElementById('exh');box.classList.add('monta');exQ('svg').classList.remove('foco');const id=++EX.run;
  const tot=s.off-1,nt=stops.map((p,j)=>Math.floor(tot/stops.length)+(j<tot%stops.length?1:0)),seq=[O,...stops,O];EX.nt=nt;
  const r=exQ('.exrota');r.hidden=false;const on=inPlanQ(w.id,k,x.d[0]);if(EX.guia)exGuia(3);
@@ -5488,7 +5490,7 @@ function exAneis(O,mh,R1,RM){const g=exQ('.exrings'),hs=[1.5,3,5,8,13].filter(h=
 function exPaisFim(){exQQ('.exct .sel').forEach(p=>p.classList.remove('sel'));EX.pais=null}
 function exPaisCard(c){const mn=exQ('.exmini'),L=D.map((d,i)=>[d,i]).filter(([d])=>ILHA[c]?d[0]===c:!ILHA[d[0]]&&ctry(d).map(cfix).includes(c)),R=L.filter(([d,i])=>EX.rk.has(i)).sort((a,b)=>EX.rk.get(b[1]).o.sc-EX.rk.get(a[1]).o.sc),top=(R.length?R:L).slice(0,3),q=myWHas(c),f=top[0]&&top[0][0][0];
  mn.className='exmini excd on expais';mn.hidden=false;
- mn.innerHTML=`<div class="exph${f?'':' noph'}"${f?` data-ph="${esc(f)}"`:''}></div><div class="exbd"><span class="exn">${flag(c)} ${L.length?`${L.length} ${L.length>1?'destinos':'destino'}${R.length?` · ${R.length} nesta ponte`:''}`:'Sem destinos ainda'}</span><b>${esc(c)}</b>${top.length?`<div class="expch">${top.map(([d,i])=>{const x=EX.rk.get(i);return`<button type="button" data-exti="${i}">${esc(d[0])}${x?` <span>⭐ ${nf(x.o.sc)}</span>`:''}</button>`}).join('')}</div>`:'<small>Ainda não temos destinos aqui.</small>'}<div class="exbt">${L.length?`<button type="button" class="exmt" data-expl="${esc(c)}">Ver ${L.length>1?'os '+L.length+' destinos':'o destino'} →</button>`:''}<button type="button" data-exw="${esc(c)}" aria-pressed="${q}">${q?'⭐ Quero ir':'☆ Quero ir'}</button></div></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
+ mn.innerHTML=`<div class="exph${f?'':' noph'}"${f?` data-ph="${esc(f)}"`:''}></div><div class="exbd"><span class="exn">${flag(c)} ${L.length?`${L.length} ${L.length>1?'destinos':'destino'}${R.length?` · ${R.length} nesta ponte`:''}`:'Sem destinos ainda'}</span><b>${esc(c)}</b>${top.length?`<div class="expch">${top.map(([d,i])=>{const x=EX.rk.get(i);return`<button type="button" data-exti="${i}">${esc(d[0])}${x?` <span>⭐ ${nf(x.o.sc)}</span>`:''}</button>`}).join('')}</div>`:'<small>Ainda não temos destinos aqui.</small>'}<div class="exbt">${L.length?`<button type="button" class="exmt" data-expm="${esc(c)}">Montar viagem</button><button type="button" data-expl="${esc(c)}">Ver ${L.length>1?'os '+L.length:'o destino'}</button>`:''}<button type="button" data-exw="${esc(c)}" aria-pressed="${q}">${q?'⭐ Quero ir':'☆ Quero ir'}</button></div></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
  try{photoObs()}catch(e){}}
 function exVaiMapa(){if(EXM!=='mapa')exModo('mapa');exQ('.expsheet').hidden=true;exFolha(0);if(EX.mode)try{exVolta()}catch(e){}if(EX.mundo)try{exMundo(0)}catch(e){}}
 function exPaisVai(c){exVaiMapa();exPaisFim();const p=exQ('.exct path[data-c="'+CSS.escape(c)+'"]');EX.pais=c;if(p)p.classList.add('sel');EX.run++;exPaisCard(c);
@@ -5535,7 +5537,11 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
   if(t.closest('.expsheet [data-bv],.expsheet [data-fq]')){setTimeout(exCal,0)}
   if(t.closest('[data-exsurp]')){exQ('.expsheet').hidden=true;return exSurpresa()}
   if((b=t.closest('[data-exsp]'))&&EX.sx){const o=EX.sx,on=!inPlanQ(o.w,o.v,o.d);togglePlan(o.w,o.v,o.d);b.classList.toggle('on',on);b.textContent=on?'✓ No plano':'Pôr no plano';if(on)exFesta(b);return}
-  if((b=t.closest('[data-exmm]'))&&EX.mini)return exMonta(-1,EX.mini)})})();
+  if((b=t.closest('[data-exmm]'))&&EX.mini)return exMonta(-1,EX.mini);
+  if((b=t.closest('[data-expm]'))){const c=b.dataset.expm,L=D.map((d,i)=>[d,i]).filter(([d])=>exNoPais(d,c));if(!L.length)return;
+   // começa pelo melhor destino do país para essas datas; as outras paradas ficam no mesmo país
+   const w=dW(),m=stats(w.v[vi(w)]).mid.getMonth(),bom=d=>(d[6][m]>=16&&d[6][m]<=30?2:0)-Math.min(rnOf(d,m),20)/10,R=L.filter(([d,i])=>EX.rk.has(i)).sort((a,b)=>EX.rk.get(b[1]).o.sc-EX.rk.get(a[1]).o.sc),[d,i]=(R[0]||L.slice().sort((a,b)=>bom(b[0])-bom(a[0]))[0]),x=EX.rk.get(i)||{o:null,d,h:withO(wOrig(w),()=>d[4])};
+   exQ('.exmini').hidden=true;exPaisFim();EX.mpais=c;return exMonta(-1,x)}})})();
 (()=>{const svg=document.querySelector('#exh svg'),box=document.getElementById('exh');if(!svg||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;let H=null,N=null,q=null,raf=0,last='';
  const cnt=c=>{if(!N){N={};D.forEach(d=>{if(ILHA[d[0]]){N[d[0]]=(N[d[0]]||0)+1;return}new Set(ctry(d).map(cfix)).forEach(x=>N[x]=(N[x]||0)+1)})}return N[c]||0};
  const fim=()=>{const t=exQ('.extip');if(t)t.hidden=true;last='';if(H){H.classList.remove('hov');H=null}};
