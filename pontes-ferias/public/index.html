@@ -4816,7 +4816,7 @@ function vgTab(){const el=$('#vgr');if(!el)return;const v=VGC&&vgGet(VGC);if(!v)
 function tripSumOf(o,ponte){const pes=Array.isArray(o.pessoas)&&o.pessoas.length?o.pessoas:[{id:'eu',nome:'Eu'}],n=pes.length,nm=id=>{const q=pes.find(x=>x&&x.id===id);return q?String(q.nome||''):''},
   so=w=>{if(n<2||w==null||w==='dois')return'';const a=Array.isArray(w)?w:[w];return a.length>=n?'':a.map(nm).filter(Boolean).join(' e ')},S=x=>String(x==null?'':x).slice(0,120),out=[];
  const vgL=new Set();Object.values(o.plans||{}).forEach(y=>Object.values(y||{}).forEach(q=>{if(q&&q.vg)vgL.add(q.vg)}));
- if(ponte)Object.keys(YEARS).forEach(y=>{const pl=(o.plans||{})[y]||{};YEARS[y].WIN.forEach(w=>{const q=pl[w.id];if(!q)return;const v=w.v[Math.min(q.v||0,w.v.length-1)];const ch=vgChain(q);
+ if(ponte)Object.keys(YEARS).forEach(y=>{const pl=(o.plans||{})[y]||{};YEARS[y].WIN.forEach(w=>{const q=pl[w.id];if(!q)return;const v=w.v[Math.min(q.v||0,w.v.length-1)];const vv=q.vg&&(Array.isArray(o.viagens)?o.viagens:[]).find(x=>x&&x.id===q.vg),ch=vv&&vv.stops&&vv.stops.length>1?vv.stops.map(z=>z&&z.n).join(' → '):null;
   out.push({k:'ponte',t:S(ch||q.d||w.n),a:v[1],b:v[2],sub:S(q.d?w.n:'sem destino ainda'),ref:y+'|'+w.id})})});
  (Array.isArray(o.viagens)?o.viagens:[]).forEach(v=>{if(!v||!v.q||vgL.has(v.id))return;const dt=v.q.modo==='datas'&&v.q.a&&v.q.b,st_=(v.stops||[]).map(x=>x&&x.n).filter(Boolean);
   out.push({k:'viagem',t:S(v.nome||(st_.length?st_.join(' → '):'Viagem')),a:dt?v.q.a:'',b:dt?v.q.b:'',sub:S(dt?(st_.length>1?st_.length+' paradas':st_[0]||'sem paradas ainda'):(v.q.meses||[]).map(m=>MES[m]).join(', ')||'datas flexíveis'),ref:S(v.id)})});
@@ -4950,8 +4950,10 @@ document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList
 // Sem login: tudo fica neste aparelho. Com login (Google): cada grupo é um documento grupos/{id} com
 // {nome, membros:[uid], dono, convite, json, at, by}. O estado compartilhado (chaves SH) vai em json.
 // Entrar num grupo: link com ?g=<id>&c=<código>; as regras deixam quem tem o código se pôr em membros.
-const SH=['cal','fx','fac','pessoas','mapas','bud','po','viagens','known','plans','mv','busy','ex','want','budget','budget2','me','m2','m3','trips','tripsx','desejos','capas','recx','resumo'];
-const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,k==='resumo'?tripSum():st[k]===undefined?null:st[k]])));
+const SH=['cal','fx','fac','pessoas','mapas','bud','po','viagens','known','plans','mv','busy','ex','want','budget','budget2','me','m2','m3','trips','tripsx','desejos','capas','recx'];
+const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,st[k]===undefined?null:st[k]])));
+// o que vai para o grupo: só as chaves compartilhadas, na ordem de shared() (sem isso, uma chave de fora faz cada salvamento repintar tudo)
+const pickSH=o=>Object.fromEntries(SH.map(k=>[k,o&&o[k]!==undefined?o[k]:null]));
 // o que chega do grupo (ou de uma cópia) é de outras pessoas: só as chaves compartilhadas, sem __proto__,
 // ids só com letras, números, - e _, e campos numéricos como número
 const BADK=new Set(['__proto__','constructor','prototype']),IDK=new Set(['id','vg']),DATEK=new Set(['a','b']),NUMK=new Set(['g','sp','noites','dias']);
@@ -5581,10 +5583,10 @@ function whoAsk(){const free=PEOPLE().filter(p=>!p.uid);$('#acts').innerHTML=`<d
   if(MYMAP==null)MYMAP=[];MYMAP=[...new Set([...MYMAP,...g])];try{localStorage.setItem('pontes_mymap',J_(MYMAP))}catch(e){}
   if(st.mapas&&st.mapas[p.id]){st.mapas=Object.assign({},st.mapas);delete st.mapas[p.id];save()}putMap();render()};
  const push=()=>{if(!ready||!USER||!GID)return;setSync('saving');let outJ='';const ref=gref(GID);
-  FS.runTransaction(db,async tx=>{const d=await tx.get(ref);if(!d.exists())throw{code:'not-found'};const L=JSON.parse(shared()),Rm=JSON.parse(d.data().json||'{}'),M=merge3(SBASE,L,Rm);outJ=J_(M);tx.update(ref,{json:outJ,by:USER.uid,at:Date.now()})})
+  FS.runTransaction(db,async tx=>{const d=await tx.get(ref);if(!d.exists())throw{code:'not-found'};const L=JSON.parse(shared()),Rm=JSON.parse(d.data().json||'{}'),M=pickSH(merge3(SBASE,L,Rm));outJ=J_(M);tx.update(ref,{json:outJ,by:USER.uid,at:Date.now()})})
   .then(()=>{lastJ=outJ;setBase(outJ);if(outJ!==shared()){applying=true;try{applyShared(JSON.parse(outJ));save()}finally{applying=false}render()}setSync('ok')}).catch(e=>setSync('err',e.code))};
  syncPush=()=>{if(!USER||!ready||applying||!GID)return;clearTimeout(pushT);setSync('saving');pushT=setTimeout(push,500)};
- const listGroups=async()=>{const q=FS.query(FS.collection(db,'grupos'),FS.where('membros','array-contains',USER.uid));const s=await FS.getDocs(q);GROUPS=s.docs.map(d=>{const x=d.data(),g={id:d.id,nome:x.nome,n:(x.membros||[]).length};try{const o=JSON.parse(x.json||'{}');g.pes=(Array.isArray(o.pessoas)?o.pessoas:[]).map(p=>String((p&&p.nome)||'').slice(0,40));g.nt=Array.isArray(o.trips)?o.trips.length:0;g.np=Object.values(o.plans||{}).reduce((n,y)=>n+Object.keys(y||{}).length,0);g.res=Array.isArray(o.resumo)?o.resumo:tripSumOf(o,false)}catch(e){}return g});return GROUPS};
+ const listGroups=async()=>{const q=FS.query(FS.collection(db,'grupos'),FS.where('membros','array-contains',USER.uid));const s=await FS.getDocs(q);GROUPS=s.docs.map(d=>{const x=d.data(),g={id:d.id,nome:x.nome,n:(x.membros||[]).length};try{const o=JSON.parse(x.json||'{}');g.pes=(Array.isArray(o.pessoas)?o.pessoas:[]).map(p=>String((p&&p.nome)||'').slice(0,40));g.nt=Array.isArray(o.trips)?o.trips.length:0;g.np=Object.values(o.plans||{}).reduce((n,y)=>n+Object.keys(y||{}).length,0);g.res=tripSumOf(o,true)}catch(e){}return g});return GROUPS};
  // depois de abrir um grupo: liga a pessoa à conta
  const meCheck=()=>{if(!USER)return;const P_=st.pessoas||[];if(P_.some(p=>p.uid===USER.uid)){MEUID=USER.uid;absorb();return}
   const free=P_.filter(p=>!p.uid);if(free.length)whoAsk();else claim('+')};
@@ -5598,7 +5600,7 @@ function whoAsk(){const free=PEOPLE().filter(p=>!p.uid);$('#acts').innerHTML=`<d
    if(!snap.exists()){setSync('err','grupo não encontrado');return}
    const d=snap.data();GDOC={nome:d.nome,convite:d.convite,dono:d.dono,membros:d.membros||[]};const gi=GROUPS.find(x=>x.id===g);if(gi){gi.nome=d.nome;gi.n=GDOC.membros.length}if(CURT==='viagens'&&!VGC)setTimeout(()=>{try{vgList()}catch(e){}},0);
    ready=true;const j=window.migJ(d.json||'{}');REMOTE_SEEN=true;
-   if(j!==lastJ){lastJ=j;applying=true;try{if(FRESH){FRESH=false;setBase(j);applyShared(JSON.parse(j))}else{const L=JSON.parse(shared()),Rm=JSON.parse(j),M=merge3(SBASE,L,Rm),mj=J_(M);setBase(j);applyShared(M);if(mj!==j)setTimeout(syncPush,0)}save()}finally{applying=false}render()}
+   if(j!==lastJ){lastJ=j;applying=true;try{if(FRESH){FRESH=false;setBase(j);applyShared(JSON.parse(j))}else{const L=JSON.parse(shared()),Rm=JSON.parse(j),M=pickSH(merge3(SBASE,L,Rm)),mj=J_(M);setBase(j);applyShared(M);if(mj!==j)setTimeout(syncPush,0)}save()}finally{applying=false}render()}
    setSync('ok');if(first){first=false;meCheck();pendRun()}
   },e=>setSync('err',e.code))};
  const open=g=>{{const gi=GROUPS.find(x=>x.id===GID);if(gi)gi.res=tripSum()}ctxSwitch(g);MEUID=null;subscribe(g);if($('#acct').open)acctRender()};
