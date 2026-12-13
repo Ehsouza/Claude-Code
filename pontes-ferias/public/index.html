@@ -1314,6 +1314,58 @@ html.trab,html.trab body{overflow:hidden}
 .expsheet .dvar button{background:var(--bg);backdrop-filter:none}
 @media (min-width:760px){.expsheet{left:auto;right:16px;bottom:16px;width:440px;border-radius:22px}}
 .exh:has(.exmini:not([hidden])) .exctl{display:none}
+
+/* Diário em tela cheia: o mapa pinta os países, as viagens viram capítulos e "Nossa história" conta tudo em ordem (redesign) */
+.dhx{height:var(--dxH,calc(100svh - 150px))}
+.dxsea{fill:var(--ocean)}
+.dxc path{fill:var(--land);stroke:var(--brd);stroke-width:.4;vector-effect:non-scaling-stroke}
+.dxc path.se{fill:var(--pasA)}
+.dxc path.on{fill:color-mix(in srgb,var(--acc) 72%,var(--land))}
+.dxc path.nv{animation:dxpinta 1.1s ease-out}
+@keyframes dxpinta{0%{opacity:0}35%{opacity:.35}100%{opacity:1}}
+.dxarc{fill:none;stroke:var(--acc2);stroke-linecap:round;opacity:.9}
+.dxarc.vel{opacity:.35}.dxarc.fut{stroke:var(--acc)}
+.dxpin{fill:var(--acc2);stroke:#fff;cursor:pointer}.dxpin.at{fill:var(--acc2)}.dxpin.fut{fill:var(--bg);stroke:var(--acc)}
+.dxhm{fill:var(--ink);stroke:var(--bg)}
+.dxlab{font:700 12px Geist,system-ui,sans-serif;fill:var(--ink);stroke:var(--bg);paint-order:stroke;stroke-linejoin:round;pointer-events:none}
+.dxlab tspan{font-weight:500;fill:var(--mut)}
+.dxtopo{position:absolute;left:0;right:0;top:0;z-index:5;padding:10px 12px 0;display:flex;flex-direction:column;gap:7px;pointer-events:none}
+.dxtopo>*{pointer-events:auto}
+.dxrow{display:flex;align-items:center;gap:8px}
+.dxtt{flex:1;min-width:0;font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:6px 12px;border-radius:999px;background:light-dark(rgba(255,255,255,.9),rgba(11,11,12,.82));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 3px 12px rgba(0,0,0,.08);justify-self:start;max-width:max-content}
+.dxplay{margin-left:auto;flex:none;font:inherit;font-size:.86rem;font-weight:700;border:0;border-radius:999px;padding:8px 14px;background:var(--forte);color:var(--forteon);box-shadow:0 6px 18px var(--glow);cursor:pointer}
+.dxst{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.dxst::-webkit-scrollbar{display:none}
+.dxst span{flex:none;display:flex;align-items:baseline;gap:3px;font-size:.78rem;color:var(--mut);padding:4px 10px;border-radius:999px;background:light-dark(rgba(255,255,255,.9),rgba(11,11,12,.82));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--bd)}
+.dxst b{display:inline-block;font-size:.95rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.dxst span.up b{animation:dxup .5s}
+@keyframes dxup{40%{transform:scale(1.35)}}
+.dxano{position:absolute;left:0;right:0;top:30%;z-index:4;text-align:center;pointer-events:none;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s}
+.dxano.vis{opacity:1;transform:none}
+.dxano b{display:block;font-size:clamp(2.6rem,13vw,4.6rem);font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--ink);text-shadow:0 2px 0 var(--bg),0 0 24px var(--bg),0 0 8px var(--bg)}
+.dxano small{display:inline-block;margin-top:8px;font-size:.92rem;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--bg);color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.dhx.play .exbaixo{transform:translateY(115%);opacity:0;pointer-events:none}
+.dhx.play .dxst span{border-color:var(--acc)}
+.dxcd .exph{border:0}
+.dxcd .exph span{left:4px;bottom:4px}
+.dxcd.dxnx .exph span{background:var(--acc2)}
+.dxcd .exbd{padding-right:0}
+.dxfl{display:flex;gap:4px;align-items:center;white-space:nowrap;overflow:hidden}
+.dxq{margin:2px 0 0;font-size:.8rem;font-style:italic;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dxav{align-self:center;font-size:.84rem;font-weight:700;margin-left:auto}
+.dxcd.dxadd{border-style:dashed;background:light-dark(rgba(255,255,255,.94),rgba(11,11,12,.9))}
+.dxadd .exph{display:grid;place-items:center;font-size:1.7rem;background:var(--tint)}
+.dxz0 .exbd small{line-height:1.35}
+.dxmais{display:block;margin:0 auto;font:inherit;font-size:.76rem;font-weight:600;color:var(--mut);border:0;background:none;padding:2px 10px 4px;cursor:pointer}
+.dhx .expt{padding:2px 0 0}
+.dhx.vazio .exbaixo{}
+[data-tab=diario].dxon #dh2,[data-tab=diario].dxon .dhd .lede,[data-tab=diario].dxon #dnext,[data-tab=diario].dxon #dstats{display:none}
+[data-tab=diario].dxon .band.top{padding-top:14px}
+.dmdet{margin:18px 0 6px}.dmdet>summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px}.dmdet>summary::-webkit-details-marker{display:none}
+.dmdet>summary h3::after{content:' ▾';color:var(--mut);font-size:.8em}.dmdet[open]>summary h3::after{content:' ▴'}
+.tc.dxfla{animation:dxfla 1.6s ease-out}
+@keyframes dxfla{0%,30%{box-shadow:0 0 0 4px var(--acc2)}}
+@media (min-width:760px){.dxtopo{padding:14px 24px 0}.dxano{top:34%}}
+@media (prefers-reduced-motion:reduce){.dxano,.dxc path{transition:none}.dxc path.nv,.dxst span.up b{animation:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1488,6 +1540,12 @@ html.trab,html.trab body{overflow:hidden}
 </section>
 </div>
 <div data-tab="diario" hidden>
+<div class="exh dhx" id="dhx" aria-label="O mapa das viagens de vocês">
+ <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="dxsea"/><g class="dxc"></g><g class="dxarcs"></g><g class="dxpins"></g><g class="dxlabs"></g><text class="dxveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
+ <div class="dxtopo"><div class="dxrow"><b class="dxtt">📔 <span>Nosso diário</span></b><button type="button" class="dxplay" data-dxplay>▶ A história</button></div><div class="dxst" aria-live="polite"></div></div>
+ <div class="dxano" aria-live="polite"></div>
+ <div class="exbaixo"><div class="extr dxtr" role="list"></div><div class="expt dxpt" aria-hidden="true"></div><button type="button" class="dxmais" data-dxmais>↓ Notas, passaporte e conquistas</button></div>
+</div>
 <section class="band top">
  <div class="wrap">
   <div class="dhd"><div><h2 id="dh2">Nosso diário</h2><p class="lede">As viagens que vocês já fizeram, de qualquer ano, com notas, lembranças e o mapa de onde já estiveram juntos. As viagens do plano entram aqui sozinhas quando acabam.</p></div><p class="dme" id="dme"></p></div>
@@ -1507,12 +1565,13 @@ html.trab,html.trab body{overflow:hidden}
    <p class="note" id="tfm" aria-live="polite"></p>
    <datalist id="tdl"></datalist><datalist id="cdl"></datalist>
   </details>
-  <h3 class="rth">Mapa</h3>
+  <details class="dmdet" id="dmdet"><summary><h3 class="rth">🗺️ Mapa detalhado</h3><span class="note">Marcar países que já conhecem ou querem conhecer</span></summary>
   <div class="dmbar"><div class="dmy" id="dmy" role="group" aria-label="Filtrar por ano"></div><button type="button" class="dmplay" id="dmplay">▶ Ver a evolução</button></div>
   <div class="dmapw"><div class="dmbox"><svg id="dmap" viewBox="0 18 960 446" role="img" aria-label="Mapa dos países visitados. Clique num país para ver as viagens."></svg>
    <div class="dmz"><button type="button" data-dz="1.6" aria-label="Aproximar">+</button><button type="button" data-dz="0.625" aria-label="Afastar">−</button><button type="button" data-dz="0" aria-label="Ver o mundo todo">⟲</button><button type="button" data-fs aria-label="Tela cheia" title="Tela cheia">⛶</button></div>
    <div class="dmtip" id="dmtip" hidden></div><div class="dpop" id="dpop" hidden></div></div>
-   <p class="dleg"><span><i class="pin"></i>Viagem (cor pela nota)</span><span><i class="on"></i>Fomos juntos</span><span><i class="bo"></i><span id="dlgB">Os dois já conhecem</span></span><span><i class="se"></i>Só <span id="dlgE"></span> conhece</span><span><i class="sk"></i>Só <span id="dlgK"></span> conhece</span><span><i class="wst">★</i>Queremos muito conhecer</span><span class="note">Clique num país · arraste e use a roda ou os dedos para dar zoom</span></p></div>
+   <p class="dleg"><span><i class="pin"></i>Viagem (cor pela nota)</span><span><i class="on"></i>Fomos juntos</span><span><i class="bo"></i><span id="dlgB">Os dois já conhecem</span></span><span><i class="se"></i>Só <span id="dlgE"></span> conhece</span><span><i class="sk"></i>Só <span id="dlgK"></span> conhece</span><span><i class="wst">★</i>Queremos muito conhecer</span><span class="note">Clique num país · arraste e use a roda ou os dedos para dar zoom</span></p>
+  </details></div>
   <h3 class="rth">Passaporte</h3><p class="note" id="dpassn"></p>
   <div class="dpass" id="dpass"></div>
   <h3 class="rth">⭐ Queremos muito conhecer</h3><p class="note">Esses lugares sobem no ranking da aba Destinos e nunca ficam escondidos pelo filtro de já conhecidos. Também dá para marcar clicando no país no mapa.</p>
@@ -3413,7 +3472,7 @@ function moreSheet(open){const sh=$('#tsheet'),b=$('.tmore');if(open===undefined
  sh.hidden=false;b.setAttribute('aria-expanded','true')}
 document.addEventListener('click',e=>{if(e.target.closest('.tmore')){moreSheet();return}if(!$('#tsheet').hidden&&(e.target.closest('[data-sheet]')||!e.target.closest('#tsheet')))moreSheet(false)});
 applyTabs();
-function show(t){if(!TABS.includes(t))t='ano';CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);if(t==='ano')try{renderAno()}catch(e){}if(t==='destinos')setTimeout(()=>{try{if(window.renderExh)window.renderExh()}catch(e){}},60);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);const ar=areaOf(t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===ar?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));{const m=document.querySelector('.tmore');if(m)m.classList.toggle('on',ar==='mais')}subnav(t)}
+function show(t){if(!TABS.includes(t))t='ano';CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);if(t==='ano')try{renderAno()}catch(e){}if(t==='destinos')setTimeout(()=>{try{if(window.renderExh)window.renderExh()}catch(e){}},60);if(t==='diario')setTimeout(()=>{try{if(window.renderDhx)window.renderDhx(1)}catch(e){}},60);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);const ar=areaOf(t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===ar?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));{const m=document.querySelector('.tmore');if(m)m.classList.toggle('on',ar==='mais')}subnav(t)}
 var SCR={},CURT=null,HIGN=false;try{history.scrollRestoration='manual'}catch(e){}
 function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0);if(t==='viagens')vgTab();if(t==='destinos')brCenter()}
 
@@ -3703,6 +3762,7 @@ function renderDiary(){
  $('#tdl').innerHTML=D.map(d=>`<option value="${esc(d[0])}">`).join('');
  if(typeof P2_ON!=='undefined'&&P2_ON){renderAch();renderWrapBtns()}
  document.querySelectorAll('#dlist [data-tph]').forEach(el=>photoFor(el.dataset.tph).then(u=>u&&setPh(el,u,500)));
+ if(CURT==='diario'&&window.renderDhx)try{window.renderDhx()}catch(e){console.error(e)}
 }
 const zOf=e=>{const el=e.target.closest('[data-z]');return el&&st.trips.find(z=>z.id===el.dataset.z)};
 const setR=(z,f)=>{z.r=z.r||{};z.r[me]=Object.assign({},z.r[me]);f(z.r[me]);save();renderDiary()};
@@ -3811,6 +3871,115 @@ $('#dmy').addEventListener('click',e=>{const b=e.target.closest('[data-dy]');if(
 let DMT=null;function dmStop(){clearInterval(DMT);DMT=null;$('#dmplay').textContent='▶ Ver a evolução'}
 $('#dmplay').addEventListener('click',()=>{if(DMT){dmStop();DYR=0;renderDiary();return}const ys=[...new Set(st.trips.map(z=>P(z.a).getFullYear()))].sort();if(ys.length<2)return;let i=0;DYR=ys[0];renderDiary();$('#dmplay').textContent='■ Parar';
  DMT=setInterval(()=>{i++;if(i>=ys.length){dmStop();DYR=0;renderDiary();return}DYR=ys[i];renderDiary()},1300)});
+
+// ---- Diário em tela cheia (redesign): o mapa pinta os países de cada viagem, as viagens viram capítulos num carrossel
+// e "Nossa história" conta tudo em ordem, ano a ano, com o avião desenhando cada ida.
+const DX={key:'',it:[],at:-1,run:0,cam:0,vb:[0,0,960,500],play:0,O:null};
+const dxQ=s=>document.querySelector('#dhx '+s),dxQQ=s=>[...document.querySelectorAll('#dhx '+s)],DXNS='http://www.w3.org/2000/svg';
+let DXP=null;
+const dxXY=p=>DXP([p.lon,p.lat]);
+const dxW=ms=>new Promise(r=>setTimeout(r,ms));
+function dxOrig(){try{const o=origRec(wOrig(dW()));if(o&&o.p&&o.p[2]!=null)return{nome:o.nome,lat:o.p[2],lon:o.p[3]}}catch(e){}return{nome:'Casa',lat:HOME[0],lon:HOME[1]}}
+function dxNext(){const t=TODAY();const r=Object.keys(YEARS).flatMap(y=>YEARS[y].WIN.filter(w=>(st.plans[y]||{})[w.id]).map(w=>{const p=st.plans[y][w.id],v=w.v[Math.min(p.v,w.v.length-1)];return{n:p.d,a:P(v[1]),w:w.n}})).concat((st.ex||[]).filter(x=>x.t&&x.a).map(x=>({n:x.t,a:P(x.a),w:''}))).filter(r=>r.a>=t).sort((a,b)=>a.a-b.a)[0];
+ if(!r)return null;const d=dest(r.n);return Object.assign(r,{dd:Math.round((r.a-t)/864e5),d,q:d?[d[2],d[3]]:null})}
+const dxPlayT=()=>NP()>1?'▶ Nossa história':'▶ Sua história';
+const dxEm=n=>n===0?'hoje':n===1?'amanhã':'em '+n+' dias';
+function dxAltura(){const box=document.getElementById('dhx');if(!box)return;const tb=document.querySelector('.topbar'),nav=document.querySelector('.topbar .tabs');
+ let h=innerHeight-(tb?tb.getBoundingClientRect().height:0);const r=nav&&nav.getBoundingClientRect();if(r&&r.height&&r.top>innerHeight/2)h-=innerHeight-r.top;
+ box.style.setProperty('--dxH',Math.max(440,Math.round(h))+'px')}
+addEventListener('resize',()=>{if(CURT==='diario')dxAltura()});
+function dxCam(pts,ms){const svg=dxQ('svg'),ps=pts.map(p=>Array.isArray(p)?p:dxXY(p)),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]);
+ const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),vis=DX.play?[.3,.86]:[.2,.66],fr=vis[1]-vis[0];
+ let w=Math.max(60,(x1-x0)*1.45),h=Math.max(40,(y1-y0)*1.3)/fr;const a=(svg.clientWidth||360)/(svg.clientHeight||500);if(w/h>a)h=w/a;else w=h*a;if(w>1400){w=1400;h=w/a}
+ const to=[(x0+x1)/2-w/2,(y0+y1)/2-h*((vis[0]+vis[1])/2),w,h],de=DX.vb.slice(),t0=performance.now(),tok=++DX.cam;
+ if(!ms||matchMedia('(prefers-reduced-motion: reduce)').matches){DX.vb=to;svg.setAttribute('viewBox',to.join(' '));dxEsc();return Promise.resolve()}
+ return new Promise(res=>{const f=t=>{if(tok!==DX.cam)return res();const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2;DX.vb=de.map((v,i)=>v+(to[i]-v)*e);svg.setAttribute('viewBox',DX.vb.join(' '));dxEsc();if(k<1)requestAnimationFrame(f);else res()};requestAnimationFrame(f)})}
+function dxEsc(){const u=DX.vb[2]/100;dxQQ('.dxpin').forEach(c=>c.setAttribute('r',u*(c.classList.contains('at')?1.5:.85)));dxQQ('.dxpin').forEach(c=>c.style.strokeWidth=u*.3);
+ const hm=dxQ('.dxhm');if(hm){const x=+hm.dataset.x,y=+hm.dataset.y,r=u*1.1;hm.setAttribute('x',x-r);hm.setAttribute('y',y-r);hm.setAttribute('width',2*r);hm.setAttribute('height',2*r);hm.style.strokeWidth=u*.3}
+ dxQQ('.dxlab').forEach(t=>{t.style.fontSize=u*3.6+'px';t.style.strokeWidth=u*.8+'px';t.setAttribute('x',+t.dataset.x+u*2.2);t.setAttribute('y',+t.dataset.y-u*1.6)});
+ const v=dxQ('.dxveh');if(v)v.style.fontSize=u*5.5+'px';dxQQ('.dxarc').forEach(p=>{p.style.strokeWidth=u*(p.classList.contains('vel')?.45:.7);if(p.classList.contains('fut')&&p.dataset.ok)p.style.strokeDasharray=`${u*1.4} ${u*1.6}`})}
+function dxCurve(a,b){const[x1,y1]=dxXY(a),[x2,y2]=dxXY(b),dx=x2-x1,dy=y2-y1;return`M${x1},${y1} Q${(x1+x2)/2-dy*.24},${(y1+y2)/2+dx*.24} ${x2},${y2}`}
+function dxSeg(a,b,cls){const p=document.createElementNS(DXNS,'path');p.setAttribute('d',dxCurve(a,b));p.setAttribute('class','dxarc'+(cls?' '+cls:''));dxQ('.dxarcs').appendChild(p);dxEsc();return p}
+function dxAnda(p,ic,ms,id){return new Promise(r=>{const L=p.getTotalLength(),v=dxQ('.dxveh');v.textContent=ic;p.style.strokeDasharray=L;p.style.strokeDashoffset=L;const t0=performance.now();
+ const f=t=>{if(id!==DX.run){v.textContent='';r();return}const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2,q=p.getPointAtLength(L*e);p.style.strokeDashoffset=L*(1-e);v.setAttribute('x',q.x);v.setAttribute('y',q.y);
+  if(k<1)requestAnimationFrame(f);else{v.textContent='';p.style.strokeDasharray='';p.style.strokeDashoffset=0;p.dataset.ok=1;dxEsc();r()}};requestAnimationFrame(f)})}
+function dxLab(p,t,sub){const[x,y]=dxXY(p),e=document.createElementNS(DXNS,'text');e.setAttribute('class','dxlab');e.dataset.x=x;e.dataset.y=y;e.innerHTML=esc(t)+(sub?` <tspan>${esc(sub)}</tspan>`:'');dxQ('.dxlabs').appendChild(e);dxEsc()}
+function dxPin(p,cls,zid){const[x,y]=dxXY(p),e=document.createElementNS(DXNS,'circle');e.setAttribute('cx',x);e.setAttribute('cy',y);e.setAttribute('class','dxpin'+(cls?' '+cls:''));if(zid)e.dataset.dxzid=zid;dxQ('.dxpins').appendChild(e);dxEsc();return e}
+function dxCasa(){const O=DX.O,[x,y]=dxXY(O),r=document.createElementNS(DXNS,'rect');r.setAttribute('class','dxhm');r.dataset.x=x;r.dataset.y=y;dxQ('.dxpins').appendChild(r);dxEsc()}
+const dxTrips=()=>st.trips.filter(z=>z.a&&z.b).slice().sort((a,b)=>P(a.a)-P(b.a));
+const dxPl=z=>tPl(z).filter(isC);
+function dxNums(T){const C=new Set(T.flatMap(dxPl)),K=new Set([...C].map(contOf).filter(Boolean));return[C.size,K.size,T.length,T.reduce((s,z)=>s+tDays(z),0)]}
+const DXL=[['país','países'],['continente','continentes'],['viagem','viagens'],['dia','dias']];
+function dxStats(n,anim,up){const el=dxQ('.dxst');if(!el.childElementCount)el.innerHTML=DXL.map(()=>'<span><b>0</b><i></i></span>').join('');
+ [...el.children].forEach((sp,i)=>{const b=sp.querySelector('b'),from=+b.textContent||0,to=n[i];sp.querySelector('i').textContent=' '+DXL[i][to===1?0:1];sp.querySelector('i').style.fontStyle='normal';
+  if(up&&to!==from){sp.classList.remove('up');void sp.offsetWidth;sp.classList.add('up')}
+  if(!anim||from===to){b.textContent=to;return}const t0=performance.now(),ms=900;const f=t=>{const k=Math.min(1,(t-t0)/ms);b.textContent=Math.round(from+(to-from)*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
+function dxPaint(T){const C=new Set(T.flatMap(dxPl)),S=new Set((st.seen||[]).map(pfix));dxQQ('.dxc path').forEach(p=>{const c=p.dataset.c;p.classList.toggle('on',C.has(c));p.classList.toggle('se',!C.has(c)&&S.has(c));p.classList.remove('nv')})}
+function dxPins(T){dxQ('.dxpins').innerHTML='';dxCasa();T.forEach(z=>{const q=tCoord(z);if(q)dxPin({lat:q[0],lon:q[1]},'',z.id)})}
+function dxCard(x,i,nz){const nos=NP()>1;
+ if(x.k==='nx'){const d=x.d;return`<article class="excd dxcd dxnx" data-dxi="${i}"><div class="exph${d?'':' noph'}"${d?` data-ph="${esc(d[0])}"`:''}><span>${dxEm(x.dd)}</span></div><div class="exbd"><span class="exn">✈️ Próximo capítulo</span><b>${esc(x.n)}</b><small>${esc(fmt(x.a))}${x.w?' · '+esc(x.w):''}</small><small>${x.dd>1?`Faltam ${x.dd} dias. Quando acabar, entra aqui sozinha.`:'Boa viagem! 🎒'}</small><div class="exbt"><button type="button" data-dxgo="viagens">Ver no plano</button></div></div></article>`}
+ if(x.k==='zero')return`<article class="excd dxcd dxz0" data-dxi="${i}"><div class="exbd"><span class="exn">Capítulo 1</span><b>${nos?'O mapa de vocês começa aqui':'Seu mapa começa aqui'}</b><small>Cada viagem pinta um país no mapa. Registr${nos?'em':'e'} as que já fiz${nos?'eram':'eu'}, de qualquer ano, e veja a história ganhar forma.</small></div></article>`;
+ if(x.k==='add')return`<article class="excd dxcd dxadd" data-dxi="${i}"><div class="exph" aria-hidden="true">✍️</div><div class="exbd"><span class="exn">Mais um capítulo</span><b>Registrar uma viagem</b><small>De qualquer ano. Ela entra no mapa, nos números e na história.</small><div class="exbt"><button type="button" class="exmt" data-dxadd>+ Registrar</button></div></div></article>`;
+ const z=x.z,d=z.d&&dest(z.d),y=P(z.a).getFullYear(),n=tDays(z),av=avg(z),pl=dxPl(z),nt=String(z.n||'').trim();
+ return`<article class="excd dxcd" data-dxi="${i}"><div class="exph${d?'':' noph'}"${d?` data-ph="${esc(d[0])}"`:''}><span>${y}</span></div><div class="exbd"><span class="exn">Capítulo ${x.c} de ${nz}</span><b>${esc(z.t)}</b><small>${fmtR(P(z.a),P(z.b))} · ${n} ${n>1?'dias':'dia'}</small>${pl.length?`<small class="dxfl">${pl.slice(0,2).map(c=>flag(c)+' '+esc(c)).join(' · ')}${pl.length>2?' +'+(pl.length-2):''}</small>`:''}${nt?`<p class="dxq">“${esc(nt.slice(0,90))}”</p>`:''}<div class="exbt"><button type="button" class="exmt" data-dxz="${esc(z.id)}">📖 Lembranças</button>${av!=null?`<span class="dxav">⭐ ${nf(av)}</span>`:`<button type="button" data-dxz="${esc(z.id)}" data-dxnota>Dar nota</button>`}</div></div></article>`}
+function renderDhx(force){const box=document.getElementById('dhx');if(!box)return;const tab=box.closest('[data-tab]');
+ if(!window.d3){box.hidden=true;tab.classList.remove('dxon');return}tab.classList.add('dxon');if(CURT!=='diario'||DX.play)return;dxAltura();
+ if(!DXP){DXP=d3.geoNaturalEarth1().scale(175).translate([480,250]);dxQ('.dxsea').setAttribute('d',MAP.sphere||'');dxQ('.dxc').innerHTML=CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}"></path>`).join('')}
+ try{dxQ('.dxtt span').textContent=GDOC&&GDOC.nome?'Diário · '+GDOC.nome:NP()>1?'Nosso diário':'Seu diário'}catch(e){}
+ const T=dxTrips(),nx=dxNext(),O=dxOrig();
+ const key=JSON.stringify([T.map(z=>[z.id,z.a,z.b,z.t,z.d,(z.c||[]).join(),avg(z),String(z.n||'').slice(0,90)]),nx&&[nx.n,+nx.a],O.nome,(st.seen||[]).length,document.documentElement.dataset.pal||'',NP()]);
+ if(key===DX.key&&!force)return;const novo=key!==DX.key;DX.key=key;DX.O=O;
+ const R=T.slice().reverse(),it=[];if(nx)it.push(Object.assign({k:'nx'},nx));R.forEach((z,j)=>{const q=tCoord(z);it.push({k:'z',z,q,c:T.length-j})});if(!T.length)it.push({k:'zero'});it.push({k:'add'});DX.it=it;
+ box.classList.toggle('vazio',!T.length);dxQ('.dxplay').textContent=dxPlayT();dxQ('.dxplay').hidden=T.filter(z=>tCoord(z)).length<1;
+ dxPaint(T);dxPins(T);dxQ('.dxarcs').innerHTML='';dxQ('.dxlabs').innerHTML='';
+ dxStats(dxNums(T),novo,0);
+ if(novo||force){dxQ('.dxtr').innerHTML=it.map((x,i)=>dxCard(x,i,T.length)).join('');dxQ('.dxpt').innerHTML=it.map(()=>'<i></i>').join('');try{photoObs()}catch(e){}
+  const i0=nx&&T.length?1:0;DX.at=-1;requestAnimationFrame(()=>{const tr=dxQ('.dxtr'),c=tr.children[i0];tr.scrollLeft=c&&i0?c.offsetLeft-(tr.clientWidth-c.offsetWidth)/2:0;dxAtiva(i0)})}
+ else{const i=DX.at;DX.at=-1;dxAtiva(Math.max(0,i))}}
+async function dxAtiva(i){if(i===DX.at||!DX.it[i]||DX.play)return;DX.at=i;const id=++DX.run,x=DX.it[i],O=DX.O;
+ dxQQ('.dxcd').forEach((e,k)=>e.classList.toggle('on',k===i));dxQQ('.dxpt i').forEach((e,k)=>e.classList.toggle('on',k===i));
+ dxQQ('.dxpin').forEach(c=>c.classList.remove('at'));dxQQ('.dxpin.fut').forEach(c=>c.remove());dxQ('.dxarcs').innerHTML='';dxQ('.dxlabs').innerHTML='';dxEsc();
+ const all=[O,...dxQQ('.dxpin').map(c=>[+c.getAttribute('cx'),+c.getAttribute('cy')])];
+ if(x.k==='z'&&x.q){const B={lat:x.q[0],lon:x.q[1]},km=gcd([O.lat,O.lon],x.q);await dxCam([O,B],700);if(id!==DX.run)return;
+  const pin=dxQ(`.dxpin[data-dxzid="${CSS.escape(x.z.id)}"]`);await dxAnda(dxSeg(O,B),km>550?'✈️':'🚗',900,id);if(id!==DX.run)return;if(pin){pin.classList.add('at');dxEsc()}dxLab(B,x.z.t,'· '+P(x.z.a).getFullYear());return}
+ if(x.k==='nx'&&x.q){const B={lat:x.q[0],lon:x.q[1]};await dxCam([O,B],700);if(id!==DX.run)return;await dxAnda(dxSeg(O,B,'fut'),'✈️',1000,id);if(id!==DX.run)return;dxPin(B,'fut at');dxLab(B,x.n,dxEm(x.dd));return}
+ if(all.length<2){const[cx,cy]=dxXY(O);await dxCam([[cx-70,cy-30],[cx+70,cy+30]],700);if(id===DX.run)dxLab(O,O.nome,'· casa');return}
+ await dxCam(all,800)}
+function dxAno(big,sub){const a=dxQ('.dxano');a.classList.remove('vis');void a.offsetWidth;a.innerHTML=`<b>${esc(big)}</b>${sub?`<small>${esc(sub)}</small>`:''}`;a.classList.add('vis')}
+async function dxPlay(){const box=document.getElementById('dhx'),btn=dxQ('.dxplay');
+ if(DX.play){dxFim();return}
+ const T=dxTrips().filter(z=>tCoord(z));if(!T.length)return;DX.play=1;const id=++DX.run,O=DX.O,nx=dxNext();box.classList.add('play');btn.textContent='■ Parar';
+ dxQQ('.dxc path').forEach(p=>p.classList.remove('on','nv'));dxQ('.dxpins').innerHTML='';dxQ('.dxarcs').innerHTML='';dxQ('.dxlabs').innerHTML='';dxCasa();dxStats([0,0,0,0],0,0);
+ dxAno('Era uma vez…',`saindo de ${O.nome}`);const[cx,cy]=dxXY(O);await dxCam([[cx-90,cy-40],[cx+90,cy+40]],900);await dxW(900);if(id!==DX.run)return;
+ const sp=Math.max(.4,Math.min(1,10/T.length)),feitas=[];let ano=0;
+ for(const z of T){const q=tCoord(z),B={lat:q[0],lon:q[1]},y=P(z.a).getFullYear(),km=gcd([O.lat,O.lon],q);
+  dxAno(y===ano?'':String(y),`${z.t} · ${tDays(z)} ${tDays(z)>1?'dias':'dia'}`);if(y!==ano)ano=y;
+  dxQQ('.dxarc').forEach(p=>p.classList.add('vel'));dxQ('.dxlabs').innerHTML='';
+  await dxCam([O,B,...feitas.slice(-2)],750*sp);if(id!==DX.run)return;
+  await dxAnda(dxSeg(O,B),km>550?'✈️':'🚗',950*sp,id);if(id!==DX.run)return;
+  feitas.push(B);dxPin(B,'at',z.id);dxLab(B,z.t);
+  dxPl(z).forEach(c=>{const p=dxQ(`.dxc path[data-c="${CSS.escape(c)}"]`);if(p&&!p.classList.contains('on'))p.classList.add('on','nv')});
+  dxStats(dxNums(T.slice(0,feitas.length)),1,1);if(navigator.vibrate)navigator.vibrate(8);
+  await dxW(650*sp);if(id!==DX.run)return;dxQQ('.dxpin.at').forEach(c=>c.classList.remove('at'));dxEsc()}
+ dxQ('.dxlabs').innerHTML='';dxQQ('.dxarc').forEach(p=>p.classList.remove('vel'));dxEsc();await dxCam([O,...feitas],1100);if(id!==DX.run)return;
+ const n=dxNums(T);dxAno(`${n[0]} ${n[0]===1?'país':'países'}`,`${n[2]} ${n[2]===1?'viagem':'viagens'} · ${n[3]} dias${nx?` · e a próxima é ${nx.n} ✈️`:' · e o próximo capítulo?'}`);
+ if(nx&&nx.q){const B={lat:nx.q[0],lon:nx.q[1]};await dxAnda(dxSeg(O,B,'fut'),'✈️',1100,id);if(id!==DX.run)return;dxPin(B,'fut at')}
+ await dxW(3200);if(id!==DX.run)return;dxFim()}
+function dxFim(){const box=document.getElementById('dhx');DX.play=0;DX.run++;box.classList.remove('play');dxQ('.dxano').classList.remove('vis');dxQ('.dxveh').textContent='';dxQ('.dxplay').textContent=dxPlayT();renderDhx(1)}
+window.renderDhx=renderDhx;
+{const box=document.getElementById('dhx');if(box){let tmo=0;
+ box.querySelector('.dxtr').addEventListener('scroll',e=>{clearTimeout(tmo);tmo=setTimeout(()=>{const tr=e.target,c=tr.scrollLeft+tr.clientWidth/2;let b=0,bd=1e9;tr.querySelectorAll('.dxcd').forEach((x,i)=>{const d=Math.abs(x.offsetLeft+x.offsetWidth/2-c);if(d<bd){bd=d;b=i}});dxAtiva(b)},90)},{passive:true});
+ const vaiA=i=>{const tr=dxQ('.dxtr'),c=tr.children[i];if(c)tr.scrollTo({left:c.offsetLeft-(tr.clientWidth-c.offsetWidth)/2,behavior:'smooth'});dxAtiva(i)};
+ box.addEventListener('click',e=>{const t=e.target;
+  if(t.closest('[data-dxplay]')){dxPlay();return}
+  if(DX.play){dxFim();return}
+  const pin=t.closest('.dxpin[data-dxzid]');if(pin){const i=DX.it.findIndex(x=>x.k==='z'&&x.z.id===pin.dataset.dxzid);if(i>=0)vaiA(i);return}
+  const z=t.closest('[data-dxz]');if(z){const id=z.dataset.dxz;DALL=true;dOpen.add(id);renderDiary();const el=document.querySelector(`#dlist [data-z="${CSS.escape(id)}"]`);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('dxfla');void el.offsetWidth;el.classList.add('dxfla');if(z.hasAttribute('data-dxnota')){const r=el.querySelector('.rt-me,.who-ask');if(r)setTimeout(()=>r.scrollIntoView({behavior:'smooth',block:'center'}),450)}}return}
+  if(t.closest('[data-dxadd]')){const f=document.getElementById('tfbox');f.open=true;f.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>{try{document.getElementById('tt').focus({preventScroll:true})}catch(x){}},500);return}
+  const g=t.closest('[data-dxgo]');if(g){go(g.dataset.dxgo);return}
+  if(t.closest('[data-dxmais]')){const b=box.nextElementSibling;if(b)b.scrollIntoView({behavior:'smooth',block:'start'});return}
+  const cd=t.closest('.dxcd');if(cd&&!t.closest('button')){vaiA(+cd.dataset.dxi)}});
+ const det=document.getElementById('dmdet');if(det)det.addEventListener('toggle',()=>{if(det.open)try{dmScale();dmFit(1)}catch(e){}})}}
 
 renderMe();var DIARY_ON=true;renderDiary();renderList();
 
