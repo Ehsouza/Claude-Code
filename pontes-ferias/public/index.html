@@ -412,6 +412,10 @@ button.stp{background:none;cursor:pointer;font-family:inherit}
 .tfn{grid-area:n;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:600;background:var(--tint);color:var(--acc)}
 .tfst li+li .tfn{position:relative}.tfst li+li .tfn::before{content:"";position:absolute;bottom:100%;left:50%;width:2px;height:14px;background:var(--bd)}
 .tfs{grid-area:i;height:44px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);padding:0 12px;font-size:16px;min-width:0}
+.tfst li{position:relative}
+.tfac{position:absolute;z-index:5;top:48px;left:38px;right:0;margin:0;padding:6px;list-style:none;background:var(--bg);border:1px solid var(--bd);border-radius:14px;box-shadow:0 14px 34px rgb(0 0 0/.35);display:grid;gap:2px;max-height:300px;overflow:auto}
+.tfac li{display:grid;grid-template-columns:24px auto 1fr;align-items:baseline;gap:8px;padding:10px;border-radius:10px;cursor:pointer;min-height:44px;align-content:center}
+.tfac li:hover,.tfac li.on{background:var(--tint)}.tfac b{font-weight:600}.tfac small{color:var(--mut);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tfc{grid-area:c;font-size:12.5px;color:var(--mut);min-height:0}.tfc em{font-style:normal;color:color-mix(in srgb,var(--mut) 70%,#e3a008)}
 .tfmv{grid-area:m;display:flex;gap:4px}.tfmv button,.tfcc button{border:1px solid var(--bd);background:transparent;color:var(--mut);border-radius:8px;width:32px;height:32px;cursor:pointer;font:inherit}
 .tfadd{justify-self:start;border:1px dashed var(--bd);background:transparent;color:var(--acc);border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer;margin-left:38px}
@@ -4279,17 +4283,38 @@ function tfAllC(){const o=[];TFS.forEach(v=>tfC(v).c.forEach(c=>{if(!o.includes(
 function tfChip(v){const r=tfC(v);return!String(v||'').trim()?'':r.c.length?r.c.map(c=>`${flag(c)} ${esc(c)}`).join(' · '):'<em>país? use “outro país” abaixo</em>'}
 function tfMap(){const C=tfAllC();$('#tfmap').innerHTML=C.length?`No mapa: ${C.map(c=>`<span class="tfcc">${flag(c)} ${esc(c)}${TFX.includes(c)?` <button type="button" data-tfxr="${esc(c)}" aria-label="Tirar ${esc(c)}">×</button>`:''}</span>`).join('')}`:'<span class="note">Os países aparecem aqui conforme vocês põem as paradas.</span>'}
 function tfRender(){const el=$('#tfst');if(!el)return;
- el.innerHTML=TFS.map((v,i)=>`<li><span class="tfn">${i+1}</span><input class="tfs" data-tfi="${i}" list="tdl" value="${esc(v)}" placeholder="${i?'Próxima cidade ou país':'Cidade ou país (ex.: Nice)'}" aria-label="Parada ${i+1}" autocomplete="off"><small class="tfc" data-tfc="${i}">${tfChip(v)}</small><span class="tfmv">${i?`<button type="button" data-tfup="${i}" aria-label="Subir">↑</button>`:''}${TFS.length>1?`<button type="button" data-tfrm="${i}" aria-label="Tirar parada">×</button>`:''}</span></li>`).join('');
+ el.innerHTML=TFS.map((v,i)=>`<li><span class="tfn">${i+1}</span><input class="tfs" data-tfi="${i}" value="${esc(v)}" placeholder="${i?'Próxima cidade ou país':'Cidade ou país (ex.: Nice)'}" aria-label="Parada ${i+1}" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false"><small class="tfc" data-tfc="${i}">${tfChip(v)}</small><span class="tfmv">${i?`<button type="button" data-tfup="${i}" aria-label="Subir">↑</button>`:''}${TFS.length>1?`<button type="button" data-tfrm="${i}" aria-label="Tirar parada">×</button>`:''}</span></li>`).join('');
  const sel=$('#tw'),v=sel.value||'dois',o=[['dois',TodosC()],...PEOPLE().map(p=>[p.id,'Só '+p.nome])];$('#tfwho').hidden=NP()<2;
  $('#twc').innerHTML=o.map(([k,l])=>`<button type="button" data-tfw="${esc(k)}" aria-pressed="${k===v}">${esc(l)}</button>`).join('');
  const pv=(st.viagens||[]).filter(x=>x&&x.stops&&x.stops.length),pu=$('#tfpull');pu.hidden=!pv.length;
  pu.innerHTML=pv.length?`<span>Puxar de um roteiro:</span>${pv.slice(0,6).map(x=>`<button type="button" data-tfpull="${esc(x.id)}">🧳 ${esc(x.nome||x.stops.map(z=>z.n).join(' → '))}</button>`).join('')}`:'';tfMap()}
+// busca das paradas: destinos do app (com apelidos em inglês) e países, sem precisar de acento; também lugares já usados no diário
+var TFA={i:-1,L:[],k:-1};
+function tfSug(q){const n=norm(q).trim();if(n.length<2)return[];const sc=x=>{const v=norm(x);return v===n?-1:v.startsWith(n)?0:v.split(/[^a-z0-9]+/).some(w=>w&&w.startsWith(n))?1:n.length>=3&&v.includes(n)?2:9};
+ const L=[],has=nm=>L.some(o=>o.nm===nm);
+ D.forEach(d=>{let x=sc(d[0]);const al=ALIAS[d[0]];if(al)x=Math.min(x,sc(al)+.5);if(x<9){const cs=ctry(d).map(cfix);L.push({nm:d[0],sub:cs.join(' · '),f:cs[0],s:x})}});
+ CT.forEach(c=>{const x=sc(c[0]);if(x<9&&!has(c[0]))L.push({nm:c[0],sub:'país',f:c[0],s:x-.3})});
+ Object.keys(ILHA).forEach(c=>{const x=sc(c);if(x<9&&!has(c))L.push({nm:c,sub:'ilha · '+ILHA[c],f:c,s:x})});
+ (st.trips||[]).flatMap(z=>Array.isArray(z.stops)?z.stops:[]).forEach(nm=>{const x=sc(nm);if(x<9&&!has(nm)){const r=tfC(nm);L.push({nm,sub:'já no diário'+(r.c.length?' · '+r.c.join(' · '):''),f:r.c[0]||'',s:x+.2})}});
+ return L.sort((a,b)=>a.s-b.s||a.nm.length-b.nm.length).slice(0,7)}
+function tfAcFecha(){document.querySelectorAll('#tfst .tfac').forEach(u=>u.remove());document.querySelectorAll('#tfst [aria-expanded=true]').forEach(x=>x.setAttribute('aria-expanded','false'));TFA={i:-1,L:[],k:-1}}
+function tfAc(inp){const i=+inp.dataset.tfi,L=tfSug(inp.value);tfAcFecha();if(!L.length)return;TFA={i,L,k:-1};const li=inp.closest('li'),u=document.createElement('ul');u.className='tfac';u.setAttribute('role','listbox');
+ u.innerHTML=L.map((o,j)=>`<li role="option" data-tfpk="${j}"><span class="tff">${o.f?flag(o.f):'📍'}</span><b>${esc(o.nm)}</b><small>${esc(o.sub)}</small></li>`).join('');li.appendChild(u);inp.setAttribute('aria-expanded','true')}
+function tfPick(j){const o=TFA.L[j],i=TFA.i;if(!o)return;TFS[i]=o.nm;tfAcFecha();if(i===TFS.length-1)TFS.push('');tfRender();const n=$(`#tfst [data-tfi="${i+1}"]`);if(n)n.focus()}
+$('#tfst').addEventListener('pointerdown',e=>{const o=e.target.closest('[data-tfpk]');if(o){e.preventDefault();tfPick(+o.dataset.tfpk)}});
+$('#tfst').addEventListener('focusout',()=>setTimeout(()=>{if(!document.activeElement||!document.activeElement.closest||!document.activeElement.closest('#tfst li'))tfAcFecha()},120));
+$('#tfbox').addEventListener('cancel',e=>{if(Date.now()-(window.__tfesc||0)<300)e.preventDefault()});// Esc fecha só a busca, não o painel
 function tfReset(){TFS=[''];TFX=[];$('#tt').value='';$('#ta').value='';$('#tb').value='';$('#tcn').value='';$('#tw').value='dois';tfRender()}
 function tfOpen(pre){const d=$('#tfbox');if(pre){TFS=pre.s&&pre.s.length?pre.s:[''];TFX=pre.x||[];if(pre.who){$('#tw').innerHTML=whoOpts(pre.who);$('#tw').value=pre.who}}tfRender();if(!d.open)d.showModal();setTimeout(()=>{try{const i=[...d.querySelectorAll('#tfst [data-tfi]')].find(x=>!x.value)||$('#ta');(TFS[0]&&!$('#ta').value?$('#ta'):i).focus()}catch(e){}},60)}
 document.addEventListener('click',e=>{if(e.target.closest('[data-tfopen]')){e.preventDefault();if(CURT!=='diario')go('diario');tfOpen();return}
  if(e.target.closest('[data-tfx]')||e.target.id==='tfbox')$('#tfbox').close()});
-$('#tf').addEventListener('input',e=>{const t=e.target;if(t.dataset.tfi!=null){TFS[+t.dataset.tfi]=t.value;const c=$(`#tfst [data-tfc="${t.dataset.tfi}"]`);if(c)c.innerHTML=tfChip(t.value);tfMap()}});
-$('#tf').addEventListener('keydown',e=>{const t=e.target;if(e.key==='Enter'&&t.dataset.tfi!=null){e.preventDefault();if(t.value.trim()&&+t.dataset.tfi===TFS.length-1){TFS.push('');tfRender()}const n=$(`#tfst [data-tfi="${+t.dataset.tfi+1}"]`);if(n)n.focus()}
+$('#tf').addEventListener('input',e=>{const t=e.target;if(t.dataset.tfi!=null){TFS[+t.dataset.tfi]=t.value;const c=$(`#tfst [data-tfc="${t.dataset.tfi}"]`);if(c)c.innerHTML=tfChip(t.value);tfMap();tfAc(t)}});
+$('#tf').addEventListener('keydown',e=>{const t=e.target;
+ if(t.dataset.tfi!=null&&TFA.L.length&&TFA.i===+t.dataset.tfi){const u=t.closest('li').querySelector('.tfac');
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();TFA.k=(TFA.k+(e.key==='ArrowDown'?1:-1)+TFA.L.length)%TFA.L.length;u.querySelectorAll('li').forEach((x,j)=>x.classList.toggle('on',j===TFA.k));return}
+  if(e.key==='Enter'&&TFA.k>=0){e.preventDefault();tfPick(TFA.k);return}
+  if(e.key==='Escape'){e.preventDefault();window.__tfesc=Date.now();tfAcFecha();return}}
+ if(e.key==='Enter'&&t.dataset.tfi!=null){tfAcFecha();e.preventDefault();if(t.value.trim()&&+t.dataset.tfi===TFS.length-1){TFS.push('');tfRender()}const n=$(`#tfst [data-tfi="${+t.dataset.tfi+1}"]`);if(n)n.focus()}
  if(e.key==='Enter'&&t.id==='tcn'){e.preventDefault();t.dispatchEvent(new Event('change'))}});
 $('#tcn').addEventListener('change',()=>{const v=cfix($('#tcn').value.trim());if(!v)return;if(!TFX.includes(v))TFX.push(v);$('#tcn').value='';tfMap();if(!CTN.has(v)&&!ILHA[v])toast(esc(v)+' não é um país que o mapa conhece, mas fica na viagem.')});
 $('#tf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D_=b.dataset;
