@@ -4853,6 +4853,12 @@ function vgW(){const q=VG.q,s=VG.step,body=[];
  $('#vgds').innerHTML=`<div class="vghd"><div class="vgpr">${VG_STEPS.map((n,i)=>`<span class="${i<s?'ok':i===s?'on':''}">${n}</span>`).join('')}</div><button type="button" class="vgx" data-vgclose aria-label="Fechar">✕</button></div>
  <div class="vgbd">${body.join('')}<p class="vger" id="vger" role="alert"></p></div>
  <div class="vgft"><button type="button" class="vgb2" data-vgprev ${s?'':'hidden'}>Voltar</button><button type="button" class="vgb1" data-vgnext>${s===3?(VG.id?'Refazer viagem':'Montar viagem'):'Próximo'}</button></div>`}
+// do Explorar: a ideia montada (paradas, noites e datas da ponte) vira uma viagem já pronta para ajustar
+function vgDeMonta(){const w=dW(),s=stats(w.v[vi(w)]),ps=(EX.stops||[]).filter(p=>vgD(p.nome));if(!ps.length){vgNew('ponte');return}
+ const nt=EX.nt||[],paises=[...new Set(ps.flatMap(p=>ctry(vgD(p.nome))))];
+ const v={id:tid(),q:{modo:'datas',a:key(s.a),b:key(s.b),meses:[],dias:7,paises,surp:false,intent:ps.length>1?'varios':'um',obj:'tudo',ritmo:'medio',incKnown:false,orig:wOrig(w)},stops:ps.map((p,j)=>({n:p.nome,noites:Math.max(1,nt[j]||1)})),skip:[],skipC:[]};
+ v.nome=ps.map(p=>p.nome).join(', ').replace(/, ([^,]*)$/,' e $1');vgSave(v);VGC=v.id;VGALT=null;VGADD=false;VGCAND=null;go('viagens');vgTab();scrollTo(0,0);toast('Viagem montada a partir da ideia. Troquem paradas e noites à vontade.')}
+document.addEventListener('click',e=>{if(e.target.closest('[data-exajusta]')){e.preventDefault();vgDeMonta()}});
 function vgFinish(){const q=VG.q;const dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean));
  // o que foi tocado no passo 4 vai para st.known; o que veio pré-marcado do diário também
  let v=VG.id&&vgGet(VG.id);v=v?JSON.parse(JSON.stringify(v)):{id:tid(),stops:[]};v.q=JSON.parse(JSON.stringify(q));v.skip=[];v.skipC=[];
@@ -5161,10 +5167,10 @@ function exVizinhas(stops,m){const a=stops[stops.length-1],us=new Set(stops.map(
 async function exMonta(i,xo){const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=xo||EX.it[i],m=s.mid.getMonth();if(!x)return;exMundo(0,1);
  const stops=[{nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3],d:x.d}],n=s.off>=14?4:s.off>=9?3:s.off>=5?2:1;while(stops.length<n){const v=exVizinhas(stops,m);if(!v.length)break;stops.push(v[0])}
  EX.mode=1;EX.stops=stops;const box=document.getElementById('exh');box.classList.add('monta');exQ('svg').classList.remove('foco');const id=++EX.run;
- const tot=s.off-1,nt=stops.map((p,j)=>Math.floor(tot/stops.length)+(j<tot%stops.length?1:0)),seq=[O,...stops,O];
+ const tot=s.off-1,nt=stops.map((p,j)=>Math.floor(tot/stops.length)+(j<tot%stops.length?1:0)),seq=[O,...stops,O];EX.nt=nt;
  const r=exQ('.exrota');r.hidden=false;const on=inPlanQ(w.id,k,x.d[0]);if(EX.guia)exGuia(3);
  r.innerHTML=`<span class="exk">🧳 Montar · ${s.off} dias · ${esc(w.n)}</span><h3>${esc(stops.map(p=>p.nome).join(', ').replace(/, ([^,]*)$/,' e $1'))}</h3><div class="extrs"></div>
-  <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exp="${esc(x.d[0])}">${on?'✓ No plano':'Pôr no plano'}</button><button type="button" class="exmt" data-vgnew="ponte">Ajustar paradas e noites</button></div><button type="button" class="exvolta" data-exvolta>← Outras ideias</button>`;
+  <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exp="${esc(x.d[0])}">${on?'✓ No plano':'Pôr no plano'}</button><button type="button" class="exmt" data-exajusta>Ajustar paradas e noites</button></div><button type="button" class="exvolta" data-exvolta>← Outras ideias</button>`;
  exLimpa(O);let H=0;for(let j=0;j<seq.length-1;j++){if(id!==EX.run)return;const a=seq[j],b=seq[j+1],hp=exHop(a,b);if(hp.m==='voo'&&(j===0||j===seq.length-2&&stops.length===1))hp.h=x.h;await exCam([a,b],600);if(id!==EX.run)return;
   r.querySelector('.extrs').insertAdjacentHTML('beforeend',`<div class="extrr"><span>${hp.ic}</span>${esc(a.nome)} → ${esc(b.nome)}<small>${hp.m} · ${hrs(hp.h)} h</small></div>`+(j<stops.length?`<div class="extrr st"><span>●</span>${esc(b.nome)} · ${nt[j]} ${nt[j]===1?'noite':'noites'}</div>`:''));
   await exAnda(exSeg(a,b,hp),hp.ic,Math.min(1600,650+hp.km/3),id);if(id!==EX.run)return;H+=hp.h;if(j<stops.length){exDot(b,'expin');exLab(b,b.nome,nt[j]+(nt[j]===1?' noite':' noites'));if(navigator.vibrate)navigator.vibrate(8)}}
