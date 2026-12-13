@@ -1553,6 +1553,22 @@ html.trab,html.trab body{overflow:hidden}
 .pctd2,.pcmx{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--pc-todos)}
 .ddcapa{position:absolute;right:12px;bottom:12px;z-index:2;border:0;border-radius:999px;padding:7px 13px;font:600 13px/1 inherit;font-family:inherit;background:rgb(0 0 0/.55);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);cursor:pointer}
 .ddcapa:disabled{background:color-mix(in srgb,var(--acc) 75%,#000);cursor:default}
+.anl:not(.sg) .apsg{display:none}
+.anl:not(.sg) .apr:not(.pl) .apx:has(.apsg){display:none}
+.ansg{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0 4px}
+.ansg span{font-size:14px;color:var(--mut)}
+.ansgb{border:0;border-radius:999px;padding:10px 18px;font:600 15px/1 inherit;font-family:inherit;cursor:pointer;color:#fff;background:linear-gradient(120deg,#8a5cf6,#e0568f,#f29a4a,#8a5cf6);background-size:250% 100%;box-shadow:0 4px 18px rgb(138 92 246/.3);transition:transform .15s,background-position .6s}
+.ansgb:hover{background-position:100% 0;transform:translateY(-1px)}
+.ansgb:active{transform:scale(.96)}
+.ansgb[aria-pressed=true]{background:var(--pan);color:var(--ink);box-shadow:none;border:1px solid var(--bd)}
+.ansgb.pop{animation:sgpop .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes sgpop{0%{transform:scale(.85)}60%{transform:scale(1.08)}100%{transform:scale(1)}}
+.anl.sgin .apsg{animation:sgin .55s cubic-bezier(.2,.9,.3,1.15) both;animation-delay:calc(var(--i,0)*90ms)}
+.anl.sgin .apsg b{animation:sgin .5s ease both;animation-delay:calc(var(--i,0)*90ms + 150ms)}
+.anl.sgin .apsg b:nth-of-type(2){animation-delay:calc(var(--i,0)*90ms + 230ms)}
+.anl.sgin .apsg b:nth-of-type(3){animation-delay:calc(var(--i,0)*90ms + 310ms)}
+@keyframes sgin{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.anl.sgin .apsg,.anl.sgin .apsg b,.ansgb.pop{animation:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -3724,7 +3740,9 @@ function areaOf(t){return Object.keys(AREA).find(a=>AREA[a].includes(t))||'ano'}
 function subnav(t){const l=t==='destinos'?['destinos']:AREA[areaOf(t)],n=document.getElementById('subnav');if(!n)return;n.hidden=l.length<2;n.innerHTML=l.length<2?'':`<div class="snin">${l.map(x=>`<a href="#${x}" data-go="${x}"${x===t?' aria-current="page"':''}>${SUBN[x]}</a>`).join('')}</div>`}
 const apRank=(w,v)=>withO(wOrig(w),()=>rank(w,v));
 const apDias=n=>n+(n===1?' dia':' dias');
-function renderAno(){const box=document.getElementById('ano');if(!box)return;
+// visão focada: só as pontes; "Surpreenda" mostra os destinos sugeridos
+let ANSG=false;
+function renderAno(){const box=document.getElementById('ano');if(!box)return;let sgi=0;
  const t0=new Date();t0.setHours(0,0,0,0);
  const yA=new Date(Y,0,1),yB=new Date(Y+1,0,1),sp=yB-yA,pc=d=>Math.max(0,Math.min(100,(d-yA)/sp*100));
  const recs=RECY();
@@ -3742,9 +3760,11 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;
   <div class="apd"><b>${x.s.a.getDate()}</b><span>${MES[x.s.a.getMonth()]}</span></div>
   <div class="apm"><h3>${esc(x.w.n)}</h3><p class="apv">${esc(x.v[0])} · ${fmt(x.s.a)} → ${fmt(x.s.b)}</p>
   <p class="apk"><span>🏖️ ${x.s.off} dias livres</span><span class="k2">${x.s.vac?'🗓️ '+apDias(x.s.vac)+' de férias':'🎉 sem gastar férias'}</span>${x.cs.length?'<span class="k3">⚠️ choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">✨ ${esc(x.rec.t)}</span>`:''}</p></div>
-  <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>✈️ No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':`<div class="apsg"><span>🧭 Melhores destinos agora</span>${sg.map(o=>`<b><span class="apn"><i class="apth" data-ph="${esc(D[o.i][0])}"></i>${esc(D[o.i][0])}</span><em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
+  <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>✈️ No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':`<div class="apsg" style="--i:${sgi++}"><span>🧭 Melhores destinos agora</span>${sg.map(o=>`<b><span class="apn"><i class="apth" data-ph="${esc(D[o.i][0])}"></i>${esc(D[o.i][0])}</span><em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
  </article>`};
- h+='<section class="anl" aria-label="Pontes do ano">';let lm=-1;
+ const nSg=fu.filter(x=>!x.pl).length;
+ if(nSg)h+=`<div class="ansg"><button type="button" class="ansgb" data-ansg aria-pressed="${ANSG}">${ANSG?'🎯 Só as pontes':'✨ Surpreenda'}</button><span>${ANSG?'Voltar para a visão focada':`Ideias de destino para ${nSg===1?'a ponte sem plano':'as '+nSg+' pontes sem plano'}`}</span></div>`;
+ h+=`<section class="anl${ANSG?' sg':''}" aria-label="Pontes do ano">`;let lm=-1;
  fu.forEach(x=>{const m=x.s.a.getMonth();if(m!==lm){h+=`<h2 class="anm">${x.s.a.toLocaleDateString('pt-BR',{month:'long'})}</h2>`;lm=m}h+=row(x)});
  if(!fu.length)h+=`<p class="ane">As pontes de ${Y} já passaram. Troquem o ano lá em cima para planejar o próximo.</p>`;
  if(pa.length)h+=`<details class="anp"><summary>Já passaram (${pa.length})</summary>${pa.map(row).join('')}</details>`;
@@ -3764,6 +3784,9 @@ function fillPonte(){const w=win(st.w),k=vi(w),v=w.v[k],s=stats(v),pl=st.plan[w.
  <div class="pnf"><a href="#destinos" data-go="destinos" data-apclose>Ver todos os destinos</a><button type="button" data-vgnew="ponte">Montar viagem com várias paradas</button><a href="#pontes" data-go="pontes" data-apclose>Ver no calendário</a></div>`;
  try{photoObs()}catch(e){}}
 document.addEventListener('click',e=>{const T=e.target;
+ const sb=T.closest('[data-ansg]');if(sb){ANSG=!ANSG;const l=document.querySelector('#ano .anl');if(l){l.classList.remove('sg','sgin');if(ANSG){void l.offsetWidth;l.classList.add('sg','sgin')}}
+  sb.setAttribute('aria-pressed',ANSG);sb.textContent=ANSG?'🎯 Só as pontes':'✨ Surpreenda';const t=sb.nextElementSibling;if(t)t.textContent=ANSG?'Voltar para a visão focada':t.dataset.o||t.textContent;
+  if(ANSG){if(t&&!t.dataset.o)t.dataset.o=t.textContent;sb.classList.remove('pop');void sb.offsetWidth;sb.classList.add('pop');try{photoObs()}catch(e){}}return}
  const g=T.closest('[data-apgo]');if(g){const el=document.getElementById('ap-'+g.dataset.apgo);if(el){const dt=el.closest('details');if(dt)dt.open=true;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1400)}return}
  const v=T.closest('[data-apv]');if(v){st.v[st.w]=+v.dataset.apv;save();render();fillPonte();return}
  const d=T.closest('[data-apd]');if(d){openDest(d.dataset.apd);return}
