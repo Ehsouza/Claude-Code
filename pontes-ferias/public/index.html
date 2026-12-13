@@ -1488,6 +1488,13 @@ html.trab,html.trab body{overflow:hidden}
 /* interface em monitor grande: zoom só nos controles; mapa fica sem zoom */
 .topbar,#exh>:not(.exmap),.dhx>:not(.exmap){zoom:var(--uiz,1)}
 @media (min-width:1600px){#exh .exbusca{flex:0 1 560px}.topbar .in,.tabs{padding-left:40px;padding-right:40px}}
+/* desktop: tudo do lado esquerdo */
+@media (min-width:760px){
+ .expsheet{left:24px;right:auto;bottom:auto;overflow:auto}
+ .exrota{left:24px;right:auto}
+ .exmini{left:24px;right:auto;margin:0}
+ .dhx .dxsheet.dpop{left:16px!important;right:auto!important}.dhx.ficha .dxctl{right:10px}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -4792,9 +4799,12 @@ const exOpts=(a,cur,attr)=>a.map(o=>`<button type="button" ${attr}="${o[0]}" ari
 function exRaio(abre){if(!abre)return exFolha(0);const f=st.fh||'',au=EX.auto||9;
  exFolha('raio',`<b>✈️ Até onde a gente busca?</b><small>O círculo no mapa é o raio de busca: só entram ideias até esse tempo de voo.</small>`+exOpts([['',`Automático · ${hrs(au)} h`,`pelos ${EX.off||''} dias da ponte`],['3','até 3 h','bate e volta, fim de semana'],['5','até 5 h','vizinhança'],['8','até 8 h','outro continente perto'],['13','até 13 h','longe, mas dá'],['30','Qualquer distância','o mundo todo']],f,'data-exrv'))}
 function exFiltro(k){if(k==='raio')return exRaio(exQ('.exraio').dataset.k!=='raio'||exQ('.exraio').hidden);
- if(k==='dias'){exFolha(0);exQ('.expsheet').hidden=false;try{brCenter()}catch(e){}return}
+ if(k==='dias'){exFolha(0);return exPonAbre()}
  if(k==='estilo')return exFolha('estilo',`<b>Que tipo de viagem?</b><small>As ideias e o mapa seguem o estilo.</small><div class="exgr">`+exOpts(VIBES.map(([v,l])=>[v,`${EXVI[v]||''} ${esc(l)}`]),st.vibe||'tudo','data-exvv')+'</div>');
  if(k==='preco')return exFolha('preco',`<b>💶 Quanto no voo?</b><small>Por pessoa, ida e volta, estimado.</small><div class="exgr">`+exOpts([['','qualquer'],['100','até €100'],['200','até €200'],['400','até €400'],['800','até €800']],st.fp||'','data-expv')+'</div>')}
+// a folha da ponte (datas) abre à esquerda, sob os filtros, no desktop; no celular segue subindo de baixo
+function exPonAbre(){const sh=exQ('.expsheet');sh.hidden=false;if(innerWidth>=760){const box=document.getElementById('exh').getBoundingClientRect(),b=exQ('.exflt').getBoundingClientRect(),top=b.bottom-box.top+8;
+ sh.style.top=top/UIZ+'px';sh.style.maxHeight=Math.max(220,box.height-top-16)/UIZ+'px'}else{sh.style.top='';sh.style.maxHeight=''}try{brCenter()}catch(e){}}
 function exRaioSet(v){st.fh=v;const d=$('#dfh');if(d)d.value=v;exFolha(0);save();render();try{renderExh()}catch(e){}}
 function exVibeSet(v){VMSG='';st.vibe=v;st.sel=null;exFolha(0);save();render();try{renderExh()}catch(e){}}
 function exPrecoSet(v){st.fp=v;const d=$('#dfp');if(d)d.value=v;exFolha(0);save();render();try{renderList()}catch(e){}try{renderExh()}catch(e){}}
@@ -4840,7 +4850,7 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
   if((b=t.closest('[data-exti]'))){exPaisFim();exToca(+b.dataset.exti);return}
   if((b=t.closest('[data-exw]'))){togMyWant(b.dataset.exw);exPaisCard(b.dataset.exw);return}
   if(t.closest('[data-exminix]')){exPaisFim();const sp=exQ('.exmini').classList.contains('exsurp')&&EX.surpM;exQ('.exmini').hidden=true;EX.surpM=0;if(sp)exMundo(0);return}
-  if(t.closest('[data-expon]')){exQ('.expsheet').hidden=false;try{brCenter()}catch(e){}return}
+  if(t.closest('[data-expon]')){exFolha(0);return exPonAbre()}
   if(t.closest('[data-exponx]')){exQ('.expsheet').hidden=true;return}
   if(t.closest('[data-exsurp]')){exQ('.expsheet').hidden=true;return exSurpresa()}
   if((b=t.closest('[data-exsp]'))&&EX.sx){const o=EX.sx,on=!inPlanQ(o.w,o.v,o.d);togglePlan(o.w,o.v,o.d);b.classList.toggle('on',on);b.textContent=on?'✓ No plano':'Pôr no plano';if(on)exFesta(b);return}
