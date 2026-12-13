@@ -180,3 +180,9 @@ O que a versão publicada não tem:
 - a permissão para o dono apagar o mapa de quem saiu.
 
 O app novo funciona com as duas versões. Publicar as regras do repositório, com os e-mails reais, é decisão do Edu (ponto de aprovação 1).
+
+**13/12/2026: regras novas publicadas.** O Edu aprovou e publicou as regras do repositório, com os e-mails reais em `legado()`. Conferido no site do redesign: o "Nós dois" abre com "✓ Tudo salvo na nuvem". As regras antigas ficaram guardadas com o Edu.
+
+### Passo 3: ensaio
+
+O Edu entrou no site do redesign e os dados do "Nós dois" apareceram.
