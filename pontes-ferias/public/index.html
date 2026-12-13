@@ -4276,7 +4276,7 @@ $('#dlist').addEventListener('change',e=>{const z=zOf(e);if(!z)return;const t=e.
 $('#dlist').addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.dataset.addck===undefined)return;e.preventDefault();const z=zOf(e),v=e.target.value.trim();if(!z||!v)return;z.xi=[...(z.xi||[]),v];z.done=[...(z.done||[]),v];save();renderDiary();const el=document.querySelector(`[data-z="${z.id}"] [data-addck]`);if(el)el.focus()});
 // registrar uma viagem: paradas em sequência (cidade ou país), o país de cada uma sai sozinho
 var TFS=[''],TFX=[];
-function tfC(v){v=String(v||'').trim();if(!v)return{c:[],d:null};const f=cfix(v);if(CTN.has(f)||ILHA[f])return{c:[f],d:dest(v)?v:null};const d=guessD(v);if(!d)return{c:[],d:null};const cs=ctry(dest(d)).map(cfix);
+function tfC(v){v=String(v||'').trim();if(!v)return{c:[],d:null};const f=cfix(v);if(CTN.has(f)||ILHA[f])return{c:[f],d:dest(v)?v:null};{const o=tfParts().get(norm(v));if(o)return{c:[o.c],d:o.d}}const d=guessD(v);if(!d)return{c:[],d:null};const cs=ctry(dest(d)).map(cfix);
  // destino com vários países (ex.: “Nice e Mônaco”): quem escreveu só “Nice” fica com o primeiro
  return{c:norm(d)===norm(v)?cs:cs.slice(0,1),d}}
 function tfAllC(){const o=[];TFS.forEach(v=>tfC(v).c.forEach(c=>{if(!o.includes(c))o.push(c)}));TFX.forEach(c=>{if(!o.includes(c))o.push(c)});return o}
@@ -4289,10 +4289,16 @@ function tfRender(){const el=$('#tfst');if(!el)return;
  const pv=(st.viagens||[]).filter(x=>x&&x.stops&&x.stops.length),pu=$('#tfpull');pu.hidden=!pv.length;
  pu.innerHTML=pv.length?`<span>Puxar de um roteiro:</span>${pv.slice(0,6).map(x=>`<button type="button" data-tfpull="${esc(x.id)}">🧳 ${esc(x.nome||x.stops.map(z=>z.n).join(' → '))}</button>`).join('')}`:'';tfMap()}
 // busca das paradas: destinos do app (com apelidos em inglês) e países, sem precisar de acento; também lugares já usados no diário
-var TFA={i:-1,L:[],k:-1};
+var TFA={i:-1,L:[],k:-1},TFP=null;
+// destinos que juntam lugares (“Nice e Mônaco”, “Val d'Isère, Tignes e La Rosière”) viram uma entrada por lugar, cada um com o seu país
+function tfParts(){if(TFP)return TFP;TFP=new Map();TFP.split=new Set();D.forEach(d=>{if(CTN.has(cfix(d[0])))return;const ps=d[0].split(/, | e /).map(x=>x.trim()).filter(Boolean);
+ if(ps.length<2||ps.some(x=>!/^[A-ZÀ-ÝÁÉÍÓÚ]/.test(x)))return;const cs=ctry(d).map(cfix);TFP.split.add(d[0]);
+ ps.forEach((x,i)=>{const k=norm(x);if(!TFP.has(k))TFP.set(k,{nm:x,c:cs.length===ps.length?cs[i]:cs[0],d:d[0]})})});return TFP}
 function tfSug(q){const n=norm(q).trim();if(n.length<2)return[];const sc=x=>{const v=norm(x);return v===n?-1:v.startsWith(n)?0:v.split(/[^a-z0-9]+/).some(w=>w&&w.startsWith(n))?1:n.length>=3&&v.includes(n)?2:9};
  const L=[],has=nm=>L.some(o=>o.nm===nm);
- D.forEach(d=>{let x=sc(d[0]);const al=ALIAS[d[0]];if(al)x=Math.min(x,sc(al)+.5);if(x<9){const cs=ctry(d).map(cfix);L.push({nm:d[0],sub:cs.join(' · '),f:cs[0],s:x})}});
+ const P_=tfParts();
+ D.forEach(d=>{if(P_.split.has(d[0]))return;let x=sc(d[0]);const al=ALIAS[d[0]];if(al){const y=sc(al);if(y<=1)x=Math.min(x,y+.5)}if(x<9){const cs=ctry(d).map(cfix);L.push({nm:d[0],sub:cs.join(' · '),f:cs[0],s:x})}});
+ P_.forEach(o=>{const x=sc(o.nm);if(x<9&&!has(o.nm))L.push({nm:o.nm,sub:o.c,f:o.c,s:x})});
  CT.forEach(c=>{const x=sc(c[0]);if(x<9&&!has(c[0]))L.push({nm:c[0],sub:'país',f:c[0],s:x-.3})});
  Object.keys(ILHA).forEach(c=>{const x=sc(c);if(x<9&&!has(c))L.push({nm:c,sub:'ilha · '+ILHA[c],f:c,s:x})});
  (st.trips||[]).flatMap(z=>Array.isArray(z.stops)?z.stops:[]).forEach(nm=>{const x=sc(nm);if(x<9&&!has(nm)){const r=tfC(nm);L.push({nm,sub:'já no diário'+(r.c.length?' · '+r.c.join(' · '):''),f:r.c[0]||'',s:x+.2})}});
