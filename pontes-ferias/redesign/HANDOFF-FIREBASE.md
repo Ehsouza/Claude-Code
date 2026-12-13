@@ -35,7 +35,7 @@ Comece pelo passo 1 (cópias de segurança): me diga o que eu e a Chiara precisa
 
 | Quem | O quê |
 |---|---|
-| Eduardo e Chiara | Baixam as cópias de segurança no app (Mais → Cópia de segurança), fazem o ensaio no link do redesign, aprovam o PR e o merge, conferem nos celulares |
+| Eduardo e Chiara | Baixam as cópias de segurança no app (aba Grupos → Sua conta → Baixar cópia), fazem o ensaio no link do redesign, aprovam o PR e o merge, conferem nos celulares |
 | Chat "Firebase deployment" | Confere as regras publicadas, roda o checar-copia.js, abre o PR, acompanha o deploy, conduz o rollback se precisar |
 | Este chat (redesign) | Corrige o que aparecer no ensaio ou depois do merge, no branch do redesign |
 

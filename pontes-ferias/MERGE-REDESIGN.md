@@ -67,7 +67,7 @@ As regras não mudaram entre o teste e o redesign (`pontes-ferias/firestore.rule
 
 Faça antes de qualquer outra coisa.
 
-**a. No app**, pelo site de teste, com o grupo aberto: **Mais → Cópia de segurança**. O app baixa `bora-copia-AAAA-MM-DD.json` com o estado do grupo e o mapa pessoal de quem baixou. Façam uma por grupo e por pessoa, porque o mapa pessoal é de cada conta.
+**a. No app**, pelo site de teste, na aba **Grupos**, com o grupo aberto: **Sua conta → Baixar cópia**. O app baixa `bora-copia-AAAA-MM-DD.json` com o estado do grupo e o mapa pessoal de quem baixou. Façam uma por grupo e por pessoa, porque o mapa pessoal é de cada conta.
 
 **b. Do Firestore inteiro**, se houver um bucket do Cloud Storage disponível:
 
@@ -130,7 +130,7 @@ Nos dois celulares e no computador:
 ### 6. Se algo der errado
 
 - **Código:** no console do Firebase, em **Hosting → live → Histórico**, volte para a versão anotada no passo 2 (Rollback). Pela linha de comando, `firebase hosting:clone pontes-ferias:<versão-anterior> pontes-ferias:live` faz o mesmo. Os dados não mudam com isso.
-- **Dados:** restaure pelo app, em **Mais → Restaurar cópia**, com o arquivo do passo 1. Para o banco inteiro, use `gcloud firestore import` com o export do passo 1b.
+- **Dados:** restaure pelo app, na aba **Grupos → Sua conta → Restaurar cópia**, com o arquivo do passo 1. Para o banco inteiro, use `gcloud firestore import` com o export do passo 1b.
 - Voltar o código não desfaz edições feitas no ar. Por isso o passo 1 vem antes de tudo.
 
 ## Depois do merge
