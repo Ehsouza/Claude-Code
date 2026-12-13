@@ -1525,6 +1525,32 @@ html.trab,html.trab body{overflow:hidden}
 .calp button small{color:var(--mut);font-size:.72rem;white-space:nowrap}
 .calp button[aria-pressed=true]{background:var(--tint,var(--pan))}.calp button:hover{background:var(--pan)}
 @media (min-width:760px){.expsheet{width:360px}}
+.apn{display:inline-flex;align-items:center;gap:8px;min-width:0}
+.apth{flex:none;display:inline-block;width:24px;height:24px;border-radius:7px;background:var(--pan) center/cover no-repeat;box-shadow:0 0 0 1px var(--bd);position:relative;overflow:hidden}
+.apth.noph{display:none!important}.apth.noph::after{content:none!important}
+.pdn{display:inline-flex;align-items:center;gap:10px}.pth{width:34px;height:34px;border-radius:9px}
+.tabs>[data-go]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+.tdragging{touch-action:none}
+:root{--pc-todos:light-dark(#c4a8ef,#6f56a8);--pc-azul:light-dark(#a5d2f7,#3f78a8);--pc-rosa:light-dark(#f7b8cf,#a5506f);--pc-verde:light-dark(#a8dfb2,#3d8a55);--pc-laranja:light-dark(#fcc89b,#b06a2c);--pc-turquesa:light-dark(#9fe3dc,#2f8a83);--pc-amarelo:light-dark(#f5df86,#9a8424);--pc-vermelho:light-dark(#f4a6a6,#a84646);--pc-marrom:light-dark(#d8c0a6,#7a5a3e)}
+.pcnm{display:inline-flex;align-items:center;gap:8px}
+.pcbtn{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--bg);box-shadow:0 0 0 1px var(--sub);padding:0;cursor:pointer}
+.pcbtn:hover,.pcbtn:focus-visible{box-shadow:0 0 0 2px var(--ink)}
+.pcpop{position:fixed;z-index:80;background:var(--bg);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;box-shadow:0 12px 32px rgb(0 0 0/.25);width:min(280px,calc(100vw - 16px));font-size:14px}
+.pcpop>p{margin:0 0 8px}.pcpop .note{margin:10px 0 0;font-size:12px;line-height:1.4}
+.pcgr{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pcgr button{aspect-ratio:1;border-radius:50%;border:3px solid var(--bg);box-shadow:0 0 0 1px var(--sub);cursor:pointer;padding:0}
+.pcgr button[aria-pressed=true]{box-shadow:0 0 0 2px var(--ink)}
+.pcgr button:disabled{opacity:.3;cursor:not-allowed}
+.pctd{display:inline-block;padding:0 5px;border-radius:4px;background:var(--pc-todos)}
+.pcd{display:inline-flex;gap:2px;margin-right:2px}.pcd i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.dlgp{display:contents}
+.dxini{background:var(--pcx,var(--pasA))!important;color:var(--ink)}
+.dxpes.on .dxini{background:var(--pcx,var(--forte))!important;color:var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+.dxgav{display:flex!important;align-items:center;justify-content:center;flex-wrap:wrap;padding:6px;background:var(--pan)!important}
+.dxgav i{font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;margin:-3px;font-size:.85rem;font-weight:800;color:#fff;border:2px solid var(--pan)}
+.dxleg{display:flex!important;flex-wrap:wrap;gap:4px 12px;margin:2px 0}.dxleg span{display:inline-flex;align-items:center;gap:6px}
+.dxleg .pcbtn{width:14px;height:14px}
+.pctd2,.pcmx{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--pc-todos)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1731,7 +1757,7 @@ html.trab,html.trab body{overflow:hidden}
   <div class="dmapw"><div class="dmbox"><svg id="dmap" viewBox="0 18 960 446" role="img" aria-label="Mapa dos países visitados. Clique num país para ver as viagens."></svg>
    <div class="dmz"><button type="button" data-dz="1.6" aria-label="Aproximar">+</button><button type="button" data-dz="0.625" aria-label="Afastar">−</button><button type="button" data-dz="0" aria-label="Ver o mundo todo">⟲</button><button type="button" data-fs aria-label="Tela cheia" title="Tela cheia">⛶</button></div>
    <div class="dmtip" id="dmtip" hidden></div><div class="dpop" id="dpop" hidden></div></div>
-   <p class="dleg"><span><i class="pin"></i>Viagem (cor pela nota)</span><span><i class="on"></i>Fomos juntos</span><span><i class="bo"></i><span id="dlgB">Os dois já conhecem</span></span><span><i class="se"></i>Só <span id="dlgE"></span> conhece</span><span><i class="sk"></i>Só <span id="dlgK"></span> conhece</span><span><i class="wst">★</i>Queremos muito conhecer</span><span class="note">Clique num país · arraste e use a roda ou os dedos para dar zoom</span></p>
+   <p class="dleg"><span><i class="pin"></i>Viagem (cor pela nota)</span><span><i class="on"></i>Fomos juntos</span><span class="dlgp" id="dlgP"></span><span><i class="wst">★</i>Queremos muito conhecer</span><span class="note">Clique num país · arraste e use a roda ou os dedos para dar zoom</span></p>
   </details></div>
   <h3 class="rth">Passaporte</h3><p class="note" id="dpassn"></p>
   <div class="dpass" id="dpass"></div>
@@ -2998,6 +3024,36 @@ function setKnows(c,ids,quiet){mapasInit();const blocked=[];let mine=false;
 function unKnow(c){const keep=PEOPLE().filter(p=>MEUID&&p.uid&&p.uid!==MEUID&&mapOf(p).includes(c)).map(p=>p.id);setKnows(c,keep,1);if(keep.length)toast('Saiu do seu mapa. '+esc(keep.map(pname).join(' e '))+' ainda '+(keep.length>1?'conhecem':'conhece')+'.')}
 function myMapSave(){try{localStorage.setItem('pontes_mymap',JSON.stringify(MYMAP))}catch(e){}if(typeof FB!=='undefined'&&FB&&FB.putMap)FB.putMap()}
 function PEOPLE(){return Array.isArray(st.pessoas)&&st.pessoas.length?st.pessoas:[{id:'eu',nome:st.me||'Eu'}]}
+// ===== cor de cada pessoa (grupo, diário e mapas) =====
+// paleta clássica; st.pessoas[i].cor guarda a chave. Quem ainda não escolheu ganha a próxima cor livre, pela ordem do grupo.
+const PCOR=[['azul','Azul'],['rosa','Rosa'],['verde','Verde'],['laranja','Laranja'],['turquesa','Turquesa'],['amarelo','Amarelo'],['vermelho','Vermelho'],['marrom','Marrom']],PCK=PCOR.map(x=>x[0]);
+function pcorMap(){const P_=PEOPLE(),m={},used=new Set();P_.forEach(p=>{if(PCK.includes(p.cor)&&!used.has(p.cor)){m[p.id]=p.cor;used.add(p.cor)}});
+ let i=0;P_.forEach(p=>{if(m[p.id])return;let k=0;while(k<PCK.length&&used.has(PCK[(i+k)%PCK.length]))k++;const c=PCK[(i+k)%PCK.length];m[p.id]=c;used.add(c);i++});return m}
+const pcVar=k=>`var(--pc-${PCK.includes(k)?k:'azul'})`,pcOf=id=>pcorMap()[id]||'azul';
+// quem conhece um lugar → cor: todos = roxo do grupo; uma pessoa = a cor dela; algumas = listras com as cores delas
+function pcFill(ids){ids=[...new Set(ids||[])];if(!ids.length)return'';const n=NP();if(n>1&&ids.length>=n)return'var(--pc-todos)';
+ const m=pcorMap(),ks=[...new Set(ids.map(i=>m[i]).filter(Boolean))].sort((a,b)=>PCK.indexOf(a)-PCK.indexOf(b));if(!ks.length)return'';return ks.length===1?pcVar(ks[0]):`url(#${pcPat(ks)})`}
+function pcPat(ks){const id='kp-'+ks.join('-'),NS='http://www.w3.org/2000/svg';let defs=document.getElementById('pcdefs');
+ if(!defs){const sv=document.createElementNS(NS,'svg');sv.setAttribute('width','0');sv.setAttribute('height','0');sv.setAttribute('aria-hidden','true');sv.style.position='absolute';defs=document.createElementNS(NS,'defs');defs.id='pcdefs';sv.appendChild(defs);document.body.appendChild(sv)}
+ if(!document.getElementById(id)){const w=3.5,W=w*ks.length,pt=document.createElementNS(NS,'pattern');pt.id=id;pt.setAttribute('patternUnits','userSpaceOnUse');pt.setAttribute('width',W);pt.setAttribute('height',W);pt.setAttribute('patternTransform','rotate(45)');
+  ks.forEach((k,i)=>{const r=document.createElementNS(NS,'rect');r.setAttribute('x',i*w);r.setAttribute('y',0);r.setAttribute('width',w);r.setAttribute('height',W);r.style.fill=pcVar(k);pt.appendChild(r)});defs.appendChild(pt)}
+ return id}
+// bolinhas com as cores de quem conhece (carimbos, legendas)
+function pcDots(ids){const m=pcorMap();return`<span class="pcd">${[...new Set(ids)].map(i=>`<i style="background:${pcVar(m[i])}"></i>`).join('')}</span>`}
+function pcBtn(p){return`<button type="button" class="pcbtn" data-pcor="${esc(p.id)}" style="background:${pcVar(pcOf(p.id))}" aria-label="Escolher a cor de ${esc(p.nome)}" title="Cor de ${esc(p.nome)} no mapa"></button>`}
+function pcClose(){const x=document.getElementById('pcpop');if(x)x.remove()}
+function pcOpen(btn){pcClose();const id=btn.dataset.pcor,P_=PEOPLE(),p=P_.find(x=>x.id===id);if(!p)return;const m=pcorMap(),mine=m[id];
+ const box=document.createElement('div');box.id='pcpop';box.className='pcpop';box.setAttribute('role','dialog');box.setAttribute('aria-label','Cor de '+p.nome);
+ box.innerHTML=`<p>Cor de <b>${esc(p.nome)}</b> no mapa</p><div class="pcgr">${PCOR.map(([k,n])=>{const dono=P_.find(q=>q.id!==id&&m[q.id]===k);return`<button type="button" data-pcset="${k}" style="background:${pcVar(k)}" aria-pressed="${k===mine}" ${dono?'disabled':''} title="${n}${dono?' (de '+esc(dono.nome)+')':''}" aria-label="${n}${dono?', já é de '+esc(dono.nome):''}"></button>`}).join('')}</div><p class="note">Onde todos já foram, o mapa fica <span class="pctd">roxo</span>; onde só alguns foram, aparecem listras com as cores de quem foi.</p>`;
+ box.dataset.pid=id;document.body.appendChild(box);const r=btn.getBoundingClientRect(),bw=box.offsetWidth,bh=box.offsetHeight;
+ box.style.left=Math.max(8,Math.min(innerWidth-bw-8,r.left+r.width/2-bw/2))+'px';box.style.top=(r.bottom+8+bh>innerHeight?Math.max(8,r.top-bh-8):r.bottom+8)+'px';
+ const f=box.querySelector('[aria-pressed=true]')||box.querySelector('button:not([disabled])');if(f)f.focus()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pcor]');if(b){e.preventDefault();e.stopPropagation();const o=document.getElementById('pcpop');if(o&&o.dataset.pid===b.dataset.pcor)pcClose();else pcOpen(b);return}
+ const s_=e.target.closest('[data-pcset]');if(s_){e.stopPropagation();const box=s_.closest('#pcpop'),id=box.dataset.pid;if(!Array.isArray(st.pessoas)||!st.pessoas.length)st.pessoas=PEOPLE().map(x=>Object.assign({},x));
+  st.pessoas=st.pessoas.map(x=>x.id===id?Object.assign({},x,{cor:s_.dataset.pcset}):x);pcClose();save();render();try{if(CURT==='grupos')grRender()}catch(er){}try{if(window.renderDhx)window.renderDhx(1)}catch(er){}return}
+ if(!e.target.closest('#pcpop'))pcClose()},true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')pcClose()});
+
 function NP(){return PEOPLE().length}
 function pname(k){const p=PEOPLE().find(x=>x.id===k);return p?p.nome:k==='eu'?'Eu':'Alguém'}
 function TODOS(){const n=NP();return n===2?'os dois':n===1?'você':'todos'}
@@ -3397,7 +3453,7 @@ function hoverDot(n){document.querySelectorAll('#mk .hov').forEach(x=>x.classLis
 try{localStorage.removeItem('pontes_ph')}catch(e){}
 const PHC=(()=>{try{return JSON.parse(localStorage.getItem('pontes_ph2')||'{}')}catch(e){return{}}})();
 // Wikimedia só serve miniaturas em larguras padrão (250, 330, 500, 960, 1280…); outras dão erro 400
-const thumbW=(u,w)=>{if(!u||!/upload\.wikimedia\.org/.test(u))return u;if(/\/thumb\//.test(u))return u.replace(/\/\d+px-([^/]+)$/,'/'+w+'px-$1');
+const thumbW=(u,w)=>{if(!u||!/(upload|thumb)\.wikimedia\.org/.test(u))return u;if(/\/thumb\//.test(u))return u.replace(/\/\d+px-([^/]+)$/,'/'+w+'px-$1');
  const m=u.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/[^/]+)\/([0-9a-f])\/([0-9a-f]{2})\/([^/]+)$/);return m?`${m[1]}/thumb/${m[2]}/${m[3]}/${m[4]}/${w}px-${m[4]}`:u};
 // carrega a imagem de verdade antes de mostrar; se a miniatura falhar, tenta o original
 function loadImg(u,w){const c=[thumbW(u,w),u].filter((x,i,a)=>x&&a.indexOf(x)===i);
@@ -3416,10 +3472,11 @@ async function gallery(n){const ts=wtitles(dest(n)),out=[];const first=await pho
  for(const t of ts){const a=await mediaList(t);a.forEach(u=>{const k=u.split('/').pop().replace(/^\d+px-/,'');if(!out.some(x=>x.split('/').pop().replace(/^\d+px-/,'')===k))out.push(u)})}
  return out.slice(0,8)}
 let PO=null;
-function photoObs(){if(PO)PO.disconnect();const load=el=>{const n=el.dataset.ph;photoFor(n).then(u=>u?setPh(el,u,500):null).then(x=>{if(!x){el.classList.add('noph');if(PHC[n]&&el.isConnected){delete PHC[n];try{localStorage.setItem('pontes_ph2',JSON.stringify(PHC))}catch(e){}}}})};
+function photoObs(){if(PO)PO.disconnect();const load=el=>{const n=el.dataset.ph;el.dataset.phd=n;photoFor(n).then(u=>u?setPh(el,u,500):null).then(x=>{if(!x){el.classList.add('noph');if(PHC[n]&&el.isConnected){delete PHC[n];try{localStorage.setItem('pontes_ph2',JSON.stringify(PHC))}catch(e){}}}})};
  if(!('IntersectionObserver'in window)){document.querySelectorAll('[data-ph]').forEach(load);return}
  PO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){PO.unobserve(e.target);load(e.target)}}),{rootMargin:'200px'});
- document.querySelectorAll('#list [data-ph]').forEach(el=>PO.observe(el))}
+ // toda foto da página que ainda não carregou (lista, linha do ano, plano, diário…)
+ document.querySelectorAll('[data-ph]').forEach(el=>{if(el.dataset.phd!==el.dataset.ph)PO.observe(el)})}
 // por que essa nota
 function scoreParts(n){const w=dW(),v=w.v[vi(w)],s=stats(v),m=s.mid.getMonth(),mh=st.fh?+st.fh:(w.mh||maxH(s.off)),d=dest(n),o=getE(n);
  const tags=dtags(d).split(''),hi=d[6][m],rn=rnOf(d,m),tf=Math.max(...tags.map(k=>SF(d,k,m,hi))),pr=price(d,w),pf=clamp(1-Math.log(pr/50)/Math.log(30));
@@ -3598,7 +3655,8 @@ function renderPlan(){
  ['#ew','#bw','#tw'].forEach(id=>{const el=$(id);if(el&&document.activeElement!==el){const v=el.value;el.innerHTML=whoOpts(v||'dois');el.hidden=NP()<2}});
  const hb=$('#hbud');hb.textContent=P2.map(p=>`${p.n} ${p.used}/${p.b}`).join(' · ');hb.title='Dias de férias usados de cada um';hb.classList.toggle('over',P2.some(p=>p.used>p.b));
  $('#plansum').textContent=rows.length?`${rows.length} ${rows.length>1?'viagens':'viagem'}, ${off} dias fora. ${P2.map(p=>`${p.n} gasta ${p.used}`).join(', ')} dias de férias. Uns €${rows.reduce((t,r)=>t+r.c,0)} em voos para ${PARA()} (estimativa).`:'';
- $('#plan').innerHTML=rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>Viagem</th><th>Datas</th><th>Destino</th><th class="n">Dias livres</th><th class="n">Férias</th><th class="n">Voos</th><th>Alerta de preço</th><th></th></tr></thead><tbody>${rows.map(r=>r.ex!=null?exRow(r):`<tr><td><b>${esc(r.w.n)}</b><br><span class="pill">${esc(r.v[0])}</span></td><td class="nw">${fmt(r.s.a)} → ${fmt(r.s.b)}</td><td>${esc(vgChain(st.plan[r.w.id])||r.d)}${vgChain(st.plan[r.w.id])?`<br><button type="button" class="lnk vglk" data-vgopen="${esc(st.plan[r.w.id].vg)}">ver a viagem</button>`:''}${conf(r.v).length?`<br><span class="pill bad">choca com ${esc(conf(r.v).map(x=>x.t).join(', '))}</span>`:''}</td><td class="n">${r.s.off}</td><td class="n">${r.s.vac}</td><td class="n">~€${r.c}</td><td>${alertLinks(r.d,r.s)}</td><td><button class="x" data-x="${r.w.id}" aria-label="Tirar ${esc(r.w.n)} do plano">×</button></td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">O plano está vazio. Escolham uma ponte em <a href="#pontes">Pontes</a>, um destino em <a href="#destinos">Destinos</a> e toquem em "Pôr no plano". Também dá para pôr uma viagem de <a href="#roteiros">Roteiros</a> ou adicionar férias já marcadas.</p>';
+ $('#plan').innerHTML=rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>Viagem</th><th>Datas</th><th>Destino</th><th class="n">Dias livres</th><th class="n">Férias</th><th class="n">Voos</th><th>Alerta de preço</th><th></th></tr></thead><tbody>${rows.map(r=>r.ex!=null?exRow(r):`<tr><td><b>${esc(r.w.n)}</b><br><span class="pill">${esc(r.v[0])}</span></td><td class="nw">${fmt(r.s.a)} → ${fmt(r.s.b)}</td><td><span class="pdn"><i class="apth pth" data-ph="${esc(r.d)}"></i>${esc(vgChain(st.plan[r.w.id])||r.d)}</span>${vgChain(st.plan[r.w.id])?`<br><button type="button" class="lnk vglk" data-vgopen="${esc(st.plan[r.w.id].vg)}">ver a viagem</button>`:''}${conf(r.v).length?`<br><span class="pill bad">choca com ${esc(conf(r.v).map(x=>x.t).join(', '))}</span>`:''}</td><td class="n">${r.s.off}</td><td class="n">${r.s.vac}</td><td class="n">~€${r.c}</td><td>${alertLinks(r.d,r.s)}</td><td><button class="x" data-x="${r.w.id}" aria-label="Tirar ${esc(r.w.n)} do plano">×</button></td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">O plano está vazio. Escolham uma ponte em <a href="#pontes">Pontes</a>, um destino em <a href="#destinos">Destinos</a> e toquem em "Pôr no plano". Também dá para pôr uma viagem de <a href="#roteiros">Roteiros</a> ou adicionar férias já marcadas.</p>';
+ try{photoObs()}catch(e){}
 }
 $('#plan').addEventListener('click',e=>{const b=e.target.closest('[data-x]');if(b){delete st.plan[b.dataset.x];save();render();return}const x=e.target.closest('[data-ex]');if(x){st.ex.splice(+x.dataset.ex,1);save();render()}});
 $('#exf').addEventListener('submit',e=>{e.preventDefault();const a=$('#ea').value,b=$('#eb').value||a,t=$('#et').value.trim()||'Férias';if(!a)return;st.ex.push({t,a:a<b?a:b,b:a<b?b:a,who:$('#ew').value});$('#et').value='';$('#ea').value='';$('#eb').value='';save();render()});
@@ -3626,13 +3684,29 @@ const TABS=['ano','grupos','pontes','destinos','viagens','roteiros','claude','pl
 // ordem das abas: fica neste aparelho; segurar uma aba e arrastar muda a ordem
 const TABO=()=>['grupos',...TABO_()];const TABO_=()=>{const o=(st.tabo||[]).filter(t=>TABS.includes(t)&&t!=='grupos');if(o.length&&!o.includes('viagens')){const k=o.indexOf('destinos');o.splice(k<0?1:k+1,0,'viagens')}return[...o,...['diario',...TABS.filter(t=>t!=='grupos')].filter((t,i,a)=>a.indexOf(t)===i&&!o.includes(t))]};
 var TBAR=4;
-function applyTabs(){}// as 4 áreas são fixas; a ordem personalizável das 9 abas saiu com a reimaginação
+// ordem dos ícones da barra: fica neste aparelho; segurar um ícone e arrastar muda a ordem ("Mais" fica sempre no fim)
+const NAVK='pontes_navo';
+function applyTabs(){const n=$('.tabs');if(!n)return;let o=[];try{o=JSON.parse(localStorage.getItem(NAVK)||'[]')}catch(e){}if(!Array.isArray(o))o=[];
+ o.forEach(k=>{const a=n.querySelector(`:scope>[data-go="${String(k).replace(/[^\w-]/g,'')}"]`);if(a)n.appendChild(a)});
+ [...n.querySelectorAll(':scope>[data-go]')].filter(a=>!o.includes(a.dataset.go)).forEach(a=>n.insertBefore(a,n.querySelector('.tmore')));
+ const m=n.querySelector('.tmore');if(m)n.appendChild(m)}
 function moreSheet(open){const sh=$('#tsheet'),b=$('.tmore');if(open===undefined)open=sh.hidden;if(!open){sh.hidden=true;b.setAttribute('aria-expanded','false');return}
  const L=[['pontes','🗓️','Calendário das pontes'],['plano','📌','Plano e férias'],['roteiros','🗺️','Roteiros'],['feriados','🎉','Feriados']];
  sh.innerHTML=L.map(([t,i,n])=>`<a class="tsr" href="#${t}" data-go="${t}" data-sheet><span>${i}</span>${n}</a>`).join('')+`<a class="tsr" href="#" data-tour data-sheet><span>❓</span>Como funciona o Bora?</a>`;
  sh.hidden=false;b.setAttribute('aria-expanded','true')}
 document.addEventListener('click',e=>{if(e.target.closest('.tmore')){moreSheet();return}if(!$('#tsheet').hidden&&(e.target.closest('[data-sheet]')||!e.target.closest('#tsheet')))moreSheet(false)});
 applyTabs();
+(()=>{const n=$('.tabs');if(!n)return;let tm=null,drag=null,sx=0,sy=0,eat=false;
+ n.querySelectorAll(':scope>[data-go]').forEach(a=>{a.title='Segure e arraste para mudar a ordem';a.draggable=false});n.addEventListener('dragstart',e=>e.preventDefault());
+ const end=()=>{clearTimeout(tm);tm=null;if(drag){drag.classList.remove('tdrag');n.classList.remove('tdragging');try{localStorage.setItem(NAVK,JSON.stringify([...n.querySelectorAll(':scope>[data-go]')].map(a=>a.dataset.go)))}catch(e){}applyTabs();drag=null;eat=true;setTimeout(()=>eat=false,350)}};
+ n.addEventListener('pointerdown',e=>{const a=e.target.closest('.tabs>[data-go]');if(!a)return;sx=e.clientX;sy=e.clientY;clearTimeout(tm);tm=setTimeout(()=>{drag=a;a.classList.add('tdrag');n.classList.add('tdragging');if(navigator.vibrate)navigator.vibrate(15)},450)});
+ n.addEventListener('pointermove',e=>{if(!drag){if(tm&&Math.hypot(e.clientX-sx,e.clientY-sy)>8){clearTimeout(tm);tm=null}return}
+  e.preventDefault();const o=document.elementFromPoint(e.clientX,e.clientY),b=o&&o.closest('.tabs>[data-go]');if(!b||b===drag)return;const r=b.getBoundingClientRect(),h=r.width>=r.height;
+  n.insertBefore(drag,(h?e.clientX<r.left+r.width/2:e.clientY<r.top+r.height/2)?b:b.nextSibling)});
+ n.addEventListener('touchmove',e=>{if(drag)e.preventDefault()},{passive:false});
+ ['pointerup','pointercancel'].forEach(k=>addEventListener(k,end));
+ n.addEventListener('contextmenu',e=>{if(e.target.closest('.tabs>[data-go]'))e.preventDefault()});
+ n.addEventListener('click',e=>{if(eat){e.preventDefault();e.stopImmediatePropagation()}},true)})();
 function show(t){if(!TABS.includes(t))t='ano';CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);if(t==='ano')try{renderAno()}catch(e){}if(t==='destinos')setTimeout(()=>{try{if(window.renderExh)window.renderExh()}catch(e){}},60);if(t==='diario'||t==='grupos')setTimeout(()=>{try{if(window.renderDhx)window.renderDhx(1)}catch(e){}},60);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);const ar=areaOf(t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===ar?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));{const m=document.querySelector('.tmore');if(m)m.classList.toggle('on',ar==='mais')}subnav(t)}
 var SCR={},CURT=null,HIGN=false;try{history.scrollRestoration='manual'}catch(e){}
 function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0);if(t==='viagens')vgTab();if(t==='destinos')brCenter()}
@@ -3662,7 +3736,7 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;
   <div class="apd"><b>${x.s.a.getDate()}</b><span>${MES[x.s.a.getMonth()]}</span></div>
   <div class="apm"><h3>${esc(x.w.n)}</h3><p class="apv">${esc(x.v[0])} · ${fmt(x.s.a)} → ${fmt(x.s.b)}</p>
   <p class="apk"><span>🏖️ ${x.s.off} dias livres</span><span class="k2">${x.s.vac?'🗓️ '+apDias(x.s.vac)+' de férias':'🎉 sem gastar férias'}</span>${x.cs.length?'<span class="k3">⚠️ choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">✨ ${esc(x.rec.t)}</span>`:''}</p></div>
-  <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>✈️ No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':`<div class="apsg"><span>🧭 Melhores destinos agora</span>${sg.map(o=>`<b>${esc(D[o.i][0])}<em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
+  <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>✈️ No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':`<div class="apsg"><span>🧭 Melhores destinos agora</span>${sg.map(o=>`<b><span class="apn"><i class="apth" data-ph="${esc(D[o.i][0])}"></i>${esc(D[o.i][0])}</span><em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
  </article>`};
  h+='<section class="anl" aria-label="Pontes do ano">';let lm=-1;
  fu.forEach(x=>{const m=x.s.a.getMonth();if(m!==lm){h+=`<h2 class="anm">${x.s.a.toLocaleDateString('pt-BR',{month:'long'})}</h2>`;lm=m}h+=row(x)});
@@ -3862,11 +3936,12 @@ function tripCard2(z){
   <p><button class="lnk" data-del>Apagar esta viagem</button></p>
  </details></article>`}
 function diaryMap(vis,seen,pts,both,K){both=both||new Set();const sw=c=>'sn '+(K&&K.get(c)&&!K.get(c).has(me||'eu')?'sk':'se');
+ const fs=c=>{if(vis.has(c)||!K||!K.get(c))return'';const f=pcFill([...K.get(c)]);return f?` style="fill:${f}"`:''};
  const p=window.d3&&d3.geoNaturalEarth1().scale(175).translate([480,250]);
- let h=`<path d="${MAP.sphere}" class="sph"/>`+CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}" class="${vis.has(c[0])?'on':both.has(c[0])?'bo':seen.has(c[0])?sw(c[0]):''}${DSEL===c[0]?' sel':''}"></path>`).join('');
+ let h=`<path d="${MAP.sphere}" class="sph"/>`+CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}" class="${vis.has(c[0])?'on':both.has(c[0])?'bo':seen.has(c[0])?sw(c[0]):''}${DSEL===c[0]?' sel':''}"${fs(c[0])}></path>`).join('');
  if(p){// países pequenos demais para o desenho do mapa: sempre têm uma bolinha clicável (discreta se ninguém conhece)
-  CT.filter(c=>!c[2]&&c[3]!=null&&!/^(Antártida|Territórios Franceses|Ilha Bouvet|Ilhas Heard)/.test(c[0])).forEach(c=>{const[x,y]=p([c[4],c[3]]),k=vis.has(c[0])?'on':both.has(c[0])?'bo':seen.has(c[0])?sw(c[0]):'nk';h+=`<circle cx="${x}" cy="${y}" r="4" data-c="${esc(c[0])}" class="sc ${k}${DSEL===c[0]?' sel':''}"></circle>`});
-  Object.keys(ILHA).forEach(c=>{const d=dest(c);if(!d)return;const[x,y]=p([d[3],d[2]]),k=vis.has(c)?'on':both.has(c)?'bo':seen.has(c)?sw(c):'nk';h+=`<circle cx="${x}" cy="${y}" r="3.5" data-c="${esc(c)}" class="sc il ${k}${DSEL===c?' sel':''}"></circle>`});
+  CT.filter(c=>!c[2]&&c[3]!=null&&!/^(Antártida|Territórios Franceses|Ilha Bouvet|Ilhas Heard)/.test(c[0])).forEach(c=>{const[x,y]=p([c[4],c[3]]),k=vis.has(c[0])?'on':both.has(c[0])?'bo':seen.has(c[0])?sw(c[0]):'nk';h+=`<circle cx="${x}" cy="${y}" r="4" data-c="${esc(c[0])}" class="sc ${k}${DSEL===c[0]?' sel':''}"${fs(c[0])}></circle>`});
+  Object.keys(ILHA).forEach(c=>{const d=dest(c);if(!d)return;const[x,y]=p([d[3],d[2]]),k=vis.has(c)?'on':both.has(c)?'bo':seen.has(c)?sw(c):'nk';h+=`<circle cx="${x}" cy="${y}" r="3.5" data-c="${esc(c)}" class="sc il ${k}${DSEL===c?' sel':''}"${fs(c)}></circle>`});
   (st.want||[]).forEach(c=>{c=pfix(c);const d=ILHA[c]&&dest(c),k=CTN.get(c),ll=d?[d[3],d[2]]:k&&k[3]!=null?[k[4],k[3]]:null;if(!ll)return;const[x,y]=p(ll);h+=`<text class="wst" x="${x}" y="${y}">★</text>`});
   const gp=d3.geoPath(p);pts.forEach(q=>{h+=`<path class="arc" d="${gp({type:'LineString',coordinates:[[HOME[1],HOME[0]],[q[1],q[0]]]})}"/>`});
   const[bx,by]=p([HOME[1],HOME[0]]);h+=`<rect class="hm" x="${bx-4}" y="${by-4}" width="8" height="8"/>`;
@@ -3899,8 +3974,8 @@ function renderDiary(){
  const pts=TJ.map(tCoord).filter(Boolean),km=Math.round(pts.reduce((s,q)=>s+2*gcd(HOME,q),0)),days=TJ.reduce((s,z)=>s+tDays(z),0);
  const visC=[...vis].filter(isC),nIl=[...vis,...both,...seen].filter(c=>ILHA[c]).length,cont=new Set(visC.map(contOf).filter(Boolean));
  $('#dstats').classList.toggle('z',!TJ.length);$('#dstats').innerHTML=!TJ.length?'<p class="dst0">Quando registrarem a primeira viagem, aqui aparecem os países, continentes e quilômetros de vocês juntos.</p>':[[TJ.length,TJ.length===1?'viagem juntos':'viagens juntos'],[visC.length,visC.length===1?'país':'países'],[cont.size,cont.size===1?'continente':'continentes'],[days,'dias viajando'],[km.toLocaleString('pt-BR'),'km voados'],[(km/40075).toFixed(1).replace('.',','),'voltas ao mundo']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
- $('#dmap').innerHTML=diaryMap(visM,seenM,TJm.map(tCoord).filter(Boolean),bothM,KM);$('#dlgB').textContent=TodosC()+' já conhecem';$('#dlgE').textContent=pname(me||'eu');$('#dlgK').textContent=NP()===2?pname(PEOPLE().find(p=>p.id!==(me||'eu')).id):'outra pessoa';dmScale();dmFit();if(DSEL||DSELZ)dPopRender();
- $('#dpass').innerHTML=vis.size||seen.size||both.size?[...vis].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp" data-stc="${esc(c)}">${flag(c)}${esc(c)}</button>`).join('')+[...both].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp bo" data-stc="${esc(c)}" title="${TodosC()} já conhecem, mas não foram juntos">${flag(c)}${esc(c)}</button>`).join('')+[...seen].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>{const w=[...KN.get(c)];return`<button type="button" class="stp sn${w.includes(me||'eu')?'':' sk'}" data-stc="${esc(c)}" title="Só ${esc(w.map(pname).join(' e '))} ${w.length>1?'conhecem':'conhece'}">${flag(c)}${esc(c)}</button>`}).join(''):'<span class="note">Os carimbos aparecem aqui conforme vocês registram viagens.</span>';
+ $('#dmap').innerHTML=diaryMap(visM,seenM,TJm.map(tCoord).filter(Boolean),bothM,KM);{const P_=PEOPLE(),m=pcorMap();$('#dlgP').innerHTML=P_.map(p=>`<span><i style="background:${pcVar(m[p.id])}"></i>Só ${esc(p.nome)}</span>`).join('')+(P_.length>1?`<span><i style="background:var(--pc-todos)"></i>${esc(TodosC())} já conhecem</span>`:'')+(P_.length>2?`<span><i style="background:repeating-linear-gradient(45deg,${pcVar(m[P_[0].id])} 0 3px,${pcVar(m[P_[1].id])} 3px 6px)"></i>Listras: só alguns</span>`:'')}dmScale();dmFit();if(DSEL||DSELZ)dPopRender();
+ $('#dpass').innerHTML=vis.size||seen.size||both.size?[...vis].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp" data-stc="${esc(c)}">${flag(c)}${esc(c)}</button>`).join('')+[...both].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp bo" style="border-color:var(--pc-todos)" data-stc="${esc(c)}" title="${TodosC()} já conhecem, mas não foram juntos">${flag(c)}${esc(c)}</button>`).join('')+[...seen].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>{const w=[...KN.get(c)];return`<button type="button" class="stp sn${w.includes(me||'eu')?'':' sk'}" style="border-color:${w.length===1?pcVar(pcOf(w[0])):'var(--mut)'}" data-stc="${esc(c)}" title="Só ${esc(w.map(pname).join(' e '))} ${w.length>1?'conhecem':'conhece'}">${pcDots(w)}${flag(c)}${esc(c)}</button>`}).join(''):'<span class="note">Os carimbos aparecem aqui conforme vocês registram viagens.</span>';
  $('#dwanth').textContent=NP()>1?'⭐ Lista do grupo: queremos conhecer':'⭐ Queremos muito conhecer';
  $('#dwant').innerHTML=(st.want||[]).length?st.want.map(pfix).sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<span class="stp wt"><button type="button" class="lnk" data-stc="${esc(c)}">⭐ ${flag(c)}${esc(c)}</button><button type="button" class="lnk" data-wun="${esc(c)}" aria-label="Tirar ${esc(c)} da lista">×</button></span>`).join(''):'<span class="note">Nenhum ainda.</span>';
  const nB=[...both].filter(isC).length,nS=[...seen].filter(isC).length;$('#dpassn').textContent=`${visC.length} de 195 países juntos (${(visC.length/195*100).toFixed(1).replace('.',',')}% do mundo)${nB?` · ${nB} que ${TODOS()} já conhecem`:''}${nS?` · ${nS} que só um conhece`:''}${nIl?` · ${nIl} ${nIl>1?'ilhas':'ilha'}`:''}`;
@@ -4092,22 +4167,27 @@ function dxStats(n,anim,up,L){L=L||DXL;const el=dxQ('.dxst'),lk=L===DXL?'e':'g';
  [...el.children].forEach((sp,i)=>{const b=sp.querySelector('b'),from=+b.textContent||0,to=n[i];sp.querySelector('i').textContent=' '+L[i][to===1?0:1];sp.querySelector('i').style.fontStyle='normal';
   if(up&&to!==from){sp.classList.remove('up');void sp.offsetWidth;sp.classList.add('up')}
   if(!anim||from===to){b.textContent=to;return}const t0=performance.now(),ms=900;const f=t=>{const k=Math.min(1,(t-t0)/ms);b.textContent=Math.round(from+(to-from)*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
-function dxPinta(on,se){dxQQ('.dxc path').forEach(p=>{const c=p.dataset.c;p.classList.toggle('on',on.has(c));p.classList.toggle('se',!on.has(c)&&se.has(c));p.classList.remove('nv')})}
+function dxPinta(on,se,col){dxQQ('.dxc path').forEach(p=>{const c=p.dataset.c,a=on.has(c),b=!a&&se.has(c);p.classList.toggle('on',a);p.classList.toggle('se',b);p.style.fill=b&&col?col:'';p.classList.remove('nv')})}
+// grupo: cada país na cor de quem conhece (todos = roxo; alguns = listras)
+function dxPintaG(G){dxQQ('.dxc path').forEach(p=>{const c=p.dataset.c,w=G.S.filter(x=>x[1].has(c)).map(x=>x[0].id);p.classList.remove('on','nv');p.classList.toggle('se',w.length>0);p.style.fill=w.length?pcFill(w):''})}
 function dxGrupo(){const P_=PEOPLE(),S=P_.map(p=>[p,dxSabe(p)]),U=new Set(S.flatMap(x=>[...x[1]])),all=new Set([...U].filter(c=>S.every(x=>x[1].has(c))));
  const W=new Map();P_.forEach(p=>desOf(p.id).forEach(c=>{W.set(c,(W.get(c)||[]).concat(p))}));const com=[...W].filter(([c,ps])=>ps.length>=2).map(([c,ps])=>({c,ps}));
  const lis=[...new Set((st.want||[]).map(pfix))];const guia=[];P_.forEach(a=>desOf(a.id).forEach(c=>{const g=S.filter(x=>x[0].id!==a.id&&x[1].has(c)).map(x=>x[0]);if(g.length&&!dxSabe(a).has(c))guia.push({c,a,g})}));
  return{P_,S,U,all,W,com,lis,guia}}
-function dxPaint(T){if(DX.modo==='g'){const G=dxGrupo();dxPinta(NP()>1?G.all:G.U,G.U);return}const C=new Set(T.flatMap(dxPl));dxPinta(C,dxKn(dxMe()))}
+function dxPaint(T){if(DX.modo==='g'){const G=dxGrupo();if(NP()>1)dxPintaG(G);else dxPinta(new Set(),G.U,pcVar(pcOf(dxMe().id)));return}const C=new Set(T.flatMap(dxPl));dxPinta(C,dxKn(dxMe()),pcVar(pcOf(dxMe().id)))}
 function dxEstrela(c,cls,t){const ll=dxLL(c);if(!ll)return;const[x,y]=dxXY(ll),e=document.createElementNS(DXNS,'text');e.setAttribute('class','dxwant'+(cls?' '+cls:''));e.dataset.x=x;e.dataset.y=y;e.dataset.c=c;e.textContent=t||'★';dxQ('.dxpins').appendChild(e)}
 function dxStars(pid){dxQQ('.dxwant').forEach(e=>e.remove());if(pid!=null){desOf(pid).forEach(c=>dxEstrela(c));dxEsc();return}
  if(DX.modo==='g'){const G=dxGrupo(),L=new Set(G.lis);G.lis.forEach(c=>dxEstrela(c));G.com.filter(x=>!L.has(x.c)).forEach(x=>dxEstrela(x.c,'com','♥'))}else desOf(dxMe().id).forEach(c=>dxEstrela(c));dxEsc()}
 function dxPins(T){dxQ('.dxpins').innerHTML='';dxCasa();dxStars();T.forEach(z=>{const q=tCoord(z);if(q)dxPin({lat:q[0],lon:q[1]},'',z.id)})}
 function dxCard(x,i,nz){const nos=NP()>1;
+ // o grupo todo: o mapa pinta cada país na cor de quem conhece (todos = roxo; alguns = listras)
+ if(x.k==='gt'){const G=x.G,m=pcorMap(),tod=[...G.all].filter(isC).length,alg=[...G.U].filter(c=>isC(c)&&!G.all.has(c)).length;
+  return`<article class="excd dxcd dxgt" data-dxi="${i}"><div class="exph dxini dxgav" aria-hidden="true">${G.P_.slice(0,4).map(p=>`<i style="background:${pcVar(m[p.id])}">${esc((p.nome||'?').trim()[0]||'?').toUpperCase()}</i>`).join('')}</div><div class="exbd"><span class="exn">O grupo todo</span><b>Quem já foi aonde</b><small class="dxleg">${G.P_.map(p=>`<span>${pcBtn(p)}${esc(p.nome)}</span>`).join('')}<span><i class="pctd2"></i>todos</span>${G.P_.length>2?`<span><i class="pcmx" style="background:repeating-linear-gradient(45deg,${pcVar(m[G.P_[0].id])} 0 3px,${pcVar(m[G.P_[1].id])} 3px 6px)"></i>alguns</span>`:''}</small><small>${tod} ${tod===1?'país':'países'} onde todos já foram · ${alg} onde só ${G.P_.length>2?'alguns':'um'} foi</small><small class="dxdica">Toque na bolinha para trocar a cor</small></div></article>`}
  if(x.k==='nx'){const d=x.d;return`<article class="excd dxcd dxnx" data-dxi="${i}"><div class="exph${d?'':' noph'}"${d?` data-ph="${esc(d[0])}"`:''}><span>${dxEm(x.dd)}</span></div><div class="exbd"><span class="exn">✈️ Próximo capítulo</span><b>${esc(x.n)}</b><small>${esc(fmt(x.a))}${x.w?' · '+esc(x.w):''}</small><small>${x.dd>1?`Faltam ${x.dd} dias. Quando acabar, entra aqui sozinha.`:'Boa viagem! 🎒'}</small><div class="exbt"><button type="button" data-dxgo="viagens">Ver no plano</button></div></div></article>`}
  if(x.k==='zero')return`<article class="excd dxcd dxz0" data-dxi="${i}"><div class="exbd"><span class="exn">Capítulo 1</span><b>${nos?'O mapa de vocês começa aqui':'Seu mapa começa aqui'}</b><small>Cada viagem pinta um país no mapa. Registr${nos?'em':'e'} as que já fiz${nos?'eram':'eu'}, de qualquer ano, e veja a história ganhar forma.</small></div></article>`;
  const fl=c=>flag(c)+' '+esc(c);
  if(x.k==='des')return`<article class="excd dxcd dxdes" data-dxi="${i}"><div class="exph${x.f?'':' noph'}"${x.f?` data-ph="${esc(x.f)}"`:''}><span>⭐ ${x.l.length}</span></div><div class="exbd"><span class="exn">O que vem por aí</span><b>${x.l.length===1?'Seu desejo':'Seus desejos'}</b><small class="dxfl">${x.l.slice(0,3).map(fl).join(' · ')}${x.l.length>3?' +'+(x.l.length-3):''}</small><small>Toque num país do mapa para marcar o que você conhece e o que quer conhecer.</small></div></article>`;
- if(x.k==='pes'){const p=x.p,eu=p.id===dxMe().id;return`<article class="excd dxcd dxpes" data-dxi="${i}"><div class="exph dxini" aria-hidden="true">${esc((p.nome||'?').trim()[0]||'?').toUpperCase()}</div><div class="exbd"><span class="exn">${eu?'Você':'No grupo'}</span><b>${esc(p.nome)}</b><small>${x.n} ${x.n===1?'país':'países'} · ${x.d} ${x.d===1?'desejo':'desejos'}</small><small>${x.v} ${x.v===1?'viagem':'viagens'} no diário</small><small class="dxdica">O mapa mostra o de ${eu?'você':esc(p.nome)}</small></div></article>`}
+ if(x.k==='pes'){const p=x.p,eu=p.id===dxMe().id;return`<article class="excd dxcd dxpes" data-dxi="${i}"><div class="exph dxini" style="--pcx:${pcVar(pcOf(p.id))}" aria-hidden="true">${esc((p.nome||'?').trim()[0]||'?').toUpperCase()}</div><div class="exbd"><span class="exn">${eu?'Você':'No grupo'}</span><b class="pcnm">${pcBtn(p)}${esc(p.nome)}</b><small>${x.n} ${x.n===1?'país':'países'} · ${x.d} ${x.d===1?'desejo':'desejos'}</small><small>${x.v} ${x.v===1?'viagem':'viagens'} no diário</small><small class="dxdica">O mapa mostra ${eu?'o seu':'o de '+esc(p.nome)}</small></div></article>`}
  if(x.k==='com'||x.k==='guia'||x.k==='lis1'){const on=wHas(x.c),f=dxFoto(x.c);
   const cap=x.k==='com'?'💞 Desejo em comum':x.k==='guia'?'🧭 Tem guia no grupo':'⭐ Na lista do grupo',sub=x.k==='com'?`${esc(dxNomes(x.ps.map(p=>p.nome)))} querem conhecer`:x.k==='guia'?`${esc(dxNomes(x.g.map(p=>p.nome)))} já ${x.g.length>1?'foram':'foi'} · ${esc(x.a.nome)} quer ir`:`${esc(dxNomes(x.ps.map(p=>p.nome)))||'O grupo'} ${x.ps.length===1?'quer':'querem'} conhecer`;
   return`<article class="excd dxcd" data-dxi="${i}"><div class="exph${f?'':' noph'}"${f?` data-ph="${esc(f)}"`:''}></div><div class="exbd"><span class="exn">${cap}</span><b>${flag(x.c)} ${esc(x.c)}</b><small>${sub}</small><div class="exbt">${x.k==='lis1'?'':`<button type="button" class="${on?'expl on':'exmt'}" data-dxgw="${esc(x.c)}">${on?'✓ Na lista':'⭐ Pôr na lista'}</button>`}<button type="button" class="${x.k==='lis1'?'exmt':''}" data-dxdest="${esc(x.c)}">Ver destinos</button></div></div></article>`}
@@ -4125,7 +4205,7 @@ function renderDhx(force){const box=document.getElementById('dhx');if(!box)retur
  const key=JSON.stringify([DX.modo,dxMe().id,T.map(z=>[z.id,z.a,z.b,z.t,z.d,(z.c||[]).join(),avg(z),String(z.n||'').slice(0,90),z.who]),nx&&[nx.n,+nx.a],O.nome,PEOPLE().map(p=>[p.id,p.nome,mapOf(p).join()]),st.desejos||{},(st.want||[]).join(),document.documentElement.dataset.pal||'']);
  if(key===DX.key&&!force)return;const novo=key!==DX.key;DX.key=key;DX.O=O;
  const R=T.slice().reverse(),it=[];
- if(DX.modo==='g'){const G=dxGrupo(),L=new Set(G.lis),vis=new Set();G.P_.forEach(p=>it.push({k:'pes',p,n:[...dxSabe(p)].filter(isC).length,d:desOf(p.id).length,v:dxTripsOf(p.id).length}));if(NP()<2)it.push({k:'conv'});
+ if(DX.modo==='g'){const G=dxGrupo(),L=new Set(G.lis),vis=new Set();if(NP()>1)it.push({k:'gt',G});G.P_.forEach(p=>it.push({k:'pes',p,n:[...dxSabe(p)].filter(isC).length,d:desOf(p.id).length,v:dxTripsOf(p.id).length}));if(NP()<2)it.push({k:'conv'});
   G.com.slice(0,8).forEach(x=>{vis.add(x.c);it.push(Object.assign({k:'com'},x))});G.guia.filter(x=>!vis.has(x.c)).slice(0,6).forEach(x=>{vis.add(x.c);it.push(Object.assign({k:'guia'},x))});
   G.lis.filter(c=>!vis.has(c)).slice(0,8).forEach(c=>it.push({k:'lis1',c,ps:(G.W.get(c)||[])}));if(nx)it.push(Object.assign({k:'nx'},nx))}
  else{const dl=desOf(dxMe().id);if(nx)it.push(Object.assign({k:'nx'},nx));R.forEach((z,j)=>{const q=tCoord(z);it.push({k:'z',z,q,c:T.length-j})});if(!T.length)it.push({k:'zero'});if(dl.length)it.push({k:'des',l:dl,f:dxFoto(dl[dl.length-1])});it.push({k:'add'})}
@@ -4142,7 +4222,7 @@ async function dxAtiva(i){if(i===DX.at||!DX.it[i]||DX.play)return;if(DXS)dPopClo
  dxQQ('.dxcd').forEach((e,k)=>e.classList.toggle('on',k===i));dxQQ('.dxpt i').forEach((e,k)=>e.classList.toggle('on',k===i));
  dxQQ('.dxpin').forEach(c=>c.classList.remove('at'));dxQQ('.dxpin.fut').forEach(c=>c.remove());dxQ('.dxarcs').innerHTML='';dxQ('.dxlabs').innerHTML='';dxEsc();
  const all=[O,...dxQQ('.dxpin').map(c=>[+c.getAttribute('cx'),+c.getAttribute('cy')])];
- if(x.k==='pes'){const s_=dxSabe(x.p),on=new Set(dxTripsOf(x.p.id).flatMap(dxPl));dxPinta(on.size?on:s_,s_);dxStars(x.p.id);const pts=[...s_].map(dxLL).filter(Boolean);await dxCam(pts.length?[O,...pts]:[[60,70],[900,440]],800);return}
+ if(x.k==='pes'){const s_=dxSabe(x.p),on=new Set(dxTripsOf(x.p.id).flatMap(dxPl));dxPinta(on,s_,pcVar(pcOf(x.p.id)));dxStars(x.p.id);const pts=[...s_].map(dxLL).filter(Boolean);await dxCam(pts.length?[O,...pts]:[[60,70],[900,440]],800);return}
  if(DX.modo==='g'){dxPaint();dxStars()}
  if(x.k==='com'||x.k==='guia'||x.k==='lis1'){const ll=dxLL(x.c);if(!ll)return;dxQQ('.dxc .sel').forEach(p=>p.classList.remove('sel'));const p=dxQ(`.dxc path[data-c="${CSS.escape(x.c)}"]`);if(p)p.classList.add('sel');const r=7;await dxCam([{lat:ll.lat+r*.6,lon:ll.lon-r},{lat:ll.lat-r*.6,lon:ll.lon+r}],700);if(id===DX.run)dxLab(ll,x.c);return}
  if(x.k==='des'){const pts=x.l.map(dxLL).filter(Boolean);if(pts.length){await dxCam([O,...pts],800);return}}
@@ -5114,7 +5194,7 @@ function grPanel(){if(!USER){return`<div class="grx"><div class="grxh"><h3>${esc
  return`<div class="grx"><div class="grxh"><h3>${esc(g.nome||'Grupo')}</h3><span class="grgo"><button type="button" class="mapb" data-grto="diario">Abrir o diário →</button><button type="button" class="mapb" data-grto="pontes">Ver as pontes →</button></span></div>
   <div class="grx2"><div class="acp"><h4>Nome do grupo</h4><input id="acgn" value="${esc(g.nome||'')}" placeholder="Ex.: Nós dois, Família, Amigos da faculdade" aria-label="Nome do grupo">
    ${meP?`<h4>Seu nome no grupo</h4><input id="acnm" value="${esc(meP.nome)}" autocomplete="given-name" aria-label="Seu nome no grupo">`:''}</div>
-  <div class="acp"><h4>Pessoas (${P_.length})</h4><ul>${P_.map(p=>`<li><span>${esc(p.nome)}${who(p)}</span>${canRm(p)?`<button type="button" class="lnk" data-acrm="${esc(p.id)}">tirar</button>`:''}</li>`).join('')}</ul>
+  <div class="acp"><h4>Pessoas (${P_.length})</h4><ul>${P_.map(p=>`<li><span class="pcnm">${pcBtn(p)}${esc(p.nome)}${who(p)}</span>${canRm(p)?`<button type="button" class="lnk" data-acrm="${esc(p.id)}">tirar</button>`:''}</li>`).join('')}</ul>
    <div class="acl"><input id="acadn" placeholder="Adicionar alguém sem conta (ex.: Bia)" aria-label="Nome da pessoa"><button type="button" class="mapb" data-acadd>Adicionar</button></div></div>
   <div class="acp"><h4>Convidar</h4><p class="note">Quem abrir este link e entrar com Google passa a ver e editar tudo deste grupo: plano, viagens, diário e notas.</p>
    ${link?`<div class="acl"><input readonly value="${esc(link)}" aria-label="Link de convite" id="aclk"><button type="button" class="mapb" data-accp>Copiar</button>${navigator.share?'<button type="button" class="mapb" data-acsh>Enviar</button>':''}</div><button type="button" class="lnk" data-acnew>Gerar outro link (o atual para de funcionar)</button>`:'<p class="note">Conectando…</p>'}</div>
