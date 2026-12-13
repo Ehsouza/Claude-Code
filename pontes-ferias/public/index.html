@@ -1461,6 +1461,11 @@ html.trab,html.trab body{overflow:hidden}
 .exrl{fill:var(--pop,var(--acc));opacity:.9}
 .foco .exband{fill-opacity:.05}
 @media (prefers-color-scheme:dark){.exband{fill-opacity:.06}.exring{stroke-opacity:.35}}
+.exreach{fill:transparent}
+.exband{fill-opacity:.045;animation:none}.exring{stroke-opacity:.2;stroke-width:1;animation:none}.exring.fim{stroke-opacity:.75;stroke-width:1.25}
+.exrl{opacity:.7;transition:opacity .4s}.exrl.fim{opacity:1}.exrl.esp{opacity:0;animation:none}
+.foco .exband{fill-opacity:.035}.foco .exring{stroke-opacity:.15}.foco .exring.fim{stroke-opacity:.55}.foco .exrl{opacity:.55}
+@media (prefers-color-scheme:dark){.exband{fill-opacity:.05}.exring{stroke-opacity:.25}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -4753,10 +4758,15 @@ function exRaio(abre){const r=exQ('.exraio');if(!abre){r.hidden=true;return}cons
  const op=[['',`Automático · ${hrs(au)} h`,`pelos ${EX.off||''} dias da ponte`],['3','até 3 h','bate e volta, fim de semana'],['5','até 5 h','vizinhança'],['8','até 8 h','outro continente perto'],['13','até 13 h','longe, mas dá'],['30','Qualquer distância','o mundo todo']];
  r.innerHTML=`<b>✈️ Até onde a gente busca?</b><small>O círculo no mapa é o raio de busca: só entram ideias até esse tempo de voo.</small>`+op.map(o=>`<button type="button" data-exrv="${o[0]}" aria-pressed="${f===o[0]}"><span>${o[1]}</span><small>${o[2]}</small></button>`).join('');r.hidden=false}
 function exRaioSet(v){st.fh=v;const d=$('#dfh');if(d)d.value=v;exRaio(0);save();render();try{renderExh()}catch(e){}}
-function exAneis(O,mh,R1,RM){const g=exQ('.exrings'),hs=[1.5,3,5,8,13].filter(h=>h<=mh-.5&&(h-.7)*780<=RM);if(R1<=RM)hs.push(mh);const cir=r=>EXG(d3.geoCircle().center([O.lon,O.lat]).radius(r/111.2)());
- g.innerHTML=hs.slice().reverse().map((h,j)=>`<path class="exband" style="animation-delay:${((hs.length-1-j)*.12).toFixed(2)}s" d="${cir(Math.max(120,(h-.7)*780))}"/>`).join('')+hs.map((h,i)=>{const r=Math.max(120,(h-.7)*780),fim=i===hs.length-1&&R1<=RM,[x,y]=EXP([O.lon,Math.max(-84,O.lat-r/111.2)]);
-  return`<path class="exring${fim?' fim':''}" style="animation-delay:${(i*.15).toFixed(2)}s" d="${cir(r)}"/><text class="exrl${fim?' fim':''}" style="animation-delay:${(i*.15+.25).toFixed(2)}s" data-x="${x}" data-y="${y}" x="${x}" y="${y}">${fim?'até ':''}${hrs(h)} h</text>`}).join('')
-  +(R1>RM&&hs.length?(()=>{const r=(hs[hs.length-1]-.7)*780,[x,y]=EXP([O.lon,Math.max(-84,O.lat-r/111.2-6)]);return`<text class="exrl fim" data-x="${x}" data-y="${y}" x="${x}" y="${y}" style="animation-delay:.8s">e além · até ${hrs(mh)} h</text>`})():'');exEsc()}
+function exAneis(O,mh,R1,RM){const g=exQ('.exrings'),hs=[1.5,3,5,8,13].filter(h=>h<=mh-.5&&(h-.7)*780<=RM);if(R1<=RM)hs.push(mh);
+ const cir=r=>EXG(d3.geoCircle().center([O.lon,O.lat]).radius(Math.max(.05,r/111.2))()),rr=h=>Math.max(120,(h-.7)*780),edge=hs.length?rr(hs[hs.length-1]):0,lab=(r,x)=>EXP([O.lon,Math.max(-84,O.lat-r/111.2-(x||0))]);
+ g.innerHTML=hs.slice().reverse().map(h=>`<path class="exband" data-r="${rr(h)}"/>`).join('')+hs.map((h,i)=>{const r=rr(h),fim=i===hs.length-1&&R1<=RM,[x,y]=lab(r);
+  return`<path class="exring${fim?' fim':''}" data-r="${r}"/><text class="exrl${fim?' fim':''}" data-x="${x}" data-y="${y}" x="${x}" y="${y}">${fim?'até ':''}${hrs(h)} h</text>`}).join('')
+  +(R1>RM&&edge?(()=>{const[x,y]=lab(edge,6);return`<text class="exrl fim" data-x="${x}" data-y="${y}" x="${x}" y="${y}">e além · até ${hrs(mh)} h</text>`})():'');
+ // o radar responde ao filtro: cresce ou encolhe do alcance anterior até o novo, e só então mostra as horas
+ const P=[...g.querySelectorAll('path')],L=[...g.querySelectorAll('text')],k0=EX.edge&&edge?Math.max(.3,Math.min(2.5,EX.edge/edge)):.35,id=EX.run,t0=performance.now();EX.edge=edge;
+ L.forEach(t=>t.classList.add('esp'));const pos=k=>P.forEach(p=>p.setAttribute('d',cir(+p.dataset.r*k)));pos(k0);
+ const f=t=>{const q=id===EX.run?Math.min(1,(t-t0)/950):1,e=1-(1-q)**3;pos(k0+(1-k0)*e);if(q<1)requestAnimationFrame(f);else L.forEach(t=>t.classList.remove('esp'))};requestAnimationFrame(f);exEsc()}
 // tocar num país (com zoom) abre os destinos dele e leva à lista já filtrada
 function exPaisFim(){exQQ('.exct .sel').forEach(p=>p.classList.remove('sel'));EX.pais=null}
 function exPaisCard(c){const mn=exQ('.exmini'),L=D.map((d,i)=>[d,i]).filter(([d])=>ILHA[c]?d[0]===c:!ILHA[d[0]]&&ctry(d).map(cfix).includes(c)),R=L.filter(([d,i])=>EX.rk.has(i)).sort((a,b)=>EX.rk.get(b[1]).o.sc-EX.rk.get(a[1]).o.sc),top=(R.length?R:L).slice(0,3),q=myWHas(c),f=top[0]&&top[0][0][0];
