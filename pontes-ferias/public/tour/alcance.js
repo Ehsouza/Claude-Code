@@ -22,7 +22,7 @@ const svg=$('#map');
 // pontos dos destinos
 const P=DEST.map(d=>{const xy=proj([d[3],d[2]]);const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',xy[0]);c.setAttribute('cy',xy[1]);c.setAttribute('class','p');$('#pts').appendChild(c);return{d,c,in:false,km:0}});
 function raio(){const r=vb[2]/320;P.forEach(p=>p.c.setAttribute('r',p.c.classList.contains('top')?r*1.9:p.in?r*1.25:r*.8))}
-function origem(){const xy=proj([O[3],O[2]]);$('#og').innerHTML=`<circle class="orig" cx="${xy[0]}" cy="${xy[1]}" r="${vb[2]/140}"/><text class="olab" x="${xy[0]+vb[2]/90}" y="${xy[1]-vb[2]/120}" style="font-size:${vb[2]/42}px">${esc(O[0])}</text>`}
+function origem(){const xy=proj([O[3],O[2]]);$('#og').innerHTML=`<circle class="orig" cx="${xy[0]}" cy="${xy[1]}" r="${vb[2]/140}"/><text class="olab" x="${xy[0]+vb[2]/90}" y="${xy[1]-vb[2]/120}" style="font-size:${vb[2]/42}px;stroke-width:${vb[2]/250}px">${esc(O[0])}</text>`}
 // câmera: anima o viewBox para caber o círculo, na proporção da tela
 function alvo(geo){const [[x0,y0],[x1,y1]]=gp.bounds(geo),pad=.12;let w=(x1-x0)*(1+2*pad),h=(y1-y0)*(1+2*pad);
  const a=svg.clientWidth/svg.clientHeight;if(w/h>a)h=w/a;else w=h*a;
