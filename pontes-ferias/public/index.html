@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Bora?"><meta name="theme-color" content="#0d6b61">
+<link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Bora?"><meta name="theme-color" content="#2450e6">
 <title>Bora? · Pontes 2027 Barcelona</title>
 <meta name="claude:search" content="Planejador de viagens para os feriados e pontes de 2027 em Barcelona. Escolha uma ponte no calendário do ano, veja quantos dias de férias ela custa, e um mapa-múndi classifica destinos pelo clima daquela época, distância de voo e estilo de viagem. Mostra preço estimado do voo, permite esconder países já visitados e destaca combos de dois países vizinhos. Marca datas ocupadas e avisa quando uma ponte choca com elas. Organizado em abas (Pontes, Destinos, Roteiros, Recomendado pelo Claude, Plano, Feriados), incluindo datas especiais como o eclipse total de 2 de agosto de 2027, com cabeçalho fixo. Traz roteiros prontos dia a dia (Viena e Bratislava; Coreia e Japão) e um plano anual com orçamento de dias de férias, que dá para copiar. Parece um mapa de rotas de revista de bordo com um calendário.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE calm product UI for people planning long weekends out of Barcelona
-   IDEA "mar i sol": the Mediterranean in two colours. Sea for what you choose, sun for the days off
-   PICTURE the year calendar with holidays as sun dots and the chosen ponte in sea green; the next trip as a boarding pass
-   COLOUR white or deep-night ground, sea-salt greys, sea green (--acc) for actions and the chosen ponte, sun amber (--acc2/--sun) for holidays and Claude picks, muted red for conflicts
-   TYPE Bricolage Grotesque 700 for page titles (travel-poster voice) + Geist for everything else
+/* VOICE calm, minimal product UI for two people planning trips
+   IDEA a quiet planning app: monochrome calendar and atlas, ink marks on paper
+   PICTURE the 2027 year line with bridges as grey bars, the chosen one in ink; a pale world map with ink dots sized by score
+   COLOUR white or near-black ground, neutral greys, cobalt for actions and best picks, a little coral for holidays and Claude picks, muted red for conflicts
+   TYPE Geist 600 for titles + Geist 400 for text
    LAYOUT sticky header with tabs; each tab one focused view. Phone: tabs move to a bottom bar */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1620);--ink:light-dark(#13212f,#eef2f4);--mut:light-dark(#5d6a74,#9aa7b0);--bd:light-dark(#e3e8e6,#1f2c37);--pan:light-dark(#f3f5f4,#131f2a);--sub:light-dark(#d3dbd8,#34434f);--mid:light-dark(#93a0a8,#66757f);--warn:light-dark(#b42318,#f97066);--land:light-dark(#e6ebe9,#1a2833);--ocean:light-dark(#f1f7f6,#0a1a22);--brd:light-dark(#ffffff,#0c1620);--acc:light-dark(#0d6b61,#4fd1bd);--on:light-dark(#ffffff,#0c1620);--acc2:light-dark(#a65a00,#ffb547);--sun:light-dark(#ffc940,#e0a72e);--tint:light-dark(#e4f2ef,#10292b);--disp:'Bricolage Grotesque',Geist,system-ui,sans-serif}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0c);--ink:light-dark(#111113,#f2f2f3);--mut:light-dark(#6e6e76,#9b9ba4);--bd:light-dark(#e8e8eb,#242427);--pan:light-dark(#f7f7f8,#141416);--sub:light-dark(#d6d6db,#3b3b41);--mid:light-dark(#9a9aa2,#6b6b73);--warn:light-dark(#b42318,#f97066);--land:light-dark(#e9e9ec,#1d1d20);--ocean:light-dark(#f3f6fd,#0d1120);--brd:light-dark(#ffffff,#0b0b0c);--acc:light-dark(#2450e6,#7d9bff);--on:light-dark(#ffffff,#0b0b0c);--sun:light-dark(#e2582c,#ff8a5c);--disp:Geist,system-ui,sans-serif;--acc2:light-dark(#e2582c,#ff8a5c);--tint:light-dark(#eff3ff,#121a33)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -893,7 +893,7 @@ a{text-underline-offset:3px}
 .cal .d.hol{color:var(--acc2)}
 .cal .d.hol::after,.rleg .hol::after{background:var(--sun);width:5px;height:5px;margin-left:-2.5px}
 /* next trip = boarding pass */
-.cdn{--tk:light-dark(#0d6b61,#12544d);--tkon:#ffffff;position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;padding:0;border-radius:18px;background:var(--tk);color:var(--tkon);overflow:hidden;max-width:620px}
+.cdn{--tk:light-dark(#2450e6,#1a3299);--tkon:#ffffff;position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;padding:0;border-radius:18px;background:var(--tk);color:var(--tkon);overflow:hidden;max-width:620px}
 .cdn::before,.cdn::after{content:'';position:absolute;right:118px;width:22px;height:22px;border-radius:50%;background:var(--bg);transform:translateX(50%)}
 .cdn::before{top:-11px}.cdn::after{bottom:-11px}
 .cdm{display:flex;flex-direction:column;gap:2px;padding:18px 22px 20px}
@@ -901,7 +901,7 @@ a{text-underline-offset:3px}
 .cdn .cdm>b{font-family:var(--disp);font-weight:700;font-size:34px;letter-spacing:-.02em;line-height:1.05;margin:2px 0}
 .cdm>span:last-child{font-size:15px;color:color-mix(in srgb,var(--tkon) 86%,transparent)}
 .cdc{width:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:2px dashed color-mix(in srgb,var(--tkon) 45%,transparent);padding:14px 8px}
-.cdc .cdd{font-family:var(--disp);font-size:40px;font-weight:700;color:#ffc940;line-height:1;font-variant-numeric:tabular-nums}
+.cdc .cdd{font-family:var(--disp);font-size:40px;font-weight:700;color:#fff;line-height:1;font-variant-numeric:tabular-nums}
 .cdc span{font-size:13px;color:color-mix(in srgb,var(--tkon) 80%,transparent)}
 /* diary stats */
 .dstats div{background:var(--pan);border-color:transparent}
@@ -1081,6 +1081,78 @@ a{text-underline-offset:3px}
  .pnf{position:sticky;bottom:0;margin-inline:-16px;padding:12px 16px calc(14px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--bd);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
  .pnf a,.pnf button{flex:none;min-height:44px;display:inline-flex;align-items:center}
 }
+/* ---- Primeiro acesso: o tour "Histórias" (direção A). Cada passo é um campo de cor da marca em tela cheia ---- */
+html.trab,html.trab body{overflow:hidden}
+.tour{--c0:light-dark(#2450e6,#1a3299);--c2:light-dark(#e2582c,#b8441f);--c3:light-dark(#c4a8ef,#3b2d66);--c4:light-dark(#a5d2f7,#17344f);--c5:#0b0b0c;position:fixed;inset:0;z-index:300;display:flex;flex-direction:column;background:var(--c0);color:#fff;transition:background .6s ease,color .6s ease;font-family:Geist,system-ui,sans-serif}
+.tour[hidden]{display:none}
+.tour button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.trtop{display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top) + 12px) 16px 6px}
+.trbars{flex:1;display:flex;gap:4px}.trbars i{flex:1;height:3px;border-radius:3px;background:currentColor;opacity:.22;position:relative;overflow:hidden}
+.trbars i.ok{opacity:.9}.trbars i.at::after{content:"";position:absolute;inset:0;background:currentColor;transform-origin:left;animation:trenche 1.2s ease forwards}
+@keyframes trenche{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.trlnk{font-size:15px;font-weight:500;opacity:.85;padding:6px 6px;min-width:32px}
+.trpalco{flex:1;position:relative}
+.trp{position:absolute;inset:0;display:flex;flex-direction:column;padding:8px 24px calc(env(safe-area-inset-bottom) + 20px);opacity:0;pointer-events:none;transform:translateX(30px);transition:opacity .45s ease,transform .45s cubic-bezier(.2,.8,.2,1);overflow-y:auto}
+.trp.on{opacity:1;pointer-events:auto;transform:none}.trp.sai{transform:translateX(-30px)}
+.trmid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;max-width:520px;width:100%;margin:0 auto}
+.trmid.trtopo{justify-content:flex-start;padding-top:5vh}
+.trpe{max-width:520px;width:100%;margin:12px auto 0;display:flex;gap:10px;align-items:center}.trpe.trcol{flex-direction:column}
+.trcta{flex:1;width:100%;min-height:54px;border-radius:16px;font-weight:600;font-size:17px;background:var(--ink)!important;color:var(--bg)!important;transition:transform .15s}
+.trcta:active{transform:scale(.97)}.trcta.trcl{background:#fff!important;color:#111113!important}
+.trh1{font-size:clamp(34px,9vw,48px);line-height:1.02;letter-spacing:-.035em;font-weight:600;margin:0;font-family:Geist,system-ui,sans-serif}
+.trh2{font-size:clamp(27px,7.2vw,38px);line-height:1.06;letter-spacing:-.03em;font-weight:600;margin:0;font-family:Geist,system-ui,sans-serif}
+.trsub{font-size:17px;line-height:1.45;opacity:.85;max-width:30em;margin:0}
+.trkick{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.trnota{font-size:13.5px;opacity:.85;margin:0}.trnota button{text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.trlogo{font-size:clamp(64px,19vw,104px);font-weight:600;letter-spacing:-.05em;line-height:.9;display:flex;align-items:center;gap:.12em}
+.trlogo b{width:.2em;height:.2em;border-radius:50%;background:#ff8a5c;display:inline-block;animation:trpulsa 2.4s ease-in-out infinite}
+@keyframes trpulsa{50%{transform:scale(1.35)}}
+.trsw{position:relative;margin-top:30px}
+.trsem{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.trdia{aspect-ratio:.78;border-radius:12px;background:rgb(255 255 255 / .14);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;font-weight:500;transform:translateY(14px);opacity:0;transition:all .5s cubic-bezier(.2,.9,.3,1.3);min-width:0}
+.trdia em{font-style:normal;font-size:20px;font-weight:600}.trdia s{text-decoration:none;font-size:17px;height:20px}
+.trdia.vis{transform:none;opacity:1}
+.trdia.fds{background:rgb(255 255 255 / .3)}.trdia.fer{background:#ff8a5c;color:#111113}.trdia.vac{background:#fff;color:#2450e6}
+#trsem2 .trdia.fer{background:#111113;color:#fff}#trsem2 .trdia.vac{color:#b8441f}
+.trarco{position:absolute;left:0;top:-34px;width:100%;height:30px;pointer-events:none;overflow:visible}
+.trarco path{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 1.1s ease}
+.trarco.vis path{stroke-dashoffset:0}
+.trarco text{font-size:13px;font-weight:600;fill:currentColor;opacity:0;transition:opacity .4s .9s}.trarco.vis text{opacity:1}
+.trbusca{height:56px;border-radius:16px;border:1.5px solid var(--bd);background:var(--pan);padding:0 18px;font:inherit;font-size:18px;color:var(--ink);width:100%;outline:none}
+.trbusca:focus{border-color:var(--acc)}
+.trlista{display:flex;flex-direction:column;gap:2px;margin:0 -6px;padding:0 6px}
+.trcid{display:flex;align-items:center;gap:12px;padding:12px 10px;border-radius:12px;text-align:left;font-size:17px;color:var(--ink)!important}
+.trcid:hover,.trcid:focus-visible{background:var(--pan)!important}.trcid small{color:var(--mut);margin-left:auto;font-size:13px}
+.trcarrega{display:flex;gap:6px;padding:14px}.trcarrega i{width:8px;height:8px;border-radius:50%;background:var(--acc);animation:trpula .9s infinite}
+.trcarrega i:nth-child(2){animation-delay:.15s}.trcarrega i:nth-child(3){animation-delay:.3s}@keyframes trpula{50%{transform:translateY(-8px)}}
+.trconta{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-weight:600;opacity:0;transform:translateY(10px);transition:all .6s}
+.trconta.vis{opacity:1;transform:none}.trconta big{font-size:clamp(56px,16vw,84px);letter-spacing:-.05em;line-height:1}.trconta span{font-size:19px;opacity:.9}
+.trleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;font-weight:500;opacity:.9}.trleg i{display:inline-block;width:11px;height:11px;border-radius:4px;margin-right:6px;vertical-align:-1px}
+.trano{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end;height:150px}
+.trmes{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:100%;font-size:11px;font-weight:500}
+.trmes .trcol2{width:100%;flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:3px}
+.trpt{width:100%;border-radius:6px;background:var(--ink)!important;transform:scaleY(0);transform-origin:bottom;transition:transform .5s cubic-bezier(.2,.9,.3,1.4)}
+.trpt.vis{transform:none}.trpt.sel{background:var(--acc2)!important}
+.trnum{display:flex;gap:22px;flex-wrap:wrap}.trnum div{display:flex;flex-direction:column}.trnum b{font-size:34px;letter-spacing:-.04em;font-weight:600}.trnum small{font-size:13px;opacity:.8}
+.trchips{display:flex;gap:8px;overflow-x:auto;margin:0 -24px;padding:0 24px 4px;scrollbar-width:none}
+.trchip{flex:none;padding:10px 14px;border-radius:14px;background:light-dark(rgb(0 0 0 / .08),rgb(255 255 255 / .1))!important;font-size:14px;font-weight:500;text-align:left;line-height:1.3;transition:all .2s}
+.trchip small{display:block;opacity:.75;font-size:12px}.trchip.sel{background:var(--ink)!important;color:var(--bg)!important}
+.trposters{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:4px 24px 10px;scrollbar-width:none}
+.trpost{flex:none;width:min(72vw,280px);scroll-snap-align:center;border-radius:22px;background:var(--bg);color:var(--ink);padding:14px;display:flex;flex-direction:column;gap:8px;box-shadow:0 12px 30px -12px rgb(0 0 0 / .35);transform:translateX(60px) rotate(3deg);opacity:0;transition:all .6s cubic-bezier(.2,.9,.3,1.2)}
+.trpost.vis{transform:none;opacity:1}
+.trph{height:130px;border-radius:14px;background:var(--pan) center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-size:52px}
+.trph:not(.noph)[style*=background-image]{font-size:0}
+.trpost h3{font-size:22px;letter-spacing:-.02em;font-weight:600;margin:4px 0 0}.trpost p{font-size:14px;color:var(--mut);margin:0}
+.trpp{min-height:44px;border-radius:12px;background:var(--acc)!important;color:light-dark(#fff,#0b0b0c)!important;font-weight:600;font-size:15px;transition:all .25s;margin-top:4px}
+.trpp.ok{background:var(--ink)!important;color:var(--bg)!important}
+.trburst{position:fixed;pointer-events:none;font-size:22px;z-index:310;animation:trvoa 1s ease-out forwards}
+@keyframes trvoa{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.trleque{display:flex;flex-direction:column;gap:10px}
+.trcarta{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:18px;background:rgb(255 255 255 / .07);border:1px solid rgb(255 255 255 / .1);transform:translateY(24px);opacity:0;transition:all .55s cubic-bezier(.2,.9,.3,1.2)}
+.trcarta.vis{transform:none;opacity:1}.trcarta .tre{font-size:30px}.trcarta b{font-size:17px;display:block;margin-bottom:2px}.trcarta p{font-size:14px;opacity:.75;line-height:1.4;margin:0}
+.trgoog{font-size:15px;opacity:.85;text-decoration:underline;text-underline-offset:3px;padding:8px}
+.anf a[data-tour] b::before{content:'✨ '}
+@media (prefers-reduced-motion:reduce){.tour *{transition-duration:.01s!important;animation:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1314,6 +1386,73 @@ a{text-underline-offset:3px}
 <dialog id="mdlg" class="mdlg" aria-label="Match de destinos"><div class="mtop"><div class="mh"></div><button data-mclose aria-label="Fechar">×</button></div><div class="mtabs"></div><div class="mb"></div></dialog>
 <dialog class="gd" id="gd" aria-labelledby="gdt"><div class="gs" id="gds"></div></dialog>
 
+<div class="tour" id="tour" hidden role="dialog" aria-modal="true" aria-label="Como funciona o Bora?">
+ <div class="trtop"><button type="button" class="trlnk" id="trback" aria-label="Voltar" hidden>‹</button><div class="trbars" id="trbars"></div><button type="button" class="trlnk" id="trskip">Pular</button></div>
+ <div class="trpalco" id="trpalco">
+  <section class="trp" data-p="0">
+   <div class="trmid">
+    <div class="trlogo"><b></b>Bora?</div>
+    <h1 class="trh1">Mais folga com<br>menos férias.</h1>
+    <div class="trsw"><svg class="trarco" id="trarco0" viewBox="0 0 700 30" preserveAspectRatio="none" aria-hidden="true"><path/><text y="8" text-anchor="middle"></text></svg><div class="trsem" id="trsem0"></div></div>
+    <p class="trsub">Feriado + fim de semana + 1 dia de férias. O Bora? acha essas pontes no seu ano e ajuda a decidir para onde ir.</p>
+   </div>
+   <div class="trpe"><button type="button" class="trcta trcl" data-trgo="1">Começar</button></div>
+  </section>
+  <section class="trp" data-p="1">
+   <div class="trmid trtopo">
+    <span class="trkick" style="color:var(--acc)">1 pergunta só</span>
+    <h2 class="trh2">Onde você mora?</h2>
+    <p class="trsub" style="color:var(--mut);opacity:1">Os feriados e a cidade de partida das viagens vêm daí. Dá para mudar depois.</p>
+    <input class="trbusca" id="trbusca" placeholder="Buscar cidade" autocomplete="off" aria-label="Cidade">
+    <div class="trlista" id="trlista" role="listbox" aria-label="Cidades"></div>
+   </div>
+  </section>
+  <section class="trp" data-p="2">
+   <div class="trmid">
+    <span class="trkick">O truque da ponte</span>
+    <h2 class="trh2" id="trt2"></h2>
+    <div class="trsw"><svg class="trarco" id="trarco2" viewBox="0 0 700 30" preserveAspectRatio="none" aria-hidden="true"><path/><text y="8" text-anchor="middle"></text></svg><div class="trsem" id="trsem2"></div></div>
+    <div class="trleg"><span><i style="background:#111113"></i>feriado</span><span><i style="background:rgb(255 255 255 / .45)"></i>fim de semana</span><span><i style="background:#fff"></i>dia de férias</span></div>
+    <div class="trconta" id="trconta"><big id="trcn">0</big><span id="trct"></span></div>
+    <p class="trnota" id="trcal"></p>
+   </div>
+   <div class="trpe"><button type="button" class="trcta trcl" data-trgo="3">Ver o meu ano</button></div>
+  </section>
+  <section class="trp" data-p="3">
+   <div class="trmid">
+    <span class="trkick" id="trk3"></span>
+    <h2 class="trh2" id="trt3"></h2>
+    <div class="trano" id="trano"></div>
+    <div class="trnum"><div><b id="trn1">0</b><small>pontes</small></div><div><b id="trn2">0</b><small>dias livres</small></div><div><b id="trn3">0</b><small>de férias</small></div></div>
+    <p class="trsub" style="font-size:15px">Escolha uma para ver para onde ir:</p>
+    <div class="trchips" id="trchips"></div>
+   </div>
+   <div class="trpe"><button type="button" class="trcta" data-trgo="4">Para onde ir?</button></div>
+  </section>
+  <section class="trp" data-p="4">
+   <div class="trmid">
+    <span class="trkick" id="trk4"></span>
+    <h2 class="trh2" id="trt4"></h2>
+    <div class="trposters" id="trposters"></div>
+    <p class="trsub" style="font-size:14px">No app são cerca de 1.000 destinos, com clima mês a mês, fotos, o que fazer e como chegar.</p>
+   </div>
+   <div class="trpe"><button type="button" class="trcta" data-trgo="5">Continuar</button></div>
+  </section>
+  <section class="trp" data-p="5">
+   <div class="trmid">
+    <span class="trkick">E depois</span>
+    <h2 class="trh2">O Bora? cuida do resto.</h2>
+    <div class="trleque">
+     <div class="trcarta"><span class="tre">🧳</span><div><b>Viagem e roteiro</b><p>Uma ou várias paradas, noites, roteiro dia a dia e custos.</p></div></div>
+     <div class="trcarta"><span class="tre">💘</span><div><b>Junto com quem viaja</b><p>Cada um vota nos destinos; o app mostra onde vocês combinam.</p></div></div>
+     <div class="trcarta"><span class="tre">📅</span><div><b>Plano do ano</b><p>O que vai em cada ponte e quantos dias de férias sobram para cada um.</p></div></div>
+     <div class="trcarta"><span class="tre">📔</span><div><b>Diário</b><p>Mapa de onde já foram, conquistas e a retrospectiva do ano.</p></div></div>
+    </div>
+   </div>
+   <div class="trpe trcol"><button type="button" class="trcta trcl" id="trfim">Abrir o meu ano</button><button type="button" class="trgoog" id="trgoog">Entrar com Google para salvar e convidar</button></div>
+  </section>
+ </div>
+</div>
 <script src="d3.min.js"></script>
 <script>
 {
@@ -3135,7 +3274,7 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;
  fu.forEach(x=>{const m=x.s.a.getMonth();if(m!==lm){h+=`<h2 class="anm">${x.s.a.toLocaleDateString('pt-BR',{month:'long'})}</h2>`;lm=m}h+=row(x)});
  if(!fu.length)h+=`<p class="ane">As pontes de ${Y} já passaram. Troquem o ano lá em cima para planejar o próximo.</p>`;
  if(pa.length)h+=`<details class="anp"><summary>Já passaram (${pa.length})</summary>${pa.map(row).join('')}</details>`;
- h+=`</section><nav class="anf" aria-label="Mais sobre o ano"><a href="#pontes" data-go="pontes"><b>Calendário do ano</b><span>todos os dias, feriados e pontes</span></a><a href="#feriados" data-go="feriados"><b>Feriados de ${esc(lugar)}</b><span>${HOL.length} no ano, e dá para pôr os da sua cidade</span></a><a href="#claude" data-go="claude"><b>Datas especiais</b><span>eclipse, festas e estações no auge</span></a><a href="#plano" data-go="plano"><b>Plano e férias</b><span>dias de cada um, alertas de preço, agenda</span></a></nav>`;
+ h+=`</section><nav class="anf" aria-label="Mais sobre o ano"><a href="#" data-tour><b>Como funciona o Bora?</b><span>o tour de 1 minuto, de novo</span></a><a href="#pontes" data-go="pontes"><b>Calendário do ano</b><span>todos os dias, feriados e pontes</span></a><a href="#feriados" data-go="feriados"><b>Feriados de ${esc(lugar)}</b><span>${HOL.length} no ano, e dá para pôr os da sua cidade</span></a><a href="#claude" data-go="claude"><b>Datas especiais</b><span>eclipse, festas e estações no auge</span></a><a href="#plano" data-go="plano"><b>Plano e férias</b><span>dias de cada um, alertas de preço, agenda</span></a></nav>`;
  box.innerHTML=h;try{photoObs()}catch(e){}}
 function openPonte(id){if(!WIN.some(w=>w.id===id))return;st.w=id;st.sel=null;save();render();fillPonte();const d=document.getElementById('pnt');if(!d.open)d.showModal();document.getElementById('pnts').scrollTop=0}
 function fillPonte(){const w=win(st.w),k=vi(w),v=w.v[k],s=stats(v),pl=st.plan[w.id],cs=conf(v),rec=RECY().find(o=>o.w===w.id),top=apRank(w,v).out.slice(0,6);
@@ -3935,9 +4074,133 @@ const firstName=u=>((u&&u.displayName)||'').trim().split(/\s+/)[0]||'Eu';
 const newCode=()=>Array.from(crypto.getRandomValues(new Uint8Array(9)),b=>'abcdefghijkmnpqrstuvwxyz23456789'[b%32]).join('');
 const inviteUrl=()=>GDOC&&GDOC.convite?location.origin+'/?g='+encodeURIComponent(GID)+'&c='+encodeURIComponent(GDOC.convite):'';
 let FB=null;// funções do Firebase, quando carregado
-function welShow(){const w=$('#wel');if(!w)return;let ok=false;try{ok=!!localStorage.getItem('pontes_wel')}catch(e){}w.hidden=ok||!!USER||(st.trips||[]).length>0;const b=w.querySelector('[data-welin]');if(b)b.hidden=!FB}
+function welShow(){const w=$('#wel');if(!w)return;let ok=false;try{ok=!!localStorage.getItem('pontes_wel')}catch(e){}w.hidden=true;if(typeof trMaybe==='function'&&document.getElementById('tour'))trMaybe();const b=w.querySelector('[data-welin]');if(b)b.hidden=!FB}
 document.addEventListener('click',e=>{if(e.target.closest('[data-welok]')){LS.set('pontes_wel','1');welShow()}else if(e.target.closest('[data-welin]')&&FB){LS.set('pontes_wel','1');FB.login()}});
 setTimeout(welShow,0);
+// ---- Primeiro acesso: tour "Histórias" (direção A do redesign). Só pergunta a cidade; o resto vem dos dados do app. ----
+// Pontos de referência das regiões com feriados próprios: a cidade escolhida pega a região do ponto mais perto.
+const TR_REGP=[['ES-AN',37.39,-5.98],['ES-AN',36.72,-4.42],['ES-AN',37.18,-3.6],['ES-AN',36.53,-6.29],['ES-AN',37.89,-4.78],['ES-AN',36.84,-2.46],['ES-AR',41.65,-0.88],['ES-AS',43.36,-5.85],['ES-AS',43.54,-5.66],['ES-CB',43.46,-3.8],['ES-CE',35.89,-5.32],['ES-CL',41.65,-4.72],['ES-CL',42.6,-5.57],['ES-CL',40.97,-5.66],['ES-CL',42.34,-3.7],['ES-CM',39.86,-4.03],['ES-CM',38.99,-1.86],['ES-CN',28.12,-15.43],['ES-CN',28.46,-16.25],['ES-CN',28.96,-13.55],['ES-CT',41.39,2.17],['ES-CT',41.98,2.82],['ES-CT',41.12,1.25],['ES-CT',41.62,.62],['ES-EX',38.88,-6.97],['ES-EX',39.47,-6.37],['ES-GA',42.88,-8.54],['ES-GA',43.36,-8.41],['ES-GA',42.24,-8.72],['ES-IB',39.57,2.65],['ES-IB',38.91,1.43],['ES-IB',39.89,4.26],['ES-MC',37.99,-1.13],['ES-MC',37.6,-.98],['ES-MD',40.42,-3.7],['ES-ML',35.29,-2.94],['ES-NC',42.81,-1.64],['ES-PV',43.26,-2.93],['ES-PV',43.32,-1.98],['ES-PV',42.85,-2.67],['ES-RI',42.47,-2.45],['ES-VC',39.47,-.38],['ES-VC',38.35,-.48],['ES-VC',39.99,-.05],
+ ['PT-01',40.64,-8.65],['PT-02',38.02,-7.86],['PT-03',41.55,-8.42],['PT-04',41.81,-6.76],['PT-05',39.82,-7.49],['PT-06',40.2,-8.41],['PT-07',38.57,-7.91],['PT-08',37.02,-7.93],['PT-08',37.1,-8.67],['PT-09',40.54,-7.27],['PT-10',39.74,-8.81],['PT-11',38.72,-9.14],['PT-12',39.29,-7.43],['PT-13',41.15,-8.61],['PT-14',39.24,-8.69],['PT-15',38.52,-8.89],['PT-16',41.69,-8.83],['PT-17',41.3,-7.74],['PT-18',40.66,-7.91],['PT-20',37.74,-25.67],['PT-20',38.66,-27.22],['PT-30',32.65,-16.91],
+ ['BR-AC',-9.97,-67.81],['BR-AL',-9.67,-35.74],['BR-AM',-3.12,-60.02],['BR-AP',.03,-51.07],['BR-BA',-12.97,-38.5],['BR-BA',-16.45,-39.06],['BR-BA',-14.79,-39.05],['BR-CE',-3.73,-38.53],['BR-CE',-7.21,-39.32],['BR-DF',-15.79,-47.88],['BR-ES',-20.32,-40.34],['BR-GO',-16.68,-49.25],['BR-MA',-2.53,-44.3],['BR-MG',-19.92,-43.94],['BR-MG',-18.92,-48.28],['BR-MG',-21.76,-43.35],['BR-MG',-16.73,-43.86],['BR-MS',-20.44,-54.65],['BR-MT',-15.6,-56.1],['BR-PA',-1.46,-48.5],['BR-PA',-2.44,-54.71],['BR-PB',-7.12,-34.86],['BR-PE',-8.05,-34.88],['BR-PE',-9.39,-40.5],['BR-PI',-5.09,-42.8],['BR-PR',-25.43,-49.27],['BR-PR',-25.52,-54.59],['BR-PR',-23.31,-51.16],['BR-RJ',-22.91,-43.17],['BR-RJ',-22.75,-41.88],['BR-RN',-5.79,-35.21],['BR-RO',-8.76,-63.9],['BR-RR',2.82,-60.67],['BR-RS',-30.03,-51.23],['BR-RS',-29.17,-51.18],['BR-RS',-31.77,-52.34],['BR-SC',-27.6,-48.55],['BR-SC',-26.3,-48.85],['BR-SC',-27.1,-52.62],['BR-SE',-10.91,-37.07],['BR-SP',-22.91,-47.06],['BR-SP',-21.18,-47.81],['BR-SP',-23.96,-46.33],['BR-SP',-22.32,-49.07],['BR-SP',-23.18,-45.88],['BR-SP',-20.82,-49.38],['BR-TO',-10.18,-48.33],
+ ['DE-BB',52.39,13.07],['DE-BE',52.52,13.4],['DE-BW',48.78,9.18],['DE-BW',49.01,8.4],['DE-BW',47.99,7.84],['DE-BY',48.14,11.58],['DE-BY',49.45,11.08],['DE-BY',48.37,10.9],['DE-HB',53.08,8.8],['DE-HE',50.11,8.68],['DE-HE',50.08,8.24],['DE-HH',53.55,9.99],['DE-MV',54.09,12.14],['DE-MV',53.63,11.41],['DE-NI',52.37,9.74],['DE-NI',52.27,10.52],['DE-NW',51.23,6.78],['DE-NW',50.94,6.96],['DE-NW',51.51,7.47],['DE-NW',51.96,7.63],['DE-RP',49.99,8.27],['DE-SH',54.32,10.14],['DE-SL',49.24,6.99],['DE-SN',51.05,13.74],['DE-SN',51.34,12.37],['DE-ST',52.13,11.63],['DE-ST',51.48,11.97],['DE-TH',50.98,11.03],
+ ['AT-1',47.85,16.52],['AT-2',46.62,14.31],['AT-3',48.2,15.63],['AT-4',48.31,14.29],['AT-5',47.81,13.04],['AT-6',47.07,15.44],['AT-7',47.27,11.4],['AT-8',47.5,9.75],['AT-9',48.21,16.37],
+ ['GB-ENG',51.51,-.13],['GB-ENG',53.48,-2.24],['GB-ENG',52.49,-1.89],['GB-ENG',54.98,-1.61],['GB-ENG',51.45,-2.59],['GB-ENG',53.8,-1.55],['GB-ENG',53.41,-2.98],['GB-ENG',52.63,1.3],['GB-ENG',50.72,-1.88],['GB-ENG',50.37,-4.14],['GB-NIR',54.6,-5.93],['GB-SCT',55.95,-3.19],['GB-SCT',55.86,-4.25],['GB-SCT',57.15,-2.09],['GB-SCT',57.48,-4.22],['GB-WLS',51.48,-3.18],['GB-WLS',51.62,-3.94],['GB-WLS',53.22,-4.13]];
+function trCal(o){const c=(o[4]||'').toUpperCase();if(o[1]==='BCN')return'BCN';
+ if(c==='BR'&&o[0]==='São Paulo')return'BR-SÃOPAULO';
+ const rg=TR_REGP.filter(r=>r[0].slice(0,2)===c);
+ if(rg.length){const d=r=>(r[1]-o[2])**2+((r[2]-o[3])*Math.cos(o[2]*Math.PI/180))**2;return rg.reduce((a,b)=>d(b)<d(a)?b:a)[0]}
+ return FER_REG.some(r=>r[0]===c)?c:null}
+const TR={at:0,auto:false,cid:null,sel:null,tm:[]};
+const trQ=s=>document.querySelector('#tour '+s),trQQ=s=>[...document.querySelectorAll('#tour '+s)];
+const trLater=(f,ms)=>TR.tm.push(setTimeout(f,ms));
+const TRCOR=[['var(--c0)','#fff'],['var(--bg)','var(--ink)'],['var(--c2)','#fff'],['var(--c3)','var(--ink)'],['var(--c4)','var(--ink)'],['var(--c5)','#f2f2f3']];
+function trOpen(auto){const t=document.getElementById('tour');if(!t)return;TR.auto=!!auto;TR.sel=null;t.hidden=false;document.documentElement.classList.add('trab');
+ TR.cid=auto?null:VG_ORIG.find(o=>o[1]===(st.orig||'BCN'))||null;trGo(0)}
+function trClose(){const t=document.getElementById('tour');if(!t||t.hidden)return;TR.tm.forEach(clearTimeout);TR.tm=[];t.hidden=true;document.documentElement.classList.remove('trab');LS.set('pontes_wel','1');
+ const m=document.querySelector('meta[name=theme-color]');if(m)m.content='#2450e6'}
+// O tour abre sozinho só na primeira vez: sem conta, sem viagens, sem nada no plano e sem convite no link.
+function trMaybe(){const t=document.getElementById('tour');if(!t)return;
+ if(new URLSearchParams(location.search).has('tour')&&!trMaybe.feito){trMaybe.feito=1;trOpen(true);return}
+ const novo=!LS.get('pontes_wel')&&!USER&&!(st.trips||[]).length&&!Object.keys(st.plan||{}).length&&!new URLSearchParams(location.search).get('g');
+ if(novo&&t.hidden&&!trMaybe.feito){trMaybe.feito=1;trOpen(true)}else if(!novo&&!t.hidden&&TR.auto&&USER)trClose()}
+function trGo(p){if(p===2&&!TR.cid)p=1;if(p<0||p>5)return;TR.tm.forEach(clearTimeout);TR.tm=[];TR.at=p;
+ if(p>=2&&!TR.sel)TR.sel=trMelhor();
+ trQQ('.trp').forEach(s=>{const k=+s.dataset.p;s.classList.toggle('on',k===p);s.classList.toggle('sai',k<p)});
+ trQQ('#trbars i').forEach((b,k)=>{b.className=k<p?'ok':k===p?'at':''});
+ const t=document.getElementById('tour'),[bg,fg]=TRCOR[p];t.style.background=bg;t.style.color=fg;trQ('#trback').hidden=p===0;
+ requestAnimationFrame(()=>{const m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(t).backgroundColor});
+ [trP0,trP1,trP2,trP3,trP4,trP5][p]()}
+// As pontes do ano que ainda vêm, cada uma na versão que mais rende.
+function trPontes(){const t0=new Date();t0.setHours(0,0,0,0);
+ return WIN.filter(w=>!w.rec&&w.v.some(v=>days(v[1],v[2]).some(d=>d.getDay()%6!==0&&HS.has(key(d))))).map(w=>{const k=vi(w),v=w.v[k];return{w,k,v,s:stats(v)}}).filter(x=>x.s.b>=t0).sort((a,b)=>a.s.a-b.s.a)}
+// Para o truque: entre todas as versões das pontes, a que mais rende com 1 dia de férias.
+function trMelhor(){const t0=new Date();t0.setHours(0,0,0,0);const ps=trPontes();let best=null;
+ ps.forEach(x=>x.w.v.forEach((v,k)=>{const s=stats(v);if(s.vac===1&&s.b>=t0&&(!best||s.off>best.s.off))best={w:x.w,k,v,s}}));
+ return best||ps.slice().sort((a,b)=>b.s.off/(b.s.vac+.6)-a.s.off/(a.s.vac+.6))[0]||null}
+function trSemana(el,dias){el.style.gridTemplateColumns=`repeat(${dias.length},minmax(0,1fr))`;
+ el.innerHTML=dias.map(d=>`<div class="trdia" data-t="${d.t}"><span>${DOWL[d.d.getDay()].slice(0,3)}</span><em>${d.d.getDate()}</em><s></s></div>`).join('')}
+function trRevela(el,dias,arco,txt,t0){const ts=[...el.children];ts.forEach((t,k)=>trLater(()=>t.classList.add('vis'),t0+k*70));
+ const t1=t0+ts.length*70+250;
+ trLater(()=>ts.forEach(t=>{if(t.dataset.t==='fds')t.classList.add('fds')}),t1);
+ trLater(()=>ts.forEach(t=>{if(t.dataset.t==='fer'){t.classList.add('fer');t.querySelector('s').textContent='🎉'}}),t1+450);
+ trLater(()=>ts.forEach(t=>{if(t.dataset.t==='vac'){t.classList.add('vac');t.querySelector('s').textContent='🗓️'}}),t1+950);
+ const n=dias.length,i0=dias.findIndex(d=>d.p),i1=n-1-[...dias].reverse().findIndex(d=>d.p),W=700/n,xa=i0*W+8,xb=(i1+1)*W-8,xm=(xa+xb)/2;
+ arco.querySelector('path').setAttribute('d',`M ${xa} 28 Q ${xm} -18 ${xb} 28`);const tx=arco.querySelector('text');tx.setAttribute('x',xm);tx.textContent=txt;
+ arco.classList.remove('vis');trLater(()=>arco.classList.add('vis'),t1+1400);return t1+1400}
+function trConta(el,n,ms){const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/ms);el.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+// 0 · abertura: uma semana de exemplo vira ponte
+function trP0(){const b=new Date(2027,5,7),tp=['x','x','x','fer','vac','fds','fds'];const dias=tp.map((t,i)=>({d:new Date(+b+i*864e5),t,p:t!=='x'}));
+ trSemana(trQ('#trsem0'),dias);trRevela(trQ('#trsem0'),dias,trQ('#trarco0'),'4 dias livres',350)}
+// 1 · a cidade, entre as 1.175 cidades de partida
+const trNorm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const trFlag=c=>c&&c.length===2?String.fromCodePoint(...[...c.toUpperCase()].map(x=>127397+x.charCodeAt(0))):'📍';
+function trP1(){const i=trQ('#trbusca');i.value='';trLista('');setTimeout(()=>{try{i.focus({preventScroll:true})}catch(e){}},450)}
+function trLista(q){const n=trNorm(q.trim());let r;
+ if(!n){const top=['BCN','MAD','LIS','OPO','GRU','GIG','BSB','CNF','POA','CWB','SSA','REC','PAR','LON','BER','ROM','EZE'];r=top.map(c=>VG_ORIG.find(o=>o[1]===c)).filter(Boolean)}
+ else r=VG_ORIG.filter(o=>trNorm(o[0]).startsWith(n)||trNorm(o[5]).startsWith(n)||o[1].toLowerCase()===n).concat(VG_ORIG.filter(o=>!trNorm(o[0]).startsWith(n)&&trNorm(o[0]).includes(n))).slice(0,8);
+ trQ('#trlista').innerHTML=r.length?r.map(o=>`<button type="button" class="trcid" role="option" data-tric="${esc(o[1])}">${trFlag(o[4])} ${esc(o[0])}<small>${esc(o[1])}</small></button>`).join('')
+  :`<p class="trsub" style="font-size:15px;color:var(--mut);opacity:1;padding:10px">Não achamos “${esc(q)}”. Tente a cidade grande ou o aeroporto mais perto.</p>`}
+function trEscolhe(ia){const o=VG_ORIG.find(x=>x[1]===ia);if(!o)return;TR.cid=o;TR.sel=null;
+ trQ('#trlista').innerHTML='<div class="trcarrega"><i></i><i></i><i></i></div>';
+ st.orig=o[1];try{oselTxt()}catch(e){}VGCAND=null;UBK='';
+ const c=trCal(o);if(c){st.cal=c;CALK='';calLoad(c)}save();
+ const t0=Date.now(),pronto=()=>{if(c&&c!=='BCN'&&!FERC[c]&&Date.now()-t0<5000)return setTimeout(pronto,150);
+  CALK='';yearData();st.sel=null;applyYear();render();trGo(2)};setTimeout(pronto,500)}
+// 2 · o truque, com a ponte que mais rende com 1 dia de férias
+function trP2(){const x=TR.sel=TR.sel||trMelhor();if(!x){trGo(3);return}
+ const a=new Date(+x.s.a-864e5),b=new Date(+x.s.b+864e5),dias=[];
+ for(let d=new Date(a);d<=b;d=new Date(+d+864e5)){const k=key(d),fora=d<x.s.a||d>x.s.b;dias.push({d:new Date(d),p:!fora,t:fora?'x':d.getDay()%6===0?'fds':HS.has(k)?'fer':'vac'})}
+ const f=dias.find(d=>d.t==='fer');trQ('#trt2').textContent=f?`${HN[key(f.d)]||'O feriado'} cai numa ${DOWL[f.d.getDay()]}, ${f.d.getDate()} de ${f.d.toLocaleDateString('pt-BR',{month:'long'})}.`:x.w.n;
+ trSemana(trQ('#trsem2'),dias);trQ('#trconta').classList.remove('vis');trQ('#trcn').textContent='0';
+ trQ('#trcal').innerHTML=`Feriados de <b>${esc(calName())}</b> · <button type="button" data-trcal>trocar</button>`;
+ const tf=trRevela(trQ('#trsem2'),dias,trQ('#trarco2'),'',300);
+ trLater(()=>{trQ('#trconta').classList.add('vis');trConta(trQ('#trcn'),x.s.off,700);trQ('#trct').textContent=`dias livres com ${x.s.vac===1?'1 dia':x.s.vac+' dias'} de férias`},tf+500)}
+// 3 · o ano inteiro
+function trP3(){const ps=trPontes(),sel=TR.sel;
+ trQ('#trk3').textContent=`${calName()} · ${Y}`;trQ('#trt3').textContent=ps.length?`O seu ano tem ${ps.length} ${ps.length===1?'ponte':'pontes'}.`:`As pontes de ${Y} já passaram.`;
+ const trEsc=Math.min(12,130/Math.max(1,...MES.map((m,i)=>ps.filter(x=>x.s.a.getMonth()===i&&x.s.a.getFullYear()===Y).reduce((t,x)=>t+x.s.off+.4,0))));trQ('#trano').innerHTML=MES.map((m,i)=>`<div class="trmes"><div class="trcol2">${ps.filter(x=>x.s.a.getMonth()===i&&x.s.a.getFullYear()===Y).map(x=>`<i class="trpt${sel&&x.w.id===sel.w.id?' sel':''}" data-trw="${esc(x.w.id)}" style="height:${Math.round(x.s.off*trEsc)}px"></i>`).join('')}</div><span>${m[0].toUpperCase()}</span></div>`).join('');
+ trQQ('#trano .trpt').forEach((b,k)=>trLater(()=>b.classList.add('vis'),250+k*110));
+ trLater(()=>{trConta(trQ('#trn1'),ps.length,600);trConta(trQ('#trn2'),ps.reduce((s,x)=>s+x.s.off,0),900);trConta(trQ('#trn3'),ps.reduce((s,x)=>s+x.s.vac,0),900)},250);
+ trQ('#trchips').innerHTML=ps.map(x=>`<button type="button" class="trchip${sel&&x.w.id===sel.w.id?' sel':''}" data-trw="${esc(x.w.id)}">${x.s.vac?'🗓️':'🎉'} ${fmt(x.s.a)} → ${fmt(x.s.b)}<small>${x.s.off} livres · ${x.s.vac?x.s.vac+' de férias':'sem férias'}</small></button>`).join('');
+ const c=trQ('#trchips .sel');if(c)c.scrollIntoView({inline:'center',block:'nearest'})}
+// 4 · para onde: os 3 melhores destinos do app para essa ponte, com foto
+function trP4(){const x=TR.sel;if(!x){trGo(5);return}
+ trQ('#trk4').textContent=`${x.w.n} · ${fmt(x.s.a)} → ${fmt(x.s.b)} · ${x.s.off} dias`;trQ('#trt4').textContent=`Para onde em ${x.s.a.toLocaleDateString('pt-BR',{month:'long'})}?`;
+ let top=[];try{top=apRank(x.w,x.v).out.slice(0,3)}catch(e){}
+ trQ('#trposters').innerHTML=top.map(o=>{const d=D[o.i],on=inPlanQ(x.w.id,x.k,d[0]);return`<article class="trpost"><div class="trph" data-ph="${esc(d[0])}">${({p:'🏖️',c:'🏛️',n:'🏞️',k:'⛷️',v:'🏔️',o:'🤿'})[d[5][0]]||'✈️'}</div><h3>${esc(d[0])}</h3><p>${esc(ctry(d).join(', '))}</p><p>☀️ ${o.hi}° · ✈️ ${hrs(d[4])} h · ~€${o.pr}</p><button type="button" class="trpp${on?' ok':''}" data-trpp="${esc(d[0])}" aria-pressed="${on}">${on?'✓ No plano':'Pôr no plano'}</button></article>`}).join('')
+  ||'<p class="trsub">Nenhum destino perto o bastante para essas datas.</p>';
+ trQQ('.trpost').forEach((b,k)=>trLater(()=>b.classList.add('vis'),200+k*160));try{photoObs()}catch(e){}}
+// 5 · o que vem depois
+function trP5(){trQQ('.trcarta').forEach(c=>c.classList.remove('vis'));trQQ('.trcarta').forEach((c,k)=>trLater(()=>c.classList.add('vis'),150+k*130));
+ trQ('#trfim').textContent=`Abrir o meu ${Y}${TR.cid?' em '+TR.cid[0]:''}`;const g=trQ('#trgoog');g.hidden=!!USER||!FB}
+trQ('#trbars').innerHTML='<i></i>'.repeat(6);
+document.getElementById('tour').addEventListener('click',e=>{const t=e.target;let b;
+ if((b=t.closest('[data-trgo]')))return trGo(+b.dataset.trgo);
+ if(t.closest('#trback'))return trGo(TR.at-1);
+ if(t.closest('#trskip'))return trClose();
+ if((b=t.closest('[data-tric]')))return trEscolhe(b.dataset.tric);
+ if(t.closest('[data-trcal]')){trClose();go('feriados');return}
+ if((b=t.closest('[data-trw]'))){const x=trPontes().find(p=>p.w.id===b.dataset.trw);if(!x)return;TR.sel=x;
+  trQQ('[data-trw]').forEach(c=>c.classList.toggle('sel',c.dataset.trw===x.w.id));if(navigator.vibrate)navigator.vibrate(8);return}
+ if((b=t.closest('[data-trpp]'))){const x=TR.sel,n=b.dataset.trpp,on=!inPlanQ(x.w.id,x.k,n);
+  if(on)st.plan[x.w.id]={v:x.k,d:n};else delete st.plan[x.w.id];save();render();
+  trQQ('[data-trpp]').forEach(p=>{const k=on&&p.dataset.trpp===n;p.classList.toggle('ok',k);p.textContent=k?'✓ No plano':'Pôr no plano';p.setAttribute('aria-pressed',k)});
+  if(on){if(navigator.vibrate)navigator.vibrate(12);const r=b.getBoundingClientRect();
+   for(let i=0;i<10;i++){const s=document.createElement('span');s.className='trburst';s.textContent=['🎉','✈️','🌉','✨','🧳'][i%5];s.style.left=r.left+r.width/2+'px';s.style.top=r.top+'px';
+    s.style.setProperty('--x',(Math.random()*200-100)+'px');s.style.setProperty('--y',(-60-Math.random()*120)+'px');s.style.setProperty('--r',(Math.random()*80-40)+'deg');document.body.appendChild(s);setTimeout(()=>s.remove(),1000)}}
+  return}
+ if(t.closest('#trfim')){const x=TR.sel;trClose();if(x){st.w=x.w.id;save()}go('ano');if(x)setTimeout(()=>{const a=document.getElementById('ap-'+x.w.id);if(a)a.scrollIntoView({block:'center',behavior:'smooth'})},250);return}
+ if(t.closest('#trgoog')){trClose();if(FB)FB.login();return}});
+trQ('#trbusca').addEventListener('input',e=>trLista(e.target.value));
+trQ('#trbusca').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=trQ('.trcid');if(b)b.click()}});
+document.getElementById('tour').addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();trClose()}});
+// deslizar para os lados entre os passos
+(()=>{let x0=null;const p=document.getElementById('trpalco');p.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+ p.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)<60||e.target.closest('.trposters,.trchips,.trlista'))return;
+  if(dx<0&&TR.at!==1&&TR.at<5)trGo(TR.at+1);else if(dx>0)trGo(TR.at-1)})})();
+document.addEventListener('click',e=>{if(e.target.closest('[data-tour]')){e.preventDefault();trOpen(false)}});
+trMaybe();
+
 setTimeout(()=>{if(CURT==='grupos')grRender()},0);
 // cópia de segurança: um arquivo com tudo do grupo aberto (ou do aparelho) e o seu mapa
 function bkDown(){const o={app:'bora',versao:1,quando:new Date().toISOString(),grupo:(GDOC&&GDOC.nome)||'',estado:JSON.parse(shared()),mapa:MYMAP};
