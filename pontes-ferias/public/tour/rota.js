@@ -34,8 +34,8 @@ const proj=d3.geoNaturalEarth1().scale(175).translate([480,250]);
 $('#land').setAttribute('d',LAND);
 const svg=$('#map');let vb=[0,0,960,500],run=0;
 const xy=p=>proj([p.lon,p.lat]);
-function camera(ms){const pts=[O,...paradas].map(xy),xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);let x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
- let w=Math.max(40,(x1-x0)*1.9),h=Math.max(30,(y1-y0)*1.9);const a=svg.clientWidth/svg.clientHeight;if(w/h>a)h=w/a;else w=h*a;
+function camera(ms,lista){const pts=(lista||[O,...paradas]).map(xy),xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);let x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ const mn=lista&&lista.length===2?16:40;let w=Math.max(mn,(x1-x0)*1.9),h=Math.max(mn*.75,(y1-y0)*1.9);const a=svg.clientWidth/svg.clientHeight;if(w/h>a)h=w/a;else w=h*a;
  const to=[(x0+x1)/2-w/2+w*.06,(y0+y1)/2-h/2+h*.08,w,h],de=vb.slice(),t0=performance.now();
  const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2;vb=de.map((v,i)=>v+(to[i]-v)*e);svg.setAttribute('viewBox',vb.join(' '));escala();if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 function escala(){const u=vb[2]/100;document.querySelectorAll('.pin').forEach(c=>c.setAttribute('r',u*(c.classList.contains('o')?1.1:1.5)));
@@ -58,11 +58,12 @@ async function desenha(rapido){const id=++run,nt=noites(),seq=[O,...paradas,O];
  for(let i=0;i<seq.length-1;i++){if(id!==run)return;const a=seq[i],b=seq[i+1],hp=hop(a,b),volta=i===seq.length-2;
   const p=document.createElementNS(NS,'path');p.setAttribute('d',curva(xy(a),xy(b),hp.m==='voo'));p.setAttribute('class','seg '+(hp.m==='voo'?'voo':'chao'));$('#segs').appendChild(p);escala();
   $('#trechos').insertAdjacentHTML('beforeend',`<div class="tr"><span class="i">${hp.ic}</span>${esc(a.nome)} → ${esc(b.nome)}<small>${hp.m} · ${hrs(hp.h)} h</small></div>`);
-  await anda(p,hp.ic,rapido?350:Math.min(1800,700+hp.km/3));if(id!==run)return;
+  svg.classList.remove('ov');camera(rapido?250:650,[a,b]);await espera(rapido?150:500);if(id!==run)return;await anda(p,hp.ic,rapido?350:Math.min(1800,700+hp.km/3));if(id!==run)return;
   H+=hp.h;K+=hp.km;conta($('#nh'),H);conta($('#nk'),Math.round(K));
   if(!volta){NN+=nt[i];conta($('#nn'),NN);pin(b,'',b.nome,nt[i]+(nt[i]===1?' noite':' noites'));if(navigator.vibrate)navigator.vibrate(8);
    $('#trechos').insertAdjacentHTML('beforeend',`<div class="tr st"><span class="i" style="color:${COR[i%4]}">●</span>${esc(b.nome)} · ${nt[i]} ${nt[i]===1?'noite':'noites'}<small>☀️ ${b.d[5][M]}° em ${MESES[M]}</small><button data-troca="${i}">trocar</button></div>`)}
   await espera(rapido?60:220)}
+ svg.classList.add('ov');camera(900);
  // os dias da viagem, coloridos por parada
  $('#sdias').hidden=false;let dh='',dia=1;paradas.forEach((p,i)=>{for(let k=0;k<nt[i];k++)dh+=`<i style="background:${COR[i%4]};animation-delay:${dia*.05}s">${dia++}</i>`});dh+=`<i style="background:var(--bd);animation-delay:${dia*.05}s;color:var(--ink)">${dia}</i>`;
  $('#dias').innerHTML=dh;$('#leg').innerHTML=paradas.map((p,i)=>`<span><i style="background:${COR[i%4]}"></i>${esc(p.nome)}</span>`).join('')+'<span><i style="background:var(--bd)"></i>volta</span>';
