@@ -1572,6 +1572,14 @@ html.trab,html.trab body{overflow:hidden}
 .calg button.prv:not(.pick){background:color-mix(in srgb,var(--forte,var(--acc)) 35%,transparent)}
 .calcl{border:0;background:none;color:var(--acc);font:inherit;font-size:inherit;text-decoration:underline;cursor:pointer;padding:0 0 0 4px}
 .calhint{margin-top:-4px}
+.anl:not(.sg) .apr.sp,.anl:not(.sg) .anm.sp{display:none}
+.anl.sgin .apr.sp{animation:sgin .55s cubic-bezier(.2,.9,.3,1.15) both}
+.anl.sgin .apidea{animation:sgin .55s cubic-bezier(.2,.9,.3,1.15) both;animation-delay:calc(var(--i,0)*90ms)}
+.aprx{margin-top:10px;border:1px solid var(--bd);background:transparent;color:var(--mut);border-radius:999px;padding:5px 12px;font:500 13px/1 inherit;font-family:inherit;cursor:pointer}
+.aprx:hover{color:var(--ink);border-color:var(--mut)}
+.apr.sai{animation:apsai .38s ease forwards}
+@keyframes apsai{to{opacity:0;transform:translateX(30px) scale(.97)}}
+.anrx{border:0;background:none;color:var(--mut);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;padding:0}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -3749,7 +3757,8 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;let
  const t0=new Date();t0.setHours(0,0,0,0);
  const yA=new Date(Y,0,1),yB=new Date(Y+1,0,1),sp=yB-yA,pc=d=>Math.max(0,Math.min(100,(d-yA)/sp*100));
  const recs=RECY();
- const it=WIN.map(w=>{const pl=st.plan[w.id],k=pl?Math.min(pl.v,w.v.length-1):vi(w),v=w.v[k],s=stats(v);return{w,k,v,s,pl,rec:recs.find(o=>o.w===w.id),cs:conf(v),past:s.b<t0}}).sort((a,b)=>a.s.a-b.s.a);
+ let it=WIN.map(w=>{const pl=st.plan[w.id],k=pl?Math.min(pl.v,w.v.length-1):vi(w),v=w.v[k],s=stats(v);return{w,k,v,s,pl,rec:recs.find(o=>o.w===w.id),cs:conf(v),past:s.b<t0}}).sort((a,b)=>a.s.a-b.s.a).map(x=>Object.assign(x,{sp:!!(x.w.rec&&!x.pl)}));
+ const RX=new Set(Array.isArray(st.recx)?st.recx:[]),nRx=it.filter(x=>x.sp&&RX.has(x.w.id)).length;it=it.filter(x=>!(x.sp&&RX.has(x.w.id)));
  const vgL=new Set(Object.values(st.plan||{}).map(p=>p&&p.vg).filter(Boolean));
  const tr=[...(st.viagens||[]).filter(v=>v&&v.q&&v.q.modo==='datas'&&v.q.a&&v.q.b&&!vgL.has(v.id)).map(v=>{const ss=(v.stops||[]).map(x=>x.n);return{tr:1,key:'vg-'+String(v.id).replace(/[^\w-]/g,''),n:v.nome||vgName(v),a:P(v.q.a),b:P(v.q.b),ph:ss.find(x=>dest(x)),dst:ss.join(' → ')||'sem paradas ainda',at:`data-vgopen="${esc(v.id)}"`,k:'🧳 Viagem',sub:ss.length>1?ss.length+' paradas':'Viagem'}}),
   ...(st.ex||[]).map((x,i)=>({tr:1,key:'ex'+i,n:x.t,a:P(x.a),b:P(x.b),ph:dest(x.t)?x.t:null,dst:x.t,at:'data-apgoto="plano"',k:'🗓️ Férias marcadas',sub:'Férias marcadas'}))]
@@ -3769,16 +3778,16 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;let
   <div class="apx"><div class="apdst"${x.ph?` data-ph="${esc(x.ph)}"`:''}><span>${x.k}</span><b>${esc(x.dst)}</b></div></div>
  </article>`;
  const row=x=>{if(x.tr)return trow(x);const sg=!x.pl&&!x.past?apRank(x.w,x.v).out.slice(0,3):[];
-  return`<article class="apr${x.pl?' pl':''}${x.past?' ps':''}${x.w.rec?' rc':''}" id="ap-${x.w.id}" data-apw="${x.w.id}" tabindex="0" role="button" aria-label="${esc(x.w.n)}: abrir a ponte">
+  return`<article class="apr${x.pl?' pl':''}${x.past?' ps':''}${x.w.rec?' rc':''}${x.sp?' sp':''}" id="ap-${x.w.id}" data-apw="${x.w.id}" tabindex="0" role="button" aria-label="${esc(x.w.n)}: abrir a ponte">
   <div class="apd"><b>${x.s.a.getDate()}</b><span>${MES[x.s.a.getMonth()]}</span></div>
   <div class="apm"><h3>${esc(x.w.n)}</h3><p class="apv">${esc(x.v[0])} · ${fmt(x.s.a)} → ${fmt(x.s.b)}</p>
-  <p class="apk"><span>🏖️ ${x.s.off} dias livres</span><span class="k2">${x.s.vac?'🗓️ '+apDias(x.s.vac)+' de férias':'🎉 sem gastar férias'}</span>${x.cs.length?'<span class="k3">⚠️ choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">✨ ${esc(x.rec.t)}</span>`:''}</p></div>
-  <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>✈️ No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':`<div class="apsg" style="--i:${sgi++}"><span>🧭 Melhores destinos agora</span>${sg.map(o=>`<b><span class="apn"><i class="apth" data-ph="${esc(D[o.i][0])}"></i>${esc(D[o.i][0])}</span><em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
+  <p class="apk"><span>🏖️ ${x.s.off} dias livres</span><span class="k2">${x.s.vac?'🗓️ '+apDias(x.s.vac)+' de férias':'🎉 sem gastar férias'}</span>${x.cs.length?'<span class="k3">⚠️ choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">✨ ${esc(x.rec.t)}</span>`:''}</p>${x.sp&&!x.past?`<button type="button" class="aprx" data-recx="${x.w.id}">Não curti, tirar</button>`:''}</div>
+  <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>✈️ No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':x.sp&&x.rec&&x.rec.d&&dest(x.rec.d)?`<div class="apdst apidea" style="--i:${sgi++}" data-ph="${esc(x.rec.d)}"><span>✨ A ideia</span><b>${esc(x.rec.d)}</b></div>`:`<div class="apsg" style="--i:${sgi++}"><span>🧭 Melhores destinos agora</span>${sg.map(o=>`<b><span class="apn"><i class="apth" data-ph="${esc(D[o.i][0])}"></i>${esc(D[o.i][0])}</span><em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
  </article>`};
- const nSg=fu.filter(x=>!x.pl&&!x.tr).length;
- if(nSg)h+=`<div class="ansg"><button type="button" class="ansgb" data-ansg aria-pressed="${ANSG}">${ANSG?'🎯 Só as pontes':'✨ Surpreenda'}</button><span>${ANSG?'Voltar para a visão focada':`Ideias de destino para ${nSg===1?'a ponte sem plano':'as '+nSg+' pontes sem plano'}`}</span></div>`;
+ const nSp=fu.filter(x=>x.sp).length,nSg=fu.filter(x=>!x.pl&&!x.tr).length-nSp,sgT=[nSp?`${nSp} ${nSp===1?'data especial':'datas especiais'}`:'',nSg?`ideias de destino para ${nSg===1?'1 ponte':nSg+' pontes'}`:''].filter(Boolean).join(' e ');
+ if(nSg||nSp||nRx)h+=`<div class="ansg"><button type="button" class="ansgb" data-ansg aria-pressed="${ANSG}">${ANSG?'🎯 Só as pontes':'✨ Surpreenda'}</button><span data-o="${esc(sgT?sgT[0].toUpperCase()+sgT.slice(1):'')}">${ANSG?'Voltar para a visão focada':esc(sgT?sgT[0].toUpperCase()+sgT.slice(1):'')}</span>${nRx?`<button type="button" class="anrx" data-recback>${nRx===1?'1 data especial tirada':nRx+' datas especiais tiradas'} · mostrar de novo</button>`:''}</div>`;
  h+=`<section class="anl${ANSG?' sg':''}" aria-label="Pontes do ano">`;let lm=-1;
- fu.forEach(x=>{const m=x.s.a.getMonth();if(m!==lm){h+=`<h2 class="anm">${x.s.a.toLocaleDateString('pt-BR',{month:'long'})}</h2>`;lm=m}h+=row(x)});
+ fu.forEach(x=>{const m=x.s.a.getMonth();if(m!==lm){const soSp=fu.every(y=>y.s.a.getMonth()!==m||y.sp);h+=`<h2 class="anm${soSp?' sp':''}">${x.s.a.toLocaleDateString('pt-BR',{month:'long'})}</h2>`;lm=m}h+=row(x)});
  if(!fu.length)h+=`<p class="ane">As pontes de ${Y} já passaram. Troquem o ano lá em cima para planejar o próximo.</p>`;
  if(pa.length)h+=`<details class="anp"><summary>Já passaram (${pa.length})</summary>${pa.map(row).join('')}</details>`;
  h+=`</section><nav class="anf" aria-label="Mais sobre o ano"><a href="#" data-tour><b>Como funciona o Bora?</b><span>o tour de 1 minuto, de novo</span></a><a href="#pontes" data-go="pontes"><b>Calendário do ano</b><span>todos os dias, feriados e pontes</span></a><a href="#feriados" data-go="feriados"><b>Feriados de ${esc(lugar)}</b><span>${HOL.length} no ano, e dá para pôr os da sua cidade</span></a><a href="#claude" data-go="claude"><b>Datas especiais</b><span>eclipse, festas e estações no auge</span></a><a href="#plano" data-go="plano"><b>Plano e férias</b><span>dias de cada um, alertas de preço, agenda</span></a></nav>`;
@@ -3798,9 +3807,12 @@ function fillPonte(){const w=win(st.w),k=vi(w),v=w.v[k],s=stats(v),pl=st.plan[w.
  try{photoObs()}catch(e){}}
 document.addEventListener('click',e=>{const T=e.target;
  const gt=T.closest('[data-apgoto]');if(gt){go(gt.dataset.apgoto);return}
+ const rx=T.closest('[data-recx]');if(rx){e.stopPropagation();const id=rx.dataset.recx,w=WIN.find(x=>x.id===id),r=rx.closest('.apr');st.recx=[...new Set([...(Array.isArray(st.recx)?st.recx:[]),id])];
+  const fim=()=>{save();renderAno();toast(`Tiramos ${esc(w?w.n:'a data')} da lista`)};if(r&&!matchMedia('(prefers-reduced-motion: reduce)').matches){r.classList.add('sai');setTimeout(fim,380)}else fim();return}
+ if(T.closest('[data-recback]')){st.recx=[];ANSG=true;save();renderAno();return}
  const sb=T.closest('[data-ansg]');if(sb){ANSG=!ANSG;const l=document.querySelector('#ano .anl');if(l){l.classList.remove('sg','sgin');if(ANSG){void l.offsetWidth;l.classList.add('sg','sgin')}}
-  sb.setAttribute('aria-pressed',ANSG);sb.textContent=ANSG?'🎯 Só as pontes':'✨ Surpreenda';const t=sb.nextElementSibling;if(t)t.textContent=ANSG?'Voltar para a visão focada':t.dataset.o||t.textContent;
-  if(ANSG){if(t&&!t.dataset.o)t.dataset.o=t.textContent;sb.classList.remove('pop');void sb.offsetWidth;sb.classList.add('pop');try{photoObs()}catch(e){}}return}
+  sb.setAttribute('aria-pressed',ANSG);sb.textContent=ANSG?'🎯 Só as pontes':'✨ Surpreenda';const t=sb.nextElementSibling;if(t)t.textContent=ANSG?'Voltar para a visão focada':t.dataset.o||'';
+  if(ANSG){sb.classList.remove('pop');void sb.offsetWidth;sb.classList.add('pop');try{photoObs()}catch(e){}}return}
  const g=T.closest('[data-apgo]');if(g){const el=document.getElementById('ap-'+g.dataset.apgo);if(el){const dt=el.closest('details');if(dt)dt.open=true;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1400)}return}
  const v=T.closest('[data-apv]');if(v){st.v[st.w]=+v.dataset.apv;save();render();fillPonte();return}
  const d=T.closest('[data-apd]');if(d){openDest(d.dataset.apd);return}
@@ -4737,7 +4749,7 @@ document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList
 // Sem login: tudo fica neste aparelho. Com login (Google): cada grupo é um documento grupos/{id} com
 // {nome, membros:[uid], dono, convite, json, at, by}. O estado compartilhado (chaves SH) vai em json.
 // Entrar num grupo: link com ?g=<id>&c=<código>; as regras deixam quem tem o código se pôr em membros.
-const SH=['cal','fx','fac','pessoas','mapas','bud','po','viagens','known','plans','mv','busy','ex','want','budget','budget2','me','m2','m3','trips','tripsx','desejos','capas'];
+const SH=['cal','fx','fac','pessoas','mapas','bud','po','viagens','known','plans','mv','busy','ex','want','budget','budget2','me','m2','m3','trips','tripsx','desejos','capas','recx'];
 const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,st[k]===undefined?null:st[k]])));
 // o que chega do grupo (ou de uma cópia) é de outras pessoas: só as chaves compartilhadas, sem __proto__,
 // ids só com letras, números, - e _, e campos numéricos como número
