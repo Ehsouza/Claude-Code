@@ -81,3 +81,8 @@ O tour não é um carrossel de textos. Cada passo usa os **dados reais** da cida
 - **Direção escolhida: A · Histórias.** Nas palavras do Edu: "fica mais pessoal"; o Bora? deve ser "um lugar que as pessoas iriam se sentir bem de cultivar e estar dentro".
 - A abertura (a semana que vira ponte) "capta muito bem a ideia de trazer uma experiência": manter.
 - Próximo: levar o tour para dentro do app no lugar da caixa "Bem-vindo", com as cores originais; depois, a tela inicial na mesma linguagem (um lugar para cultivar).
+- **O que faz voltar (Edu, 13/12):**
+  - O objetivo claro é **planejar as viagens**.
+  - O diário dá a longevidade.
+  - O que mais prende é **o grupo vendo junto para onde pode ir**: o Bora? como um lugar de pertencimento do grupo.
+- **Tela inicial do dia a dia: "o ano em histórias".** Cada ponte é um cartão colorido em tela cheia, que se desliza, com a próxima viagem primeiro. O que o grupo votou e escolheu aparece em cada ponte.
