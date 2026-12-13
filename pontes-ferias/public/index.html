@@ -5387,15 +5387,15 @@ const TR={at:0,auto:false,cid:null,sel:null,tm:[]};
 const trQ=s=>document.querySelector('#tour '+s),trQQ=s=>[...document.querySelectorAll('#tour '+s)];
 const trLater=(f,ms)=>TR.tm.push(setTimeout(f,ms));
 const TRCOR=[['var(--c0)','#fff'],['var(--bg)','var(--ink)'],['var(--c2)','var(--f2)'],['var(--c3)','var(--ink)'],['var(--c4)','var(--ink)'],['var(--c5)','#f2f2f3']];
-function trOpen(auto){const t=document.getElementById('tour');if(!t)return;TR.auto=!!auto;TR.sel=null;t.hidden=false;document.documentElement.classList.add('trab');
+function trOpen(auto){const t=document.getElementById('tour');if(!t)return;TR.auto=!!auto;TR.t0=Date.now();TR.mexeu=0;if(!trOpen.lig){trOpen.lig=1;['pointerdown','keydown'].forEach(ev=>t.addEventListener(ev,()=>{TR.mexeu=1}))}TR.sel=null;t.hidden=false;document.documentElement.classList.add('trab');
  TR.cid=auto?null:VG_ORIG.find(o=>o[1]===(st.orig||'BCN'))||null;trGo(0)}
 function trClose(){const t=document.getElementById('tour');if(!t||t.hidden)return;TR.tm.forEach(clearTimeout);TR.tm=[];t.hidden=true;document.documentElement.classList.remove('trab');LS.set('pontes_wel','1');
  const m=document.querySelector('meta[name=theme-color]');if(m)m.content=PALTC[document.documentElement.dataset.pal]||'#2450e6'}
 // O tour abre sozinho só na primeira vez: sem conta, sem viagens, sem nada no plano e sem convite no link.
 function trMaybe(){const t=document.getElementById('tour');if(!t)return;
- if(new URLSearchParams(location.search).has('tour')&&!trMaybe.feito){trMaybe.feito=1;trOpen(true);return}
+ if(new URLSearchParams(location.search).has('tour')&&!trMaybe.feito){trMaybe.feito=1;trOpen(true);TR.link=1;return}
  const novo=!LS.get('pontes_wel')&&!USER&&!(st.trips||[]).length&&!Object.keys(st.plan||{}).length&&!new URLSearchParams(location.search).get('g');
- if(novo&&t.hidden&&!trMaybe.feito){trMaybe.feito=1;trOpen(true)}else if(!novo&&!t.hidden&&TR.auto&&USER)trClose()}
+ if(novo&&t.hidden&&!trMaybe.feito){trMaybe.feito=1;trOpen(true)}else if(!novo&&!t.hidden&&TR.auto&&USER&&!TR.link&&!TR.mexeu&&Date.now()-(TR.t0||0)<4000)trClose()}// quem já tem conta e acabou de abrir: fecha; quem já está vendo o tour (ou veio pelo link ?tour) continua
 function trGo(p){if(p===2&&!TR.cid)p=1;if(p<0||p>5)return;if(p===4)return trExplora();TR.tm.forEach(clearTimeout);TR.tm=[];TR.at=p;
  if(p>=2&&!TR.sel)TR.sel=trMelhor();
  trQQ('.trp').forEach(s=>{const k=+s.dataset.p;s.classList.toggle('on',k===p);s.classList.toggle('sai',k<p)});
