@@ -3747,22 +3747,32 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;let
  const yA=new Date(Y,0,1),yB=new Date(Y+1,0,1),sp=yB-yA,pc=d=>Math.max(0,Math.min(100,(d-yA)/sp*100));
  const recs=RECY();
  const it=WIN.map(w=>{const pl=st.plan[w.id],k=pl?Math.min(pl.v,w.v.length-1):vi(w),v=w.v[k],s=stats(v);return{w,k,v,s,pl,rec:recs.find(o=>o.w===w.id),cs:conf(v),past:s.b<t0}}).sort((a,b)=>a.s.a-b.s.a);
+ const vgL=new Set(Object.values(st.plan||{}).map(p=>p&&p.vg).filter(Boolean));
+ const tr=[...(st.viagens||[]).filter(v=>v&&v.q&&v.q.modo==='datas'&&v.q.a&&v.q.b&&!vgL.has(v.id)).map(v=>{const ss=(v.stops||[]).map(x=>x.n);return{tr:1,key:'vg-'+String(v.id).replace(/[^\w-]/g,''),n:v.nome||vgName(v),a:P(v.q.a),b:P(v.q.b),ph:ss.find(x=>dest(x)),dst:ss.join(' → ')||'sem paradas ainda',at:`data-vgopen="${esc(v.id)}"`,k:'🧳 Viagem',sub:ss.length>1?ss.length+' paradas':'Viagem'}}),
+  ...(st.ex||[]).map((x,i)=>({tr:1,key:'ex'+i,n:x.t,a:P(x.a),b:P(x.b),ph:dest(x.t)?x.t:null,dst:x.t,at:'data-apgoto="plano"',k:'🗓️ Férias marcadas',sub:'Férias marcadas'}))]
+  .filter(x=>x.a&&x.b&&!isNaN(x.a)&&x.a.getFullYear()===Y).map(x=>Object.assign(x,{s:{a:x.a,b:x.b},past:x.b<t0,dias:Math.round((x.b-x.a)/864e5)+1}));
  const rows=planRows(),P2=PEOPLE().map(p=>({n:p.nome,used:rows.filter(r=>counts(r,p.id)).reduce((t,r)=>t+r.s.vac,0),b:budOf(p.id)}));
- const fu=it.filter(x=>!x.past),pa=it.filter(x=>x.past),nPl=fu.filter(x=>x.pl).length,nx=rows.find(r=>r.s.a>=t0),dd=nx?Math.round((nx.s.a-t0)/864e5):0;
+ const itT=it.concat(tr).sort((a,b)=>a.s.a-b.s.a),fu=itT.filter(x=>!x.past),pa=itT.filter(x=>x.past),fuP=fu.filter(x=>!x.tr),fuT=fu.length-fuP.length,nPl=fu.filter(x=>x.pl).length,nx=rows.find(r=>r.s.a>=t0),dd=nx?Math.round((nx.s.a-t0)/864e5):0;
  const lugar=calName(),hr=new Date().getHours(),eu=(PEOPLE().find(q=>q.id===me)||(NP()===1?PEOPLE()[0]:null)),nome=eu&&eu.nome&&eu.nome!=='Eu'?eu.nome:'',sau=(hr<5?'Boa noite':hr<12?'Bom dia':hr<19?'Boa tarde':'Boa noite')+(nome?', '+esc(nome):'')+' 👋';
  let h=`<header class="anh"><p class="angr">${sau}</p><h1 class="anhy"><span class="any">${Y}</span><span class="anc">Pontes e viagens saindo de ${esc(lugar)}</span></h1>
- <p class="ans"><b>${fu.length} ${fu.length===1?'ponte':'pontes'}</b> pela frente, <b>${nPl} com destino</b>. ${P2.map(p=>`${NP()>1?esc(p.n)+': ':''}${p.used} de ${p.b} dias de férias no plano`).join(' · ')}.</p>
- <div class="anr"><div class="anrm" aria-hidden="true">${MES.map(m=>`<span>${m}</span>`).join('')}</div><div class="anrt">${it.map(x=>`<button type="button" class="anrs${x.pl?' pl':''}${x.w.rec?' rc':''}${x.past?' ps':''}" style="left:${pc(x.s.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.s.b+864e5))-pc(x.s.a)).toFixed(2)}%" data-apgo="${x.w.id}" aria-label="${esc(x.w.n)}, ${fmt(x.s.a)}"></button>`).join('')}${t0>=yA&&t0<yB?`<i class="anrn" style="left:${pc(t0).toFixed(2)}%"></i>`:''}</div>
+ <p class="ans"><b>${fuP.length} ${fuP.length===1?'ponte':'pontes'}</b> pela frente, <b>${nPl} com destino</b>${fuT?`, e <b>${fuT} ${fuT===1?'viagem':'viagens'}</b> fora das pontes`:''}. ${P2.map(p=>`${NP()>1?esc(p.n)+': ':''}${p.used} de ${p.b} dias de férias no plano`).join(' · ')}.</p>
+ <div class="anr"><div class="anrm" aria-hidden="true">${MES.map(m=>`<span>${m}</span>`).join('')}</div><div class="anrt">${it.map(x=>`<button type="button" class="anrs${x.pl?' pl':''}${x.w.rec?' rc':''}${x.past?' ps':''}" style="left:${pc(x.s.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.s.b+864e5))-pc(x.s.a)).toFixed(2)}%" data-apgo="${x.w.id}" aria-label="${esc(x.w.n)}, ${fmt(x.s.a)}"></button>`).join('')}${tr.map(x=>`<button type="button" class="anrs pl tr${x.past?' ps':''}" style="left:${pc(x.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.b+864e5))-pc(x.a)).toFixed(2)}%" data-apgo="${x.key}" aria-label="${esc(x.n)}, ${fmt(x.a)}"></button>`).join('')}${t0>=yA&&t0<yB?`<i class="anrn" style="left:${pc(t0).toFixed(2)}%"></i>`:''}</div>
  <p class="anrl"><span><i class="pl"></i>com destino</span><span><i></i>ponte livre</span><span><i class="rc"></i>data especial</span>${t0>=yA&&t0<yB?'<span><i class="nw"></i>hoje</span>':''}</p></div></header>`;
  if(nx)h+=`<div class="cdn anx"><div class="cdm"><span class="cdk">Próxima viagem</span><b>${esc(nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d))}</b><span>${fmt(nx.s.a)} → ${fmt(nx.s.b)}${nx.ex==null?' · '+esc(nx.w.n):''}</span></div><div class="cdc">${dd===0?'<b class="cdd">Hoje</b><span>bora!</span>':dd===1?'<b class="cdd">Amanhã</b><span>bora!</span>':`<b class="cdd">${dd}</b><span>dias</span>`}</div></div>`;
- const row=x=>{const sg=!x.pl&&!x.past?apRank(x.w,x.v).out.slice(0,3):[];
+ const trow=x=>`<article class="apr pl trv${x.past?' ps':''}" id="ap-${x.key}" ${x.at} tabindex="0" role="button" aria-label="${esc(x.n)}: abrir a viagem">
+  <div class="apd"><b>${x.a.getDate()}</b><span>${MES[x.a.getMonth()]}</span></div>
+  <div class="apm"><h3>${esc(x.n)}</h3><p class="apv">${esc(x.sub)} · ${fmt(x.a)} → ${fmt(x.b)}${x.b.getFullYear()>Y?' de '+(Y+1):''}</p>
+  <p class="apk"><span>🧳 ${apDias(x.dias)}</span></p></div>
+  <div class="apx"><div class="apdst"${x.ph?` data-ph="${esc(x.ph)}"`:''}><span>${x.k}</span><b>${esc(x.dst)}</b></div></div>
+ </article>`;
+ const row=x=>{if(x.tr)return trow(x);const sg=!x.pl&&!x.past?apRank(x.w,x.v).out.slice(0,3):[];
   return`<article class="apr${x.pl?' pl':''}${x.past?' ps':''}${x.w.rec?' rc':''}" id="ap-${x.w.id}" data-apw="${x.w.id}" tabindex="0" role="button" aria-label="${esc(x.w.n)}: abrir a ponte">
   <div class="apd"><b>${x.s.a.getDate()}</b><span>${MES[x.s.a.getMonth()]}</span></div>
   <div class="apm"><h3>${esc(x.w.n)}</h3><p class="apv">${esc(x.v[0])} · ${fmt(x.s.a)} → ${fmt(x.s.b)}</p>
   <p class="apk"><span>🏖️ ${x.s.off} dias livres</span><span class="k2">${x.s.vac?'🗓️ '+apDias(x.s.vac)+' de férias':'🎉 sem gastar férias'}</span>${x.cs.length?'<span class="k3">⚠️ choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">✨ ${esc(x.rec.t)}</span>`:''}</p></div>
   <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>✈️ No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':`<div class="apsg" style="--i:${sgi++}"><span>🧭 Melhores destinos agora</span>${sg.map(o=>`<b><span class="apn"><i class="apth" data-ph="${esc(D[o.i][0])}"></i>${esc(D[o.i][0])}</span><em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
  </article>`};
- const nSg=fu.filter(x=>!x.pl).length;
+ const nSg=fu.filter(x=>!x.pl&&!x.tr).length;
  if(nSg)h+=`<div class="ansg"><button type="button" class="ansgb" data-ansg aria-pressed="${ANSG}">${ANSG?'🎯 Só as pontes':'✨ Surpreenda'}</button><span>${ANSG?'Voltar para a visão focada':`Ideias de destino para ${nSg===1?'a ponte sem plano':'as '+nSg+' pontes sem plano'}`}</span></div>`;
  h+=`<section class="anl${ANSG?' sg':''}" aria-label="Pontes do ano">`;let lm=-1;
  fu.forEach(x=>{const m=x.s.a.getMonth();if(m!==lm){h+=`<h2 class="anm">${x.s.a.toLocaleDateString('pt-BR',{month:'long'})}</h2>`;lm=m}h+=row(x)});
@@ -3784,6 +3794,7 @@ function fillPonte(){const w=win(st.w),k=vi(w),v=w.v[k],s=stats(v),pl=st.plan[w.
  <div class="pnf"><a href="#destinos" data-go="destinos" data-apclose>Ver todos os destinos</a><button type="button" data-vgnew="ponte">Montar viagem com várias paradas</button><a href="#pontes" data-go="pontes" data-apclose>Ver no calendário</a></div>`;
  try{photoObs()}catch(e){}}
 document.addEventListener('click',e=>{const T=e.target;
+ const gt=T.closest('[data-apgoto]');if(gt){go(gt.dataset.apgoto);return}
  const sb=T.closest('[data-ansg]');if(sb){ANSG=!ANSG;const l=document.querySelector('#ano .anl');if(l){l.classList.remove('sg','sgin');if(ANSG){void l.offsetWidth;l.classList.add('sg','sgin')}}
   sb.setAttribute('aria-pressed',ANSG);sb.textContent=ANSG?'🎯 Só as pontes':'✨ Surpreenda';const t=sb.nextElementSibling;if(t)t.textContent=ANSG?'Voltar para a visão focada':t.dataset.o||t.textContent;
   if(ANSG){if(t&&!t.dataset.o)t.dataset.o=t.textContent;sb.classList.remove('pop');void sb.offsetWidth;sb.classList.add('pop');try{photoObs()}catch(e){}}return}
