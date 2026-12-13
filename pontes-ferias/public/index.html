@@ -1153,10 +1153,9 @@ html.trab,html.trab body{overflow:hidden}
 .trgoog{font-size:15px;opacity:.85;text-decoration:underline;text-underline-offset:3px;padding:8px}
 .anf a[data-tour] b::before{content:'✨ '}
 @media (prefers-reduced-motion:reduce){.tour *{transition-duration:.01s!important;animation:none!important}}
-/* Explorar: mapa com alcance + carrossel de ideias (redesign) */
-.exh{position:relative;margin:14px 0 6px;border-radius:22px;overflow:hidden;background:var(--ocean);border:1px solid var(--bd);isolation:isolate}
-.exmap{position:relative;height:min(62vh,520px)}
-.exh.monta .exmap{height:min(48vh,420px)}
+/* Explorar em tela cheia: mapa com alcance, pontes flutuando, carrossel de ideias e a rota (redesign) */
+.exh{position:relative;height:var(--exH,calc(100svh - 150px));min-height:440px;overflow:hidden;background:var(--ocean);isolation:isolate}
+.exmap{position:absolute;inset:0}
 .exmap svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .exland{fill:var(--land);stroke:var(--brd);stroke-width:.3}
 .exreach{fill:light-dark(rgba(36,80,230,.12),rgba(125,155,255,.14));stroke:var(--acc);stroke-width:1;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
@@ -1168,37 +1167,62 @@ html.trab,html.trab body{overflow:hidden}
 .exlab{font:700 12px Geist,system-ui,sans-serif;fill:var(--ink);stroke:var(--bg);paint-order:stroke;stroke-linejoin:round;pointer-events:none}
 .exlab tspan{font-weight:500;fill:var(--mut)}
 .ov .exlab tspan{display:none}
-.exres{position:absolute;left:10px;top:10px;max-width:calc(100% - 20px);margin:0;padding:6px 12px;border-radius:999px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:light-dark(rgba(255,255,255,.9),rgba(11,11,12,.85));backdrop-filter:blur(8px);font-size:.86rem;color:var(--ink);box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.extopo{position:absolute;left:0;right:0;top:0;z-index:3;padding:10px max(12px,env(safe-area-inset-left,0px)) 0;display:flex;flex-direction:column;gap:6px;pointer-events:none;transition:opacity .3s}
+.extopo>*{pointer-events:auto}
+.exh .dbr{margin:0;padding:2px 2px 4px;scrollbar-width:none}.exh .dbr::-webkit-scrollbar{display:none}
+.exh .dbr button{min-width:0;padding:7px 12px;background:light-dark(rgba(255,255,255,.9),rgba(11,11,12,.82));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 3px 12px rgba(0,0,0,.1)}
+.exh .dbr button em{display:none}
+.exh .dbr button[aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc);box-shadow:0 4px 14px rgba(36,80,230,.3)}
+.exh .dbr button[aria-pressed=true] small{color:inherit;opacity:.8}
+.exh .dvar{margin:0}.exh .dvar button{background:light-dark(rgba(255,255,255,.9),rgba(11,11,12,.82));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.exh .dvar button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.exres{align-self:flex-start;max-width:100%;margin:0;padding:6px 12px;border-radius:999px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:light-dark(rgba(255,255,255,.9),rgba(11,11,12,.85));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:.84rem;color:var(--ink);box-shadow:0 4px 16px rgba(0,0,0,.08)}
 .exres span{color:var(--mut)}
-.extr{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 9% 6px;margin-top:-118px;position:relative;z-index:2;scrollbar-width:none;transition:transform .45s cubic-bezier(.3,.7,.2,1),opacity .3s}
+.exguia{position:relative;background:var(--acc);color:#fff;border-radius:18px;padding:12px 44px 12px 14px;box-shadow:0 10px 30px rgba(36,80,230,.35);animation:exsobe .45s cubic-bezier(.3,.7,.2,1)}
+.exguia small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.03em;opacity:.8;text-transform:uppercase}
+.exguia b{display:block;font-size:1.02rem;line-height:1.3;font-weight:600;margin-top:2px}
+.exguia button{position:absolute;top:8px;right:8px;border:0;background:rgba(255,255,255,.18);color:#fff;font:inherit;font-size:.74rem;border-radius:999px;padding:4px 9px;cursor:pointer}
+.exh.guia .dbr,.exh.guia .dvar,.exh.guia .exres{display:none}
+.exh.monta .dbr,.exh.monta .dvar{display:none}
+.exbaixo{position:absolute;left:0;right:0;bottom:0;z-index:3;padding-bottom:6px;transition:transform .5s cubic-bezier(.3,.7,.2,1),opacity .35s}
+.exh.monta .exbaixo,.exh.g1 .exbaixo{transform:translateY(115%);opacity:0;pointer-events:none}
+.extr{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 8% 6px;scrollbar-width:none}
 .extr::-webkit-scrollbar{display:none}
-.exh.monta .extr{transform:translateY(40px);opacity:0;pointer-events:none;height:0;padding:0;margin:0}
-.excd{flex:0 0 84%;scroll-snap-align:center;display:flex;gap:10px;padding:10px;border-radius:18px;background:var(--bg);border:1px solid var(--bd);box-shadow:0 8px 24px rgba(10,20,60,.14);transition:transform .3s,box-shadow .3s;transform:scale(.95);cursor:pointer}
-.excd.on{transform:none;box-shadow:0 12px 30px rgba(10,20,60,.22);border-color:var(--acc)}
+.excd{position:relative;flex:0 0 84%;scroll-snap-align:center;display:flex;gap:10px;padding:10px;border-radius:18px;background:var(--bg);border:1px solid var(--bd);box-shadow:0 8px 24px rgba(10,20,60,.16);transition:transform .3s,box-shadow .3s;transform:scale(.95);cursor:pointer}
+.excd.on{transform:none;box-shadow:0 12px 30px rgba(10,20,60,.24);border-color:var(--acc)}
 .exph{flex:0 0 64px;height:88px;border:0;border-radius:12px;background:light-dark(#dbe3fb,#24305c) center/cover;position:relative;padding:0;cursor:pointer}
 .exph.noph::after{content:'🗺️';position:absolute;inset:0;display:grid;place-items:center;font-size:1.8rem}
 .exph span{position:absolute;left:4px;bottom:4px;font-size:.72rem;font-weight:700;padding:2px 6px;border-radius:9px;background:rgba(0,0,0,.6);color:#fff}
-.exbd{min-width:0;display:flex;flex-direction:column;gap:2px}
+.exbd{min-width:0;display:flex;flex-direction:column;gap:2px;padding-right:26px}
 .exbd b{font-size:1.02rem;line-height:1.2}.exbd small{color:var(--mut);font-size:.78rem}
 .exn{font-size:.7rem;color:var(--acc);font-weight:700;letter-spacing:.02em}
 .exbt{display:flex;gap:6px;flex-wrap:nowrap;margin-top:auto;padding-top:6px}
-.exbt button{font:inherit;font-size:.8rem;font-weight:600;white-space:nowrap;padding:7px 12px;border-radius:999px;border:1px solid var(--bd);background:transparent;color:var(--ink);cursor:pointer}
+.exbt button{font:inherit;font-size:.8rem;font-weight:600;white-space:nowrap;padding:7px 12px;border-radius:999px;border:1px solid var(--bd);background:transparent;color:var(--ink);cursor:pointer;flex-shrink:0}
 .exbt .exmt{background:var(--acc);border-color:var(--acc);color:var(--on)}
-.exbt .expl.on{background:light-dark(#e6f6ec,#123222);border-color:#2f9e5b;color:light-dark(#1d7a43,#7fe0a5)}
-.expt{display:flex;justify-content:center;gap:5px;padding:4px 0 10px}
-.expt i{width:6px;height:6px;border-radius:3px;background:var(--bd);transition:width .3s,background .3s}.expt i.on{width:16px;background:var(--acc2)}
-.exh.monta .expt{display:none}
-.exrota{padding:12px 14px 14px;animation:exsobe .45s cubic-bezier(.3,.7,.2,1)}
+.exbt .expl.on,.excd .exic.on{background:light-dark(#e6f6ec,#123222);border-color:#2f9e5b;color:light-dark(#1d7a43,#7fe0a5)}
+.excd .exic{position:absolute;top:8px;right:8px;padding:5px 8px;font-size:.85rem;background:var(--bg);border:1px solid var(--bd);border-radius:999px;cursor:pointer}
+.expt{display:flex;justify-content:center;gap:5px;padding:4px 0 4px}
+.expt i{width:6px;height:6px;border-radius:3px;background:light-dark(rgba(0,0,0,.18),rgba(255,255,255,.25));transition:width .3s,background .3s}.expt i.on{width:16px;background:var(--acc2)}
+.exver{display:block;margin:2px auto 0;font:inherit;font-size:.78rem;font-weight:600;color:var(--ink);border:1px solid var(--bd);border-radius:999px;padding:5px 12px;background:light-dark(rgba(255,255,255,.9),rgba(11,11,12,.85));cursor:pointer}
+.exh.guia .exver{display:none}
+.exrota{position:absolute;left:0;right:0;bottom:0;z-index:4;max-height:58%;overflow:auto;overscroll-behavior:contain;background:var(--bg);border-radius:22px 22px 0 0;box-shadow:0 -10px 30px rgba(0,0,0,.18);padding:14px 16px 16px;animation:exsobe .45s cubic-bezier(.3,.7,.2,1)}
 @keyframes exsobe{from{transform:translateY(30px);opacity:0}}
 .exk{font-size:.74rem;font-weight:700;color:var(--acc2)}
 .exrota h3{margin:2px 0 8px;font-size:1.15rem}
 .extrr{display:flex;align-items:baseline;gap:8px;font-size:.86rem;padding:3px 0;animation:exsobe .35s}
 .extrr span{width:1.4em;text-align:center}.extrr small{margin-left:auto;color:var(--mut)}
 .extrr.st{font-weight:600}.extrr.st span{color:var(--acc2)}
-.exvolta{margin-top:10px;font:inherit;font-size:.84rem;border:0;background:none;color:var(--acc);cursor:pointer;padding:4px 0}
-@media (min-width:760px){.excd{flex-basis:340px}.extr{padding:0 24px 6px}}
-@media (prefers-reduced-motion:reduce){.extr,.excd,.exrota,.extrr{transition:none;animation:none}}
-.excd{position:relative}.excd .exic{position:absolute;top:8px;right:8px;padding:5px 8px;min-width:0;font-size:.85rem;background:var(--bg)}.excd .exbd{padding-right:26px}.excd .exbt{gap:5px}.excd .exbt button{flex-shrink:0}
+.exrota .exbt{padding-top:10px}.exrota .exbt button{padding:9px 14px;font-size:.86rem}
+.exvolta{margin-top:8px;font:inherit;font-size:.84rem;border:0;background:none;color:var(--acc);cursor:pointer;padding:4px 0}
+.expulsa{animation:expulsa 1.3s ease-in-out infinite}
+@keyframes expulsa{50%{box-shadow:0 0 0 7px light-dark(rgba(226,88,44,.25),rgba(255,138,92,.3))}}
+@media (min-width:760px){.excd{flex-basis:340px}.extr{padding:0 24px 6px}.exrota{left:auto;width:400px;right:16px;bottom:16px;border-radius:22px}.extopo{padding:14px 24px 0}.exguia{max-width:460px}}
+@media (prefers-reduced-motion:reduce){.exbaixo,.excd,.exrota,.extrr,.exguia,.expulsa{transition:none;animation:none}}
+.exrg{position:relative;margin:-14px -16px 10px;padding:12px 64px 12px 16px;background:var(--acc);color:#fff;border-radius:22px 22px 0 0;animation:exsobe .4s cubic-bezier(.3,.7,.2,1)}
+.exrg small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.03em;opacity:.8;text-transform:uppercase}.exrg b{display:block;font-size:.98rem;font-weight:600;line-height:1.3}
+.exrg button{position:absolute;top:10px;right:10px;border:0;background:rgba(255,255,255,.18);color:#fff;font:inherit;font-size:.74rem;border-radius:999px;padding:4px 9px}
+.exrota{max-height:56%}.exh.monta.guia .exrota{max-height:60%}
+@media (min-width:760px){.exrg{border-radius:22px 22px 0 0}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1273,18 +1297,17 @@ html.trab,html.trab body{overflow:hidden}
 </section>
 </div>
 <div data-tab="destinos" hidden>
+<div class="exh" id="exh" aria-label="Ideias no mapa">
+ <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="exland"/><path class="exreach"/><g class="expts"></g><g class="exsegs"></g><g class="expins"></g><g class="exlabs"></g><text class="exveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
+ <div class="extopo"><div class="exguia" hidden></div><p class="exres"></p></div>
+ <div class="exbaixo"><div class="extr" role="list"></div><div class="expt" aria-hidden="true"></div><button type="button" class="exver" data-exver>Ver todos os destinos ↓</button></div>
+ <div class="exrota" hidden></div>
+</div>
 <section class="band mapband">
  <div class="wrap">
   <div class="dhead"><div><h2 id="maph">Para onde ir</h2><p class="note" id="mapsub" style="margin-top:6px"></p></div></div>
   <div class="dbr" id="dbr" role="group" aria-label="Escolher a ponte"></div>
   <div class="dvar" id="dvar" role="group" aria-label="Quantos dias"></div>
-  <div class="exh" id="exh" aria-label="Ideias no mapa">
-   <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="exland"/><path class="exreach"/><g class="expts"></g><g class="exsegs"></g><g class="expins"></g><g class="exlabs"></g><text class="exveh" text-anchor="middle" dominant-baseline="central"></text></svg>
-    <p class="exres"></p></div>
-   <div class="extr" role="list"></div>
-   <div class="expt" aria-hidden="true"></div>
-   <div class="exrota" hidden></div>
-  </div>
   <div class="dtool">
    <div class="dsw"><input id="dq" type="search" placeholder="Buscar destino ou país (ex.: Viena, Japão)" aria-label="Buscar destino ou país" autocomplete="off" enterkeyhint="search"><button id="mbtn" type="button" title="Cada um vota nos destinos desta ponte; os que os dois quiserem dão match">💘 Match</button></div>
    <div class="vibes" id="vibes" role="group" aria-label="Estilo de viagem"></div>
@@ -1493,7 +1516,7 @@ html.trab,html.trab body{overflow:hidden}
   </section>
   <section class="trp" data-p="5">
    <div class="trmid">
-    <span class="trkick">E depois</span>
+    <span class="trkick" id="trk5">E depois</span>
     <h2 class="trh2">O Bora? cuida do resto.</h2>
     <div class="trleque">
      <div class="trcarta"><span class="tre">🧳</span><div><b>Viagem e roteiro</b><p>Uma ou várias paradas, noites, roteiro dia a dia e custos.</p></div></div>
@@ -4132,17 +4155,17 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-welok]')){LS.se
 setTimeout(welShow,0);
 // ---- Explorar: o alcance e as ideias em carrossel (redesign). Usa a ponte e a versão escolhidas acima (#dbr/#dvar),
 // a partida da ponte e o ranking do app; o mapa voa até cada ideia, e "Montar viagem" desenha a rota com paradas.
-const EX={key:'',it:[],at:-1,run:0,vb:[0,0,960,500],R:0,stops:[],mode:0};
+const EX={key:'',it:[],at:-1,run:0,vb:[0,0,960,500],R:0,stops:[],mode:0,guia:0,gx:null};
 const exQ=s=>document.querySelector('#exh '+s),exQQ=s=>[...document.querySelectorAll('#exh '+s)],EXNS='http://www.w3.org/2000/svg';
 const exKm=(a,b)=>{const r=Math.PI/180,dl=(b[0]-a[0])*r,dn=(b[1]-a[1])*r,k=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(k))};
 const exWait=ms=>new Promise(r=>setTimeout(r,ms));
 let EXP=null,EXG=null;
 function exO(w){const o=origRec(wOrig(w));return{nome:o.nome,lat:o.p[2],lon:o.p[3]}}
 function exXY(p){return EXP([p.lon,p.lat])}
-function exHop(a,b){const k=exKm([a.lat,a.lon],[b.lat,b.lon]);if(k>700)return{m:'voo',ic:'✈️',h:Math.round((2.5+k/750)*2)/2,km:k};
+function exHop(a,b){const k=exKm([a.lat,a.lon],[b.lat,b.lon]);if(k>700)return{m:'voo',ic:'✈️',h:Math.round((.5+k/750)*2)/2,km:k};
  const pa=x=>String(x.pais||'').split(',')[0].trim(),tr=VG_TREM.has(pa(a))&&VG_TREM.has(pa(b))&&k>60,rd=k*1.25;return{m:tr?'trem':'carro',ic:tr?'🚆':'🚗',h:Math.max(.5,Math.round((tr?.6+rd/105:.3+rd/75)*2)/2),km:k}}
 function exCam(pts,ms){const svg=exQ('svg'),ps=pts.map(p=>Array.isArray(p)?p:exXY(p)),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]);
- const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),vis=EX.mode?[.1,.92]:[.12,.7],fr=vis[1]-vis[0];
+ const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),vis=EX.mode?[.1,.42]:EX.guia===1?[.2,.92]:[.26,.68],fr=vis[1]-vis[0];
  let w=Math.max(14,(x1-x0)*1.5),h=Math.max(9,(y1-y0)*1.35)/fr;const a=(svg.clientWidth||360)/(svg.clientHeight||500);if(w/h>a)h=w/a;else w=h*a;if(w>1500){w=1500;h=w/a}
  const to=[(x0+x1)/2-w*.44,(y0+y1)/2-h*((vis[0]+vis[1])/2),w,h],de=EX.vb.slice(),t0=performance.now();
  return new Promise(res=>{const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2;EX.vb=de.map((v,i)=>v+(to[i]-v)*e);svg.setAttribute('viewBox',EX.vb.join(' '));exEsc();if(k<1)requestAnimationFrame(f);else res()};requestAnimationFrame(f)})}
@@ -4157,11 +4180,15 @@ function exAnda(p,ic,ms,id){return new Promise(r=>{const L=p.getTotalLength(),v=
   if(k<1)requestAnimationFrame(f);else{v.textContent='';p.style.strokeDasharray='';p.style.strokeDashoffset=0;p.dataset.ok=1;exEsc();r()}};requestAnimationFrame(f)})}
 function exLimpa(O){exQ('.exsegs').innerHTML='';exQ('.expins').innerHTML='';exQ('.exlabs').innerHTML='';exQ('.exveh').textContent='';exDot(O,'exo');exLab(O,O.nome)}
 function exSeg(a,b,hp){const p=document.createElementNS(EXNS,'path');p.setAttribute('d',exCurve(a,b,hp.m==='voo'));p.setAttribute('class','exarc');if(hp.m==='voo')p.dataset.voo=1;exQ('.exsegs').appendChild(p);exEsc();return p}
-function renderExh(){const box=document.getElementById('exh');if(!box)return;if(!window.d3){box.hidden=true;return}
+function exAltura(){const box=document.getElementById('exh');if(!box)return;const tb=document.querySelector('.topbar'),nav=document.querySelector('.topbar .tabs');
+ let h=innerHeight-(tb?tb.getBoundingClientRect().height:0);const r=nav&&nav.getBoundingClientRect();if(r&&r.height&&r.top>innerHeight/2)h-=innerHeight-r.top;
+ box.style.setProperty('--exH',Math.max(440,Math.round(h))+'px')}
+addEventListener('resize',()=>{if(CURT==='destinos')exAltura()});
+function renderExh(){const box=document.getElementById('exh');if(!box)return;if(!window.d3){box.hidden=true;return}exAltura();
  if(!EXP){EXP=d3.geoNaturalEarth1().scale(175).translate([480,250]);EXG=d3.geoPath(EXP);exQ('.exland').setAttribute('d',MAP.land)}
  const w=dW(),k=vi(w),v=w.v[k],s=stats(v),O=exO(w),key=[Y,w.id,k,wOrig(w),st.vibe,st.fh,calCode()].join('|');
  exQQ('[data-exp]').forEach(b=>{const on=inPlanQ(w.id,k,b.dataset.exp);b.classList.toggle('on',on);b.textContent=b.classList.contains('exic')?(on?'✓':'📌'):on?'✓ No plano':'Pôr no plano'});
- if(key===EX.key)return;EX.key=key;EX.mode=0;box.classList.remove('monta');EX.at=-1;const id=++EX.run;
+ if(key===EX.key)return;EX.key=key;EX.mode=0;box.classList.remove('monta');exQ('svg').classList.remove('ov','foco');EX.at=-1;const id=++EX.run;
  let out=[];try{out=withO(wOrig(w),()=>rank(w,v).out.slice(0,10).map(o=>({o,d:D[o.i],h:D[o.i][4]})))}catch(e){}EX.it=out;
  const mh=st.fh?+st.fh:(w.mh||maxH(s.off)),R1=Math.max(300,(mh-.7)*780);
  exQ('.exres').innerHTML=`<b>${s.off} dias</b> saindo de ${esc(O.nome)} <span>· até ~${hrs(mh)} h de voo</span>`;
@@ -4174,9 +4201,9 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
  exCam(bb,900);
  exQ('.extr').innerHTML=out.map((x,i)=>{const d=x.d,on=inPlanQ(w.id,k,d[0]);return`<article class="excd" data-i="${i}"><button type="button" class="exph" data-ph="${esc(d[0])}" data-exd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}"><span>⭐ ${nf(x.o.sc)}</span></button><div class="exbd"><span class="exn">${i+1} de ${out.length}</span><b>${esc(d[0])}</b><small>${esc(ctry(d).join(', '))}</small><small>✈️ ${hrs(x.h)} h · ☀️ ${x.o.hi}° · ~€${x.o.pr}</small><div class="exbt"><button type="button" class="exmt" data-exm="${i}">Montar viagem</button><button type="button" class="expl exic${on?' on':''}" data-exp="${esc(d[0])}" aria-label="Pôr no plano" title="Pôr no plano">${on?'✓':'📌'}</button></div></div></article>`}).join('')
   ||'<article class="excd on"><div class="exbd"><b>Nenhum destino para esses filtros</b><small>Troque o estilo ou a ponte.</small></div></article>';
- exQ('.expt').innerHTML=out.map(()=>'<i></i>').join('');exQ('.extr').scrollLeft=0;exQ('.exrota').hidden=true;
+ setTimeout(()=>{try{brCenter()}catch(e){}},80);exQ('.expt').innerHTML=out.map(()=>'<i></i>').join('');exQ('.extr').scrollLeft=0;exQ('.exrota').hidden=true;
  try{photoObs()}catch(e){}
- setTimeout(()=>{if(id===EX.run)exAtiva(0)},1100)}
+ if(EX.guia===1)exGuia(1,{off:s.off,cid:O.nome,mh,m:s.mid});else setTimeout(()=>{if(id===EX.run)exAtiva(0)},1100)}
 async function exAtiva(i){if(i===EX.at||!EX.it[i]||EX.mode)return;EX.at=i;const id=++EX.run,w=dW(),O=exO(w),x=EX.it[i],B={nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3]};
  exQQ('.excd').forEach((e,k)=>e.classList.toggle('on',k===i));exQQ('.expt i').forEach((e,k)=>e.classList.toggle('on',k===i));
  exQQ('.exp').forEach(c=>c.classList.toggle('at',+c.dataset.i===x.o.i));exQ('svg').classList.add('foco');
@@ -4189,20 +4216,45 @@ async function exMonta(i){const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=EX.it[
  const stops=[{nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3],d:x.d}],n=s.off>=14?4:s.off>=9?3:s.off>=5?2:1;while(stops.length<n){const v=exVizinhas(stops,m);if(!v.length)break;stops.push(v[0])}
  EX.mode=1;EX.stops=stops;const box=document.getElementById('exh');box.classList.add('monta');exQ('svg').classList.remove('foco');const id=++EX.run;
  const tot=s.off-1,nt=stops.map((p,j)=>Math.floor(tot/stops.length)+(j<tot%stops.length?1:0)),seq=[O,...stops,O];
- const r=exQ('.exrota');r.hidden=false;const on=inPlanQ(w.id,k,x.d[0]);
+ const r=exQ('.exrota');r.hidden=false;const on=inPlanQ(w.id,k,x.d[0]);if(EX.guia)exGuia(3);
  r.innerHTML=`<span class="exk">🧳 Montar · ${s.off} dias · ${esc(w.n)}</span><h3>${esc(stops.map(p=>p.nome).join(', ').replace(/, ([^,]*)$/,' e $1'))}</h3><div class="extrs"></div>
   <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exp="${esc(x.d[0])}">${on?'✓ No plano':'Pôr no plano'}</button><button type="button" class="exmt" data-vgnew="ponte">Ajustar paradas e noites</button></div><button type="button" class="exvolta" data-exvolta>← Outras ideias</button>`;
- exLimpa(O);let H=0;for(let j=0;j<seq.length-1;j++){if(id!==EX.run)return;const a=seq[j],b=seq[j+1],hp=exHop(a,b);await exCam([a,b],600);if(id!==EX.run)return;
+ exLimpa(O);let H=0;for(let j=0;j<seq.length-1;j++){if(id!==EX.run)return;const a=seq[j],b=seq[j+1],hp=exHop(a,b);if(hp.m==='voo'&&(j===0||j===seq.length-2&&stops.length===1))hp.h=x.h;await exCam([a,b],600);if(id!==EX.run)return;
   r.querySelector('.extrs').insertAdjacentHTML('beforeend',`<div class="extrr"><span>${hp.ic}</span>${esc(a.nome)} → ${esc(b.nome)}<small>${hp.m} · ${hrs(hp.h)} h</small></div>`+(j<stops.length?`<div class="extrr st"><span>●</span>${esc(b.nome)} · ${nt[j]} ${nt[j]===1?'noite':'noites'}</div>`:''));
   await exAnda(exSeg(a,b,hp),hp.ic,Math.min(1600,650+hp.km/3),id);if(id!==EX.run)return;H+=hp.h;if(j<stops.length){exDot(b,'expin');exLab(b,b.nome,nt[j]+(nt[j]===1?' noite':' noites'));if(navigator.vibrate)navigator.vibrate(8)}}
- exQ('svg').classList.add('ov');exCam([O,...stops],900)}
+ exQ('svg').classList.add('ov');await exCam([O,...stops],900);if(EX.guia&&id===EX.run)exGuia(4)}
+// o onboarding passa por aqui: alcance, ideias, montar e pôr no plano, com um balão que conta a história
+function exGuia(n,o,sem){const box=document.getElementById('exh'),g=exQ('.exguia');EX.guia=n;if(o)EX.gx=o;const x=EX.gx||{};
+ box.classList.add('guia');box.classList.toggle('g1',n===1);g.hidden=false;
+ const mes=x.m?x.m.toLocaleDateString('pt-BR',{month:'long'}):'';
+ const T={1:['Passo 5 de 6 · seu alcance',`Com ${x.off} dias saindo de ${esc(x.cid||'')}, você chega até aqui.`],
+  2:['Ideias para '+mes,'Arraste para ver as ideias. Gostou de uma? Toque em Montar viagem.'],
+  3:['Montar','Olha a viagem se desenhando: paradas, noites e como chegar.'],
+  4:['Gostou?','Ponha no plano para guardar 📌']}[n];
+ const html=`<small>${T[0]}</small><b>${T[1]}</b><button type="button" data-exguiax>Pular</button>`;
+ if(n>=3){g.hidden=true;const r=exQ('.exrota');let q=r.querySelector('.exrg');if(!q){q=document.createElement('div');q.className='exrg';r.prepend(q)}q.innerHTML=html;q.style.animation='none';void q.offsetWidth;q.style.animation=''}
+ else{g.innerHTML=html;g.style.animation='none';void g.offsetWidth;g.style.animation=''}
+ if(n===1)setTimeout(()=>{if(EX.guia===1)exGuia(2)},2800);
+ if(n===2&&!sem){EX.at=-1;setTimeout(()=>{if(EX.guia===2&&!EX.mode)exAtiva(0)},500)}
+ if(n===4){const b=exQ('.exrota [data-exp]');if(b&&!b.classList.contains('on'))b.classList.add('expulsa')}}
+function exGuiaFim(ok){const box=document.getElementById('exh');EX.guia=0;box.classList.remove('guia','g1');exQ('.exguia').hidden=true;exQQ('.exrg').forEach(e=>e.remove());exQQ('.expulsa').forEach(b=>b.classList.remove('expulsa'));
+ if(!EX.mode)setTimeout(()=>{if(EX.at<0)exAtiva(0)},300);if(ok&&window.trFinal)window.trFinal()}
+function exFesta(b){const r=b.getBoundingClientRect();for(let i=0;i<10;i++){const s=document.createElement('span');s.className='trburst';s.textContent=['🎉','✈️','🌉','✨','🧳'][i%5];s.style.left=r.left+r.width/2+'px';s.style.top=r.top+'px';
+ s.style.setProperty('--x',(Math.random()*200-100)+'px');s.style.setProperty('--y',(-60-Math.random()*120)+'px');s.style.setProperty('--r',(Math.random()*80-40)+'deg');document.body.appendChild(s);setTimeout(()=>s.remove(),1000)}}
+function exVolta(){const box=document.getElementById('exh');if(EX.guia)exGuia(2,null,1);exQQ('.exrg').forEach(e=>e.remove());EX.mode=0;box.classList.remove('monta');exQ('svg').classList.remove('ov');exQ('.exrota').hidden=true;const i=EX.at;EX.at=-1;exAtiva(i<0?0:i)}
+window.exVolta=()=>{if(EX.mode)exVolta()};
+window.exGuiaIni=o=>{EX.guia=1;EX.gx=o||null;EX.key='';const box=document.getElementById('exh');box.classList.add('guia','g1')};
 (()=>{const box=document.getElementById('exh');if(!box)return;let tmo=null;
+ {const tp=box.querySelector('.extopo'),r=box.querySelector('.exres');['dbr','dvar'].forEach(i=>{const e=document.getElementById(i);if(e)tp.insertBefore(e,r)})}
  box.querySelector('.extr').addEventListener('scroll',e=>{clearTimeout(tmo);tmo=setTimeout(()=>{const tr=e.target,c=tr.scrollLeft+tr.clientWidth/2;let b=0,bd=1e9;tr.querySelectorAll('.excd').forEach((x,i)=>{const d=Math.abs(x.offsetLeft+x.offsetWidth/2-c);if(d<bd){bd=d;b=i}});exAtiva(b)},90)},{passive:true});
  box.addEventListener('click',e=>{const t=e.target;let b;
   if((b=t.closest('[data-exm]')))return exMonta(+b.dataset.exm);
   if((b=t.closest('[data-exd]')))return openDest(b.dataset.exd);
-  if((b=t.closest('[data-exp]'))){const w=dW(),k=vi(w);togglePlan(w.id,k,b.dataset.exp);if(navigator.vibrate)navigator.vibrate(12);return}
-  if(t.closest('[data-exvolta]')){EX.mode=0;box.classList.remove('monta');exQ('svg').classList.remove('ov');exQ('.exrota').hidden=true;const i=EX.at;EX.at=-1;exAtiva(i<0?0:i);return}
+  if((b=t.closest('[data-exp]'))){const w=dW(),k=vi(w),n=b.dataset.exp,on=!inPlanQ(w.id,k,n);togglePlan(w.id,k,n);if(navigator.vibrate)navigator.vibrate(12);
+   if(on){exFesta(b);if(EX.guia)setTimeout(()=>exGuiaFim(true),1100)}return}
+  if(t.closest('[data-exver]')){const h=document.querySelector('[data-tab=destinos] .dhead');if(h)scrollTo({top:h.getBoundingClientRect().top+scrollY-70,behavior:'smooth'});return}
+  if(t.closest('[data-exguiax]'))return exGuiaFim(false);
+  if(t.closest('[data-exvolta]'))return exVolta();
   if((b=t.closest('.excd'))&&!t.closest('button')){b.scrollIntoView({inline:'center',behavior:'smooth',block:'nearest'});exAtiva(+b.dataset.i)}})})();
 window.renderExh=renderExh;
 // ---- Primeiro acesso: tour "Histórias" (direção A do redesign). Só pergunta a cidade; o resto vem dos dados do app. ----
@@ -4231,7 +4283,7 @@ function trMaybe(){const t=document.getElementById('tour');if(!t)return;
  if(new URLSearchParams(location.search).has('tour')&&!trMaybe.feito){trMaybe.feito=1;trOpen(true);return}
  const novo=!LS.get('pontes_wel')&&!USER&&!(st.trips||[]).length&&!Object.keys(st.plan||{}).length&&!new URLSearchParams(location.search).get('g');
  if(novo&&t.hidden&&!trMaybe.feito){trMaybe.feito=1;trOpen(true)}else if(!novo&&!t.hidden&&TR.auto&&USER)trClose()}
-function trGo(p){if(p===2&&!TR.cid)p=1;if(p<0||p>5)return;TR.tm.forEach(clearTimeout);TR.tm=[];TR.at=p;
+function trGo(p){if(p===2&&!TR.cid)p=1;if(p<0||p>5)return;if(p===4)return trExplora();TR.tm.forEach(clearTimeout);TR.tm=[];TR.at=p;
  if(p>=2&&!TR.sel)TR.sel=trMelhor();
  trQQ('.trp').forEach(s=>{const k=+s.dataset.p;s.classList.toggle('on',k===p);s.classList.toggle('sai',k<p)});
  trQQ('#trbars i').forEach((b,k)=>{b.className=k<p?'ok':k===p?'at':''});
@@ -4298,9 +4350,17 @@ function trP4(){const x=TR.sel;if(!x){trGo(5);return}
  trQ('#trposters').innerHTML=top.map(o=>{const d=D[o.i],on=inPlanQ(x.w.id,x.k,d[0]);return`<article class="trpost"><div class="trph" data-ph="${esc(d[0])}">${({p:'🏖️',c:'🏛️',n:'🏞️',k:'⛷️',v:'🏔️',o:'🤿'})[d[5][0]]||'✈️'}</div><h3>${esc(d[0])}</h3><p>${esc(ctry(d).join(', '))}</p><p>☀️ ${o.hi}° · ✈️ ${hrs(d[4])} h · ~€${o.pr}</p><button type="button" class="trpp${on?' ok':''}" data-trpp="${esc(d[0])}" aria-pressed="${on}">${on?'✓ No plano':'Pôr no plano'}</button></article>`}).join('')
   ||'<p class="trsub">Nenhum destino perto o bastante para essas datas.</p>';
  trQQ('.trpost').forEach((b,k)=>trLater(()=>b.classList.add('vis'),200+k*160));try{photoObs()}catch(e){}}
+// 4 · o tour sai da frente e a pessoa entra no Explorar de verdade, com a ponte escolhida: alcance, ideias, montar, pôr no plano
+function trExplora(){const x=TR.sel||trMelhor();if(!x||typeof window.exGuiaIni!=='function'){TR.at=4;return trGo(5)}
+ TR.at=4;st.w=x.w.id;st.v[x.w.id]=x.k;st.sel=null;if(DFREE)DFREE.on=0;save();
+ TR.tm.forEach(clearTimeout);TR.tm=[];document.getElementById('tour').hidden=true;document.documentElement.classList.remove('trab');LS.set('pontes_wel','1');
+ const m=document.querySelector('meta[name=theme-color]');if(m)m.content='#2450e6';
+ window.exGuiaIni();SCR.destinos=0;render();go('destinos')}
+window.trFinal=()=>{const t=document.getElementById('tour');if(!t)return;t.hidden=false;document.documentElement.classList.add('trab');trGo(5)};
 // 5 · o que vem depois
-function trP5(){trQQ('.trcarta').forEach(c=>c.classList.remove('vis'));trQQ('.trcarta').forEach((c,k)=>trLater(()=>c.classList.add('vis'),150+k*130));
- trQ('#trfim').textContent=`Abrir o meu ${Y}${TR.cid?' em '+TR.cid[0]:''}`;const g=trQ('#trgoog');g.hidden=!!USER||!FB}
+function trP5(){const x=TR.sel,pl=x&&st.plan[x.w.id];trQ('#trk5').textContent=pl?`🎉 ${pl.d} está no plano`:'E depois';
+ trQQ('.trcarta').forEach(c=>c.classList.remove('vis'));trQQ('.trcarta').forEach((c,k)=>trLater(()=>c.classList.add('vis'),150+k*130));
+ trQ('#trfim').textContent='Explorar à vontade';const g=trQ('#trgoog');g.hidden=!!USER||!FB}
 trQ('#trbars').innerHTML='<i></i>'.repeat(6);
 document.getElementById('tour').addEventListener('click',e=>{const t=e.target;let b;
  if((b=t.closest('[data-trgo]')))return trGo(+b.dataset.trgo);
@@ -4317,7 +4377,7 @@ document.getElementById('tour').addEventListener('click',e=>{const t=e.target;le
    for(let i=0;i<10;i++){const s=document.createElement('span');s.className='trburst';s.textContent=['🎉','✈️','🌉','✨','🧳'][i%5];s.style.left=r.left+r.width/2+'px';s.style.top=r.top+'px';
     s.style.setProperty('--x',(Math.random()*200-100)+'px');s.style.setProperty('--y',(-60-Math.random()*120)+'px');s.style.setProperty('--r',(Math.random()*80-40)+'deg');document.body.appendChild(s);setTimeout(()=>s.remove(),1000)}}
   return}
- if(t.closest('#trfim')){const x=TR.sel;trClose();if(x){st.w=x.w.id;save()}go('ano');if(x)setTimeout(()=>{const a=document.getElementById('ap-'+x.w.id);if(a)a.scrollIntoView({block:'center',behavior:'smooth'})},250);return}
+ if(t.closest('#trfim')){const x=TR.sel;trClose();if(x){st.w=x.w.id;save()}if(CURT!=='destinos')go('destinos');else if(window.exVolta)setTimeout(window.exVolta,350);return}
  if(t.closest('#trgoog')){trClose();if(FB)FB.login();return}});
 trQ('#trbusca').addEventListener('input',e=>trLista(e.target.value));
 trQ('#trbusca').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=trQ('.trcid');if(b)b.click()}});
