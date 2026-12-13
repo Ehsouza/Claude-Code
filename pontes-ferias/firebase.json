@@ -32,7 +32,7 @@
           },
           {
             "key": "Content-Security-Policy",
-            "value": "default-src 'self'; script-src 'self' 'sha256-NlIPViALwvNXrUbl8O/kOrXWVcQzqr8tRsN7x5eIDMk=' 'sha256-1m1b0ZzVsmmhWvHldwt6tYrJt6dCr7lxsne78pBpcfw=' https://apis.google.com; connect-src 'self' https://*.googleapis.com https://pt.wikipedia.org https://en.wikipedia.org; img-src 'self' data: blob: https://upload.wikimedia.org https://flagcdn.com https://pt.wikipedia.org https://en.wikipedia.org; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; frame-src https://pontes-ferias.firebaseapp.com https://pontes-ferias.web.app https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+            "value": "default-src 'self'; script-src 'self' 'sha256-NlIPViALwvNXrUbl8O/kOrXWVcQzqr8tRsN7x5eIDMk=' 'sha256-IKOmyTu9LW9hZyRq42g1FQFh4sqI11avnD5mJS/+6us=' https://apis.google.com; connect-src 'self' https://*.googleapis.com https://pt.wikipedia.org https://en.wikipedia.org; img-src 'self' data: blob: https://upload.wikimedia.org https://flagcdn.com https://pt.wikipedia.org https://en.wikipedia.org; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; frame-src https://pontes-ferias.firebaseapp.com https://pontes-ferias.web.app https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
           }
         ]
       },

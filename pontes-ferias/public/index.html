@@ -4180,7 +4180,7 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
 async function exAtiva(i){if(i===EX.at||!EX.it[i]||EX.mode)return;EX.at=i;const id=++EX.run,w=dW(),O=exO(w),x=EX.it[i],B={nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3]};
  exQQ('.excd').forEach((e,k)=>e.classList.toggle('on',k===i));exQQ('.expt i').forEach((e,k)=>e.classList.toggle('on',k===i));
  exQQ('.exp').forEach(c=>c.classList.toggle('at',+c.dataset.i===x.o.i));exQ('svg').classList.add('foco');
- exLimpa(O);await exCam([O,B],700);if(id!==EX.run)return;const hp=exHop(O,B);await exAnda(exSeg(O,B,hp),hp.ic,900,id);if(id!==EX.run)return;exDot(B,'expin');exLab(B,B.nome,`${hp.ic} ${hrs(x.h)} h`)}
+ exLimpa(O);await exCam([O,B],700);if(id!==EX.run)return;const hp={m:'voo',ic:'✈️',km:exKm([O.lat,O.lon],[B.lat,B.lon])};await exAnda(exSeg(O,B,hp),hp.ic,900,id);if(id!==EX.run)return;exDot(B,'expin');exLab(B,B.nome,`${hp.ic} ${hrs(x.h)} h`)}
 // montar: a ideia escolhida e paradas vizinhas (60 a 450 km, tempo bom no mês), como no Criar viagem
 function exVizinhas(stops,m){const a=stops[stops.length-1],us=new Set(stops.map(p=>p.nome));
  return D.filter(d=>!us.has(d[0])).map(d=>({d,k:exKm([a.lat,a.lon],[d[2],d[3]])})).filter(x=>x.k>=60&&x.k<=450&&stops.every(p=>exKm([p.lat,p.lon],[x.d[2],x.d[3]])>60))
