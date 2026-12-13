@@ -5264,11 +5264,13 @@ function exO(w){const o=origRec(wOrig(w));return{nome:o.nome,lat:o.p[2],lon:o.p[
 function exXY(p){return EXP([p.lon,p.lat])}
 function exHop(a,b){const k=exKm([a.lat,a.lon],[b.lat,b.lon]);if(k>550)return{m:'voo',ic:'✈️',h:Math.round((.5+k/750)*2)/2,km:k};
  const pa=x=>String(x.pais||'').split(',')[0].trim(),tr=VG_TREM.has(pa(a))&&VG_TREM.has(pa(b))&&k>60,rd=k*1.25;return{m:tr?'trem':'carro',ic:tr?'🚆':'🚗',h:Math.max(.5,Math.round((tr?.6+rd/105:.3+rd/75)*2)/2),km:k}}
-function exCam(pts,ms){const svg=exQ('svg'),ps=pts.map(p=>Array.isArray(p)?p:exXY(p)),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]);
- const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),vis=EX.mode?[.1,.42]:EX.guia===1?[.2,.92]:[.2,.7],fr=vis[1]-vis[0];
- const cw=sz(svg).w||360;let w=Math.max(Math.max(70,cw*.18),(x1-x0)*1.5),h=Math.max(9,(y1-y0)*1.35)/fr;const a=cw/(sz(svg).h||500);if(w/h>a)h=w/a;else w=h*a;if(w>1500){w=1500;h=w/a}
+function exCam(pts,ms,mw){const svg=exQ('svg'),ps=pts.map(p=>Array.isArray(p)?p:exXY(p)),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]);
+ const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),vis=EX.mode?(innerWidth<760?[.2,.43]:[.1,.42]):EX.guia===1?[.2,.92]:[.2,.7],fr=vis[1]-vis[0];
+ const cw=sz(svg).w||360;let w=Math.max(mw||Math.max(70,cw*.18),(x1-x0)*1.5),h=Math.max(9,(y1-y0)*1.35)/fr;const a=cw/(sz(svg).h||500);if(w/h>a)h=w/a;else w=h*a;if(w>1500){w=1500;h=w/a}
  const to=[(x0+x1)/2-w*.44,(y0+y1)/2-h*((vis[0]+vis[1])/2),w,h],de=EX.vb.slice(),t0=performance.now(),tok=++EX.cam;
  return new Promise(res=>{const f=t=>{if(tok!==EX.cam)return res();const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2;EX.vb=de.map((v,i)=>v+(to[i]-v)*e);svg.setAttribute('viewBox',EX.vb.join(' '));if(k<1){exEscQ();requestAnimationFrame(f)}else{exEsc();res()}};requestAnimationFrame(f)})}
+// zoom mínimo nas paradas: perto no celular, um pouco mais aberto em tela grande
+const exMw=st_=>{const cw=sz(exQ('svg')).w||390;return st_.length>1?Math.max(22,cw*.045):Math.max(40,cw*.09)};
 const exU=()=>EX.vb[2]/Math.max(320,sz(exQ("svg")).w||390)*3.9*UIZ;
 function exAt(i){exQQ('.exp.at').forEach(c=>{c.classList.remove('at');if(!c.classList.contains('id'))c.remove()});if(i==null||i<0||!EX.xy)return;
  let c=exQ(`.expid [data-i="${i}"]`);if(!c){c=document.createElementNS(EXNS,'circle');c.setAttribute('class','exp');c.dataset.i=i;c.setAttribute('cx',EX.xy[i][0]);c.setAttribute('cy',EX.xy[i][1]);exQ('.expid').appendChild(c)}
@@ -5280,7 +5282,10 @@ function exEscQ(){const u=exU();clearTimeout(EX.escT);if(EX.uq&&Math.abs(Math.lo
 function exEsc(){const u=exU();EX.uq=u;clearTimeout(EX.escT);exQQ('.exp').forEach(c=>c.setAttribute('r',u*(c.classList.contains('at')?2:c.classList.contains('id')?1.5:.4)));exDots(u);
  exQQ('.exo,.expin').forEach(c=>c.setAttribute('r',u*1.3));exQQ('.exlab').forEach(t=>{t.style.fontSize=u*3.6+'px';t.style.strokeWidth=u*.8+'px';t.setAttribute('x',+t.dataset.x+u*2.2);t.setAttribute('y',+t.dataset.y-u*1.6)});
  exQQ('.exrl').forEach(t=>{t.style.fontSize=u*2.7+'px';t.style.strokeWidth=u*.7+'px';t.setAttribute('x',t.dataset.x);t.setAttribute('y',+t.dataset.y+u*2.6)});
- {const L=exQQ('.exlab');L.forEach(t=>t.style.display='');for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++){const a=L[i],b=L[j];if(Math.abs(a.dataset.y-b.dataset.y)<u*5&&Math.abs(a.dataset.x-b.dataset.x)<u*28)a.style.display='none'}}
+ {const L=exQQ('.exlab'),W=u*28;L.forEach(t=>{t.style.display='';t.dataset.l='';t.removeAttribute('text-anchor')});
+  // nomes que se encostam: primeiro tenta o lado esquerdo do ponto; se ainda bater, esconde
+  const R=t=>{const x=+t.dataset.x;return t.dataset.l?[x-W,x]:[x,x+W]},bate=(a,b)=>{if(a.style.display==='none'||b.style.display==='none'||Math.abs(a.dataset.y-b.dataset.y)>=u*5)return false;const p=R(a),q=R(b);return p[0]<q[1]&&q[0]<p[1]};
+  const O=L.slice().sort((p,q)=>p.dataset.x-q.dataset.x);for(let i=0;i<O.length;i++){const a=O[i];if(!O.some((b,j)=>j>i&&bate(a,b)))continue;a.dataset.l='1';if(O.some((b,j)=>j!==i&&bate(a,b))){a.dataset.l='';a.style.display='none'}else{a.setAttribute('text-anchor','end');a.setAttribute('x',+a.dataset.x-u*2.2)}}}
  const v=exQ('.exveh');if(v)v.style.fontSize=u*5.5+'px';exQQ('.exarc').forEach(p=>{p.style.strokeWidth=u*.7;if(p.dataset.ok&&p.dataset.voo)p.style.strokeDasharray=`${u*1.4} ${u*1.6}`})}
 function exLab(p,t,sub){const[x,y]=exXY(p),e=document.createElementNS(EXNS,'text');e.setAttribute('class','exlab');e.dataset.x=x;e.dataset.y=y;e.innerHTML=esc(t)+(sub?` <tspan>${esc(sub)}</tspan>`:'');exQ('.exlabs').appendChild(e);exEsc()}
 function exDot(p,c){const[x,y]=exXY(p),e=document.createElementNS(EXNS,'circle');e.setAttribute('cx',x);e.setAttribute('cy',y);e.setAttribute('class',c);exQ('.expins').appendChild(e);exEsc()}
@@ -5336,10 +5341,10 @@ async function exMonta(i,xo){const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=xo|
  const r=exQ('.exrota');r.hidden=false;const on=inPlanQ(w.id,k,x.d[0]);if(EX.guia)exGuia(3);
  r.innerHTML=`<span class="exk">🧳 Montar · ${s.off} dias · ${esc(w.n)}</span><h3>${esc(stops.map(p=>p.nome).join(', ').replace(/, ([^,]*)$/,' e $1'))}</h3><div class="extrs"></div>
   <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exp="${esc(x.d[0])}">${on?'✓ No plano':'Pôr no plano'}</button><button type="button" class="exmt" data-exajusta>Ajustar paradas e noites</button></div><button type="button" class="exvolta" data-exvolta>← Outras ideias</button>`;
- exLimpa(O);let H=0;for(let j=0;j<seq.length-1;j++){if(id!==EX.run)return;const a=seq[j],b=seq[j+1],hp=exHop(a,b);if(hp.m==='voo'&&(j===0||j===seq.length-2&&stops.length===1))hp.h=x.h;await exCam([a,b],600);if(id!==EX.run)return;
+ exLimpa(O);let H=0;for(let j=0;j<seq.length-1;j++){if(id!==EX.run)return;const a=seq[j],b=seq[j+1],hp=exHop(a,b);if(hp.m==='voo'&&(j===0||j===seq.length-2&&stops.length===1))hp.h=x.h;const ult=j===seq.length-2;if(j===0)await exCam([a,b],600);else if(j===1)await exCam(stops,800,exMw(stops));if(id!==EX.run)return;// ida: mostra o voo; depois a câmera entra no país e fica nas paradas (a volta não puxa a câmera para fora)
   r.querySelector('.extrs').insertAdjacentHTML('beforeend',`<div class="extrr"><span>${hp.ic}</span>${esc(a.nome)} → ${esc(b.nome)}<small>${hp.m} · ${hrs(hp.h)} h</small></div>`+(j<stops.length?`<div class="extrr st"><span>●</span>${esc(b.nome)} · ${nt[j]} ${nt[j]===1?'noite':'noites'}</div>`:''));
-  await exAnda(exSeg(a,b,hp),hp.ic,Math.min(1600,650+hp.km/3),id);if(id!==EX.run)return;H+=hp.h;if(j<stops.length){exDot(b,'expin');exLab(b,b.nome,nt[j]+(nt[j]===1?' noite':' noites'));if(navigator.vibrate)navigator.vibrate(8)}}
- exQ('svg').classList.add('ov');await exCam([O,...stops],900);if(EX.guia&&id===EX.run)exGuia(4)}
+  await exAnda(exSeg(a,b,hp),hp.ic,ult&&j>0?500:Math.min(1600,650+hp.km/3),id);if(id!==EX.run)return;H+=hp.h;if(j<stops.length){exDot(b,'expin');exLab(b,b.nome,nt[j]+(nt[j]===1?' noite':' noites'));if(navigator.vibrate)navigator.vibrate(8)}}
+ exQ('svg').classList.add('ov');await exCam(stops,900,exMw(stops));if(EX.guia&&id===EX.run)exGuia(4)}
 // o onboarding passa por aqui: alcance, ideias, montar e pôr no plano, com um balão que conta a história
 function exGuia(n,o,sem){const box=document.getElementById('exh'),g=exQ('.exguia');EX.guia=n;if(o)EX.gx=o;const x=EX.gx||{};
  box.classList.add('guia');box.classList.toggle('g1',n===1);g.hidden=false;
