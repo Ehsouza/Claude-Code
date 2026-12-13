@@ -1841,6 +1841,7 @@ html.trab,html.trab body{overflow:hidden}
  <div class="exbaixo"><div class="extr dxtr" role="list"></div><div class="expt dxpt" aria-hidden="true"></div><button type="button" class="dxmais" data-dxmais>↓ Notas, passaporte e conquistas</button></div>
  <div class="dxctl"><button type="button" data-dxmundo aria-label="Ver o mundo todo"><i>🌍</i><span>Mundo</span></button></div>
  <div class="dpop dxsheet" hidden role="dialog" aria-label="Detalhes do lugar"></div>
+ <div class="extip dxtip" hidden></div>
 </div>
 <section class="band top">
  <div class="wrap">
@@ -5211,6 +5212,21 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
   if(H&&H!==p)H.classList.remove('hov');H=p;if(p)p.classList.add('hov');
   if(!p||EX.mode){fim();return}const c=p.dataset.c;if(c!==last){last=c;const n=cnt(c);t.innerHTML=`${flag(c)} <b>${esc(c)}</b><small>${n?n+(n>1?' destinos':' destino'):'sem destinos ainda'}</small>`}
   const r=box.getBoundingClientRect();t.style.transform=`translate(${Math.round((e.clientX-r.left)/UIZ+14)}px,${Math.round((e.clientY-r.top)/UIZ+16)}px)`;t.hidden=false})});
+ svg.addEventListener('pointerleave',fim);svg.addEventListener('pointerdown',fim)})();
+// diário e grupos: nome do país ao passar o mouse, como no Explorar
+(()=>{const box=document.getElementById('dhx'),svg=box&&box.querySelector('svg');if(!svg||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;let H=null,q=null,raf=0,last='';
+ const nm=p=>String(p.nome||'').split(' ')[0]||'Alguém';
+ const txt=c=>{const P_=PEOPLE(),n=P_.length,foi=P_.filter(p=>dxSabe(p).has(c)),qer=P_.filter(p=>desOf(p.id).includes(c)||(n<2&&(st.want||[]).map(pfix).includes(c)));
+  if(n<2||DX.modo!=='g')return foi.length?'você já foi':qer.length?'na sua lista':'ainda não foi';
+  if(foi.length===n)return n===2?'os dois já foram':'todos já foram';
+  const a=foi.length?`${dxNomes(foi.map(nm))} já ${foi.length>1?'foram':'foi'}`:'';
+  const w=qer.filter(p=>!foi.includes(p)),b=w.length?`${dxNomes(w.map(nm))} ${w.length>1?'querem':'quer'} ir`:'';
+  return [a,b].filter(Boolean).join(' · ')||'ninguém foi ainda'};
+ const fim=()=>{const t=box.querySelector('.dxtip');if(t)t.hidden=true;last='';if(H){H.classList.remove('hov');H=null}};
+ svg.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||e.buttons)return fim();q=e;if(!raf)raf=requestAnimationFrame(()=>{raf=0;const e=q,p=document.elementsFromPoint(e.clientX,e.clientY).find(x=>x.matches&&x.matches('.dxc path')),t=box.querySelector('.dxtip');
+  if(H&&H!==p)H.classList.remove('hov');H=p;if(p)p.classList.add('hov');
+  if(!p||!box.querySelector('.dxsheet').hidden){fim();return}const c=p.dataset.c;if(c!==last){last=c;t.innerHTML=`${flag(c)} <b>${esc(c)}</b><small>${esc(txt(c))}</small>`}
+  const r=box.getBoundingClientRect();let x=(e.clientX-r.left)/UIZ+14;const w=t.offsetWidth||160;if(x+w>r.width/UIZ-8)x=(e.clientX-r.left)/UIZ-w-14;t.style.transform=`translate(${Math.round(x)}px,${Math.round((e.clientY-r.top)/UIZ+16)}px)`;t.hidden=false})});
  svg.addEventListener('pointerleave',fim);svg.addEventListener('pointerdown',fim)})();
 window.exGuiaIni=o=>{exModo('mapa');EX.guia=1;EX.gx=o||null;EX.key='';const box=document.getElementById('exh');box.classList.add('guia','g1')};
 (()=>{const box=document.getElementById('exh');if(!box)return;let tmo=null;
