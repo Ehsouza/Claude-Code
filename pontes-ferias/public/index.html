@@ -1501,6 +1501,30 @@ html.trab,html.trab body{overflow:hidden}
 .foco .expb{opacity:.18}.foco .expb.in.vem{opacity:.2}
 .expid .exp.id{animation:expvem .4s ease-out both}
 @keyframes expvem{from{opacity:0}}
+/* folha Quando?: calendário em destaque, pontes discretas */
+.expsheet .dbr{display:none}.expsheet .dfree label{display:none}.expsheet .dfree .dfs{display:none}
+.expsheet .dvar{margin-top:8px;display:grid!important;grid-template-columns:1fr 1fr;gap:6px;margin-right:0!important;padding-right:0!important;overflow:visible!important}.expsheet .dvar>button{margin:0;white-space:normal!important;flex-wrap:wrap;justify-content:center;text-align:center;border-radius:12px!important;row-gap:0}.expsheet .dvar>button small{width:100%}.expsheet .dvar .dfree{grid-column:1/-1}.expsheet .dvar button,.expsheet .dfq button{font-size:.78rem;padding:4px 10px}
+.excal{padding:2px 0 4px}
+.calh{display:flex;align-items:center;justify-content:space-between;margin:2px 0 6px}.calh b{font-size:.95rem;text-transform:capitalize}
+.calh button{border:1px solid var(--bd);background:transparent;color:var(--ink);width:32px;height:32px;border-radius:999px;font-size:1.1rem;cursor:pointer}.calh button:disabled{opacity:.3;cursor:default}
+.calw,.calg{display:grid;grid-template-columns:repeat(7,1fr);row-gap:3px}
+.calw span{text-align:center;font-size:.68rem;color:var(--mut);font-weight:600;padding-bottom:2px}
+.calg button{position:relative;height:34px;border:0;background:transparent;color:var(--ink);font:inherit;font-size:.82rem;cursor:pointer;border-radius:0}
+.calg button.fds{color:var(--mut)}
+.calg button.pt{background:color-mix(in srgb,var(--acc) 13%,transparent)}
+.calg button.cpa{border-top-left-radius:10px;border-bottom-left-radius:10px}.calg button.cpb{border-top-right-radius:10px;border-bottom-right-radius:10px}
+.calg button.sel{background:var(--forte,var(--acc));color:var(--forteon,#fff);font-weight:600}
+.calg button.ini{border-top-left-radius:10px;border-bottom-left-radius:10px}.calg button.fim{border-top-right-radius:10px;border-bottom-right-radius:10px}
+.calg button.fer::after{content:'';position:absolute;left:50%;bottom:4px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--pop,var(--acc2))}
+.calg button.sel.fer::after{background:currentColor}
+.calg button.pick{outline:2px solid var(--forte,var(--acc));outline-offset:-2px;border-radius:10px}
+.calg button:hover:not(.sel){box-shadow:inset 0 0 0 1px var(--bd)}
+.calx{margin:8px 0 4px;font-size:.8rem;color:var(--ink)}.calx.mut{color:var(--mut)}
+.calp{display:flex;flex-direction:column;gap:2px;margin-top:2px}
+.calp button{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border:0;background:transparent;color:var(--ink);font:inherit;font-size:.8rem;padding:5px 6px;border-radius:8px;cursor:pointer;text-align:left}
+.calp button small{color:var(--mut);font-size:.72rem;white-space:nowrap}
+.calp button[aria-pressed=true]{background:var(--tint,var(--pan))}.calp button:hover{background:var(--pan)}
+@media (min-width:760px){.expsheet{width:360px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1579,7 +1603,7 @@ html.trab,html.trab body{overflow:hidden}
  <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="exland"/><g class="exct"></g><path class="exreach"/><g class="exrings"></g><g class="expts"></g><g class="exsegs"></g><g class="expins"></g><g class="exlabs"></g><text class="exveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
  <div class="extopo"><div class="exbar" id="exbar"><div class="exseg" role="group" aria-label="Ver como"><button type="button" data-exmodo="mapa" aria-pressed="true">🗺️ Mapa</button><button type="button" data-exmodo="lista" aria-pressed="false">📋 Lista</button></div><div class="exbusca"><input class="exq" id="exq" type="search" placeholder="Buscar destino ou país" aria-label="Buscar destino ou país" autocomplete="off" enterkeyhint="search"><div class="exqr" id="exqr" hidden></div></div></div><div class="exguia" hidden></div><button type="button" class="exres" data-expon aria-haspopup="dialog"></button><div class="exflt" role="group" aria-label="Filtros"></div></div>
  <div class="exbaixo"><div class="extr" role="list"></div><div class="expt" aria-hidden="true"></div></div>
- <div class="expsheet" hidden role="dialog" aria-label="Escolher a ponte"><div class="exph2"><b>Qual ponte?</b><button type="button" data-exponx>Pronto</button></div><div class="expbody"></div></div>
+ <div class="expsheet" hidden role="dialog" aria-label="Escolher a ponte"><div class="exph2"><b>Quando?</b><button type="button" data-exponx>Pronto</button></div><div class="excal"></div><div class="expbody"></div></div>
  <div class="exraio" hidden role="dialog" aria-label="Raio de busca"></div><div class="exctl"><button type="button" class="exsb" data-exsurp aria-label="Surpreenda-me"><i>✨</i><span>Surpresa</span></button><button type="button" class="exmb" aria-label="Ver o mundo"><i>🌍</i><span>Mundo</span></button><span class="exzm"><button type="button" data-exzoom="+" aria-label="Aproximar">＋</button><button type="button" data-exzoom="-" aria-label="Afastar">－</button></span></div>
  <div class="exmini excd on" hidden></div><div class="extip" hidden></div>
  <div class="exrota" hidden></div>
@@ -4818,8 +4842,29 @@ function exFiltro(k){if(k==='raio')return exRaio(exQ('.exraio').dataset.k!=='rai
  if(k==='estilo')return exFolha('estilo',`<b>Que tipo de viagem?</b><small>As ideias e o mapa seguem o estilo.</small><div class="exgr">`+exOpts(VIBES.map(([v,l])=>[v,`${EXVI[v]||''} ${esc(l)}`]),st.vibe||'tudo','data-exvv')+'</div>');
  if(k==='preco')return exFolha('preco',`<b>💶 Quanto no voo?</b><small>Por pessoa, ida e volta, estimado.</small><div class="exgr">`+exOpts([['','qualquer'],['100','até €100'],['200','até €200'],['400','até €400'],['800','até €800']],st.fp||'','data-expv')+'</div>')}
 // a folha da ponte (datas) abre à esquerda, sob os filtros, no desktop; no celular segue subindo de baixo
-function exPonAbre(){const sh=exQ('.expsheet');sh.hidden=false;if(innerWidth>=760){const box=document.getElementById('exh').getBoundingClientRect(),b=exQ('.exflt').getBoundingClientRect(),top=b.bottom-box.top+8;
+function exPonAbre(){const sh=exQ('.expsheet');sh.hidden=false;EX.calM=null;EX.pick=null;exCal();if(innerWidth>=760){const box=document.getElementById('exh').getBoundingClientRect(),b=exQ('.exflt').getBoundingClientRect(),top=b.bottom-box.top+8;
  sh.style.top=top/UIZ+'px';sh.style.maxHeight=Math.max(220,box.height-top-16)/UIZ+'px'}else{sh.style.top='';sh.style.maxHeight=''}try{brCenter()}catch(e){}}
+// calendário da folha "Quando?": um mês por vez; pontes em faixa suave, o período escolhido em cor forte.
+// Toque numa ponte escolhe a ponte; toque em dois dias livres escolhe ida e volta.
+function exCal(){const el=exQ('.excal');if(!el)return;const fw=dW(),sv=fw.free?fw.v[0]:fw.v[vi(fw)],S=stats(sv),k0=key(S.a),k1=key(S.b);
+ if(!EX.calM)EX.calM=new Date(S.a.getFullYear(),S.a.getMonth(),1);const M=EX.calM,y=M.getFullYear(),m=M.getMonth();
+ const PT={};WIN.forEach(w=>{const t=stats(w.v[vi(w)]);days(key(t.a),key(t.b)).forEach(d=>{PT[key(d)]=PT[key(d)]||w})});
+ const n=new Date(y,m+1,0).getDate(),pad0=(new Date(y,m,1).getDay()+6)%7,pk=EX.pick;let h='';for(let i=0;i<pad0;i++)h+='<i></i>';
+ for(let d=1;d<=n;d++){const D_=new Date(y,m,d),k=key(D_),w=PT[k],dw=D_.getDay(),inS=k>=k0&&k<=k1&&!pk,c=['d'];
+  if(w)c.push('pt');if(inS)c.push('sel');if(inS&&k===k0)c.push('ini');if(inS&&k===k1)c.push('fim');if(HS.has(k))c.push('fer');if(dw%6===0)c.push('fds');if(pk===k)c.push('pick');
+  if(w&&(!PT[key(new Date(y,m,d-1))]||PT[key(new Date(y,m,d-1))]!==w||dw===1))c.push('cpa');if(w&&(PT[key(new Date(y,m,d+1))]!==w||dw===0))c.push('cpb');
+  h+=`<button type="button" class="${c.join(' ')}" data-cald="${k}"${w?` title="${esc(w.n)}"`:''}${HS.has(k)&&HN[k]?` aria-label="${d}, ${esc(HN[k])}"`:''}>${d}</button>`}
+ const mes=M.toLocaleDateString('pt-BR',{month:'long'}),prev=new Date(y,m-1,1),next=new Date(y,m+1,1),okP=prev.getFullYear()>=Y,okN=next.getFullYear()<=Y;
+ const doMes=WIN.filter(w=>{const t=stats(w.v[vi(w)]);return t.a<=new Date(y,m,n)&&t.b>=new Date(y,m,1)});
+ el.innerHTML=`<div class="calh"><button type="button" data-calm="-1"${okP?'':' disabled'} aria-label="Mês anterior">‹</button><b>${mes} ${y}</b><button type="button" data-calm="1"${okN?'':' disabled'} aria-label="Próximo mês">›</button></div>
+ <div class="calw">${['S','T','Q','Q','S','S','D'].map(x=>`<span>${x}</span>`).join('')}</div><div class="calg">${h}</div>
+ <p class="calx">${pk?'Agora escolha a volta.':`<b>${fw.free?'Datas livres':esc(fw.n)}</b> · ${S.off} ${S.off>1?'dias':'dia'} · ${S.vac} de férias`}</p>
+ ${doMes.length?`<div class="calp">${doMes.map(w=>{const t=stats(w.v[vi(w)]);return`<button type="button" data-calw="${w.id}" aria-pressed="${!fw.free&&w.id===st.w}"><span>${esc(w.n)}</span><small>${t.a.getDate()} ${MES[t.a.getMonth()]}–${t.b.getDate()} ${MES[t.b.getMonth()]} · ${t.off}d · ${t.vac} férias</small></button>`}).join('')}</div>`:'<p class="calx mut">Sem pontes neste mês. Escolha ida e volta no calendário.</p>'}`}
+function exCalPonte(id){if(DFREE){DFREE.on=0;freeSave()}EX.pick=null;st.w=id;st.sel=null;DSHOW=24;save();render();exCal()}
+function exCalDia(k){const w=(()=>{for(const x of WIN){const t=stats(x.v[vi(x)]);if(k>=key(t.a)&&k<=key(t.b))return x}})();
+ if(!EX.pick&&w)return exCalPonte(w.id);
+ if(!EX.pick){EX.pick=k;return exCal()}
+ let a=EX.pick,b=k;if(a>b)[a,b]=[b,a];EX.pick=null;DFREE=Object.assign(freeDef(),{a,b,on:1});freeSave();st.sel=null;DSHOW=24;render();exCal()}
 function exRaioSet(v){st.fh=v;const d=$('#dfh');if(d)d.value=v;exFolha(0);save();render();try{renderExh()}catch(e){}}
 function exVibeSet(v){VMSG='';st.vibe=v;st.sel=null;exFolha(0);save();render();try{renderExh()}catch(e){}}
 function exPrecoSet(v){st.fp=v;const d=$('#dfp');if(d)d.value=v;exFolha(0);save();render();try{renderList()}catch(e){}try{renderExh()}catch(e){}}
@@ -4866,7 +4911,11 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
   if((b=t.closest('[data-exw]'))){togMyWant(b.dataset.exw);exPaisCard(b.dataset.exw);return}
   if(t.closest('[data-exminix]')){exPaisFim();const sp=exQ('.exmini').classList.contains('exsurp')&&EX.surpM;exQ('.exmini').hidden=true;EX.surpM=0;if(sp)exMundo(0);return}
   if(t.closest('[data-expon]')){exFolha(0);return exPonAbre()}
-  if(t.closest('[data-exponx]')){exQ('.expsheet').hidden=true;return}
+  if(t.closest('[data-exponx]')){exQ('.expsheet').hidden=true;EX.pick=null;return}
+  if((b=t.closest('[data-calm]'))&&!b.disabled){EX.calM=new Date(EX.calM.getFullYear(),EX.calM.getMonth()+(+b.dataset.calm),1);return exCal()}
+  if((b=t.closest('[data-cald]')))return exCalDia(b.dataset.cald);
+  if((b=t.closest('[data-calw]')))return exCalPonte(b.dataset.calw);
+  if(t.closest('.expsheet [data-bv],.expsheet [data-fq]')){setTimeout(exCal,0)}
   if(t.closest('[data-exsurp]')){exQ('.expsheet').hidden=true;return exSurpresa()}
   if((b=t.closest('[data-exsp]'))&&EX.sx){const o=EX.sx,on=!inPlanQ(o.w,o.v,o.d);togglePlan(o.w,o.v,o.d);b.classList.toggle('on',on);b.textContent=on?'✓ No plano':'Pôr no plano';if(on)exFesta(b);return}
   if((b=t.closest('[data-exmm]'))&&EX.mini)return exMonta(-1,EX.mini)})})();
