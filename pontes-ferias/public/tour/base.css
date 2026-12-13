@@ -1,0 +1,34 @@
+/* Protótipos do redesign: base comum (marca original, claro e escuro) */
+:root{color-scheme:light dark;
+ --acc:light-dark(#2450e6,#7d9bff);--acc2:light-dark(#e2582c,#ff8a5c);--tint:light-dark(#eff3ff,#121a33);--bg:light-dark(#fff,#0b0b0c);--ink:light-dark(#111113,#f2f2f3);
+ --mut:light-dark(#6e6e76,#9b9ba4);--bd:light-dark(#e8e8eb,#242427);--pan:light-dark(#f7f7f8,#141416);--land:light-dark(#e9e9ec,#1d1d20);--ocean:light-dark(#f3f6fd,#0d1120);
+ --kedu:light-dark(#a5d2f7,#3f78a8);--kdois:light-dark(#c4a8ef,#6f56a8);
+ font-family:Geist,system-ui,sans-serif}
+:root.esc{color-scheme:dark}:root.cla{color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:var(--bg);color:var(--ink);-webkit-tap-highlight-color:transparent}
+body{overflow:hidden}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.app{position:fixed;inset:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top) + 10px) 16px 6px;z-index:5}
+.marca{font-weight:600;letter-spacing:-.03em;font-size:17px;display:flex;align-items:center;gap:6px;color:inherit;text-decoration:none}.marca b{width:7px;height:7px;border-radius:50%;background:var(--acc2)}
+.tema{margin-left:auto;width:32px;height:32px;border-radius:50%;font-size:15px;color:var(--mut)}
+.cena{position:relative;flex:1;min-height:0;background:var(--ocean)}
+.cena svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.land{fill:var(--land);stroke:var(--bg);stroke-width:.4}
+.painel{position:relative;z-index:4;background:var(--bg);border-radius:22px 22px 0 0;margin-top:-22px;padding:16px 20px calc(env(safe-area-inset-bottom) + 16px);display:flex;flex-direction:column;gap:12px;box-shadow:0 -10px 30px -18px rgb(0 0 0 / .35);max-height:50vh;overflow-y:auto}
+.painel>*{flex-shrink:0}
+.kick{font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+h2{font-size:clamp(24px,6.6vw,32px);line-height:1.08;letter-spacing:-.03em;font-weight:600}
+h2 em{font-style:normal;color:var(--acc)}
+.sub{font-size:15px;line-height:1.45;color:var(--mut)}.sub b{color:var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:0 -20px;padding:2px 20px;scrollbar-width:none}
+.chip{flex:none;padding:9px 13px;border-radius:999px;border:1.5px solid var(--bd);font-size:14px;font-weight:500;white-space:nowrap;transition:all .2s}
+.chip small{color:var(--mut);font-weight:400;margin-left:4px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip[aria-pressed=true] small{color:inherit;opacity:.7}
+.cta{min-height:52px;border-radius:16px;font-weight:600;font-size:16px;background:var(--ink);color:var(--bg);padding:0 18px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.cta.az{background:var(--acc);color:light-dark(#fff,#0b0b0c)}
+.toast{position:fixed;left:50%;bottom:120px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;z-index:20;animation:tin .25s}
+@keyframes tin{from{opacity:0;transform:translate(-50%,10px)}}
+@media (min-width:900px){.app{flex-direction:row}.top{position:absolute;left:0;right:0}.painel{width:430px;max-height:none;margin:0;border-radius:0;box-shadow:none;padding-top:70px;order:2}.cena{order:1}}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important;animation:none!important}}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bora? · Desbravar · o seu alcance (protótipo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+.reach{fill:var(--acc);fill-opacity:.1;stroke:var(--acc);stroke-width:1.2;stroke-dasharray:4 3;vector-effect:non-scaling-stroke}
+.ripple{fill:none;stroke:var(--acc);stroke-width:1.5;vector-effect:non-scaling-stroke;opacity:0}
+.orig{fill:var(--acc2);stroke:var(--bg);stroke-width:1.5;vector-effect:non-scaling-stroke}
+.olab{font-size:11px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--ocean);stroke-width:3px}
+.p{fill:var(--mut);opacity:.28;transition:fill .4s,opacity .4s}
+.p.in{fill:var(--acc);opacity:.45}.p.in.bom{opacity:1}
+.p.top{fill:var(--acc2);opacity:1}
+.numz{display:flex;gap:18px}.numz div{display:flex;flex-direction:column}.numz b{font-size:28px;letter-spacing:-.04em;font-weight:600;font-variant-numeric:tabular-nums}.numz small{font-size:12.5px;color:var(--mut)}
+.cards{display:flex;gap:10px;overflow-x:auto;margin:0 -20px;padding:2px 20px 4px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.card{flex:none;width:200px;scroll-snap-align:start;border-radius:18px;background:var(--pan);padding:12px;display:flex;flex-direction:column;gap:4px;animation:cin .45s backwards}
+@keyframes cin{from{opacity:0;transform:translateY(12px)}}
+.card .e{font-size:28px}.card b{font-size:16px}.card small{font-size:12.5px;color:var(--mut)}
+.card a{margin-top:6px;font-size:14px;font-weight:600;color:var(--acc);text-decoration:none}
+.ocid{display:flex;gap:8px;align-items:center}.ocid input{flex:1;height:42px;border-radius:12px;border:1.5px solid var(--bd);background:var(--pan);padding:0 12px;font:inherit;font-size:15px;color:var(--ink);outline:none}
+.olist{display:flex;flex-direction:column}.olist button{text-align:left;padding:9px 6px;border-radius:10px;font-size:15px}.olist button:hover{background:var(--pan)}
+.dica{pointer-events:none;position:absolute;left:14px;top:12px;z-index:3;background:var(--bg);border-radius:12px;padding:8px 12px;font-size:13px;font-weight:500;box-shadow:0 6px 20px -10px rgb(0 0 0 / .4);max-width:70%;transition:opacity .4s}
+</style>
+</head>
+<body>
+<div class="app">
+ <div class="top"><a class="marca" href="./"><b></b>Bora?</a><button class="tema" id="tema" aria-label="Claro ou escuro">☾</button></div>
+ <div class="cena"><svg id="map" viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-label="Mapa do alcance"><path class="land" id="land"/><path class="reach" id="reach"/><g id="rip"></g><g id="pts"></g><g id="og"></g></svg><div class="dica" id="dica"></div></div>
+ <div class="painel">
+  <span class="kick">🧭 Desbravar · <button id="obtn" style="color:inherit;font-weight:600;letter-spacing:inherit;text-transform:inherit;text-decoration:underline;text-underline-offset:3px">saindo de Barcelona</button></span>
+  <div id="obox" hidden><div class="ocid"><input id="oq" placeholder="De onde você sai?" autocomplete="off"></div><div class="olist" id="olist"></div></div>
+  <h2 id="h">—</h2>
+  <div class="chips" id="dias" role="group" aria-label="Dias livres"></div>
+  <div class="chips" id="meses" role="group" aria-label="Mês"></div>
+  <div class="numz"><div><b id="n1">0</b><small>lugares ao alcance</small></div><div><b id="n2">0</b><small id="n2l">com tempo bom</small></div></div>
+  <div class="cards" id="cards"></div>
+ </div>
+</div>
+<script src="../d3.min.js"></script>
+<script src="mundo.js"></script>
+<script src="alcance.js"></script>
+</body>
+</html>
