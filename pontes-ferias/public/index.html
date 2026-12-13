@@ -1225,7 +1225,7 @@ html.trab,html.trab body{overflow:hidden}
 .exguia small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.03em;opacity:.8;text-transform:uppercase}
 .exguia b{display:block;font-size:1.02rem;line-height:1.3;font-weight:600;margin-top:2px}
 .exguia button{position:absolute;top:8px;right:8px;border:0;background:rgba(255,255,255,.18);color:#fff;font:inherit;font-size:.74rem;border-radius:999px;padding:4px 9px;cursor:pointer}
-.exh.guia .dbr,.exh.guia .dvar,.exh.guia .exres{display:none}
+.exh.guia .dbr,.exh.guia .dvar,.exh.guia.g1 .exres{display:none}
 .exh.monta .dbr,.exh.monta .dvar{display:none}
 .exbaixo{position:absolute;left:0;right:0;bottom:0;z-index:3;padding-bottom:6px;transition:transform .5s cubic-bezier(.3,.7,.2,1),opacity .35s}
 .exh.monta .exbaixo,.exh.g1 .exbaixo{transform:translateY(115%);opacity:0;pointer-events:none}
@@ -1494,7 +1494,7 @@ html.trab,html.trab body{overflow:hidden}
 .exraio button{font:inherit;text-align:left;display:flex;flex-direction:column;gap:1px;border:1px solid var(--bd);background:transparent;color:var(--ink);border-radius:12px;padding:7px 10px;cursor:pointer}
 .exraio button span{font-weight:600;font-size:.88rem}.exraio button small{color:var(--mut);font-size:.72rem}
 .exraio button[aria-pressed=true]{border-color:var(--pop,var(--acc));background:color-mix(in srgb,var(--pop,var(--acc)) 12%,transparent)}
-.exh.guia .exraio,.exh.monta .exraio,.exh.mundo .exraio{display:none}
+.exh.guia.g1 .exraio,.exh.monta .exraio,.exh.mundo .exraio{display:none}
 :root[data-pal] .exp.in:not(.id):not(.at){fill:var(--mut)}
 .exring.fim{stroke:var(--pop,var(--acc))}.exrl.fim{fill:var(--pop,var(--acc))}
 .exreach{fill:color-mix(in srgb,var(--pop,var(--acc)) 4%,transparent)}
@@ -1515,7 +1515,7 @@ html.trab,html.trab body{overflow:hidden}
 .exflt button{flex:0 0 auto;font:inherit;font-size:.8rem;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:4px;padding:6px 11px;border-radius:999px;border:1px solid var(--bd);color:var(--ink);background:light-dark(rgba(255,255,255,.9),rgba(11,11,12,.82));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer}
 .exflt button i{font-style:normal;color:var(--mut);font-size:.7rem}
 .exflt button.on{background:var(--tint,var(--pan));border-color:var(--pop,var(--acc));color:var(--ink)}
-.exh.guia .exflt,.exh.monta .exflt{display:none}
+.exh.guia.g1 .exflt,.exh.monta .exflt{display:none}
 .exraio{left:12px;right:auto;width:min(300px,calc(100% - 84px))}
 .exgr{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .exctl .exsb{background:light-dark(rgba(255,255,255,.92),rgba(11,11,12,.85));color:var(--ink);border-color:var(--bd)}
@@ -1714,6 +1714,34 @@ html.trab,html.trab body{overflow:hidden}
  @keyframes grin{from{transform:translateY(40px);opacity:0}}
 }
 @media (prefers-reduced-motion:reduce){.grdlg[open]{animation:none}.gdc:hover{transform:none}}
+.exqm{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:3px;margin:2px 0 10px;border-radius:999px;background:var(--pan)}
+.exqm button{font:inherit;font-size:.8rem;font-weight:600;border:0;background:none;color:var(--mut);padding:9px 4px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.exqm button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.12)}
+.exqp{max-height:min(36vh,330px);overflow:auto;margin:0 -6px;padding:0 6px;overscroll-behavior:contain}
+.exqpl em{display:block;font-style:normal;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);margin:10px 6px 2px}
+.exqpl em:first-child{margin-top:0}
+.exqpl button{padding:10px 8px;font-size:.88rem;flex-wrap:wrap}
+.exqpl button.ps{opacity:.45}
+.exqpe{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.exqpe>div{border:1px solid var(--bd);border-radius:14px;padding:6px 6px 6px 10px}
+.exqpe small{display:block;font-size:.7rem;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.exqpe span{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.exqpe b{font-size:.86rem;font-weight:600;white-space:nowrap}
+.exqpe button{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--bd);background:var(--bg);color:var(--ink);font:inherit;font-size:1.1rem;line-height:1;cursor:pointer}
+.exqh{font-size:.78rem;font-weight:700;margin:4px 0 6px}.exqh span{font-weight:400;color:var(--mut)}
+.exqc{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.exqc button{font:inherit;font-size:.82rem;font-weight:600;border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:12px;padding:8px 11px;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}
+.exqc button small{font-size:.7rem;font-weight:400;color:var(--mut)}
+.exqc button[aria-pressed=true]{background:var(--forte,var(--acc));border-color:transparent;color:var(--forteon,#fff)}
+.exqc button[aria-pressed=true] small{color:inherit;opacity:.85}
+.exqmes{display:grid;grid-template-columns:repeat(6,1fr)}
+.exqmes button{align-items:center;padding:9px 0}
+.exqc button:disabled{opacity:.35;cursor:default}
+.exqj{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+.exqj button{font:inherit;display:flex;justify-content:space-between;align-items:baseline;gap:8px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:12px;padding:11px 12px;cursor:pointer;text-align:left}
+.exqj b{font-weight:600;font-size:.88rem}.exqj small{color:var(--mut);font-size:.76rem;white-space:nowrap}
+.exqj button[aria-pressed=true]{border-color:var(--forte,var(--acc));box-shadow:inset 0 0 0 1px var(--forte,var(--acc));background:var(--tint,var(--pan))}
+.expsheet{max-height:calc(100% - 8px);overflow:auto;overscroll-behavior:contain}
 /* celular: área de toque mínima ~44px sem mudar o desenho (a área extra é invisível) */
 @media (pointer:coarse){
  .brand>a,#osel,#ysel,.sync,.pcbtn,.dmz button,.gmais,.dxmais,.links a,#calsel,#wosel,.ml button,.stp .lnk,.exseg button,.exflt button,.exbt button:not(.exic),.dxctl button,.gseg button{position:relative;touch-action:manipulation}
@@ -1803,7 +1831,7 @@ html.trab,html.trab body{overflow:hidden}
  <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="exland"/><g class="exct"></g><path class="exreach"/><g class="exrings"></g><g class="expts"></g><g class="exsegs"></g><g class="expins"></g><g class="exlabs"></g><text class="exveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
  <div class="extopo"><div class="exbar" id="exbar"><div class="exseg" role="group" aria-label="Ver como"><button type="button" data-exmodo="mapa" aria-pressed="true">🗺️ Mapa</button><button type="button" data-exmodo="lista" aria-pressed="false">📋 Lista</button></div><div class="exbusca"><input class="exq" id="exq" type="search" placeholder="Buscar destino ou país" aria-label="Buscar destino ou país" autocomplete="off" enterkeyhint="search"><div class="exqr" id="exqr" hidden></div></div></div><div class="exguia" hidden></div><button type="button" class="exres" data-expon aria-haspopup="dialog"></button><div class="exflt" role="group" aria-label="Filtros"></div></div>
  <div class="exbaixo"><div class="extr" role="list"></div><div class="expt" aria-hidden="true"></div></div>
- <div class="expsheet" hidden role="dialog" aria-label="Escolher a ponte"><div class="exph2"><b>Quando?</b><button type="button" data-exponx>Pronto</button></div><div class="excal"></div><div class="expbody"></div></div>
+ <div class="expsheet" hidden role="dialog" aria-label="Escolher a ponte"><div class="exph2"><b>Quando?</b><button type="button" data-exponx>Pronto</button></div><div class="exqm" role="group" aria-label="Como escolher"><button type="button" data-exqm="pontes">🌉 Pontes</button><button type="button" data-exqm="datas">📅 Datas</button><button type="button" data-exqm="flex">🤸 Sou flexível</button></div><div class="exqp"></div><div class="exqd"></div><div class="excal"></div><div class="exqf"></div><div class="expbody"></div></div>
  <div class="exraio" hidden role="dialog" aria-label="Raio de busca"></div><div class="exctl"><button type="button" class="exsb" data-exsurp aria-label="Surpreenda-me"><i>✨</i><span>Surpresa</span></button><button type="button" class="exmb" aria-label="Ver o mundo"><i>🌍</i><span>Mundo</span></button><span class="exzm"><button type="button" data-exzoom="+" aria-label="Aproximar">＋</button><button type="button" data-exzoom="-" aria-label="Afastar">－</button></span></div>
  <div class="exmini excd on" hidden></div><div class="extip" hidden></div>
  <div class="exrota" hidden></div>
@@ -3286,7 +3314,14 @@ function dW(){if(!(DFREE&&DFREE.on&&DFREE.a&&DFREE.b))return win(st.w);let a=DFR
  const A=P(a),B=P(b),ds=days(a,b),mid=ds[Math.floor(ds.length/2)]||A,xmas=ds.some(d=>(d.getMonth()===11&&d.getDate()>=20)||(d.getMonth()===0&&d.getDate()<=6));
  PK.livre=xmas?1.5:FSEAS[mid.getMonth()]*(ds.some(d=>HS.has(key(d)))?1.1:1);
  const n=A.getMonth()===B.getMonth()&&a!==b?`${A.getDate()}–${B.getDate()} ${MES[B.getMonth()]}`:a===b?`${A.getDate()} ${MES[A.getMonth()]}`:`${A.getDate()} ${MES[A.getMonth()]} – ${B.getDate()} ${MES[B.getMonth()]}`;
- return{id:'livre',n,d:0,v:[[n,a,b]],free:1}}
+ const fx=DFREE.flex;return{id:'livre',n:fx?'Flexível · '+FXN(fx.n)+' em '+MESL[fx.m]:n,d:0,v:[[n,a,b]],free:1,flex:fx||null}}
+const MESL=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const FXD=[[3,'Fim de semana'],[5,'Feriadão'],[7,'Uma semana'],[10,'Dez dias'],[14,'Duas semanas']];
+function FXN(n){const f=FXD.find(x=>x[0]===n);return f?f[1].toLowerCase():n+' dias'}
+// sou flexível: as janelas de n dias dentro do mês que gastam menos dias de férias (e não começam no passado)
+function fxJanelas(m,n){const t0=new Date();t0.setHours(0,0,0,0);t0.setDate(t0.getDate()+1);const L=new Date(Y,m+1,0).getDate(),o=[];
+ for(let d=1;d<=L;d++){const A=new Date(Y,m,d);if(A<t0)continue;const B=new Date(Y,m,d+n-1),a=key(A),b=key(B),t=stats(['',a,b]);o.push({a,b,vac:t.vac,fds:(A.getDay()%6===0||HS.has(a)?1:0)+(B.getDay()%6===0||HS.has(b)?1:0)})}
+ o.sort((x,y)=>x.vac-y.vac||y.fds-x.fds||(x.a<y.a?-1:1));const r=[];for(const x of o){if(r.every(y=>Math.abs(P(y.a)-P(x.a))>=3*864e5))r.push(x);if(r.length>=3)break}return r.sort((x,y)=>x.a<y.a?-1:1)}
 function days(a,b){const r=[];for(let d=P(a);d<=P(b);d.setDate(d.getDate()+1))r.push(new Date(d));return r}
 function stats(v){const ds=days(v[1],v[2]);const vac=ds.filter(d=>d.getDay()%6!==0&&!HS.has(key(d))).length;return{off:ds.length,vac,a:ds[0],b:ds[ds.length-1],mid:ds[Math.floor(ds.length/2)]}}
 function season(d,m){if(Math.abs(d[2])<23.5)return d[7][m]>=12?'estação chuvosa':'estação seca';const s=['inverno','inverno','primavera','primavera','primavera','verão','verão','verão','outono','outono','outono','inverno'][m];return d[2]>0?s:{inverno:'verão','verão':'inverno',primavera:'outono',outono:'primavera'}[s]}
@@ -5333,11 +5368,31 @@ function exFiltro(k){if(k==='raio')return exRaio(exQ('.exraio').dataset.k!=='rai
  if(k==='estilo')return exFolha('estilo',`<b>Que tipo de viagem?</b><small>As ideias e o mapa seguem o estilo.</small><div class="exgr">`+exOpts(VIBES.map(([v,l])=>[v,`${EXVI[v]||''} ${esc(l)}`]),st.vibe||'tudo','data-exvv')+'</div>');
  if(k==='preco')return exFolha('preco',`<b>💶 Quanto no voo?</b><small>Por pessoa, ida e volta, estimado.</small><div class="exgr">`+exOpts([['','qualquer'],['100','até €100'],['200','até €200'],['400','até €400'],['800','até €800']],st.fp||'','data-expv')+'</div>')}
 // a folha da ponte (datas) abre à esquerda, sob os filtros, no desktop; no celular segue subindo de baixo
-function exPonAbre(){const sh=exQ('.expsheet');sh.hidden=false;EX.calM=null;EX.pick=null;exCal();if(innerWidth>=760){const box=document.getElementById('exh').getBoundingClientRect(),b=exQ('.exflt').getBoundingClientRect(),top=b.bottom-box.top+8;
+function exPonAbre(){const sh=exQ('.expsheet');sh.hidden=false;EX.calM=null;EX.pick=null;EX.qm=null;EX.fx=null;EX.qpScr=0;exCal();if(innerWidth>=760){const box=document.getElementById('exh').getBoundingClientRect(),b=exQ('.exflt').getBoundingClientRect(),top=b.bottom-box.top+8;
  sh.style.top=top/UIZ+'px';sh.style.maxHeight=Math.max(220,box.height-top-16)/UIZ+'px'}else{sh.style.top='';sh.style.maxHeight=''}try{brCenter()}catch(e){}}
 // calendário da folha "Quando?": um mês por vez; pontes em faixa suave, o período escolhido em cor forte.
 // Tocar no calendário escolhe ida e volta (qualquer dia, até dentro de uma ponte); as pontes do mês ficam na lista logo abaixo.
-function exCal(){const el=exQ('.excal');if(!el)return;const fw=dW(),sv=fw.free?fw.v[0]:fw.v[vi(fw)],S=stats(sv),k0=key(S.a),k1=key(S.b);
+function exCal(){const sh=exQ('.expsheet');if(!sh)return;const fw=dW();if(!EX.qm)EX.qm=fw.flex?'flex':fw.free?'datas':'pontes';const q=EX.qm;
+ sh.querySelectorAll('[data-exqm]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.exqm===q));
+ exQ('.exqp').hidden=q!=='pontes';exQ('.exqd').hidden=exQ('.excal').hidden=q!=='datas';exQ('.exqf').hidden=q!=='flex';exQ('.expbody').hidden=q!=='pontes'||!!fw.free;
+ if(q==='pontes'){const hoje=new Date();let mm=-1;exQ('.exqp').innerHTML='<div class="calp exqpl">'+WIN.filter(w=>!w.free).map(w=>{const t=stats(w.v[vi(w)]),h=t.a.getMonth()!==mm?`<em>${MESL[t.a.getMonth()]}</em>`:'';mm=t.a.getMonth();
+   return h+`<button type="button" data-calw="${w.id}" aria-pressed="${!fw.free&&w.id===st.w}"${t.b<hoje?' class="ps"':''}><span>${esc(w.n)}</span><small>${fmt(t.a)} → ${fmt(t.b)} · ${t.off} dias · ${t.vac?t.vac+' de férias':'sem férias'}</small></button>`}).join('')+'</div>';
+  const on=exQ('.exqp [aria-pressed=true]');if(on&&!EX.qpScr){EX.qpScr=1;setTimeout(()=>{try{on.scrollIntoView({block:'nearest'})}catch(e){}},30)}return}
+ if(q==='flex'){const fx=EX.fx||(EX.fx=fw.flex?{...fw.flex}:{n:7,m:Math.max(new Date().getFullYear()<Y?0:new Date().getMonth()+1,0)%12});const J=fxJanelas(fx.m,fx.n),S=stats(fw.v[0]);const hoje=new Date();
+  exQ('.exqf').innerHTML=`<p class="exqh">Quanto tempo?</p><div class="exqc">${FXD.map(([n,l])=>`<button type="button" data-exfn="${n}" aria-pressed="${fx.n===n}">${l}<small>${n} dias</small></button>`).join('')}</div>
+  <p class="exqh">Em que mês?</p><div class="exqc exqmes">${MESL.map((l,i)=>`<button type="button" data-exfm="${i}" aria-pressed="${fx.m===i}"${new Date(Y,i+1,0)<hoje?' disabled':''}>${MES[i]}</button>`).join('')}</div>
+  <p class="exqh">Melhores datas em ${MESL[fx.m]} <span>(as que gastam menos férias)</span></p><div class="exqj">${J.length?J.map(j=>{const t=stats(['',j.a,j.b]),on=fw.flex&&fw.free&&key(S.a)===j.a&&key(S.b)===j.b;return`<button type="button" data-exfj="${j.a}|${j.b}" aria-pressed="${!!on}"><b>${fmt(t.a)} → ${fmt(t.b)}</b><small>${t.vac?t.vac+(t.vac>1?' dias':' dia')+' de férias':'sem gastar férias'}</small></button>`}).join(''):'<p class="calx mut">Esse mês já passou.</p>'}</div>
+  <p class="calx mut">As ideias do mapa mudam na hora. Se quiserem ajustar um dia, é na aba Datas.</p>`;return}
+ const S0=stats(fw.free?fw.v[0]:fw.v[vi(fw)]);exQ('.exqd').innerHTML=`<div class="exqpe"><div><small>Ida</small><span><button type="button" data-exsh="a:-1" aria-label="Ida um dia antes">−</button><b>${fmt(S0.a)}</b><button type="button" data-exsh="a:1" aria-label="Ida um dia depois">+</button></span></div><div><small>Volta</small><span><button type="button" data-exsh="b:-1" aria-label="Volta um dia antes">−</button><b>${fmt(S0.b)}</b><button type="button" data-exsh="b:1" aria-label="Volta um dia depois">+</button></span></div></div>`;
+ exCalGrid()}
+function exSetDatas(a,b){if(a>b)[a,b]=[b,a];EX.pick=null;
+ for(const x of WIN){const i=x.v.findIndex(v=>{const t=stats(v);return key(t.a)===a&&key(t.b)===b});if(i>=0){if(DFREE){DFREE.on=0;freeSave()}st.w=x.id;st.sel=null;st.v[x.id]=i;DSHOW=24;save();render();return exCal()}}
+ DFREE=Object.assign(freeDef(),{a,b,on:1});freeSave();st.sel=null;DSHOW=24;render();exCal()}
+function exShift(sp){const[w,d]=sp.split(':'),fw=dW(),S=stats(fw.free?fw.v[0]:fw.v[vi(fw)]),A=new Date(S.a),B=new Date(S.b);(w==='a'?A:B).setDate((w==='a'?A:B).getDate()+(+d));
+ if(A>B){if(w==='a')B.setTime(A.getTime());else A.setTime(B.getTime())}EX.calM=new Date((w==='a'?A:B).getFullYear(),(w==='a'?A:B).getMonth(),1);exSetDatas(key(A),key(B))}
+function exFlexAplica(a,b){const fx=EX.fx;DFREE=Object.assign(freeDef(),{a,b,on:1,flex:{n:fx.n,m:fx.m}});freeSave();st.sel=null;DSHOW=24;render();exCal()}
+function exFlexEsc(){const J=fxJanelas(EX.fx.m,EX.fx.n);if(J.length){const j=J.slice().sort((x,y)=>x.vac-y.vac)[0];exFlexAplica(j.a,j.b)}else exCal()}
+function exCalGrid(){const el=exQ('.excal');if(!el)return;const fw=dW(),sv=fw.free?fw.v[0]:fw.v[vi(fw)],S=stats(sv),k0=key(S.a),k1=key(S.b);
  if(!EX.calM)EX.calM=new Date(S.a.getFullYear(),S.a.getMonth(),1);const M=EX.calM,y=M.getFullYear(),m=M.getMonth();
  const PT={};WIN.forEach(w=>{const t=stats(w.v[vi(w)]);days(key(t.a),key(t.b)).forEach(d=>{PT[key(d)]=PT[key(d)]||w})});
  const n=new Date(y,m+1,0).getDate(),pad0=(new Date(y,m,1).getDay()+6)%7,pk=EX.pick;let h='';for(let i=0;i<pad0;i++)h+='<i></i>';
@@ -5350,14 +5405,12 @@ function exCal(){const el=exQ('.excal');if(!el)return;const fw=dW(),sv=fw.free?f
  el.innerHTML=`<div class="calh"><button type="button" data-calm="-1"${okP?'':' disabled'} aria-label="Mês anterior">‹</button><b>${mes} ${y}</b><button type="button" data-calm="1"${okN?'':' disabled'} aria-label="Próximo mês">›</button></div>
  <div class="calw">${['S','T','Q','Q','S','S','D'].map(x=>`<span>${x}</span>`).join('')}</div><div class="calg">${h}</div>
  <p class="calx">${pk?`<b>Ida ${P(pk).getDate()} ${MES[P(pk).getMonth()]}</b> · agora toque na volta <button type="button" class="calcl" data-calclr>cancelar</button>`:`<b>${fw.free?'Suas datas':esc(fw.n)}</b> · ${fmt(S.a)} → ${fmt(S.b)} · ${S.off} ${S.off>1?'dias':'dia'} · ${S.vac} de férias`}</p>
- ${pk?'':'<p class="calx mut calhint">Toque na ida e depois na volta, ou escolha uma ponte:</p>'}
- ${doMes.length?`<div class="calp">${doMes.map(w=>{const t=stats(w.v[vi(w)]);return`<button type="button" data-calw="${w.id}" aria-pressed="${!fw.free&&w.id===st.w}"><span>${esc(w.n)}</span><small>${t.a.getDate()} ${MES[t.a.getMonth()]}–${t.b.getDate()} ${MES[t.b.getMonth()]} · ${t.off}d · ${t.vac} férias</small></button>`}).join('')}</div>`:'<p class="calx mut">Sem pontes neste mês.</p>'}`;
+ ${pk?'':'<p class="calx mut calhint">Toque na ida e depois na volta. Os dias em faixa clara são pontes.</p>'}
+ `;
  el.querySelector('.calg').onmouseover=e=>{if(!EX.pick)return;const b=e.target.closest('[data-cald]');if(!b)return;let a=EX.pick,z=b.dataset.cald;if(a>z)[a,z]=[z,a];el.querySelectorAll('[data-cald]').forEach(x=>{const k=x.dataset.cald;x.classList.toggle('prv',k>=a&&k<=z)})}}
-function exCalPonte(id){if(DFREE){DFREE.on=0;freeSave()}EX.pick=null;st.w=id;st.sel=null;DSHOW=24;save();render();exCal()}
+function exCalPonte(id){if(DFREE){DFREE.on=0;delete DFREE.flex;freeSave()}EX.pick=null;st.w=id;st.sel=null;DSHOW=24;save();render();exCal()}
 function exCalDia(k){if(!EX.pick){EX.pick=k;return exCal()}
- let a=EX.pick,b=k;if(a>b)[a,b]=[b,a];EX.pick=null;
- // se as datas batem exatamente com uma ponte, escolhe a ponte (com a versão certa)
- for(const x of WIN){const i=x.v.findIndex(v=>{const t=stats(v);return key(t.a)===a&&key(t.b)===b});if(i>=0){if(DFREE){DFREE.on=0;freeSave()}st.w=x.id;st.sel=null;st.v[x.id]=i;DSHOW=24;save();render();return exCal()}}DFREE=Object.assign(freeDef(),{a,b,on:1});freeSave();st.sel=null;DSHOW=24;render();exCal()}
+ exSetDatas(EX.pick,k)}
 function exRaioSet(v){st.fh=v;const d=$('#dfh');if(d)d.value=v;exFolha(0);save();render();try{renderExh()}catch(e){}}
 function exVibeSet(v){VMSG='';st.vibe=v;st.sel=null;exFolha(0);save();render();try{renderExh()}catch(e){}}
 function exPrecoSet(v){st.fp=v;const d=$('#dfp');if(d)d.value=v;exFolha(0);save();render();try{renderList()}catch(e){}try{renderExh()}catch(e){}}
@@ -5392,10 +5445,15 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
  svg.addEventListener('wheel',e=>{e.preventDefault();EX.cam++;exZoom(Math.exp(e.deltaY*.0015),e.clientX,e.clientY)},{passive:false});
  const box=document.getElementById('exh');
  box.addEventListener('click',e=>{const t=e.target;let b;
-  if((b=t.closest('[data-exf]'))){exPaisFim();return exFiltro(b.dataset.exf)}
+  if((b=t.closest('[data-exf]'))){exPaisFim();if(EX.guia)exGuiaFim(false);return exFiltro(b.dataset.exf)}
   if((b=t.closest('[data-exrv]')))return exRaioSet(b.dataset.exrv);
   if((b=t.closest('[data-exvv]')))return exVibeSet(b.dataset.exvv);
   if((b=t.closest('[data-expv]')))return exPrecoSet(b.dataset.expv);
+  if((b=t.closest('[data-exqm]'))){EX.qm=b.dataset.exqm;EX.pick=null;EX.qpScr=0;if(EX.qm==='flex'&&!dW().flex){EX.fx=null;exCal();return exFlexEsc()}return exCal()}
+  if((b=t.closest('[data-exfn]'))){EX.fx.n=+b.dataset.exfn;return exFlexEsc()}
+  if((b=t.closest('[data-exfm]'))&&!b.disabled){EX.fx.m=+b.dataset.exfm;return exFlexEsc()}
+  if((b=t.closest('[data-exfj]'))){const[a,z]=b.dataset.exfj.split('|');return exFlexAplica(a,z)}
+  if((b=t.closest('[data-exsh]')))return exShift(b.dataset.exsh);
   if(!t.closest('.exraio'))exFolha(0);
   if(t.closest('.exmb')){EX.surpM=0;return exMundo(!EX.mundo)}
   if(t.closest('[data-exzoom]')){const r=svg.getBoundingClientRect();EX.cam++;exZoom(t.closest('[data-exzoom]').dataset.exzoom==='+'?.6:1.65,r.left+r.width/2,r.top+r.height/2);return}
