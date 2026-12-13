@@ -1466,6 +1466,16 @@ html.trab,html.trab body{overflow:hidden}
 .exrl{opacity:.7;transition:opacity .4s}.exrl.fim{opacity:1}.exrl.esp{opacity:0;animation:none}
 .foco .exband{fill-opacity:.035}.foco .exring{stroke-opacity:.15}.foco .exring.fim{stroke-opacity:.55}.foco .exrl{opacity:.55}
 @media (prefers-color-scheme:dark){.exband{fill-opacity:.05}.exring{stroke-opacity:.25}}
+/* filtros no mapa */
+.exflt{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -68px 0 -12px;padding:0 12px 2px}
+.exctl{top:200px}.exh.mundo .exctl,.exh.guia .exctl{top:150px}.exflt::-webkit-scrollbar{display:none}
+.exflt button{flex:0 0 auto;font:inherit;font-size:.8rem;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:4px;padding:6px 11px;border-radius:999px;border:1px solid var(--bd);color:var(--ink);background:light-dark(rgba(255,255,255,.9),rgba(11,11,12,.82));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer}
+.exflt button i{font-style:normal;color:var(--mut);font-size:.7rem}
+.exflt button.on{background:var(--tint,var(--pan));border-color:var(--pop,var(--acc));color:var(--ink)}
+.exh.guia .exflt,.exh.monta .exflt{display:none}
+.exraio{left:12px;right:auto;width:min(300px,calc(100% - 84px))}
+.exgr{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.exctl .exsb{background:light-dark(rgba(255,255,255,.92),rgba(11,11,12,.85));color:var(--ink);border-color:var(--bd)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1542,10 +1552,10 @@ html.trab,html.trab body{overflow:hidden}
 <div data-tab="destinos" hidden>
 <div class="exh" id="exh" aria-label="Ideias no mapa">
  <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="exland"/><g class="exct"></g><path class="exreach"/><g class="exrings"></g><g class="expts"></g><g class="exsegs"></g><g class="expins"></g><g class="exlabs"></g><text class="exveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
- <div class="extopo"><div class="exbar" id="exbar"><div class="exseg" role="group" aria-label="Ver como"><button type="button" data-exmodo="mapa" aria-pressed="true">🗺️ Mapa</button><button type="button" data-exmodo="lista" aria-pressed="false">📋 Lista</button></div><div class="exbusca"><input class="exq" id="exq" type="search" placeholder="Buscar destino ou país" aria-label="Buscar destino ou país" autocomplete="off" enterkeyhint="search"><div class="exqr" id="exqr" hidden></div></div></div><div class="exguia" hidden></div><button type="button" class="exres" data-expon aria-haspopup="dialog"></button></div>
+ <div class="extopo"><div class="exbar" id="exbar"><div class="exseg" role="group" aria-label="Ver como"><button type="button" data-exmodo="mapa" aria-pressed="true">🗺️ Mapa</button><button type="button" data-exmodo="lista" aria-pressed="false">📋 Lista</button></div><div class="exbusca"><input class="exq" id="exq" type="search" placeholder="Buscar destino ou país" aria-label="Buscar destino ou país" autocomplete="off" enterkeyhint="search"><div class="exqr" id="exqr" hidden></div></div></div><div class="exguia" hidden></div><button type="button" class="exres" data-expon aria-haspopup="dialog"></button><div class="exflt" role="group" aria-label="Filtros"></div></div>
  <div class="exbaixo"><div class="extr" role="list"></div><div class="expt" aria-hidden="true"></div></div>
  <div class="expsheet" hidden role="dialog" aria-label="Escolher a ponte"><div class="exph2"><b>Qual ponte?</b><button type="button" data-exponx>Pronto</button></div><div class="expbody"></div></div>
- <div class="exraio" hidden role="dialog" aria-label="Raio de busca"></div><div class="exctl"><button type="button" class="exrb" data-exraio aria-label="Raio de busca"><i>✈️</i><span>Raio</span></button><button type="button" class="exsb" data-exsurp aria-label="Surpreenda-me"><i>✨</i><span>Surpresa</span></button><button type="button" class="exmb" aria-label="Ver o mundo"><i>🌍</i><span>Mundo</span></button><span class="exzm"><button type="button" data-exzoom="+" aria-label="Aproximar">＋</button><button type="button" data-exzoom="-" aria-label="Afastar">－</button></span></div>
+ <div class="exraio" hidden role="dialog" aria-label="Raio de busca"></div><div class="exctl"><button type="button" class="exsb" data-exsurp aria-label="Surpreenda-me"><i>✨</i><span>Surpresa</span></button><button type="button" class="exmb" aria-label="Ver o mundo"><i>🌍</i><span>Mundo</span></button><span class="exzm"><button type="button" data-exzoom="+" aria-label="Aproximar">＋</button><button type="button" data-exzoom="-" aria-label="Afastar">－</button></span></div>
  <div class="exmini excd on" hidden></div>
  <div class="exrota" hidden></div>
 </div>
@@ -4651,7 +4661,7 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
  if(!renderExh.ini){renderExh.ini=1;if(EXM==='lista'&&!EX.guia){exModo('lista');return}document.querySelector('[data-tab=destinos] .mapband').hidden=true}
  if(EXM!=='mapa'&&!EX.guia)return;exAltura();
  if(!EXP){EXP=d3.geoNaturalEarth1().scale(175).translate([480,250]);EXG=d3.geoPath(EXP);exQ('.exland').setAttribute('d',MAP.land);exQ('.exct').innerHTML=CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}"></path>`).join('')}
- const w=dW(),k=vi(w),v=w.v[k],s=stats(v),O=exO(w),key=[Y,w.id,k,wOrig(w),st.vibe,st.fh,calCode()].join('|');
+ const w=dW(),k=vi(w),v=w.v[k],s=stats(v),O=exO(w),key=[Y,w.id,k,wOrig(w),st.vibe,st.fh,st.fp,calCode()].join('|');
  exQQ('[data-exp]').forEach(b=>{const on=inPlanQ(w.id,k,b.dataset.exp);b.classList.toggle('on',on);b.textContent=b.classList.contains('exic')?(on?'✓':'📌'):on?'✓ No plano':'Pôr no plano'});
  if(key===EX.key)return;EX.key=key;EX.mode=0;box.classList.remove('monta');exQ('svg').classList.remove('ov','foco');EX.at=-1;const id=++EX.run;
  let out=[],all=[];try{all=withO(wOrig(w),()=>rank(w,v).out.map(o=>({o,d:D[o.i],h:D[o.i][4]})));out=all.slice(0,10)}catch(e){}EX.it=out;EX.rk=new Map(all.map(x=>[x.o.i,x]));exMundo(0,1);
@@ -4753,11 +4763,24 @@ async function exToca(i){exQ('.exmini').className='exmini excd on';const w=dW(),
  try{photoObs()}catch(e){}EX.mini=x;
  const hp={m:'voo',ic:'✈️',km:exKm([O.lat,O.lon],[B.lat,B.lon])};await exAnda(exSeg(O,B,hp),'✈️',800,id);if(id!==EX.run)return;exDot(B,'expin');exLab(B,B.nome)}
 // alcance: anéis por horas de voo (o círculo inteiro deforma o mapa quando a ponte é longa)
-function exRaioBt(){const b=exQ('.exrb');if(!b)return;const f=+st.fh;b.classList.toggle('on',!!f);b.innerHTML=`<i>✈️</i><span>${f>=30?'Todos':'até '+hrs(EX.mh)+'h'}</span>`}
-function exRaio(abre){const r=exQ('.exraio');if(!abre){r.hidden=true;return}const f=st.fh||'',au=EX.auto||9;
- const op=[['',`Automático · ${hrs(au)} h`,`pelos ${EX.off||''} dias da ponte`],['3','até 3 h','bate e volta, fim de semana'],['5','até 5 h','vizinhança'],['8','até 8 h','outro continente perto'],['13','até 13 h','longe, mas dá'],['30','Qualquer distância','o mundo todo']];
- r.innerHTML=`<b>✈️ Até onde a gente busca?</b><small>O círculo no mapa é o raio de busca: só entram ideias até esse tempo de voo.</small>`+op.map(o=>`<button type="button" data-exrv="${o[0]}" aria-pressed="${f===o[0]}"><span>${o[1]}</span><small>${o[2]}</small></button>`).join('');r.hidden=false}
-function exRaioSet(v){st.fh=v;const d=$('#dfh');if(d)d.value=v;exRaio(0);save();render();try{renderExh()}catch(e){}}
+// filtros no mapa: raio, dias da ponte, estilo e preço do voo; cada um mostra o valor e abre suas opções
+const EXVI={tudo:'🌍',o:'🧭',p:'🏖️',c:'🏙️',n:'🌿',v:'❄️',k:'⛷️',m:'🤿'};
+function exRaioBt(){const g=exQ('.exflt');if(!g)return;const f=+st.fh,vb=VIBES.find(x=>x[0]===st.vibe)||VIBES[0],fp=+st.fp||0;
+ const c=(k,on,t)=>`<button type="button" data-exf="${k}" class="${on?'on':''}" aria-haspopup="dialog">${t}<i>▾</i></button>`;
+ g.innerHTML=c('raio',!!f,`✈️ ${f>=30?'qualquer distância':'até '+hrs(EX.mh)+' h'}`)+c('dias',0,`📅 ${EX.off} dias`)+c('estilo',st.vibe&&st.vibe!=='tudo',`${EXVI[vb[0]]||'✨'} ${esc(vb[1])}`)+c('preco',!!fp,`💶 ${fp?'até €'+fp:'qualquer preço'}`)}
+function exFolha(kind,html){const r=exQ('.exraio');if(!kind){r.hidden=true;r.dataset.k='';return}
+ if(r.dataset.k===kind&&!r.hidden){r.hidden=true;r.dataset.k='';return}
+ const box=document.getElementById('exh').getBoundingClientRect(),b=exQ('.exflt').getBoundingClientRect();r.style.top=(b.bottom-box.top+6)+'px';r.innerHTML=html;r.dataset.k=kind;r.hidden=false}
+const exOpts=(a,cur,attr)=>a.map(o=>`<button type="button" ${attr}="${o[0]}" aria-pressed="${cur===o[0]}"><span>${o[1]}</span>${o[2]?`<small>${o[2]}</small>`:''}</button>`).join('');
+function exRaio(abre){if(!abre)return exFolha(0);const f=st.fh||'',au=EX.auto||9;
+ exFolha('raio',`<b>✈️ Até onde a gente busca?</b><small>O círculo no mapa é o raio de busca: só entram ideias até esse tempo de voo.</small>`+exOpts([['',`Automático · ${hrs(au)} h`,`pelos ${EX.off||''} dias da ponte`],['3','até 3 h','bate e volta, fim de semana'],['5','até 5 h','vizinhança'],['8','até 8 h','outro continente perto'],['13','até 13 h','longe, mas dá'],['30','Qualquer distância','o mundo todo']],f,'data-exrv'))}
+function exFiltro(k){if(k==='raio')return exRaio(exQ('.exraio').dataset.k!=='raio'||exQ('.exraio').hidden);
+ if(k==='dias'){exFolha(0);exQ('.expsheet').hidden=false;try{brCenter()}catch(e){}return}
+ if(k==='estilo')return exFolha('estilo',`<b>Que tipo de viagem?</b><small>As ideias e o mapa seguem o estilo.</small><div class="exgr">`+exOpts(VIBES.map(([v,l])=>[v,`${EXVI[v]||''} ${esc(l)}`]),st.vibe||'tudo','data-exvv')+'</div>');
+ if(k==='preco')return exFolha('preco',`<b>💶 Quanto no voo?</b><small>Por pessoa, ida e volta, estimado.</small><div class="exgr">`+exOpts([['','qualquer'],['100','até €100'],['200','até €200'],['400','até €400'],['800','até €800']],st.fp||'','data-expv')+'</div>')}
+function exRaioSet(v){st.fh=v;const d=$('#dfh');if(d)d.value=v;exFolha(0);save();render();try{renderExh()}catch(e){}}
+function exVibeSet(v){VMSG='';st.vibe=v;st.sel=null;exFolha(0);save();render();try{renderExh()}catch(e){}}
+function exPrecoSet(v){st.fp=v;const d=$('#dfp');if(d)d.value=v;exFolha(0);save();render();try{renderList()}catch(e){}try{renderExh()}catch(e){}}
 function exAneis(O,mh,R1,RM){const g=exQ('.exrings'),hs=[1.5,3,5,8,13].filter(h=>h<=mh-.5&&(h-.7)*780<=RM);if(R1<=RM)hs.push(mh);
  const cir=r=>EXG(d3.geoCircle().center([O.lon,O.lat]).radius(Math.max(.05,r/111.2))()),rr=h=>Math.max(120,(h-.7)*780),edge=hs.length?rr(hs[hs.length-1]):0,lab=(r,x)=>EXP([O.lon,Math.max(-84,O.lat-r/111.2-(x||0))]);
  g.innerHTML=hs.slice().reverse().map(h=>`<path class="exband" data-r="${rr(h)}"/>`).join('')+hs.map((h,i)=>{const r=rr(h),fim=i===hs.length-1&&R1<=RM,[x,y]=lab(r);
@@ -4789,9 +4812,11 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
  svg.addEventListener('wheel',e=>{e.preventDefault();EX.cam++;exZoom(Math.exp(e.deltaY*.0015),e.clientX,e.clientY)},{passive:false});
  const box=document.getElementById('exh');
  box.addEventListener('click',e=>{const t=e.target;let b;
-  if(t.closest('[data-exraio]')){exPaisFim();return exRaio(exQ('.exraio').hidden)}
+  if((b=t.closest('[data-exf]'))){exPaisFim();return exFiltro(b.dataset.exf)}
   if((b=t.closest('[data-exrv]')))return exRaioSet(b.dataset.exrv);
-  if(!t.closest('.exraio'))exRaio(0);
+  if((b=t.closest('[data-exvv]')))return exVibeSet(b.dataset.exvv);
+  if((b=t.closest('[data-expv]')))return exPrecoSet(b.dataset.expv);
+  if(!t.closest('.exraio'))exFolha(0);
   if(t.closest('.exmb')){EX.surpM=0;return exMundo(!EX.mundo)}
   if(t.closest('[data-exzoom]')){const r=svg.getBoundingClientRect();EX.cam++;exZoom(t.closest('[data-exzoom]').dataset.exzoom==='+'?.6:1.65,r.left+r.width/2,r.top+r.height/2);return}
   if((b=t.closest('[data-expl]'))){const c=b.dataset.expl;exQ('.exmini').hidden=true;exPaisFim();exModo('lista');CF=c;Q='';$('#dq').value='';renderList();try{drawMap()}catch(x){}scrollTo(0,0);return}
