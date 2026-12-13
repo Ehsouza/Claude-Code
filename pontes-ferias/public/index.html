@@ -1255,6 +1255,18 @@ html.trab,html.trab body{overflow:hidden}
 :root[data-pal] .trlfer{background:var(--forte)!important}
 :root[data-pal] .dvar button[aria-pressed=true],:root[data-pal] .exh .dvar button[aria-pressed=true]{background:var(--forte);color:var(--forteon);border-color:var(--forte)}
 :root[data-pal] .dvar button[aria-pressed=true] small{color:var(--forteon)}
+.exmap svg{touch-action:none;cursor:grab}.exmap svg:active{cursor:grabbing}
+.exctl{position:absolute;right:10px;z-index:4;bottom:calc(var(--excb,190px));display:flex;flex-direction:column;align-items:flex-end;gap:6px;transition:bottom .45s cubic-bezier(.3,.7,.2,1)}
+.exh.mundo .exctl{bottom:16px}.exh.monta .exctl{display:none}.exh.guia .exctl{display:none}
+.exctl button{font:inherit;font-size:.82rem;font-weight:600;border:1px solid var(--bd);background:light-dark(rgba(255,255,255,.92),rgba(11,11,12,.85));color:var(--ink);border-radius:999px;padding:7px 12px;box-shadow:0 3px 12px rgba(0,0,0,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer}
+.exzm{display:flex;flex-direction:column;gap:4px}.exzm button{width:38px;height:38px;padding:0;font-size:1.1rem}
+.exh.mundo .exmb{background:var(--forte,var(--acc));color:var(--forteon,#fff);border-color:transparent}
+.exh.mundo .exbaixo{transform:translateY(115%);opacity:0;pointer-events:none}
+.exh.mundo .dbr,.exh.mundo .dvar{display:none}
+.exmini{position:absolute;left:10px;right:10px;bottom:14px;z-index:5;transform:none;animation:exsobe .35s cubic-bezier(.3,.7,.2,1);max-width:420px;margin:0 auto}
+.exmini .exbt button:not(.exmt){border:1px solid var(--bd)}
+.exminix{position:absolute;top:8px;right:8px;border:0;background:none;color:var(--mut);font-size:1rem;cursor:pointer}
+.exh.mundo .exmini:not([hidden])~.exctl,.exh.mundo:has(.exmini:not([hidden])) .exctl{bottom:150px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1333,6 +1345,8 @@ html.trab,html.trab body{overflow:hidden}
  <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="exland"/><path class="exreach"/><g class="expts"></g><g class="exsegs"></g><g class="expins"></g><g class="exlabs"></g><text class="exveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
  <div class="extopo"><div class="exbar" id="exbar"><div class="exseg" role="group" aria-label="Ver como"><button type="button" data-exmodo="mapa" aria-pressed="true">🗺️ Mapa</button><button type="button" data-exmodo="lista" aria-pressed="false">📋 Lista</button></div><div class="exbusca"><input class="exq" id="exq" type="search" placeholder="Buscar destino ou país" aria-label="Buscar destino ou país" autocomplete="off" enterkeyhint="search"><div class="exqr" id="exqr" hidden></div></div></div><div class="exguia" hidden></div><p class="exres"></p></div>
  <div class="exbaixo"><div class="extr" role="list"></div><div class="expt" aria-hidden="true"></div><button type="button" class="exver" data-exmodo="lista">📋 Ver todos em lista</button></div>
+ <div class="exctl"><button type="button" class="exmb">🌍 Mundo</button><span class="exzm"><button type="button" data-exzoom="+" aria-label="Aproximar">＋</button><button type="button" data-exzoom="-" aria-label="Afastar">－</button></span></div>
+ <div class="exmini excd on" hidden></div>
  <div class="exrota" hidden></div>
 </div>
 <section class="band mapband">
@@ -4192,7 +4206,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-welok]')){LS.se
 setTimeout(welShow,0);
 // ---- Explorar: o alcance e as ideias em carrossel (redesign). Usa a ponte e a versão escolhidas acima (#dbr/#dvar),
 // a partida da ponte e o ranking do app; o mapa voa até cada ideia, e "Montar viagem" desenha a rota com paradas.
-const EX={key:'',it:[],at:-1,run:0,vb:[0,0,960,500],R:0,stops:[],mode:0,guia:0,gx:null};
+const EX={key:'',it:[],at:-1,run:0,vb:[0,0,960,500],R:0,stops:[],mode:0,guia:0,gx:null,cam:0,rk:new Map(),mundo:0};
 const exQ=s=>document.querySelector('#exh '+s),exQQ=s=>[...document.querySelectorAll('#exh '+s)],EXNS='http://www.w3.org/2000/svg';
 const exKm=(a,b)=>{const r=Math.PI/180,dl=(b[0]-a[0])*r,dn=(b[1]-a[1])*r,k=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(k))};
 const exWait=ms=>new Promise(r=>setTimeout(r,ms));
@@ -4204,8 +4218,8 @@ function exHop(a,b){const k=exKm([a.lat,a.lon],[b.lat,b.lon]);if(k>550)return{m:
 function exCam(pts,ms){const svg=exQ('svg'),ps=pts.map(p=>Array.isArray(p)?p:exXY(p)),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]);
  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),vis=EX.mode?[.1,.42]:EX.guia===1?[.2,.92]:[.26,.68],fr=vis[1]-vis[0];
  let w=Math.max(14,(x1-x0)*1.5),h=Math.max(9,(y1-y0)*1.35)/fr;const a=(svg.clientWidth||360)/(svg.clientHeight||500);if(w/h>a)h=w/a;else w=h*a;if(w>1500){w=1500;h=w/a}
- const to=[(x0+x1)/2-w*.44,(y0+y1)/2-h*((vis[0]+vis[1])/2),w,h],de=EX.vb.slice(),t0=performance.now();
- return new Promise(res=>{const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2;EX.vb=de.map((v,i)=>v+(to[i]-v)*e);svg.setAttribute('viewBox',EX.vb.join(' '));exEsc();if(k<1)requestAnimationFrame(f);else res()};requestAnimationFrame(f)})}
+ const to=[(x0+x1)/2-w*.44,(y0+y1)/2-h*((vis[0]+vis[1])/2),w,h],de=EX.vb.slice(),t0=performance.now(),tok=++EX.cam;
+ return new Promise(res=>{const f=t=>{if(tok!==EX.cam)return res();const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2;EX.vb=de.map((v,i)=>v+(to[i]-v)*e);svg.setAttribute('viewBox',EX.vb.join(' '));exEsc();if(k<1)requestAnimationFrame(f);else res()};requestAnimationFrame(f)})}
 function exEsc(){const u=EX.vb[2]/100;exQQ('.exp').forEach(c=>c.setAttribute('r',u*(c.classList.contains('at')?1.6:c.classList.contains('id')?1.1:.5)));
  exQQ('.exo,.expin').forEach(c=>c.setAttribute('r',u*1.3));exQQ('.exlab').forEach(t=>{t.style.fontSize=u*3.6+'px';t.style.strokeWidth=u*.8+'px';t.setAttribute('x',+t.dataset.x+u*2.2);t.setAttribute('y',+t.dataset.y-u*1.6)});
  const v=exQ('.exveh');if(v)v.style.fontSize=u*5.5+'px';exQQ('.exarc').forEach(p=>{p.style.strokeWidth=u*.7;if(p.dataset.ok&&p.dataset.voo)p.style.strokeDasharray=`${u*1.4} ${u*1.6}`})}
@@ -4228,7 +4242,7 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
  const w=dW(),k=vi(w),v=w.v[k],s=stats(v),O=exO(w),key=[Y,w.id,k,wOrig(w),st.vibe,st.fh,calCode()].join('|');
  exQQ('[data-exp]').forEach(b=>{const on=inPlanQ(w.id,k,b.dataset.exp);b.classList.toggle('on',on);b.textContent=b.classList.contains('exic')?(on?'✓':'📌'):on?'✓ No plano':'Pôr no plano'});
  if(key===EX.key)return;EX.key=key;EX.mode=0;box.classList.remove('monta');exQ('svg').classList.remove('ov','foco');EX.at=-1;const id=++EX.run;
- let out=[];try{out=withO(wOrig(w),()=>rank(w,v).out.slice(0,10).map(o=>({o,d:D[o.i],h:D[o.i][4]})))}catch(e){}EX.it=out;
+ let out=[],all=[];try{all=withO(wOrig(w),()=>rank(w,v).out.map(o=>({o,d:D[o.i],h:D[o.i][4]})));out=all.slice(0,10)}catch(e){}EX.it=out;EX.rk=new Map(all.map(x=>[x.o.i,x]));exMundo(0,1);
  const mh=st.fh?+st.fh:(w.mh||maxH(s.off)),R1=Math.max(300,(mh-.7)*780);
  exQ('.exres').innerHTML=`<b>${s.off} dias</b> saindo de ${esc(O.nome)} <span>· até ~${hrs(mh)} h de voo</span>`;
  // pontos: todos os destinos; os de dentro do alcance em azul, as 10 ideias em coral
@@ -4241,7 +4255,7 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
  exQ('.extr').innerHTML=out.map((x,i)=>{const d=x.d,on=inPlanQ(w.id,k,d[0]);return`<article class="excd" data-i="${i}"><button type="button" class="exph" data-ph="${esc(d[0])}" data-exd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}"><span>⭐ ${nf(x.o.sc)}</span></button><div class="exbd"><span class="exn">${i+1} de ${out.length}</span><b>${esc(d[0])}</b><small>${esc(ctry(d).join(', '))}</small><small>✈️ ${hrs(x.h)} h · ☀️ ${x.o.hi}° · ~€${x.o.pr}</small><div class="exbt"><button type="button" class="exmt" data-exm="${i}">Montar viagem</button><button type="button" class="expl exic${on?' on':''}" data-exp="${esc(d[0])}" aria-label="Pôr no plano" title="Pôr no plano">${on?'✓':'📌'}</button></div></div></article>`}).join('')
   ||'<article class="excd on"><div class="exbd"><b>Nenhum destino para esses filtros</b><small>Troque o estilo ou a ponte.</small></div></article>';
  setTimeout(()=>{try{brCenter()}catch(e){}},80);exQ('.expt').innerHTML=out.map(()=>'<i></i>').join('');exQ('.extr').scrollLeft=0;exQ('.exrota').hidden=true;
- try{photoObs()}catch(e){}
+ try{photoObs()}catch(e){}requestAnimationFrame(()=>{const b=exQ('.exbaixo');if(b&&b.offsetHeight)box.style.setProperty('--excb',(b.offsetHeight+10)+'px')});
  if(EX.guia===1)exGuia(1,{off:s.off,cid:O.nome,mh,m:s.mid});else setTimeout(()=>{if(id===EX.run)exAtiva(0)},1100)}
 async function exAtiva(i){if(i===EX.at||!EX.it[i]||EX.mode)return;EX.at=i;const id=++EX.run,w=dW(),O=exO(w),x=EX.it[i],B={nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3]};
  exQQ('.excd').forEach((e,k)=>e.classList.toggle('on',k===i));exQQ('.expt i').forEach((e,k)=>e.classList.toggle('on',k===i));
@@ -4251,7 +4265,7 @@ async function exAtiva(i){if(i===EX.at||!EX.it[i]||EX.mode)return;EX.at=i;const 
 function exVizinhas(stops,m){const a=stops[stops.length-1],us=new Set(stops.map(p=>p.nome));
  return D.filter(d=>!us.has(d[0])).map(d=>({d,k:exKm([a.lat,a.lon],[d[2],d[3]])})).filter(x=>x.k>=60&&x.k<=450&&stops.every(p=>exKm([p.lat,p.lon],[x.d[2],x.d[3]])>60))
   .sort((x,y)=>((y.d[6][m]>=15&&y.d[6][m]<=32)-(x.d[6][m]>=15&&x.d[6][m]<=32))||(x.k-y.k)).slice(0,1).map(x=>({nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3],d:x.d}))}
-async function exMonta(i){const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=EX.it[i],m=s.mid.getMonth();if(!x)return;
+async function exMonta(i,xo){const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=xo||EX.it[i],m=s.mid.getMonth();if(!x)return;exMundo(0,1);
  const stops=[{nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3],d:x.d}],n=s.off>=14?4:s.off>=9?3:s.off>=5?2:1;while(stops.length<n){const v=exVizinhas(stops,m);if(!v.length)break;stops.push(v[0])}
  EX.mode=1;EX.stops=stops;const box=document.getElementById('exh');box.classList.add('monta');exQ('svg').classList.remove('foco');const id=++EX.run;
  const tot=s.off-1,nt=stops.map((p,j)=>Math.floor(tot/stops.length)+(j<tot%stops.length?1:0)),seq=[O,...stops,O];
@@ -4296,6 +4310,40 @@ function exqLista(q){const r=document.getElementById('exqr'),n=trNorm(q.trim());
  const hit=D.filter(d=>trNorm(d[0]).includes(n)||trNorm(d[1]).includes(n)).sort((a,b)=>(trNorm(b[0]).startsWith(n)-trNorm(a[0]).startsWith(n))||a[4]-b[4]).slice(0,6);
  r.innerHTML=(hit.length?hit.map(d=>`<button type="button" data-exd="${esc(d[0])}"><b>${esc(d[0])}</b><small>${esc(ctry(d).join(', '))} · ✈️ ${hrs(d[4])} h</small></button>`).join(''):`<p>Nada com “${esc(q)}”.</p>`)
   +`<button type="button" class="exqall" data-exlq>Ver “${esc(q)}” na lista →</button>`;r.hidden=false}
+// mapa livre: arrastar, pinça/roda para zoom, tocar num ponto; 🌍 abre o mundo inteiro sem o carrossel
+function exVbSet(v){const svg=exQ('svg'),a=(svg.clientWidth||360)/(svg.clientHeight||500);let w=Math.min(1700,Math.max(5,v[2])),h=w/a;
+ const cx=v[0]+v[2]/2,cy=v[1]+v[3]/2;let x=cx-w/2,y=cy-h/2;x=Math.min(960-w*.2,Math.max(-w*.8,x));y=Math.min(500-h*.2,Math.max(-h*.8,y));
+ EX.vb=[x,y,w,h];svg.setAttribute('viewBox',EX.vb.join(' '));exEsc()}
+function exTween(to,ms){const de=EX.vb.slice(),t0=performance.now(),tok=++EX.cam;const f=t=>{if(tok!==EX.cam)return;const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2;
+ EX.vb=de.map((v,i)=>v+(to[i]-v)*e);exQ('svg').setAttribute('viewBox',EX.vb.join(' '));exEsc();if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+function exPt(cx,cy){const svg=exQ('svg'),m=svg.getScreenCTM();if(!m)return[0,0];const q=new DOMPoint(cx,cy).matrixTransform(m.inverse());return[q.x,q.y]}
+function exZoom(f,cx,cy){const[px,py]=exPt(cx,cy),v=EX.vb,w=v[2]*f,h=v[3]*f;exVbSet([px-(px-v[0])*f,py-(py-v[1])*f,w,h])}
+function exMundo(on,quieto){const box=document.getElementById('exh');if(!box)return;EX.mundo=on?1:0;box.classList.toggle('mundo',!!on);exQ('.exmini').hidden=true;
+ const b=exQ('.exmb');if(b)b.textContent=on?'✕ Voltar às ideias':'🌍 Mundo';
+ if(quieto)return;if(on){exQ('svg').classList.remove('foco');const svg=exQ('svg'),a=(svg.clientWidth||360)/(svg.clientHeight||500),O=exO(dW()),[ox,oy]=exXY(O);
+  let w=Math.min(960,Math.max(420,500*.62*a*2.2)),h=w/a;exTween([ox-w/2,Math.max(-40,Math.min(520-h,oy-h*.45)),w,h],900)}else{const i=EX.at;EX.at=-1;exAtiva(i<0?0:i)}}
+async function exToca(i){const w=dW(),O=exO(w),d=D[i];if(!d)return;const x=EX.rk.get(i)||{o:null,d,h:withO(wOrig(w),()=>D[i][4])},B={nome:d[0],pais:d[1],lat:d[2],lon:d[3]};
+ exQQ('.exp').forEach(c=>c.classList.toggle('at',+c.dataset.i===i));const id=++EX.run;exLimpa(O);
+ const mn=exQ('.exmini');mn.hidden=false;mn.innerHTML=`<button type="button" class="exph" data-ph="${esc(d[0])}" data-exd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}">${x.o?`<span>⭐ ${nf(x.o.sc)}</span>`:''}</button><div class="exbd"><b>${esc(d[0])}</b><small>${esc(ctry(d).join(', '))}</small><small>✈️ ${hrs(x.h)} h${x.o?` · ☀️ ${x.o.hi}° · ~€${x.o.pr}`:' · fora do alcance desses dias'}</small><div class="exbt"><button type="button" class="exmt" data-exmm="${i}">Montar viagem</button><button type="button" data-exd="${esc(d[0])}">Ver</button></div></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
+ try{photoObs()}catch(e){}EX.mini=x;
+ const hp={m:'voo',ic:'✈️',km:exKm([O.lat,O.lon],[B.lat,B.lon])};await exAnda(exSeg(O,B,hp),'✈️',800,id);if(id!==EX.run)return;exDot(B,'expin');exLab(B,B.nome)}
+function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').getScreenCTM();if(!m)return-1;let best=-1,bd=26*26;
+ exQQ('.exp').forEach(c=>{const q=new DOMPoint(+c.getAttribute('cx'),+c.getAttribute('cy')).matrixTransform(m),dx=q.x-cx,dy=q.y-cy,dd=dx*dx+dy*dy;if(dd<bd){bd=dd;best=+c.dataset.i}});return best}
+(()=>{const svg=document.querySelector('#exh svg');if(!svg)return;const P=new Map();let g=null;
+ svg.addEventListener('pointerdown',e=>{svg.setPointerCapture(e.pointerId);P.set(e.pointerId,[e.clientX,e.clientY]);EX.cam++;
+  g={t:performance.now(),x:e.clientX,y:e.clientY,mv:0,d:P.size===2?Math.hypot(...[...P.values()].reduce((a,b)=>[a[0]-b[0],a[1]-b[1]])):0}});
+ svg.addEventListener('pointermove',e=>{if(!P.has(e.pointerId)||!g)return;const o=P.get(e.pointerId);P.set(e.pointerId,[e.clientX,e.clientY]);
+  if(P.size===1){const dx=e.clientX-o[0],dy=e.clientY-o[1];g.mv+=Math.abs(dx)+Math.abs(dy);const[ax,ay]=exPt(o[0],o[1]),[bx,by]=exPt(e.clientX,e.clientY);exVbSet([EX.vb[0]-(bx-ax),EX.vb[1]-(by-ay),EX.vb[2],EX.vb[3]])}
+  else if(P.size===2){const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);g.mv+=99;if(g.d)exZoom(g.d/d,(a[0]+b[0])/2,(a[1]+b[1])/2);g.d=d}});
+ const fim=e=>{if(!P.has(e.pointerId))return;P.delete(e.pointerId);if(g&&!P.size&&g.mv<8&&performance.now()-g.t<400){const i=exNear(e.clientX,e.clientY);if(i>=0)exToca(i)}if(!P.size)g=null;else if(g)g.d=0};
+ svg.addEventListener('pointerup',fim);svg.addEventListener('pointercancel',fim);
+ svg.addEventListener('wheel',e=>{e.preventDefault();EX.cam++;exZoom(Math.exp(e.deltaY*.0015),e.clientX,e.clientY)},{passive:false});
+ const box=document.getElementById('exh');
+ box.addEventListener('click',e=>{const t=e.target;let b;
+  if(t.closest('.exmb'))return exMundo(!EX.mundo);
+  if(t.closest('[data-exzoom]')){const r=svg.getBoundingClientRect();EX.cam++;exZoom(t.closest('[data-exzoom]').dataset.exzoom==='+'?.6:1.65,r.left+r.width/2,r.top+r.height/2);return}
+  if(t.closest('[data-exminix]')){exQ('.exmini').hidden=true;return}
+  if((b=t.closest('[data-exmm]'))&&EX.mini)return exMonta(-1,EX.mini)})})();
 window.exGuiaIni=o=>{exModo('mapa');EX.guia=1;EX.gx=o||null;EX.key='';const box=document.getElementById('exh');box.classList.add('guia','g1')};
 (()=>{const box=document.getElementById('exh');if(!box)return;let tmo=null;
  {const tp=box.querySelector('.extopo'),r=box.querySelector('.exres');['dbr','dvar'].forEach(i=>{const e=document.getElementById(i);if(e)tp.insertBefore(e,r)})}
