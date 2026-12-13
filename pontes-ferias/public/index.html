@@ -856,6 +856,17 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .vgseg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--pan);border-radius:14px;padding:4px}
 .vgseg button{border:0;background:none;border-radius:10px;padding:10px;min-height:44px;font-weight:500}
 .vgseg [aria-pressed=true]{background:var(--bg);color:var(--acc);font-weight:600;box-shadow:0 1px 4px rgb(0 0 0/.12)}
+.vgdx{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.vgpe{display:grid;grid-template-columns:auto 44px 1fr 44px;align-items:center;gap:6px;border:1px solid var(--bd);border-radius:14px;padding:6px 6px 6px 12px}
+.vgpe span{font-size:13px;color:var(--mut);margin-right:4px}.vgpe b{text-align:center;font-size:15px;white-space:nowrap}
+.vgpe button{height:40px;border-radius:10px;border:1px solid var(--bd);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}.vgpe button:disabled{opacity:.35}
+.vgdsum{margin:10px 0 6px;font-size:14px;color:var(--mut)}.vgdsum b{color:var(--ink)}
+.vgcal{position:relative;border:1px solid var(--bd);border-radius:16px;padding:12px}
+.vgcn{position:absolute;top:8px;right:8px;display:flex;gap:6px}.vgcn button{width:34px;height:34px;border-radius:50%;border:1px solid var(--bd);background:transparent;color:var(--ink);font-size:1.1rem;cursor:pointer}
+.vgcms{display:grid;grid-template-columns:1fr 1fr;gap:18px}.vgmn{display:block;font-size:14px;margin:6px 0 8px;height:22px}
+.vgcal .calg button{height:38px}
+.vgleg{display:flex;gap:12px;align-items:center;margin:8px 0 0;font-size:12px;color:var(--mut)}.vgleg i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:-6px}.vgleg .l1{background:color-mix(in srgb,var(--acc) 22%,transparent)}.vgleg .l2{width:6px;height:6px;border-radius:50%;background:var(--pop,var(--acc2))}.vgleg .l3{background:var(--forte,var(--acc))}
+@media(max-width:600px){.vgcms{grid-template-columns:1fr}.vgcms .vgmo+.vgmo{display:none}.vgdx{grid-template-columns:1fr}}
 .vgdt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.vgdt label{display:grid;gap:4px;font-size:13px;color:var(--mut)}
 .vgdt input,.vgpa input,.vgnum input{border:1px solid var(--bd);border-radius:10px;padding:10px;min-height:44px;background:var(--bg);font-size:16px;width:100%}
 .vgch{display:flex;flex-wrap:wrap;gap:6px}
@@ -1214,7 +1225,7 @@ html.trab,html.trab body{overflow:hidden}
 .exguia small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.03em;opacity:.8;text-transform:uppercase}
 .exguia b{display:block;font-size:1.02rem;line-height:1.3;font-weight:600;margin-top:2px}
 .exguia button{position:absolute;top:8px;right:8px;border:0;background:rgba(255,255,255,.18);color:#fff;font:inherit;font-size:.74rem;border-radius:999px;padding:4px 9px;cursor:pointer}
-.exh.guia .dbr,.exh.guia .dvar,.exh.guia .exres{display:none}
+.exh.guia .dbr,.exh.guia .dvar,.exh.guia.g1 .exres{display:none}
 .exh.monta .dbr,.exh.monta .dvar{display:none}
 .exbaixo{position:absolute;left:0;right:0;bottom:0;z-index:3;padding-bottom:6px;transition:transform .5s cubic-bezier(.3,.7,.2,1),opacity .35s}
 .exh.monta .exbaixo,.exh.g1 .exbaixo{transform:translateY(115%);opacity:0;pointer-events:none}
@@ -1483,7 +1494,7 @@ html.trab,html.trab body{overflow:hidden}
 .exraio button{font:inherit;text-align:left;display:flex;flex-direction:column;gap:1px;border:1px solid var(--bd);background:transparent;color:var(--ink);border-radius:12px;padding:7px 10px;cursor:pointer}
 .exraio button span{font-weight:600;font-size:.88rem}.exraio button small{color:var(--mut);font-size:.72rem}
 .exraio button[aria-pressed=true]{border-color:var(--pop,var(--acc));background:color-mix(in srgb,var(--pop,var(--acc)) 12%,transparent)}
-.exh.guia .exraio,.exh.monta .exraio,.exh.mundo .exraio{display:none}
+.exh.guia.g1 .exraio,.exh.monta .exraio,.exh.mundo .exraio{display:none}
 :root[data-pal] .exp.in:not(.id):not(.at){fill:var(--mut)}
 .exring.fim{stroke:var(--pop,var(--acc))}.exrl.fim{fill:var(--pop,var(--acc))}
 .exreach{fill:color-mix(in srgb,var(--pop,var(--acc)) 4%,transparent)}
@@ -1504,7 +1515,7 @@ html.trab,html.trab body{overflow:hidden}
 .exflt button{flex:0 0 auto;font:inherit;font-size:.8rem;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:4px;padding:6px 11px;border-radius:999px;border:1px solid var(--bd);color:var(--ink);background:light-dark(rgba(255,255,255,.9),rgba(11,11,12,.82));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer}
 .exflt button i{font-style:normal;color:var(--mut);font-size:.7rem}
 .exflt button.on{background:var(--tint,var(--pan));border-color:var(--pop,var(--acc));color:var(--ink)}
-.exh.guia .exflt,.exh.monta .exflt{display:none}
+.exh.guia.g1 .exflt,.exh.monta .exflt{display:none}
 .exraio{left:12px;right:auto;width:min(300px,calc(100% - 84px))}
 .exgr{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .exctl .exsb{background:light-dark(rgba(255,255,255,.92),rgba(11,11,12,.85));color:var(--ink);border-color:var(--bd)}
@@ -1703,6 +1714,45 @@ html.trab,html.trab body{overflow:hidden}
  @keyframes grin{from{transform:translateY(40px);opacity:0}}
 }
 @media (prefers-reduced-motion:reduce){.grdlg[open]{animation:none}.gdc:hover{transform:none}}
+.exqm{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:3px;margin:2px 0 10px;border-radius:999px;background:var(--pan)}
+.exqm button{font:inherit;font-size:.8rem;font-weight:600;border:0;background:none;color:var(--mut);padding:9px 4px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.exqm button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.12)}
+.exqp{max-height:min(36vh,330px);overflow:auto;margin:0 -6px;padding:0 6px;overscroll-behavior:contain}
+.exqpl em{display:block;font-style:normal;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);margin:10px 6px 2px}
+.exqpl em:first-child{margin-top:0}
+.exqpl button{padding:10px 8px;font-size:.88rem;flex-wrap:wrap}
+.exqpl button.ps{opacity:.45}
+.exqpe{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.exqpe>div{border:1px solid var(--bd);border-radius:14px;padding:6px 6px 6px 10px}
+.exqpe small{display:block;font-size:.7rem;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.exqpe span{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.exqpe b{font-size:.86rem;font-weight:600;white-space:nowrap}
+.exqpe button{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--bd);background:var(--bg);color:var(--ink);font:inherit;font-size:1.1rem;line-height:1;cursor:pointer}
+.exqh{font-size:.78rem;font-weight:700;margin:4px 0 6px}.exqh span{font-weight:400;color:var(--mut)}
+.exqc{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.exqc button{font:inherit;font-size:.82rem;font-weight:600;border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:12px;padding:8px 11px;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}
+.exqc button small{font-size:.7rem;font-weight:400;color:var(--mut)}
+.exqc button[aria-pressed=true]{background:var(--forte,var(--acc));border-color:transparent;color:var(--forteon,#fff)}
+.exqc button[aria-pressed=true] small{color:inherit;opacity:.85}
+.exqmes{display:grid;grid-template-columns:repeat(6,1fr)}
+.exqmes button{align-items:center;padding:9px 0}
+.exqc button:disabled{opacity:.35;cursor:default}
+.exqj{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+.exqj button{font:inherit;display:flex;justify-content:space-between;align-items:baseline;gap:8px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:12px;padding:11px 12px;cursor:pointer;text-align:left}
+.exqj b{font-weight:600;font-size:.88rem}.exqj small{color:var(--mut);font-size:.76rem;white-space:nowrap}
+.exqj button[aria-pressed=true]{border-color:var(--forte,var(--acc));box-shadow:inset 0 0 0 1px var(--forte,var(--acc));background:var(--tint,var(--pan))}
+.expsheet{max-height:calc(100% - 8px);overflow:auto;overscroll-behavior:contain}
+/* celular: área de toque mínima ~44px sem mudar o desenho (a área extra é invisível) */
+@media (pointer:coarse){
+ .brand>a,#osel,#ysel,.sync,.pcbtn,.dmz button,.gmais,.dxmais,.links a,#calsel,#wosel,.ml button,.stp .lnk,.exseg button,.exflt button,.exbt button:not(.exic),.dxctl button,.gseg button{position:relative;touch-action:manipulation}
+ .brand>a::after,#osel::after,#ysel::after,.sync::after,.exseg button::after,.exflt button::after,.exbt button::after,.dxctl button::after,.gseg button::after,.ml button::after,#wosel::after,#calsel::after{content:'';position:absolute;inset:-6px -2px}
+ .pcbtn::after{content:'';position:absolute;inset:-15px}
+ .anrs::after{content:'';position:absolute;inset:-9px -9px}
+ .dmz{gap:8px}.dmz button{width:38px;height:38px;font-size:17px}
+ .exic::after{content:'';position:absolute;inset:-6px}
+ .gmais,.dxmais,.stp .lnk{padding-block:10px}#calsel{padding-block:8px}.links a{display:inline-block;padding:12px 2px}
+ button,a,[role=button],summary,select,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1781,7 +1831,7 @@ html.trab,html.trab body{overflow:hidden}
  <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="exland"/><g class="exct"></g><path class="exreach"/><g class="exrings"></g><g class="expts"></g><g class="exsegs"></g><g class="expins"></g><g class="exlabs"></g><text class="exveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
  <div class="extopo"><div class="exbar" id="exbar"><div class="exseg" role="group" aria-label="Ver como"><button type="button" data-exmodo="mapa" aria-pressed="true">🗺️ Mapa</button><button type="button" data-exmodo="lista" aria-pressed="false">📋 Lista</button></div><div class="exbusca"><input class="exq" id="exq" type="search" placeholder="Buscar destino ou país" aria-label="Buscar destino ou país" autocomplete="off" enterkeyhint="search"><div class="exqr" id="exqr" hidden></div></div></div><div class="exguia" hidden></div><button type="button" class="exres" data-expon aria-haspopup="dialog"></button><div class="exflt" role="group" aria-label="Filtros"></div></div>
  <div class="exbaixo"><div class="extr" role="list"></div><div class="expt" aria-hidden="true"></div></div>
- <div class="expsheet" hidden role="dialog" aria-label="Escolher a ponte"><div class="exph2"><b>Quando?</b><button type="button" data-exponx>Pronto</button></div><div class="excal"></div><div class="expbody"></div></div>
+ <div class="expsheet" hidden role="dialog" aria-label="Escolher a ponte"><div class="exph2"><b>Quando?</b><button type="button" data-exponx>Pronto</button></div><div class="exqm" role="group" aria-label="Como escolher"><button type="button" data-exqm="pontes">🌉 Pontes</button><button type="button" data-exqm="datas">📅 Datas</button><button type="button" data-exqm="flex">🤸 Sou flexível</button></div><div class="exqp"></div><div class="exqd"></div><div class="excal"></div><div class="exqf"></div><div class="expbody"></div></div>
  <div class="exraio" hidden role="dialog" aria-label="Raio de busca"></div><div class="exctl"><button type="button" class="exsb" data-exsurp aria-label="Surpreenda-me"><i>✨</i><span>Surpresa</span></button><button type="button" class="exmb" aria-label="Ver o mundo"><i>🌍</i><span>Mundo</span></button><span class="exzm"><button type="button" data-exzoom="+" aria-label="Aproximar">＋</button><button type="button" data-exzoom="-" aria-label="Afastar">－</button></span></div>
  <div class="exmini excd on" hidden></div><div class="extip" hidden></div>
  <div class="exrota" hidden></div>
@@ -3264,7 +3314,14 @@ function dW(){if(!(DFREE&&DFREE.on&&DFREE.a&&DFREE.b))return win(st.w);let a=DFR
  const A=P(a),B=P(b),ds=days(a,b),mid=ds[Math.floor(ds.length/2)]||A,xmas=ds.some(d=>(d.getMonth()===11&&d.getDate()>=20)||(d.getMonth()===0&&d.getDate()<=6));
  PK.livre=xmas?1.5:FSEAS[mid.getMonth()]*(ds.some(d=>HS.has(key(d)))?1.1:1);
  const n=A.getMonth()===B.getMonth()&&a!==b?`${A.getDate()}–${B.getDate()} ${MES[B.getMonth()]}`:a===b?`${A.getDate()} ${MES[A.getMonth()]}`:`${A.getDate()} ${MES[A.getMonth()]} – ${B.getDate()} ${MES[B.getMonth()]}`;
- return{id:'livre',n,d:0,v:[[n,a,b]],free:1}}
+ const fx=DFREE.flex;return{id:'livre',n:fx?'Flexível · '+FXN(fx.n)+' em '+MESL[fx.m]:n,d:0,v:[[n,a,b]],free:1,flex:fx||null}}
+const MESL=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const FXD=[[3,'Fim de semana'],[5,'Feriadão'],[7,'Uma semana'],[10,'Dez dias'],[14,'Duas semanas']];
+function FXN(n){const f=FXD.find(x=>x[0]===n);return f?f[1].toLowerCase():n+' dias'}
+// sou flexível: as janelas de n dias dentro do mês que gastam menos dias de férias (e não começam no passado)
+function fxJanelas(m,n){const t0=new Date();t0.setHours(0,0,0,0);t0.setDate(t0.getDate()+1);const L=new Date(Y,m+1,0).getDate(),o=[];
+ for(let d=1;d<=L;d++){const A=new Date(Y,m,d);if(A<t0)continue;const B=new Date(Y,m,d+n-1),a=key(A),b=key(B),t=stats(['',a,b]);o.push({a,b,vac:t.vac,fds:(A.getDay()%6===0||HS.has(a)?1:0)+(B.getDay()%6===0||HS.has(b)?1:0)})}
+ o.sort((x,y)=>x.vac-y.vac||y.fds-x.fds||(x.a<y.a?-1:1));const r=[];for(const x of o){if(r.every(y=>Math.abs(P(y.a)-P(x.a))>=3*864e5))r.push(x);if(r.length>=3)break}return r.sort((x,y)=>x.a<y.a?-1:1)}
 function days(a,b){const r=[];for(let d=P(a);d<=P(b);d.setDate(d.getDate()+1))r.push(new Date(d));return r}
 function stats(v){const ds=days(v[1],v[2]);const vac=ds.filter(d=>d.getDay()%6!==0&&!HS.has(key(d))).length;return{off:ds.length,vac,a:ds[0],b:ds[ds.length-1],mid:ds[Math.floor(ds.length/2)]}}
 function season(d,m){if(Math.abs(d[2])<23.5)return d[7][m]>=12?'estação chuvosa':'estação seca';const s=['inverno','inverno','primavera','primavera','primavera','verão','verão','verão','outono','outono','outono','inverno'][m];return d[2]>0?s:{inverno:'verão','verão':'inverno',primavera:'outono',outono:'primavera'}[s]}
@@ -3311,7 +3368,7 @@ function rank(w,v,raw){
   if(d[4]>mh&&(st.fh||st.vibe!=='k'&&st.vibe!=='v')){far.push(i);return}
   const t=Math.max(...tags.map(k=>SF(d,k,m,hi)));
   const risk=(d[9]||[]).includes(m+1)?2:0;
-  const pr=price(d,w),pf=clamp(1-Math.log(pr/50)/Math.log(30));
+  const pr=price(d,w),pf=clamp(1-Math.log(pr*5/Math.max(5,s.off)/50)/Math.log(30));// passagem diluída pelos dias: 12 dias aguentam um voo caro
   const other=false,ec=w.id==='eclipse'?ECLX[d[0]]||['n',0]:null;
   const sc=Math.min(10,Math.max(0,10*(.45*t+.25*(1-Math.min(rn,20)/20)+.15*pf+.15*(1-.6*Math.min(d[4],mh*1.6)/mh))-risk-(d[4]>mh?1:0)+(st.vibe==='o'&&d[5].includes('o')?.5:0)));
   const ta=tasteAdj(TS,d),xx=Object.assign(pk?{used:pk}:{},sw?{seen:sw}:{},ta.x);
@@ -3321,6 +3378,11 @@ function rank(w,v,raw){
  out.forEach(o=>{if(isWant(D[o.i]))o.sc=Math.min(10,o.sc+1);else if(o.x&&o.x.seen)o.sc=Math.max(0,o.sc-.7)});
  if(w.id==='eclau'){const o=out.find(o=>D[o.i][0]==='Sydney');if(o)o.sc=10}
  out.sort((a,b)=>b.sc-a.sc);
+ // viagem longa: garante algumas opções do outro lado do oceano entre as primeiras (senão quem sai da América do Sul nunca vê a Europa, e vice-versa)
+ if(!raw&&s.off>=9&&w.id!=='eclipse'&&out.length>10){try{const O=origRec(wOrig(w)).p,oc=contLL(O[2],O[3]),pri=oc==='Europa'?'América do Sul':'Europa',best={};
+  out.forEach(o=>{const d=D[o.i];if(o.sc<3||vgKm(O,d)<5500)return;const k=contLL(d[2],d[3]);if(k!==oc&&!best[k])best[k]=o});
+  const lg=Object.keys(best).sort((x,y)=>(y===pri)-(x===pri)||best[y].sc-best[x].sc).slice(0,3).map(k=>best[k]);
+  lg.forEach((o,j)=>{const k=[2,5,8][j],ref=out[k];if(ref&&out.indexOf(o)>k)o.sc=Math.max(o.sc,ref.sc+.001)});out.sort((a,b)=>b.sc-a.sc)}catch(e){}}
  return{out,far,used,m,mh,s};
 }
 
@@ -3864,13 +3926,13 @@ function moreSheet(open){const sh=$('#tsheet'),b=$('.tmore');if(open===undefined
  sh.hidden=false;b.setAttribute('aria-expanded','true')}
 document.addEventListener('click',e=>{if(e.target.closest('.tmore')){moreSheet();return}if(!$('#tsheet').hidden&&(e.target.closest('[data-sheet]')||!e.target.closest('#tsheet')))moreSheet(false)});
 applyTabs();
-(()=>{const n=$('.tabs');if(!n)return;let tm=null,drag=null,sx=0,sy=0,eat=false;
+(()=>{const n=$('.tabs');if(!n)return;let tm=null,drag=null,sx=0,sy=0,eat=false,TMV=0;
  n.querySelectorAll(':scope>[data-go]').forEach(a=>{a.title='Segure e arraste para mudar a ordem';a.draggable=false});n.addEventListener('dragstart',e=>e.preventDefault());
- const end=()=>{clearTimeout(tm);tm=null;if(drag){drag.classList.remove('tdrag');n.classList.remove('tdragging');try{localStorage.setItem(NAVK,JSON.stringify([...n.querySelectorAll(':scope>[data-go]')].map(a=>a.dataset.go)))}catch(e){}applyTabs();drag=null;eat=true;setTimeout(()=>eat=false,350)}};
- n.addEventListener('pointerdown',e=>{const a=e.target.closest('.tabs>[data-go]');if(!a)return;sx=e.clientX;sy=e.clientY;clearTimeout(tm);tm=setTimeout(()=>{drag=a;a.classList.add('tdrag');n.classList.add('tdragging');if(navigator.vibrate)navigator.vibrate(15)},450)});
+ const end=()=>{clearTimeout(tm);tm=null;if(drag&&!TMV){const a=drag;drag.classList.remove('tdrag');n.classList.remove('tdragging');drag=null;eat=true;setTimeout(()=>eat=false,350);go(a.dataset.go);return}if(drag){drag.classList.remove('tdrag');n.classList.remove('tdragging');try{localStorage.setItem(NAVK,JSON.stringify([...n.querySelectorAll(':scope>[data-go]')].map(a=>a.dataset.go)))}catch(e){}applyTabs();drag=null;eat=true;setTimeout(()=>eat=false,350)}};
+ n.addEventListener('pointerdown',e=>{const a=e.target.closest('.tabs>[data-go]');if(!a)return;sx=e.clientX;sy=e.clientY;clearTimeout(tm);TMV=0;tm=setTimeout(()=>{drag=a;a.classList.add('tdrag');n.classList.add('tdragging');if(navigator.vibrate)navigator.vibrate(15)},650)});
  n.addEventListener('pointermove',e=>{if(!drag){if(tm&&Math.hypot(e.clientX-sx,e.clientY-sy)>8){clearTimeout(tm);tm=null}return}
   e.preventDefault();const o=document.elementFromPoint(e.clientX,e.clientY),b=o&&o.closest('.tabs>[data-go]');if(!b||b===drag)return;const r=b.getBoundingClientRect(),h=r.width>=r.height;
-  n.insertBefore(drag,(h?e.clientX<r.left+r.width/2:e.clientY<r.top+r.height/2)?b:b.nextSibling)});
+  TMV=1;n.insertBefore(drag,(h?e.clientX<r.left+r.width/2:e.clientY<r.top+r.height/2)?b:b.nextSibling)});
  n.addEventListener('touchmove',e=>{if(drag)e.preventDefault()},{passive:false});
  ['pointerup','pointercancel'].forEach(k=>addEventListener(k,end));
  n.addEventListener('contextmenu',e=>{if(e.target.closest('.tabs>[data-go]'))e.preventDefault()});
@@ -4204,8 +4266,8 @@ function diaryMap(vis,seen,pts,both,K){both=both||new Set();const sw=c=>'sn '+(K
   const[bx,by]=p([HOME[1],HOME[0]]);h+=`<rect class="hm" x="${bx-4}" y="${by-4}" width="8" height="8"/>`;
   (DPINS||[]).forEach(z=>{const q=tCoord(z);if(!q)return;const[x,y]=p([q[1],q[0]]),a=avg(z);h+=`<circle class="pin ${a==null?'nr':a>=8?'hi':a>=6?'md':'lo'}" data-pz="${esc(z.id)}" cx="${x}" cy="${y}" r="5"></circle>`})}
  return h}
-function contOf(c){const x=CTN.get(c);if(!x||x[3]==null)return null;const la=x[3],lo=x[4];
- if(['Malta','Chipre'].includes(c))return'Europa';
+function contOf(c){const x=CTN.get(c);if(!x||x[3]==null)return null;if(['Malta','Chipre'].includes(c))return'Europa';return contLL(x[3],x[4])}
+function contLL(la,lo){
  if(lo<-26)return la>12?'América do Norte':la>-60?'América do Sul':'Antártida';
  if(la<37.5&&lo>-26&&lo<52&&!(lo>34&&la>12))return'África';
  if(lo<60&&la>35)return'Europa';
@@ -4360,7 +4422,7 @@ function dmFocus(c){const el=[...document.querySelectorAll('#dmap [data-c]')].fi
  svg.addEventListener('pointerdown',e=>{ptrs.set(e.pointerId,[e.clientX,e.clientY]);moved=0;st0={vb:DVB.slice(),p:[...ptrs.values()].map(a=>a.slice())}});
  svg.addEventListener('pointermove',e=>{
   if(!ptrs.has(e.pointerId)){dmHover(e);return}ptrs.set(e.pointerId,[e.clientX,e.clientY]);const r=svg.getBoundingClientRect(),P_=[...ptrs.values()];
-  if(P_.length===1&&st0.p.length===1){const dx=P_[0][0]-st0.p[0][0],dy=P_[0][1]-st0.p[0][1];if(!moved&&Math.abs(dx)+Math.abs(dy)>4){moved=1;try{svg.setPointerCapture(e.pointerId)}catch(x){}svg.classList.add('drag');$('#dmtip').hidden=true}if(moved)dmSet([st0.vb[0]-dx/r.width*st0.vb[2],st0.vb[1]-dy/r.height*st0.vb[3],st0.vb[2],st0.vb[3]])}
+  if(P_.length===1&&st0.p.length===1){const dx=P_[0][0]-st0.p[0][0],dy=P_[0][1]-st0.p[0][1];if(!moved&&Math.abs(dx)+Math.abs(dy)>9){moved=1;try{svg.setPointerCapture(e.pointerId)}catch(x){}svg.classList.add('drag');$('#dmtip').hidden=true}if(moved)dmSet([st0.vb[0]-dx/r.width*st0.vb[2],st0.vb[1]-dy/r.height*st0.vb[3],st0.vb[2],st0.vb[3]])}
   else if(P_.length===2){if(st0.p.length!==2)st0={vb:DVB.slice(),p:P_.map(a=>a.slice())};moved=1;const d0=Math.hypot(st0.p[0][0]-st0.p[1][0],st0.p[0][1]-st0.p[1][1]),d1=Math.hypot(P_[0][0]-P_[1][0],P_[0][1]-P_[1][1]);
    const f=d1/d0,mx=(st0.p[0][0]+st0.p[1][0])/2,my=(st0.p[0][1]+st0.p[1][1])/2,px=st0.vb[0]+(mx-r.left)/r.width*st0.vb[2],py=st0.vb[1]+(my-r.top)/r.height*st0.vb[3],w=st0.vb[2]/f,h=st0.vb[3]/f;
    const nx=(P_[0][0]+P_[1][0])/2,ny=(P_[0][1]+P_[1][1])/2;dmSet([px-(nx-r.left)/r.width*w,py-(ny-r.top)/r.height*h,w,h])}});
@@ -4610,7 +4672,7 @@ function dxToca(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return;let pin=nu
  svg.addEventListener('pointermove',e=>{if(!P_.has(e.pointerId)||!g)return;const o=P_.get(e.pointerId);P_.set(e.pointerId,[e.clientX,e.clientY]);
   if(P_.size===1){g.mv+=Math.abs(e.clientX-o[0])+Math.abs(e.clientY-o[1]);const[ax,ay]=dxPt(o[0],o[1]),[bx,by]=dxPt(e.clientX,e.clientY);dxVbSet([DX.vb[0]-(bx-ax),DX.vb[1]-(by-ay),DX.vb[2],DX.vb[3]])}
   else if(P_.size===2){const[a,b]=[...P_.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);g.mv+=99;if(g.d)dxZoom(g.d/d,(a[0]+b[0])/2,(a[1]+b[1])/2);g.d=d}});
- const fim=e=>{if(!P_.has(e.pointerId))return;P_.delete(e.pointerId);if(g&&!P_.size&&g.mv<8&&performance.now()-g.t<450)dxToca(e.clientX,e.clientY);if(!P_.size)g=null;else if(g)g.d=0};
+ const fim=e=>{if(!P_.has(e.pointerId))return;P_.delete(e.pointerId);if(g&&!P_.size&&g.mv<16&&performance.now()-g.t<550)dxToca(e.clientX,e.clientY);if(!P_.size)g=null;else if(g)g.d=0};
  svg.addEventListener('pointerup',fim);svg.addEventListener('pointercancel',fim);
  svg.addEventListener('wheel',e=>{if(DX.play)return;e.preventDefault();DX.cam++;dxZoom(Math.exp(e.deltaY*.0015),e.clientX,e.clientY)},{passive:false});
  box.querySelector('[data-dxmundo]').addEventListener('click',e=>{e.stopPropagation();if(DXS)dPopClose();DX.run++;const all=[DX.O,...dxQQ('.dxpin').map(c=>[+c.getAttribute('cx'),+c.getAttribute('cy')])];DX.cam++;dxCam([[60,70],[900,440]],800)})})();
@@ -4867,9 +4929,24 @@ function vgNew(pre){const w=win(st.w),s=stats(w.v[vi(w)]);
 function vgOk(){const q=VG.q;if(VG.step===0){if(q.modo==='datas'){if(!q.a||!q.b)return'Escolham a ida e a volta, ou toquem numa ponte.';if(q.b<q.a)return'A volta está antes da ida.';if(vgN(q)>60)return'Até 60 dias por viagem.'}else{if(!q.meses.length)return'Escolham pelo menos um mês.';if(!(+q.dias>=2))return'Quantos dias? Pelo menos 2.'}}
  if(VG.step===1&&!q.surp&&!q.paises.length)return'Escolham um país ou toquem em "Me surpreenda".';return''}
 var VG_STEPS=['Quando','Para onde','Estilo','Já conhecem'];
+// datas da viagem: calendário (toque na ida e na volta) e botões de um dia antes/depois em cada ponta
+function vgDatas(q){const a=q.a?P(q.a):null,b=q.b?P(q.b):null;if(!VG.calM){const r=a||new Date();VG.calM=new Date(r.getFullYear(),r.getMonth(),1)}
+ const PT={};WIN.forEach(w=>{if(w.free)return;const t=stats(w.v[vi(w)]);days(key(t.a),key(t.b)).forEach(d=>{PT[key(d)]=PT[key(d)]||w})});
+ const mes=M0=>{const y=M0.getFullYear(),m=M0.getMonth(),n=new Date(y,m+1,0).getDate(),p0=(new Date(y,m,1).getDay()+6)%7;let h='';for(let i=0;i<p0;i++)h+='<i></i>';
+  for(let d=1;d<=n;d++){const D_=new Date(y,m,d),k=key(D_),dw=D_.getDay(),inS=q.a&&q.b&&k>=q.a&&k<=q.b,c=['d'];if(PT[k]&&!inS)c.push('pt');if(inS)c.push('sel');if(inS&&k===q.a)c.push('ini');if(inS&&k===q.b)c.push('fim');if(HS.has(k))c.push('fer');if(dw%6===0)c.push('fds');if(VG.pk===k)c.push('pick');
+   if(PT[k]&&!inS){const pv=PT[key(new Date(y,m,d-1))],nx=PT[key(new Date(y,m,d+1))];if(pv!==PT[k]||dw===1)c.push('cpa');if(nx!==PT[k]||dw===0)c.push('cpb')}
+   h+=`<button type="button" class="${c.join(' ')}" data-vgcd="${k}"${PT[k]?` title="${esc(PT[k].n)}"`:''}>${d}</button>`}
+  return`<div class="vgmo"><b class="vgmn">${(x=>x[0].toUpperCase()+x.slice(1))(M0.toLocaleDateString('pt-BR',{month:'long'}))} ${M0.getFullYear()}</b><div class="calw">${['S','T','Q','Q','S','S','D'].map(x=>`<span>${x}</span>`).join('')}</div><div class="calg">${h}</div></div>`};
+ const M=VG.calM,M2=new Date(M.getFullYear(),M.getMonth()+1,1);let sum='';
+ if(a&&b&&b>=a){const t=stats(['',q.a,q.b]),liv=t.off-t.vac;sum=`<b>${t.off} ${t.off===1?'dia':'dias'}</b> · ${t.vac?`${t.vac} ${t.vac===1?'dia':'dias'} de férias`:'sem gastar férias'}${liv&&t.vac?` · ${liv} de fim de semana e feriado`:''}`}
+ else if(VG.pk)sum='Agora toquem no dia da volta.';else sum='Toquem no dia da ida e depois no da volta.';
+ const pe=(k,l)=>`<div class="vgpe"><span>${l}</span><button type="button" data-vgsh="${k}:-1" aria-label="${l}: um dia antes"${q[k]?'':' disabled'}>‹</button><b>${q[k]?fmt(P(q[k])):'—'}</b><button type="button" data-vgsh="${k}:1" aria-label="${l}: um dia depois"${q[k]?'':' disabled'}>›</button></div>`;
+ return`<div class="vgdx">${pe('a','Ida')}${pe('b','Volta')}</div><p class="vgdsum" aria-live="polite">${sum}</p>
+  <div class="vgcal"><div class="vgcn"><button type="button" data-vgcm="-1" aria-label="Mês anterior">‹</button><button type="button" data-vgcm="1" aria-label="Próximo mês">›</button></div><div class="vgcms">${mes(M)}${mes(M2)}</div>
+  <p class="vgleg"><i class="l1"></i>pontes <i class="l2"></i>feriado <i class="l3"></i>sua viagem</p></div>`}
 function vgW(){const q=VG.q,s=VG.step,body=[];
  if(s===0){body.push(`<div class="vgor vgor0">Saindo de<button type="button" id="vgo">${esc(origRec(q.orig||st.orig).nome)} ▾</button><small>troque se essa viagem sai de outra cidade</small></div><h3>Quando vocês querem ir?</h3><div class="vgseg" role="group"><button type="button" data-vgset="modo:datas" aria-pressed="${q.modo==='datas'}">Datas certas</button><button type="button" data-vgset="modo:flex" aria-pressed="${q.modo==='flex'}">Sou flexível</button></div>`);
-  if(q.modo==='datas'){body.push(`<div class="vgdt"><label>Ida<input type="date" id="vga" value="${esc(q.a)}"></label><label>Volta<input type="date" id="vgb" value="${esc(q.b)}"></label></div>${q.a&&q.b&&q.b>=q.a?`<p class="vgh">${vgN(q)} dias</p>`:''}<p class="vgh">Ou uma ponte de ${Y}:</p><div class="vgch">${WIN.filter(w=>!w.free).map(w=>{const v=w.v[vi(w)],on=q.a===v[1]&&q.b===v[2];return`<button type="button" data-vgw="${w.id}" aria-pressed="${on}"><b>${esc(w.n)}</b><small>${fmt(P(v[1]))} → ${fmt(P(v[2]))}</small></button>`}).join('')}</div>`)}
+  if(q.modo==='datas'){body.push(vgDatas(q)+`<p class="vgh">Partir de uma ponte de ${Y} (depois dá para esticar):</p><div class="vgch">${WIN.filter(w=>!w.free).map(w=>{const v=w.v[vi(w)],on=q.a===v[1]&&q.b===v[2];return`<button type="button" data-vgw="${w.id}" aria-pressed="${on}"><b>${esc(w.n)}</b><small>${fmt(P(v[1]))} → ${fmt(P(v[2]))}</small></button>`}).join('')}</div>`)}
   else body.push(`<p class="vgh">Em que mês? Pode escolher mais de um.</p><div class="vgch vgm">${MES.map((m,i)=>`<button type="button" data-vgm="${i}" aria-pressed="${q.meses.includes(i)}">${m}</button>`).join('')}</div><p class="vgh">Quantos dias?</p><div class="vgch vgm">${[3,4,5,7,10,14,21].map(n=>`<button type="button" data-vgset="dias:${n}" aria-pressed="${+q.dias===n}">${n}</button>`).join('')}<label class="vgnum">outro<input type="number" id="vgn" min="2" max="60" value="${esc(q.dias)}"></label></div>`)}
  if(s===1){body.push(`<h3>Para onde?</h3><div class="vgpa"><input id="vgp" list="vgcl" placeholder="Digite um país (Itália, Japão…)" autocomplete="off"><datalist id="vgcl">${vgCountries().map(c=>`<option value="${esc(c)}">`).join('')}</datalist></div>
   <div class="vgch">${q.paises.map(c=>`<button type="button" class="vgpc" data-vgpx="${esc(c)}" aria-pressed="true">${esc(c)} ✕</button>`).join('')}<button type="button" data-vgset="surp:${q.surp?0:1}" aria-pressed="${!!q.surp}">✨ Me surpreenda</button></div>
@@ -4895,6 +4972,11 @@ function vgFinish(){const q=VG.q;const dia=new Set((st.trips||[]).map(t=>t.d).fi
  let v=VG.id&&vgGet(VG.id);v=v?JSON.parse(JSON.stringify(v)):{id:tid(),stops:[]};v.q=JSON.parse(JSON.stringify(q));v.skip=[];v.skipC=[];
  if(!VG.id)v.stops=[];vgGen(v);if(!v.nomeU)v.nome=vgName(v);vgSave(v);VG=null;$('#vgd').close();VGC=v.id;VGALT=null;VGADD=false;go('viagens');vgTab()}
 document.addEventListener('click',e=>{const ob=e.target.closest('#vgo');if(ob&&VG){oPick(ob,VG.q.orig||st.orig||'BCN',v=>{VG.q.orig=v;st.vgOrig=v;save();vgW()});return}});
+function vgWk(){const b=$('#vgds .vgbd'),y=b?b.scrollTop:0;vgW();const b2=$('#vgds .vgbd');if(b2)b2.scrollTop=y}// repinta sem pular para o topo
+document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgcd],#vgds [data-vgsh],#vgds [data-vgcm]');if(!t||!VG)return;const q=VG.q,ds=t.dataset;
+ if(ds.vgcm){const M=VG.calM;VG.calM=new Date(M.getFullYear(),M.getMonth()+(+ds.vgcm),1);vgWk();return}
+ if(ds.vgsh){const[k,d]=ds.vgsh.split(':');if(!q[k])return;const x=P(q[k]);x.setDate(x.getDate()+(+d));q[k]=key(x);if(k==='a'&&q.b&&q.a>q.b)q.b=q.a;if(k==='b'&&q.a&&q.b<q.a)q.a=q.b;VG.pk=null;vgWk();return}
+ const k=ds.vgcd;if(!VG.pk){VG.pk=k;q.a=k;q.b=''}else{if(k<VG.pk){q.a=k;q.b=VG.pk}else{q.a=VG.pk;q.b=k}VG.pk=null}vgWk()});
 document.addEventListener('click',e=>{const t=e.target.closest('[data-vgnew],[data-vgclose],[data-vgprev],[data-vgnext],[data-vgset],[data-vgw],[data-vgm],[data-vgpx],[data-vgk]');if(!t)return;
  if(t.dataset.vgnew!==undefined){e.preventDefault();const pre=t.dataset.vgnew||null;if(!pre&&USER&&FB&&GROUPS.length>1&&!t.closest('#vgds'))return vgQual();vgNew(pre);return}
  if(!VG){return}
@@ -4903,7 +4985,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-vgnew],[da
  if(ds.vgprev!==undefined){VG.step=Math.max(0,VG.step-1);vgW();return}
  if(ds.vgnext!==undefined){const m=vgOk();if(m){$('#vger').textContent=m;return}if(VG.step===3){vgFinish();return}VG.step++;if(VG.step===3&&q.surp){vgFinish();return}vgW();$('#vgds .vgbd').scrollTop=0;return}
  if(ds.vgset){const[k,x]=ds.vgset.split(':');q[k]=k==='dias'?+x:k==='surp'?!!+x:x;vgW();return}
- if(ds.vgw){const w=win(ds.vgw),v=w.v[vi(w)];q.a=v[1];q.b=v[2];vgW();return}
+ if(ds.vgw){const w=win(ds.vgw),v=w.v[vi(w)];q.a=v[1];q.b=v[2];VG.pk=null;VG.calM=new Date(P(v[1]).getFullYear(),P(v[1]).getMonth(),1);vgWk();return}
  if(ds.vgm){const m=+ds.vgm;q.meses=q.meses.includes(m)?q.meses.filter(x=>x!==m):q.meses.concat(m).sort((a,b)=>a-b);vgW();return}
  if(ds.vgpx){q.paises=q.paises.filter(c=>c!==ds.vgpx);vgW();return}
  if(ds.vgk){const n=ds.vgk,K=new Set(st.known||[]),on=t.getAttribute('aria-pressed')==='true';if(on)K.delete(n);else K.add(n);st.known=[...K];save();t.setAttribute('aria-pressed',String(!on));return}
@@ -5286,11 +5368,31 @@ function exFiltro(k){if(k==='raio')return exRaio(exQ('.exraio').dataset.k!=='rai
  if(k==='estilo')return exFolha('estilo',`<b>Que tipo de viagem?</b><small>As ideias e o mapa seguem o estilo.</small><div class="exgr">`+exOpts(VIBES.map(([v,l])=>[v,`${EXVI[v]||''} ${esc(l)}`]),st.vibe||'tudo','data-exvv')+'</div>');
  if(k==='preco')return exFolha('preco',`<b>💶 Quanto no voo?</b><small>Por pessoa, ida e volta, estimado.</small><div class="exgr">`+exOpts([['','qualquer'],['100','até €100'],['200','até €200'],['400','até €400'],['800','até €800']],st.fp||'','data-expv')+'</div>')}
 // a folha da ponte (datas) abre à esquerda, sob os filtros, no desktop; no celular segue subindo de baixo
-function exPonAbre(){const sh=exQ('.expsheet');sh.hidden=false;EX.calM=null;EX.pick=null;exCal();if(innerWidth>=760){const box=document.getElementById('exh').getBoundingClientRect(),b=exQ('.exflt').getBoundingClientRect(),top=b.bottom-box.top+8;
+function exPonAbre(){const sh=exQ('.expsheet');sh.hidden=false;EX.calM=null;EX.pick=null;EX.qm=null;EX.fx=null;EX.qpScr=0;exCal();if(innerWidth>=760){const box=document.getElementById('exh').getBoundingClientRect(),b=exQ('.exflt').getBoundingClientRect(),top=b.bottom-box.top+8;
  sh.style.top=top/UIZ+'px';sh.style.maxHeight=Math.max(220,box.height-top-16)/UIZ+'px'}else{sh.style.top='';sh.style.maxHeight=''}try{brCenter()}catch(e){}}
 // calendário da folha "Quando?": um mês por vez; pontes em faixa suave, o período escolhido em cor forte.
 // Tocar no calendário escolhe ida e volta (qualquer dia, até dentro de uma ponte); as pontes do mês ficam na lista logo abaixo.
-function exCal(){const el=exQ('.excal');if(!el)return;const fw=dW(),sv=fw.free?fw.v[0]:fw.v[vi(fw)],S=stats(sv),k0=key(S.a),k1=key(S.b);
+function exCal(){const sh=exQ('.expsheet');if(!sh)return;const fw=dW();if(!EX.qm)EX.qm=fw.flex?'flex':fw.free?'datas':'pontes';const q=EX.qm;
+ sh.querySelectorAll('[data-exqm]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.exqm===q));
+ exQ('.exqp').hidden=q!=='pontes';exQ('.exqd').hidden=exQ('.excal').hidden=q!=='datas';exQ('.exqf').hidden=q!=='flex';exQ('.expbody').hidden=q!=='pontes'||!!fw.free;
+ if(q==='pontes'){const hoje=new Date();let mm=-1;exQ('.exqp').innerHTML='<div class="calp exqpl">'+WIN.filter(w=>!w.free).map(w=>{const t=stats(w.v[vi(w)]),h=t.a.getMonth()!==mm?`<em>${MESL[t.a.getMonth()]}</em>`:'';mm=t.a.getMonth();
+   return h+`<button type="button" data-calw="${w.id}" aria-pressed="${!fw.free&&w.id===st.w}"${t.b<hoje?' class="ps"':''}><span>${esc(w.n)}</span><small>${fmt(t.a)} → ${fmt(t.b)} · ${t.off} dias · ${t.vac?t.vac+' de férias':'sem férias'}</small></button>`}).join('')+'</div>';
+  const on=exQ('.exqp [aria-pressed=true]');if(on&&!EX.qpScr){EX.qpScr=1;setTimeout(()=>{try{on.scrollIntoView({block:'nearest'})}catch(e){}},30)}return}
+ if(q==='flex'){const fx=EX.fx||(EX.fx=fw.flex?{...fw.flex}:{n:7,m:Math.max(new Date().getFullYear()<Y?0:new Date().getMonth()+1,0)%12});const J=fxJanelas(fx.m,fx.n),S=stats(fw.v[0]);const hoje=new Date();
+  exQ('.exqf').innerHTML=`<p class="exqh">Quanto tempo?</p><div class="exqc">${FXD.map(([n,l])=>`<button type="button" data-exfn="${n}" aria-pressed="${fx.n===n}">${l}<small>${n} dias</small></button>`).join('')}</div>
+  <p class="exqh">Em que mês?</p><div class="exqc exqmes">${MESL.map((l,i)=>`<button type="button" data-exfm="${i}" aria-pressed="${fx.m===i}"${new Date(Y,i+1,0)<hoje?' disabled':''}>${MES[i]}</button>`).join('')}</div>
+  <p class="exqh">Melhores datas em ${MESL[fx.m]} <span>(as que gastam menos férias)</span></p><div class="exqj">${J.length?J.map(j=>{const t=stats(['',j.a,j.b]),on=fw.flex&&fw.free&&key(S.a)===j.a&&key(S.b)===j.b;return`<button type="button" data-exfj="${j.a}|${j.b}" aria-pressed="${!!on}"><b>${fmt(t.a)} → ${fmt(t.b)}</b><small>${t.vac?t.vac+(t.vac>1?' dias':' dia')+' de férias':'sem gastar férias'}</small></button>`}).join(''):'<p class="calx mut">Esse mês já passou.</p>'}</div>
+  <p class="calx mut">As ideias do mapa mudam na hora. Se quiserem ajustar um dia, é na aba Datas.</p>`;return}
+ const S0=stats(fw.free?fw.v[0]:fw.v[vi(fw)]);exQ('.exqd').innerHTML=`<div class="exqpe"><div><small>Ida</small><span><button type="button" data-exsh="a:-1" aria-label="Ida um dia antes">−</button><b>${fmt(S0.a)}</b><button type="button" data-exsh="a:1" aria-label="Ida um dia depois">+</button></span></div><div><small>Volta</small><span><button type="button" data-exsh="b:-1" aria-label="Volta um dia antes">−</button><b>${fmt(S0.b)}</b><button type="button" data-exsh="b:1" aria-label="Volta um dia depois">+</button></span></div></div>`;
+ exCalGrid()}
+function exSetDatas(a,b){if(a>b)[a,b]=[b,a];EX.pick=null;
+ for(const x of WIN){const i=x.v.findIndex(v=>{const t=stats(v);return key(t.a)===a&&key(t.b)===b});if(i>=0){if(DFREE){DFREE.on=0;freeSave()}st.w=x.id;st.sel=null;st.v[x.id]=i;DSHOW=24;save();render();return exCal()}}
+ DFREE=Object.assign(freeDef(),{a,b,on:1});freeSave();st.sel=null;DSHOW=24;render();exCal()}
+function exShift(sp){const[w,d]=sp.split(':'),fw=dW(),S=stats(fw.free?fw.v[0]:fw.v[vi(fw)]),A=new Date(S.a),B=new Date(S.b);(w==='a'?A:B).setDate((w==='a'?A:B).getDate()+(+d));
+ if(A>B){if(w==='a')B.setTime(A.getTime());else A.setTime(B.getTime())}EX.calM=new Date((w==='a'?A:B).getFullYear(),(w==='a'?A:B).getMonth(),1);exSetDatas(key(A),key(B))}
+function exFlexAplica(a,b){const fx=EX.fx;DFREE=Object.assign(freeDef(),{a,b,on:1,flex:{n:fx.n,m:fx.m}});freeSave();st.sel=null;DSHOW=24;render();exCal()}
+function exFlexEsc(){const J=fxJanelas(EX.fx.m,EX.fx.n);if(J.length){const j=J.slice().sort((x,y)=>x.vac-y.vac)[0];exFlexAplica(j.a,j.b)}else exCal()}
+function exCalGrid(){const el=exQ('.excal');if(!el)return;const fw=dW(),sv=fw.free?fw.v[0]:fw.v[vi(fw)],S=stats(sv),k0=key(S.a),k1=key(S.b);
  if(!EX.calM)EX.calM=new Date(S.a.getFullYear(),S.a.getMonth(),1);const M=EX.calM,y=M.getFullYear(),m=M.getMonth();
  const PT={};WIN.forEach(w=>{const t=stats(w.v[vi(w)]);days(key(t.a),key(t.b)).forEach(d=>{PT[key(d)]=PT[key(d)]||w})});
  const n=new Date(y,m+1,0).getDate(),pad0=(new Date(y,m,1).getDay()+6)%7,pk=EX.pick;let h='';for(let i=0;i<pad0;i++)h+='<i></i>';
@@ -5303,14 +5405,12 @@ function exCal(){const el=exQ('.excal');if(!el)return;const fw=dW(),sv=fw.free?f
  el.innerHTML=`<div class="calh"><button type="button" data-calm="-1"${okP?'':' disabled'} aria-label="Mês anterior">‹</button><b>${mes} ${y}</b><button type="button" data-calm="1"${okN?'':' disabled'} aria-label="Próximo mês">›</button></div>
  <div class="calw">${['S','T','Q','Q','S','S','D'].map(x=>`<span>${x}</span>`).join('')}</div><div class="calg">${h}</div>
  <p class="calx">${pk?`<b>Ida ${P(pk).getDate()} ${MES[P(pk).getMonth()]}</b> · agora toque na volta <button type="button" class="calcl" data-calclr>cancelar</button>`:`<b>${fw.free?'Suas datas':esc(fw.n)}</b> · ${fmt(S.a)} → ${fmt(S.b)} · ${S.off} ${S.off>1?'dias':'dia'} · ${S.vac} de férias`}</p>
- ${pk?'':'<p class="calx mut calhint">Toque na ida e depois na volta, ou escolha uma ponte:</p>'}
- ${doMes.length?`<div class="calp">${doMes.map(w=>{const t=stats(w.v[vi(w)]);return`<button type="button" data-calw="${w.id}" aria-pressed="${!fw.free&&w.id===st.w}"><span>${esc(w.n)}</span><small>${t.a.getDate()} ${MES[t.a.getMonth()]}–${t.b.getDate()} ${MES[t.b.getMonth()]} · ${t.off}d · ${t.vac} férias</small></button>`}).join('')}</div>`:'<p class="calx mut">Sem pontes neste mês.</p>'}`;
+ ${pk?'':'<p class="calx mut calhint">Toque na ida e depois na volta. Os dias em faixa clara são pontes.</p>'}
+ `;
  el.querySelector('.calg').onmouseover=e=>{if(!EX.pick)return;const b=e.target.closest('[data-cald]');if(!b)return;let a=EX.pick,z=b.dataset.cald;if(a>z)[a,z]=[z,a];el.querySelectorAll('[data-cald]').forEach(x=>{const k=x.dataset.cald;x.classList.toggle('prv',k>=a&&k<=z)})}}
-function exCalPonte(id){if(DFREE){DFREE.on=0;freeSave()}EX.pick=null;st.w=id;st.sel=null;DSHOW=24;save();render();exCal()}
+function exCalPonte(id){if(DFREE){DFREE.on=0;delete DFREE.flex;freeSave()}EX.pick=null;st.w=id;st.sel=null;DSHOW=24;save();render();exCal()}
 function exCalDia(k){if(!EX.pick){EX.pick=k;return exCal()}
- let a=EX.pick,b=k;if(a>b)[a,b]=[b,a];EX.pick=null;
- // se as datas batem exatamente com uma ponte, escolhe a ponte (com a versão certa)
- for(const x of WIN){const i=x.v.findIndex(v=>{const t=stats(v);return key(t.a)===a&&key(t.b)===b});if(i>=0){if(DFREE){DFREE.on=0;freeSave()}st.w=x.id;st.sel=null;st.v[x.id]=i;DSHOW=24;save();render();return exCal()}}DFREE=Object.assign(freeDef(),{a,b,on:1});freeSave();st.sel=null;DSHOW=24;render();exCal()}
+ exSetDatas(EX.pick,k)}
 function exRaioSet(v){st.fh=v;const d=$('#dfh');if(d)d.value=v;exFolha(0);save();render();try{renderExh()}catch(e){}}
 function exVibeSet(v){VMSG='';st.vibe=v;st.sel=null;exFolha(0);save();render();try{renderExh()}catch(e){}}
 function exPrecoSet(v){st.fp=v;const d=$('#dfp');if(d)d.value=v;exFolha(0);save();render();try{renderList()}catch(e){}try{renderExh()}catch(e){}}
@@ -5340,15 +5440,20 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
  svg.addEventListener('pointermove',e=>{if(!P.has(e.pointerId)||!g)return;const o=P.get(e.pointerId);P.set(e.pointerId,[e.clientX,e.clientY]);
   if(P.size===1){const dx=e.clientX-o[0],dy=e.clientY-o[1];g.mv+=Math.abs(dx)+Math.abs(dy);const[ax,ay]=exPt(o[0],o[1]),[bx,by]=exPt(e.clientX,e.clientY);exVbSet([EX.vb[0]-(bx-ax),EX.vb[1]-(by-ay),EX.vb[2],EX.vb[3]])}
   else if(P.size===2){const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);g.mv+=99;if(g.d)exZoom(g.d/d,(a[0]+b[0])/2,(a[1]+b[1])/2);g.d=d}});
- const fim=e=>{if(!P.has(e.pointerId))return;P.delete(e.pointerId);if(g&&!P.size&&g.mv<8&&performance.now()-g.t<400){const i=exNear(e.clientX,e.clientY);if(i>=0){exPaisFim();exToca(i)}else exPais(e.clientX,e.clientY)}if(!P.size)g=null;else if(g)g.d=0};
+ const fim=e=>{if(!P.has(e.pointerId))return;P.delete(e.pointerId);if(g&&!P.size&&g.mv<16&&performance.now()-g.t<550){const i=exNear(e.clientX,e.clientY);if(i>=0){exPaisFim();exToca(i)}else exPais(e.clientX,e.clientY)}if(!P.size)g=null;else if(g)g.d=0};
  svg.addEventListener('pointerup',fim);svg.addEventListener('pointercancel',fim);
  svg.addEventListener('wheel',e=>{e.preventDefault();EX.cam++;exZoom(Math.exp(e.deltaY*.0015),e.clientX,e.clientY)},{passive:false});
  const box=document.getElementById('exh');
  box.addEventListener('click',e=>{const t=e.target;let b;
-  if((b=t.closest('[data-exf]'))){exPaisFim();return exFiltro(b.dataset.exf)}
+  if((b=t.closest('[data-exf]'))){exPaisFim();if(EX.guia)exGuiaFim(false);return exFiltro(b.dataset.exf)}
   if((b=t.closest('[data-exrv]')))return exRaioSet(b.dataset.exrv);
   if((b=t.closest('[data-exvv]')))return exVibeSet(b.dataset.exvv);
   if((b=t.closest('[data-expv]')))return exPrecoSet(b.dataset.expv);
+  if((b=t.closest('[data-exqm]'))){EX.qm=b.dataset.exqm;EX.pick=null;EX.qpScr=0;if(EX.qm==='flex'&&!dW().flex){EX.fx=null;exCal();return exFlexEsc()}return exCal()}
+  if((b=t.closest('[data-exfn]'))){EX.fx.n=+b.dataset.exfn;return exFlexEsc()}
+  if((b=t.closest('[data-exfm]'))&&!b.disabled){EX.fx.m=+b.dataset.exfm;return exFlexEsc()}
+  if((b=t.closest('[data-exfj]'))){const[a,z]=b.dataset.exfj.split('|');return exFlexAplica(a,z)}
+  if((b=t.closest('[data-exsh]')))return exShift(b.dataset.exsh);
   if(!t.closest('.exraio'))exFolha(0);
   if(t.closest('.exmb')){EX.surpM=0;return exMundo(!EX.mundo)}
   if(t.closest('[data-exzoom]')){const r=svg.getBoundingClientRect();EX.cam++;exZoom(t.closest('[data-exzoom]').dataset.exzoom==='+'?.6:1.65,r.left+r.width/2,r.top+r.height/2);return}
