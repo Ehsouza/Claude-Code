@@ -1742,6 +1742,15 @@ html.trab,html.trab body{overflow:hidden}
 .exqj b{font-weight:600;font-size:.88rem}.exqj small{color:var(--mut);font-size:.76rem;white-space:nowrap}
 .exqj button[aria-pressed=true]{border-color:var(--forte,var(--acc));box-shadow:inset 0 0 0 1px var(--forte,var(--acc));background:var(--tint,var(--pan))}
 .expsheet{max-height:calc(100% - 8px);overflow:auto;overscroll-behavior:contain}
+.cvb{margin:10px 0 14px;padding:12px 14px;border:1px solid var(--bd);border-radius:14px}
+.cvb>b{display:block;font-size:.9rem;margin-bottom:8px}
+.cvps{display:flex;flex-wrap:wrap;gap:8px 16px}.cvps label{display:flex;flex-direction:column;gap:3px;font-size:.78rem;font-weight:600;color:var(--mut)}
+.cvps select{font:inherit;font-size:.9rem;color:var(--ink);max-width:260px;padding:6px 8px;border-radius:10px;border:1px solid var(--bd);background:var(--bg)}
+.cvh{font-size:.78rem;font-weight:700;margin:12px 0 6px}
+.cvseg{display:inline-flex;gap:4px;padding:3px;border-radius:999px;background:var(--pan);margin:6px 0 2px}
+.cvseg button{font:inherit;font-size:.82rem;font-weight:600;border:0;background:none;color:var(--mut);padding:8px 14px;border-radius:999px;cursor:pointer}
+.cvseg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.12)}
+.apso{margin:2px 0 0;font-size:.78rem;font-weight:600;color:var(--acc2,var(--acc))}
 /* celular: área de toque mínima ~44px sem mudar o desenho (a área extra é invisível) */
 @media (pointer:coarse){
  .brand>a,#osel,#ysel,.sync,.pcbtn,.dmz button,.gmais,.dxmais,.links a,#calsel,#wosel,.ml button,.stp .lnk,.exseg button,.exflt button,.exbt button:not(.exic),.dxctl button,.gseg button{position:relative;touch-action:manipulation}
@@ -1792,7 +1801,7 @@ html.trab,html.trab body{overflow:hidden}
 <section class="band top">
  <div class="wrap">
   <h1>Pontes de <span class="yr">2027</span> em <span class="calnm">Barcelona</span></h1>
-  <p class="calp"><label>Feriados de <select id="calsel" aria-label="Feriados de qual lugar"></select></label></p>
+  <p class="calp calp1"><label>Feriados de <select id="calsel" aria-label="Feriados de qual lugar"></select></label></p><div class="cvbox"></div>
   <p class="lede"><b>Ponte</b> = feriado colado no fim de semana, mais poucos dias de férias para emendar. <span id="ynote"></span>Os <span id="hcount">14</span> feriados de <span class="calnm">Barcelona</span> e quanto cada ponte custa em dias de férias. Toquem numa ponte para ver os detalhes e os destinos.</p>
   <div class="calbar vars" id="calv" role="group" aria-label="Como ver o calendário"><span class="lab">Calendário</span><button data-cv="ano">Ano todo</button><button data-cv="ponte">Só a ponte</button><button data-cv="off">Esconder</button></div>
   <div id="calw">
@@ -1989,7 +1998,7 @@ html.trab,html.trab body{overflow:hidden}
  <div class="wrap two">
   <div>
    <h2>Os feriados de <span class="yr">2027</span> em <span class="calnm">Barcelona</span></h2>
-   <div class="calf"><label>Lugar <select id="calsel2" aria-label="Feriados de qual lugar"></select></label><label class="calfac" hidden><input type="checkbox" id="calfac"> Contar pontos facultativos (Carnaval, Corpus Christi)</label>
+   <div class="cvbox"></div><div class="calf"><label class="calp1">Lugar <select id="calsel2" aria-label="Feriados de qual lugar"></select></label><label class="calfac" hidden><input type="checkbox" id="calfac"> Contar pontos facultativos (Carnaval, Corpus Christi)</label>
    <p class="note">A lista traz os feriados nacionais e os do estado ou da região. Feriados da sua cidade, acrescentem aqui: eles entram nas pontes e na conta de férias.</p>
    <form id="fxf" class="bf"><input type="date" id="fxa" aria-label="Data" required><input id="fxn" placeholder="Nome (ex.: São Sebastião)" aria-label="Nome do feriado" maxlength="60"><button>Adicionar feriado</button></form><div id="fxl"></div></div>
    <div class="scroll"><table class="stack" id="hol"><thead><tr><th>Data</th><th>Feriado</th><th>Tipo</th></tr></thead><tbody></tbody></table></div>
@@ -3177,8 +3186,18 @@ function normPlans(){if(!st.plans||typeof st.plans!=='object')st.plans={};if(!st
 // os outros vêm de feriados/<código>.json (gerado por feriados/build.py) e as pontes são calculadas (autoWin).
 const WIN0={2027:WIN27,2028:WIN28},HOL0={2027:HOL27,2028:HOL28},NX0={2027:YEARS[2027].nx,2028:YEARS[2028].nx};
 var FERC={},CALK='';
-function calCode(){const c=st.cal||'BCN';return c==='BCN'||FER_REG.some(r=>r[0]===c)?c:'BCN'}
-function calName(c){c=c||calCode();if(c==='BCN')return'Barcelona';const r=FER_REG.find(x=>x[0]===c);return r?r[1].replace(' (só nacionais)',''):c}
+// Cada pessoa tem o seu calendário (pessoas[i].cal; quem não escolheu usa st.cal, o do grupo). Fica dentro de "pessoas" para versões antigas do app não apagarem.
+// Quando são diferentes, a visão "Juntos" junta as pontes de todos e conta como férias os dias em que alguém trabalha; cada aparelho escolhe a visão (pontes_cvw).
+const calOk=c=>c==='BCN'||FER_REG.some(r=>r[0]===c)?c:'BCN';
+function calOf(pid){const p=PEOPLE().find(x=>x.id===pid);return calOk((p&&p.cal)||st.cal||'BCN')}
+function calCodes(){const a=[...new Set(PEOPLE().map(p=>calOf(p.id)))];return a.sort((x,y)=>(y==='BCN')-(x==='BCN'))}
+function calMix(){return calCodes().length>1}
+function cvw(){if(!calMix())return'';let v='';try{v=localStorage.getItem('pontes_cvw')||''}catch(e){}v=v||'juntos';return v==='juntos'||PEOPLE().some(p=>p.id===v)?v:'juntos'}
+function cvCodes(){const v=cvw();return!v?[calCodes()[0]]:v==='juntos'?calCodes():[calOf(v)]}
+function calWho(c){return PEOPLE().filter(p=>calOf(p.id)===c).map(p=>p.nome).join(' e ')}
+function meP(){const P_=PEOPLE();let id='';try{id=me||''}catch(e){}return P_.find(p=>p.id===id)||(P_.length===1?P_[0]:null)}
+function calCode(){return cvCodes()[0]}
+function calName(c){if(!c&&cvCodes().length>1)return cvCodes().map(x=>calName(x)).join(' + ');c=c||calCode();if(c==='BCN')return'Barcelona';const r=FER_REG.find(x=>x[0]===c);return r?r[1].replace(' (só nacionais)',''):c}
 function calLoad(c){if(FERC[c]||c==='BCN')return;try{const j=localStorage.getItem('pontes_fer:'+c);if(j){FERC[c]=JSON.parse(j);return}}catch(e){}
  if(calLoad[c])return;calLoad[c]=1;fetch('feriados/'+c+'.json').then(r=>r.ok?r.json():null).then(d=>{if(!d)return;FERC[c]=d;LS.set('pontes_fer:'+c,JSON.stringify(d));CALK='';yearData();applyYear();render()}).catch(()=>{calLoad[c]=0})}
 const isoF=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -3200,14 +3219,40 @@ function autoWin(hol,y,nx){const H=new Map();hol.forEach(h=>{if(!H.has(h[0]))H.s
    +(fl>=3?' '+fl+' dias seguidos sem gastar férias.':'')+(ponte?' Tirando '+ponte.vac+(ponte.vac>1?' dias':' dia')+' de férias, são '+ponte.len+' dias.':'');
   out.push({id:'f'+isoF(a0).slice(5).replace('-',''),n,d:ponte&&fl<4?v.findIndex(x=>x[0]==='Ponte'):0,v,t,auto:1})});
  return out}
-function calSync(){const c=calCode(),fx=Array.isArray(st.fx)?st.fx.filter(f=>f&&typeof f.a==='string'&&/^\d{4}-\d\d-\d\d$/.test(f.a)):[],k=c+'|'+(st.fac===0?0:1)+'|'+JSON.stringify(fx)+'|'+!!FERC[c];if(k===CALK)return;CALK=k;
- if(c!=='BCN')calLoad(c);const d=c==='BCN'?null:FERC[c];
- [2027,2028].forEach(y=>{const fxs=fx.filter(f=>f.a.startsWith(y+'-')).map(f=>{const n=String(f.n||'').replace(/[<>&"'`\\]/g,'').slice(0,60)||'Feriado';return[f.a,n,n,'fx']});let hol,win,nx;
-  if(!d){hol=HOL0[y].concat(fxs).sort((a,b)=>a[0]<b[0]?-1:1);nx=NX0[y];win=WIN0[y].slice();if(fxs.length){const fd=new Set(fxs.map(f=>f[0]));win=win.concat(autoWin(hol,y,nx).filter(w=>w.v.some(v=>[...fd].some(x=>x>=v[1]&&x<=v[2]))&&!win.some(o=>o.id===w.id)))}}
-  else{hol=(d[y]||[]).filter(h=>h[3]!=='fac'||st.fac!==0).concat(fxs).sort((a,b)=>a[0]<b[0]?-1:1);nx=(d[y+1]||[]).filter(h=>h[0].slice(5)<='01-07'&&(h[3]!=='fac'||st.fac!==0)).map(h=>[h[0],h[2]]);if(!nx.length)nx=[[(y+1)+'-01-01','Ano Novo']];
-   win=autoWin(hol,y,nx).concat(WIN0[y].filter(w=>w.rec))}
+function calBuild(c,y,fx){const d=c==='BCN'?null:FERC[c];const fxs=fx.filter(f=>f.a.startsWith(y+'-')).map(f=>{const n=String(f.n||'').replace(/[<>&"'`\\]/g,'').slice(0,60)||'Feriado';return[f.a,n,n,'fx']});let hol,win,nx;
+ if(!d){hol=HOL0[y].concat(fxs).sort((a,b)=>a[0]<b[0]?-1:1);nx=NX0[y];win=WIN0[y].slice();if(fxs.length){const fd=new Set(fxs.map(f=>f[0]));win=win.concat(autoWin(hol,y,nx).filter(w=>w.v.some(v=>[...fd].some(x=>x>=v[1]&&x<=v[2]))&&!win.some(o=>o.id===w.id)))}}
+ else{hol=(d[y]||[]).filter(h=>h[3]!=='fac'||st.fac!==0).concat(fxs).sort((a,b)=>a[0]<b[0]?-1:1);nx=(d[y+1]||[]).filter(h=>h[0].slice(5)<='01-07'&&(h[3]!=='fac'||st.fac!==0)).map(h=>[h[0],h[2]]);if(!nx.length)nx=[[(y+1)+'-01-01','Ano Novo']];
+  win=autoWin(hol,y,nx).concat(WIN0[y].filter(w=>w.rec))}
+ return{hol,win,nx}}
+function calSync(){const cs=cvCodes(),all=calCodes(),fx=Array.isArray(st.fx)?st.fx.filter(f=>f&&typeof f.a==='string'&&/^\d{4}-\d\d-\d\d$/.test(f.a)):[];
+ const pk=Object.keys(YEARS).map(y=>Object.entries((st.plans||{})[y]||{}).map(([k,q])=>k+(q&&q.a||'')+(q&&q.b||'')).join()).join('/');
+ const k=JSON.stringify([cs,all,st.fac===0?0:1,fx,all.map(c=>!!FERC[c]),pk,PEOPLE().map(p=>p.nome)]);if(k===CALK)return;CALK=k;
+ all.forEach(c=>{if(c!=='BCN')calLoad(c)});
+ [2027,2028].forEach(y=>{const B={};all.concat(cs).forEach(c=>{if(!B[c])B[c]=calBuild(c,y,fx)});
+  YEARS[y].offBy={};Object.keys(B).forEach(c=>{YEARS[y].offBy[c]=new Set(B[c].hol.map(h=>h[0]).concat(B[c].nx.map(x=>x[0])))});
+  let hol,win,nx;
+  if(cs.length===1){hol=B[cs[0]].hol;win=B[cs[0]].win.slice();nx=B[cs[0]].nx;YEARS[y].off=null}
+  else{const O=cs.map(c=>YEARS[y].offBy[c]);YEARS[y].off=new Set([...O[0]].filter(d=>O.every(o=>o.has(d))));
+   const H={};cs.forEach(c=>B[c].hol.forEach(h=>{const q=h[0]+'|'+h[1];(H[q]=H[q]||{h,c:[]}).c.push(c)}));
+   hol=Object.values(H).map(o=>o.c.length===cs.length?o.h:[o.h[0],o.h[1]+' · só '+o.c.map(calWho).join(' e '),o.h[2],o.h[3]]).sort((a,b)=>a[0]<b[0]?-1:1);
+   nx=B[cs[0]].nx.filter(x=>YEARS[y].off.has(x[0]));
+   win=[];cs.forEach(c=>B[c].win.forEach(w=>{if(w.rec){if(!win.some(x=>x.id===w.id))win.push(w);return}
+    const a=w.v[0][1],b=w.v[0][2],dup=win.find(x=>!x.rec&&x.cals&&x.v[0][1]<=b&&x.v[0][2]>=a);
+    if(dup){if(!dup.cals.includes(c))dup.cals.push(c);return}win.push(Object.assign({},w,{cals:[c]}))}));
+   win.forEach(w=>{if(w.cals&&w.cals.length<cs.length)w.so=w.cals.map(calWho).join(' e ')})}
+  // o que está no plano aparece sempre: ponte de outro calendário entra como viagem planejada, com as datas guardadas no plano
+  const pl=(st.plans||{})[y]||{};Object.keys(pl).forEach(id=>{const q=pl[id];if(!q||win.some(w=>w.id===id))return;
+   let w0=null;for(const c of all){if(c===cs[0]&&cs.length===1)continue;const x=(B[c]||calBuild(c,y,fx)).win.find(w=>w.id===id);if(x){w0=Object.assign({},x,{fora:calName(c)});break}}
+   if(!w0){const x=WIN0[y].find(w=>w.id===id);if(x)w0=Object.assign({},x,{fora:'Barcelona'})}
+   if(!w0&&q.a&&q.b)w0={id,n:q.n||q.d||'Viagem planejada',d:0,v:[[q.n||'Datas do plano',q.a,q.b]],t:'Viagem do plano.',fora:'outro calendário'};
+   if(w0){w0.plano=1;win.push(w0)}});
   win.sort((a,b)=>a.v[0][1]<b.v[0][1]?-1:1);YEARS[y].HOL=hol;YEARS[y].WIN=win;YEARS[y].nx=nx})}
-function yearData(){calSync();const Yd=YEARS[Y];HOL=Yd.HOL;WIN=Yd.WIN;HS=new Set(HOL.map(h=>h[0]).concat(Yd.nx.map(x=>x[0])));HN=Object.fromEntries(HOL.map(h=>[h[0],h[2]]).concat(Yd.nx));if(!WIN.some(w=>w.id===st.w))st.w=(WIN.find(w=>!w.rec)||WIN[0]).id}
+// datas guardadas no próprio plano (a, b, n), para ele nunca depender do calendário de feriados
+function planDatas(){Object.keys(YEARS).forEach(y=>{const pl=(st.plans||{})[y];if(!pl)return;Object.keys(pl).forEach(id=>{const q=pl[id],w=(YEARS[y].WIN||[]).find(x=>x.id===id);if(!q||!w||w.plano&&!w.fora)return;
+  const v=w.v[Math.min(q.v||0,w.v.length-1)];if(!v)return;if(q.a!==v[1]||q.b!==v[2]||q.n!==w.n){q.a=v[1];q.b=v[2];q.n=w.n}})})}
+// dias de férias de uma pessoa, pelo calendário dela
+function vacP(v,pid){const y=+String(v[1]).slice(0,4),O=YEARS[y]&&YEARS[y].offBy&&YEARS[y].offBy[calOf(pid)];if(!O)return stats(v).vac;return days(v[1],v[2]).filter(d=>d.getDay()%6!==0&&!O.has(key(d))).length}
+function yearData(){calSync();const Yd=YEARS[Y];HOL=Yd.HOL;WIN=Yd.WIN;HS=Yd.off?new Set(Yd.off):new Set(HOL.map(h=>h[0]).concat(Yd.nx.map(x=>x[0])));HN=Object.fromEntries(HOL.map(h=>[h[0],h[2]]).concat(Yd.nx));if(!WIN.some(w=>w.id===st.w))st.w=(WIN.find(w=>!w.rec)||WIN[0]).id}
 normPlans();yearData();
 // ===== pessoas do grupo: st.pessoas=[{id,nome,uid?}]. Quem: 'dois' = todo o grupo (nome antigo), um id = só essa pessoa, ou lista de ids.
 // O plano antigo usa os ids 'eu' (Edu) e 'kiara' (Chiara); quem entra depois ganha o próprio id.
@@ -3278,7 +3323,7 @@ function whoIds(w){return w==null||w==='dois'?PEOPLE().map(p=>p.id):Array.isArra
 function whoTxt(w){return w==null||w==='dois'?TODOS():Array.isArray(w)?w.map(pname).join(' e '):pname(w)}
 function whoOpts(sel){return[['dois',TodosC()],...(NP()>1?PEOPLE().map(p=>[p.id,'só '+p.nome]):[])].map(([v,l])=>`<option value="${esc(v)}"${sel===v?' selected':''}>${esc(l)}</option>`).join('')}
 let syncPush=null;
-const save=()=>{try{localStorage.setItem('pontes2027',JSON.stringify(st))}catch(e){}if(syncPush)syncPush()};
+const save=()=>{try{planDatas()}catch(e){}try{localStorage.setItem('pontes2027',JSON.stringify(st))}catch(e){}if(syncPush)syncPush()};
 const win=id=>WIN.find(w=>w.id===id)||WIN[1];
 // ilhas e regiões que são destinos por si só: conhecer o país não conta como conhecer a ilha (e vice-versa)
 const ILHA={"Mallorca":"Espanha","Menorca":"Espanha","Ibiza":"Espanha","Formentera":"Espanha","Tenerife":"Espanha","Gran Canária":"Espanha","Lanzarote":"Espanha","Fuerteventura":"Espanha","Madeira":"Portugal","Açores":"Portugal","Sicília":"Itália","Sardenha":"Itália","Córsega":"França","Creta":"Grécia","Santorini":"Grécia","Rodes":"Grécia","Corfu":"Grécia","Lofoten":"Noruega","Svalbard":"Noruega","Djerba":"Tunísia","Ilhas Kerkennah":"Tunísia","Zanzibar":"Tanzânia","Ilha do Sal":"Cabo Verde","Bali":"Indonésia","Phuket e ilhas":"Tailândia","Palawan":"Filipinas","Havaí":"Estados Unidos","Galápagos":"Equador","Fernando de Noronha":"Brasil","Naxos":"Grécia","Milos":"Grécia"};
@@ -3877,7 +3922,7 @@ function planExtras(rows,P2){const over=Math.max(...P2.map(p=>p.used-p.b));let f
 document.addEventListener('click',e=>{const f=e.target.closest('[data-pfx]');if(f){const[w,i]=f.dataset.pfx.split(':');st.plan[w].v=+i;save();render();return}const p=e.target.closest('[data-pfree]');if(p){st.w=p.dataset.pfree;st.sel=null;save();render();go('destinos')}});
 function renderPlan(){
  const rows=planRows(),off=rows.reduce((t,r)=>t+r.s.off,0);
- const P2=PEOPLE().map(p=>{const k=p.id,used=rows.filter(r=>counts(r,k)).reduce((t,r)=>t+r.s.vac,0),b=budOf(k);return{k,n:p.nome,used,b}});
+ const P2=PEOPLE().map(p=>{const k=p.id,used=rows.filter(r=>counts(r,k)).reduce((t,r)=>t+vacP(r.v,k),0),b=budOf(k);return{k,n:p.nome,used,b}});
  const bx=$('#buds');if(!bx.contains(document.activeElement)||bx.children.length!==P2.length)bx.innerHTML=P2.map(p=>`<div class="bp"><label>${esc(p.n)}${p.k===me&&NP()>1?' <small class="note">(você)</small>':''} <input type="number" min="0" max="60" inputmode="numeric" data-bud="${esc(p.k)}" value="${p.b}" aria-label="Dias de férias de ${esc(p.n)}"></label><div class="meter"><i></i></div><div class="bud-t"></div></div>`).join('');
  P2.forEach((p,i)=>{const el=bx.children[i];if(!el)return;const mt=el.querySelector('.meter');mt.classList.toggle('over',p.used>p.b);mt.firstElementChild.style.width=(p.b?Math.min(100,p.used/p.b*100):0)+'%';
   el.querySelector('.bud-t').textContent=p.used>p.b?`${p.used} de ${p.b} dias: passou ${p.used-p.b}`:`${p.used} de ${p.b} dias usados, sobram ${p.b-p.used}`});
@@ -4017,10 +4062,10 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;let
   ...(st.ex||[]).map((x,i)=>exGrupo(x)?{tr:1,key:'ex'+i,n:x.t,a:P(x.a),b:P(x.b),ph:dest(x.t)?x.t:null,dst:x.t,at:'data-apgoto="plano"',k:'🗓️ Férias marcadas',sub:'Férias marcadas'}:null).filter(Boolean),
   ...(multiG()?vgAll().filter(x=>x.fora&&x.k!=='feita'&&x.a&&x.b).map((x,i)=>({tr:1,key:'og'+i,n:x.t,a:P(x.a),b:P(x.b),ph:dest(x.t)?x.t:null,dst:x.t,at:`data-vggo="${esc(x.g+'|'+x.k+'|'+x.ref)}"`,k:'👥 '+esc(x.gn),sub:(VGK[x.k]||'').replace(/^\S+ /,'')+' · '+x.gn})):[])]
   .filter(x=>x.a&&x.b&&!isNaN(x.a)&&x.a.getFullYear()===Y).map(x=>Object.assign(x,{s:{a:x.a,b:x.b},past:x.b<t0,dias:Math.round((x.b-x.a)/864e5)+1}));
- const rows=planRows(),P2=PEOPLE().map(p=>({n:p.nome,used:rows.filter(r=>counts(r,p.id)).reduce((t,r)=>t+r.s.vac,0),b:budOf(p.id)}));
+ const rows=planRows(),P2=PEOPLE().map(p=>({n:p.nome,used:rows.filter(r=>counts(r,p.id)).reduce((t,r)=>t+vacP(r.v,p.id),0),b:budOf(p.id)}));
  const itT=it.concat(tr,evV).sort((a,b)=>a.s.a-b.s.a),fu=itT.filter(x=>!x.past),pa=itT.filter(x=>x.past),fuP=fu.filter(x=>!x.tr&&!x.ev&&!x.sp),fuT=fu.filter(x=>x.tr).length,nPl=fu.filter(x=>x.pl).length,nx=rows.find(r=>r.s.a>=t0&&(r.ex==null||exGrupo(st.ex[r.ex]))),dd=nx?Math.round((nx.s.a-t0)/864e5):0;
  const lugar=calName(),hr=new Date().getHours(),eu=(PEOPLE().find(q=>q.id===me)||(NP()===1?PEOPLE()[0]:null)),nome=eu&&eu.nome&&eu.nome!=='Eu'?eu.nome:'',sau=(hr<5?'Boa noite':hr<12?'Bom dia':hr<19?'Boa tarde':'Boa noite')+(nome?', '+esc(nome):'')+' 👋';
- let h=`<header class="anh"><p class="angr">${sau}</p><h1 class="anhy"><span class="any">${Y}</span><span class="anc">Pontes e viagens saindo de ${esc(lugar)}</span></h1>
+ let h=`<header class="anh"><p class="angr">${sau}</p><h1 class="anhy"><span class="any">${Y}</span><span class="anc">${cvw()==='juntos'?'Pontes dos dois calendários: '+esc(calCodes().map(c=>calWho(c)+' em '+calName(c)).join(' · ')):'Pontes e viagens saindo de '+esc(lugar)}</span></h1>${cvSeg()}
  <p class="ans"><b>${fuP.length} ${fuP.length===1?'ponte':'pontes'}</b> pela frente, <b>${nPl} com destino</b>${fuT?`, e <b>${fuT} ${fuT===1?'viagem':'viagens'}</b> fora das pontes`:''}. ${P2.map(p=>`${NP()>1?esc(p.n)+': ':''}${p.used} de ${p.b} dias de férias no plano`).join(' · ')}.</p>
  <div class="anr"><div class="anrm" aria-hidden="true">${MES.map(m=>`<span>${m}</span>`).join('')}</div><div class="anrt">${it.filter(x=>!x.sp).map(x=>`<button type="button" class="anrs${x.pl?' pl':''}${x.w.rec?' rc':''}${x.past?' ps':''}" style="left:${pc(x.s.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.s.b+864e5))-pc(x.s.a)).toFixed(2)}%" data-apgo="${x.w.id}" aria-label="${esc(x.w.n)}, ${fmt(x.s.a)}"></button>`).join('')}${tr.map(x=>`<button type="button" class="anrs pl tr${x.past?' ps':''}" style="left:${pc(x.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.b+864e5))-pc(x.a)).toFixed(2)}%" data-apgo="${x.key}" aria-label="${esc(x.n)}, ${fmt(x.a)}"></button>`).join('')}${t0>=yA&&t0<yB?`<i class="anrn" style="left:${pc(t0).toFixed(2)}%"></i>`:''}</div>
  <p class="anrl"><span><i class="pl"></i>com destino</span><span><i></i>ponte livre</span><span><i class="rc"></i>data especial</span>${t0>=yA&&t0<yB?'<span><i class="nw"></i>hoje</span>':''}</p></div></header>`;
@@ -4041,7 +4086,7 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;let
  const row=x=>{if(x.tr)return trow(x);if(x.ev)return erow(x);const sg=!x.pl&&!x.past?apRank(x.w,x.v).out.slice(0,3):[];
   return`<article class="apr${x.pl?' pl':''}${x.past?' ps':''}${x.w.rec?' rc':''}${x.sp?' sp':''}" id="ap-${x.w.id}" data-apw="${x.w.id}" tabindex="0" role="button" aria-label="${esc(x.w.n)}: abrir a ponte">
   <div class="apd"><b>${x.s.a.getDate()}</b><span>${MES[x.s.a.getMonth()]}</span></div>
-  <div class="apm"><h3>${esc(x.w.n)}</h3><p class="apv">${esc(x.v[0])} · ${fmt(x.s.a)} → ${fmt(x.s.b)}</p>
+  <div class="apm"><h3>${esc(x.w.n)}</h3>${x.w.fora?`<p class="apso">📌 Viagem do plano · feriados de ${esc(x.w.fora)}</p>`:x.w.so?`<p class="apso">Feriado só de ${esc(x.w.so)}</p>`:''}<p class="apv">${esc(x.v[0])} · ${fmt(x.s.a)} → ${fmt(x.s.b)}</p>
   <p class="apk"><span>🏖️ ${x.s.off} dias livres</span><span class="k2">${x.s.vac?'🗓️ '+apDias(x.s.vac)+' de férias':'🎉 sem gastar férias'}</span>${x.cs.length?'<span class="k3">⚠️ choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">✨ ${esc(x.rec.t)}</span>`:''}</p>${x.sp&&!x.past?`<div class="apact"><button type="button" class="aprx" data-recx="${x.w.id}">Tirar</button></div>`:''}</div>
   <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>✈️ No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':x.sp&&x.rec&&x.rec.d&&dest(x.rec.d)?`<div class="apdst apidea" style="--i:${sgi++}" data-ph="${esc(x.rec.d)}"><span>✨ A ideia</span><b>${esc(x.rec.d)}</b></div>`:`<div class="apsg" style="--i:${sgi++}"><span>🧭 Melhores destinos agora</span>${sg.map(o=>`<b><span class="apn"><i class="apth" data-ph="${esc(D[o.i][0])}"></i>${esc(D[o.i][0])}</span><em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
  </article>`};
@@ -4098,12 +4143,17 @@ addEventListener('hashchange',()=>show(location.hash.slice(1)));
 show(location.hash.slice(1));
 function calOpts(){const by={};FER_REG.forEach(r=>{(by[r[2]]=by[r[2]]||[]).push(r)});const PN={};FER_REG.forEach(r=>{if(r[0]===r[2])PN[r[2]]=r[1].replace(' (só nacionais)','')});
  return Object.keys(by).sort((a,b)=>PN[a].localeCompare(PN[b],'pt')).map(c=>`<optgroup label="${esc(PN[c])}">${c==='ES'?'<option value="BCN">Barcelona (cidade)</option>':''}${by[c].sort((a,b)=>a[0]===c?-1:b[0]===c?1:a[1].localeCompare(b[1],'pt')).map(r=>`<option value="${esc(r[0])}">${esc(r[0]===c?PN[c]+(r[1].includes('só nacionais')?' (só nacionais)':''):r[1])}</option>`).join('')}</optgroup>`).join('')}
-function calUi(){['#calsel','#calsel2','#calsel3'].forEach(q=>{const e=$(q);if(!e)return;if(!e.options.length)e.innerHTML=calOpts();e.value=calCode()});
+function cvSeg(){if(!calMix())return'';const v=cvw();return`<div class="cvseg" role="group" aria-label="Ver as pontes de"><button type="button" data-cvw="juntos" aria-pressed="${v==='juntos'}">👥 Juntos</button>${PEOPLE().map(p=>`<button type="button" data-cvw="${esc(p.id)}" aria-pressed="${v===p.id}">${esc(p.nome)}</button>`).join('')}</div>`}
+function cvHtml(){const P_=PEOPLE();if(P_.length<2)return'';return`<div class="cvb"><b>Feriados de cada um</b><div class="cvps">${P_.map(p=>`<label>${esc(p.nome)}<select data-calp="${esc(p.id)}" aria-label="Feriados de ${esc(p.nome)}">${calOpts()}</select></label>`).join('')}</div>
+ ${calMix()?`<p class="cvh">Ver as pontes de</p>${cvSeg()}<p class="note">Em “Juntos” entram as pontes dos dois calendários, e conta como férias o dia em que alguém trabalha. O saldo de férias de cada um usa os feriados de cada um.</p>`:''}</div>`}
+function calUi(){const mp=PEOPLE().length>1;document.querySelectorAll('.calp1').forEach(e=>e.hidden=mp);document.querySelectorAll('.cvbox').forEach(e=>{e.innerHTML=cvHtml()});document.querySelectorAll('select[data-calp]').forEach(e=>{e.value=calOf(e.dataset.calp)});
+ ['#calsel','#calsel2','#calsel3'].forEach(q=>{const e=$(q);if(!e)return;if(!e.options.length)e.innerHTML=calOpts();e.value=meP()?calOf(meP().id):calCode()});
  const d=FERC[calCode()],hasFac=!!d&&Object.values(d).some(a=>a.some(h=>h[3]==='fac'));const f=$('.calfac');if(f)f.hidden=!hasFac;const cb=$('#calfac');if(cb)cb.checked=st.fac!==0;
  const l=$('#fxl');if(l){const fx=Array.isArray(st.fx)?st.fx:[];l.innerHTML=fx.length?'<ul class="fxl">'+fx.slice().sort((a,b)=>a.a<b.a?-1:1).map(f=>`<li>${esc(fmt(P(f.a)))} ${esc(f.a.slice(0,4))} · ${esc(f.n||'Feriado')} <button type="button" class="lnk" data-fxrm="${esc(f.id)}">tirar</button></li>`).join('')+'</ul>':''}}
-function calSet(c){st.cal=c;CALK='';yearData();st.sel=null;save();applyYear();render();const cc=c==='BCN'?'ES':(FER_REG.find(r=>r[0]===c)||[])[2],oc=((VG_ORIG.find(o=>o[1]===curOrig())||[])[4]||'').toUpperCase();
- toast('Feriados de '+esc(calName())+'.'+(c!=='BCN'?' As pontes foram calculadas a partir deles.':'')+(cc&&oc&&cc!==oc?' Vocês saem de outro país: troquem a partida no ✈ do topo.':''))}
-document.addEventListener('change',e=>{const t=e.target;if(t.id==='calsel'||t.id==='calsel2'||t.id==='calsel3')calSet(t.value);else if(t.id==='calfac'){st.fac=t.checked?1:0;CALK='';yearData();save();applyYear();render()}});
+function calSet(c,pid){const P_=PEOPLE(),eu=pid?P_.find(p=>p.id===pid):meP();if(Array.isArray(st.pessoas)&&st.pessoas.length>1&&eu){eu.cal=c;if(!pid&&cvw()&&cvw()!=='juntos')LS.set('pontes_cvw',eu.id)}else{st.cal=c;(st.pessoas||[]).forEach(p=>{if(p.cal)p.cal=c})}CALK='';yearData();st.sel=null;save();applyYear();render();const cc=c==='BCN'?'ES':(FER_REG.find(r=>r[0]===c)||[])[2],oc=((VG_ORIG.find(o=>o[1]===curOrig())||[])[4]||'').toUpperCase();
+ toast('Feriados de '+esc(calName(c))+(calMix()?' para '+esc(calWho(c)):'')+'.'+(c!=='BCN'?' As pontes foram calculadas a partir deles.':'')+(cc&&oc&&cc!==oc?' Vocês saem de outro país: troquem a partida no ✈ do topo.':''))}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-cvw]');if(!b)return;LS.set('pontes_cvw',b.dataset.cvw);CALK='';yearData();st.sel=null;applyYear();render()});
+document.addEventListener('change',e=>{const t=e.target;if(t.matches&&t.matches('select[data-calp]')){calSet(t.value,t.dataset.calp);return}if(t.id==='calsel'||t.id==='calsel2'||t.id==='calsel3')calSet(t.value);else if(t.id==='calfac'){st.fac=t.checked?1:0;CALK='';yearData();save();applyYear();render()}});
 document.addEventListener('submit',e=>{if(e.target.id!=='fxf')return;e.preventDefault();const a=$('#fxa').value,n=$('#fxn').value.trim()||'Feriado';if(!a)return;if(!Array.isArray(st.fx))st.fx=[];st.fx.push({id:'x'+Math.random().toString(36).slice(2,8),a,n:n.slice(0,60)});$('#fxa').value='';$('#fxn').value='';CALK='';yearData();save();applyYear();render()});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-fxrm]');if(!b)return;st.fx=(st.fx||[]).filter(f=>f.id!==b.dataset.fxrm);CALK='';yearData();save();applyYear();render()});
 function setYear(y){st.y=+y;normPlans();yearData();st.sel=null;save();applyYear();render()}
@@ -5004,8 +5054,9 @@ function vgTab(){const el=$('#vgr');if(!el)return;const v=VGC&&vgGet(VGC);if(!v)
 function tripSumOf(o,ponte){const pes=Array.isArray(o.pessoas)&&o.pessoas.length?o.pessoas:[{id:'eu',nome:'Eu'}],n=pes.length,nm=id=>{const q=pes.find(x=>x&&x.id===id);return q?String(q.nome||''):''},
   so=w=>{if(n<2||w==null||w==='dois')return'';const a=Array.isArray(w)?w:[w];return a.length>=n?'':a.map(nm).filter(Boolean).join(' e ')},S=x=>String(x==null?'':x).slice(0,120),out=[];
  const vgL=new Set();Object.values(o.plans||{}).forEach(y=>Object.values(y||{}).forEach(q=>{if(q&&q.vg)vgL.add(q.vg)}));
- if(ponte)Object.keys(YEARS).forEach(y=>{const pl=(o.plans||{})[y]||{};YEARS[y].WIN.forEach(w=>{const q=pl[w.id];if(!q)return;const v=w.v[Math.min(q.v||0,w.v.length-1)];const vv=q.vg&&(Array.isArray(o.viagens)?o.viagens:[]).find(x=>x&&x.id===q.vg),ch=vv&&vv.stops&&vv.stops.length>1?vv.stops.map(z=>z&&z.n).join(' → '):null;
-  out.push({k:'ponte',t:S(ch||q.d||w.n),a:v[1],b:v[2],sub:S(q.d?w.n:'sem destino ainda'),ref:y+'|'+w.id})})});
+ // pontes de outro calendário (ex.: plano feito com Barcelona e o grupo agora em outra cidade) continuam aparecendo, com as datas da ponte original
+ if(ponte)Object.keys(YEARS).forEach(y=>{const pl=(o.plans||{})[y]||{};Object.keys(pl).forEach(id=>{const q=pl[id];const w=YEARS[y].WIN.find(x=>x.id===id)||((typeof WIN0!=='undefined'&&WIN0[y])||[]).find(x=>x.id===id);if(!q||!w)return;const v=w.v[Math.min(q.v||0,w.v.length-1)];const vv=q.vg&&(Array.isArray(o.viagens)?o.viagens:[]).find(x=>x&&x.id===q.vg),ch=vv&&vv.stops&&vv.stops.length>1?vv.stops.map(z=>z&&z.n).join(' → '):null;
+  const orf=!YEARS[y].WIN.some(x=>x.id===id);out.push({k:'ponte',t:S(ch||q.d||w.n),a:v[1],b:v[2],sub:S((q.d?w.n:'sem destino ainda')+(orf?' · feriados de Barcelona':'')),ref:y+'|'+w.id})})});
  (Array.isArray(o.viagens)?o.viagens:[]).forEach(v=>{if(!v||!v.q||vgL.has(v.id))return;const dt=v.q.modo==='datas'&&v.q.a&&v.q.b,st_=(v.stops||[]).map(x=>x&&x.n).filter(Boolean);
   out.push({k:'viagem',t:S(v.nome||(st_.length?st_.join(' → '):'Viagem')),a:dt?v.q.a:'',b:dt?v.q.b:'',sub:S(dt?(st_.length>1?st_.length+' paradas':st_[0]||'sem paradas ainda'):(v.q.meses||[]).map(m=>MES[m]).join(', ')||'datas flexíveis'),ref:S(v.id)})});
  (Array.isArray(o.ex)?o.ex:[]).forEach((x,i)=>{if(x&&x.a&&x.b)out.push({k:'ferias',t:S(x.t||'Férias'),a:x.a,b:x.b,sub:'férias marcadas',who:S(so(x.who)),ref:String(i)})});
@@ -5035,7 +5086,7 @@ function vgQual(){VG=null;$('#vgds').innerHTML=`<div class="vghd"><b class="vgqt
 document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgqg],#vgds [data-vgclose]');if(!t||VG)return;const d=$('#vgd');d.close();const g=t.dataset.vgqg;if(g==null)return;
  if(g===GID){vgNew(null);return}const G=GROUPS.find(x=>x.id===g);PEND={k:'vgnew'};toast('Abrindo '+esc(G?G.nome:'o grupo')+'…');FB.open(g)});
 function vgItGo(x){if(!x)return;if(x.fora&&FB&&x.g){PEND=x;toast('Abrindo '+esc(x.gn)+'…');FB.open(x.g);return}
- if(x.k==='ponte'){const[y,w]=String(x.ref).split('|');if(+y!==Y)setYear(+y);openPonte(w);return}
+ if(x.k==='ponte'){const[y,w]=String(x.ref).split('|');if(+y!==Y)setYear(+y);if(!WIN.some(z=>z.id===w)){toast('Essa ponte é do calendário de feriados de Barcelona. Para vê-la no Ano, escolham Barcelona em Feriados.');go('feriados');return}openPonte(w);return}
  if(x.k==='viagem'){VGC=x.ref;VGALT=null;VGADD=false;VGCAND=null;if(CURT!=='viagens')go('viagens');vgTab();scrollTo(0,0);return}
  go(x.k==='feita'?'diario':'plano')}
 function pendRun(){const x=PEND;PEND=null;if(!x)return;setTimeout(()=>{try{if(x.k==='vgnew'){go('viagens');vgNew(x.pre||null)}else vgItGo(Object.assign({},x,{fora:0}))}catch(e){console.error(e)}},60)}
@@ -5249,7 +5300,7 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
  if(!renderExh.ini){renderExh.ini=1;if(EXM==='lista'&&!EX.guia){exModo('lista');return}document.querySelector('[data-tab=destinos] .mapband').hidden=true}
  if(EXM!=='mapa'&&!EX.guia)return;exAltura();
  if(!EXP){EXP=d3.geoNaturalEarth1().scale(175).translate([480,250]);EXG=d3.geoPath(EXP);exQ('.exland').setAttribute('d',MAP.land);exQ('.exct').innerHTML=CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}"></path>`).join('')}
- const w=dW(),k=vi(w),v=w.v[k],s=stats(v),O=exO(w),key=[Y,w.id,k,wOrig(w),st.vibe,st.fh,st.fp,calCode(),w.free?DFREE.a+DFREE.b:''].join('|');
+ const w=dW(),k=vi(w),v=w.v[k],s=stats(v),O=exO(w),key=[Y,w.id,k,wOrig(w),st.vibe,st.fh,st.fp,cvCodes().join('+'),w.free?DFREE.a+DFREE.b:''].join('|');
  exQQ('[data-exp]').forEach(b=>{const on=inPlanQ(w.id,k,b.dataset.exp);b.classList.toggle('on',on);b.textContent=b.classList.contains('exic')?(on?'✓':'📌'):on?'✓ No plano':'Pôr no plano'});
  if(key===EX.key)return;EX.key=key;EX.mode=0;box.classList.remove('monta');exQ('svg').classList.remove('ov','foco');EX.at=-1;const id=++EX.run;
  let out=[],all=[];try{all=withO(wOrig(w),()=>rank(w,v).out.map(o=>({o,d:D[o.i],h:D[o.i][4]})));out=all.slice(0,10)}catch(e){}EX.it=out;EX.rk=new Map(all.map(x=>[x.o.i,x]));exMundo(0,1);
@@ -5578,7 +5629,7 @@ function trLista(q){const n=trNorm(q.trim());let r;
 function trEscolhe(ia){const o=VG_ORIG.find(x=>x[1]===ia);if(!o)return;TR.cid=o;TR.sel=null;
  trQ('#trlista').innerHTML='<div class="trcarrega"><i></i><i></i><i></i></div>';
  st.orig=o[1];try{oselTxt()}catch(e){}VGCAND=null;UBK='';
- const c=trCal(o);if(c){st.cal=c;CALK='';calLoad(c)}save();
+ const c=trCal(o),tem=Object.keys(st.plan||{}).length||(st.trips||[]).length||(st.viagens||[]).length;if(c&&!tem){st.cal=c;CALK='';calLoad(c)}save();// quem já tem plano (ex.: abriu o link do tour) não troca o calendário do grupo
  const t0=Date.now(),pronto=()=>{if(c&&c!=='BCN'&&!FERC[c]&&Date.now()-t0<5000)return setTimeout(pronto,150);
   CALK='';yearData();st.sel=null;applyYear();render();trGo(2)};setTimeout(pronto,500)}
 // 2 · o truque, com a ponte que mais rende com 1 dia de férias
