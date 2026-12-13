@@ -138,3 +138,45 @@ Nos dois celulares e no computador:
 - **O canal `teste` continua existindo.** Novos branches `claude/**` publicam nele.
 - **O canal `redesign` pode ser desligado.** O workflow tem uma regra só para o branch do redesign, que pode sair quando ele for mesclado.
 - **Pendência opcional:** os desejos pessoais (`desejos`) hoje ficam no grupo. Para segui-los pela conta, entre grupos, é preciso aceitar um campo novo em `usuarios/{uid}` nas regras, que hoje só aceitam `mapa` e `at`. Isso exige publicar as regras, com os e-mails reais.
+
+## Registro da execução (13/12/2026)
+
+Anotado pela sessão do deploy, para consulta e rollback.
+
+### Passo 1: cópias
+
+- Feita a cópia do app do grupo **Nós dois** (`bora-copia-2026-12-13.json`, 05:28 UTC), baixada pelo Edu. O `checar-copia.js` deu ✓: 21 campos, nenhum seria descartado. A cópia tem 2 pessoas (Chiara sem conta, com o mapa dela no grupo), 5 pontes no plano de 2027, a lista do grupo com 4 itens, o orçamento e o mapa pessoal do Edu com 28 países.
+- O arquivo fica com o Edu, fora do repositório, porque tem dados pessoais.
+- O grupo "teste" está vazio e ficou sem cópia.
+- Não houve export do Firestore inteiro.
+
+### Passo 2: o que está publicado
+
+**Hosting live (pontes-ferias.web.app).** Para o rollback, a versão a restaurar é a **`fa7d72`**.
+
+| Versão | Publicada em | O que é |
+|---|---|---|
+| `fa7d72` | 12/12/2026 19:21 (hora do console) | atual, deploy da `main` `2c11857` |
+| `f6c263` | 11/12/2026 00:13 | anterior |
+| `395f97` | 10/12/2026 15:56 | |
+| `05919a` | 10/12/2026 14:19 | |
+
+- Para voltar: no console, Hosting → Ver histórico completo → `fa7d72` → Reverter.
+- Canais de preview: `redesign` (até 12/01/2027) e `teste` (até 11/01/2027).
+
+**Branches de arquivo**, que não publicam nada:
+
+| Branch | Commit | O que é |
+|---|---|---|
+| `arquivo/oficial-antes-do-redesign` | `2c11857` | o site oficial antes do merge |
+| `arquivo/redesign-2026-12-13` | `c5a5d7b` | o redesign em 13/12 |
+
+**Regras do Firestore publicadas.** São a primeira versão das regras de grupos, mais frouxa que o `firestore.rules` do repositório. Os e-mails reais em `legado()` estão certos.
+
+O que a versão publicada não tem:
+- o limite de tamanho dos campos (`camposOk`);
+- a lista de campos permitidos em grupos, mapas e `usuarios`;
+- a regra que diz quem pode mudar o dono e os membros: hoje qualquer membro pode;
+- a permissão para o dono apagar o mapa de quem saiu.
+
+O app novo funciona com as duas versões. Publicar as regras do repositório, com os e-mails reais, é decisão do Edu (ponto de aprovação 1).
