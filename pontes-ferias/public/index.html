@@ -1454,7 +1454,13 @@ html.trab,html.trab body{overflow:hidden}
 .exh.guia .exraio,.exh.monta .exraio,.exh.mundo .exraio{display:none}
 :root[data-pal] .exp.in:not(.id):not(.at){fill:var(--mut)}
 .exring.fim{stroke:var(--pop,var(--acc))}.exrl.fim{fill:var(--pop,var(--acc))}
-.exreach{fill:color-mix(in srgb,var(--pop,var(--acc)) 7%,transparent)}
+.exreach{fill:color-mix(in srgb,var(--pop,var(--acc)) 4%,transparent)}
+.exband{fill:var(--pop,var(--acc));fill-opacity:.07;stroke:none;pointer-events:none;animation:exring 1s ease-out both}
+.exring{stroke:var(--pop,var(--acc));stroke-dasharray:none;stroke-opacity:.3;stroke-width:1}
+.exring.fim{stroke-opacity:.9;stroke-width:1.5}
+.exrl{fill:var(--pop,var(--acc));opacity:.9}
+.foco .exband{fill-opacity:.05}
+@media (prefers-color-scheme:dark){.exband{fill-opacity:.06}.exring{stroke-opacity:.35}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -4747,10 +4753,10 @@ function exRaio(abre){const r=exQ('.exraio');if(!abre){r.hidden=true;return}cons
  const op=[['',`Automático · ${hrs(au)} h`,`pelos ${EX.off||''} dias da ponte`],['3','até 3 h','bate e volta, fim de semana'],['5','até 5 h','vizinhança'],['8','até 8 h','outro continente perto'],['13','até 13 h','longe, mas dá'],['30','Qualquer distância','o mundo todo']];
  r.innerHTML=`<b>✈️ Até onde a gente busca?</b><small>O círculo no mapa é o raio de busca: só entram ideias até esse tempo de voo.</small>`+op.map(o=>`<button type="button" data-exrv="${o[0]}" aria-pressed="${f===o[0]}"><span>${o[1]}</span><small>${o[2]}</small></button>`).join('');r.hidden=false}
 function exRaioSet(v){st.fh=v;const d=$('#dfh');if(d)d.value=v;exRaio(0);save();render();try{renderExh()}catch(e){}}
-function exAneis(O,mh,R1,RM){const g=exQ('.exrings'),hs=R1<=RM?[mh]:[];const cir=r=>EXG(d3.geoCircle().center([O.lon,O.lat]).radius(r/111.2)());
- g.innerHTML=hs.map((h,i)=>{const r=Math.max(120,(h-.7)*780),fim=i===hs.length-1&&R1<=RM,[x,y]=EXP([O.lon,Math.max(-84,O.lat-r/111.2)]);
+function exAneis(O,mh,R1,RM){const g=exQ('.exrings'),hs=[1.5,3,5,8,13].filter(h=>h<=mh-.5&&(h-.7)*780<=RM);if(R1<=RM)hs.push(mh);const cir=r=>EXG(d3.geoCircle().center([O.lon,O.lat]).radius(r/111.2)());
+ g.innerHTML=hs.slice().reverse().map((h,j)=>`<path class="exband" style="animation-delay:${((hs.length-1-j)*.12).toFixed(2)}s" d="${cir(Math.max(120,(h-.7)*780))}"/>`).join('')+hs.map((h,i)=>{const r=Math.max(120,(h-.7)*780),fim=i===hs.length-1&&R1<=RM,[x,y]=EXP([O.lon,Math.max(-84,O.lat-r/111.2)]);
   return`<path class="exring${fim?' fim':''}" style="animation-delay:${(i*.15).toFixed(2)}s" d="${cir(r)}"/><text class="exrl${fim?' fim':''}" style="animation-delay:${(i*.15+.25).toFixed(2)}s" data-x="${x}" data-y="${y}" x="${x}" y="${y}">${fim?'até ':''}${hrs(h)} h</text>`}).join('')
-  ;exEsc()}
+  +(R1>RM&&hs.length?(()=>{const r=(hs[hs.length-1]-.7)*780,[x,y]=EXP([O.lon,Math.max(-84,O.lat-r/111.2-6)]);return`<text class="exrl fim" data-x="${x}" data-y="${y}" x="${x}" y="${y}" style="animation-delay:.8s">e além · até ${hrs(mh)} h</text>`})():'');exEsc()}
 // tocar num país (com zoom) abre os destinos dele e leva à lista já filtrada
 function exPaisFim(){exQQ('.exct .sel').forEach(p=>p.classList.remove('sel'));EX.pais=null}
 function exPaisCard(c){const mn=exQ('.exmini'),L=D.map((d,i)=>[d,i]).filter(([d])=>ILHA[c]?d[0]===c:!ILHA[d[0]]&&ctry(d).map(cfix).includes(c)),R=L.filter(([d,i])=>EX.rk.has(i)).sort((a,b)=>EX.rk.get(b[1]).o.sc-EX.rk.get(a[1]).o.sc),top=(R.length?R:L).slice(0,3),q=myWHas(c),f=top[0]&&top[0][0][0];
