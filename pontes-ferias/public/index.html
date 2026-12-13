@@ -405,7 +405,39 @@ button.stp{background:none;cursor:pointer;font-family:inherit}
 .ck{font-weight:400;font-size:14px;display:flex;gap:8px;align-items:flex-start}
 .ck input{margin-top:5px;accent-color:var(--acc);width:auto}
 .lnk{background:none;border:0;color:var(--warn);font-size:13px;padding:6px 0;text-decoration:underline}
-#tf #tt,#tf #tcn{flex:1 1 220px}
+#tf.tfx{display:grid;gap:12px;margin-top:14px}
+.tfh{font-size:13px;color:var(--mut);font-weight:600;letter-spacing:.02em}
+.tfst{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:none}
+.tfst li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;grid-template-areas:"n i m" ". c c";align-items:center;column-gap:10px;row-gap:3px}
+.tfn{grid-area:n;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:600;background:var(--tint);color:var(--acc)}
+.tfst li+li .tfn{position:relative}.tfst li+li .tfn::before{content:"";position:absolute;bottom:100%;left:50%;width:2px;height:14px;background:var(--bd)}
+.tfs{grid-area:i;height:44px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);padding:0 12px;font-size:16px;min-width:0}
+.tfst li{position:relative}
+.tfac{position:absolute;z-index:5;top:48px;left:38px;right:0;margin:0;padding:6px;list-style:none;background:var(--bg);border:1px solid var(--bd);border-radius:14px;box-shadow:0 14px 34px rgb(0 0 0/.35);display:grid;gap:2px;max-height:300px;overflow:auto}
+.tfac li{display:grid;grid-template-columns:24px auto 1fr;align-items:baseline;gap:8px;padding:10px;border-radius:10px;cursor:pointer;min-height:44px;align-content:center}
+.tfac li:hover,.tfac li.on{background:var(--tint)}.tfac b{font-weight:600}.tfac small{color:var(--mut);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tfc{grid-area:c;font-size:12.5px;color:var(--mut);min-height:0}.tfc em{font-style:normal;color:color-mix(in srgb,var(--mut) 70%,#e3a008)}
+.tfmv{grid-area:m;display:flex;gap:4px}.tfmv button,.tfcc button{border:1px solid var(--bd);background:transparent;color:var(--mut);border-radius:8px;width:32px;height:32px;cursor:pointer;font:inherit}
+.tfadd{justify-self:start;border:1px dashed var(--bd);background:transparent;color:var(--acc);border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer;margin-left:38px}
+.tfrow{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}.tfrow label,.tfnm{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+.tfrow input,.tfnm input,.tfmap input{height:44px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);padding:0 12px;font-size:16px}
+#tw{display:none!important}.tfnm small{color:var(--mut);opacity:.8}.tfd .tfx{padding-bottom:4px}.tfwho{display:grid;gap:4px;font-size:13px;color:var(--mut)}.tfwho[hidden]{display:none}
+.tfwc{display:flex;flex-wrap:wrap;gap:6px}.tfwc button{height:44px;border:1px solid var(--bd);background:transparent;color:var(--ink);border-radius:999px;padding:0 14px;font:inherit;font-size:14px;cursor:pointer}.tfwc button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tfmap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:var(--mut)}.tfmap #tfmap{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.tfcc{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--bd);border-radius:999px;padding:3px 10px;color:var(--ink)}.tfcc button{width:22px;height:22px;border:0}
+.tfmap input{flex:0 1 180px;height:36px;border-radius:999px;font-size:14px}
+.tfgo{justify-self:start;min-height:44px;border-radius:999px;border:1px solid var(--acc);background:var(--acc);color:var(--on);padding:0 20px;font:inherit;font-weight:600;cursor:pointer}
+.tfpull{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:13px;color:var(--mut)}.tfpull[hidden]{display:none}.tfpull button{border:1px solid var(--bd);background:var(--pan);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.tcr{font-size:13px;color:var(--mut);margin:2px 0}
+.dlh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.dlh .rth{margin:0}
+.tfnew{min-height:40px;border-radius:999px;border:1px solid var(--acc);background:var(--acc);color:var(--on);padding:0 16px;font:inherit;font-weight:600;cursor:pointer}
+.tfm:empty{display:none}
+dialog.tfd{border:0;padding:0;margin:auto;width:min(620px,100vw - 24px);max-height:min(860px,100dvh - 24px);border-radius:20px;background:var(--bg);color:var(--ink);box-shadow:0 24px 70px rgb(0 0 0/.4);display:none;flex-direction:column}
+dialog.tfd[open]{display:flex}dialog.tfd::backdrop{background:rgb(0 0 0/.5)}
+.tfdh{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding:20px 22px 12px;border-bottom:1px solid var(--bd)}.tfdh h3{margin:0 0 4px;font-family:var(--disp);font-size:22px;letter-spacing:-.01em}.tfdh p{margin:0;color:var(--mut);font-size:14px;max-width:46ch}
+.tfx0{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--bd);background:transparent;color:var(--ink);cursor:pointer;font:inherit}
+.tfdb{overflow:auto;padding:14px 22px 22px;overscroll-behavior:contain}
+.tfd .tfgo{position:sticky;bottom:0;justify-self:stretch;box-shadow:0 -10px 20px var(--bg)}
+@media(max-width:600px){dialog.tfd{width:100vw;max-width:100vw;max-height:94dvh;margin:auto 0 0;border-radius:20px 20px 0 0}.tfdh{padding:16px 16px 10px}.tfdb{padding:12px 16px 18px}.tfrow label{flex:1 1 40%}.tfrow input{width:100%}}
 @media(max-width:900px){.dstats{grid-template-columns:repeat(3,minmax(0,1fr))}.tcs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.cats{grid-template-columns:minmax(0,1fr)}.dstats b{font-size:20px}}
 .dhead{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;flex-wrap:wrap}
@@ -1864,15 +1896,26 @@ html.trab,html.trab body{overflow:hidden}
 </section>
 <section class="band">
  <div class="wrap">
-  <h3 class="rth">Viagens</h3>
+  <div class="dlh"><h3 class="rth">Viagens</h3><button type="button" class="tfnew" data-tfopen>＋ Registrar uma viagem</button></div>
+  <p class="note tfm" id="tfm" aria-live="polite"></p>
   <div id="dlist"></div>
-  <details class="exbox" id="tfbox">
-   <summary><h3>+ Registrar uma viagem</h3></summary>
-   <p class="note">De qualquer ano. Escolham um destino da lista ou escrevam qualquer lugar.</p>
-   <form id="tf" class="bf"><input id="tt" list="tdl" placeholder="Para onde foram (ex.: Lisboa)" aria-label="Destino" required autocomplete="off"><input id="ta" type="date" aria-label="De" required><input id="tb" type="date" aria-label="Até"><select id="tw" aria-label="Quem foi"></select><input id="tcn" list="cdl" placeholder="Países, separados por vírgula" aria-label="Países" autocomplete="off"><button>Adicionar ao diário</button></form>
-   <p class="note" id="tfm" aria-live="polite"></p>
-   <datalist id="tdl"></datalist><datalist id="cdl"></datalist>
-  </details>
+  <datalist id="tdl"></datalist><datalist id="cdl"></datalist>
+  <dialog class="tfd" id="tfbox" aria-labelledby="tfdt">
+   <div class="tfdh"><div><h3 id="tfdt">Registrar uma viagem</h3><p>De qualquer ano. Ponham as paradas na ordem em que foram: o país de cada uma entra sozinho no mapa.</p></div><button type="button" class="tfx0" data-tfx aria-label="Fechar">✕</button></div>
+   <div class="tfdb">
+   <div class="tfpull" id="tfpull" hidden></div>
+   <form id="tf" class="tfx" novalidate>
+    <div class="tfh">Por onde passaram</div>
+    <ol class="tfst" id="tfst"></ol>
+    <button type="button" class="tfadd" data-tfadd>＋ Adicionar parada</button>
+    <div class="tfrow"><label>Ida<input id="ta" type="date" required></label><label>Volta<input id="tb" type="date"></label>
+     <div class="tfwho" id="tfwho"><span>Quem foi</span><div class="tfwc" id="twc" role="group" aria-label="Quem foi"></div><select id="tw" aria-label="Quem foi" hidden></select></div></div>
+    <label class="tfnm"><span>Nome da viagem <small>· opcional</small></span><input id="tt" placeholder="Se ficar vazio, vira o caminho (ex.: Nice → Florença)" autocomplete="off"></label>
+    <div class="tfmap"><span id="tfmap"></span><input id="tcn" list="cdl" placeholder="＋ outro país" aria-label="Outro país para o mapa" autocomplete="off"></div>
+    <button type="submit" class="tfgo">Adicionar ao diário</button>
+   </form>
+   </div>
+  </dialog>
   <details class="dmdet" id="dmdet"><summary><h3 class="rth">🗺️ Mapa detalhado</h3><span class="note">Marcar países que já conhecem ou querem conhecer</span></summary>
   <div class="dmbar"><div class="dmy" id="dmy" role="group" aria-label="Filtrar por ano"></div><button type="button" class="dmplay" id="dmplay">▶ Ver a evolução</button></div>
   <div class="dmapw"><div class="dmbox"><svg id="dmap" viewBox="0 18 960 446" role="img" aria-label="Mapa dos países visitados. Clique num país para ver as viagens."></svg>
@@ -4140,7 +4183,7 @@ function noteOf(o){return(o.nif&&planIn(o.nif)?o.nx+' ':'')+(o.note||'')}
 function tripCard2(z){
  const n=tDays(z),av=avg(z),g=z.d&&GUIDE[z.d],est=estCost(z),items=[...(g?g.fazer.map(iname):[]),...(z.xi||[])],done=z.done||[];
  const al=/^https?:\/\//.test(z.al||'')?z.al:'';
- const hp=z.d&&dest(z.d);return`<article class="tc${hp?' tcp':''}" data-z="${esc(z.id)}">${hp?`<div class="tcph" data-tph="${esc(z.d)}"></div>`:''}<header><div><h3>${esc(z.t)}</h3><p>${fmtR(P(z.a),P(z.b))} · ${n} ${n>1?'dias':'dia'} · ${esc(whoTxt(z.who))}</p>${(z.c||[]).length?`<p class="tcc">${z.c.map(c=>`<span>${flag(c)}${esc(c)}</span>`).join('')}</p>`:''}</div>${av!=null?`<div class="tav"><b>${nf(av)}</b><span>${raters(z).length>1?'nota do casal':'nota'}</span></div>`:''}</header>
+ const hp=z.d&&dest(z.d);return`<article class="tc${hp?' tcp':''}" data-z="${esc(z.id)}">${hp?`<div class="tcph" data-tph="${esc(z.d)}"></div>`:''}<header><div><h3>${esc(z.t)}</h3>${Array.isArray(z.stops)&&z.stops.length>1&&z.t!==z.stops.join(' → ')?`<p class="tcr">${z.stops.map(esc).join(' → ')}</p>`:''}<p>${fmtR(P(z.a),P(z.b))} · ${n} ${n>1?'dias':'dia'} · ${esc(whoTxt(z.who))}</p>${(z.c||[]).length?`<p class="tcc">${z.c.map(c=>`<span>${flag(c)}${esc(c)}</span>`).join('')}</p>`:''}</div>${av!=null?`<div class="tav"><b>${nf(av)}</b><span>${raters(z).length>1?'nota do casal':'nota'}</span></div>`:''}</header>
  ${rateBlock(z)}
  <details class="tdi"${dOpen.has(z.id)?' open':''}><summary>Diário, fotos e gastos${z.n||al||done.length||z.sp?' ·  preenchido':''}</summary>
   <label class="fld">Lembranças<textarea data-f="n" rows="3" placeholder="O melhor jantar, o perrengue, a piada interna…">${esc(z.n||'')}</textarea></label>
@@ -4210,7 +4253,7 @@ function renderDiary(){
  // linha do tempo
  const ys=[...new Set(T.map(z=>P(z.a).getFullYear()))];
  WHOA=0;const TV=DALL?T:T.slice(0,3),ysv=ys.filter(y=>TV.some(z=>P(z.a).getFullYear()===y));$('#dlist').innerHTML=T.length?ysv.map(y=>{const Z=TV.filter(z=>P(z.a).getFullYear()===y);return`<h3 class="dy">${y} <span class="note">${Z.length} ${Z.length>1?'viagens':'viagem'} · ${Z.reduce((s,z)=>s+tDays(z),0)} dias</span></h3><div class="tcs">${Z.map(tripCard2).join('')}</div>`}).join('')+(T.length>3?`<p><button type="button" class="mapb" data-dall>${DALL?'Mostrar só as últimas 3':`Ver todas as ${T.length} viagens`}</button></p>`:''):`<div class="rtempty">Nenhuma viagem registrada ainda. As viagens do plano entram aqui sozinhas quando acabam. Adicionem também as que já fizeram antes, de qualquer ano.</div>`;
- $('#tdl').innerHTML=D.map(d=>`<option value="${esc(d[0])}">`).join('');
+ $('#tdl').innerHTML=[...new Set([...D.map(d=>d[0]),...CT.map(c=>c[0])])].map(n=>`<option value="${esc(n)}">`).join('');
  if(typeof P2_ON!=='undefined'&&P2_ON){renderAch();renderWrapBtns()}
  document.querySelectorAll('#dlist [data-tph]').forEach(el=>photoFor(el.dataset.tph).then(u=>u&&setPh(el,u,500)));
  if(CURT==='diario'&&window.renderDhx)try{window.renderDhx()}catch(e){console.error(e)}
@@ -4231,12 +4274,69 @@ $('#dlist').addEventListener('change',e=>{const z=zOf(e);if(!z)return;const t=e.
  if(t.dataset.f){const f=t.dataset.f;z[f]=f==='sp'?(t.value===''?null:Math.max(0,+t.value)):t.value.trim();save();renderDiary();return}
  if(t.dataset.ck!==undefined){const i=t.dataset.ck;z.done=(z.done||[]).filter(x=>x!==i);if(t.checked)z.done.push(i);save();renderDiary()}});
 $('#dlist').addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.dataset.addck===undefined)return;e.preventDefault();const z=zOf(e),v=e.target.value.trim();if(!z||!v)return;z.xi=[...(z.xi||[]),v];z.done=[...(z.done||[]),v];save();renderDiary();const el=document.querySelector(`[data-z="${z.id}"] [data-addck]`);if(el)el.focus()});
-$('#tt').addEventListener('change',()=>{const v=$('#tt').value.trim(),d=dest(v);if(d&&!$('#tcn').value)$('#tcn').value=ctry(d).map(cfix).join(', ');else if(!$('#tcn').value&&CTN.has(cfix(v)))$('#tcn').value=cfix(v)});
-$('#tf').addEventListener('submit',e=>{e.preventDefault();const t=$('#tt').value.trim(),a=$('#ta').value,b=$('#tb').value||a;if(!t||!a)return;
- const d=guessD(t),c0=$('#tcn').value.split(',').map(s=>s.trim()).filter(Boolean).map(cfix),tc=cfix(t),isCt=CT.some(x=>x[0]===tc);
- const c=c0.length?c0:d?ctry(dest(d)).map(cfix):isCt?[tc]:[];
- st.trips.push({id:tid(),t,d,a:a<=b?a:b,b:a<=b?b:a,who:$('#tw').value,c,r:{}});save();$('#tf').reset();renderDiary();
- $('#tfm').textContent=c.length?`${t} entrou no diário`+(d&&d!==t?` (como ${d})`:'')+`: ${c.join(', ')} no mapa.`:`${t} entrou no diário, mas não achamos o país. Escrevam em "Países" para entrar no mapa e na contagem.`;setTimeout(()=>$('#tfm').textContent='',c.length?4000:9000)});
+// registrar uma viagem: paradas em sequência (cidade ou país), o país de cada uma sai sozinho
+var TFS=[''],TFX=[];
+function tfC(v){v=String(v||'').trim();if(!v)return{c:[],d:null};const f=cfix(v);if(CTN.has(f)||ILHA[f])return{c:[f],d:dest(v)?v:null};{const o=tfParts().get(norm(v));if(o)return{c:[o.c],d:o.d}}const d=guessD(v);if(!d)return{c:[],d:null};const cs=ctry(dest(d)).map(cfix);
+ // destino com vários países (ex.: “Nice e Mônaco”): quem escreveu só “Nice” fica com o primeiro
+ return{c:norm(d)===norm(v)?cs:cs.slice(0,1),d}}
+function tfAllC(){const o=[];TFS.forEach(v=>tfC(v).c.forEach(c=>{if(!o.includes(c))o.push(c)}));TFX.forEach(c=>{if(!o.includes(c))o.push(c)});return o}
+function tfChip(v){const r=tfC(v);return!String(v||'').trim()?'':r.c.length?r.c.map(c=>`${flag(c)} ${esc(c)}`).join(' · '):'<em>país? use “outro país” abaixo</em>'}
+function tfMap(){const C=tfAllC();$('#tfmap').innerHTML=C.length?`No mapa: ${C.map(c=>`<span class="tfcc">${flag(c)} ${esc(c)}${TFX.includes(c)?` <button type="button" data-tfxr="${esc(c)}" aria-label="Tirar ${esc(c)}">×</button>`:''}</span>`).join('')}`:'<span class="note">Os países aparecem aqui conforme vocês põem as paradas.</span>'}
+function tfRender(){const el=$('#tfst');if(!el)return;
+ el.innerHTML=TFS.map((v,i)=>`<li><span class="tfn">${i+1}</span><input class="tfs" data-tfi="${i}" value="${esc(v)}" placeholder="${i?'Próxima cidade ou país':'Cidade ou país (ex.: Nice)'}" aria-label="Parada ${i+1}" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false"><small class="tfc" data-tfc="${i}">${tfChip(v)}</small><span class="tfmv">${i?`<button type="button" data-tfup="${i}" aria-label="Subir">↑</button>`:''}${TFS.length>1?`<button type="button" data-tfrm="${i}" aria-label="Tirar parada">×</button>`:''}</span></li>`).join('');
+ const sel=$('#tw'),v=sel.value||'dois',o=[['dois',TodosC()],...PEOPLE().map(p=>[p.id,'Só '+p.nome])];$('#tfwho').hidden=NP()<2;
+ $('#twc').innerHTML=o.map(([k,l])=>`<button type="button" data-tfw="${esc(k)}" aria-pressed="${k===v}">${esc(l)}</button>`).join('');
+ const pv=(st.viagens||[]).filter(x=>x&&x.stops&&x.stops.length),pu=$('#tfpull');pu.hidden=!pv.length;
+ pu.innerHTML=pv.length?`<span>Puxar de um roteiro:</span>${pv.slice(0,6).map(x=>`<button type="button" data-tfpull="${esc(x.id)}">🧳 ${esc(x.nome||x.stops.map(z=>z.n).join(' → '))}</button>`).join('')}`:'';tfMap()}
+// busca das paradas: destinos do app (com apelidos em inglês) e países, sem precisar de acento; também lugares já usados no diário
+var TFA={i:-1,L:[],k:-1},TFP=null;
+// destinos que juntam lugares (“Nice e Mônaco”, “Val d'Isère, Tignes e La Rosière”) viram uma entrada por lugar, cada um com o seu país
+function tfParts(){if(TFP)return TFP;TFP=new Map();TFP.split=new Set();D.forEach(d=>{if(CTN.has(cfix(d[0])))return;const ps=d[0].split(/, | e /).map(x=>x.trim()).filter(Boolean);
+ if(ps.length<2||ps.some(x=>!/^[A-ZÀ-ÝÁÉÍÓÚ]/.test(x)))return;const cs=ctry(d).map(cfix);TFP.split.add(d[0]);
+ ps.forEach((x,i)=>{const k=norm(x);if(!TFP.has(k))TFP.set(k,{nm:x,c:cs.length===ps.length?cs[i]:cs[0],d:d[0]})})});return TFP}
+function tfSug(q){const n=norm(q).trim();if(n.length<2)return[];const sc=x=>{const v=norm(x);return v===n?-1:v.startsWith(n)?0:v.split(/[^a-z0-9]+/).some(w=>w&&w.startsWith(n))?1:n.length>=3&&v.includes(n)?2:9};
+ const L=[],has=nm=>L.some(o=>o.nm===nm);
+ const P_=tfParts();
+ D.forEach(d=>{if(P_.split.has(d[0]))return;let x=sc(d[0]);const al=ALIAS[d[0]];if(al){const y=sc(al);if(y<=1)x=Math.min(x,y+.5)}if(x<9){const cs=ctry(d).map(cfix);L.push({nm:d[0],sub:cs.join(' · '),f:cs[0],s:x})}});
+ P_.forEach(o=>{const x=sc(o.nm);if(x<9&&!has(o.nm))L.push({nm:o.nm,sub:o.c,f:o.c,s:x})});
+ CT.forEach(c=>{const x=sc(c[0]);if(x<9&&!has(c[0]))L.push({nm:c[0],sub:'país',f:c[0],s:x-.3})});
+ Object.keys(ILHA).forEach(c=>{const x=sc(c);if(x<9&&!has(c))L.push({nm:c,sub:'ilha · '+ILHA[c],f:c,s:x})});
+ (st.trips||[]).flatMap(z=>Array.isArray(z.stops)?z.stops:[]).forEach(nm=>{const x=sc(nm);if(x<9&&!has(nm)){const r=tfC(nm);L.push({nm,sub:'já no diário'+(r.c.length?' · '+r.c.join(' · '):''),f:r.c[0]||'',s:x+.2})}});
+ return L.sort((a,b)=>a.s-b.s||a.nm.length-b.nm.length).slice(0,7)}
+function tfAcFecha(){document.querySelectorAll('#tfst .tfac').forEach(u=>u.remove());document.querySelectorAll('#tfst [aria-expanded=true]').forEach(x=>x.setAttribute('aria-expanded','false'));TFA={i:-1,L:[],k:-1}}
+function tfAc(inp){const i=+inp.dataset.tfi,L=tfSug(inp.value);tfAcFecha();if(!L.length)return;TFA={i,L,k:-1};const li=inp.closest('li'),u=document.createElement('ul');u.className='tfac';u.setAttribute('role','listbox');
+ u.innerHTML=L.map((o,j)=>`<li role="option" data-tfpk="${j}"><span class="tff">${o.f?flag(o.f):'📍'}</span><b>${esc(o.nm)}</b><small>${esc(o.sub)}</small></li>`).join('');li.appendChild(u);inp.setAttribute('aria-expanded','true')}
+function tfPick(j){const o=TFA.L[j],i=TFA.i;if(!o)return;TFS[i]=o.nm;tfAcFecha();if(i===TFS.length-1)TFS.push('');tfRender();const n=$(`#tfst [data-tfi="${i+1}"]`);if(n)n.focus()}
+$('#tfst').addEventListener('pointerdown',e=>{const o=e.target.closest('[data-tfpk]');if(o){e.preventDefault();tfPick(+o.dataset.tfpk)}});
+$('#tfst').addEventListener('focusout',()=>setTimeout(()=>{if(!document.activeElement||!document.activeElement.closest||!document.activeElement.closest('#tfst li'))tfAcFecha()},120));
+$('#tfbox').addEventListener('cancel',e=>{if(Date.now()-(window.__tfesc||0)<300)e.preventDefault()});// Esc fecha só a busca, não o painel
+function tfReset(){TFS=[''];TFX=[];$('#tt').value='';$('#ta').value='';$('#tb').value='';$('#tcn').value='';$('#tw').value='dois';tfRender()}
+function tfOpen(pre){const d=$('#tfbox');if(pre){TFS=pre.s&&pre.s.length?pre.s:[''];TFX=pre.x||[];if(pre.who){$('#tw').innerHTML=whoOpts(pre.who);$('#tw').value=pre.who}}tfRender();if(!d.open)d.showModal();setTimeout(()=>{try{const i=[...d.querySelectorAll('#tfst [data-tfi]')].find(x=>!x.value)||$('#ta');(TFS[0]&&!$('#ta').value?$('#ta'):i).focus()}catch(e){}},60)}
+document.addEventListener('click',e=>{if(e.target.closest('[data-tfopen]')){e.preventDefault();if(CURT!=='diario')go('diario');tfOpen();return}
+ if(e.target.closest('[data-tfx]')||e.target.id==='tfbox')$('#tfbox').close()});
+$('#tf').addEventListener('input',e=>{const t=e.target;if(t.dataset.tfi!=null){TFS[+t.dataset.tfi]=t.value;const c=$(`#tfst [data-tfc="${t.dataset.tfi}"]`);if(c)c.innerHTML=tfChip(t.value);tfMap();tfAc(t)}});
+$('#tf').addEventListener('keydown',e=>{const t=e.target;
+ if(t.dataset.tfi!=null&&TFA.L.length&&TFA.i===+t.dataset.tfi){const u=t.closest('li').querySelector('.tfac');
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();TFA.k=(TFA.k+(e.key==='ArrowDown'?1:-1)+TFA.L.length)%TFA.L.length;u.querySelectorAll('li').forEach((x,j)=>x.classList.toggle('on',j===TFA.k));return}
+  if(e.key==='Enter'&&TFA.k>=0){e.preventDefault();tfPick(TFA.k);return}
+  if(e.key==='Escape'){e.preventDefault();window.__tfesc=Date.now();tfAcFecha();return}}
+ if(e.key==='Enter'&&t.dataset.tfi!=null){tfAcFecha();e.preventDefault();if(t.value.trim()&&+t.dataset.tfi===TFS.length-1){TFS.push('');tfRender()}const n=$(`#tfst [data-tfi="${+t.dataset.tfi+1}"]`);if(n)n.focus()}
+ if(e.key==='Enter'&&t.id==='tcn'){e.preventDefault();t.dispatchEvent(new Event('change'))}});
+$('#tcn').addEventListener('change',()=>{const v=cfix($('#tcn').value.trim());if(!v)return;if(!TFX.includes(v))TFX.push(v);$('#tcn').value='';tfMap();if(!CTN.has(v)&&!ILHA[v])toast(esc(v)+' não é um país que o mapa conhece, mas fica na viagem.')});
+$('#tf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D_=b.dataset;
+ if(D_.tfadd!==undefined){TFS.push('');tfRender();const n=$(`#tfst [data-tfi="${TFS.length-1}"]`);if(n)n.focus();return}
+ if(D_.tfrm!=null){TFS.splice(+D_.tfrm,1);if(!TFS.length)TFS=[''];tfRender();return}
+ if(D_.tfup!=null){const i=+D_.tfup;[TFS[i-1],TFS[i]]=[TFS[i],TFS[i-1]];tfRender();return}
+ if(D_.tfw!=null){$('#tw').innerHTML=whoOpts(D_.tfw);$('#tw').value=D_.tfw;$('#twc').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));return}
+ if(D_.tfxr!=null){TFX=TFX.filter(c=>c!==D_.tfxr);tfMap();return}});
+$('#tfpull').addEventListener('click',e=>{const b=e.target.closest('[data-tfpull]');if(!b)return;const v=vgGet(b.dataset.tfpull);if(!v)return;
+ TFS=v.stops.map(z=>z.n);if(!TFS.length)TFS=[''];if(v.q&&v.q.modo==='datas'&&v.q.a){$('#ta').value=v.q.a;$('#tb').value=v.q.b||v.q.a}$('#tt').value=v.nome||'';tfRender();toast('Paradas de “'+esc(v.nome||vgName(v))+'” prontas. Confiram as datas.')});
+$('#tf').addEventListener('submit',e=>{e.preventDefault();const S_=TFS.map(v=>v.trim()).filter(Boolean),a=$('#ta').value,b=$('#tb').value||a;
+ if(!S_.length){toast('Ponham pelo menos um lugar.');const n=$('#tfst [data-tfi]');if(n)n.focus();return}if(!a){toast('Falta a data de ida.');$('#ta').focus();return}
+ const R_=S_.map(tfC),c=tfAllC(),d=(R_.find(r=>r.d)||{}).d||null,t=$('#tt').value.trim()||S_.join(' → ');
+ const z={id:tid(),t,d,a:a<=b?a:b,b:a<=b?b:a,who:$('#tw').value||'dois',c,r:{}};if(S_.length>1||S_[0]!==t)z.stops=S_;st.trips.push(z);save();renderDiary();
+ const sem=S_.filter((v,i)=>!R_[i].c.length);tfReset();$('#tfbox').close();setTimeout(()=>{const el=document.querySelector(`#dlist [data-z="${z.id}"]`);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash')}},120);
+ $('#tfm').textContent=`${t} entrou no diário`+(c.length?`: ${c.join(', ')} no mapa.`:'.')+(sem.length?` Não achamos o país de ${sem.join(', ')}: dá para pôr em “outro país”.`:'');setTimeout(()=>$('#tfm').textContent='',sem.length?9000:4500)});
 function guessD(t){if(dest(t))return t;const n=norm(t).trim();if(n.length<3)return null;const W=x=>norm(x).split(/[^a-z0-9]+/).filter(w=>w.length>2&&w!=='das'&&w!=='dos');const tw=W(t);let best=null,bs=0;D.forEach(x=>{const nw=W(x[0]),aw=ALIAS[x[0]]?W(ALIAS[x[0]]):[];let sc=0;if(norm(x[0])===n)sc=9;else if(tw.length&&tw.every(w=>nw.includes(w)))sc=5;else if(tw.length&&tw.every(w=>aw.includes(w)))sc=4;else if(n.length>=5&&norm(x[0]).startsWith(n))sc=3;if(sc>bs){bs=sc;best=x[0]}});return best}
 $('#cdl').innerHTML=CT.map(c=>`<option value="${esc(c[0])}">`).join('');
 $('#clist').innerHTML=[...new Set([...CT.map(c=>c[0]).filter(n=>!/^(Ilha Bouvet|Ilhas Heard|Ilhas Menores|Território Britânico|Territórios Franceses|Ilhas Geórgia do Sul)/.test(n)),...D.flatMap(ctry).map(cfix),...Object.keys(ILHA)])].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<option value="${esc(c)}"${ILHA[c]?` label="ilha · ${esc(ILHA[c])}"`:c==='Cidade do Vaticano'?' label="Vaticano"':''}>`).join('');
@@ -4311,7 +4411,7 @@ function dPopClose(){DSEL=DSELZ=null;if(DXS){DXS=0;dxSheetFim()}$('#dpop').hidde
 function dpopClick(e){const b=e.target.closest('button');if(!b)return;
  if(b.dataset.dpx!==undefined)return dPopClose();
  if(b.dataset.dpgo){if(!document.querySelector(`#dlist [data-z="${b.dataset.dpgo}"]`)){DALL=true;renderDiary()}const el=document.querySelector(`#dlist [data-z="${b.dataset.dpgo}"]`);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}return}
- if(b.dataset.dpadd!==undefined){$('#tcn').value=DSELZ?'':DSEL;$('#tt').value=DSEL&&!DSELZ?DSEL:'';$('#tfbox').open=true;const f=$('#tf');f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>$('#tt').focus(),400);return}
+ if(b.dataset.dpadd!==undefined){tfOpen({s:[DSEL||''],x:[]});return}
  if(b.dataset.dpseen!==undefined){const c=DSEL,w=b.dataset.dpseen,i=st.seen.map(pfix).indexOf(c),raw=i>=0?st.seen[i]:c;if(i>=0&&swho(raw)===w){unKnow(raw);return}addSeen(raw,w);return}
  if(b.dataset.dpwant!==undefined){togWant(DSEL);return}
  if(b.dataset.dpdest){CF=b.dataset.dpdest;Q='';$('#dq').value='';dPopClose();go('destinos');renderList();drawMap()}}
@@ -4482,7 +4582,7 @@ function dxPais(c,quieto){DXC=c;DXS=1;DSEL=null;DSELZ=null;const P_=PEOPLE(),eu=
  dxSheet(h);if(quieto)return;try{const ll=dxLL(c),p=dxQ(`.dxc path[data-c="${CSS.escape(c)}"]`),b=p&&p.getBBox();if(ll){const r=b?Math.min(14,Math.max(4,Math.sqrt(b.width*b.height)/9)):5;dxCam([{lat:ll.lat+r*.6,lon:ll.lon-r},{lat:ll.lat-r*.6,lon:ll.lon+r}],600)}}catch(e){}}
 function dxTogKnow(c){const P_=PEOPLE(),eu=dxMe(),raw=P_.flatMap(p=>mapOf(p)).find(x=>pfix(x)===c)||c,cur=P_.filter(p=>mapOf(p).some(x=>pfix(x)===c)).map(p=>p.id);setKnows(raw,dxKn(eu).has(c)?cur.filter(x=>x!==eu.id):[...cur,eu.id])}
 function dxDest(c){if(DXS)dPopClose();go('destinos');setTimeout(()=>{try{exModo('lista',c)}catch(e){}},120)}
-function dxReg(c){if(DXS)dPopClose();if(CURT!=='diario')go('diario');setTimeout(()=>{const f=document.getElementById('tfbox');$('#tt').value=c;$('#tcn').value=c;try{if(NP()>1)$('#tw').value=dxMe().id}catch(e){}f.open=true;f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>{try{$('#ta').focus({preventScroll:true})}catch(x){}},500)},CURT==='diario'?0:200)}
+function dxReg(c){if(DXS)dPopClose();if(CURT!=='diario')go('diario');setTimeout(()=>{let w=null;try{if(NP()>1)w=dxMe().id}catch(e){}tfOpen({s:[c],x:[],who:w})},CURT==='diario'?0:200)}
 function dxSheet(h){const box=document.getElementById('dhx'),sh=dxQ('.dxsheet');sh.innerHTML=`<button type="button" class="dpx" data-dpx aria-label="Fechar">×</button>`+h;sh.hidden=false;sh.scrollTop=0;box.scrollTop=0;box.classList.add('ficha');
  dxMarca();
  try{const fl=sh.querySelectorAll('img.fl');fl.forEach(i=>i.loading='eager')}catch(e){}}
@@ -4522,7 +4622,7 @@ function dxToca(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return;let pin=nu
   if(t.closest('[data-dxplay]')){dxPlay();return}
   if(DX.play){dxFim();return}
   const z=t.closest('[data-dxz]');if(z){const id=z.dataset.dxz;DALL=true;dOpen.add(id);renderDiary();const el=document.querySelector(`#dlist [data-z="${CSS.escape(id)}"]`);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('dxfla');void el.offsetWidth;el.classList.add('dxfla');if(z.hasAttribute('data-dxnota')){const r=el.querySelector('.rt-me,.who-ask');if(r)setTimeout(()=>r.scrollIntoView({behavior:'smooth',block:'center'}),450)}}return}
-  if(t.closest('[data-dxadd]')){const f=document.getElementById('tfbox');f.open=true;f.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>{try{document.getElementById('tt').focus({preventScroll:true})}catch(x){}},500);return}
+  if(t.closest('[data-dxadd]')){tfOpen();return}
   const g=t.closest('[data-dxgo]');if(g){go(g.dataset.dxgo);return}
   const gw=t.closest('[data-dxgw]');if(gw){togWant(gw.dataset.dxgw);return}
   const ds=t.closest('[data-dxdest]');if(ds){dxDest(ds.dataset.dxdest);return}
@@ -4784,6 +4884,12 @@ function vgW(){const q=VG.q,s=VG.step,body=[];
  $('#vgds').innerHTML=`<div class="vghd"><div class="vgpr">${VG_STEPS.map((n,i)=>`<span class="${i<s?'ok':i===s?'on':''}">${n}</span>`).join('')}</div><button type="button" class="vgx" data-vgclose aria-label="Fechar">✕</button></div>
  <div class="vgbd">${body.join('')}<p class="vger" id="vger" role="alert"></p></div>
  <div class="vgft"><button type="button" class="vgb2" data-vgprev ${s?'':'hidden'}>Voltar</button><button type="button" class="vgb1" data-vgnext>${s===3?(VG.id?'Refazer viagem':'Montar viagem'):'Próximo'}</button></div>`}
+// do Explorar: a ideia montada (paradas, noites e datas da ponte) vira uma viagem já pronta para ajustar
+function vgDeMonta(){const w=dW(),s=stats(w.v[vi(w)]),ps=(EX.stops||[]).filter(p=>vgD(p.nome));if(!ps.length){vgNew('ponte');return}
+ const nt=EX.nt||[],paises=[...new Set(ps.flatMap(p=>ctry(vgD(p.nome))))];
+ const v={id:tid(),q:{modo:'datas',a:key(s.a),b:key(s.b),meses:[],dias:7,paises,surp:false,intent:ps.length>1?'varios':'um',obj:'tudo',ritmo:'medio',incKnown:false,orig:wOrig(w)},stops:ps.map((p,j)=>({n:p.nome,noites:Math.max(1,nt[j]||1)})),skip:[],skipC:[]};
+ v.nome=ps.map(p=>p.nome).join(', ').replace(/, ([^,]*)$/,' e $1');vgSave(v);VGC=v.id;VGALT=null;VGADD=false;VGCAND=null;go('viagens');vgTab();scrollTo(0,0);toast('Viagem montada a partir da ideia. Troquem paradas e noites à vontade.')}
+document.addEventListener('click',e=>{if(e.target.closest('[data-exajusta]')){e.preventDefault();vgDeMonta()}});
 function vgFinish(){const q=VG.q;const dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean));
  // o que foi tocado no passo 4 vai para st.known; o que veio pré-marcado do diário também
  let v=VG.id&&vgGet(VG.id);v=v?JSON.parse(JSON.stringify(v)):{id:tid(),stops:[]};v.q=JSON.parse(JSON.stringify(q));v.skip=[];v.skipC=[];
@@ -5092,10 +5198,10 @@ function exVizinhas(stops,m){const a=stops[stops.length-1],us=new Set(stops.map(
 async function exMonta(i,xo){const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=xo||EX.it[i],m=s.mid.getMonth();if(!x)return;exMundo(0,1);
  const stops=[{nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3],d:x.d}],n=s.off>=14?4:s.off>=9?3:s.off>=5?2:1;while(stops.length<n){const v=exVizinhas(stops,m);if(!v.length)break;stops.push(v[0])}
  EX.mode=1;EX.stops=stops;const box=document.getElementById('exh');box.classList.add('monta');exQ('svg').classList.remove('foco');const id=++EX.run;
- const tot=s.off-1,nt=stops.map((p,j)=>Math.floor(tot/stops.length)+(j<tot%stops.length?1:0)),seq=[O,...stops,O];
+ const tot=s.off-1,nt=stops.map((p,j)=>Math.floor(tot/stops.length)+(j<tot%stops.length?1:0)),seq=[O,...stops,O];EX.nt=nt;
  const r=exQ('.exrota');r.hidden=false;const on=inPlanQ(w.id,k,x.d[0]);if(EX.guia)exGuia(3);
  r.innerHTML=`<span class="exk">🧳 Montar · ${s.off} dias · ${esc(w.n)}</span><h3>${esc(stops.map(p=>p.nome).join(', ').replace(/, ([^,]*)$/,' e $1'))}</h3><div class="extrs"></div>
-  <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exp="${esc(x.d[0])}">${on?'✓ No plano':'Pôr no plano'}</button><button type="button" class="exmt" data-vgnew="ponte">Ajustar paradas e noites</button></div><button type="button" class="exvolta" data-exvolta>← Outras ideias</button>`;
+  <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exp="${esc(x.d[0])}">${on?'✓ No plano':'Pôr no plano'}</button><button type="button" class="exmt" data-exajusta>Ajustar paradas e noites</button></div><button type="button" class="exvolta" data-exvolta>← Outras ideias</button>`;
  exLimpa(O);let H=0;for(let j=0;j<seq.length-1;j++){if(id!==EX.run)return;const a=seq[j],b=seq[j+1],hp=exHop(a,b);if(hp.m==='voo'&&(j===0||j===seq.length-2&&stops.length===1))hp.h=x.h;await exCam([a,b],600);if(id!==EX.run)return;
   r.querySelector('.extrs').insertAdjacentHTML('beforeend',`<div class="extrr"><span>${hp.ic}</span>${esc(a.nome)} → ${esc(b.nome)}<small>${hp.m} · ${hrs(hp.h)} h</small></div>`+(j<stops.length?`<div class="extrr st"><span>●</span>${esc(b.nome)} · ${nt[j]} ${nt[j]===1?'noite':'noites'}</div>`:''));
   await exAnda(exSeg(a,b,hp),hp.ic,Math.min(1600,650+hp.km/3),id);if(id!==EX.run)return;H+=hp.h;if(j<stops.length){exDot(b,'expin');exLab(b,b.nome,nt[j]+(nt[j]===1?' noite':' noites'));if(navigator.vibrate)navigator.vibrate(8)}}
@@ -5318,15 +5424,15 @@ const TR={at:0,auto:false,cid:null,sel:null,tm:[]};
 const trQ=s=>document.querySelector('#tour '+s),trQQ=s=>[...document.querySelectorAll('#tour '+s)];
 const trLater=(f,ms)=>TR.tm.push(setTimeout(f,ms));
 const TRCOR=[['var(--c0)','#fff'],['var(--bg)','var(--ink)'],['var(--c2)','var(--f2)'],['var(--c3)','var(--ink)'],['var(--c4)','var(--ink)'],['var(--c5)','#f2f2f3']];
-function trOpen(auto){const t=document.getElementById('tour');if(!t)return;TR.auto=!!auto;TR.sel=null;t.hidden=false;document.documentElement.classList.add('trab');
+function trOpen(auto){const t=document.getElementById('tour');if(!t)return;TR.auto=!!auto;TR.t0=Date.now();TR.mexeu=0;if(!trOpen.lig){trOpen.lig=1;['pointerdown','keydown'].forEach(ev=>t.addEventListener(ev,()=>{TR.mexeu=1}))}TR.sel=null;t.hidden=false;document.documentElement.classList.add('trab');
  TR.cid=auto?null:VG_ORIG.find(o=>o[1]===(st.orig||'BCN'))||null;trGo(0)}
 function trClose(){const t=document.getElementById('tour');if(!t||t.hidden)return;TR.tm.forEach(clearTimeout);TR.tm=[];t.hidden=true;document.documentElement.classList.remove('trab');LS.set('pontes_wel','1');
  const m=document.querySelector('meta[name=theme-color]');if(m)m.content=PALTC[document.documentElement.dataset.pal]||'#2450e6'}
 // O tour abre sozinho só na primeira vez: sem conta, sem viagens, sem nada no plano e sem convite no link.
 function trMaybe(){const t=document.getElementById('tour');if(!t)return;
- if(new URLSearchParams(location.search).has('tour')&&!trMaybe.feito){trMaybe.feito=1;trOpen(true);return}
+ if(new URLSearchParams(location.search).has('tour')&&!trMaybe.feito){trMaybe.feito=1;trOpen(true);TR.link=1;return}
  const novo=!LS.get('pontes_wel')&&!USER&&!(st.trips||[]).length&&!Object.keys(st.plan||{}).length&&!new URLSearchParams(location.search).get('g');
- if(novo&&t.hidden&&!trMaybe.feito){trMaybe.feito=1;trOpen(true)}else if(!novo&&!t.hidden&&TR.auto&&USER)trClose()}
+ if(novo&&t.hidden&&!trMaybe.feito){trMaybe.feito=1;trOpen(true)}else if(!novo&&!t.hidden&&TR.auto&&USER&&!TR.link&&!TR.mexeu&&Date.now()-(TR.t0||0)<4000)trClose()}// quem já tem conta e acabou de abrir: fecha; quem já está vendo o tour (ou veio pelo link ?tour) continua
 function trGo(p){if(p===2&&!TR.cid)p=1;if(p<0||p>5)return;if(p===4)return trExplora();TR.tm.forEach(clearTimeout);TR.tm=[];TR.at=p;
  if(p>=2&&!TR.sel)TR.sel=trMelhor();
  trQQ('.trp').forEach(s=>{const k=+s.dataset.p;s.classList.toggle('on',k===p);s.classList.toggle('sai',k<p)});
@@ -5495,7 +5601,7 @@ function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;con
    :`<p class="gsub">Ainda nenhuma no diário${nx?`. A primeira pode ser <b>${esc(nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d))}</b>`:''}.</p>`}
  else L+=U.length?`<p class="gsub">${U.length} ${U.length===1?'país':'países'} no seu mapa</p><div class="gfl">${U.map(c=>`<span>${flag(c)} ${esc(c)}</span>`).join('')}</div>`:`<p class="gsub">Marque no mapa onde você já esteve.</p>`;
  L+=ul?`<button type="button" class="gult" data-grto="diario"><span>${tj.length===1?'A viagem de vocês no diário':`A última de ${tj.length} viagens juntos no diário`}</span><b>${esc(ul.t)}</b><small>${fmtR(P(ul.a),P(ul.b))}</small><em>Abrir o diário</em></button>`
-  :`<div class="gvz"><div><b>${n>1?'Já viajaram juntos?':'Seu diário ainda está em branco'}</b>Registr${n>1?'em no diário e ela aparece aqui':'e uma viagem que você fez e ela aparece aqui'}.</div><button type="button" class="gpri" data-grto="diario">Registrar viagem</button></div>`;
+  :`<div class="gvz"><div><b>${n>1?'Já viajaram juntos?':'Seu diário ainda está em branco'}</b>Registr${n>1?'em no diário e ela aparece aqui':'e uma viagem que você fez e ela aparece aqui'}.</div><button type="button" class="gpri" data-tfopen>Registrar viagem</button></div>`;
  if(n>1&&A.length)L+=`<h3 class="gh3">${n===2?'Os dois já conhecem':'Todos já conhecem'}</h3><p class="gsub">${A.length} ${A.length===1?'país':'países'} onde cada um já foi, em viagens separadas</p><div class="gfl gamb">${A.map(c=>`<span>${flag(c)} ${esc(c)}</span>`).join('')}</div>`;
  L+='</section>';
  // para onde querem ir: só o que o grupo vai fazer (plano e férias do grupo)
