@@ -1476,6 +1476,15 @@ html.trab,html.trab body{overflow:hidden}
 .exraio{left:12px;right:auto;width:min(300px,calc(100% - 84px))}
 .exgr{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .exctl .exsb{background:light-dark(rgba(255,255,255,.92),rgba(11,11,12,.85));color:var(--ink);border-color:var(--bd)}
+/* desktop: destaque do país sob o mouse e etiqueta; sem blur atrás dos controles (pesa na pintura do mapa) */
+@media (hover:hover) and (pointer:fine){
+ .exct path:hover,.exct path.hov{fill:color-mix(in srgb,var(--pop,var(--acc)) 14%,transparent);stroke:color-mix(in srgb,var(--pop,var(--acc)) 55%,transparent);stroke-width:1;vector-effect:non-scaling-stroke}
+ .dxc path:hover{fill:color-mix(in srgb,var(--pop,var(--acc)) 30%,var(--land));stroke:var(--pop,var(--acc));stroke-width:1}
+ .dxc path.on:hover{fill:color-mix(in srgb,var(--pop,var(--acc)) 85%,#fff)}
+ #exh *,#dhx *,.dhx *{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+}
+.extip{position:absolute;left:0;top:0;z-index:7;pointer-events:none;display:flex;align-items:baseline;gap:6px;padding:5px 10px;border-radius:10px;font-size:.8rem;background:light-dark(#fff,#1a1c1b);color:var(--ink);border:1px solid var(--bd);box-shadow:0 4px 14px rgba(0,0,0,.15);white-space:nowrap}
+.extip[hidden]{display:none}.extip small{color:var(--mut);font-size:.72rem}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1556,7 +1565,7 @@ html.trab,html.trab body{overflow:hidden}
  <div class="exbaixo"><div class="extr" role="list"></div><div class="expt" aria-hidden="true"></div></div>
  <div class="expsheet" hidden role="dialog" aria-label="Escolher a ponte"><div class="exph2"><b>Qual ponte?</b><button type="button" data-exponx>Pronto</button></div><div class="expbody"></div></div>
  <div class="exraio" hidden role="dialog" aria-label="Raio de busca"></div><div class="exctl"><button type="button" class="exsb" data-exsurp aria-label="Surpreenda-me"><i>✨</i><span>Surpresa</span></button><button type="button" class="exmb" aria-label="Ver o mundo"><i>🌍</i><span>Mundo</span></button><span class="exzm"><button type="button" data-exzoom="+" aria-label="Aproximar">＋</button><button type="button" data-exzoom="-" aria-label="Afastar">－</button></span></div>
- <div class="exmini excd on" hidden></div>
+ <div class="exmini excd on" hidden></div><div class="extip" hidden></div>
  <div class="exrota" hidden></div>
 </div>
 <section class="band mapband">
@@ -4021,7 +4030,7 @@ function dxCam(pts,ms){const svg=dxQ('svg'),ps=pts.map(p=>Array.isArray(p)?p:dxX
  const to=[(x0+x1)/2-w*.47,(y0+y1)/2-h*((vis[0]+vis[1])/2),w,h],de=DX.vb.slice(),t0=performance.now(),tok=++DX.cam;
  if(!ms||matchMedia('(prefers-reduced-motion: reduce)').matches){DX.vb=to;svg.setAttribute('viewBox',to.join(' '));dxEsc();return Promise.resolve()}
  return new Promise(res=>{const f=t=>{if(tok!==DX.cam)return res();const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2;DX.vb=de.map((v,i)=>v+(to[i]-v)*e);svg.setAttribute('viewBox',DX.vb.join(' '));dxEsc();if(k<1)requestAnimationFrame(f);else res()};requestAnimationFrame(f)})}
-function dxEsc(){const u=DX.vb[2]/100;dxQQ('.dxpin').forEach(c=>c.setAttribute('r',u*(c.classList.contains('at')?1.5:.85)));dxQQ('.dxpin').forEach(c=>c.style.strokeWidth=u*.3);
+function dxEsc(){const u=DX.vb[2]/Math.max(320,dxQ("svg").clientWidth||390)*3.9;dxQQ('.dxpin').forEach(c=>c.setAttribute('r',u*(c.classList.contains('at')?1.5:.85)));dxQQ('.dxpin').forEach(c=>c.style.strokeWidth=u*.3);
  dxQQ('.dxwant').forEach(t=>{t.setAttribute('x',t.dataset.x);t.setAttribute('y',+t.dataset.y+u*1.3);t.style.fontSize=u*3.6+'px'});const hm=dxQ('.dxhm');if(hm){const x=+hm.dataset.x,y=+hm.dataset.y,r=u*1.1;hm.setAttribute('x',x-r);hm.setAttribute('y',y-r);hm.setAttribute('width',2*r);hm.setAttribute('height',2*r);hm.style.strokeWidth=u*.3}
  dxQQ('.dxlab').forEach(t=>{t.style.fontSize=u*3.6+'px';t.style.strokeWidth=u*.8+'px';t.setAttribute('x',+t.dataset.x+u*2.2);t.setAttribute('y',+t.dataset.y-u*1.6)});
  const v=dxQ('.dxveh');if(v)v.style.fontSize=u*5.5+'px';dxQQ('.dxarc').forEach(p=>{p.style.strokeWidth=u*(p.classList.contains('vel')?.45:.7);if(p.classList.contains('fut')&&p.dataset.ok)p.style.strokeDasharray=`${u*1.4} ${u*1.6}`})}
@@ -4637,10 +4646,12 @@ function exHop(a,b){const k=exKm([a.lat,a.lon],[b.lat,b.lon]);if(k>550)return{m:
  const pa=x=>String(x.pais||'').split(',')[0].trim(),tr=VG_TREM.has(pa(a))&&VG_TREM.has(pa(b))&&k>60,rd=k*1.25;return{m:tr?'trem':'carro',ic:tr?'🚆':'🚗',h:Math.max(.5,Math.round((tr?.6+rd/105:.3+rd/75)*2)/2),km:k}}
 function exCam(pts,ms){const svg=exQ('svg'),ps=pts.map(p=>Array.isArray(p)?p:exXY(p)),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]);
  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),vis=EX.mode?[.1,.42]:EX.guia===1?[.2,.92]:[.2,.7],fr=vis[1]-vis[0];
- let w=Math.max(70,(x1-x0)*1.5),h=Math.max(9,(y1-y0)*1.35)/fr;const a=(svg.clientWidth||360)/(svg.clientHeight||500);if(w/h>a)h=w/a;else w=h*a;if(w>1500){w=1500;h=w/a}
+ const cw=svg.clientWidth||360;let w=Math.max(Math.max(70,cw*.18),(x1-x0)*1.5),h=Math.max(9,(y1-y0)*1.35)/fr;const a=cw/(svg.clientHeight||500);if(w/h>a)h=w/a;else w=h*a;if(w>1500){w=1500;h=w/a}
  const to=[(x0+x1)/2-w*.44,(y0+y1)/2-h*((vis[0]+vis[1])/2),w,h],de=EX.vb.slice(),t0=performance.now(),tok=++EX.cam;
- return new Promise(res=>{const f=t=>{if(tok!==EX.cam)return res();const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2;EX.vb=de.map((v,i)=>v+(to[i]-v)*e);svg.setAttribute('viewBox',EX.vb.join(' '));exEsc();if(k<1)requestAnimationFrame(f);else res()};requestAnimationFrame(f)})}
-function exEsc(){const u=EX.vb[2]/100;exQQ('.exp').forEach(c=>c.setAttribute('r',u*(c.classList.contains('at')?2:c.classList.contains('id')?1.5:.4)));
+ return new Promise(res=>{const f=t=>{if(tok!==EX.cam)return res();const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2;EX.vb=de.map((v,i)=>v+(to[i]-v)*e);svg.setAttribute('viewBox',EX.vb.join(' '));if(k<1){exEscQ();requestAnimationFrame(f)}else{exEsc();res()}};requestAnimationFrame(f)})}
+const exU=()=>EX.vb[2]/Math.max(320,exQ("svg").clientWidth||390)*3.9;
+function exEscQ(){const u=exU();clearTimeout(EX.escT);if(EX.uq&&Math.abs(Math.log(u/EX.uq))<.4){EX.escT=setTimeout(exEsc,140);return}exEsc()}
+function exEsc(){const u=exU();EX.uq=u;clearTimeout(EX.escT);exQQ('.exp').forEach(c=>c.setAttribute('r',u*(c.classList.contains('at')?2:c.classList.contains('id')?1.5:.4)));
  exQQ('.exo,.expin').forEach(c=>c.setAttribute('r',u*1.3));exQQ('.exlab').forEach(t=>{t.style.fontSize=u*3.6+'px';t.style.strokeWidth=u*.8+'px';t.setAttribute('x',+t.dataset.x+u*2.2);t.setAttribute('y',+t.dataset.y-u*1.6)});
  exQQ('.exrl').forEach(t=>{t.style.fontSize=u*2.7+'px';t.style.strokeWidth=u*.7+'px';t.setAttribute('x',t.dataset.x);t.setAttribute('y',+t.dataset.y+u*2.6)});
  {const L=exQQ('.exlab');L.forEach(t=>t.style.display='');for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++){const a=L[i],b=L[j];if(Math.abs(a.dataset.y-b.dataset.y)<u*5&&Math.abs(a.dataset.x-b.dataset.x)<u*28)a.style.display='none'}}
@@ -4736,9 +4747,9 @@ function exqLista(q){const r=document.getElementById('exqr'),n=trNorm(q.trim());
 // mapa livre: arrastar, pinça/roda para zoom, tocar num ponto; 🌍 abre o mundo inteiro sem o carrossel
 function exVbSet(v){const svg=exQ('svg'),a=(svg.clientWidth||360)/(svg.clientHeight||500);let w=Math.min(1700,Math.max(5,v[2])),h=w/a;
  const cx=v[0]+v[2]/2,cy=v[1]+v[3]/2;let x=cx-w/2,y=cy-h/2;x=Math.min(960-w*.2,Math.max(-w*.8,x));y=Math.min(500-h*.2,Math.max(-h*.8,y));
- EX.vb=[x,y,w,h];svg.setAttribute('viewBox',EX.vb.join(' '));exEsc()}
+ EX.vb=[x,y,w,h];svg.setAttribute('viewBox',EX.vb.join(' '));exEscQ()}
 function exTween(to,ms){const de=EX.vb.slice(),t0=performance.now(),tok=++EX.cam;const f=t=>{if(tok!==EX.cam)return;const k=Math.max(0,Math.min(1,(t-t0)/ms)),e=k<.5?2*k*k:1-(-2*k+2)**2/2;
- EX.vb=de.map((v,i)=>v+(to[i]-v)*e);exQ('svg').setAttribute('viewBox',EX.vb.join(' '));exEsc();if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+ EX.vb=de.map((v,i)=>v+(to[i]-v)*e);exQ('svg').setAttribute('viewBox',EX.vb.join(' '));if(k<1){exEscQ();requestAnimationFrame(f)}else exEsc()};requestAnimationFrame(f)}
 function exPt(cx,cy){const svg=exQ('svg'),m=svg.getScreenCTM();if(!m)return[0,0];const q=new DOMPoint(cx,cy).matrixTransform(m.inverse());return[q.x,q.y]}
 function exZoom(f,cx,cy){const[px,py]=exPt(cx,cy),v=EX.vb,w=v[2]*f,h=v[3]*f;exVbSet([px-(px-v[0])*f,py-(py-v[1])*f,w,h])}
 function exMundo(on,quieto){const box=document.getElementById('exh');if(!box)return;EX.mundo=on?1:0;box.classList.toggle('mundo',!!on);exQ('.exmini').hidden=true;
@@ -4828,6 +4839,14 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
   if(t.closest('[data-exsurp]')){exQ('.expsheet').hidden=true;return exSurpresa()}
   if((b=t.closest('[data-exsp]'))&&EX.sx){const o=EX.sx,on=!inPlanQ(o.w,o.v,o.d);togglePlan(o.w,o.v,o.d);b.classList.toggle('on',on);b.textContent=on?'✓ No plano':'Pôr no plano';if(on)exFesta(b);return}
   if((b=t.closest('[data-exmm]'))&&EX.mini)return exMonta(-1,EX.mini)})})();
+(()=>{const svg=document.querySelector('#exh svg'),box=document.getElementById('exh');if(!svg||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;let H=null,N=null,q=null,raf=0,last='';
+ const cnt=c=>{if(!N){N={};D.forEach(d=>{if(ILHA[d[0]]){N[d[0]]=(N[d[0]]||0)+1;return}new Set(ctry(d).map(cfix)).forEach(x=>N[x]=(N[x]||0)+1)})}return N[c]||0};
+ const fim=()=>{const t=exQ('.extip');if(t)t.hidden=true;last='';if(H){H.classList.remove('hov');H=null}};
+ svg.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||e.buttons)return fim();q=e;if(!raf)raf=requestAnimationFrame(()=>{raf=0;const e=q,p=document.elementsFromPoint(e.clientX,e.clientY).find(x=>x.matches&&x.matches('.exct path')),t=exQ('.extip');
+  if(H&&H!==p)H.classList.remove('hov');H=p;if(p)p.classList.add('hov');
+  if(!p||EX.mode){fim();return}const c=p.dataset.c;if(c!==last){last=c;const n=cnt(c);t.innerHTML=`${flag(c)} <b>${esc(c)}</b><small>${n?n+(n>1?' destinos':' destino'):'sem destinos ainda'}</small>`}
+  const r=box.getBoundingClientRect();t.style.transform=`translate(${Math.round(e.clientX-r.left+14)}px,${Math.round(e.clientY-r.top+16)}px)`;t.hidden=false})});
+ svg.addEventListener('pointerleave',fim);svg.addEventListener('pointerdown',fim)})();
 window.exGuiaIni=o=>{exModo('mapa');EX.guia=1;EX.gx=o||null;EX.key='';const box=document.getElementById('exh');box.classList.add('guia','g1')};
 (()=>{const box=document.getElementById('exh');if(!box)return;let tmo=null;
  {const bd=box.querySelector('.expbody');['dbr','dvar'].forEach(i=>{const e=document.getElementById(i);if(e)bd.appendChild(e)})}
