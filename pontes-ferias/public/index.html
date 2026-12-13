@@ -1623,6 +1623,11 @@ html.trab,html.trab body{overflow:hidden}
 .gfl{display:flex;flex-wrap:wrap;gap:8px}
 .gfl span{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--bd);border-radius:999px;padding:6px 12px;font-size:14px;background:var(--pan)}
 .gfl .fl{width:18px;height:13px;border-radius:2px;object-fit:cover}
+.gh3{font-family:var(--disp);font-size:17px;font-weight:600;margin:30px 0 2px}
+.gamb span{background:transparent;border-style:dashed;color:var(--mut)}
+.gjf span{border-color:color-mix(in srgb,var(--acc) 55%,var(--bd))}
+.gdot.gjt{background:var(--acc)}
+.gvz .gpri{flex:none;white-space:nowrap}
 .gvz{margin-top:22px;border:1px dashed var(--bd);border-radius:16px;padding:18px;color:var(--mut);font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:14px}
 .gvz b{color:var(--ink);display:block;font-weight:600}
 .gsec .gvz:first-of-type{margin-top:0}
@@ -5218,7 +5223,8 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
  const nm=p=>String(p.nome||'').split(' ')[0]||'Alguém';
  const txt=c=>{const P_=PEOPLE(),n=P_.length,foi=P_.filter(p=>dxSabe(p).has(c)),qer=P_.filter(p=>desOf(p.id).includes(c)||(n<2&&(st.want||[]).map(pfix).includes(c)));
   if(n<2||DX.modo!=='g')return foi.length?'você já foi':qer.length?'na sua lista':'ainda não foi';
-  if(foi.length===n)return n===2?'os dois já foram':'todos já foram';
+  if(grJuntos().J.has(c))return 'vocês foram juntos';
+  if(foi.length===n)return n===2?'os dois já conhecem, cada um na sua':'todos já conhecem';
   const a=foi.length?`${dxNomes(foi.map(nm))} já ${foi.length>1?'foram':'foi'}`:'';
   const w=qer.filter(p=>!foi.includes(p)),b=w.length?`${dxNomes(w.map(nm))} ${w.length>1?'querem':'quer'} ir`:'';
   return [a,b].filter(Boolean).join(' · ')||'ninguém foi ainda'};
@@ -5412,35 +5418,37 @@ document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.tar
 var GSEL='todos';
 // férias marcadas que são do grupo todo (as de uma pessoa só ficam na aba Viagens)
 function exGrupo(x){return !x||NP()<2||x.who==null||x.who==='dois'||(Array.isArray(x.who)&&x.who.length>=NP())}
+function grJuntos(){const n=NP(),tj=(st.trips||[]).filter(z=>z.a&&z.b&&n>1&&whoIds(z.who).length>=n).sort((a,b)=>P(b.a)-P(a.a));return{tj,J:new Set(tj.flatMap(tPl))}}
 function grPaint(){const G=dxGrupo();if(NP()<2){dxPinta(new Set(),G.U,pcVar(pcOf(dxMe().id)));return}
- if(!PEOPLE().some(p=>p.id===GSEL)&&GSEL!=='juntos')GSEL='todos';
- if(GSEL==='todos')dxPintaG(G);else if(GSEL==='juntos')dxPinta(new Set(),G.all,'var(--pc-todos)');else{const x=G.S.find(y=>y[0].id===GSEL);dxPinta(new Set(),x?x[1]:new Set(),pcVar(pcOf(GSEL)))}
+ if(!PEOPLE().some(p=>p.id===GSEL)&&GSEL!=='ambos'&&!(GSEL==='juntos'&&grJuntos().J.size))GSEL='todos';
+ if(GSEL==='todos')dxPintaG(G);else if(GSEL==='ambos')dxPinta(new Set(),G.all,'var(--pc-todos)');else if(GSEL==='juntos')dxPinta(grJuntos().J,new Set(),'');else{const x=G.S.find(y=>y[0].id===GSEL);dxPinta(new Set(),x?x[1]:new Set(),pcVar(pcOf(GSEL)))}
  document.querySelectorAll('[data-gsel]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.gsel===GSEL))}
 function grNome(){return GDOC&&GDOC.nome||(USER?(NP()>1?'Nosso grupo':'Seu grupo'):(NP()>1?'Neste aparelho':'Suas viagens'))}
 function grMapUI(G){const box=document.getElementById('dhx');if(!box)return;let u=box.querySelector('.gmui');if(!u){u=document.createElement('div');u.className='gmui';box.appendChild(u)}
  const P_=G.P_,n=NP();if(n<2){u.innerHTML='';return}
  const so=p=>[...G.S.find(x=>x[0].id===p.id)[1]].filter(c=>isC(c)&&G.S.every(x=>x[0].id===p.id||!x[1].has(c))).length,tod=[...G.all].filter(isC).length,alg=[...G.U].filter(isC).length-tod-P_.reduce((a,p)=>a+so(p),0);
- const nos=n===2?'os dois':'todos';
- u.innerHTML=`<div class="gseg" role="group" aria-label="Ver no mapa"><button type="button" data-gsel="todos" aria-pressed="${GSEL==='todos'}">Todos</button>${P_.map(p=>`<button type="button" data-gsel="${esc(p.id)}" aria-pressed="${GSEL===p.id}"><i class="gdot" style="background:${pcVar(pcOf(p.id))}"></i>${esc(p.nome)}</button>`).join('')}<button type="button" data-gsel="juntos" aria-pressed="${GSEL==='juntos'}"><i class="gdot" style="background:var(--pc-todos)"></i>${n===2?'Os dois':'Todos juntos'}</button></div>
- <div class="gleg">${P_.map(p=>`<span>${pcBtn(p)}só ${esc(p.nome)} <b>${so(p)}</b></span>`).join('')}${alg>0?`<span><i class="gdot gmx" style="background:repeating-linear-gradient(45deg,${pcVar(pcOf(P_[0].id))} 0 3px,${pcVar(pcOf(P_[1].id))} 3px 6px)"></i>alguns <b>${alg}</b></span>`:''}<span><i class="gdot" style="background:var(--pc-todos)"></i>${nos} <b>${tod}</b></span><span class="gdica">Toque na bolinha do seu nome para trocar a cor</span></div>`}
+ const nos=n===2?'os dois':'todos',JN=[...grJuntos().J].filter(isC).length;
+ u.innerHTML=`<div class="gseg" role="group" aria-label="Ver no mapa"><button type="button" data-gsel="todos" aria-pressed="${GSEL==='todos'}">Todos</button>${P_.map(p=>`<button type="button" data-gsel="${esc(p.id)}" aria-pressed="${GSEL===p.id}"><i class="gdot" style="background:${pcVar(pcOf(p.id))}"></i>${esc(p.nome)}</button>`).join('')}<button type="button" data-gsel="ambos" aria-pressed="${GSEL==='ambos'}" title="Países que cada um já conhece, mesmo em viagens separadas"><i class="gdot" style="background:var(--pc-todos)"></i>${n===2?'Os dois conhecem':'Todos conhecem'}</button>${JN?`<button type="button" data-gsel="juntos" aria-pressed="${GSEL==='juntos'}" title="Viagens que vocês fizeram juntos"><i class="gdot gjt"></i>Juntos <b>${JN}</b></button>`:''}</div>
+ <div class="gleg">${P_.map(p=>`<span>${pcBtn(p)}só ${esc(p.nome)} <b>${so(p)}</b></span>`).join('')}${alg>0?`<span><i class="gdot gmx" style="background:repeating-linear-gradient(45deg,${pcVar(pcOf(P_[0].id))} 0 3px,${pcVar(pcOf(P_[1].id))} 3px 6px)"></i>alguns <b>${alg}</b></span>`:''}<span><i class="gdot" style="background:var(--pc-todos)"></i>${nos} conhecem <b>${tod}</b></span><span class="gdica">Toque na bolinha do seu nome para trocar a cor</span></div>`}
 function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;const G=dxGrupo(),P_=G.P_,n=NP(),t0=new Date();t0.setHours(0,0,0,0);
  const U=[...G.U].filter(isC),A=[...G.all].filter(isC),nos=n===2?'os dois':'todos',ini=p=>esc(((p.nome||'?').trim()[0]||'?').toUpperCase());
- const frase=n>1?(U.length?`Juntos, vocês já pisaram em <b>${U.length} ${U.length===1?'país':'países'}</b>.${A.length?` Em <b>${A.length===1?'1 deles':A.length+' deles'}</b>, ${nos}.`:` Ainda nenhum em que ${nos} foram.`}`:'O mapa de vocês ainda está em branco. Toquem num país para marcar onde cada um já foi.')
+ const {tj,J}=grJuntos(),JC=[...J].filter(isC);
+ const frase=n>1?(U.length?`Somando os mapas, vocês conhecem <b>${U.length} ${U.length===1?'país':'países'}</b>${A.length?`, e <b>${A.length}</b> deles ${nos} já conhecem, cada um na sua viagem`:''}. ${tj.length?`Juntos, já foram a <b>${JC.length||tj.length} ${(JC.length||tj.length)===1?'lugar':'lugares'}</b>.`:'A primeira viagem juntos ainda está por vir.'}`:'O mapa de vocês ainda está em branco. Toquem num país para marcar onde cada um já foi.')
   :(U.length?`Você já pisou em <b>${U.length} ${U.length===1?'país':'países'}</b>. Convide alguém para juntar os mapas.`:'Toque num país do mapa para marcar onde você já foi, e convide alguém para planejar junto.');
  cap.innerHTML=`<div class="wrap gcw"><div class="gtt"><div class="gav" aria-hidden="true">${P_.slice(0,6).map(p=>`<i style="background:${pcVar(pcOf(p.id))}">${ini(p)}</i>`).join('')}${P_.length>6?`<i class="gmore">+${P_.length-6}</i>`:''}</div><h1>${esc(grNome())}</h1><p class="glede">${frase}</p></div>
   <div class="gacts"><button type="button" class="gbtn${n<2?' pri':''}" data-grinv>${USER?(n<2?'＋ Convidar alguém':'＋ Convidar'):'Entrar para convidar'}</button><button type="button" class="gbtn" data-grcfg>⚙️ Grupo</button></div></div>`;
  grMapUI(G);
  // o que já viveram juntos
- const tj=st.trips.filter(z=>z.a&&z.b&&whoIds(z.who).length>=n).sort((a,b)=>P(b.a)-P(a.a)),ul=tj[0];
- let L=`<section class="gsec"><h2>${n>1?'O que já viveram juntos':'Onde você já esteve'}</h2>`;
- const lst=n>1?A:U;
- L+=lst.length?`<p class="gsub">${n>1?`${lst.length===1?'O país':'Os '+lst.length+' países'} onde ${nos} já estiveram`:`${lst.length} ${lst.length===1?'país':'países'} no seu mapa`}</p><div class="gfl">${lst.map(c=>`<span>${flag(c)} ${esc(c)}</span>`).join('')}</div>`
-  :`<p class="gsub">${n>1?`Ainda não tem um país em que ${nos} foram. Marquem no mapa onde cada um já esteve.`:'Marque no mapa onde você já esteve.'}</p>`;
+ const ul=tj[0],rows=planRows().filter(r=>r.s.b>=t0&&(r.ex==null||exGrupo(st.ex[r.ex]))),nx=rows[0];
+ let L=`<section class="gsec"><h2>${n>1?'Viagens juntos':'Onde você já esteve'}</h2>`;
+ if(n>1){L+=tj.length?`<p class="gsub">${tj.length===1?'A viagem que vocês fizeram juntos':tj.length+' viagens que vocês fizeram juntos'}</p>${JC.length?`<div class="gfl gjf">${JC.map(c=>`<span>${flag(c)} ${esc(c)}</span>`).join('')}</div>`:''}`
+   :`<p class="gsub">Ainda nenhuma no diário${nx?`. A primeira pode ser <b>${esc(nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d))}</b>`:''}.</p>`}
+ else L+=U.length?`<p class="gsub">${U.length} ${U.length===1?'país':'países'} no seu mapa</p><div class="gfl">${U.map(c=>`<span>${flag(c)} ${esc(c)}</span>`).join('')}</div>`:`<p class="gsub">Marque no mapa onde você já esteve.</p>`;
  L+=ul?`<button type="button" class="gult" data-grto="diario"><span>${tj.length===1?'A viagem de vocês no diário':`A última de ${tj.length} viagens juntos no diário`}</span><b>${esc(ul.t)}</b><small>${fmtR(P(ul.a),P(ul.b))}</small><em>Abrir o diário</em></button>`
-  :`<div class="gvz"><div><b>${n>1?'O diário de vocês ainda está em branco':'Seu diário ainda está em branco'}</b>Registr${n>1?'em uma viagem que fizeram juntos':'e uma viagem que você fez'} e ela aparece aqui.</div><button type="button" class="gpri" data-grto="diario">Registrar viagem</button></div>`;
+  :`<div class="gvz"><div><b>${n>1?'Já viajaram juntos?':'Seu diário ainda está em branco'}</b>Registr${n>1?'em no diário e ela aparece aqui':'e uma viagem que você fez e ela aparece aqui'}.</div><button type="button" class="gpri" data-grto="diario">Registrar viagem</button></div>`;
+ if(n>1&&A.length)L+=`<h3 class="gh3">${n===2?'Os dois já conhecem':'Todos já conhecem'}</h3><p class="gsub">${A.length} ${A.length===1?'país':'países'} onde cada um já foi, em viagens separadas</p><div class="gfl gamb">${A.map(c=>`<span>${flag(c)} ${esc(c)}</span>`).join('')}</div>`;
  L+='</section>';
  // para onde querem ir: só o que o grupo vai fazer (plano e férias do grupo)
- const rows=planRows().filter(r=>r.s.b>=t0&&(r.ex==null||exGrupo(st.ex[r.ex]))),nx=rows[0];
  let R=`<section class="gsec"><h2>${n>1?'Para onde querem ir':'Para onde você quer ir'}</h2><p class="gsub">${nx?`A próxima e o que está na ${n>1?'lista do grupo':'sua lista'}`:`O que está na ${n>1?'lista do grupo':'sua lista'}`}</p>`;
  if(nx){const dd=Math.max(0,Math.round((nx.s.a-t0)/864e5)),nm=nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d);R+=`<button type="button" class="gprox" ${nx.ex!=null?'data-grto="plano"':`data-grpon="${esc(nx.w.id)}"`}><span><small>Próxima viagem · ${fmtR(nx.s.a,nx.s.b)}</small><b>${esc(nm)}</b></span><span class="gcd">${dd===0?'<b>Hoje</b>':dd===1?'<b>Amanhã</b>':`<b>${dd}</b><small>dias</small>`}</span></button>`}
  else R+=`<div class="gvz"><div><b>Nenhuma viagem marcada ainda</b>Escolham uma ponte ou datas e montem a próxima juntos.</div><button type="button" class="gpri" data-grnew>Montar viagem</button></div>`;
