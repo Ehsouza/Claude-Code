@@ -856,6 +856,17 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .vgseg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--pan);border-radius:14px;padding:4px}
 .vgseg button{border:0;background:none;border-radius:10px;padding:10px;min-height:44px;font-weight:500}
 .vgseg [aria-pressed=true]{background:var(--bg);color:var(--acc);font-weight:600;box-shadow:0 1px 4px rgb(0 0 0/.12)}
+.vgdx{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.vgpe{display:grid;grid-template-columns:auto 44px 1fr 44px;align-items:center;gap:6px;border:1px solid var(--bd);border-radius:14px;padding:6px 6px 6px 12px}
+.vgpe span{font-size:13px;color:var(--mut);margin-right:4px}.vgpe b{text-align:center;font-size:15px;white-space:nowrap}
+.vgpe button{height:40px;border-radius:10px;border:1px solid var(--bd);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}.vgpe button:disabled{opacity:.35}
+.vgdsum{margin:10px 0 6px;font-size:14px;color:var(--mut)}.vgdsum b{color:var(--ink)}
+.vgcal{position:relative;border:1px solid var(--bd);border-radius:16px;padding:12px}
+.vgcn{position:absolute;top:8px;right:8px;display:flex;gap:6px}.vgcn button{width:34px;height:34px;border-radius:50%;border:1px solid var(--bd);background:transparent;color:var(--ink);font-size:1.1rem;cursor:pointer}
+.vgcms{display:grid;grid-template-columns:1fr 1fr;gap:18px}.vgmn{display:block;font-size:14px;margin:6px 0 8px;height:22px}
+.vgcal .calg button{height:38px}
+.vgleg{display:flex;gap:12px;align-items:center;margin:8px 0 0;font-size:12px;color:var(--mut)}.vgleg i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:-6px}.vgleg .l1{background:color-mix(in srgb,var(--acc) 22%,transparent)}.vgleg .l2{width:6px;height:6px;border-radius:50%;background:var(--pop,var(--acc2))}.vgleg .l3{background:var(--forte,var(--acc))}
+@media(max-width:600px){.vgcms{grid-template-columns:1fr}.vgcms .vgmo+.vgmo{display:none}.vgdx{grid-template-columns:1fr}}
 .vgdt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.vgdt label{display:grid;gap:4px;font-size:13px;color:var(--mut)}
 .vgdt input,.vgpa input,.vgnum input{border:1px solid var(--bd);border-radius:10px;padding:10px;min-height:44px;background:var(--bg);font-size:16px;width:100%}
 .vgch{display:flex;flex-wrap:wrap;gap:6px}
@@ -4867,9 +4878,24 @@ function vgNew(pre){const w=win(st.w),s=stats(w.v[vi(w)]);
 function vgOk(){const q=VG.q;if(VG.step===0){if(q.modo==='datas'){if(!q.a||!q.b)return'Escolham a ida e a volta, ou toquem numa ponte.';if(q.b<q.a)return'A volta está antes da ida.';if(vgN(q)>60)return'Até 60 dias por viagem.'}else{if(!q.meses.length)return'Escolham pelo menos um mês.';if(!(+q.dias>=2))return'Quantos dias? Pelo menos 2.'}}
  if(VG.step===1&&!q.surp&&!q.paises.length)return'Escolham um país ou toquem em "Me surpreenda".';return''}
 var VG_STEPS=['Quando','Para onde','Estilo','Já conhecem'];
+// datas da viagem: calendário (toque na ida e na volta) e botões de um dia antes/depois em cada ponta
+function vgDatas(q){const a=q.a?P(q.a):null,b=q.b?P(q.b):null;if(!VG.calM){const r=a||new Date();VG.calM=new Date(r.getFullYear(),r.getMonth(),1)}
+ const PT={};WIN.forEach(w=>{if(w.free)return;const t=stats(w.v[vi(w)]);days(key(t.a),key(t.b)).forEach(d=>{PT[key(d)]=PT[key(d)]||w})});
+ const mes=M0=>{const y=M0.getFullYear(),m=M0.getMonth(),n=new Date(y,m+1,0).getDate(),p0=(new Date(y,m,1).getDay()+6)%7;let h='';for(let i=0;i<p0;i++)h+='<i></i>';
+  for(let d=1;d<=n;d++){const D_=new Date(y,m,d),k=key(D_),dw=D_.getDay(),inS=q.a&&q.b&&k>=q.a&&k<=q.b,c=['d'];if(PT[k]&&!inS)c.push('pt');if(inS)c.push('sel');if(inS&&k===q.a)c.push('ini');if(inS&&k===q.b)c.push('fim');if(HS.has(k))c.push('fer');if(dw%6===0)c.push('fds');if(VG.pk===k)c.push('pick');
+   if(PT[k]&&!inS){const pv=PT[key(new Date(y,m,d-1))],nx=PT[key(new Date(y,m,d+1))];if(pv!==PT[k]||dw===1)c.push('cpa');if(nx!==PT[k]||dw===0)c.push('cpb')}
+   h+=`<button type="button" class="${c.join(' ')}" data-vgcd="${k}"${PT[k]?` title="${esc(PT[k].n)}"`:''}>${d}</button>`}
+  return`<div class="vgmo"><b class="vgmn">${(x=>x[0].toUpperCase()+x.slice(1))(M0.toLocaleDateString('pt-BR',{month:'long'}))} ${M0.getFullYear()}</b><div class="calw">${['S','T','Q','Q','S','S','D'].map(x=>`<span>${x}</span>`).join('')}</div><div class="calg">${h}</div></div>`};
+ const M=VG.calM,M2=new Date(M.getFullYear(),M.getMonth()+1,1);let sum='';
+ if(a&&b&&b>=a){const t=stats(['',q.a,q.b]),liv=t.off-t.vac;sum=`<b>${t.off} ${t.off===1?'dia':'dias'}</b> · ${t.vac?`${t.vac} ${t.vac===1?'dia':'dias'} de férias`:'sem gastar férias'}${liv&&t.vac?` · ${liv} de fim de semana e feriado`:''}`}
+ else if(VG.pk)sum='Agora toquem no dia da volta.';else sum='Toquem no dia da ida e depois no da volta.';
+ const pe=(k,l)=>`<div class="vgpe"><span>${l}</span><button type="button" data-vgsh="${k}:-1" aria-label="${l}: um dia antes"${q[k]?'':' disabled'}>‹</button><b>${q[k]?fmt(P(q[k])):'—'}</b><button type="button" data-vgsh="${k}:1" aria-label="${l}: um dia depois"${q[k]?'':' disabled'}>›</button></div>`;
+ return`<div class="vgdx">${pe('a','Ida')}${pe('b','Volta')}</div><p class="vgdsum" aria-live="polite">${sum}</p>
+  <div class="vgcal"><div class="vgcn"><button type="button" data-vgcm="-1" aria-label="Mês anterior">‹</button><button type="button" data-vgcm="1" aria-label="Próximo mês">›</button></div><div class="vgcms">${mes(M)}${mes(M2)}</div>
+  <p class="vgleg"><i class="l1"></i>pontes <i class="l2"></i>feriado <i class="l3"></i>sua viagem</p></div>`}
 function vgW(){const q=VG.q,s=VG.step,body=[];
  if(s===0){body.push(`<div class="vgor vgor0">Saindo de<button type="button" id="vgo">${esc(origRec(q.orig||st.orig).nome)} ▾</button><small>troque se essa viagem sai de outra cidade</small></div><h3>Quando vocês querem ir?</h3><div class="vgseg" role="group"><button type="button" data-vgset="modo:datas" aria-pressed="${q.modo==='datas'}">Datas certas</button><button type="button" data-vgset="modo:flex" aria-pressed="${q.modo==='flex'}">Sou flexível</button></div>`);
-  if(q.modo==='datas'){body.push(`<div class="vgdt"><label>Ida<input type="date" id="vga" value="${esc(q.a)}"></label><label>Volta<input type="date" id="vgb" value="${esc(q.b)}"></label></div>${q.a&&q.b&&q.b>=q.a?`<p class="vgh">${vgN(q)} dias</p>`:''}<p class="vgh">Ou uma ponte de ${Y}:</p><div class="vgch">${WIN.filter(w=>!w.free).map(w=>{const v=w.v[vi(w)],on=q.a===v[1]&&q.b===v[2];return`<button type="button" data-vgw="${w.id}" aria-pressed="${on}"><b>${esc(w.n)}</b><small>${fmt(P(v[1]))} → ${fmt(P(v[2]))}</small></button>`}).join('')}</div>`)}
+  if(q.modo==='datas'){body.push(vgDatas(q)+`<p class="vgh">Partir de uma ponte de ${Y} (depois dá para esticar):</p><div class="vgch">${WIN.filter(w=>!w.free).map(w=>{const v=w.v[vi(w)],on=q.a===v[1]&&q.b===v[2];return`<button type="button" data-vgw="${w.id}" aria-pressed="${on}"><b>${esc(w.n)}</b><small>${fmt(P(v[1]))} → ${fmt(P(v[2]))}</small></button>`}).join('')}</div>`)}
   else body.push(`<p class="vgh">Em que mês? Pode escolher mais de um.</p><div class="vgch vgm">${MES.map((m,i)=>`<button type="button" data-vgm="${i}" aria-pressed="${q.meses.includes(i)}">${m}</button>`).join('')}</div><p class="vgh">Quantos dias?</p><div class="vgch vgm">${[3,4,5,7,10,14,21].map(n=>`<button type="button" data-vgset="dias:${n}" aria-pressed="${+q.dias===n}">${n}</button>`).join('')}<label class="vgnum">outro<input type="number" id="vgn" min="2" max="60" value="${esc(q.dias)}"></label></div>`)}
  if(s===1){body.push(`<h3>Para onde?</h3><div class="vgpa"><input id="vgp" list="vgcl" placeholder="Digite um país (Itália, Japão…)" autocomplete="off"><datalist id="vgcl">${vgCountries().map(c=>`<option value="${esc(c)}">`).join('')}</datalist></div>
   <div class="vgch">${q.paises.map(c=>`<button type="button" class="vgpc" data-vgpx="${esc(c)}" aria-pressed="true">${esc(c)} ✕</button>`).join('')}<button type="button" data-vgset="surp:${q.surp?0:1}" aria-pressed="${!!q.surp}">✨ Me surpreenda</button></div>
@@ -4895,6 +4921,11 @@ function vgFinish(){const q=VG.q;const dia=new Set((st.trips||[]).map(t=>t.d).fi
  let v=VG.id&&vgGet(VG.id);v=v?JSON.parse(JSON.stringify(v)):{id:tid(),stops:[]};v.q=JSON.parse(JSON.stringify(q));v.skip=[];v.skipC=[];
  if(!VG.id)v.stops=[];vgGen(v);if(!v.nomeU)v.nome=vgName(v);vgSave(v);VG=null;$('#vgd').close();VGC=v.id;VGALT=null;VGADD=false;go('viagens');vgTab()}
 document.addEventListener('click',e=>{const ob=e.target.closest('#vgo');if(ob&&VG){oPick(ob,VG.q.orig||st.orig||'BCN',v=>{VG.q.orig=v;st.vgOrig=v;save();vgW()});return}});
+function vgWk(){const b=$('#vgds .vgbd'),y=b?b.scrollTop:0;vgW();const b2=$('#vgds .vgbd');if(b2)b2.scrollTop=y}// repinta sem pular para o topo
+document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgcd],#vgds [data-vgsh],#vgds [data-vgcm]');if(!t||!VG)return;const q=VG.q,ds=t.dataset;
+ if(ds.vgcm){const M=VG.calM;VG.calM=new Date(M.getFullYear(),M.getMonth()+(+ds.vgcm),1);vgWk();return}
+ if(ds.vgsh){const[k,d]=ds.vgsh.split(':');if(!q[k])return;const x=P(q[k]);x.setDate(x.getDate()+(+d));q[k]=key(x);if(k==='a'&&q.b&&q.a>q.b)q.b=q.a;if(k==='b'&&q.a&&q.b<q.a)q.a=q.b;VG.pk=null;vgWk();return}
+ const k=ds.vgcd;if(!VG.pk){VG.pk=k;q.a=k;q.b=''}else{if(k<VG.pk){q.a=k;q.b=VG.pk}else{q.a=VG.pk;q.b=k}VG.pk=null}vgWk()});
 document.addEventListener('click',e=>{const t=e.target.closest('[data-vgnew],[data-vgclose],[data-vgprev],[data-vgnext],[data-vgset],[data-vgw],[data-vgm],[data-vgpx],[data-vgk]');if(!t)return;
  if(t.dataset.vgnew!==undefined){e.preventDefault();const pre=t.dataset.vgnew||null;if(!pre&&USER&&FB&&GROUPS.length>1&&!t.closest('#vgds'))return vgQual();vgNew(pre);return}
  if(!VG){return}
@@ -4903,7 +4934,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-vgnew],[da
  if(ds.vgprev!==undefined){VG.step=Math.max(0,VG.step-1);vgW();return}
  if(ds.vgnext!==undefined){const m=vgOk();if(m){$('#vger').textContent=m;return}if(VG.step===3){vgFinish();return}VG.step++;if(VG.step===3&&q.surp){vgFinish();return}vgW();$('#vgds .vgbd').scrollTop=0;return}
  if(ds.vgset){const[k,x]=ds.vgset.split(':');q[k]=k==='dias'?+x:k==='surp'?!!+x:x;vgW();return}
- if(ds.vgw){const w=win(ds.vgw),v=w.v[vi(w)];q.a=v[1];q.b=v[2];vgW();return}
+ if(ds.vgw){const w=win(ds.vgw),v=w.v[vi(w)];q.a=v[1];q.b=v[2];VG.pk=null;VG.calM=new Date(P(v[1]).getFullYear(),P(v[1]).getMonth(),1);vgWk();return}
  if(ds.vgm){const m=+ds.vgm;q.meses=q.meses.includes(m)?q.meses.filter(x=>x!==m):q.meses.concat(m).sort((a,b)=>a-b);vgW();return}
  if(ds.vgpx){q.paises=q.paises.filter(c=>c!==ds.vgpx);vgW();return}
  if(ds.vgk){const n=ds.vgk,K=new Set(st.known||[]),on=t.getAttribute('aria-pressed')==='true';if(on)K.delete(n);else K.add(n);st.known=[...K];save();t.setAttribute('aria-pressed',String(!on));return}
