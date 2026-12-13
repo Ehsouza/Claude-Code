@@ -5376,8 +5376,12 @@ function exModo(m,q){const box=document.getElementById('exh'),band=document.quer
 window.exModo=exModo;window.exModoAtual=()=>EXM;
 function exqFecha(){const r=document.getElementById('exqr');if(r){r.hidden=true;r.innerHTML=''}}
 function exqLista(q){const r=document.getElementById('exqr'),n=trNorm(q.trim());if(!n)return exqFecha();
- const hit=D.filter(d=>trNorm(d[0]).includes(n)||trNorm(d[1]).includes(n)).sort((a,b)=>(trNorm(b[0]).startsWith(n)-trNorm(a[0]).startsWith(n))||a[4]-b[4]).slice(0,6);
- r.innerHTML=(hit.length?hit.map(d=>`<button type="button" data-exd="${esc(d[0])}"><b>${esc(d[0])}</b><small>${esc(ctry(d).join(', '))} · ✈️ ${hrs(d[4])} h</small></button>`).join(''):`<p>Nada com “${esc(q)}”.</p>`)
+ const hit=D.map((d,i)=>[d,i]).filter(([d])=>trNorm(d[0]).includes(n)||trNorm(d[1]).includes(n)).sort((a,b)=>(trNorm(b[0][0]).startsWith(n)-trNorm(a[0][0]).startsWith(n))||a[0][4]-b[0][4]).slice(0,6);
+ // países: levam o mapa até o país (como tocar nele no mapa)
+ const nC=c=>D.filter(d=>ILHA[c]?d[0]===c:!ILHA[d[0]]&&ctry(d).map(cfix).includes(c)).length;
+ const pc=[...CTN.keys()].filter(c=>trNorm(c).includes(n)).sort((a,b)=>(trNorm(b).startsWith(n)-trNorm(a).startsWith(n))||nC(b)-nC(a)).slice(0,3);
+ r.innerHTML=(pc.length||hit.length?pc.map(c=>{const k=nC(c);return`<button type="button" class="exqc" data-exqc="${esc(c)}"><b>${flag(c)} ${esc(c)}</b><small>país · ${k?k+(k>1?' destinos':' destino'):'sem destinos ainda'} · ver no mapa</small></button>`}).join('')
+  +hit.map(([d,i])=>`<button type="button" data-exqd="${i}"><b>${esc(d[0])}</b><small>${esc(ctry(d).join(', '))} · ✈️ ${hrs(d[4])} h</small></button>`).join(''):`<p>Nada com “${esc(q)}”.</p>`)
   +`<button type="button" class="exqall" data-exlq>Ver “${esc(q)}” na lista →</button>`;r.hidden=false}
 // mapa livre: arrastar, pinça/roda para zoom, tocar num ponto; 🌍 abre o mundo inteiro sem o carrossel
 function exVbSet(v){const svg=exQ('svg'),a=(sz(svg).w||360)/(sz(svg).h||500);let w=Math.min(1700,Math.max(5,v[2])),h=w/a;
@@ -5486,6 +5490,10 @@ function exPaisCard(c){const mn=exQ('.exmini'),L=D.map((d,i)=>[d,i]).filter(([d]
  mn.className='exmini excd on expais';mn.hidden=false;
  mn.innerHTML=`<div class="exph${f?'':' noph'}"${f?` data-ph="${esc(f)}"`:''}></div><div class="exbd"><span class="exn">${flag(c)} ${L.length?`${L.length} ${L.length>1?'destinos':'destino'}${R.length?` · ${R.length} nesta ponte`:''}`:'Sem destinos ainda'}</span><b>${esc(c)}</b>${top.length?`<div class="expch">${top.map(([d,i])=>{const x=EX.rk.get(i);return`<button type="button" data-exti="${i}">${esc(d[0])}${x?` <span>⭐ ${nf(x.o.sc)}</span>`:''}</button>`}).join('')}</div>`:'<small>Ainda não temos destinos aqui.</small>'}<div class="exbt">${L.length?`<button type="button" class="exmt" data-expl="${esc(c)}">Ver ${L.length>1?'os '+L.length+' destinos':'o destino'} →</button>`:''}<button type="button" data-exw="${esc(c)}" aria-pressed="${q}">${q?'⭐ Quero ir':'☆ Quero ir'}</button></div></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
  try{photoObs()}catch(e){}}
+function exVaiMapa(){if(EXM!=='mapa')exModo('mapa');exQ('.expsheet').hidden=true;exFolha(0);if(EX.mode)try{exVolta()}catch(e){}if(EX.mundo)try{exMundo(0)}catch(e){}}
+function exPaisVai(c){exVaiMapa();exPaisFim();const p=exQ('.exct path[data-c="'+CSS.escape(c)+'"]');EX.pais=c;if(p)p.classList.add('sel');EX.run++;exPaisCard(c);
+ const k=CTN.get(c);if(k&&k[3]!=null){const b=p?p.getBBox():{width:60,height:60},r=Math.min(14,Math.max(3,Math.sqrt(b.width*b.height)/9));EX.cam++;exCam([{lat:k[3]+r*.6,lon:k[4]-r},{lat:k[3]-r*.6,lon:k[4]+r}],700)}}
+async function exDestVai(i){exVaiMapa();exPaisFim();const d=D[i];if(!d)return;const B={lat:d[2],lon:d[3]},O=exO(dW());EX.cam++;await exCam([O,B],600);const r=EX.run+1;await exToca(i);if(EX.run===r){EX.cam++;exCam([B],700,exMw([B]))}}
 function exPais(cx,cy){const el=document.elementFromPoint(cx,cy),p=el&&el.closest&&el.closest('#exh .exct path[data-c]');if(!p){if(EX.pais){exQ('.exmini').hidden=true;exPaisFim()}return}
  const c=p.dataset.c;exPaisFim();EX.pais=c;p.classList.add('sel');EX.run++;exPaisCard(c);
  const k=CTN.get(c),b=p.getBBox();if(k&&k[3]!=null){const r=Math.min(14,Math.max(3,Math.sqrt(b.width*b.height)/9));EX.cam++;exCam([{lat:k[3]+r*.6,lon:k[4]-r},{lat:k[3]-r*.6,lon:k[4]+r}],600)}}
@@ -5557,10 +5565,12 @@ window.exGuiaIni=o=>{exModo('mapa');EX.guia=1;EX.gx=o||null;EX.key='';const box=
  {const bd=box.querySelector('.expbody');['dbr','dvar'].forEach(i=>{const e=document.getElementById(i);if(e)bd.appendChild(e)})}
  document.addEventListener('click',e=>{const b=e.target.closest('[data-exmodo]');if(b){e.preventDefault();if(b.dataset.exmodo!==EXM)exModo(b.dataset.exmodo)}else if(!e.target.closest('.exbusca'))exqFecha()});
  const q=document.getElementById('exq');q.addEventListener('input',()=>exqLista(q.value));
- q.addEventListener('keydown',e=>{if(e.key==='Enter'){const b=document.querySelector('#exqr [data-exd]');if(b){openDest(b.dataset.exd);q.blur()}}if(e.key==='Escape'){q.value='';exqFecha()}});
+ q.addEventListener('keydown',e=>{if(e.key==='Enter'){const b=document.querySelector('#exqr [data-exqc],#exqr [data-exqd]');if(b){b.click();q.blur()}}if(e.key==='Escape'){q.value='';exqFecha()}});
  box.querySelector('.extr').addEventListener('scroll',e=>{clearTimeout(tmo);tmo=setTimeout(()=>{const tr=e.target,c=tr.scrollLeft+tr.clientWidth/2;let b=0,bd=1e9;tr.querySelectorAll('.excd').forEach((x,i)=>{const d=Math.abs(x.offsetLeft+x.offsetWidth/2-c);if(d<bd){bd=d;b=i}});exAtiva(b)},90)},{passive:true});
  box.addEventListener('click',e=>{const t=e.target;let b;
   if((b=t.closest('[data-exm]')))return exMonta(+b.dataset.exm);
+  if((b=t.closest('#exqr [data-exqc]'))){const c=b.dataset.exqc;exqFecha();q.value='';q.blur();return exPaisVai(c)}
+  if((b=t.closest('#exqr [data-exqd]'))){const i=+b.dataset.exqd;exqFecha();q.value='';q.blur();return exDestVai(i)}
   if((b=t.closest('[data-exd]')))return openDest(b.dataset.exd);
   if((b=t.closest('[data-exp]'))){const w=dW(),k=vi(w),n=b.dataset.exp,on=!inPlanQ(w.id,k,n);togglePlan(w.id,k,n);if(navigator.vibrate)navigator.vibrate(12);
    if(on){exFesta(b);if(EX.guia)setTimeout(()=>exGuiaFim(true),1100)}return}
