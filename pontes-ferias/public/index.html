@@ -1551,6 +1551,8 @@ html.trab,html.trab body{overflow:hidden}
 .dxleg{display:flex!important;flex-wrap:wrap;gap:4px 12px;margin:2px 0}.dxleg span{display:inline-flex;align-items:center;gap:6px}
 .dxleg .pcbtn{width:14px;height:14px}
 .pctd2,.pcmx{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--pc-todos)}
+.ddcapa{position:absolute;right:12px;bottom:12px;z-index:2;border:0;border-radius:999px;padding:7px 13px;font:600 13px/1 inherit;font-family:inherit;background:rgb(0 0 0/.55);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);cursor:pointer}
+.ddcapa:disabled{background:color-mix(in srgb,var(--acc) 75%,#000);cursor:default}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -3450,8 +3452,8 @@ $('#list').addEventListener('mouseover',e=>{const c=e.target.closest('.dc');hove
 $('#list').addEventListener('mouseleave',()=>hoverDot(null));
 function hoverDot(n){document.querySelectorAll('#mk .hov').forEach(x=>x.classList.remove('hov'));if(!n)return;const c=[...document.querySelectorAll('#mk circle')].find(x=>x.dataset.d===n);if(c){c.classList.add('hov');c.parentNode.appendChild(c)}}
 // fotos
-try{localStorage.removeItem('pontes_ph')}catch(e){}
-const PHC=(()=>{try{return JSON.parse(localStorage.getItem('pontes_ph2')||'{}')}catch(e){return{}}})();
+try{localStorage.removeItem('pontes_ph');localStorage.removeItem('pontes_ph2')}catch(e){}
+const PHC=(()=>{try{return JSON.parse(localStorage.getItem('pontes_ph3')||'{}')}catch(e){return{}}})();
 // Wikimedia só serve miniaturas em larguras padrão (250, 330, 500, 960, 1280…); outras dão erro 400
 const thumbW=(u,w)=>{if(!u||!/(upload|thumb)\.wikimedia\.org/.test(u))return u;if(/\/thumb\//.test(u))return u.replace(/\/\d+px-([^/]+)$/,'/'+w+'px-$1');
  const m=u.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/[^/]+)\/([0-9a-f])\/([0-9a-f]{2})\/([^/]+)$/);return m?`${m[1]}/thumb/${m[2]}/${m[3]}/${m[4]}/${w}px-${m[4]}`:u};
@@ -3461,18 +3463,19 @@ function loadImg(u,w){const c=[thumbW(u,w),u].filter((x,i,a)=>x&&a.indexOf(x)===
 function setPh(el,u,w){return loadImg(u,w).then(x=>{if(x){el.style.backgroundImage=`url("${x.replace(/"/g,'%22')}")`;el.classList.remove('noph')}return x})}
 // no máximo 3 buscas no Wikipedia ao mesmo tempo, para não levar erro 429
 let PQN=0;const PQ=[];const pq=f=>new Promise((res,rej)=>{PQ.push(()=>f().then(res,rej).finally(()=>{PQN--;if(PQ.length){PQN++;PQ.shift()()}}));if(PQN<3){PQN++;PQ.shift()()}});
-const goodImg=u=>!!u&&/\.(jpe?g|webp)(\/|$|\?)/i.test(u)&&!/(map|mapa|locator|location|localiza|flag|bandeira|coat|bras[aã]o|logo|karte|carte|svg|escudo|diagram)/i.test(decodeURIComponent(u));
+const goodImg=u=>!!u&&/\.(jpe?g|webp)(\/|$|\?)/i.test(u)&&!/(map|mapa|locator|location|localiza|flag|bandeira|coat|bras[aã]o|logo|karte|carte|svg|escudo|diagram|montag|collage|colagem|composite|mosai|infobox|seal|selo)/i.test(decodeURIComponent(u));
 const MLC={};
 const mediaList=t=>MLC[t]||(MLC[t]=fetch(WP+'api/rest_v1/page/media-list/'+encodeURIComponent(t.replace(/ /g,'_'))).then(r=>r.ok?r.json():null).then(j=>j&&j.items?j.items.filter(x=>x.type==='image'&&x.srcset&&x.srcset.length).map(x=>{const s=x.srcset[x.srcset.length-1].src;return(s.startsWith('//')?'https:':'')+s}).filter(goodImg):[]).catch(()=>[]));
 const PHP={};
-function photoFor(n){if(PHC[n])return Promise.resolve(PHC[n]);if(PHP[n])return PHP[n];if(!dest(n))return Promise.resolve(null);const ts=wtitles(dest(n));
+const capaOf=n=>{const u=(st.capas||{})[n];return typeof u==='string'&&/^https:\/\/(upload|thumb)\.wikimedia\.org\/[^"'()\s]+$/.test(u)?u:null};
+function photoFor(n){const cp=capaOf(n);if(cp)return Promise.resolve(cp);if(PHC[n])return Promise.resolve(PHC[n]);if(PHP[n])return PHP[n];if(!dest(n))return Promise.resolve(null);const ts=wtitles(dest(n));
  return PHP[n]=pq(async()=>{for(const t of ts){const r=await wiki(t);if(r&&goodImg(r.img))return r.img;const a=await mediaList(t);if(a[0])return a[0]}return null})
-  .then(u=>{if(u){PHC[n]=u;try{localStorage.setItem('pontes_ph2',JSON.stringify(PHC))}catch(e){}}else setTimeout(()=>delete PHP[n],60000);return u}).catch(()=>{delete PHP[n];return null})}
-async function gallery(n){const ts=wtitles(dest(n)),out=[];const first=await photoFor(n);if(first)out.push(first);
+  .then(u=>{if(u){PHC[n]=u;try{localStorage.setItem('pontes_ph3',JSON.stringify(PHC))}catch(e){}}else setTimeout(()=>delete PHP[n],60000);return u}).catch(()=>{delete PHP[n];return null})}
+async function gallery(n){const ts=wtitles(dest(n)),out=[];const cp=capaOf(n);if(cp)out.push(cp);const first=await photoFor(n);if(first&&first!==cp)out.push(first);
  for(const t of ts){const a=await mediaList(t);a.forEach(u=>{const k=u.split('/').pop().replace(/^\d+px-/,'');if(!out.some(x=>x.split('/').pop().replace(/^\d+px-/,'')===k))out.push(u)})}
  return out.slice(0,8)}
 let PO=null;
-function photoObs(){if(PO)PO.disconnect();const load=el=>{const n=el.dataset.ph;el.dataset.phd=n;photoFor(n).then(u=>u?setPh(el,u,500):null).then(x=>{if(!x){el.classList.add('noph');if(PHC[n]&&el.isConnected){delete PHC[n];try{localStorage.setItem('pontes_ph2',JSON.stringify(PHC))}catch(e){}}}})};
+function photoObs(){if(PO)PO.disconnect();const load=el=>{const n=el.dataset.ph;el.dataset.phd=n;photoFor(n).then(u=>u?setPh(el,u,500):null).then(x=>{if(!x){el.classList.add('noph');if(PHC[n]&&el.isConnected){delete PHC[n];try{localStorage.setItem('pontes_ph3',JSON.stringify(PHC))}catch(e){}}}})};
  if(!('IntersectionObserver'in window)){document.querySelectorAll('[data-ph]').forEach(load);return}
  PO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){PO.unobserve(e.target);load(e.target)}}),{rootMargin:'200px'});
  // toda foto da página que ainda não carregou (lista, linha do ano, plano, diário…)
@@ -3499,7 +3502,10 @@ function openDest(n){if(!dest(n))return;st.sel=n;save();DDN=n;renderList();drawM
 function fillGal(a){const g=$('#ddg');if(!g)return;if(!a||!a.length){g.parentNode.classList.add('noph');return}
  g.innerHTML=a.map((u,i)=>`<div class="ddi" role="img" aria-label="Foto ${i+1}"></div>`).join('');g.querySelectorAll('.ddi').forEach((el,i)=>setPh(el,a[i],960));
  const nv=$('#ddn');if(a.length>1){nv.innerHTML=a.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');document.querySelectorAll('.ddar').forEach(x=>x.hidden=false)}
- g.onscroll=()=>{const i=Math.round(g.scrollLeft/g.clientWidth);nv.querySelectorAll('i').forEach((x,j)=>x.classList.toggle('on',j===i))}}
+ const cb=$('#dds [data-capa]'),upd=()=>{const i=Math.round(g.scrollLeft/g.clientWidth);nv.querySelectorAll('i').forEach((x,j)=>x.classList.toggle('on',j===i));if(cb){const on=(capaOf(DDN)||a[0])===a[i];cb.textContent=on?'✓ Foto de capa':'Usar como capa';cb.disabled=on;cb.dataset.i=i}};
+ if(cb&&a.length>1){cb.hidden=false;cb.onclick=()=>{const u=a[+cb.dataset.i||0],n=DDN;if(!u||!n)return;st.capas=Object.assign({},st.capas,{[n]:u});save();
+  document.querySelectorAll('[data-ph]').forEach(el=>{if(el.dataset.ph===n)setPh(el,u,500)});upd();toast('Capa de '+n+' trocada para o grupo')}}
+ g.onscroll=upd;upd()}
 function fillWx(r){const el=$('#ddw');if(el&&r)el.innerHTML=`${esc(r.x.length>480?r.x.slice(0,r.x.lastIndexOf(' ',480))+'…':r.x)} <a href="${esc(r.url||'')}" target="_blank" rel="noopener">Wikipédia ↗</a>`}
 function openGuide(n){openDest(n)}
 function ddRender(){const n=DDN,d=dest(n),o=getE(n),g=GUIDE[n]||{},w=dW(),v=w.v[vi(w)],s=stats(v),m=s.mid.getMonth(),pl=st.plan[st.w],inPlan=pl&&pl.d===n&&pl.v===vi(w),pr=PR[n]||[],ts=wtitles(d);
@@ -3507,7 +3513,7 @@ function ddRender(){const n=DDN,d=dest(n),o=getE(n),g=GUIDE[n]||{},w=dW(),v=w.v[
  const nights=Math.max(0,s.off-1),ht=nights*NIGHT[g.custo||2],tot=o.pr*2+ht,mx=Math.max(...d[6],30),mr=Math.max(...d[7],10);
  const li=a=>(a||[]).map(x=>{const i=x.indexOf(':');return`<li>${i>0?`<b>${esc(x.slice(0,i))}</b>${esc(x.slice(i))}`:esc(x)}</li>`}).join('');
  const mine=typeof me!=='undefined'&&me?(((st.mv||{})[me]||{})[Y+':'+st.w]||{})[n]:undefined;
- $('#dds').innerHTML=`<div class="ddgw"><div class="ddg" id="ddg"></div><button class="gx" data-ddx aria-label="Fechar">×</button><div class="ddn" id="ddn"></div><button class="ddar l" data-gp aria-label="Foto anterior" hidden>‹</button><button class="ddar r" data-gn aria-label="Próxima foto" hidden>›</button></div>
+ $('#dds').innerHTML=`<div class="ddgw"><div class="ddg" id="ddg"></div><button class="gx" data-ddx aria-label="Fechar">×</button><div class="ddn" id="ddn"></div><button class="ddar l" data-gp aria-label="Foto anterior" hidden>‹</button><button class="ddar r" data-gn aria-label="Próxima foto" hidden>›</button><button class="ddcapa" data-capa hidden>Usar como capa</button></div>
  <div class="ddb">
   <header class="ddh"><div><h2 id="ddt">${esc(n)}</h2><p>${ctry(d).map(c=>`<span>${fl(c)}${esc(c)}</span>`).join('')}<span>${season(d,m)}</span></p><div class="dcx">${dPills(o,1)}</div></div><div class="ddsc2"><b>${nf(o.sc)}</b><span>nota para<br>${esc(w.n)}</span></div></header>
   <p class="ddab">${esc(g.sobre||d[8])}</p>
@@ -4694,7 +4700,7 @@ document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList
 // Sem login: tudo fica neste aparelho. Com login (Google): cada grupo é um documento grupos/{id} com
 // {nome, membros:[uid], dono, convite, json, at, by}. O estado compartilhado (chaves SH) vai em json.
 // Entrar num grupo: link com ?g=<id>&c=<código>; as regras deixam quem tem o código se pôr em membros.
-const SH=['cal','fx','fac','pessoas','mapas','bud','po','viagens','known','plans','mv','busy','ex','want','budget','budget2','me','m2','m3','trips','tripsx','desejos'];
+const SH=['cal','fx','fac','pessoas','mapas','bud','po','viagens','known','plans','mv','busy','ex','want','budget','budget2','me','m2','m3','trips','tripsx','desejos','capas'];
 const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,st[k]===undefined?null:st[k]])));
 // o que chega do grupo (ou de uma cópia) é de outras pessoas: só as chaves compartilhadas, sem __proto__,
 // ids só com letras, números, - e _, e campos numéricos como número
