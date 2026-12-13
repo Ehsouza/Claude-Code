@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Bora?"><meta name="theme-color" content="#2450e6">
 <title>Bora? · Pontes 2027 Barcelona</title>
-<meta name="claude:search" content="Planejador de viagens para os feriados e pontes de 2027 em Barcelona. Escolha uma ponte no calendário do ano, veja quantos dias de férias ela custa, e um mapa-múndi classifica destinos pelo clima daquela época, distância de voo e estilo de viagem. Mostra preço estimado do voo, permite esconder países já visitados e destaca combos de dois países vizinhos. Marca datas ocupadas e avisa quando uma ponte choca com elas. Organizado em abas (Pontes, Destinos, Roteiros, Recomendado pelo Claude, Plano, Feriados), incluindo datas especiais como o eclipse total de 2 de agosto de 2027, com cabeçalho fixo. Traz roteiros prontos dia a dia (Viena e Bratislava; Coreia e Japão) e um plano anual com orçamento de dias de férias, que dá para copiar. Parece um mapa de rotas de revista de bordo com um calendário.">
+<meta name="claude:search" content="Planejador de viagens para os feriados e pontes de 2027 em Barcelona. Escolha uma ponte no calendário do ano, veja quantos dias de férias ela custa, e um mapa-múndi classifica destinos pelo clima daquela época, distância de voo e estilo de viagem. Mostra preço estimado do voo, permite esconder países já visitados e destaca combos de dois países vizinhos. Marca datas ocupadas e avisa quando uma ponte choca com elas. Organizado em abas (Pontes, Destinos, Roteiros, Datas especiais, Plano, Feriados), incluindo datas especiais como o eclipse total de 2 de agosto de 2027, com cabeçalho fixo. Traz roteiros prontos dia a dia (Viena e Bratislava; Coreia e Japão) e um plano anual com orçamento de dias de férias, que dá para copiar. Parece um mapa de rotas de revista de bordo com um calendário.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -1447,7 +1447,7 @@ html.trab,html.trab body{overflow:hidden}
 <div data-tab="claude" hidden>
 <section class="band top">
  <div class="wrap">
-  <h2>Recomendado pelo Claude</h2>
+  <h2>Datas que valem a viagem</h2>
   <p class="lede">Datas de <span class="yr">2027</span> que valem a viagem por si só, com ou sem feriado: um eclipse que não se repete por gerações, estações no auge e festas que caem coladas nas pontes. Tudo conferido contra as datas ocupadas de vocês.</p>
  </div>
 </section>
@@ -3045,7 +3045,7 @@ function autoTrip(w,pv,dn){
 }
 function tripCard(o,k,pl){const w=win(o.w),v=w.v[Math.min(o.v,w.v.length-1)],s=stats(v),dd=dest(o.d);
  const cs=o.cost.map(c=>[c[0],c[1]==='fl'?price(dd,w)*NP():c[1]]),tot=cs.reduce((t,c)=>t+c[1],0);
- return`<article class="prop"><header><span class="rtk ${o.auto?'':'c'}">${o.vg?'Montado em Viagens':o.auto?'Montado a partir do guia':'Montado pelo Claude'}</span><h3>${esc(o.t)}</h3><p>${esc(w.n)} · ${fmt(s.a)} → ${fmt(s.b)} · <b>${s.off} dias livres</b> · ${vt(s.vac)}</p></header>
+ return`<article class="prop"><header><span class="rtk ${o.auto?'':'c'}">${o.vg?'Montado em Viagens':o.auto?'Montado a partir do guia':'Montado para vocês'}</span><h3>${esc(o.t)}</h3><p>${esc(w.n)} · ${fmt(s.a)} → ${fmt(s.b)} · <b>${s.off} dias livres</b> · ${vt(s.vac)}</p></header>
   <p class="why">${esc(o.why)}</p>
   <ol class="days">${o.days.map(x=>`<li${x[4]?` class="${x[4]}"`:''}><span class="dd">${x[3]?`${P(x[0]).getDate()}–${x[3].getDate()} ${MES[x[3].getMonth()]}`:fmt(P(x[0]))}</span><div><b>${esc(x[1])}</b><p>${esc(x[2])}</p></div></li>`).join('')}</ol>
   <table class="cost"><tbody>${cs.map(c=>`<tr><td>${esc(c[0])}</td><td class="n">~€${c[1].toLocaleString('pt-BR')}</td></tr>`).join('')}<tr class="tot"><td>Total estimado, sem comida e passeios</td><td class="n">~€${tot.toLocaleString('pt-BR')}</td></tr></tbody></table>
@@ -3408,7 +3408,7 @@ const TABO=()=>['grupos',...TABO_()];const TABO_=()=>{const o=(st.tabo||[]).filt
 var TBAR=4;
 function applyTabs(){}// as 4 áreas são fixas; a ordem personalizável das 9 abas saiu com a reimaginação
 function moreSheet(open){const sh=$('#tsheet'),b=$('.tmore');if(open===undefined)open=sh.hidden;if(!open){sh.hidden=true;b.setAttribute('aria-expanded','false');return}
- const L=[['pontes','🗓️','Calendário das pontes'],['plano','📌','Plano e férias'],['roteiros','🗺️','Roteiros'],['feriados','🎉','Feriados'],['claude','✨','Recomendado pelo Claude']];
+ const L=[['pontes','🗓️','Calendário das pontes'],['plano','📌','Plano e férias'],['roteiros','🗺️','Roteiros'],['feriados','🎉','Feriados']];
  sh.innerHTML=L.map(([t,i,n])=>`<a class="tsr" href="#${t}" data-go="${t}" data-sheet><span>${i}</span>${n}</a>`).join('')+`<a class="tsr" href="#" data-tour data-sheet><span>❓</span>Como funciona o Bora?</a>`;
  sh.hidden=false;b.setAttribute('aria-expanded','true')}
 document.addEventListener('click',e=>{if(e.target.closest('.tmore')){moreSheet();return}if(!$('#tsheet').hidden&&(e.target.closest('[data-sheet]')||!e.target.closest('#tsheet')))moreSheet(false)});
@@ -3419,7 +3419,7 @@ function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)hi
 
 // ---- Reimaginação: 4 áreas, linha do ano e ficha da ponte ----
 const AREA={ano:['ano'],destinos:['destinos','claude'],viagens:['viagens','roteiros','plano'],grupos:['grupos'],diario:['diario'],mais:['pontes','feriados']};
-const SUBN={ano:'Linha do ano',destinos:'Mapa e ideias',pontes:'Calendário',claude:'Recomendado pelo Claude',feriados:'Feriados',viagens:'Viagens',roteiros:'Roteiros',plano:'Plano e férias',diario:'Diário',grupos:'Grupos'};
+const SUBN={ano:'Linha do ano',destinos:'Mapa e ideias',pontes:'Calendário',claude:'Datas especiais',feriados:'Feriados',viagens:'Viagens',roteiros:'Roteiros',plano:'Plano e férias',diario:'Diário',grupos:'Grupos'};
 function areaOf(t){return Object.keys(AREA).find(a=>AREA[a].includes(t))||'ano'}
 function subnav(t){const l=t==='destinos'?['destinos']:AREA[areaOf(t)],n=document.getElementById('subnav');if(!n)return;n.hidden=l.length<2;n.innerHTML=l.length<2?'':`<div class="snin">${l.map(x=>`<a href="#${x}" data-go="${x}"${x===t?' aria-current="page"':''}>${SUBN[x]}</a>`).join('')}</div>`}
 const apRank=(w,v)=>withO(wOrig(w),()=>rank(w,v));
@@ -3457,7 +3457,7 @@ function fillPonte(){const w=win(st.w),k=vi(w),v=w.v[k],s=stats(v),pl=st.plan[w.
  <div class="pnn"><div><i>🏖️</i><b>${s.off}</b><span>dias livres seguidos</span></div><div><i>🗓️</i><b>${s.vac}</b><span>${s.vac===1?'dia de férias':'dias de férias'}</span></div><div><i>⚡</i><b>${s.vac?nf(s.off/s.vac)+'×':'grátis'}</b><span>${s.vac?'dias livres por dia de férias':'não gasta férias'}</span></div></div>
  ${w.t?`<p class="pnt0">${esc(w.t)}</p>`:''}
  ${cs.length?`<p class="pnw">Choca com ${cs.map(c=>esc(c.t||'uma data ocupada')).join(', ')}.</p>`:''}
- ${rec?`<div class="pnr"><b>✨ Recomendado pelo Claude: ${esc(rec.t)}</b><p>${esc(rec.why)}</p></div>`:''}
+ ${rec?`<div class="pnr"><b>✨ Essa data vale a viagem: ${esc(rec.t)}</b><p>${esc(rec.why)}</p></div>`:''}
  ${pl?`<div class="pnp"><span>No plano</span><b>${esc(vgChain(pl)||pl.d)}</b><button type="button" data-apd="${esc(pl.d)}">Ver destino</button><button type="button" data-aprm>Tirar do plano</button></div>`:''}
  <h3 class="pnh3">${pl?'Outras ideias para essas datas':'Melhores destinos para essas datas'}</h3>
  <div class="pnd">${top.map(o=>{const d=D[o.i],inp=inPlanQ(w.id,k,d[0]);return`<article class="pdt"><button type="button" class="pdph" data-ph="${esc(d[0])}" data-apd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}"><span class="pds">⭐ ${nf(o.sc)}</span></button><div class="pdb"><h4>${esc(d[0])}</h4><p>${esc(ctry(d).join(', '))}</p><p>${o.hi}° · ${hrs(d[4])} h de voo · €${o.pr}</p><button type="button" class="pdpl${inp?' on':''}" data-app="${esc(d[0])}" aria-pressed="${inp}">${inp?'✓ No plano':'Pôr no plano'}</button></div></article>`}).join('')}</div>
@@ -4375,9 +4375,8 @@ function exSurpresa(){const L=RECY();if(!L.length)return;EX.sp=EX.sp==null?Math.
  if(st.w!==o.w||vi(win(o.w))!==o.v||(DFREE&&DFREE.on)){st.w=o.w;st.v[o.w]=o.v;if(DFREE)DFREE.on=0;st.sel=null;save();EX.surp=o;render();if(EX.surp){EX.key='';renderExh()}}else exSurpMostra(o)}
 async function exSurpMostra(o){const w=win(o.w),k=o.v,s=stats(w.v[k]),O=exO(w),d=dest(o.d);if(!EX.mundo)EX.surpM=1;exMundo(1,1);exQ('svg').classList.remove('foco');
  const mn=exQ('.exmini');mn.className='exmini excd on exsurp';const on=inPlanQ(o.w,k,o.d);
- mn.innerHTML=`<div class="exbd"><span class="exsk">✨ Recomendado pelo Claude</span><b>${esc(o.t)}</b><small>${esc(fmt(s.a))} → ${esc(fmt(s.b))} · ${s.off} dias · ${s.vac?s.vac+' de férias':'sem férias'}${d?' · ✈️ '+hrs(withO(wOrig(w),()=>d[4]))+' h':''}</small><p>${esc(o.why)}</p>
-  <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exsp>${on?'✓ No plano':'Pôr no plano'}</button>${d?'<button type="button" class="exmt" data-exmm>Montar viagem</button>':''}<button type="button" data-exsurp>Outra ✨</button></div>
-  <a class="exsall" href="#claude" data-go="claude">Ver todas as recomendações →</a></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
+ mn.innerHTML=`<div class="exbd"><span class="exsk">✨ Essa data vale a viagem</span><b>${esc(o.t)}</b><small>${esc(fmt(s.a))} → ${esc(fmt(s.b))} · ${s.off} dias · ${s.vac?s.vac+' de férias':'sem férias'}${d?' · ✈️ '+hrs(withO(wOrig(w),()=>d[4]))+' h':''}</small><p>${esc(o.why)}</p>
+  <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exsp>${on?'✓ No plano':'Pôr no plano'}</button>${d?'<button type="button" class="exmt" data-exmm>Montar viagem</button>':''}<button type="button" data-exsurp>Outra ✨</button></div></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
  mn.hidden=false;EX.mini=d?{o:null,d,h:withO(wOrig(w),()=>d[4])}:null;EX.sx=o;
  const id=++EX.run;exLimpa(O);if(!d)return;const B={nome:d[0],pais:d[1],lat:d[2],lon:d[3]};
  exQQ('.exp').forEach(c=>c.classList.toggle('at',D[+c.dataset.i]===d));
