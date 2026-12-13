@@ -1316,7 +1316,7 @@ html.trab,html.trab body{overflow:hidden}
 .exh:has(.exmini:not([hidden])) .exctl{display:none}
 
 /* Diário em tela cheia: o mapa pinta os países, as viagens viram capítulos e "Nossa história" conta tudo em ordem (redesign) */
-.dhx{height:var(--dxH,calc(100svh - 150px))}
+.dhx{height:var(--dxH,calc(100svh - 150px));overflow:clip}
 .dxsea{fill:var(--ocean)}
 .dxc path{fill:var(--land);stroke:var(--brd);stroke-width:.4;vector-effect:non-scaling-stroke}
 .dxc path.se{fill:var(--pasA)}
@@ -1379,6 +1379,18 @@ html.trab,html.trab body{overflow:hidden}
 .dhx.ficha .dxctl{bottom:calc(52% + 10px)}
 .dhx .dxsheet.dpop{position:absolute!important;left:0!important;right:0;top:auto!important;bottom:0;width:auto;max-width:none;max-height:52%;margin:0;z-index:6;border-radius:22px 22px 0 0;border-bottom:0;box-shadow:0 -10px 30px rgba(0,0,0,.18);animation:exsobe .35s cubic-bezier(.3,.7,.2,1)}
 @media (min-width:760px){.dhx .dxsheet.dpop{left:auto!important;right:16px;bottom:16px;width:380px;border-radius:22px;border-bottom:1px solid var(--bd)}.dhx.ficha .dxctl{bottom:16px;right:410px}}
+
+.dxtt i{font-style:normal}
+[data-tab=grupos].dxon>.band.top h2{display:none}
+.dxwant.com{fill:var(--acc2)}
+.dxini{display:grid;place-items:center;font-size:2rem;font-weight:800;color:var(--forte);background:var(--pasA)!important}
+.dxpes.on .dxini{background:var(--forte)!important;color:var(--forteon)}
+.dxdica{color:var(--acc)!important;font-weight:600}
+.dxgente{display:flex;flex-direction:column;gap:6px;margin:4px 0 12px}
+.dxgente div{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:7px 10px;border-radius:10px;background:var(--pan)}
+.dxgente span{color:var(--mut)}.dxgente span.ok{color:var(--acc);font-weight:600}.dxgente span.qr{color:var(--acc2);font-weight:600}
+.dxno{font-size:13px;color:var(--mut);margin:12px 0 0;line-height:1.45}.dxno .lnk{font-size:13px}
+.dpa button[aria-pressed=true].dpw{border-color:var(--acc);color:var(--acc)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1555,7 +1567,7 @@ html.trab,html.trab body{overflow:hidden}
 <div data-tab="diario" hidden>
 <div class="exh dhx" id="dhx" aria-label="O mapa das viagens de vocês">
  <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="dxsea"/><g class="dxc"></g><g class="dxarcs"></g><g class="dxpins"></g><g class="dxlabs"></g><text class="dxveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
- <div class="dxtopo"><div class="dxrow"><b class="dxtt">📔 <span>Nosso diário</span></b><button type="button" class="dxplay" data-dxplay>▶ A história</button></div><div class="dxst" aria-live="polite"></div></div>
+ <div class="dxtopo"><div class="dxrow"><b class="dxtt"><i>📔</i> <span>Meu diário</span></b><button type="button" class="dxplay" data-dxplay>▶ A história</button></div><div class="dxst" aria-live="polite"></div></div>
  <div class="dxano" aria-live="polite"></div>
  <div class="exbaixo"><div class="extr dxtr" role="list"></div><div class="expt dxpt" aria-hidden="true"></div><button type="button" class="dxmais" data-dxmais>↓ Notas, passaporte e conquistas</button></div>
  <div class="dxctl"><button type="button" data-dxmundo aria-label="Ver o mundo todo"><i>🌍</i><span>Mundo</span></button></div>
@@ -1589,7 +1601,7 @@ html.trab,html.trab body{overflow:hidden}
   </details></div>
   <h3 class="rth">Passaporte</h3><p class="note" id="dpassn"></p>
   <div class="dpass" id="dpass"></div>
-  <h3 class="rth">⭐ Queremos muito conhecer</h3><p class="note">Esses lugares sobem no ranking da aba Destinos e nunca ficam escondidos pelo filtro de já conhecidos. Também dá para marcar clicando no país no mapa.</p>
+  <h3 class="rth" id="dwanth">⭐ Queremos muito conhecer</h3><p class="note">Esses lugares sobem no ranking da aba Destinos e nunca ficam escondidos pelo filtro de já conhecidos. Também dá para marcar clicando no país no mapa.</p>
   <div class="dpass" id="dwant"></div>
   <form class="bf dwf" id="dwf"><input id="dwin" list="clist" placeholder="País ou ilha (ex.: Japão, Sardenha)" aria-label="País ou ilha que querem conhecer" autocomplete="off"><button type="submit" class="pri">⭐ Adicionar</button></form>
   <h3 class="rth">Conquistas</h3><p class="note" id="dachn"></p>
@@ -2872,7 +2884,7 @@ const pfix=c=>{if(!DIARY_ON)return String(c).trim();if(!ILN)ILN=new Map(Object.k
 const places=d=>ILHA[d[0]]?[d[0]]:ctry(d).map(pfix);
 // estrelinha: lugares que querem muito conhecer (sobem no ranking dos destinos e nunca ficam escondidos)
 const wHas=c=>{const k=pfix(c);return(st.want||[]).some(x=>pfix(x)===k)};
-const isWant=d=>places(d).some(wHas);
+const isWant=d=>places(d).some(c=>wHas(c)||myWHas(c));
 function togWant(c){const k=pfix(c),on=wHas(k);st.want=(st.want||[]).filter(x=>pfix(x)!==k);if(!on)st.want.push(k);save();render()}
 const sKey=c=>{const k=pfix(c);return st.seen.find(x=>pfix(x)===k)};
 // lugares de uma viagem: países registrados e a ilha, se o destino for uma
@@ -3487,7 +3499,7 @@ function moreSheet(open){const sh=$('#tsheet'),b=$('.tmore');if(open===undefined
  sh.hidden=false;b.setAttribute('aria-expanded','true')}
 document.addEventListener('click',e=>{if(e.target.closest('.tmore')){moreSheet();return}if(!$('#tsheet').hidden&&(e.target.closest('[data-sheet]')||!e.target.closest('#tsheet')))moreSheet(false)});
 applyTabs();
-function show(t){if(!TABS.includes(t))t='ano';CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);if(t==='ano')try{renderAno()}catch(e){}if(t==='destinos')setTimeout(()=>{try{if(window.renderExh)window.renderExh()}catch(e){}},60);if(t==='diario')setTimeout(()=>{try{if(window.renderDhx)window.renderDhx(1)}catch(e){}},60);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);const ar=areaOf(t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===ar?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));{const m=document.querySelector('.tmore');if(m)m.classList.toggle('on',ar==='mais')}subnav(t)}
+function show(t){if(!TABS.includes(t))t='ano';CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);if(t==='ano')try{renderAno()}catch(e){}if(t==='destinos')setTimeout(()=>{try{if(window.renderExh)window.renderExh()}catch(e){}},60);if(t==='diario'||t==='grupos')setTimeout(()=>{try{if(window.renderDhx)window.renderDhx(1)}catch(e){}},60);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);const ar=areaOf(t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===ar?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));{const m=document.querySelector('.tmore');if(m)m.classList.toggle('on',ar==='mais')}subnav(t)}
 var SCR={},CURT=null,HIGN=false;try{history.scrollRestoration='manual'}catch(e){}
 function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0);if(t==='viagens')vgTab();if(t==='destinos')brCenter()}
 
@@ -3755,6 +3767,7 @@ function renderDiary(){
  $('#dstats').classList.toggle('z',!TJ.length);$('#dstats').innerHTML=!TJ.length?'<p class="dst0">Quando registrarem a primeira viagem, aqui aparecem os países, continentes e quilômetros de vocês juntos.</p>':[[TJ.length,TJ.length===1?'viagem juntos':'viagens juntos'],[visC.length,visC.length===1?'país':'países'],[cont.size,cont.size===1?'continente':'continentes'],[days,'dias viajando'],[km.toLocaleString('pt-BR'),'km voados'],[(km/40075).toFixed(1).replace('.',','),'voltas ao mundo']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
  $('#dmap').innerHTML=diaryMap(visM,seenM,TJm.map(tCoord).filter(Boolean),bothM,KM);$('#dlgB').textContent=TodosC()+' já conhecem';$('#dlgE').textContent=pname(me||'eu');$('#dlgK').textContent=NP()===2?pname(PEOPLE().find(p=>p.id!==(me||'eu')).id):'outra pessoa';dmScale();dmFit();if(DSEL||DSELZ)dPopRender();
  $('#dpass').innerHTML=vis.size||seen.size||both.size?[...vis].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp" data-stc="${esc(c)}">${flag(c)}${esc(c)}</button>`).join('')+[...both].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<button type="button" class="stp bo" data-stc="${esc(c)}" title="${TodosC()} já conhecem, mas não foram juntos">${flag(c)}${esc(c)}</button>`).join('')+[...seen].sort((a,b)=>a.localeCompare(b,'pt')).map(c=>{const w=[...KN.get(c)];return`<button type="button" class="stp sn${w.includes(me||'eu')?'':' sk'}" data-stc="${esc(c)}" title="Só ${esc(w.map(pname).join(' e '))} ${w.length>1?'conhecem':'conhece'}">${flag(c)}${esc(c)}</button>`}).join(''):'<span class="note">Os carimbos aparecem aqui conforme vocês registram viagens.</span>';
+ $('#dwanth').textContent=NP()>1?'⭐ Lista do grupo: queremos conhecer':'⭐ Queremos muito conhecer';
  $('#dwant').innerHTML=(st.want||[]).length?st.want.map(pfix).sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<span class="stp wt"><button type="button" class="lnk" data-stc="${esc(c)}">⭐ ${flag(c)}${esc(c)}</button><button type="button" class="lnk" data-wun="${esc(c)}" aria-label="Tirar ${esc(c)} da lista">×</button></span>`).join(''):'<span class="note">Nenhum ainda.</span>';
  const nB=[...both].filter(isC).length,nS=[...seen].filter(isC).length;$('#dpassn').textContent=`${visC.length} de 195 países juntos (${(visC.length/195*100).toFixed(1).replace('.',',')}% do mundo)${nB?` · ${nB} que ${TODOS()} já conhecem`:''}${nS?` · ${nS} que só um conhece`:''}${nIl?` · ${nIl} ${nIl>1?'ilhas':'ilha'}`:''}`;
  // ranking
@@ -3891,7 +3904,19 @@ $('#dmplay').addEventListener('click',()=>{if(DMT){dmStop();DYR=0;renderDiary();
 
 // ---- Diário em tela cheia (redesign): o mapa pinta os países de cada viagem, as viagens viram capítulos num carrossel
 // e "Nossa história" conta tudo em ordem, ano a ano, com o avião desenhando cada ida.
-const DX={key:'',it:[],at:-1,run:0,cam:0,vb:[0,0,960,500],play:0,O:null};
+const DX={key:'',it:[],at:-1,run:0,cam:0,vb:[0,0,960,500],play:0,O:null,modo:'eu'};
+// Meu diário é pessoal (o que eu conheço e o que eu quero conhecer); no Grupo o mesmo mapa junta todo mundo.
+function dxMe(){const P_=PEOPLE();return P_.find(p=>p.id===me)||P_[0]}
+function desOf(pid){const r=(st.desejos||{})[pid];return Array.isArray(r)?r.map(pfix):[]}
+function myWHas(c){try{return desOf(dxMe().id).includes(pfix(c))}catch(e){return false}}
+function togMyWant(c){const k=pfix(c),id=dxMe().id,on=myWHas(k),a=desOf(id).filter(x=>x!==k);if(!on)a.push(k);st.desejos=Object.assign({},st.desejos,{[id]:a});LS.set('pontes_desejos',J_(a));save();render();if(!on)toast('⭐ '+esc(k)+' entrou nos seus desejos')}
+function desInit(){try{const id=dxMe().id;if(desOf(id).length)return;const a=JSON.parse(LS.get('pontes_desejos')||'[]');if(Array.isArray(a)&&a.length){st.desejos=Object.assign({},st.desejos,{[id]:a.filter(x=>typeof x==='string')});save()}}catch(e){}}
+const dxKn=p=>new Set(mapOf(p).map(pfix));
+const dxTripsOf=pid=>st.trips.filter(z=>z.a&&z.b&&whoIds(z.who).includes(pid));
+const dxSabe=p=>{const s_=dxKn(p);dxTripsOf(p.id).forEach(z=>tPl(z).forEach(c=>s_.add(c)));return s_};
+function dxLL(c){const d=ILHA[c]&&dest(c),k=CTN.get(c);return d?{lat:d[2],lon:d[3]}:k&&k[3]!=null?{lat:k[3],lon:k[4]}:null}
+function dxFoto(c){const d=D.find(x=>(ILHA[c]?x[0]===c:!ILHA[x[0]]&&ctry(x).map(cfix).includes(c)));return d?d[0]:''}
+const dxNomes=a=>a.length<3?a.join(' e '):a.slice(0,-1).join(', ')+' e '+a[a.length-1];
 const dxQ=s=>document.querySelector('#dhx '+s),dxQQ=s=>[...document.querySelectorAll('#dhx '+s)],DXNS='http://www.w3.org/2000/svg';
 let DXP=null;
 const dxXY=p=>DXP([p.lon,p.lat]);
@@ -3899,12 +3924,12 @@ const dxW=ms=>new Promise(r=>setTimeout(r,ms));
 function dxOrig(){try{const o=origRec(wOrig(dW()));if(o&&o.p&&o.p[2]!=null)return{nome:o.nome,lat:o.p[2],lon:o.p[3]}}catch(e){}return{nome:'Casa',lat:HOME[0],lon:HOME[1]}}
 function dxNext(){const t=TODAY();const r=Object.keys(YEARS).flatMap(y=>YEARS[y].WIN.filter(w=>(st.plans[y]||{})[w.id]).map(w=>{const p=st.plans[y][w.id],v=w.v[Math.min(p.v,w.v.length-1)];return{n:p.d,a:P(v[1]),w:w.n}})).concat((st.ex||[]).filter(x=>x.t&&x.a).map(x=>({n:x.t,a:P(x.a),w:''}))).filter(r=>r.a>=t).sort((a,b)=>a.a-b.a)[0];
  if(!r)return null;const d=dest(r.n);return Object.assign(r,{dd:Math.round((r.a-t)/864e5),d,q:d?[d[2],d[3]]:null})}
-const dxPlayT=()=>NP()>1?'▶ Nossa história':'▶ Sua história';
+const dxPlayT=()=>DX.modo==='g'?(NP()>1?'▶ Nossa história':'▶ Sua história'):'▶ Minha história';
 const dxEm=n=>n===0?'hoje':n===1?'amanhã':'em '+n+' dias';
 function dxAltura(){const box=document.getElementById('dhx');if(!box)return;const tb=document.querySelector('.topbar'),nav=document.querySelector('.topbar .tabs');
  let h=innerHeight-(tb?tb.getBoundingClientRect().height:0);const r=nav&&nav.getBoundingClientRect();if(r&&r.height&&r.top>innerHeight/2)h-=innerHeight-r.top;
  box.style.setProperty('--dxH',Math.max(440,Math.round(h))+'px')}
-addEventListener('resize',()=>{if(CURT==='diario')dxAltura()});
+addEventListener('resize',()=>{if(CURT==='diario'||CURT==='grupos')dxAltura()});
 function dxCam(pts,ms){const svg=dxQ('svg'),ps=pts.map(p=>Array.isArray(p)?p:dxXY(p)),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]);
  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),vis=DX.play?[.3,.86]:DXS?[.14,.44]:[.2,.66],fr=vis[1]-vis[0];
  let w=Math.max(60,(x1-x0)*1.75),h=Math.max(40,(y1-y0)*1.3)/fr;const a=(svg.clientWidth||360)/(svg.clientHeight||500);if(w/h>a)h=w/a;else w=h*a;if(w>1400){w=1400;h=w/a}
@@ -3923,44 +3948,72 @@ function dxAnda(p,ic,ms,id){return new Promise(r=>{const L=p.getTotalLength(),v=
 function dxLab(p,t,sub){const[x,y]=dxXY(p),e=document.createElementNS(DXNS,'text');e.setAttribute('class','dxlab');e.dataset.x=x;e.dataset.y=y;e.innerHTML=esc(t)+(sub?` <tspan>${esc(sub)}</tspan>`:'');dxQ('.dxlabs').appendChild(e);dxEsc()}
 function dxPin(p,cls,zid){const[x,y]=dxXY(p),e=document.createElementNS(DXNS,'circle');e.setAttribute('cx',x);e.setAttribute('cy',y);e.setAttribute('class','dxpin'+(cls?' '+cls:''));if(zid)e.dataset.dxzid=zid;dxQ('.dxpins').appendChild(e);dxEsc();return e}
 function dxCasa(){const O=DX.O,[x,y]=dxXY(O),r=document.createElementNS(DXNS,'rect');r.setAttribute('class','dxhm');r.dataset.x=x;r.dataset.y=y;dxQ('.dxpins').appendChild(r);dxEsc()}
-const dxTrips=()=>st.trips.filter(z=>z.a&&z.b).slice().sort((a,b)=>P(a.a)-P(b.a));
+const dxTrips=()=>(DX.modo==='g'?st.trips.filter(z=>z.a&&z.b):dxTripsOf(dxMe().id)).slice().sort((a,b)=>P(a.a)-P(b.a));
 const dxPl=z=>tPl(z).filter(isC);
 function dxNums(T){const C=new Set(T.flatMap(dxPl)),K=new Set([...C].map(contOf).filter(Boolean));return[C.size,K.size,T.length,T.reduce((s,z)=>s+tDays(z),0)]}
-const DXL=[['país','países'],['continente','continentes'],['viagem','viagens'],['dia','dias']];
-function dxStats(n,anim,up){const el=dxQ('.dxst');if(!el.childElementCount)el.innerHTML=DXL.map(()=>'<span><b>0</b><i></i></span>').join('');
- [...el.children].forEach((sp,i)=>{const b=sp.querySelector('b'),from=+b.textContent||0,to=n[i];sp.querySelector('i').textContent=' '+DXL[i][to===1?0:1];sp.querySelector('i').style.fontStyle='normal';
+const DXL=[['país','países'],['continente','continentes'],['viagem','viagens'],['dia','dias']],DXLG=[['todos já foram','todos já foram'],['no mapa','no mapa'],['desejo junto','desejos juntos'],['na lista','na lista']];
+function dxStats(n,anim,up,L){L=L||DXL;const el=dxQ('.dxst'),lk=L===DXL?'e':'g';if(el.dataset.l!==lk){el.dataset.l=lk;el.innerHTML=L.map(()=>'<span><b>0</b><i></i></span>').join('')}
+ [...el.children].forEach((sp,i)=>{const b=sp.querySelector('b'),from=+b.textContent||0,to=n[i];sp.querySelector('i').textContent=' '+L[i][to===1?0:1];sp.querySelector('i').style.fontStyle='normal';
   if(up&&to!==from){sp.classList.remove('up');void sp.offsetWidth;sp.classList.add('up')}
   if(!anim||from===to){b.textContent=to;return}const t0=performance.now(),ms=900;const f=t=>{const k=Math.min(1,(t-t0)/ms);b.textContent=Math.round(from+(to-from)*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
-function dxPaint(T){const C=new Set(T.flatMap(dxPl)),S=new Set((st.seen||[]).map(pfix));dxQQ('.dxc path').forEach(p=>{const c=p.dataset.c;p.classList.toggle('on',C.has(c));p.classList.toggle('se',!C.has(c)&&S.has(c));p.classList.remove('nv')})}
-function dxPins(T){dxQ('.dxpins').innerHTML='';dxCasa();(st.want||[]).forEach(c=>{c=pfix(c);const d=ILHA[c]&&dest(c),k=CTN.get(c),ll=d?{lat:d[2],lon:d[3]}:k&&k[3]!=null?{lat:k[3],lon:k[4]}:null;if(!ll)return;const[x,y]=dxXY(ll),e=document.createElementNS(DXNS,'text');e.setAttribute('class','dxwant');e.dataset.x=x;e.dataset.y=y;e.textContent='★';dxQ('.dxpins').appendChild(e)});T.forEach(z=>{const q=tCoord(z);if(q)dxPin({lat:q[0],lon:q[1]},'',z.id)})}
+function dxPinta(on,se){dxQQ('.dxc path').forEach(p=>{const c=p.dataset.c;p.classList.toggle('on',on.has(c));p.classList.toggle('se',!on.has(c)&&se.has(c));p.classList.remove('nv')})}
+function dxGrupo(){const P_=PEOPLE(),S=P_.map(p=>[p,dxSabe(p)]),U=new Set(S.flatMap(x=>[...x[1]])),all=new Set([...U].filter(c=>S.every(x=>x[1].has(c))));
+ const W=new Map();P_.forEach(p=>desOf(p.id).forEach(c=>{W.set(c,(W.get(c)||[]).concat(p))}));const com=[...W].filter(([c,ps])=>ps.length>=2).map(([c,ps])=>({c,ps}));
+ const lis=[...new Set((st.want||[]).map(pfix))];const guia=[];P_.forEach(a=>desOf(a.id).forEach(c=>{const g=S.filter(x=>x[0].id!==a.id&&x[1].has(c)).map(x=>x[0]);if(g.length&&!dxSabe(a).has(c))guia.push({c,a,g})}));
+ return{P_,S,U,all,W,com,lis,guia}}
+function dxPaint(T){if(DX.modo==='g'){const G=dxGrupo();dxPinta(NP()>1?G.all:G.U,G.U);return}const C=new Set(T.flatMap(dxPl));dxPinta(C,dxKn(dxMe()))}
+function dxEstrela(c,cls,t){const ll=dxLL(c);if(!ll)return;const[x,y]=dxXY(ll),e=document.createElementNS(DXNS,'text');e.setAttribute('class','dxwant'+(cls?' '+cls:''));e.dataset.x=x;e.dataset.y=y;e.dataset.c=c;e.textContent=t||'★';dxQ('.dxpins').appendChild(e)}
+function dxStars(pid){dxQQ('.dxwant').forEach(e=>e.remove());if(pid!=null){desOf(pid).forEach(c=>dxEstrela(c));dxEsc();return}
+ if(DX.modo==='g'){const G=dxGrupo(),L=new Set(G.lis);G.lis.forEach(c=>dxEstrela(c));G.com.filter(x=>!L.has(x.c)).forEach(x=>dxEstrela(x.c,'com','♥'))}else desOf(dxMe().id).forEach(c=>dxEstrela(c));dxEsc()}
+function dxPins(T){dxQ('.dxpins').innerHTML='';dxCasa();dxStars();T.forEach(z=>{const q=tCoord(z);if(q)dxPin({lat:q[0],lon:q[1]},'',z.id)})}
 function dxCard(x,i,nz){const nos=NP()>1;
  if(x.k==='nx'){const d=x.d;return`<article class="excd dxcd dxnx" data-dxi="${i}"><div class="exph${d?'':' noph'}"${d?` data-ph="${esc(d[0])}"`:''}><span>${dxEm(x.dd)}</span></div><div class="exbd"><span class="exn">✈️ Próximo capítulo</span><b>${esc(x.n)}</b><small>${esc(fmt(x.a))}${x.w?' · '+esc(x.w):''}</small><small>${x.dd>1?`Faltam ${x.dd} dias. Quando acabar, entra aqui sozinha.`:'Boa viagem! 🎒'}</small><div class="exbt"><button type="button" data-dxgo="viagens">Ver no plano</button></div></div></article>`}
  if(x.k==='zero')return`<article class="excd dxcd dxz0" data-dxi="${i}"><div class="exbd"><span class="exn">Capítulo 1</span><b>${nos?'O mapa de vocês começa aqui':'Seu mapa começa aqui'}</b><small>Cada viagem pinta um país no mapa. Registr${nos?'em':'e'} as que já fiz${nos?'eram':'eu'}, de qualquer ano, e veja a história ganhar forma.</small></div></article>`;
+ const fl=c=>flag(c)+' '+esc(c);
+ if(x.k==='des')return`<article class="excd dxcd dxdes" data-dxi="${i}"><div class="exph${x.f?'':' noph'}"${x.f?` data-ph="${esc(x.f)}"`:''}><span>⭐ ${x.l.length}</span></div><div class="exbd"><span class="exn">O que vem por aí</span><b>${x.l.length===1?'Seu desejo':'Seus desejos'}</b><small class="dxfl">${x.l.slice(0,3).map(fl).join(' · ')}${x.l.length>3?' +'+(x.l.length-3):''}</small><small>Toque num país do mapa para marcar o que você conhece e o que quer conhecer.</small></div></article>`;
+ if(x.k==='pes'){const p=x.p,eu=p.id===dxMe().id;return`<article class="excd dxcd dxpes" data-dxi="${i}"><div class="exph dxini" aria-hidden="true">${esc((p.nome||'?').trim()[0]||'?').toUpperCase()}</div><div class="exbd"><span class="exn">${eu?'Você':'No grupo'}</span><b>${esc(p.nome)}</b><small>${x.n} ${x.n===1?'país':'países'} · ${x.d} ${x.d===1?'desejo':'desejos'}</small><small>${x.v} ${x.v===1?'viagem':'viagens'} no diário</small><small class="dxdica">O mapa mostra o de ${eu?'você':esc(p.nome)}</small></div></article>`}
+ if(x.k==='com'||x.k==='guia'||x.k==='lis1'){const on=wHas(x.c),f=dxFoto(x.c);
+  const cap=x.k==='com'?'💞 Desejo em comum':x.k==='guia'?'🧭 Tem guia no grupo':'⭐ Na lista do grupo',sub=x.k==='com'?`${esc(dxNomes(x.ps.map(p=>p.nome)))} querem conhecer`:x.k==='guia'?`${esc(dxNomes(x.g.map(p=>p.nome)))} já ${x.g.length>1?'foram':'foi'} · ${esc(x.a.nome)} quer ir`:`${esc(dxNomes(x.ps.map(p=>p.nome)))||'O grupo'} ${x.ps.length===1?'quer':'querem'} conhecer`;
+  return`<article class="excd dxcd" data-dxi="${i}"><div class="exph${f?'':' noph'}"${f?` data-ph="${esc(f)}"`:''}></div><div class="exbd"><span class="exn">${cap}</span><b>${flag(x.c)} ${esc(x.c)}</b><small>${sub}</small><div class="exbt">${x.k==='lis1'?'':`<button type="button" class="${on?'expl on':'exmt'}" data-dxgw="${esc(x.c)}">${on?'✓ Na lista':'⭐ Pôr na lista'}</button>`}<button type="button" class="${x.k==='lis1'?'exmt':''}" data-dxdest="${esc(x.c)}">Ver destinos</button></div></div></article>`}
+ if(x.k==='conv')return`<article class="excd dxcd dxadd" data-dxi="${i}"><div class="exph" aria-hidden="true">👥</div><div class="exbd"><span class="exn">Juntem os mapas</span><b>Convide alguém</b><small>Quando entrar mais gente, o mapa mostra o que todos já conhecem e o que querem conhecer juntos.</small><div class="exbt"><button type="button" class="exmt" data-dxmais>Convidar</button></div></div></article>`;
  if(x.k==='add')return`<article class="excd dxcd dxadd" data-dxi="${i}"><div class="exph" aria-hidden="true">✍️</div><div class="exbd"><span class="exn">Mais um capítulo</span><b>Registrar uma viagem</b><small>De qualquer ano. Ela entra no mapa, nos números e na história.</small><div class="exbt"><button type="button" class="exmt" data-dxadd>+ Registrar</button></div></div></article>`;
  const z=x.z,d=z.d&&dest(z.d),y=P(z.a).getFullYear(),n=tDays(z),av=avg(z),pl=dxPl(z),nt=String(z.n||'').trim();
  return`<article class="excd dxcd" data-dxi="${i}"><div class="exph${d?'':' noph'}"${d?` data-ph="${esc(d[0])}"`:''}><span>${y}</span></div><div class="exbd"><span class="exn">Capítulo ${x.c} de ${nz}</span><b>${esc(z.t)}</b><small>${fmtR(P(z.a),P(z.b))} · ${n} ${n>1?'dias':'dia'}</small>${pl.length?`<small class="dxfl">${pl.slice(0,2).map(c=>flag(c)+' '+esc(c)).join(' · ')}${pl.length>2?' +'+(pl.length-2):''}</small>`:''}${nt?`<p class="dxq">“${esc(nt.slice(0,90))}”</p>`:''}<div class="exbt"><button type="button" class="exmt" data-dxz="${esc(z.id)}">📖 Lembranças</button>${av!=null?`<span class="dxav">⭐ ${nf(av)}</span>`:`<button type="button" data-dxz="${esc(z.id)}" data-dxnota>Dar nota</button>`}</div></div></article>`}
 function renderDhx(force){const box=document.getElementById('dhx');if(!box)return;const tab=box.closest('[data-tab]');
- if(!window.d3){box.hidden=true;tab.classList.remove('dxon');return}tab.classList.add('dxon');if(CURT!=='diario'||DX.play)return;dxAltura();
+ if(!window.d3){box.hidden=true;tab.classList.remove('dxon');return}document.querySelectorAll('[data-tab=diario],[data-tab=grupos]').forEach(t=>t.classList.add('dxon'));
+ if((CURT!=='diario'&&CURT!=='grupos')||DX.play)return;const modo=CURT==='grupos'?'g':'eu',alvo=document.querySelector(`[data-tab=${CURT}]`);
+ if(modo!==DX.modo||box.parentElement!==alvo){if(DXS)dPopClose();DX.modo=modo;DX.key='';alvo.prepend(box);box.classList.toggle('grupo',modo==='g')}desInit();dxAltura();
  if(!DXP){DXP=d3.geoNaturalEarth1().scale(175).translate([480,250]);dxQ('.dxsea').setAttribute('d',MAP.sphere||'');dxQ('.dxc').innerHTML=CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}"></path>`).join('')}
- try{dxQ('.dxtt span').textContent=GDOC&&GDOC.nome?'Diário · '+GDOC.nome:NP()>1?'Nosso diário':'Seu diário'}catch(e){}
+ try{dxQ('.dxtt span').textContent=DX.modo==='g'?(GDOC&&GDOC.nome||(NP()>1?'Nosso grupo':'Seu grupo')):'Meu diário';dxQ('.dxtt i').textContent=DX.modo==='g'?'👥':'📔';dxQ('.dxmais').textContent=DX.modo==='g'?'↓ Grupos e convites':'↓ Viagens, notas e conquistas'}catch(e){}
  const T=dxTrips(),nx=dxNext(),O=dxOrig();
- const key=JSON.stringify([T.map(z=>[z.id,z.a,z.b,z.t,z.d,(z.c||[]).join(),avg(z),String(z.n||'').slice(0,90)]),nx&&[nx.n,+nx.a],O.nome,(st.seen||[]).join(),(st.want||[]).join(),document.documentElement.dataset.pal||'',NP()]);
+ const key=JSON.stringify([DX.modo,dxMe().id,T.map(z=>[z.id,z.a,z.b,z.t,z.d,(z.c||[]).join(),avg(z),String(z.n||'').slice(0,90),z.who]),nx&&[nx.n,+nx.a],O.nome,PEOPLE().map(p=>[p.id,p.nome,mapOf(p).join()]),st.desejos||{},(st.want||[]).join(),document.documentElement.dataset.pal||'']);
  if(key===DX.key&&!force)return;const novo=key!==DX.key;DX.key=key;DX.O=O;
- const R=T.slice().reverse(),it=[];if(nx)it.push(Object.assign({k:'nx'},nx));R.forEach((z,j)=>{const q=tCoord(z);it.push({k:'z',z,q,c:T.length-j})});if(!T.length)it.push({k:'zero'});it.push({k:'add'});DX.it=it;
+ const R=T.slice().reverse(),it=[];
+ if(DX.modo==='g'){const G=dxGrupo(),L=new Set(G.lis),vis=new Set();G.P_.forEach(p=>it.push({k:'pes',p,n:[...dxSabe(p)].filter(isC).length,d:desOf(p.id).length,v:dxTripsOf(p.id).length}));if(NP()<2)it.push({k:'conv'});
+  G.com.slice(0,8).forEach(x=>{vis.add(x.c);it.push(Object.assign({k:'com'},x))});G.guia.filter(x=>!vis.has(x.c)).slice(0,6).forEach(x=>{vis.add(x.c);it.push(Object.assign({k:'guia'},x))});
+  G.lis.filter(c=>!vis.has(c)).slice(0,8).forEach(c=>it.push({k:'lis1',c,ps:(G.W.get(c)||[])}));if(nx)it.push(Object.assign({k:'nx'},nx))}
+ else{const dl=desOf(dxMe().id);if(nx)it.push(Object.assign({k:'nx'},nx));R.forEach((z,j)=>{const q=tCoord(z);it.push({k:'z',z,q,c:T.length-j})});if(!T.length)it.push({k:'zero'});if(dl.length)it.push({k:'des',l:dl,f:dxFoto(dl[dl.length-1])});it.push({k:'add'})}
+ DX.it=it;
  box.classList.toggle('vazio',!T.length);requestAnimationFrame(()=>{const b=dxQ('.exbaixo');if(b&&b.offsetHeight)box.style.setProperty('--dxcb',(b.offsetHeight+8)+'px')});dxQ('.dxplay').textContent=dxPlayT();dxQ('.dxplay').hidden=T.filter(z=>tCoord(z)).length<1;
  dxPaint(T);dxPins(T);dxQ('.dxarcs').innerHTML='';dxQ('.dxlabs').innerHTML='';
- dxStats(dxNums(T),novo,0);dxQ('.dxst').hidden=!T.length;
+ if(DX.modo==='g'){const G=dxGrupo();dxStats([[...G.all].filter(isC).length,[...G.U].filter(isC).length,G.com.length,G.lis.length],novo,0,DXLG);dxQ('.dxst').hidden=false}
+ else{const C=new Set([...T.flatMap(dxPl),...[...dxKn(dxMe())].filter(isC)]);const n=dxNums(T);n[0]=C.size;n[1]=new Set([...C].map(contOf).filter(Boolean)).size;dxStats(n,novo,0);dxQ('.dxst').hidden=!C.size&&!T.length}
  if(novo||force){dxQ('.dxtr').innerHTML=it.map((x,i)=>dxCard(x,i,T.length)).join('');dxQ('.dxpt').innerHTML=it.map(()=>'<i></i>').join('');try{photoObs()}catch(e){}
-  const i0=nx&&T.length?1:0;DX.at=-1;requestAnimationFrame(()=>{const tr=dxQ('.dxtr'),c=tr.children[i0];tr.scrollLeft=c&&i0?c.offsetLeft-(tr.clientWidth-c.offsetWidth)/2:0;if(!DXS)dxAtiva(i0)})}
+  const i0=DX.modo==='g'?0:nx&&T.length?1:0;DX.at=-1;requestAnimationFrame(()=>{const tr=dxQ('.dxtr'),c=tr.children[i0];tr.scrollLeft=c&&i0?c.offsetLeft-(tr.clientWidth-c.offsetWidth)/2:0;if(!DXS)dxAtiva(i0)})}
  else if(!DXS){const i=DX.at;DX.at=-1;dxAtiva(Math.max(0,i))}
- if(DXS)dxMarca()}
+ if(DXS){if(DXC)dxPais(DXC,1);dxMarca()}}
 async function dxAtiva(i){if(i===DX.at||!DX.it[i]||DX.play)return;if(DXS)dPopClose();DX.at=i;const id=++DX.run,x=DX.it[i],O=DX.O;
  dxQQ('.dxcd').forEach((e,k)=>e.classList.toggle('on',k===i));dxQQ('.dxpt i').forEach((e,k)=>e.classList.toggle('on',k===i));
  dxQQ('.dxpin').forEach(c=>c.classList.remove('at'));dxQQ('.dxpin.fut').forEach(c=>c.remove());dxQ('.dxarcs').innerHTML='';dxQ('.dxlabs').innerHTML='';dxEsc();
  const all=[O,...dxQQ('.dxpin').map(c=>[+c.getAttribute('cx'),+c.getAttribute('cy')])];
+ if(x.k==='pes'){const s_=dxSabe(x.p),on=new Set(dxTripsOf(x.p.id).flatMap(dxPl));dxPinta(on.size?on:s_,s_);dxStars(x.p.id);const pts=[...s_].map(dxLL).filter(Boolean);await dxCam(pts.length?[O,...pts]:[[60,70],[900,440]],800);return}
+ if(DX.modo==='g'){dxPaint();dxStars()}
+ if(x.k==='com'||x.k==='guia'||x.k==='lis1'){const ll=dxLL(x.c);if(!ll)return;dxQQ('.dxc .sel').forEach(p=>p.classList.remove('sel'));const p=dxQ(`.dxc path[data-c="${CSS.escape(x.c)}"]`);if(p)p.classList.add('sel');const r=7;await dxCam([{lat:ll.lat+r*.6,lon:ll.lon-r},{lat:ll.lat-r*.6,lon:ll.lon+r}],700);if(id===DX.run)dxLab(ll,x.c);return}
+ if(x.k==='des'){const pts=x.l.map(dxLL).filter(Boolean);if(pts.length){await dxCam([O,...pts],800);return}}
  if(x.k==='z'&&x.q){const B={lat:x.q[0],lon:x.q[1]},km=gcd([O.lat,O.lon],x.q);await dxCam([O,B],700);if(id!==DX.run)return;
   const pin=dxQ(`.dxpin[data-dxzid="${CSS.escape(x.z.id)}"]`);await dxAnda(dxSeg(O,B),km>550?'✈️':'🚗',900,id);if(id!==DX.run)return;if(pin){pin.classList.add('at');dxEsc()}dxLab(B,x.z.t,'· '+P(x.z.a).getFullYear());return}
  if(x.k==='nx'&&x.q){const B={lat:x.q[0],lon:x.q[1]};await dxCam([O,B],700);if(id!==DX.run)return;await dxAnda(dxSeg(O,B,'fut'),'✈️',1000,id);if(id!==DX.run)return;dxPin(B,'fut at');dxLab(B,x.n,dxEm(x.dd));return}
+ dxQQ('.dxc .sel').forEach(p=>p.classList.remove('sel'));
  if(all.length<2){const[cx,cy]=dxXY(O);await dxCam([[cx-70,cy-30],[cx+70,cy+30]],700);if(id===DX.run)dxLab(O,O.nome,'· casa');return}
  await dxCam(all,800)}
 function dxAno(big,sub){const a=dxQ('.dxano');a.classList.remove('vis');void a.offsetWidth;a.innerHTML=`<b>${esc(big)}</b>${sub?`<small>${esc(sub)}</small>`:''}`;a.classList.add('vis')}
@@ -3968,7 +4021,7 @@ async function dxPlay(){const box=document.getElementById('dhx'),btn=dxQ('.dxpla
  if(DX.play){dxFim();return}
  if(DXS)dPopClose();
  const T=dxTrips().filter(z=>tCoord(z));if(!T.length)return;DX.play=1;const id=++DX.run,O=DX.O,nx=dxNext();box.classList.add('play');dxQ('.dxst').hidden=false;btn.textContent='■ Parar';
- dxQQ('.dxc path').forEach(p=>p.classList.remove('on','nv'));dxQ('.dxpins').innerHTML='';dxQ('.dxarcs').innerHTML='';dxQ('.dxlabs').innerHTML='';dxCasa();dxStats([0,0,0,0],0,0);
+ dxQQ('.dxc path').forEach(p=>p.classList.remove('on','nv'));dxQ('.dxpins').innerHTML='';dxQ('.dxarcs').innerHTML='';dxQ('.dxlabs').innerHTML='';dxCasa();dxStats([0,0,0,0],0,0,DXL);
  dxAno('Era uma vez…',`saindo de ${O.nome}`);const[cx,cy]=dxXY(O);await dxCam([[cx-90,cy-40],[cx+90,cy+40]],900);await dxW(900);if(id!==DX.run)return;
  const sp=Math.max(.4,Math.min(1,10/T.length)),feitas=[];let ano=0;
  for(const z of T){const q=tCoord(z),B={lat:q[0],lon:q[1]},y=P(z.a).getFullYear(),km=gcd([O.lat,O.lon],q);
@@ -3978,7 +4031,7 @@ async function dxPlay(){const box=document.getElementById('dhx'),btn=dxQ('.dxpla
   await dxAnda(dxSeg(O,B),km>550?'✈️':'🚗',950*sp,id);if(id!==DX.run)return;
   feitas.push(B);dxPin(B,'at',z.id);dxLab(B,z.t);
   dxPl(z).forEach(c=>{const p=dxQ(`.dxc path[data-c="${CSS.escape(c)}"]`);if(p&&!p.classList.contains('on'))p.classList.add('on','nv')});
-  dxStats(dxNums(T.slice(0,feitas.length)),1,1);if(navigator.vibrate)navigator.vibrate(8);
+  dxStats(dxNums(T.slice(0,feitas.length)),1,1,DXL);if(navigator.vibrate)navigator.vibrate(8);
   await dxW(650*sp);if(id!==DX.run)return;dxQQ('.dxpin.at').forEach(c=>c.classList.remove('at'));dxEsc()}
  dxQ('.dxlabs').innerHTML='';dxQQ('.dxarc').forEach(p=>p.classList.remove('vel'));dxEsc();await dxCam([O,...feitas],1100);if(id!==DX.run)return;
  const n=dxNums(T);dxAno(`${n[0]} ${n[0]===1?'país':'países'}`,`${n[2]} ${n[2]===1?'viagem':'viagens'} · ${n[3]} dias${nx?` · e a próxima é ${nx.n} ✈️`:' · e o próximo capítulo?'}`);
@@ -3986,13 +4039,26 @@ async function dxPlay(){const box=document.getElementById('dhx'),btn=dxQ('.dxpla
  await dxW(3200);if(id!==DX.run)return;dxFim()}
 function dxFim(){const box=document.getElementById('dhx');DX.play=0;DX.run++;box.classList.remove('play');dxQ('.dxano').classList.remove('vis');dxQ('.dxveh').textContent='';dxQ('.dxplay').textContent=dxPlayT();renderDhx(1)}
 window.renderDhx=renderDhx;
-var DXS=0;
-function dxSheet(h){const box=document.getElementById('dhx'),sh=dxQ('.dxsheet');sh.innerHTML=`<button type="button" class="dpx" data-dpx aria-label="Fechar">×</button>`+h;sh.hidden=false;sh.scrollTop=0;box.classList.add('ficha');
+var DXS=0,DXC=null;
+function dxPais(c,quieto){DXC=c;DXS=1;DSEL=null;DSELZ=null;const P_=PEOPLE(),eu=dxMe(),Tc=st.trips.filter(z=>tPl(z).includes(c)).sort((a,b)=>P(b.a)-P(a.a)),dd=D.filter(d=>ILHA[c]?d[0]===c:!ILHA[d[0]]&&ctry(d).map(cfix).includes(c));
+ const sei=dxSabe(eu).has(c),marquei=dxKn(eu).has(c),quero=myWHas(c),lis=wHas(c);let h=`<h4>${flag(c)}${esc(c)}</h4>`;
+ if(DX.modo==='g'){h+=`<p class="dps">${lis?'⭐ Na lista do grupo':'No mapa do grupo'}</p><div class="dxgente">${P_.map(p=>{const s_=dxSabe(p).has(c),w=desOf(p.id).includes(c);return`<div><b>${esc(p.nome)}${p.id===eu.id?' <span class="note">(você)</span>':''}</b><span class="${s_?'ok':w?'qr':''}">${s_?'✓ já conhece':w?'⭐ quer conhecer':'—'}</span></div>`}).join('')}</div>`;
+  const J=Tc.filter(z=>whoIds(z.who).length>1);if(J.length)h+=J.slice(0,3).map(dpTrip).join('');
+  h+=`<div class="dpa"><button type="button" class="${lis?'dpw':'pri'}" data-dxgw="${esc(c)}" aria-pressed="${lis}">${lis?'✓ Na lista do grupo':'⭐ Queremos conhecer'}</button>${dd.length?`<button type="button" data-dxdest="${esc(c)}">${dd.length>1?`Ver os ${dd.length} destinos`:`Ver ${esc(dd[0][0])}`}</button>`:''}<button type="button" data-dxk="${esc(c)}" aria-pressed="${marquei}">${marquei?'✓ Eu conheço':'Eu já conheço'}</button></div>`}
+ else{const M=Tc.filter(z=>whoIds(z.who).includes(eu.id));h+=`<p class="dps">${M.length?`Você foi ${M.length>1?M.length+' vezes':'uma vez'}`:sei?'Você já conhece':quero?'⭐ Está nos seus desejos':'Você ainda não foi'}</p>${M.slice(0,3).map(dpTrip).join('')}
+  <div class="dpa"><button type="button" class="${marquei?'dpw':'pri'}" data-dxk="${esc(c)}" aria-pressed="${marquei}">${marquei?'✓ Eu conheço':'Eu já conheço'}</button><button type="button" class="dpw" data-dxw="${esc(c)}" aria-pressed="${quero}">${quero?'⭐ Quero conhecer':'☆ Quero conhecer'}</button>${dd.length?`<button type="button" data-dxdest="${esc(c)}">${dd.length>1?`Ver os ${dd.length} destinos`:`Ver ${esc(dd[0][0])}`}</button>`:''}<button type="button" data-dxreg="${esc(c)}">+ Registrar viagem aqui</button></div>`;
+  if(NP()>1){const o=P_.filter(p=>p.id!==eu.id),sab=o.filter(p=>dxSabe(p).has(c)),qr=o.filter(p=>desOf(p.id).includes(c));const t=[sab.length?`${esc(dxNomes(sab.map(p=>p.nome)))} já ${sab.length>1?'foram':'foi'}`:'',qr.length?`${esc(dxNomes(qr.map(p=>p.nome)))} também ${qr.length>1?'querem':'quer'}`:'',lis?'está na lista do grupo ⭐':''].filter(Boolean);
+   if(t.length)h+=`<p class="dxno">👥 No grupo: ${t.join(' · ')}. <button type="button" class="lnk" data-dxgo="grupos">Ver o mapa do grupo →</button></p>`}}
+ dxSheet(h);if(quieto)return;try{const ll=dxLL(c),p=dxQ(`.dxc path[data-c="${CSS.escape(c)}"]`),b=p&&p.getBBox();if(ll){const r=b?Math.min(14,Math.max(4,Math.sqrt(b.width*b.height)/9)):5;dxCam([{lat:ll.lat+r*.6,lon:ll.lon-r},{lat:ll.lat-r*.6,lon:ll.lon+r}],600)}}catch(e){}}
+function dxTogKnow(c){const P_=PEOPLE(),eu=dxMe(),raw=P_.flatMap(p=>mapOf(p)).find(x=>pfix(x)===c)||c,cur=P_.filter(p=>mapOf(p).some(x=>pfix(x)===c)).map(p=>p.id);setKnows(raw,dxKn(eu).has(c)?cur.filter(x=>x!==eu.id):[...cur,eu.id])}
+function dxDest(c){if(DXS)dPopClose();go('destinos');setTimeout(()=>{try{exModo('lista',c)}catch(e){}},120)}
+function dxReg(c){if(DXS)dPopClose();if(CURT!=='diario')go('diario');setTimeout(()=>{const f=document.getElementById('tfbox');$('#tt').value=c;$('#tcn').value=c;try{if(NP()>1)$('#tw').value=dxMe().id}catch(e){}f.open=true;f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>{try{$('#ta').focus({preventScroll:true})}catch(x){}},500)},CURT==='diario'?0:200)}
+function dxSheet(h){const box=document.getElementById('dhx'),sh=dxQ('.dxsheet');sh.innerHTML=`<button type="button" class="dpx" data-dpx aria-label="Fechar">×</button>`+h;sh.hidden=false;sh.scrollTop=0;box.scrollTop=0;box.classList.add('ficha');
  dxMarca();
  try{const fl=sh.querySelectorAll('img.fl');fl.forEach(i=>i.loading='eager')}catch(e){}}
 function dxMarca(){dxQQ('.dxc .sel').forEach(p=>p.classList.remove('sel'));dxQQ('.dxpin').forEach(c=>c.classList.toggle('at',!!DSELZ&&c.dataset.dxzid===DSELZ));dxEsc();
- if(DSEL){const p=dxQ(`.dxc path[data-c="${CSS.escape(DSEL)}"]`);if(p)p.classList.add('sel')}}
-function dxSheetFim(){const box=document.getElementById('dhx');if(!box)return;dxQ('.dxsheet').hidden=true;box.classList.remove('ficha');dxQQ('.dxc .sel').forEach(p=>p.classList.remove('sel'));dxQQ('.dxpin.at').forEach(c=>c.classList.remove('at'));dxEsc()}
+ const sc=DXC||DSEL;if(sc){const p=dxQ(`.dxc path[data-c="${CSS.escape(sc)}"]`);if(p)p.classList.add('sel')}}
+function dxSheetFim(){DXC=null;const box=document.getElementById('dhx');if(!box)return;dxQ('.dxsheet').hidden=true;box.classList.remove('ficha');dxQQ('.dxc .sel').forEach(p=>p.classList.remove('sel'));dxQQ('.dxpin.at').forEach(c=>c.classList.remove('at'));dxEsc()}
 function dxVbSet(v){const svg=dxQ('svg'),a=(svg.clientWidth||360)/(svg.clientHeight||500);let w=Math.min(1700,Math.max(5,v[2])),h=w/a;
  const cx=v[0]+v[2]/2,cy=v[1]+v[3]/2;let x=cx-w/2,y=cy-h/2;x=Math.min(960-w*.2,Math.max(-w*.8,x));y=Math.min(500-h*.2,Math.max(-h*.8,y));
  DX.vb=[x,y,w,h];svg.setAttribute('viewBox',DX.vb.join(' '));dxEsc()}
@@ -4001,12 +4067,14 @@ function dxZoom(f,cx,cy){const[px,py]=dxPt(cx,cy),v=DX.vb;dxVbSet([px-(px-v[0])*
 function dxToca(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return;let pin=null,bd=24*24;
  dxQQ('.dxpin[data-dxzid]').forEach(c=>{const q=new DOMPoint(+c.getAttribute('cx'),+c.getAttribute('cy')).matrixTransform(m),d=(q.x-cx)**2+(q.y-cy)**2;if(d<bd){bd=d;pin=c}});
  DX.run++;dxQ('.dxveh').textContent='';
- if(pin){DSELZ=pin.dataset.dxzid;DSEL=null;DXS=1;dPopRender();const z=st.trips.find(x=>x.id===DSELZ),q=z&&tCoord(z);if(q)dxCam([DX.O,{lat:q[0],lon:q[1]}],600);return}
+ if(pin){DXC=null;DSELZ=pin.dataset.dxzid;DSEL=null;DXS=1;dPopRender();const z=st.trips.find(x=>x.id===DSELZ),q=z&&tCoord(z);if(q)dxCam([DX.O,{lat:q[0],lon:q[1]}],600);return}
  const el=document.elementFromPoint(cx,cy),p=el&&el.closest&&el.closest('#dhx .dxc path[data-c]');
- if(p){DSEL=p.dataset.c;DSELZ=null;DXS=1;dPopRender();try{const k=CTN.get(DSEL),b=p.getBBox();if(k&&k[3]!=null){const r=Math.min(14,Math.max(4,Math.sqrt(b.width*b.height)/9));dxCam([{lat:k[3]+r*.6,lon:k[4]-r},{lat:k[3]-r*.6,lon:k[4]+r}],600)}}catch(e){}return}
+ let st_=null,sd=22*22;dxQQ('.dxwant').forEach(t=>{const q=new DOMPoint(+t.dataset.x,+t.dataset.y).matrixTransform(m),d=(q.x-cx)**2+(q.y-cy)**2;if(d<sd){sd=d;st_=t}});if(st_){dxPais(st_.dataset.c);return}
+ if(p){dxPais(p.dataset.c);return}
  if(DXS)dPopClose()}
 (()=>{const box=document.getElementById('dhx');if(!box)return;const svg=box.querySelector('svg'),P_=new Map();let g=null;
- box.querySelector('.dxsheet').addEventListener('click',e=>{e.stopPropagation();dpopClick(e)});
+ box.querySelector('.dxsheet').addEventListener('click',e=>{e.stopPropagation();const b=e.target.closest('button');if(!b)return;const D_=b.dataset;
+  if(D_.dxk){dxTogKnow(D_.dxk);return}if(D_.dxw){togMyWant(D_.dxw);return}if(D_.dxgw){togWant(D_.dxgw);return}if(D_.dxdest){dxDest(D_.dxdest);return}if(D_.dxreg){dxReg(D_.dxreg);return}if(D_.dxgo){dPopClose();go(D_.dxgo);return}dpopClick(e)});
  svg.addEventListener('pointerdown',e=>{if(DX.play)return;svg.setPointerCapture(e.pointerId);P_.set(e.pointerId,[e.clientX,e.clientY]);DX.cam++;
   g={t:performance.now(),mv:0,d:P_.size===2?Math.hypot(...[...P_.values()].reduce((a,b)=>[a[0]-b[0],a[1]-b[1]])):0}});
  svg.addEventListener('pointermove',e=>{if(!P_.has(e.pointerId)||!g)return;const o=P_.get(e.pointerId);P_.set(e.pointerId,[e.clientX,e.clientY]);
@@ -4026,6 +4094,8 @@ function dxToca(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return;let pin=nu
   const z=t.closest('[data-dxz]');if(z){const id=z.dataset.dxz;DALL=true;dOpen.add(id);renderDiary();const el=document.querySelector(`#dlist [data-z="${CSS.escape(id)}"]`);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('dxfla');void el.offsetWidth;el.classList.add('dxfla');if(z.hasAttribute('data-dxnota')){const r=el.querySelector('.rt-me,.who-ask');if(r)setTimeout(()=>r.scrollIntoView({behavior:'smooth',block:'center'}),450)}}return}
   if(t.closest('[data-dxadd]')){const f=document.getElementById('tfbox');f.open=true;f.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>{try{document.getElementById('tt').focus({preventScroll:true})}catch(x){}},500);return}
   const g=t.closest('[data-dxgo]');if(g){go(g.dataset.dxgo);return}
+  const gw=t.closest('[data-dxgw]');if(gw){togWant(gw.dataset.dxgw);return}
+  const ds=t.closest('[data-dxdest]');if(ds){dxDest(ds.dataset.dxdest);return}
   if(t.closest('[data-dxmais]')){const b=box.nextElementSibling;if(b)b.scrollIntoView({behavior:'smooth',block:'start'});return}
   const cd=t.closest('.dxcd');if(cd&&!t.closest('button')){vaiA(+cd.dataset.dxi)}});
  const det=document.getElementById('dmdet');if(det)det.addEventListener('toggle',()=>{if(det.open)try{dmScale();dmFit(1)}catch(e){}})}}
@@ -4408,7 +4478,7 @@ document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList
 // Sem login: tudo fica neste aparelho. Com login (Google): cada grupo é um documento grupos/{id} com
 // {nome, membros:[uid], dono, convite, json, at, by}. O estado compartilhado (chaves SH) vai em json.
 // Entrar num grupo: link com ?g=<id>&c=<código>; as regras deixam quem tem o código se pôr em membros.
-const SH=['cal','fx','fac','pessoas','mapas','bud','po','viagens','known','plans','mv','busy','ex','want','budget','budget2','me','m2','m3','trips','tripsx'];
+const SH=['cal','fx','fac','pessoas','mapas','bud','po','viagens','known','plans','mv','busy','ex','want','budget','budget2','me','m2','m3','trips','tripsx','desejos'];
 const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,st[k]===undefined?null:st[k]])));
 // o que chega do grupo (ou de uma cópia) é de outras pessoas: só as chaves compartilhadas, sem __proto__,
 // ids só com letras, números, - e _, e campos numéricos como número
@@ -4796,7 +4866,7 @@ function grRender(){const el=$('#grl');if(!el)return;const P_=PEOPLE(),nm=a=>a.l
    return`<div class="grc${on?' on':''}" role="button" tabindex="0" data-grgo="${esc(g.id)}"><h3>${esc(g.nome||'Grupo')}${on?'<small>aberto</small>':''}</h3><span class="grp">${pes.length?esc(nm(pes)):(g.n||1)+(g.n>1?' pessoas':' pessoa')}</span><span class="grs">${stat(nt,np)}</span></div>`}).join('')
    +`<button type="button" class="grc grn" data-grmk><b>+</b>Criar grupo</button>`}
  el.innerHTML=h;{const pn=$('#grpan'),f=document.activeElement;if(!(f&&pn.contains(f)&&f.tagName==='INPUT'))pn.innerHTML=grPanel()}
- const mm=USER&&MYMAP?MYMAP.length:0;$('#grm').innerHTML=USER?`Seu mapa-múndi é seu: <b>${mm} ${mm===1?'país':'países'}</b>. Ele vai junto para todos os seus grupos e, no diário de cada um, aparece combinado com o das outras pessoas. · <a href="privacidade.html">Privacidade</a>`:'<a href="privacidade.html">Privacidade</a>'}
+ const mm=USER&&MYMAP?MYMAP.length:0;$('#grm').innerHTML=USER?`Seu mapa-múndi é seu: <b>${mm} ${mm===1?'país':'países'}</b>. Ele vai junto para todos os seus grupos e, no diário de cada um, aparece combinado com o das outras pessoas. · <a href="privacidade.html">Privacidade</a>`:'<a href="privacidade.html">Privacidade</a>';if(CURT==='grupos'&&window.renderDhx)try{window.renderDhx()}catch(e){console.error(e)}}
 document.addEventListener('click',e=>{const b=e.target.closest('#grl [data-grgo],#grl [data-grmk],#grl [data-grin],#grpan [data-grto]');if(!b)return;const D_=b.dataset;
  if(D_.grto){go(D_.grto);return}
  if(D_.grcv!==undefined){e.stopPropagation();acctOpen();return}
