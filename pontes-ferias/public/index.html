@@ -1653,7 +1653,13 @@ html.trab,html.trab body{overflow:hidden}
 .grdlg .grl{grid-template-columns:1fr 1fr}
 .grdlg .grx{border:0;padding:0;background:none}
 .grdlg{max-width:none}.grdlg .grxh h3,.grdlg .grgo{display:none}.grdlg .grxh:not(:has(> :not(h3):not(.grgo))){display:none}
-.vgpx{margin:28px 0 4px;font-size:18px}
+.vgsec{margin:0 0 30px}.vgsec h3{margin:0 0 4px;font-size:18px}.vgsec .note{margin:0 0 12px}
+.vgcard{position:relative;color:var(--ink);font:inherit;cursor:pointer}.vgcard b{font-size:16px;line-height:1.25}
+.vgtag{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px}.vgtag i{font-style:normal;color:var(--mut)}
+.vgtag em{font-style:normal;border-radius:999px;padding:2px 8px;border:1px solid var(--bd)}.vgtag .vgso{border-style:dashed;color:var(--mut)}.vgtag .vggr{background:var(--tint);border-color:transparent;color:var(--acc)}
+.vgcd{font-size:12px;color:var(--acc);white-space:nowrap}.vgcard.vgk-feita{background:transparent}
+.vgmais{margin-top:10px}.vgqual{display:grid;gap:8px;padding:14px 18px 20px}#vgd:has(.vgqual){height:auto;max-height:90svh}.vgqual button{border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:14px;padding:14px;text-align:left;display:grid;gap:3px;font:inherit;cursor:pointer}.vgqual button:hover{border-color:var(--acc)}.vgqual small{color:var(--mut)}.vgqt{font-size:17px}
+.gsw{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.gsw button{border:1px solid var(--bd);background:transparent;color:var(--mut);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}.gsw button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 @media (max-width:760px){
  .gcapa{padding-top:24px}.gcw{display:block}.gacts{margin-top:16px}
  [data-tab=grupos] .dhx.grupo{width:100%;height:360px!important;border-radius:0;border-left:0;border-right:0;margin-top:20px}
@@ -1675,7 +1681,7 @@ html.trab,html.trab body{overflow:hidden}
  <nav class="tabs" aria-label="Seções"><a href="#ano" data-go="ano"><i class="ti" aria-hidden="true">🌉</i><span>Ano</span></a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true">🧭</i><span>Explorar</span></a><a href="#viagens" data-go="viagens"><i class="ti" aria-hidden="true">🧳</i><span>Viagens</span></a><a href="#grupos" data-go="grupos"><i class="ti" aria-hidden="true">👥</i><span>Grupos</span></a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true">📔</i><span>Diário</span></a><button type="button" class="tmore" aria-expanded="false" aria-controls="tsheet"><i class="ti" aria-hidden="true">☰</i><span>Mais</span></button></nav>
   <a class="ctx" id="hctx" href="#pontes" data-go="pontes"></a>
   <a class="hbud" id="hbud" href="#plano" data-go="plano"></a>
-  <button class="sync out" id="sync" type="button" title="Sua conta e grupo"><i></i><span>Entrar</span></button>
+  <button class="sync out" id="sync" type="button" title="Sua conta"><i></i><span>Entrar</span></button>
  </div>
  <div class="tsheet" id="tsheet" hidden></div>
 </header>
@@ -1790,7 +1796,7 @@ html.trab,html.trab body{overflow:hidden}
 <div data-tab="viagens" hidden>
 <section class="band top">
  <div class="wrap">
-  <div class="vghead"><div><h2>Viagens</h2><p class="note" style="margin-top:6px">Digam quando, para onde e o estilo: o app monta a viagem com uma ou várias paradas, o caminho entre elas e as noites em cada lugar. Tudo dá para trocar.</p></div><button type="button" class="vgb1" data-vgnew>✈️ Criar viagem</button></div>
+  <div class="vghead"><div><h2>Viagens</h2><p class="note" style="margin-top:6px">Tudo o que vocês têm marcado: pontes do plano, férias, roteiros montados e o que já fizeram. Em “Criar viagem” o app monta uma nova, com uma ou várias paradas.</p></div><button type="button" class="vgb1" data-vgnew>✈️ Criar viagem</button></div>
   <div id="vgr"></div>
  </div>
 </section>
@@ -3826,7 +3832,7 @@ applyTabs();
  ['pointerup','pointercancel'].forEach(k=>addEventListener(k,end));
  n.addEventListener('contextmenu',e=>{if(e.target.closest('.tabs>[data-go]'))e.preventDefault()});
  n.addEventListener('click',e=>{if(eat){e.preventDefault();e.stopImmediatePropagation()}},true)})();
-function show(t){if(!TABS.includes(t))t='ano';CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);if(t==='ano')try{renderAno()}catch(e){}if(t==='destinos')setTimeout(()=>{try{if(window.renderExh)window.renderExh()}catch(e){}},60);if(t==='diario'||t==='grupos')setTimeout(()=>{try{if(window.renderDhx)window.renderDhx(1)}catch(e){}},60);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);const ar=areaOf(t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===ar?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));{const m=document.querySelector('.tmore');if(m)m.classList.toggle('on',ar==='mais')}subnav(t)}
+function show(t){if(!TABS.includes(t))t='ano';CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function'){setTimeout(vgTab,0);try{if(USER&&FB&&FB.list&&Date.now()-(window.__gl||0)>20000){window.__gl=Date.now();FB.list().then(()=>{if(CURT==='viagens'&&!VGC)vgList()}).catch(()=>{})}}catch(e){}}if(t==='ano')try{renderAno()}catch(e){}if(t==='destinos')setTimeout(()=>{try{if(window.renderExh)window.renderExh()}catch(e){}},60);if(t==='diario'||t==='grupos')setTimeout(()=>{try{if(window.renderDhx)window.renderDhx(1)}catch(e){}},60);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);const ar=areaOf(t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===ar?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));{const m=document.querySelector('.tmore');if(m)m.classList.toggle('on',ar==='mais')}subnav(t)}
 var SCR={},CURT=null,HIGN=false;try{history.scrollRestoration='manual'}catch(e){}
 function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0);if(t==='viagens')vgTab();if(t==='destinos')brCenter()}
 
@@ -3903,7 +3909,8 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;let
  it=it.filter(x=>!x.sp||visK.has(x.w.id));const evV=vis.filter(o=>o.x.ev).map(o=>o.x);
  const vgL=new Set(Object.values(st.plan||{}).map(p=>p&&p.vg).filter(Boolean));
  const tr=[...(st.viagens||[]).filter(v=>v&&v.q&&v.q.modo==='datas'&&v.q.a&&v.q.b&&!vgL.has(v.id)).map(v=>{const ss=(v.stops||[]).map(x=>x.n);return{tr:1,key:'vg-'+String(v.id).replace(/[^\w-]/g,''),n:v.nome||vgName(v),a:P(v.q.a),b:P(v.q.b),ph:ss.find(x=>dest(x)),dst:ss.join(' → ')||'sem paradas ainda',at:`data-vgopen="${esc(v.id)}"`,k:'🧳 Viagem',sub:ss.length>1?ss.length+' paradas':'Viagem'}}),
-  ...(st.ex||[]).map((x,i)=>exGrupo(x)?{tr:1,key:'ex'+i,n:x.t,a:P(x.a),b:P(x.b),ph:dest(x.t)?x.t:null,dst:x.t,at:'data-apgoto="plano"',k:'🗓️ Férias marcadas',sub:'Férias marcadas'}:null).filter(Boolean)]
+  ...(st.ex||[]).map((x,i)=>exGrupo(x)?{tr:1,key:'ex'+i,n:x.t,a:P(x.a),b:P(x.b),ph:dest(x.t)?x.t:null,dst:x.t,at:'data-apgoto="plano"',k:'🗓️ Férias marcadas',sub:'Férias marcadas'}:null).filter(Boolean),
+  ...(multiG()?vgAll().filter(x=>x.fora&&x.k!=='feita'&&x.a&&x.b).map((x,i)=>({tr:1,key:'og'+i,n:x.t,a:P(x.a),b:P(x.b),ph:dest(x.t)?x.t:null,dst:x.t,at:`data-vggo="${esc(x.g+'|'+x.k+'|'+x.ref)}"`,k:'👥 '+esc(x.gn),sub:(VGK[x.k]||'').replace(/^\S+ /,'')+' · '+x.gn})):[])]
   .filter(x=>x.a&&x.b&&!isNaN(x.a)&&x.a.getFullYear()===Y).map(x=>Object.assign(x,{s:{a:x.a,b:x.b},past:x.b<t0,dias:Math.round((x.b-x.a)/864e5)+1}));
  const rows=planRows(),P2=PEOPLE().map(p=>({n:p.nome,used:rows.filter(r=>counts(r,p.id)).reduce((t,r)=>t+r.s.vac,0),b:budOf(p.id)}));
  const itT=it.concat(tr,evV).sort((a,b)=>a.s.a-b.s.a),fu=itT.filter(x=>!x.past),pa=itT.filter(x=>x.past),fuP=fu.filter(x=>!x.tr&&!x.ev&&!x.sp),fuT=fu.filter(x=>x.tr).length,nPl=fu.filter(x=>x.pl).length,nx=rows.find(r=>r.s.a>=t0&&(r.ex==null||exGrupo(st.ex[r.ex]))),dd=nx?Math.round((nx.s.a-t0)/864e5):0;
@@ -4783,7 +4790,7 @@ function vgFinish(){const q=VG.q;const dia=new Set((st.trips||[]).map(t=>t.d).fi
  if(!VG.id)v.stops=[];vgGen(v);if(!v.nomeU)v.nome=vgName(v);vgSave(v);VG=null;$('#vgd').close();VGC=v.id;VGALT=null;VGADD=false;go('viagens');vgTab()}
 document.addEventListener('click',e=>{const ob=e.target.closest('#vgo');if(ob&&VG){oPick(ob,VG.q.orig||st.orig||'BCN',v=>{VG.q.orig=v;st.vgOrig=v;save();vgW()});return}});
 document.addEventListener('click',e=>{const t=e.target.closest('[data-vgnew],[data-vgclose],[data-vgprev],[data-vgnext],[data-vgset],[data-vgw],[data-vgm],[data-vgpx],[data-vgk]');if(!t)return;
- if(t.dataset.vgnew!==undefined){e.preventDefault();vgNew(t.dataset.vgnew||null);return}
+ if(t.dataset.vgnew!==undefined){e.preventDefault();const pre=t.dataset.vgnew||null;if(!pre&&USER&&FB&&GROUPS.length>1&&!t.closest('#vgds'))return vgQual();vgNew(pre);return}
  if(!VG){return}
  const q=VG.q,ds=t.dataset;
  if(ds.vgclose!==undefined){VG=null;$('#vgd').close();return}
@@ -4804,9 +4811,50 @@ document.addEventListener('keydown',e=>{if(VG&&e.key==='Enter'&&e.target.id==='v
 
 // ---------- aba Viagens: lista e resultado ----------
 function vgTab(){const el=$('#vgr');if(!el)return;const v=VGC&&vgGet(VGC);if(!v){VGC=null;vgList();return}vgShow(v)}
-function vgList(){const L=st.viagens||[],PX=(st.ex||[]).filter(x=>x&&!exGrupo(x)&&x.a&&x.b).sort((a,b)=>a.a<b.a?-1:1);
- $('#vgr').innerHTML=`<div class="vgli">${L.length?L.map(v=>`<button type="button" class="vgcard" data-vgopen="${esc(v.id)}"><b>${esc(v.nome||vgName(v))}</b><small>${esc(vgWhen(v.q))}</small><span>${v.stops.map(s=>esc(s.n)).join(' → ')||'sem paradas'}</span></button>`).join(''):'<p class="note">Nenhuma viagem ainda. Respondam quatro perguntas e o app monta uma, com uma ou várias paradas, que dá para ajustar.</p>'}</div>`
-  +(PX.length?`<h3 class="vgpx">Viagens de uma pessoa só</h3><p class="note">Férias que alguém marcou só para si. Não entram no plano do grupo.</p><div class="vgli">${PX.map(x=>`<a class="vgcard" href="#plano" data-go="plano"><b>${esc(x.t)}</b><small>${fmtR(P(x.a),P(x.b))}</small><span>Só ${esc(Array.isArray(x.who)?dxNomes(x.who.map(pname)):pname(x.who))}</span></a>`).join('')}</div>`:'')}
+// todas as viagens: as do grupo aberto (pontes no plano, férias, viagens montadas, diário) e, com conta, as dos outros grupos
+// (cada grupo leva um resumo dentro do próprio json, feito quando alguém o abre: tripSum)
+function tripSumOf(o,ponte){const pes=Array.isArray(o.pessoas)&&o.pessoas.length?o.pessoas:[{id:'eu',nome:'Eu'}],n=pes.length,nm=id=>{const q=pes.find(x=>x&&x.id===id);return q?String(q.nome||''):''},
+  so=w=>{if(n<2||w==null||w==='dois')return'';const a=Array.isArray(w)?w:[w];return a.length>=n?'':a.map(nm).filter(Boolean).join(' e ')},S=x=>String(x==null?'':x).slice(0,120),out=[];
+ const vgL=new Set();Object.values(o.plans||{}).forEach(y=>Object.values(y||{}).forEach(q=>{if(q&&q.vg)vgL.add(q.vg)}));
+ if(ponte)Object.keys(YEARS).forEach(y=>{const pl=(o.plans||{})[y]||{};YEARS[y].WIN.forEach(w=>{const q=pl[w.id];if(!q)return;const v=w.v[Math.min(q.v||0,w.v.length-1)];const ch=vgChain(q);
+  out.push({k:'ponte',t:S(ch||q.d||w.n),a:v[1],b:v[2],sub:S(q.d?w.n:'sem destino ainda'),ref:y+'|'+w.id})})});
+ (Array.isArray(o.viagens)?o.viagens:[]).forEach(v=>{if(!v||!v.q||vgL.has(v.id))return;const dt=v.q.modo==='datas'&&v.q.a&&v.q.b,st_=(v.stops||[]).map(x=>x&&x.n).filter(Boolean);
+  out.push({k:'viagem',t:S(v.nome||(st_.length?st_.join(' → '):'Viagem')),a:dt?v.q.a:'',b:dt?v.q.b:'',sub:S(dt?(st_.length>1?st_.length+' paradas':st_[0]||'sem paradas ainda'):(v.q.meses||[]).map(m=>MES[m]).join(', ')||'datas flexíveis'),ref:S(v.id)})});
+ (Array.isArray(o.ex)?o.ex:[]).forEach((x,i)=>{if(x&&x.a&&x.b)out.push({k:'ferias',t:S(x.t||'Férias'),a:x.a,b:x.b,sub:'férias marcadas',who:S(so(x.who)),ref:String(i)})});
+ (Array.isArray(o.trips)?o.trips:[]).forEach(z=>{if(z&&z.a&&z.b)out.push({k:'feita',t:S(z.t||z.d||'Viagem'),a:z.a,b:z.b,sub:(z.c||[]).slice(0,4).join(', '),who:S(so(z.who)),ref:S(z.id)})});
+ return out}
+function tripSum(){try{return tripSumOf(st,true)}catch(e){return null}}
+// USER, GROUPS etc. são declarados mais abaixo: na 1ª pintura ainda não existem
+function multiG(){try{return!!(USER&&GROUPS.length>1)}catch(e){return false}}
+function vgAll(){let gid='',gn='';try{gid=GID||'';gn=GDOC&&GDOC.nome||''}catch(e){}const L=(tripSum()||[]).map(x=>Object.assign({},x,{g:gid,gn}));
+ if(multiG())GROUPS.filter(g=>g.id!==gid).forEach(g=>{(g.res||[]).forEach(x=>{if(x&&typeof x==='object'&&typeof x.t==='string')L.push(Object.assign({},x,{g:g.id,gn:g.nome||'Grupo',fora:1}))})});
+ return L}
+var VGIT=[],VGPAST=false;
+var VGK={ponte:'🌉 Ponte',ferias:'🗓️ Férias',viagem:'🧳 Roteiro',feita:'📔 Diário'};
+function vgList(){const t0=new Date();t0.setHours(0,0,0,0);const all=vgAll(),mg=multiG();VGIT=all;
+ const ok=d=>d&&!isNaN(P(d)),fu=all.filter(x=>x.k!=='feita'&&ok(x.a)&&P(x.b)>=t0).sort((a,b)=>P(a.a)-P(b.a)),sd=all.filter(x=>x.k==='viagem'&&!ok(x.a)),
+  pa=all.filter(x=>x.k==='feita'||(x.k==='viagem'&&ok(x.b)&&P(x.b)<t0)).sort((a,b)=>P(b.a)-P(a.a));
+ const card=x=>{const i=VGIT.indexOf(x),dd=ok(x.a)?Math.round((P(x.a)-t0)/864e5):null;
+  return`<button type="button" class="vgcard vgk-${esc(x.k)}${x.fora?' fora':''}" data-vgit="${i}"><span class="vgtag"><i>${VGK[x.k]||''}</i>${mg&&x.gn?`<em class="vggr">👥 ${esc(x.gn)}</em>`:''}${x.who?`<em class="vgso">Só ${esc(x.who)}</em>`:''}</span><b>${esc(x.t)}</b><small>${ok(x.a)?fmtR(P(x.a),P(x.b)):'sem data ainda'}${x.sub?' · '+esc(x.sub):''}${dd!=null&&dd>=0&&x.k!=='feita'?` · <span class="vgcd">${dd===0?'hoje':dd===1?'amanhã':'em '+dd+' dias'}</span>`:''}</small></button>`};
+ const sec=(h,sub,a,more)=>a.length?`<section class="vgsec"><h3>${h}</h3>${sub?`<p class="note">${sub}</p>`:''}<div class="vgli">${a.map(card).join('')}</div>${more||''}</section>`:'';
+ const np=8,paV=VGPAST?pa:pa.slice(0,np);
+ $('#vgr').innerHTML=(fu.length||sd.length||pa.length?'':'<p class="note">Nenhuma viagem ainda. Marquem uma ponte no Ano, ou respondam quatro perguntas em “Criar viagem” e o app monta uma.</p>')
+  +sec('Próximas',mg?'De todos os seus grupos, por data.':'',fu)+sec('Sem data ainda','',sd)
+  +sec('Já fizeram','Do diário.',paV,pa.length>np?`<button type="button" class="lnk vgmais" data-vgpast>${VGPAST?'Mostrar menos':'Ver todas ('+pa.length+')'}</button>`:'')}
+// abrir um item: no grupo aberto vai direto; de outro grupo, abre o grupo e depois o item
+var PEND=null;
+function vgQual(){VG=null;$('#vgds').innerHTML=`<div class="vghd"><b class="vgqt">Para qual grupo é essa viagem?</b><button type="button" class="vgx" data-vgclose aria-label="Fechar">✕</button></div><div class="vgqual">${GROUPS.map(g=>`<button type="button" data-vgqg="${esc(g.id)}"><b>${esc(g.nome||'Grupo')}</b><small>${esc(g.id===GID?'aberto agora':(g.pes||[]).join(', ')||'grupo')}</small></button>`).join('')}</div>`;const d=$('#vgd');if(!d.open)d.showModal()}
+document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgqg],#vgds [data-vgclose]');if(!t||VG)return;const d=$('#vgd');d.close();const g=t.dataset.vgqg;if(g==null)return;
+ if(g===GID){vgNew(null);return}const G=GROUPS.find(x=>x.id===g);PEND={k:'vgnew'};toast('Abrindo '+esc(G?G.nome:'o grupo')+'…');FB.open(g)});
+function vgItGo(x){if(!x)return;if(x.fora&&FB&&x.g){PEND=x;toast('Abrindo '+esc(x.gn)+'…');FB.open(x.g);return}
+ if(x.k==='ponte'){const[y,w]=String(x.ref).split('|');if(+y!==Y)setYear(+y);openPonte(w);return}
+ if(x.k==='viagem'){VGC=x.ref;VGALT=null;VGADD=false;VGCAND=null;if(CURT!=='viagens')go('viagens');vgTab();scrollTo(0,0);return}
+ go(x.k==='feita'?'diario':'plano')}
+function pendRun(){const x=PEND;PEND=null;if(!x)return;setTimeout(()=>{try{if(x.k==='vgnew'){go('viagens');vgNew(x.pre||null)}else vgItGo(Object.assign({},x,{fora:0}))}catch(e){console.error(e)}},60)}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-vgit],[data-vgpast],[data-vggo]');if(!t)return;
+ if(t.dataset.vgpast!==undefined){VGPAST=!VGPAST;vgList();return}
+ if(t.dataset.vggo){const[g,k,...r]=t.dataset.vggo.split('|');const G=GROUPS.find(x=>x.id===g);vgItGo({fora:1,g,gn:G?G.nome:'grupo',k,ref:r.join('|')});return}
+ vgItGo(VGIT[+t.dataset.vgit])});
 function vgGap(S,d,skip){const ks=S.filter((x,j)=>x&&j!==skip).map(x=>vgKm(x,d));const k=ks.length?Math.min(...ks):1e9;return k<60?2:k<110?.7:0}
 function vgAlts(v,i,C){const S=v.stops.map(s=>vgD(s.n)),pv=S[i-1],nx=S[i+1],used=new Set(v.stops.map(s=>s.n));
  return C.filter(o=>!used.has(o.n)).map(o=>{const add=(pv?vgHop(pv,o.d).h:0)+(nx?vgHop(o.d,nx).h:0)-(pv&&nx?vgHop(pv,nx).h:0);return{o,add,val:o.v-.7*Math.max(0,add-1)-vgGap(S,o.d,i)}}).sort((a,b)=>b.val-a.val).slice(0,6)}
@@ -4902,8 +4950,8 @@ document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList
 // Sem login: tudo fica neste aparelho. Com login (Google): cada grupo é um documento grupos/{id} com
 // {nome, membros:[uid], dono, convite, json, at, by}. O estado compartilhado (chaves SH) vai em json.
 // Entrar num grupo: link com ?g=<id>&c=<código>; as regras deixam quem tem o código se pôr em membros.
-const SH=['cal','fx','fac','pessoas','mapas','bud','po','viagens','known','plans','mv','busy','ex','want','budget','budget2','me','m2','m3','trips','tripsx','desejos','capas','recx'];
-const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,st[k]===undefined?null:st[k]])));
+const SH=['cal','fx','fac','pessoas','mapas','bud','po','viagens','known','plans','mv','busy','ex','want','budget','budget2','me','m2','m3','trips','tripsx','desejos','capas','recx','resumo'];
+const shared=()=>JSON.stringify(Object.fromEntries(SH.map(k=>[k,k==='resumo'?tripSum():st[k]===undefined?null:st[k]])));
 // o que chega do grupo (ou de uma cópia) é de outras pessoas: só as chaves compartilhadas, sem __proto__,
 // ids só com letras, números, - e _, e campos numéricos como número
 const BADK=new Set(['__proto__','constructor','prototype']),IDK=new Set(['id','vg']),DATEK=new Set(['a','b']),NUMK=new Set(['g','sp','noites','dias']);
@@ -4948,12 +4996,12 @@ function ctxSwitch(g){if(g===GID)return;LS.set('pontes_st:'+GID,shared());LS.set
  SH.forEach(k=>{const v=nx&&nx[k]!=null?nx[k]:ST0[k]!==undefined?JSON.parse(J_(ST0[k])):undefined;if(v===undefined)delete st[k];else st[k]=v});
  FRESH=!nx;SBASE=nb;LS.set('pontes_base',nb===undefined?null:J_(nb));GID=g;LS.set('pontes_g',g);LS.set('pontes_st:'+g,null);LS.set('pontes_base:'+g,null);
  if(!Array.isArray(st.trips))st.trips=[];if(!g)pessoasInit();st.mapas=nx&&!nx.mapas&&nx.seen?mapasFrom(nx):st.mapas||{};st.seen=[];st.seenw={};PMAPS={};normPlans();VGCAND=null;UBK='';try{localStorage.setItem('pontes2027',JSON.stringify(st))}catch(e){}render();if(typeof vgTab==='function')vgTab();if(DIARY_ON)renderDiary()}
-window.__bora=()=>({st,GID,GROUPS,MEUID,uid:USER&&USER.uid,WIN,HOL,stats});// para testes e depuração
+window.__bora=()=>({st,GID,GROUPS,MEUID,uid:USER&&USER.uid,WIN,HOL,stats,save,render,FB,GDOC});// para testes e depuração
 // convite na URL: guarda e limpa o endereço
 {const u=new URL(location.href),g=(u.searchParams.get('g')||'').replace(/[^\w-]/g,'').slice(0,64),c=(u.searchParams.get('c')||'').replace(/[^\w-]/g,'').slice(0,64);if(g&&c){CONV={g,c};LS.set('pontes_conv',J_(CONV));u.searchParams.delete('g');u.searchParams.delete('c');history.replaceState(null,'',u.pathname+u.search+u.hash)}else{try{CONV=JSON.parse(LS.get('pontes_conv')||'null')}catch(e){}}}
 const SYT={out:'Entrar',loading:'Conectando…',ok:'',saving:'Salvando…',err:'Erro ao salvar'};
 let SYK='out',SYD='';
-function setSync(k,detail){SYK=k;SYD=detail||'';const b=$('#sync');b.hidden=false;b.className='sync '+k;const gn=GDOC&&GDOC.nome;b.querySelector('span').textContent=k==='ok'?(gn||'Conta'):k==='err'&&detail==='permission-denied'?'Sem permissão':SYT[k];
+function setSync(k,detail){SYK=k;SYD=detail||'';const b=$('#sync');b.hidden=false;b.className='sync '+k;const gn=GDOC&&GDOC.nome;b.querySelector('span').textContent=k==='ok'?(USER?firstName(USER):gn||'Conta'):k==='err'&&detail==='permission-denied'?'Sem permissão':SYT[k];
  b.title=k==='ok'?'Salvo na nuvem e compartilhado com o grupo'+(gn?' “'+gn+'”':'')+'. Toque para ver o grupo e convidar pessoas.':k==='err'?'Erro: '+(detail||''):k==='out'?'Entrar com Google para salvar na nuvem e planejar em grupo':'';
  if($('#acct').open)acctRender();if(CURT==='grupos')grRender();welShow()}
 const firstName=u=>((u&&u.displayName)||'').trim().split(/\s+/)[0]||'Eu';
@@ -5435,7 +5483,7 @@ function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;con
  const {tj,J}=grJuntos(),JC=[...J].filter(isC);
  const frase=n>1?(U.length?`Somando os mapas, vocês conhecem <b>${U.length} ${U.length===1?'país':'países'}</b>${A.length?`, e <b>${A.length}</b> deles ${nos} já conhecem, cada um na sua viagem`:''}. ${tj.length?`Juntos, já foram a <b>${JC.length||tj.length} ${(JC.length||tj.length)===1?'lugar':'lugares'}</b>.`:'A primeira viagem juntos ainda está por vir.'}`:'O mapa de vocês ainda está em branco. Toquem num país para marcar onde cada um já foi.')
   :(U.length?`Você já pisou em <b>${U.length} ${U.length===1?'país':'países'}</b>. Convide alguém para juntar os mapas.`:'Toque num país do mapa para marcar onde você já foi, e convide alguém para planejar junto.');
- cap.innerHTML=`<div class="wrap gcw"><div class="gtt"><div class="gav" aria-hidden="true">${P_.slice(0,6).map(p=>`<i style="background:${pcVar(pcOf(p.id))}">${ini(p)}</i>`).join('')}${P_.length>6?`<i class="gmore">+${P_.length-6}</i>`:''}</div><h1>${esc(grNome())}</h1><p class="glede">${frase}</p></div>
+ cap.innerHTML=`<div class="wrap gcw"><div class="gtt"><div class="gav" aria-hidden="true">${P_.slice(0,6).map(p=>`<i style="background:${pcVar(pcOf(p.id))}">${ini(p)}</i>`).join('')}${P_.length>6?`<i class="gmore">+${P_.length-6}</i>`:''}</div>${USER&&GROUPS.length>1?`<div class="gsw" role="group" aria-label="Seus grupos">${GROUPS.map(g=>`<button type="button" data-grsw="${esc(g.id)}" aria-pressed="${g.id===GID}">${esc(g.nome||'Grupo')}</button>`).join('')}</div>`:''}<h1>${esc(grNome())}</h1><p class="glede">${frase}</p></div>
   <div class="gacts"><button type="button" class="gbtn${n<2?' pri':''}" data-grinv>${USER?(n<2?'＋ Convidar alguém':'＋ Convidar'):'Entrar para convidar'}</button><button type="button" class="gbtn" data-grcfg>⚙️ Grupo</button></div></div>`;
  grMapUI(G);
  // o que já viveram juntos
@@ -5459,6 +5507,7 @@ function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;con
  R+=`<a class="gmais" href="#destinos" data-go="destinos">Ver ideias de destino</a></section>`;
  col.innerHTML=L+R;try{photoObs()}catch(e){}}
 document.addEventListener('click',e=>{const T=e.target;
+ const sw=T.closest('[data-grsw]');if(sw){if(sw.dataset.grsw!==GID&&FB)FB.open(sw.dataset.grsw);return}
  const sb=T.closest('[data-gsel]');if(sb){GSEL=sb.dataset.gsel;grPaint();dxStars();return}
  if(T.closest('[data-grcfg]')){grRender();$('#grdt').textContent=grNome();const d=$('#grdlg');if(!d.open)d.showModal();return}
  if(T.closest('[data-grinv]')){if(!USER){if(FB)FB.login();return}grRender();$('#grdt').textContent=grNome();const d=$('#grdlg');if(!d.open)d.showModal();setTimeout(()=>{const h=[...d.querySelectorAll('h4')].find(x=>/Convidar/.test(x.textContent));if(h)h.scrollIntoView({block:'start',behavior:'smooth'})},80);return}
@@ -5535,7 +5584,7 @@ function whoAsk(){const free=PEOPLE().filter(p=>!p.uid);$('#acts').innerHTML=`<d
   FS.runTransaction(db,async tx=>{const d=await tx.get(ref);if(!d.exists())throw{code:'not-found'};const L=JSON.parse(shared()),Rm=JSON.parse(d.data().json||'{}'),M=merge3(SBASE,L,Rm);outJ=J_(M);tx.update(ref,{json:outJ,by:USER.uid,at:Date.now()})})
   .then(()=>{lastJ=outJ;setBase(outJ);if(outJ!==shared()){applying=true;try{applyShared(JSON.parse(outJ));save()}finally{applying=false}render()}setSync('ok')}).catch(e=>setSync('err',e.code))};
  syncPush=()=>{if(!USER||!ready||applying||!GID)return;clearTimeout(pushT);setSync('saving');pushT=setTimeout(push,500)};
- const listGroups=async()=>{const q=FS.query(FS.collection(db,'grupos'),FS.where('membros','array-contains',USER.uid));const s=await FS.getDocs(q);GROUPS=s.docs.map(d=>{const x=d.data(),g={id:d.id,nome:x.nome,n:(x.membros||[]).length};try{const o=JSON.parse(x.json||'{}');g.pes=(Array.isArray(o.pessoas)?o.pessoas:[]).map(p=>String((p&&p.nome)||'').slice(0,40));g.nt=Array.isArray(o.trips)?o.trips.length:0;g.np=Object.values(o.plans||{}).reduce((n,y)=>n+Object.keys(y||{}).length,0)}catch(e){}return g});return GROUPS};
+ const listGroups=async()=>{const q=FS.query(FS.collection(db,'grupos'),FS.where('membros','array-contains',USER.uid));const s=await FS.getDocs(q);GROUPS=s.docs.map(d=>{const x=d.data(),g={id:d.id,nome:x.nome,n:(x.membros||[]).length};try{const o=JSON.parse(x.json||'{}');g.pes=(Array.isArray(o.pessoas)?o.pessoas:[]).map(p=>String((p&&p.nome)||'').slice(0,40));g.nt=Array.isArray(o.trips)?o.trips.length:0;g.np=Object.values(o.plans||{}).reduce((n,y)=>n+Object.keys(y||{}).length,0);g.res=Array.isArray(o.resumo)?o.resumo:tripSumOf(o,false)}catch(e){}return g});return GROUPS};
  // depois de abrir um grupo: liga a pessoa à conta
  const meCheck=()=>{if(!USER)return;const P_=st.pessoas||[];if(P_.some(p=>p.uid===USER.uid)){MEUID=USER.uid;absorb();return}
   const free=P_.filter(p=>!p.uid);if(free.length)whoAsk();else claim('+')};
@@ -5547,15 +5596,15 @@ function whoAsk(){const free=PEOPLE().filter(p=>!p.uid);$('#acts').innerHTML=`<d
   unsubM=FS.onSnapshot(FS.collection(db,'grupos',g,'mapas'),q=>{PMAPS={};q.docs.forEach(d=>{PMAPS[d.id]=strList(d.data().mapa)});render()},e=>console.warn('mapas',e.code));
   unsub=FS.onSnapshot(gref(g),snap=>{if(snap.metadata.hasPendingWrites)return;
    if(!snap.exists()){setSync('err','grupo não encontrado');return}
-   const d=snap.data();GDOC={nome:d.nome,convite:d.convite,dono:d.dono,membros:d.membros||[]};const gi=GROUPS.find(x=>x.id===g);if(gi){gi.nome=d.nome;gi.n=GDOC.membros.length}
+   const d=snap.data();GDOC={nome:d.nome,convite:d.convite,dono:d.dono,membros:d.membros||[]};const gi=GROUPS.find(x=>x.id===g);if(gi){gi.nome=d.nome;gi.n=GDOC.membros.length}if(CURT==='viagens'&&!VGC)setTimeout(()=>{try{vgList()}catch(e){}},0);
    ready=true;const j=window.migJ(d.json||'{}');REMOTE_SEEN=true;
    if(j!==lastJ){lastJ=j;applying=true;try{if(FRESH){FRESH=false;setBase(j);applyShared(JSON.parse(j))}else{const L=JSON.parse(shared()),Rm=JSON.parse(j),M=merge3(SBASE,L,Rm),mj=J_(M);setBase(j);applyShared(M);if(mj!==j)setTimeout(syncPush,0)}save()}finally{applying=false}render()}
-   setSync('ok');if(first){first=false;meCheck()}
+   setSync('ok');if(first){first=false;meCheck();pendRun()}
   },e=>setSync('err',e.code))};
- const open=g=>{ctxSwitch(g);MEUID=null;subscribe(g);if($('#acct').open)acctRender()};
+ const open=g=>{{const gi=GROUPS.find(x=>x.id===GID);if(gi)gi.res=tripSum()}ctxSwitch(g);MEUID=null;subscribe(g);if($('#acct').open)acctRender()};
  // cria um grupo: com o que já está neste aparelho (primeiro login) ou vazio
  const create=async(nome,keep,extra,fixed)=>{const id=fixed||FS.doc(FS.collection(db,'grupos')).id;let rollback=null;const g0=GID;
-  if(!keep){ctxSwitch(id);st.pessoas=[{id:'eu',nome:firstName(USER),uid:USER.uid}]}
+  if(!keep){{const gi=GROUPS.find(x=>x.id===GID);if(gi)gi.res=tripSum()}ctxSwitch(id);st.pessoas=[{id:'eu',nome:firstName(USER),uid:USER.uid}]}
   else{rollback=()=>{GID=g0;LS.set('pontes_g',g0||null)};GID=id;LS.set('pontes_g',id);const P_=st.pessoas||[];if(!P_.some(p=>p.uid===USER.uid)&&P_.filter(p=>!p.uid).length===1){const p=P_.find(x=>!x.uid);p.uid=USER.uid;if(!p.nome||p.nome==='Eu')p.nome=firstName(USER)}}
   const j=shared(),convite=newCode();try{await FS.setDoc(gref(id),Object.assign({nome,membros:[USER.uid],dono:USER.uid,convite,json:j,at:Date.now(),by:USER.uid,criado:Date.now()},extra||{}))}catch(e){if(rollback)rollback();throw e}if(keep&&!g0){LS.set('pontes_st:',null);LS.set('pontes_base:',null)}
   setBase(j);lastJ='';GROUPS.push({id,nome,n:1});FRESH=false;MEUID=null;subscribe(id);toast('Grupo “'+esc(nome)+'” criado. Convide quem vai planejar com você.');return{id,convite}};
@@ -5586,7 +5635,7 @@ function whoAsk(){const free=PEOPLE().filter(p=>!p.uid);$('#acts').innerHTML=`<d
   location.replace(location.pathname+'#pontes');setTimeout(()=>location.reload(),50)};
  FB={login:async()=>{if(cfg.emu&&window.__EMUUSER){await AU.signInWithCredential(auth,AU.GoogleAuthProvider.credential(JSON.stringify(window.__EMUUSER)));return}const pv=new AU.GoogleAuthProvider();try{await AU.signInWithPopup(auth,pv)}catch(e){if(/popup|environment/.test(e.code||''))AU.signInWithRedirect(auth,pv);else setSync('err',e.code)}},
   logout:async()=>{if(unsub){unsub();unsub=null}if(unsubM){unsubM();unsubM=null}MYMAP=null;PMAPS={};LS.set('pontes_mymap',null);const gs=GROUPS.map(x=>x.id);await AU.signOut(auth);ctxSwitch('');gs.forEach(g=>{LS.set('pontes_st:'+g,null);LS.set('pontes_base:'+g,null)});GROUPS=[];GDOC=null;MEUID=null;render();acctRender()},
-  upd:o=>FS.updateDoc(gref(GID),o).catch(e=>toast('Não deu para salvar: '+esc(e.code||''))),open,create,leave,claim,putMap,deleteAccount,kick:u=>FS.updateDoc(gref(GID),{membros:FS.arrayRemove(u),convite:newCode()}).then(()=>FS.deleteDoc(FS.doc(db,'grupos',GID,'mapas',u)).catch(()=>{})).catch(e=>toast('Não deu para tirar: '+esc(e.code||'')))};
+  list:listGroups,upd:o=>FS.updateDoc(gref(GID),o).catch(e=>toast('Não deu para salvar: '+esc(e.code||''))),open,create,leave,claim,putMap,deleteAccount,kick:u=>FS.updateDoc(gref(GID),{membros:FS.arrayRemove(u),convite:newCode()}).then(()=>FS.deleteDoc(FS.doc(db,'grupos',GID,'mapas',u)).catch(()=>{})).catch(e=>toast('Não deu para tirar: '+esc(e.code||'')))};
  AU.getRedirectResult(auth).catch(e=>setSync('err',e.code));
  setSync('out');
  AU.onAuthStateChanged(auth,async u=>{const u0=u;USER=u;if(unsub){unsub();unsub=null}ready=false;
