@@ -40,7 +40,7 @@ def policy():
         # Firebase vem de /fb/; o login com Google carrega o gapi de apis.google.com
         'script-src': ["'self'", *hashes(), 'https://apis.google.com'],
         'connect-src': ["'self'", g, 'https://pt.wikipedia.org', 'https://en.wikipedia.org'],
-        'img-src': ["'self'", 'data:', 'blob:', 'https://upload.wikimedia.org', 'https://flagcdn.com',
+        'img-src': ["'self'", 'data:', 'blob:', 'https://upload.wikimedia.org', 'https://thumb.wikimedia.org', 'https://flagcdn.com',
                     'https://pt.wikipedia.org', 'https://en.wikipedia.org'],
         'style-src': ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com'],
         'font-src': ["'self'", 'https://fonts.gstatic.com'],
