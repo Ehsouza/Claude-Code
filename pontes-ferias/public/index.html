@@ -1238,7 +1238,7 @@ html.trab,html.trab body{overflow:hidden}
 
 /* Paletas pastel verdes (redesign): um verde principal, um pastel de apoio e um acento quente discreto. ?paleta=salvia|menta|pistache|original */
 :root[data-pal=salvia]{--pop:light-dark(#e2552f,#ff8a5e);--forte:light-dark(#2f6b4f,#93d3af);--forteon:light-dark(#fff,#0b0b0c);--acc:light-dark(#2f6b4f,#93d3af);--acc2:light-dark(#e8916c,#f0a98a);--sun:var(--acc2);--tint:light-dark(#e9f3ec,#13231b);--deep:light-dark(#2f6b4f,#1d4634);--pasA:light-dark(#cfe7d6,#1e3a2c);--pasB:light-dark(#e4efd9,#23331f);--ocean:light-dark(#f4f7f5,#0b0f0d);--land:light-dark(#d6dfd9,#2d3732);--glow:rgba(47,107,79,.3);--kdois:light-dark(#b9dcc5,#4f8a68)}
-:root[data-pal=menta]{--pop:light-dark(#6d47f0,#a88cff);--forte:light-dark(#1d7660,#86dcc2);--forteon:light-dark(#fff,#0b0b0c);--acc:light-dark(#1d7660,#86dcc2);--acc2:light-dark(#9c82df,#c3b0f3);--sun:var(--acc2);--tint:light-dark(#e3f5ee,#0f241e);--deep:light-dark(#1d7660,#134236);--pasA:light-dark(#c3ebdb,#18392f);--pasB:light-dark(#e4def8,#2a2547);--ocean:light-dark(#f3f7f6,#0a0f0e);--land:light-dark(#d2deda,#2b3634);--glow:rgba(29,118,96,.3);--kdois:light-dark(#c4b6ee,#6f5fae)}
+:root[data-pal=menta]{--pop:light-dark(#6d47f0,#ff8a5e);--forte:light-dark(#1d7660,#86dcc2);--forteon:light-dark(#fff,#0b0b0c);--acc:light-dark(#1d7660,#86dcc2);--acc2:light-dark(#9c82df,#c3b0f3);--sun:var(--acc2);--tint:light-dark(#e3f5ee,#0f241e);--deep:light-dark(#1d7660,#134236);--pasA:light-dark(#c3ebdb,#18392f);--pasB:light-dark(#e4def8,#2a2547);--ocean:light-dark(#f3f7f6,#0a0f0e);--land:light-dark(#d2deda,#2b3634);--glow:rgba(29,118,96,.3);--kdois:light-dark(#c4b6ee,#6f5fae)}
 :root[data-pal=pistache]{--pop:light-dark(#e2552f,#ff8a5e);--forte:light-dark(#4b6820,#c0dc8e);--forteon:light-dark(#fff,#0b0b0c);--acc:light-dark(#4b6820,#c0dc8e);--acc2:light-dark(#e48d64,#f2ac8a);--sun:var(--acc2);--tint:light-dark(#f0f5e2,#1b2412);--deep:light-dark(#4b6820,#2a3a17);--pasA:light-dark(#dde9bd,#2b3a1c);--pasB:light-dark(#f6e6d4,#3a2a1e);--ocean:light-dark(#f7f8f3,#0d0f0a);--land:light-dark(#dce1cf,#32372b);--glow:rgba(75,104,32,.3);--kdois:light-dark(#d4e3a9,#7c9550)}
 :root[data-pal] .tour{--f2:var(--ink);--c0:var(--deep);--c2:var(--pasA);--c3:var(--pasB);--c4:var(--pasA);--c5:light-dark(color-mix(in srgb,var(--deep) 70%,#000),color-mix(in srgb,var(--deep) 60%,#000))}
 :root[data-pal] .trlogo b{background:var(--acc2)}
@@ -1435,6 +1435,13 @@ html.trab,html.trab body{overflow:hidden}
 .dxpin,.dxpin.at{fill:var(--pop,var(--acc2))}.dxarc{stroke:var(--pop,var(--acc2))}
 .dxc path.sel,.exct path.sel{stroke:var(--pop,var(--acc2))}
 .dxwant{fill:#f2b632}.dxwant.com{fill:var(--pop,var(--acc2))}
+
+@media (prefers-color-scheme:dark){
+ :root[data-pal] .exarc,:root[data-pal] .dxarc{filter:drop-shadow(0 0 4px color-mix(in srgb,var(--pop) 60%,transparent))}
+ :root[data-pal] .exlab{fill:#fff}
+ :root[data-pal] .exp.in{opacity:.25}
+ :root[data-pal] .foco .exp.id:not(.at),:root[data-pal] .exp.id{opacity:1;fill:var(--pop)}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
