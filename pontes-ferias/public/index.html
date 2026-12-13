@@ -1267,6 +1267,31 @@ html.trab,html.trab body{overflow:hidden}
 .exmini .exbt button:not(.exmt){border:1px solid var(--bd)}
 .exminix{position:absolute;top:8px;right:8px;border:0;background:none;color:var(--mut);font-size:1rem;cursor:pointer}
 .exh.mundo .exmini:not([hidden])~.exctl,.exh.mundo:has(.exmini:not([hidden])) .exctl{bottom:150px}
+/* barra com 6 itens: ícones menores; Mais abre uma folha */
+@media(max-width:600px){.topbar .in .tabs .ti{font-size:19px}.topbar .in .tabs a,.topbar .in .tabs .tmore{font-size:10.5px;padding:7px 0 6px;gap:1px;letter-spacing:-.01em}
+ .topbar .in .tabs a[aria-current=page] .ti{transform:translateY(-1px) scale(1.08)}
+ .topbar .in .tabs .tmore{display:flex!important;flex:1;flex-direction:column;align-items:center;justify-content:center;border:0;border-top:2px solid transparent;background:none;color:var(--mut);font:inherit;font-weight:600;font-size:10.5px}
+ .topbar .in .tabs .tmore .ti{display:inline-flex;font-style:normal;font-size:19px;line-height:1}
+ .topbar .in .tabs .tmore.on{color:var(--acc);border-top-color:var(--acc)}
+ .tsheet:not([hidden]){display:flex!important;flex-direction:column;position:fixed;left:10px;right:10px;bottom:calc(64px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--bg);border:1px solid var(--bd);border-radius:20px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,.22);animation:exsobe .3s cubic-bezier(.3,.7,.2,1)}
+}
+@media(min-width:601px){.topbar .in .tabs .tmore{display:inline-flex!important;align-items:center;gap:8px;padding:20px 14px 18px;font:inherit;font-size:15px;font-weight:500;color:var(--mut);background:none;border:0;border-bottom:2px solid transparent;cursor:pointer}
+ .topbar .in .tabs .tmore .ti{display:inline-flex;font-style:normal}.topbar .in .tabs .tmore.on{color:var(--ink);border-bottom-color:var(--acc)}
+ .tsheet:not([hidden]){display:flex!important;flex-direction:column;position:fixed;top:64px;right:max(5vw,16px);width:300px;z-index:40;background:var(--bg);border:1px solid var(--bd);border-radius:18px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,.18)}}
+.tsheet .tsr{display:flex;align-items:center;gap:12px;padding:12px;border-radius:12px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+.tsheet .tsr:hover{background:var(--pan)}.tsheet .tsr span{font-size:20px;width:26px;text-align:center}
+/* ✨ Surpreenda-me */
+.exctl .exsb{background:var(--forte,var(--acc));color:var(--forteon,#fff);border-color:transparent}
+.exsurp{flex-direction:column;max-width:440px}
+.exsurp .exbd{padding-right:24px}
+.exsk{font-size:.72rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--acc)}
+.exsurp b{font-size:1.1rem}.exsurp p{margin:4px 0 0;font-size:.84rem;line-height:1.4;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.exsurp .exbt{flex-wrap:wrap}.exsall{font-size:.8rem;font-weight:600;color:var(--acc);margin-top:6px;text-decoration:none}
+.exh.mundo:has(.exsurp:not([hidden])) .exctl{bottom:250px}
+.exctl{flex-direction:row;align-items:flex-end;flex-wrap:wrap-reverse;justify-content:flex-end;left:10px}
+.exctl>*{pointer-events:auto}.exctl{pointer-events:none}
+@media(hover:none){.exzm{display:none!important}}
+.tsheet .tsr{justify-content:flex-start!important;text-align:left}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1274,7 +1299,7 @@ html.trab,html.trab body{overflow:hidden}
 <header class="topbar">
  <div class="in">
   <span class="brand"><a href="#pontes" data-go="pontes">Bora?</a> <button type="button" id="osel" aria-label="Saindo de" title="Saindo de (partida padrão)"></button><select id="ysel" aria-label="Ano"><option value="2027">2027</option><option value="2028">2028</option></select></span>
- <nav class="tabs" aria-label="Seções"><a href="#ano" data-go="ano"><i class="ti" aria-hidden="true">🌉</i><span>Ano</span></a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true">🧭</i><span>Explorar</span></a><a href="#viagens" data-go="viagens"><i class="ti" aria-hidden="true">🧳</i><span>Viagens</span></a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true">📔</i><span>Diário</span></a><button type="button" class="tmore" hidden aria-expanded="false" aria-controls="tsheet">Mais</button></nav>
+ <nav class="tabs" aria-label="Seções"><a href="#ano" data-go="ano"><i class="ti" aria-hidden="true">🌉</i><span>Ano</span></a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true">🧭</i><span>Explorar</span></a><a href="#viagens" data-go="viagens"><i class="ti" aria-hidden="true">🧳</i><span>Viagens</span></a><a href="#grupos" data-go="grupos"><i class="ti" aria-hidden="true">👥</i><span>Grupos</span></a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true">📔</i><span>Diário</span></a><button type="button" class="tmore" aria-expanded="false" aria-controls="tsheet"><i class="ti" aria-hidden="true">☰</i><span>Mais</span></button></nav>
   <a class="ctx" id="hctx" href="#pontes" data-go="pontes"></a>
   <a class="hbud" id="hbud" href="#plano" data-go="plano"></a>
   <button class="sync out" id="sync" type="button" title="Sua conta e grupo"><i></i><span>Entrar</span></button>
@@ -1345,7 +1370,7 @@ html.trab,html.trab body{overflow:hidden}
  <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="exland"/><path class="exreach"/><g class="expts"></g><g class="exsegs"></g><g class="expins"></g><g class="exlabs"></g><text class="exveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
  <div class="extopo"><div class="exbar" id="exbar"><div class="exseg" role="group" aria-label="Ver como"><button type="button" data-exmodo="mapa" aria-pressed="true">🗺️ Mapa</button><button type="button" data-exmodo="lista" aria-pressed="false">📋 Lista</button></div><div class="exbusca"><input class="exq" id="exq" type="search" placeholder="Buscar destino ou país" aria-label="Buscar destino ou país" autocomplete="off" enterkeyhint="search"><div class="exqr" id="exqr" hidden></div></div></div><div class="exguia" hidden></div><p class="exres"></p></div>
  <div class="exbaixo"><div class="extr" role="list"></div><div class="expt" aria-hidden="true"></div><button type="button" class="exver" data-exmodo="lista">📋 Ver todos em lista</button></div>
- <div class="exctl"><button type="button" class="exmb">🌍 Mundo</button><span class="exzm"><button type="button" data-exzoom="+" aria-label="Aproximar">＋</button><button type="button" data-exzoom="-" aria-label="Afastar">－</button></span></div>
+ <div class="exctl"><button type="button" class="exsb" data-exsurp>✨ Surpreenda-me</button><button type="button" class="exmb">🌍 Mundo</button><span class="exzm"><button type="button" data-exzoom="+" aria-label="Aproximar">＋</button><button type="button" data-exzoom="-" aria-label="Afastar">－</button></span></div>
  <div class="exmini excd on" hidden></div>
  <div class="exrota" hidden></div>
 </div>
@@ -3081,10 +3106,10 @@ function renderBridges(){const fw=dW(),cur=fw.free?fw:win(st.w);
  $('#dbr').innerHTML=`<button data-bw="livre" class="dbfree" aria-pressed="${!!fw.free}"><b>📅 Qualquer data</b><small>${fw.free?esc(fw.n):'escolham ida e volta'}</small></button>`+WIN.map(w=>{const s=stats(w.v[vi(w)]),p=st.plan[w.id];return`<button data-bw="${w.id}" aria-pressed="${!fw.free&&w.id===st.w}"><b>${esc(w.n)}</b><small>${s.a.getDate()} ${MES[s.a.getMonth()]} · ${s.off}d · ${vt(s.vac)}</small>${p?`<em>${esc(p.d)}</em>`:''}</button>`}).join('');
  if(fw.free){const s=stats(fw.v[0]),ae=document.activeElement&&document.activeElement.id;$('#dvar').innerHTML=`<div class="dfree"><label>Ida<input type="date" id="dfa" value="${DFREE.a}"></label><label>Volta<input type="date" id="dfb" value="${DFREE.b}"></label><span class="dfs">${s.off} ${s.off>1?'dias':'dia'} · ${s.vac} de férias</span><span class="dfq">${[[3,'Fim de semana'],[7,'1 semana'],[10,'10 dias'],[15,'2 semanas']].map(([k,l])=>`<button type="button" data-fq="${k}">${l}</button>`).join('')}</span></div>`;if(ae==='dfa'||ae==='dfb')$('#'+ae).focus()}
  else $('#dvar').innerHTML=cur.v.length>1?cur.v.map((x,i)=>{const t=stats(x);return`<button data-bv="${i}" aria-pressed="${i===vi(cur)}">${esc(x[0])}<small>${t.off} dias · ${t.vac} férias</small></button>`}).join(''):'';
- const on=$('#dbr [aria-pressed=true]');if(on&&!renderBridges.done){on.scrollIntoView({block:'nearest',inline:'center'});renderBridges.done=1}}
+ const on=$('#dbr [aria-pressed=true]');if(on&&!renderBridges.done){try{brCenter()}catch(e){}renderBridges.done=1}}
 $('#dbr').addEventListener('click',e=>{const b=e.target.closest('[data-bw]');if(!b)return;
  if(b.dataset.bw==='livre'){DFREE=Object.assign(freeDef(),DFREE&&DFREE.a?{a:DFREE.a,b:DFREE.b}:{},{on:1});freeSave();st.sel=null;DSHOW=24;render();return}
- if(DFREE){DFREE.on=0;freeSave()}st.w=b.dataset.bw;st.sel=null;DSHOW=24;save();render();b.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})});
+ if(DFREE){DFREE.on=0;freeSave()}st.w=b.dataset.bw;st.sel=null;DSHOW=24;save();render();{const c=b.parentElement;if(c)c.scrollTo({left:b.offsetLeft-c.offsetLeft-(c.clientWidth-b.offsetWidth)/2,behavior:'smooth'})}});
 $('#dvar').addEventListener('change',e=>{if(e.target.id!=='dfa'&&e.target.id!=='dfb'||!e.target.value)return;DFREE[e.target.id==='dfa'?'a':'b']=e.target.value;if(e.target.id==='dfa'&&DFREE.b<DFREE.a){const d=P(DFREE.a);d.setDate(d.getDate()+6);DFREE.b=isoD(d)}freeSave();DSHOW=24;render()});
 $('#dvar').addEventListener('click',e=>{const q=e.target.closest('[data-fq]');if(q){const d=P(DFREE.a);d.setDate(d.getDate()+(+q.dataset.fq)-1);DFREE.b=isoD(d);freeSave();DSHOW=24;render();return}});
 $('#dvar').addEventListener('click',e=>{const b=e.target.closest('[data-bv]');if(!b)return;st.v[st.w]=+b.dataset.bv;st.sel=null;save();render()});
@@ -3360,21 +3385,20 @@ const TABO=()=>['grupos',...TABO_()];const TABO_=()=>{const o=(st.tabo||[]).filt
 var TBAR=4;
 function applyTabs(){}// as 4 áreas são fixas; a ordem personalizável das 9 abas saiu com a reimaginação
 function moreSheet(open){const sh=$('#tsheet'),b=$('.tmore');if(open===undefined)open=sh.hidden;if(!open){sh.hidden=true;b.setAttribute('aria-expanded','false');return}
- const o=TABO(),N={grupos:'Grupos',pontes:'Pontes',destinos:'Destinos',viagens:'Viagens',roteiros:'Roteiros',claude:'Recomendado pelo Claude',plano:'Plano',diario:'Diário',feriados:'Feriados'};
- const ic=t=>{const a=$(`.tabs [data-go="${t}"] .ti`);return a?a.innerHTML:''};
- sh.innerHTML=o.slice(TBAR).map(t=>`<div class="tsr"><a href="#${t}" data-go="${t}" data-sheet>${ic(t)} ${N[t]}</a><button type="button" class="tsup" data-tup="${t}">pôr na barra</button></div>`).join('')+`<p class="tsh">Na barra ficam as ${TBAR} primeiras abas. Para mudar a ordem, segurem uma aba da barra e arrastem.</p>`;
+ const L=[['pontes','🗓️','Calendário das pontes'],['plano','📌','Plano e férias'],['roteiros','🗺️','Roteiros'],['feriados','🎉','Feriados'],['claude','✨','Recomendado pelo Claude']];
+ sh.innerHTML=L.map(([t,i,n])=>`<a class="tsr" href="#${t}" data-go="${t}" data-sheet><span>${i}</span>${n}</a>`).join('')+`<a class="tsr" href="#" data-tour data-sheet><span>❓</span>Como funciona o Bora?</a>`;
  sh.hidden=false;b.setAttribute('aria-expanded','true')}
-document.addEventListener('click',e=>{if(e.target.closest('.tmore')){moreSheet();return}const u=e.target.closest('[data-tup]');if(u){const o=TABO().filter(t=>t!==u.dataset.tup);o.splice(TBAR-1,0,u.dataset.tup);st.tabo=o;save();applyTabs();moreSheet(true);return}if(!$('#tsheet').hidden&&(e.target.closest('[data-sheet]')||!e.target.closest('#tsheet')))moreSheet(false)});
+document.addEventListener('click',e=>{if(e.target.closest('.tmore')){moreSheet();return}if(!$('#tsheet').hidden&&(e.target.closest('[data-sheet]')||!e.target.closest('#tsheet')))moreSheet(false)});
 applyTabs();
-function show(t){if(!TABS.includes(t))t='ano';CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);if(t==='ano')try{renderAno()}catch(e){}if(t==='destinos')setTimeout(()=>{try{if(window.renderExh)window.renderExh()}catch(e){}},60);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);const ar=areaOf(t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===ar?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));subnav(t)}
+function show(t){if(!TABS.includes(t))t='ano';CURT=t;if(t==='grupos')try{grRender()}catch(e){}if(t==='viagens'&&typeof vgTab==='function')setTimeout(vgTab,0);if(t==='ano')try{renderAno()}catch(e){}if(t==='destinos')setTimeout(()=>{try{if(window.renderExh)window.renderExh()}catch(e){}},60);document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!==t);const ar=areaOf(t);document.querySelectorAll('.tabs [data-go]').forEach(a=>a.dataset.go===ar?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));{const m=document.querySelector('.tmore');if(m)m.classList.toggle('on',ar==='mais')}subnav(t)}
 var SCR={},CURT=null,HIGN=false;try{history.scrollRestoration='manual'}catch(e){}
 function go(t){if(CURT)SCR[CURT]=scrollY;show(t);try{if(location.hash!=='#'+t)history.pushState(null,'','#'+t)}catch(e){}window.scrollTo(0,SCR[t]||0);if(t==='viagens')vgTab();if(t==='destinos')brCenter()}
 
 // ---- Reimaginação: 4 áreas, linha do ano e ficha da ponte ----
-const AREA={ano:['ano','pontes','claude','feriados'],destinos:['destinos'],viagens:['viagens','roteiros','plano'],diario:['diario','grupos']};
-const SUBN={ano:'Linha do ano',pontes:'Calendário',claude:'Datas especiais',feriados:'Feriados',viagens:'Viagens',roteiros:'Roteiros',plano:'Plano e férias',diario:'Diário',grupos:'Grupos'};
+const AREA={ano:['ano'],destinos:['destinos','claude'],viagens:['viagens','roteiros','plano'],grupos:['grupos'],diario:['diario'],mais:['pontes','feriados']};
+const SUBN={ano:'Linha do ano',destinos:'Mapa e ideias',pontes:'Calendário',claude:'Recomendado pelo Claude',feriados:'Feriados',viagens:'Viagens',roteiros:'Roteiros',plano:'Plano e férias',diario:'Diário',grupos:'Grupos'};
 function areaOf(t){return Object.keys(AREA).find(a=>AREA[a].includes(t))||'ano'}
-function subnav(t){const l=AREA[areaOf(t)],n=document.getElementById('subnav');if(!n)return;n.hidden=l.length<2;n.innerHTML=l.length<2?'':`<div class="snin">${l.map(x=>`<a href="#${x}" data-go="${x}"${x===t?' aria-current="page"':''}>${SUBN[x]}</a>`).join('')}</div>`}
+function subnav(t){const l=t==='destinos'?['destinos']:AREA[areaOf(t)],n=document.getElementById('subnav');if(!n)return;n.hidden=l.length<2;n.innerHTML=l.length<2?'':`<div class="snin">${l.map(x=>`<a href="#${x}" data-go="${x}"${x===t?' aria-current="page"':''}>${SUBN[x]}</a>`).join('')}</div>`}
 const apRank=(w,v)=>withO(wOrig(w),()=>rank(w,v));
 const apDias=n=>n+(n===1?' dia':' dias');
 function renderAno(){const box=document.getElementById('ano');if(!box)return;
@@ -4256,7 +4280,7 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
   ||'<article class="excd on"><div class="exbd"><b>Nenhum destino para esses filtros</b><small>Troque o estilo ou a ponte.</small></div></article>';
  setTimeout(()=>{try{brCenter()}catch(e){}},80);exQ('.expt').innerHTML=out.map(()=>'<i></i>').join('');exQ('.extr').scrollLeft=0;exQ('.exrota').hidden=true;
  try{photoObs()}catch(e){}requestAnimationFrame(()=>{const b=exQ('.exbaixo');if(b&&b.offsetHeight)box.style.setProperty('--excb',(b.offsetHeight+10)+'px')});
- if(EX.guia===1)exGuia(1,{off:s.off,cid:O.nome,mh,m:s.mid});else setTimeout(()=>{if(id===EX.run)exAtiva(0)},1100)}
+ if(EX.guia===1)exGuia(1,{off:s.off,cid:O.nome,mh,m:s.mid});else if(EX.surp){const o=EX.surp;EX.surp=null;setTimeout(()=>exSurpMostra(o),700)}else setTimeout(()=>{if(id===EX.run)exAtiva(0)},1100)}
 async function exAtiva(i){if(i===EX.at||!EX.it[i]||EX.mode)return;EX.at=i;const id=++EX.run,w=dW(),O=exO(w),x=EX.it[i],B={nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3]};
  exQQ('.excd').forEach((e,k)=>e.classList.toggle('on',k===i));exQQ('.expt i').forEach((e,k)=>e.classList.toggle('on',k===i));
  exQQ('.exp').forEach(c=>c.classList.toggle('at',+c.dataset.i===x.o.i));exQ('svg').classList.add('foco');
@@ -4322,7 +4346,20 @@ function exMundo(on,quieto){const box=document.getElementById('exh');if(!box)ret
  const b=exQ('.exmb');if(b)b.textContent=on?'✕ Voltar às ideias':'🌍 Mundo';
  if(quieto)return;if(on){exQ('svg').classList.remove('foco');const svg=exQ('svg'),a=(svg.clientWidth||360)/(svg.clientHeight||500),O=exO(dW()),[ox,oy]=exXY(O);
   let w=Math.min(960,Math.max(420,500*.62*a*2.2)),h=w/a;exTween([ox-w/2,Math.max(-40,Math.min(520-h,oy-h*.45)),w,h],900)}else{const i=EX.at;EX.at=-1;exAtiva(i<0?0:i)}}
-async function exToca(i){const w=dW(),O=exO(w),d=D[i];if(!d)return;const x=EX.rk.get(i)||{o:null,d,h:withO(wOrig(w),()=>D[i][4])},B={nome:d[0],pais:d[1],lat:d[2],lon:d[3]};
+// ✨ Surpreenda-me: as datas que o Claude escolheu (eclipse, festas, estações no auge) chegam pelo mapa, uma de cada vez
+function exSurpresa(){const L=RECY();if(!L.length)return;EX.sp=EX.sp==null?Math.floor(Math.random()*L.length):(EX.sp+1)%L.length;const o=L[EX.sp];
+ if(navigator.vibrate)navigator.vibrate(10);
+ if(st.w!==o.w||vi(win(o.w))!==o.v||(DFREE&&DFREE.on)){st.w=o.w;st.v[o.w]=o.v;if(DFREE)DFREE.on=0;st.sel=null;save();EX.surp=o;render();if(EX.surp){EX.key='';renderExh()}}else exSurpMostra(o)}
+async function exSurpMostra(o){const w=win(o.w),k=o.v,s=stats(w.v[k]),O=exO(w),d=dest(o.d);exMundo(1,1);exQ('svg').classList.remove('foco');
+ const mn=exQ('.exmini');mn.className='exmini excd on exsurp';const on=inPlanQ(o.w,k,o.d);
+ mn.innerHTML=`<div class="exbd"><span class="exsk">✨ Recomendado pelo Claude</span><b>${esc(o.t)}</b><small>${esc(fmt(s.a))} → ${esc(fmt(s.b))} · ${s.off} dias · ${s.vac?s.vac+' de férias':'sem férias'}${d?' · ✈️ '+hrs(withO(wOrig(w),()=>d[4]))+' h':''}</small><p>${esc(o.why)}</p>
+  <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exsp>${on?'✓ No plano':'Pôr no plano'}</button>${d?'<button type="button" class="exmt" data-exmm>Montar viagem</button>':''}<button type="button" data-exsurp>Outra ✨</button></div>
+  <a class="exsall" href="#claude" data-go="claude">Ver todas as recomendações →</a></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
+ mn.hidden=false;EX.mini=d?{o:null,d,h:withO(wOrig(w),()=>d[4])}:null;EX.sx=o;
+ const id=++EX.run;exLimpa(O);if(!d)return;const B={nome:d[0],pais:d[1],lat:d[2],lon:d[3]};
+ exQQ('.exp').forEach(c=>c.classList.toggle('at',D[+c.dataset.i]===d));
+ await exCam([O,B],900);if(id!==EX.run)return;await exAnda(exSeg(O,B,{m:'voo'}),'✨',1000,id);if(id!==EX.run)return;exDot(B,'expin');exLab(B,d[0])}
+async function exToca(i){exQ('.exmini').className='exmini excd on';const w=dW(),O=exO(w),d=D[i];if(!d)return;const x=EX.rk.get(i)||{o:null,d,h:withO(wOrig(w),()=>D[i][4])},B={nome:d[0],pais:d[1],lat:d[2],lon:d[3]};
  exQQ('.exp').forEach(c=>c.classList.toggle('at',+c.dataset.i===i));const id=++EX.run;exLimpa(O);
  const mn=exQ('.exmini');mn.hidden=false;mn.innerHTML=`<button type="button" class="exph" data-ph="${esc(d[0])}" data-exd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}">${x.o?`<span>⭐ ${nf(x.o.sc)}</span>`:''}</button><div class="exbd"><b>${esc(d[0])}</b><small>${esc(ctry(d).join(', '))}</small><small>✈️ ${hrs(x.h)} h${x.o?` · ☀️ ${x.o.hi}° · ~€${x.o.pr}`:' · fora do alcance desses dias'}</small><div class="exbt"><button type="button" class="exmt" data-exmm="${i}">Montar viagem</button><button type="button" data-exd="${esc(d[0])}">Ver</button></div></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
  try{photoObs()}catch(e){}EX.mini=x;
@@ -4343,6 +4380,8 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
   if(t.closest('.exmb'))return exMundo(!EX.mundo);
   if(t.closest('[data-exzoom]')){const r=svg.getBoundingClientRect();EX.cam++;exZoom(t.closest('[data-exzoom]').dataset.exzoom==='+'?.6:1.65,r.left+r.width/2,r.top+r.height/2);return}
   if(t.closest('[data-exminix]')){exQ('.exmini').hidden=true;return}
+  if(t.closest('[data-exsurp]'))return exSurpresa();
+  if((b=t.closest('[data-exsp]'))&&EX.sx){const o=EX.sx,on=!inPlanQ(o.w,o.v,o.d);togglePlan(o.w,o.v,o.d);b.classList.toggle('on',on);b.textContent=on?'✓ No plano':'Pôr no plano';if(on)exFesta(b);return}
   if((b=t.closest('[data-exmm]'))&&EX.mini)return exMonta(-1,EX.mini)})})();
 window.exGuiaIni=o=>{exModo('mapa');EX.guia=1;EX.gx=o||null;EX.key='';const box=document.getElementById('exh');box.classList.add('guia','g1')};
 (()=>{const box=document.getElementById('exh');if(!box)return;let tmo=null;
