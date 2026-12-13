@@ -1518,7 +1518,7 @@ html.trab,html.trab body{overflow:hidden}
 .calg button.fer::after{content:'';position:absolute;left:50%;bottom:4px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--pop,var(--acc2))}
 .calg button.sel.fer::after{background:currentColor}
 .calg button.pick{outline:2px solid var(--forte,var(--acc));outline-offset:-2px;border-radius:10px}
-.calg button:hover:not(.sel){box-shadow:inset 0 0 0 1px var(--bd)}
+@media (hover:hover){.calg button:hover:not(.sel){box-shadow:inset 0 0 0 1px var(--bd)}}
 .calx{margin:8px 0 4px;font-size:.8rem;color:var(--ink)}.calx.mut{color:var(--mut)}
 .calp{display:flex;flex-direction:column;gap:2px;margin-top:2px}
 .calp button{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border:0;background:transparent;color:var(--ink);font:inherit;font-size:.8rem;padding:5px 6px;border-radius:8px;cursor:pointer;text-align:left}
@@ -1569,6 +1569,9 @@ html.trab,html.trab body{overflow:hidden}
 .anl.sgin .apsg b:nth-of-type(3){animation-delay:calc(var(--i,0)*90ms + 310ms)}
 @keyframes sgin{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.anl.sgin .apsg,.anl.sgin .apsg b,.ansgb.pop{animation:none}}
+.calg button.prv:not(.pick){background:color-mix(in srgb,var(--forte,var(--acc)) 35%,transparent)}
+.calcl{border:0;background:none;color:var(--acc);font:inherit;font-size:inherit;text-decoration:underline;cursor:pointer;padding:0 0 0 4px}
+.calhint{margin-top:-4px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -4965,7 +4968,7 @@ function exFiltro(k){if(k==='raio')return exRaio(exQ('.exraio').dataset.k!=='rai
 function exPonAbre(){const sh=exQ('.expsheet');sh.hidden=false;EX.calM=null;EX.pick=null;exCal();if(innerWidth>=760){const box=document.getElementById('exh').getBoundingClientRect(),b=exQ('.exflt').getBoundingClientRect(),top=b.bottom-box.top+8;
  sh.style.top=top/UIZ+'px';sh.style.maxHeight=Math.max(220,box.height-top-16)/UIZ+'px'}else{sh.style.top='';sh.style.maxHeight=''}try{brCenter()}catch(e){}}
 // calendário da folha "Quando?": um mês por vez; pontes em faixa suave, o período escolhido em cor forte.
-// Toque numa ponte escolhe a ponte; toque em dois dias livres escolhe ida e volta.
+// Tocar no calendário escolhe ida e volta (qualquer dia, até dentro de uma ponte); as pontes do mês ficam na lista logo abaixo.
 function exCal(){const el=exQ('.excal');if(!el)return;const fw=dW(),sv=fw.free?fw.v[0]:fw.v[vi(fw)],S=stats(sv),k0=key(S.a),k1=key(S.b);
  if(!EX.calM)EX.calM=new Date(S.a.getFullYear(),S.a.getMonth(),1);const M=EX.calM,y=M.getFullYear(),m=M.getMonth();
  const PT={};WIN.forEach(w=>{const t=stats(w.v[vi(w)]);days(key(t.a),key(t.b)).forEach(d=>{PT[key(d)]=PT[key(d)]||w})});
@@ -4978,13 +4981,15 @@ function exCal(){const el=exQ('.excal');if(!el)return;const fw=dW(),sv=fw.free?f
  const doMes=WIN.filter(w=>{const t=stats(w.v[vi(w)]);return t.a<=new Date(y,m,n)&&t.b>=new Date(y,m,1)});
  el.innerHTML=`<div class="calh"><button type="button" data-calm="-1"${okP?'':' disabled'} aria-label="Mês anterior">‹</button><b>${mes} ${y}</b><button type="button" data-calm="1"${okN?'':' disabled'} aria-label="Próximo mês">›</button></div>
  <div class="calw">${['S','T','Q','Q','S','S','D'].map(x=>`<span>${x}</span>`).join('')}</div><div class="calg">${h}</div>
- <p class="calx">${pk?'Agora escolha a volta.':`<b>${fw.free?'Datas livres':esc(fw.n)}</b> · ${S.off} ${S.off>1?'dias':'dia'} · ${S.vac} de férias`}</p>
- ${doMes.length?`<div class="calp">${doMes.map(w=>{const t=stats(w.v[vi(w)]);return`<button type="button" data-calw="${w.id}" aria-pressed="${!fw.free&&w.id===st.w}"><span>${esc(w.n)}</span><small>${t.a.getDate()} ${MES[t.a.getMonth()]}–${t.b.getDate()} ${MES[t.b.getMonth()]} · ${t.off}d · ${t.vac} férias</small></button>`}).join('')}</div>`:'<p class="calx mut">Sem pontes neste mês. Escolha ida e volta no calendário.</p>'}`}
+ <p class="calx">${pk?`<b>Ida ${P(pk).getDate()} ${MES[P(pk).getMonth()]}</b> · agora toque na volta <button type="button" class="calcl" data-calclr>cancelar</button>`:`<b>${fw.free?'Suas datas':esc(fw.n)}</b> · ${fmt(S.a)} → ${fmt(S.b)} · ${S.off} ${S.off>1?'dias':'dia'} · ${S.vac} de férias`}</p>
+ ${pk?'':'<p class="calx mut calhint">Toque na ida e depois na volta, ou escolha uma ponte:</p>'}
+ ${doMes.length?`<div class="calp">${doMes.map(w=>{const t=stats(w.v[vi(w)]);return`<button type="button" data-calw="${w.id}" aria-pressed="${!fw.free&&w.id===st.w}"><span>${esc(w.n)}</span><small>${t.a.getDate()} ${MES[t.a.getMonth()]}–${t.b.getDate()} ${MES[t.b.getMonth()]} · ${t.off}d · ${t.vac} férias</small></button>`}).join('')}</div>`:'<p class="calx mut">Sem pontes neste mês.</p>'}`;
+ el.querySelector('.calg').onmouseover=e=>{if(!EX.pick)return;const b=e.target.closest('[data-cald]');if(!b)return;let a=EX.pick,z=b.dataset.cald;if(a>z)[a,z]=[z,a];el.querySelectorAll('[data-cald]').forEach(x=>{const k=x.dataset.cald;x.classList.toggle('prv',k>=a&&k<=z)})}}
 function exCalPonte(id){if(DFREE){DFREE.on=0;freeSave()}EX.pick=null;st.w=id;st.sel=null;DSHOW=24;save();render();exCal()}
-function exCalDia(k){const w=(()=>{for(const x of WIN){const t=stats(x.v[vi(x)]);if(k>=key(t.a)&&k<=key(t.b))return x}})();
- if(!EX.pick&&w)return exCalPonte(w.id);
- if(!EX.pick){EX.pick=k;return exCal()}
- let a=EX.pick,b=k;if(a>b)[a,b]=[b,a];EX.pick=null;DFREE=Object.assign(freeDef(),{a,b,on:1});freeSave();st.sel=null;DSHOW=24;render();exCal()}
+function exCalDia(k){if(!EX.pick){EX.pick=k;return exCal()}
+ let a=EX.pick,b=k;if(a>b)[a,b]=[b,a];EX.pick=null;
+ // se as datas batem exatamente com uma ponte, escolhe a ponte (com a versão certa)
+ for(const x of WIN){const i=x.v.findIndex(v=>{const t=stats(v);return key(t.a)===a&&key(t.b)===b});if(i>=0){if(DFREE){DFREE.on=0;freeSave()}st.w=x.id;st.sel=null;st.v[x.id]=i;DSHOW=24;save();render();return exCal()}}DFREE=Object.assign(freeDef(),{a,b,on:1});freeSave();st.sel=null;DSHOW=24;render();exCal()}
 function exRaioSet(v){st.fh=v;const d=$('#dfh');if(d)d.value=v;exFolha(0);save();render();try{renderExh()}catch(e){}}
 function exVibeSet(v){VMSG='';st.vibe=v;st.sel=null;exFolha(0);save();render();try{renderExh()}catch(e){}}
 function exPrecoSet(v){st.fp=v;const d=$('#dfp');if(d)d.value=v;exFolha(0);save();render();try{renderList()}catch(e){}try{renderExh()}catch(e){}}
@@ -5034,6 +5039,7 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
   if(t.closest('[data-exponx]')){exQ('.expsheet').hidden=true;EX.pick=null;return}
   if((b=t.closest('[data-calm]'))&&!b.disabled){EX.calM=new Date(EX.calM.getFullYear(),EX.calM.getMonth()+(+b.dataset.calm),1);return exCal()}
   if((b=t.closest('[data-cald]')))return exCalDia(b.dataset.cald);
+  if(t.closest('[data-calclr]')){EX.pick=null;return exCal()}
   if((b=t.closest('[data-calw]')))return exCalPonte(b.dataset.calw);
   if(t.closest('.expsheet [data-bv],.expsheet [data-fq]')){setTimeout(exCal,0)}
   if(t.closest('[data-exsurp]')){exQ('.expsheet').hidden=true;return exSurpresa()}
