@@ -1580,6 +1580,12 @@ html.trab,html.trab body{overflow:hidden}
 .apr.sai{animation:apsai .38s ease forwards}
 @keyframes apsai{to{opacity:0;transform:translateX(30px) scale(.97)}}
 .anrx{border:0;background:none;color:var(--mut);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;padding:0}
+.apwhy{margin:6px 0 0;font-size:14px;line-height:1.45;color:var(--mut);max-width:54ch}
+.apact{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.apact .aprx{margin:0}
+.apmk{border:0;border-radius:999px;padding:6px 13px;font:600 13px/1 inherit;font-family:inherit;cursor:pointer;background:var(--acc);color:var(--bg)}
+.anl.sg .apr.novo{animation:sgin .6s cubic-bezier(.2,.9,.3,1.15) both}
+.apr.ev{cursor:pointer}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -3753,22 +3759,78 @@ const apRank=(w,v)=>withO(wOrig(w),()=>rank(w,v));
 const apDias=n=>n+(n===1?' dia':' dias');
 // visão focada: só as pontes; "Surpreenda" mostra os destinos sugeridos
 let ANSG=false;
+// Surpreenda: eventos que valem a viagem por si só, em destinos do app. As datas especiais
+// curadas (REC) vêm primeiro; depois estes, sorteados de forma estável por ano. Mostra 3 de cada
+// vez; quando vocês tiram uma (recx), entra a próxima.
+const EVT={2027:[
+ ['fallas','Las Fallas','Valência','2027-03-15','2027-03-19','Esculturas gigantes queimadas na última noite, pólvora ao meio-dia na praça e a cidade inteira na rua.'],
+ ['jerte','Cerejeiras do Jerte','Valle del Jerte','2027-03-20','2027-04-04','Um milhão de cerejeiras floridas de uma vez no vale, a 3 horas de Madri.'],
+ ['holi','Holi, a festa das cores','Rajastão','2027-03-21','2027-03-22','Pó colorido, música e fogueiras nas cidades do Rajastão, no começo da primavera.'],
+ ['ssevilha','Semana Santa em Sevilha','Sevilha','2027-03-21','2027-03-28','Procissões pela madrugada, laranjeiras em flor e a cidade num silêncio que não existe no resto do ano.'],
+ ['patrick','St. Patrick em Dublin','Dublin','2027-03-17','2027-03-17','Desfile, música nos pubs e a cidade de verde por um dia.'],
+ ['tulipas','Tulipas no auge','Haia','2027-04-09','2027-04-18','Os campos de tulipa entre Haia e Haarlem no pico da floração, com Keukenhof aberto.'],
+ ['koningsdag','Dia do Rei em Amsterdã','Amsterdã','2027-04-24','2027-04-27','A cidade vestida de laranja, festa nos barcos dos canais e mercado de rua em todo lugar.'],
+ ['santoantonio','Santo António em Lisboa','Lisboa','2027-06-11','2027-06-13','Sardinha na brasa, manjericos e arraiais em Alfama e na Mouraria a noite toda.'],
+ ['saojoao','São João do Porto','Porto','2027-06-22','2027-06-24','A noite mais longa do Porto: martelinhos, balões, fogo de artifício no Douro e festa até o sol nascer.'],
+ ['lavanda','Lavanda em flor','Provença','2027-06-25','2027-07-15','Os campos de Valensole e Sénanque roxos, no auge da floração.'],
+ ['sanfermin','Sanfermines','Pamplona','2027-07-06','2027-07-14','Nove dias de festa de branco e vermelho, com a cidade sem dormir.'],
+ ['redentore','Festa del Redentore','Veneza','2027-07-17','2027-07-18','Os venezianos jantam em barcos na laguna e assistem a um dos maiores fogos da Itália.'],
+ ['fringe','Festival Fringe','Edimburgo','2027-08-06','2027-08-30','O maior festival de artes do mundo: milhares de peças, comédia e música pela cidade toda.'],
+ ['palio','Palio di Siena','Siena','2027-08-14','2027-08-16','A corrida de cavalos na Piazza del Campo, com os bairros em disputa há séculos.'],
+ ['astenagusia','Semana Grande de Bilbao','Bilbao','2027-08-21','2027-08-29','Nove dias de shows grátis, fogos toda noite e barracas na beira da ria.'],
+ ['tomatina','La Tomatina','Valência','2027-08-25','2027-08-25','A guerra de tomates em Buñol, a 40 minutos de Valência. Uma hora de caos e muita risada.'],
+ ['nottinghill','Carnaval de Notting Hill','Londres','2027-08-28','2027-08-30','O maior carnaval de rua da Europa, com sound systems e comida caribenha.'],
+ ['pilar','Fiestas del Pilar','Saragoça','2027-10-09','2027-10-17','A oferenda de flores, a cidade em festa e os shows de rua, coladas no feriado de 12 de outubro.'],
+ ['muertos','Dia dos Mortos','Oaxaca','2027-10-30','2027-11-02','Altares, cempasúchil e cemitérios iluminados com velas: a festa mais bonita do México.'],
+ ['aurora','Aurora boreal','Tromsø','2027-11-05','2027-11-14','Noites longas e escuras no ponto certo para ver a aurora, antes do frio mais pesado.'],
+ ['nuremberg','Mercado de Natal de Nuremberg','Nuremberg','2027-11-26','2027-12-23','O Christkindlesmarkt, um dos mercados de Natal mais antigos da Alemanha, com Lebkuchen e vinho quente.'],
+ ['vienanatal','Mercados de Natal de Viena','Viena','2027-11-20','2027-12-23','Os mercados da Rathausplatz e de Schönbrunn, patinação e cafés antigos no frio.'],
+ ['lumieres','Fête des Lumières','Lyon','2027-12-08','2027-12-11','Quatro noites de projeções e instalações de luz em toda a cidade.'],
+ ['hogmanay','Hogmanay','Edimburgo','2027-12-30','2028-01-01','O réveillon escocês, com desfile de tochas, festa de rua e fogos sobre o castelo.']],
+2028:[
+ ['fallas','Las Fallas','Valência','2028-03-15','2028-03-19','Esculturas gigantes queimadas na última noite, pólvora ao meio-dia na praça e a cidade inteira na rua.'],
+ ['holi','Holi, a festa das cores','Rajastão','2028-03-10','2028-03-11','Pó colorido, música e fogueiras nas cidades do Rajastão, no começo da primavera.'],
+ ['patrick','St. Patrick em Dublin','Dublin','2028-03-17','2028-03-17','Desfile, música nos pubs e a cidade de verde por um dia.'],
+ ['ssevilha','Semana Santa em Sevilha','Sevilha','2028-04-09','2028-04-16','Procissões pela madrugada, laranjeiras em flor e a cidade num silêncio que não existe no resto do ano.'],
+ ['koningsdag','Dia do Rei em Amsterdã','Amsterdã','2028-04-27','2028-04-30','A cidade vestida de laranja, festa nos barcos dos canais e mercado de rua em todo lugar.'],
+ ['santoantonio','Santo António em Lisboa','Lisboa','2028-06-12','2028-06-13','Sardinha na brasa, manjericos e arraiais em Alfama e na Mouraria a noite toda.'],
+ ['saojoao','São João do Porto','Porto','2028-06-23','2028-06-24','A noite mais longa do Porto: martelinhos, balões, fogo de artifício no Douro e festa até o sol nascer.'],
+ ['lavanda','Lavanda em flor','Provença','2028-06-25','2028-07-15','Os campos de Valensole e Sénanque roxos, no auge da floração.'],
+ ['sanfermin','Sanfermines','Pamplona','2028-07-06','2028-07-14','Nove dias de festa de branco e vermelho, com a cidade sem dormir.'],
+ ['redentore','Festa del Redentore','Veneza','2028-07-15','2028-07-16','Os venezianos jantam em barcos na laguna e assistem a um dos maiores fogos da Itália.'],
+ ['fringe','Festival Fringe','Edimburgo','2028-08-04','2028-08-28','O maior festival de artes do mundo: milhares de peças, comédia e música pela cidade toda.'],
+ ['palio','Palio di Siena','Siena','2028-08-14','2028-08-16','A corrida de cavalos na Piazza del Campo, com os bairros em disputa há séculos.'],
+ ['tomatina','La Tomatina','Valência','2028-08-30','2028-08-30','A guerra de tomates em Buñol, a 40 minutos de Valência. Uma hora de caos e muita risada.'],
+ ['nottinghill','Carnaval de Notting Hill','Londres','2028-08-26','2028-08-28','O maior carnaval de rua da Europa, com sound systems e comida caribenha.'],
+ ['pilar','Fiestas del Pilar','Saragoça','2028-10-07','2028-10-15','A oferenda de flores, a cidade em festa e os shows de rua, coladas no feriado de 12 de outubro.'],
+ ['muertos','Dia dos Mortos','Oaxaca','2028-10-30','2028-11-02','Altares, cempasúchil e cemitérios iluminados com velas: a festa mais bonita do México.'],
+ ['nuremberg','Mercado de Natal de Nuremberg','Nuremberg','2028-12-01','2028-12-23','O Christkindlesmarkt, um dos mercados de Natal mais antigos da Alemanha, com Lebkuchen e vinho quente.'],
+ ['lumieres','Fête des Lumières','Lyon','2028-12-08','2028-12-11','Quatro noites de projeções e instalações de luz em toda a cidade.'],
+ ['hogmanay','Hogmanay','Edimburgo','2028-12-30','2029-01-01','O réveillon escocês, com desfile de tochas, festa de rua e fogos sobre o castelo.']]};
+const SGN=3;
+const evHash=t=>{let h=2166136261;for(const c of t)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
+
 function renderAno(){const box=document.getElementById('ano');if(!box)return;let sgi=0;
  const t0=new Date();t0.setHours(0,0,0,0);
  const yA=new Date(Y,0,1),yB=new Date(Y+1,0,1),sp=yB-yA,pc=d=>Math.max(0,Math.min(100,(d-yA)/sp*100));
  const recs=RECY();
  let it=WIN.map(w=>{const pl=st.plan[w.id],k=pl?Math.min(pl.v,w.v.length-1):vi(w),v=w.v[k],s=stats(v);return{w,k,v,s,pl,rec:recs.find(o=>o.w===w.id),cs:conf(v),past:s.b<t0}}).sort((a,b)=>a.s.a-b.s.a).map(x=>Object.assign(x,{sp:!!(x.w.rec&&!x.pl)}));
- const RX=new Set(Array.isArray(st.recx)?st.recx:[]),nRx=it.filter(x=>x.sp&&RX.has(x.w.id)).length;it=it.filter(x=>!(x.sp&&RX.has(x.w.id)));
+ const RX=new Set(Array.isArray(st.recx)?st.recx:[]);
+ const evs=(EVT[Y]||[]).filter(e=>dest(e[2])).map(([id,t,d,a,b,why])=>({ev:1,sp:true,key:'ev-'+id,t,d,why,a:P(a),b:P(b),ka:a,kb:b,s:{a:P(a),b:P(b)},past:P(b)<t0,dias:Math.round((P(b)-P(a))/864e5)+1,cs:conf([t,a,b])}))
+  .filter(e=>!e.past&&!e.cs.length).sort((x,y)=>evHash(x.key+Y)-evHash(y.key+Y));
+ const pool=[...it.filter(x=>x.sp&&!x.past).map(x=>({key:x.w.id,x})),...evs.map(e=>({key:e.key,x:e}))],nRx=pool.filter(o=>RX.has(o.key)).length,
+  vis=pool.filter(o=>!RX.has(o.key)).slice(0,SGN),visK=new Set(vis.map(o=>o.key)),nPool=pool.length-nRx;
+ it=it.filter(x=>!x.sp||visK.has(x.w.id));const evV=vis.filter(o=>o.x.ev).map(o=>o.x);
  const vgL=new Set(Object.values(st.plan||{}).map(p=>p&&p.vg).filter(Boolean));
  const tr=[...(st.viagens||[]).filter(v=>v&&v.q&&v.q.modo==='datas'&&v.q.a&&v.q.b&&!vgL.has(v.id)).map(v=>{const ss=(v.stops||[]).map(x=>x.n);return{tr:1,key:'vg-'+String(v.id).replace(/[^\w-]/g,''),n:v.nome||vgName(v),a:P(v.q.a),b:P(v.q.b),ph:ss.find(x=>dest(x)),dst:ss.join(' → ')||'sem paradas ainda',at:`data-vgopen="${esc(v.id)}"`,k:'🧳 Viagem',sub:ss.length>1?ss.length+' paradas':'Viagem'}}),
   ...(st.ex||[]).map((x,i)=>({tr:1,key:'ex'+i,n:x.t,a:P(x.a),b:P(x.b),ph:dest(x.t)?x.t:null,dst:x.t,at:'data-apgoto="plano"',k:'🗓️ Férias marcadas',sub:'Férias marcadas'}))]
   .filter(x=>x.a&&x.b&&!isNaN(x.a)&&x.a.getFullYear()===Y).map(x=>Object.assign(x,{s:{a:x.a,b:x.b},past:x.b<t0,dias:Math.round((x.b-x.a)/864e5)+1}));
  const rows=planRows(),P2=PEOPLE().map(p=>({n:p.nome,used:rows.filter(r=>counts(r,p.id)).reduce((t,r)=>t+r.s.vac,0),b:budOf(p.id)}));
- const itT=it.concat(tr).sort((a,b)=>a.s.a-b.s.a),fu=itT.filter(x=>!x.past),pa=itT.filter(x=>x.past),fuP=fu.filter(x=>!x.tr),fuT=fu.length-fuP.length,nPl=fu.filter(x=>x.pl).length,nx=rows.find(r=>r.s.a>=t0),dd=nx?Math.round((nx.s.a-t0)/864e5):0;
+ const itT=it.concat(tr,evV).sort((a,b)=>a.s.a-b.s.a),fu=itT.filter(x=>!x.past),pa=itT.filter(x=>x.past),fuP=fu.filter(x=>!x.tr&&!x.ev&&!x.sp),fuT=fu.filter(x=>x.tr).length,nPl=fu.filter(x=>x.pl).length,nx=rows.find(r=>r.s.a>=t0),dd=nx?Math.round((nx.s.a-t0)/864e5):0;
  const lugar=calName(),hr=new Date().getHours(),eu=(PEOPLE().find(q=>q.id===me)||(NP()===1?PEOPLE()[0]:null)),nome=eu&&eu.nome&&eu.nome!=='Eu'?eu.nome:'',sau=(hr<5?'Boa noite':hr<12?'Bom dia':hr<19?'Boa tarde':'Boa noite')+(nome?', '+esc(nome):'')+' 👋';
  let h=`<header class="anh"><p class="angr">${sau}</p><h1 class="anhy"><span class="any">${Y}</span><span class="anc">Pontes e viagens saindo de ${esc(lugar)}</span></h1>
  <p class="ans"><b>${fuP.length} ${fuP.length===1?'ponte':'pontes'}</b> pela frente, <b>${nPl} com destino</b>${fuT?`, e <b>${fuT} ${fuT===1?'viagem':'viagens'}</b> fora das pontes`:''}. ${P2.map(p=>`${NP()>1?esc(p.n)+': ':''}${p.used} de ${p.b} dias de férias no plano`).join(' · ')}.</p>
- <div class="anr"><div class="anrm" aria-hidden="true">${MES.map(m=>`<span>${m}</span>`).join('')}</div><div class="anrt">${it.map(x=>`<button type="button" class="anrs${x.pl?' pl':''}${x.w.rec?' rc':''}${x.past?' ps':''}" style="left:${pc(x.s.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.s.b+864e5))-pc(x.s.a)).toFixed(2)}%" data-apgo="${x.w.id}" aria-label="${esc(x.w.n)}, ${fmt(x.s.a)}"></button>`).join('')}${tr.map(x=>`<button type="button" class="anrs pl tr${x.past?' ps':''}" style="left:${pc(x.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.b+864e5))-pc(x.a)).toFixed(2)}%" data-apgo="${x.key}" aria-label="${esc(x.n)}, ${fmt(x.a)}"></button>`).join('')}${t0>=yA&&t0<yB?`<i class="anrn" style="left:${pc(t0).toFixed(2)}%"></i>`:''}</div>
+ <div class="anr"><div class="anrm" aria-hidden="true">${MES.map(m=>`<span>${m}</span>`).join('')}</div><div class="anrt">${it.filter(x=>!x.sp).map(x=>`<button type="button" class="anrs${x.pl?' pl':''}${x.w.rec?' rc':''}${x.past?' ps':''}" style="left:${pc(x.s.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.s.b+864e5))-pc(x.s.a)).toFixed(2)}%" data-apgo="${x.w.id}" aria-label="${esc(x.w.n)}, ${fmt(x.s.a)}"></button>`).join('')}${tr.map(x=>`<button type="button" class="anrs pl tr${x.past?' ps':''}" style="left:${pc(x.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.b+864e5))-pc(x.a)).toFixed(2)}%" data-apgo="${x.key}" aria-label="${esc(x.n)}, ${fmt(x.a)}"></button>`).join('')}${t0>=yA&&t0<yB?`<i class="anrn" style="left:${pc(t0).toFixed(2)}%"></i>`:''}</div>
  <p class="anrl"><span><i class="pl"></i>com destino</span><span><i></i>ponte livre</span><span><i class="rc"></i>data especial</span>${t0>=yA&&t0<yB?'<span><i class="nw"></i>hoje</span>':''}</p></div></header>`;
  if(nx)h+=`<div class="cdn anx"><div class="cdm"><span class="cdk">Próxima viagem</span><b>${esc(nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d))}</b><span>${fmt(nx.s.a)} → ${fmt(nx.s.b)}${nx.ex==null?' · '+esc(nx.w.n):''}</span></div><div class="cdc">${dd===0?'<b class="cdd">Hoje</b><span>bora!</span>':dd===1?'<b class="cdd">Amanhã</b><span>bora!</span>':`<b class="cdd">${dd}</b><span>dias</span>`}</div></div>`;
  const trow=x=>`<article class="apr pl trv${x.past?' ps':''}" id="ap-${x.key}" ${x.at} tabindex="0" role="button" aria-label="${esc(x.n)}: abrir a viagem">
@@ -3777,15 +3839,22 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;let
   <p class="apk"><span>🧳 ${apDias(x.dias)}</span></p></div>
   <div class="apx"><div class="apdst"${x.ph?` data-ph="${esc(x.ph)}"`:''}><span>${x.k}</span><b>${esc(x.dst)}</b></div></div>
  </article>`;
- const row=x=>{if(x.tr)return trow(x);const sg=!x.pl&&!x.past?apRank(x.w,x.v).out.slice(0,3):[];
+ const erow=x=>`<article class="apr sp ev" id="ap-${x.key}" data-apd="${esc(x.d)}" tabindex="0" role="button" aria-label="${esc(x.t)}: ver ${esc(x.d)}">
+  <div class="apd"><b>${x.a.getDate()}</b><span>${MES[x.a.getMonth()]}</span></div>
+  <div class="apm"><h3>${esc(x.t)}</h3><p class="apv">${esc(x.d)} · ${fmt(x.a)}${x.dias>1?' → '+fmt(x.b):''}${x.b.getFullYear()>Y?' de '+(Y+1):''}</p>
+  <p class="apwhy">${esc(x.why)}</p>
+  <div class="apact"><button type="button" class="apmk" data-evvg="${x.ka}|${x.kb}">Montar viagem</button><button type="button" class="aprx" data-recx="${x.key}">Tirar</button></div></div>
+  <div class="apx"><div class="apdst apidea" data-ph="${esc(x.d)}"><span>✨ A ideia</span><b>${esc(x.d)}</b></div></div>
+ </article>`;
+ const row=x=>{if(x.tr)return trow(x);if(x.ev)return erow(x);const sg=!x.pl&&!x.past?apRank(x.w,x.v).out.slice(0,3):[];
   return`<article class="apr${x.pl?' pl':''}${x.past?' ps':''}${x.w.rec?' rc':''}${x.sp?' sp':''}" id="ap-${x.w.id}" data-apw="${x.w.id}" tabindex="0" role="button" aria-label="${esc(x.w.n)}: abrir a ponte">
   <div class="apd"><b>${x.s.a.getDate()}</b><span>${MES[x.s.a.getMonth()]}</span></div>
   <div class="apm"><h3>${esc(x.w.n)}</h3><p class="apv">${esc(x.v[0])} · ${fmt(x.s.a)} → ${fmt(x.s.b)}</p>
-  <p class="apk"><span>🏖️ ${x.s.off} dias livres</span><span class="k2">${x.s.vac?'🗓️ '+apDias(x.s.vac)+' de férias':'🎉 sem gastar férias'}</span>${x.cs.length?'<span class="k3">⚠️ choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">✨ ${esc(x.rec.t)}</span>`:''}</p>${x.sp&&!x.past?`<button type="button" class="aprx" data-recx="${x.w.id}">Não curti, tirar</button>`:''}</div>
+  <p class="apk"><span>🏖️ ${x.s.off} dias livres</span><span class="k2">${x.s.vac?'🗓️ '+apDias(x.s.vac)+' de férias':'🎉 sem gastar férias'}</span>${x.cs.length?'<span class="k3">⚠️ choca com datas ocupadas</span>':''}${x.rec?`<span class="k4">✨ ${esc(x.rec.t)}</span>`:''}</p>${x.sp&&!x.past?`<div class="apact"><button type="button" class="aprx" data-recx="${x.w.id}">Tirar</button></div>`:''}</div>
   <div class="apx">${x.pl?`<div class="apdst" data-ph="${esc(x.pl.d)}"><span>✈️ No plano</span><b>${esc(vgChain(x.pl)||x.pl.d)}</b></div>`:x.past?'':x.sp&&x.rec&&x.rec.d&&dest(x.rec.d)?`<div class="apdst apidea" style="--i:${sgi++}" data-ph="${esc(x.rec.d)}"><span>✨ A ideia</span><b>${esc(x.rec.d)}</b></div>`:`<div class="apsg" style="--i:${sgi++}"><span>🧭 Melhores destinos agora</span>${sg.map(o=>`<b><span class="apn"><i class="apth" data-ph="${esc(D[o.i][0])}"></i>${esc(D[o.i][0])}</span><em>${nf(o.sc)}</em></b>`).join('')}</div>`}</div>
  </article>`};
- const nSp=fu.filter(x=>x.sp).length,nSg=fu.filter(x=>!x.pl&&!x.tr).length-nSp,sgT=[nSp?`${nSp} ${nSp===1?'data especial':'datas especiais'}`:'',nSg?`ideias de destino para ${nSg===1?'1 ponte':nSg+' pontes'}`:''].filter(Boolean).join(' e ');
- if(nSg||nSp||nRx)h+=`<div class="ansg"><button type="button" class="ansgb" data-ansg aria-pressed="${ANSG}">${ANSG?'🎯 Só as pontes':'✨ Surpreenda'}</button><span data-o="${esc(sgT?sgT[0].toUpperCase()+sgT.slice(1):'')}">${ANSG?'Voltar para a visão focada':esc(sgT?sgT[0].toUpperCase()+sgT.slice(1):'')}</span>${nRx?`<button type="button" class="anrx" data-recback>${nRx===1?'1 data especial tirada':nRx+' datas especiais tiradas'} · mostrar de novo</button>`:''}</div>`;
+ const nSp=fu.filter(x=>x.sp).length,nSg=fu.filter(x=>!x.pl&&!x.tr&&!x.sp).length,sgT=[nSp?`${nSp} ${nSp===1?'data que vale a viagem':'datas que valem a viagem'}`:'',nSg?`ideias de destino para ${nSg===1?'1 ponte':nSg+' pontes'}`:''].filter(Boolean).join(' e ');
+ if(nSg||nSp||nRx)h+=`<div class="ansg"><button type="button" class="ansgb" data-ansg aria-pressed="${ANSG}">${ANSG?'🎯 Só as pontes':'✨ Surpreenda'}</button><span data-o="${esc(sgT?sgT[0].toUpperCase()+sgT.slice(1):'')}">${ANSG?'Voltar para a visão focada':esc(sgT?sgT[0].toUpperCase()+sgT.slice(1):'')}</span>${nRx?`<button type="button" class="anrx" data-recback>${nPool?`${nRx} ${nRx===1?'tirada':'tiradas'} · trazer de volta`:'Acabaram as ideias · trazer de volta as tiradas'}</button>`:''}</div>`;
  h+=`<section class="anl${ANSG?' sg':''}" aria-label="Pontes do ano">`;let lm=-1;
  fu.forEach(x=>{const m=x.s.a.getMonth();if(m!==lm){const soSp=fu.every(y=>y.s.a.getMonth()!==m||y.sp);h+=`<h2 class="anm${soSp?' sp':''}">${x.s.a.toLocaleDateString('pt-BR',{month:'long'})}</h2>`;lm=m}h+=row(x)});
  if(!fu.length)h+=`<p class="ane">As pontes de ${Y} já passaram. Troquem o ano lá em cima para planejar o próximo.</p>`;
@@ -3808,7 +3877,10 @@ function fillPonte(){const w=win(st.w),k=vi(w),v=w.v[k],s=stats(v),pl=st.plan[w.
 document.addEventListener('click',e=>{const T=e.target;
  const gt=T.closest('[data-apgoto]');if(gt){go(gt.dataset.apgoto);return}
  const rx=T.closest('[data-recx]');if(rx){e.stopPropagation();const id=rx.dataset.recx,w=WIN.find(x=>x.id===id),r=rx.closest('.apr');st.recx=[...new Set([...(Array.isArray(st.recx)?st.recx:[]),id])];
-  const fim=()=>{save();renderAno();toast(`Tiramos ${esc(w?w.n:'a data')} da lista`)};if(r&&!matchMedia('(prefers-reduced-motion: reduce)').matches){r.classList.add('sai');setTimeout(fim,380)}else fim();return}
+  const fim=()=>{save();renderAno();// a ideia que entrou no lugar chega com animação
+   const novo=[...document.querySelectorAll('#ano .apr.sp')].find(a=>!PREV.includes(a.id.slice(3)));if(novo){novo.classList.add('novo');novo.scrollIntoView({block:'nearest',behavior:'smooth'})}};const PREV=[...document.querySelectorAll('#ano .apr.sp')].map(a=>a.id.slice(3));if(r&&!matchMedia('(prefers-reduced-motion: reduce)').matches){r.classList.add('sai');setTimeout(fim,380)}else fim();return}
+ const ev=T.closest('[data-evvg]');if(ev){e.stopPropagation();const [a,b]=ev.dataset.evvg.split('|');vgNew({q:{modo:'datas',a,b}});return}
+ const ed=T.closest('.apr.ev[data-apd]');if(ed&&!T.closest('button')){openDest(ed.dataset.apd);return}
  if(T.closest('[data-recback]')){st.recx=[];ANSG=true;save();renderAno();return}
  const sb=T.closest('[data-ansg]');if(sb){ANSG=!ANSG;const l=document.querySelector('#ano .anl');if(l){l.classList.remove('sg','sgin');if(ANSG){void l.offsetWidth;l.classList.add('sg','sgin')}}
   sb.setAttribute('aria-pressed',ANSG);sb.textContent=ANSG?'🎯 Só as pontes':'✨ Surpreenda';const t=sb.nextElementSibling;if(t)t.textContent=ANSG?'Voltar para a visão focada':t.dataset.o||'';
