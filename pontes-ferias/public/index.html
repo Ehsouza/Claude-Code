@@ -4482,8 +4482,8 @@ function dmFocus(c){const el=[...document.querySelectorAll('#dmap [data-c]')].fi
  svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);svg.addEventListener('pointerleave',()=>{$('#dmtip').hidden=true});
  svg.addEventListener('click',e=>{if(moved){moved=0;return}
   // toque perto de uma bolinha conta como toque nela (dedo é maior que a bolinha)
-  let near=null,bd=e.target.matches&&e.target.matches('path[data-c]')?9:24;svg.querySelectorAll('circle[data-c],circle[data-pz]').forEach(c=>{if(c.style.display==='none')return;const b=c.getBoundingClientRect(),d=Math.hypot(b.left+b.width/2-e.clientX,b.top+b.height/2-e.clientY);if(d<bd){bd=d;near=c}});
-  if(DXS){DXS=0;dxSheetFim()}const T=near||e.target,pz=T.closest('[data-pz]');if(pz){DSELZ=pz.dataset.pz;DSEL=null;dPopRender(e);return}const c=T.closest('[data-c]');if(c){DSEL=c.dataset.c;DSELZ=null;dPopRender(e);return}dPopClose()});
+  const under=document.elementsFromPoint(e.clientX,e.clientY).find(x=>x.matches&&x.matches('path[data-c]')&&svg.contains(x));let near=null,bd=under?9:24;svg.querySelectorAll('circle[data-c],circle[data-pz]').forEach(c=>{if(c.style.display==='none')return;const b=c.getBoundingClientRect(),d=Math.hypot(b.left+b.width/2-e.clientX,b.top+b.height/2-e.clientY);if(d<bd){bd=d;near=c}});
+  if(DXS){DXS=0;dxSheetFim()}const T=near||under||e.target,pz=T.closest('[data-pz]');if(pz){DSELZ=pz.dataset.pz;DSEL=null;dPopRender(e);return}const c=T.closest('[data-c]');if(c){DSEL=c.dataset.c;DSELZ=null;dPopRender(e);return}dPopClose()});
  svg.addEventListener('dblclick',e=>{e.preventDefault();dmZoom(2,e.clientX,e.clientY)});
 }
 function mapFs(on){const m=$('#dmw .mapbox');on=on==null?!m.classList.contains('mfs'):on;m.classList.toggle('mfs',on);document.body.classList.toggle('nosc',on);const b=$('#zfs');b.textContent=on?'✕':'⛶';b.setAttribute('aria-label',on?'Sair da tela cheia':'Tela cheia');
@@ -4708,12 +4708,12 @@ function dxVbSet(v){const svg=dxQ('svg'),a=(sz(svg).w||360)/(sz(svg).h||500);let
  DX.vb=[x,y,w,h];svg.setAttribute('viewBox',DX.vb.join(' '));dxEsc()}
 function dxPt(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return[0,0];const q=new DOMPoint(cx,cy).matrixTransform(m.inverse());return[q.x,q.y]}
 function dxZoom(f,cx,cy){const[px,py]=dxPt(cx,cy),v=DX.vb;dxVbSet([px-(px-v[0])*f,py-(py-v[1])*f,v[2]*f,v[3]*f])}
-function dxToca(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return;let pin=null,bd=24*24;
+function dxToca(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return;const noPais=document.elementsFromPoint(cx,cy).some(x=>x.matches&&x.matches('#dhx .dxc path[data-c]'));let pin=null,bd=(noPais?11:24)**2;
  dxQQ('.dxpin[data-dxzid]').forEach(c=>{const q=new DOMPoint(+c.getAttribute('cx'),+c.getAttribute('cy')).matrixTransform(m),d=(q.x-cx)**2+(q.y-cy)**2;if(d<bd){bd=d;pin=c}});
  DX.run++;dxQ('.dxveh').textContent='';
  if(pin){DXC=null;DSELZ=pin.dataset.dxzid;DSEL=null;DXS=1;dPopRender();const z=st.trips.find(x=>x.id===DSELZ),q=z&&tCoord(z);if(q)dxCam([DX.O,{lat:q[0],lon:q[1]}],600);return}
- const el=document.elementFromPoint(cx,cy),p=el&&el.closest&&el.closest('#dhx .dxc path[data-c]');
- let st_=null,sd=22*22;dxQQ('.dxwant').forEach(t=>{const q=new DOMPoint(+t.dataset.x,+t.dataset.y).matrixTransform(m),d=(q.x-cx)**2+(q.y-cy)**2;if(d<sd){sd=d;st_=t}});if(st_){dxPais(st_.dataset.c);return}
+ const p=document.elementsFromPoint(cx,cy).find(x=>x.matches&&x.matches('#dhx .dxc path[data-c]'));
+ let st_=null,sd=(p?11:22)**2;dxQQ('.dxwant').forEach(t=>{const q=new DOMPoint(+t.dataset.x,+t.dataset.y).matrixTransform(m),d=(q.x-cx)**2+(q.y-cy)**2;if(d<sd){sd=d;st_=t}});if(st_){dxPais(st_.dataset.c);return}
  if(p){dxPais(p.dataset.c);return}
  if(DXS)dPopClose()}
 (()=>{const box=document.getElementById('dhx');if(!box)return;const svg=box.querySelector('svg'),P_=new Map();let g=null;
@@ -5499,8 +5499,9 @@ async function exDestVai(i){exVaiMapa();exPaisFim();const d=D[i];if(!d)return;co
 function exPais(cx,cy){const el=document.elementFromPoint(cx,cy),p=el&&el.closest&&el.closest('#exh .exct path[data-c]');if(!p){if(EX.pais){exQ('.exmini').hidden=true;exPaisFim()}return}
  const c=p.dataset.c;exPaisFim();EX.pais=c;p.classList.add('sel');EX.run++;exPaisCard(c);
  const k=CTN.get(c),b=p.getBBox();if(k&&k[3]!=null){const r=Math.min(14,Math.max(3,Math.sqrt(b.width*b.height)/9));EX.cam++;exCam([{lat:k[3]+r*.6,lon:k[4]-r},{lat:k[3]-r*.6,lon:k[4]+r}],600)}}
-function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').getScreenCTM();if(!m)return-1;let best=-1,bd=(EX.vb[2]>420?14:22)**2;
- (EX.xy||[]).forEach(([x,y],i)=>{const q=new DOMPoint(x,y).matrixTransform(m),dx=q.x-cx,dy=q.y-cy,dd=dx*dx+dy*dy;if(dd<bd){bd=dd;best=i}});return best}
+// toque dentro de um país: só um ponto bem perto do dedo ganha do país; no mar (ilhas pequenas) a área é maior
+function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').getScreenCTM();if(!m)return-1;const noPais=document.elementsFromPoint(cx,cy).some(x=>x.matches&&x.matches('#exh .exct path[data-c]'));const vis=new Set(exQQ('.expid [data-i]').map(c=>+c.dataset.i));let best=-1,bd=(noPais?8:EX.vb[2]>420?14:22)**2;
+ (EX.xy||[]).forEach(([x,y],i)=>{const q=new DOMPoint(x,y).matrixTransform(m),dx=q.x-cx,dy=q.y-cy,dd=dx*dx+dy*dy;if(noPais&&!vis.has(i)&&dd>16)return;if(dd<bd){bd=dd;best=i}});return best}
 (()=>{const svg=document.querySelector('#exh svg');if(!svg)return;const P=new Map();let g=null;
  svg.addEventListener('pointerdown',e=>{svg.setPointerCapture(e.pointerId);P.set(e.pointerId,[e.clientX,e.clientY]);EX.cam++;
   g={t:performance.now(),x:e.clientX,y:e.clientY,mv:0,d:P.size===2?Math.hypot(...[...P.values()].reduce((a,b)=>[a[0]-b[0],a[1]-b[1]])):0}});
