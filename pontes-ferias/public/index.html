@@ -5085,8 +5085,9 @@ function vgList(){const t0=new Date();t0.setHours(0,0,0,0);const all=vgAll(),mg=
 // abrir um item: no grupo aberto vai direto; de outro grupo, abre o grupo e depois o item
 var PEND=null;
 function vgQual(){VG=null;$('#vgds').innerHTML=`<div class="vghd"><b class="vgqt">Para qual grupo é essa viagem?</b><button type="button" class="vgx" data-vgclose aria-label="Fechar">✕</button></div><div class="vgqual">${GROUPS.map(g=>`<button type="button" data-vgqg="${esc(g.id)}"><b>${esc(g.nome||'Grupo')}</b><small>${esc(g.id===GID?'aberto agora':(g.pes||[]).join(', ')||'grupo')}</small></button>`).join('')}</div>`;const d=$('#vgd');if(!d.open)d.showModal()}
-document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgqg],#vgds [data-vgclose]');if(!t||VG)return;const d=$('#vgd');d.close();const g=t.dataset.vgqg;if(g==null)return;
- if(g===GID){vgNew(null);return}const G=GROUPS.find(x=>x.id===g);PEND={k:'vgnew'};toast('Abrindo '+esc(G?G.nome:'o grupo')+'…');FB.open(g)});
+document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgqg],#vgds [data-vgclose]');if(!t||VG)return;const d=$('#vgd'),g=t.dataset.vgqg;
+ if(g===GID){vgNew(null);return}// mesmo grupo: troca o conteúdo sem fechar (fechar e reabrir zerava a viagem pelo evento close atrasado)
+ d.close();if(g==null)return;const G=GROUPS.find(x=>x.id===g);PEND={k:'vgnew'};toast('Abrindo '+esc(G?G.nome:'o grupo')+'…');FB.open(g)});
 function vgItGo(x){if(!x)return;if(x.fora&&FB&&x.g){PEND=x;toast('Abrindo '+esc(x.gn)+'…');FB.open(x.g);return}
  if(x.k==='ponte'){const[y,w]=String(x.ref).split('|');if(+y!==Y)setYear(+y);if(!WIN.some(z=>z.id===w)){toast('Essa ponte é do calendário de feriados de Barcelona. Para vê-la no Ano, escolham Barcelona em Feriados.');go('feriados');return}openPonte(w);return}
  if(x.k==='viagem'){VGC=x.ref;VGALT=null;VGADD=false;VGCAND=null;if(CURT!=='viagens')go('viagens');vgTab();scrollTo(0,0);return}
@@ -5184,7 +5185,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-vgopen],[d
  if(ds.vgbd){const[a,b]=ds.vgbd.split('|');vgMut(v=>{v.q.flex={meses:v.q.meses,dias:v.q.dias};v.q.modo='datas';v.q.a=a;v.q.b=b});return}
 });
 vgTab();
-document.getElementById('vgd').addEventListener('close',()=>{VG=null});
+document.getElementById('vgd').addEventListener('close',e=>{if(!e.target.open)VG=null});
 document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList.contains('vgdd')){const v=vgGet(VGC);if(v)v.ddOpen=e.target.open}},true);
 
 // ===== contas e grupos (Firestore, só quando servido pelo Firebase Hosting) =====
