@@ -1420,7 +1420,7 @@ html.trab,html.trab body{overflow:hidden}
 .tsheet .tsr{justify-content:flex-start!important;text-align:left}
 /* Explorar compacto: topo em 2 linhas, ponte numa folha, ✨ e 🌍 na lateral */
 .exh .exres{display:flex;align-items:baseline;gap:6px;font:inherit;font-size:.84rem;border:1px solid var(--bd);cursor:pointer;text-align:left;max-width:100%}
-.exh .exres b{white-space:nowrap;flex-shrink:0}.exh .exres span{color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.exh .exres i{font-style:normal;color:var(--mut)}
+.exh .exres b{white-space:nowrap;flex-shrink:0}.exh .exres span{color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.exh .exres i{font-style:normal;color:var(--mut);flex-shrink:0;margin-left:auto;padding-left:2px}
 .exctl{top:104px;bottom:auto!important;right:8px;left:auto;flex-direction:column!important;flex-wrap:nowrap!important;align-items:center;gap:8px}
 .exctl button{width:52px;height:52px;padding:0;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
 .exctl button i{font-style:normal;font-size:20px;line-height:1}.exctl button span{font-size:.62rem;font-weight:600}
@@ -5607,7 +5607,7 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
  if(key===EX.key)return;EX.key=key;EX.mode=0;box.classList.remove('monta');exQ('svg').classList.remove('ov','foco');EX.at=-1;const id=++EX.run;
  let out=[],all=[];try{all=withO(wOrig(w),()=>rank(w,v).out.map(o=>({o,d:D[o.i],h:D[o.i][4]})));out=all.slice(0,10)}catch(e){}EX.it=out;EX.rk=new Map(all.map(x=>[x.o.i,x]));exMundo(0,1);
  const mh=st.fh?+st.fh:(w.mh||maxH(s.off)),R1=Math.max(300,(mh-.7)*780);
- exQ('.exres').innerHTML=`<b>🌉 ${esc(w.n)} · ${s.off} dias</b> <span>${esc(fmt(s.a))} → ${esc(fmt(s.b))} · ${+st.fh>=30?'qualquer distância':'até ~'+hrs(mh)+' h'}</span><i>▾</i>`;EX.mh=mh;EX.auto=w.mh||maxH(s.off);EX.off=s.off;exRaioBt();
+ exQ('.exres').innerHTML=`<b>🌉 ${esc(w.n)} · ${s.off} dias</b> <span>${(()=>{const m=d=>d.toLocaleDateString('pt-BR',{month:'short'}).replace('.','');return s.a.getMonth()===s.b.getMonth()?s.a.getDate()+'–'+s.b.getDate()+' '+m(s.b):s.a.getDate()+' '+m(s.a)+' – '+s.b.getDate()+' '+m(s.b)})()}</span><i>▾</i>`;EX.mh=mh;EX.auto=w.mh||maxH(s.off);EX.off=s.off;exRaioBt();
  // pontos: todos os destinos; os de dentro do alcance em azul, as 10 ideias em coral
  if(!EX.xy){EX.xy=D.map(d=>EXP([d[3],d[2]]));exQ('.expts').innerHTML='<path class="expb"/><path class="expb in"/><g class="expid"></g>'}
  const ids=new Set(out.map(x=>x.o.i));EX.in=new Set();D.forEach((d,i)=>{if(exKm([O.lat,O.lon],[d[2],d[3]])<=R1)EX.in.add(i)});
@@ -5638,10 +5638,10 @@ async function exMonta(i,xo){const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=xo|
  const r=exQ('.exrota');r.hidden=false;const on=inPlanQ(w.id,k,x.d[0]);if(EX.guia)exGuia(3);
  r.innerHTML=`<span class="exk">🧳 Montar · ${s.off} dias · ${esc(w.n)}</span><h3>${esc(stops.map(p=>p.nome).join(', ').replace(/, ([^,]*)$/,' e $1'))}</h3><div class="extrs"></div>
   <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exp="${esc(x.d[0])}">${on?'✓ No plano':'Pôr no plano'}</button><button type="button" class="exmt" data-exajusta>Ajustar paradas e noites</button></div><button type="button" class="exvolta" data-exvolta>← Outras ideias</button>`;
- exLimpa(O);let H=0;for(let j=0;j<seq.length-1;j++){if(id!==EX.run)return;const a=seq[j],b=seq[j+1],hp=exHop(a,b);if(hp.m==='voo'&&(j===0||j===seq.length-2&&stops.length===1))hp.h=x.h;const ult=j===seq.length-2;if(j===0)await exCam([a,b],600);else if(j===1)await exCam(stops,800,exMw(stops));if(id!==EX.run)return;// ida: mostra o voo; depois a câmera entra no país e fica nas paradas (a volta não puxa a câmera para fora)
+ exLimpa(O);let H=0;for(let j=0;j<seq.length-1;j++){if(id!==EX.run)return;const a=seq[j],b=seq[j+1],hp=exHop(a,b);if(hp.m==='voo'&&(j===0||j===seq.length-2&&stops.length===1))hp.h=x.h;const ult=j===seq.length-2;const cw=sz(exQ('svg')).w||390;let vc=null;if(j===0)await exCam([a,b],600);else if(!ult)await exCam([a,b],800,Math.max(14,cw*.035));else{if(stops.length===1){await exCam([a],800,Math.max(18,cw*.045));await new Promise(r=>setTimeout(r,450))}if(id!==EX.run)return;vc=exCam([a,b],1500)}if(id!==EX.run)return;// perto nas paradas para ver o caminho; na volta a câmera abre junto com o avião// ida: mostra o voo; depois a câmera entra no país e fica nas paradas (a volta não puxa a câmera para fora)
   r.querySelector('.extrs').insertAdjacentHTML('beforeend',`<div class="extrr"><span>${hp.ic}</span>${esc(a.nome)} → ${esc(b.nome)}<small>${hp.m} · ${hrs(hp.h)} h</small></div>`+(j<stops.length?`<div class="extrr st"><span>●</span>${esc(b.nome)} · ${nt[j]} ${nt[j]===1?'noite':'noites'}</div>`:''));
-  await exAnda(exSeg(a,b,hp),hp.ic,ult&&j>0?500:Math.min(1600,650+hp.km/3),id);if(id!==EX.run)return;H+=hp.h;if(j<stops.length){exDot(b,'expin');exLab(b,b.nome,nt[j]+(nt[j]===1?' noite':' noites'));if(navigator.vibrate)navigator.vibrate(8)}}
- exQ('svg').classList.add('ov');await exCam(stops,900,exMw(stops));if(EX.guia&&id===EX.run)exGuia(4)}
+  await exAnda(exSeg(a,b,hp),hp.ic,ult&&j>0?1500:Math.min(1600,650+hp.km/3),id);if(vc)await vc;if(id!==EX.run)return;H+=hp.h;if(j<stops.length){exDot(b,'expin');exLab(b,b.nome,nt[j]+(nt[j]===1?' noite':' noites'));if(navigator.vibrate)navigator.vibrate(8)}}
+ exQ('svg').classList.add('ov');await exCam([O,...stops],900,exMw(stops));if(EX.guia&&id===EX.run)exGuia(4)}
 // o onboarding passa por aqui: alcance, ideias, montar e pôr no plano, com um balão que conta a história
 function exGuia(n,o,sem){const box=document.getElementById('exh'),g=exQ('.exguia');EX.guia=n;if(o)EX.gx=o;const x=EX.gx||{};
  box.classList.add('guia');box.classList.toggle('g1',n===1);g.hidden=false;
