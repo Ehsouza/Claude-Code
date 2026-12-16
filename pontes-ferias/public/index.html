@@ -1214,7 +1214,7 @@ html.trab,html.trab body{overflow:hidden}
 .trlogo{font-size:clamp(64px,19vw,104px);font-weight:600;letter-spacing:-.05em;line-height:.9;display:flex;align-items:center;gap:.12em}
 .trlogo b{width:.2em;height:.2em;border-radius:50%;background:#ff8a5c;display:inline-block;animation:trpulsa 2.4s ease-in-out infinite}
 @keyframes trpulsa{50%{transform:scale(1.35)}}
-.trsw{position:relative;margin-top:30px}
+.trsw{position:relative;margin-top:54px}
 .trsem{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
 .trdia{aspect-ratio:.78;border-radius:12px;background:rgb(255 255 255 / .14);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;font-weight:500;transform:translateY(14px);opacity:0;transition:all .5s cubic-bezier(.2,.9,.3,1.3);min-width:0}
 .trdia em{font-style:normal;font-size:20px;font-weight:600}.trdia s{text-decoration:none;font-size:17px;height:20px}
@@ -1224,7 +1224,7 @@ html.trab,html.trab body{overflow:hidden}
 .trarco{position:absolute;left:0;top:-34px;width:100%;height:30px;pointer-events:none;overflow:visible}
 .trarco path{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 1.1s ease}
 .trarco.vis path{stroke-dashoffset:0}
-.trarco text{font-size:13px;font-weight:600;fill:currentColor;opacity:0;transition:opacity .4s .9s}.trarco.vis text{opacity:1}
+.trarcl{position:absolute;top:-62px;transform:translateX(-50%);font-size:14px;font-weight:600;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .4s .9s}.trarcl.vis{opacity:1}
 .trbusca{height:56px;border-radius:16px;border:1.5px solid var(--bd);background:var(--pan);padding:0 18px;font:inherit;font-size:18px;color:var(--ink);width:100%;outline:none}
 .trbusca:focus{border-color:var(--acc)}
 .trmapa{position:relative;border-radius:18px;background:light-dark(rgb(0 0 0/.04),rgb(255 255 255/.05));padding:6px;margin:0 -4px}
@@ -2117,7 +2117,7 @@ html.trab,html.trab body{overflow:hidden}
    <div class="trmid">
     <div class="trlogo"><b></b>Bora?</div>
     <h1 class="trh1">Mais folga com<br>menos férias.</h1>
-    <div class="trsw"><svg class="trarco" id="trarco0" viewBox="0 0 700 30" preserveAspectRatio="none" aria-hidden="true"><path/><text y="8" text-anchor="middle"></text></svg><div class="trsem" id="trsem0"></div></div>
+    <div class="trsw"><svg class="trarco" id="trarco0" viewBox="0 0 700 30" preserveAspectRatio="none" aria-hidden="true"><path/></svg><div class="trsem" id="trsem0"></div></div>
     <p class="trsub">Feriado + fim de semana + 1 dia de férias. O Bora? acha essas pontes no seu ano e ajuda a decidir para onde ir.</p>
    </div>
    <div class="trpe"><button type="button" class="trcta trcl" data-trgo="1">Começar</button></div>
@@ -2135,7 +2135,7 @@ html.trab,html.trab body{overflow:hidden}
    <div class="trmid">
     <span class="trkick">O truque da ponte</span>
     <h2 class="trh2" id="trt2"></h2>
-    <div class="trsw"><svg class="trarco" id="trarco2" viewBox="0 0 700 30" preserveAspectRatio="none" aria-hidden="true"><path/><text y="8" text-anchor="middle"></text></svg><div class="trsem" id="trsem2"></div></div>
+    <div class="trsw"><svg class="trarco" id="trarco2" viewBox="0 0 700 30" preserveAspectRatio="none" aria-hidden="true"><path/></svg><div class="trsem" id="trsem2"></div></div>
     <div class="trleg"><span><i class="trlfer" style="background:#111113"></i>feriado</span><span><i class="trlfds" style="background:rgb(255 255 255 / .45)"></i>fim de semana</span><span><i style="background:#fff"></i>dia de férias</span></div>
     <div class="trconta" id="trconta"><big id="trcn">0</big><span id="trct"></span></div>
     <p class="trnota" id="trcal"></p>
@@ -5931,8 +5931,8 @@ function trRevela(el,dias,arco,txt,t0){const ts=[...el.children];ts.forEach((t,k
  trLater(()=>ts.forEach(t=>{if(t.dataset.t==='fer'){t.classList.add('fer');t.querySelector('s').textContent='🎉'}}),t1+450);
  trLater(()=>ts.forEach(t=>{if(t.dataset.t==='vac'){t.classList.add('vac');t.querySelector('s').textContent='🗓️'}}),t1+950);
  const n=dias.length,i0=dias.findIndex(d=>d.p),i1=n-1-[...dias].reverse().findIndex(d=>d.p),W=700/n,xa=i0*W+8,xb=(i1+1)*W-8,xm=(xa+xb)/2;
- arco.querySelector('path').setAttribute('d',`M ${xa} 28 Q ${xm} -18 ${xb} 28`);const tx=arco.querySelector('text');tx.setAttribute('x',xm);tx.textContent=txt;
- arco.classList.remove('vis');trLater(()=>arco.classList.add('vis'),t1+1400);return t1+1400}
+ arco.querySelector('path').setAttribute('d',`M ${xa} 28 Q ${xm} -18 ${xb} 28`);let tx=arco.parentElement.querySelector('.trarcl');if(!tx){tx=document.createElement('span');tx.className='trarcl';tx.setAttribute('aria-hidden','true');arco.after(tx)}tx.style.left=(xm/7)+'%';tx.textContent=txt;tx.hidden=!txt;
+ arco.classList.remove('vis');tx.classList.remove('vis');trLater(()=>{arco.classList.add('vis');tx.classList.add('vis')},t1+1400);return t1+1400}
 function trConta(el,n,ms){const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/ms);el.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 // 0 · abertura: uma semana de exemplo vira ponte
 function trP0(){const b=new Date(2027,5,7),tp=['x','x','x','fer','vac','fds','fds'];const dias=tp.map((t,i)=>({d:new Date(+b+i*864e5),t,p:t!=='x'}));
