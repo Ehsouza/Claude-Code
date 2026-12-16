@@ -193,7 +193,7 @@ dialog.gd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .ad{font-size:12px;color:var(--mut);line-height:1.35}
 .ap{height:4px;border-radius:2px;background:var(--bd);overflow:hidden;margin-top:6px}
 .ap i{display:block;height:100%;background:var(--acc)}
-.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,30px);opacity:0;transition:.35s;z-index:100;display:flex;gap:12px;align-items:center;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast{width:max-content;max-width:min(92vw,440px);box-sizing:border-box;position:fixed;left:50%;bottom:90px;transform:translate(-50%,30px);opacity:0;transition:.35s;z-index:100;display:flex;gap:12px;align-items:center;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .toast.in{transform:translate(-50%,0);opacity:1}
 .toast .ae{font-size:30px}
 .toast small{display:block;font-size:12px;opacity:.7}
@@ -978,7 +978,9 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .vgdd ol{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}.vgdd ol>li{border-left:3px solid var(--tint);padding-left:10px}.vgdd small{color:var(--mut)}
 .vgdd ul{margin:4px 0 0;padding-left:18px;font-size:14px;color:var(--mut)}
 .vglk{color:var(--acc)}
-.vgpl{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 14px}.vgpl small{color:var(--mut)}
+.vgpl{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 14px;position:sticky;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:5;padding:10px 12px;border:1px solid var(--bd);border-radius:18px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 24px rgba(0,0,0,.12)}.vgpl small{color:var(--mut);flex:1 1 160px}.vgpl small b{color:var(--ink)}
+@media (max-width:759px){.vgpl{bottom:calc(72px + env(safe-area-inset-bottom,0px))}}
+body:has([data-tab=viagens]:not([hidden]) #vgr .vgpl) .toast{bottom:calc(150px + env(safe-area-inset-bottom,0px))}
 
 @media(max-width:600px){dialog.vgd{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;margin:0}.vgsh{flex-wrap:wrap}.vgnt{margin-left:42px}.vgcta{margin:10px 0 0}}
 /* ---- Redesign "mar i sol" (layer on top of the rules above) ---- */
@@ -1283,6 +1285,13 @@ html.trab,html.trab body{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.tour *{transition-duration:.01s!important;animation:none!important}}
 /* Explorar em tela cheia: mapa com alcance, pontes flutuando, carrossel de ideias e a rota (redesign) */
 .exh{position:relative;height:var(--exH,calc(100svh - 150px));min-height:440px;overflow:hidden;background:var(--ocean);isolation:isolate}
+.exh.lst{height:auto!important;min-height:0;overflow:visible;background:none;z-index:6}
+.exh.lst .exmap,.exh.lst .exbaixo,.exh.lst .exctl,.exh.lst .exmini,.exh.lst .extip,.exh.lst .exrota,.exh.lst .exguia,.exh.lst .exbusca{display:none!important}
+.exh.lst+.mapband{padding-top:8px}
+.exh.lst .extopo{position:relative;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-bottom:8px}.exh.lst .extopo .exbar{margin-right:0}.exh.lst .exflt{margin-right:-12px}
+@media (min-width:760px){.exh.lst .expsheet{left:max(5vw,16px)}}
+@media (max-width:759px){.exh.lst .expsheet{position:fixed;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom,0px));max-height:72vh;z-index:45}}
+[data-tab=destinos] .mapband #vibes,[data-tab=destinos] .mapband .dsel:has(#dfh),[data-tab=destinos] .mapband .dsel:has(#dfp),[data-tab=destinos] .mapband #dmapt,[data-tab=destinos] .mapband #mbtn{display:none!important}
 .exmap{position:absolute;inset:0}
 .exmap svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .exland{fill:var(--land);stroke:var(--brd);stroke-width:.3}
@@ -5299,7 +5308,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-exajusta]')){e.
 function vgFinish(){const q=VG.q;const dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean));
  // o que foi tocado no passo 4 vai para st.known; o que veio pré-marcado do diário também
  let v=VG.id&&vgGet(VG.id);v=v?JSON.parse(JSON.stringify(v)):{id:tid(),stops:[]};v.q=JSON.parse(JSON.stringify(q));v.skip=[];v.skipC=[];
- if(!VG.id)v.stops=[];vgGen(v);if(!v.nomeU)v.nome=vgName(v);vgSave(v);VG=null;$('#vgd').close();VGC=v.id;VGALT=null;VGADD=false;go('viagens');vgTab();setTimeout(()=>{const c=$('#vgr .vgtop');if(c)c.scrollIntoView({block:'start'})},60);toast('Viagem montada. Toque nas respostas embaixo da capa para mudar.')}
+ if(!VG.id)v.stops=[];vgGen(v);if(!v.nomeU)v.nome=vgName(v);vgSave(v);VG=null;$('#vgd').close();VGC=v.id;VGALT=null;VGADD=false;go('viagens');vgTab();setTimeout(()=>{const c=$('#vgr .vgtop');if(c)c.scrollIntoView({block:'start'})},60);toast('Viagem pronta ✓ Para mudar, toque nas respostas da capa.')}
 document.addEventListener('click',e=>{const ob=e.target.closest('#vgo');if(ob&&VG){oPick(ob,VG.q.orig||st.orig||'BCN',v=>{VG.q.orig=v;st.vgOrig=v;save();vgW()});return}});
 function vgWk(){const b=$('#vgds .vgbd'),y=b?b.scrollTop:0;vgW();const b2=$('#vgds .vgbd');if(b2)b2.scrollTop=y}// repinta sem pular para o topo
 document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgcd],#vgds [data-vgsh],#vgds [data-vgcm]');if(!t||!VG)return;const q=VG.q,ds=t.dataset;
@@ -5428,7 +5437,7 @@ function vgShow(v){VGO=vgOrig(v.q);const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMe
  <div class="vgadd"><button type="button" class="vgb2" data-vgadd aria-expanded="${VGADD}">+ Adicionar parada</button>${ins?`<div class="vgalt">${ins.length?ins.map(a=>`<button type="button" data-vgins="${a.p}|${esc(a.o.n)}"><b>${esc(a.o.n)}</b><small>${esc(a.o.d[1])} · ${nf(a.o.sc)} · ${a.add>.4?'+'+vgHt(a.add):'no caminho'}</small></button>`).join(''):'<p class="vgh">Nada mais nos países escolhidos.</p>'}</div>`:''}</div>
  <div class="vgsum"><div><b>${N}</b>dias</div><div><b>${esc(nt)}</b>noites${nt!==N-1&&q.modo==='datas'?` <i class="vgw">(${nt>N-1?'passa':'sobram'} ${Math.abs(nt-(N-1))})</i>`:''}</div><div><b>${v.stops.length}</b>${v.stops.length===1?'lugar':'lugares'}</div><div><b>${vgHt(th)}</b>entre paradas</div><div><b>~€${pr}</b>voos por pessoa</div></div>
  ${S.length?(()=>{const dd=vgDias(v);return`<details class="vgdd"${v.ddOpen?' open':''}><summary>Dia a dia · ${dd.length} dias</summary><ol>${dd.map(x=>`<li><b>${esc(x.t)}</b> <small>${esc(x.p)}</small><ul>${x.it.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></li>`).join('')}</ol><p class="vgh">Montado com o "o que fazer" e o "o que comer" do guia de cada lugar.</p></details>`})():''}
- ${(()=>{if(!S.length)return'';const pn=vgPonte(q);if(!pn)return q.modo==='datas'?'<p class="vgh">Essas datas não caem em nenhuma ponte do calendário de '+Y+'.</p>':'<p class="vgh">Escolham uma das melhores datas acima para poder pôr no plano.</p>';const p=st.plan[pn.w.id],on=p&&p.vg===v.id;return`<div class="vgpl"><button type="button" class="${on?'vgb2':'vgb1'}" data-vgplan="${pn.w.id}|${pn.j}">${on?'✓ No plano de ':'📅 Pôr no plano: '}${esc(pn.w.n)}</button>${p&&!on?`<small>Hoje o plano dessa ponte é ${esc(p.d)}; vai ser trocado.</small>`:''}</div>`})()}
+ ${(()=>{if(!S.length)return'';const pn=vgPonte(q);if(!pn)return q.modo==='datas'?'<p class="vgh">Essas datas não caem em nenhuma ponte do calendário de '+Y+'.</p>':'<p class="vgh">Escolham uma das melhores datas acima para poder pôr no plano.</p>';const p=st.plan[pn.w.id],on=p&&p.vg===v.id;return`<div class="vgpl"><button type="button" class="${on?'vgb2':'vgb1'}" data-vgplan="${pn.w.id}|${pn.j}">${on?'✓ No plano de ':'📅 Pôr no plano: '}${esc(pn.w.n)}</button>${p&&!on?`<small>⚠️ Hoje o plano dessa ponte é <b>${esc(vgChain(p)||p.d)}</b>: vai ser trocado por esta viagem.</small>`:''}</div>`})()}
  <div class="vgbtns"><button type="button" class="vgb1" data-vgredo>Refazer com outras opções</button>${q.surp?'<button type="button" class="vgb2" data-vgoc>Outro país</button>':''}<button type="button" class="vgb2" data-vgedit>Editar respostas</button><button type="button" class="vgb2 vgdel" data-vgdel>Apagar</button></div>
  <p class="vgh">${MEUID?'Salva automaticamente e sincronizada entre os celulares.':'Salva neste aparelho. Entre com sua conta para ver nos outros celulares.'} Os deslocamentos são estimados pela distância.</p>`}
 function vgPonte(q){if(q.modo!=='datas'||!q.a)return null;let best=null;WIN.forEach(w=>{if(w.free||w.id==='livre')return;w.v.forEach((v,j)=>{const a=v[1]>q.a?v[1]:q.a,b=v[2]<q.b?v[2]:q.b;if(a>b)return;const ov=(P(b)-P(a))/864e5+1,un=(Math.max(+P(v[2]),+P(q.b))-Math.min(+P(v[1]),+P(q.a)))/864e5+1,s=ov/un;if(!best||s>best.s)best={w,j,s}})});return best}
@@ -5616,9 +5625,11 @@ function exAltura(){const box=document.getElementById('exh');if(!box)return;cons
  let h=innerHeight-(tb?tb.getBoundingClientRect().height:0);const r=nav&&nav.getBoundingClientRect();if(r&&r.height&&r.top>innerHeight/2)h-=innerHeight-r.top;
  box.style.setProperty('--exH',Math.max(440,Math.round(h))+'px')}
 addEventListener('resize',()=>{if(CURT==='destinos')exAltura()});
+function exTopoUpd(){const w=dW(),s=stats(w.v[vi(w)]),mh=st.fh?+st.fh:(w.mh||maxH(s.off)),m=d=>d.toLocaleDateString('pt-BR',{month:'short'}).replace('.','');
+ exQ('.exres').innerHTML=`<b>🌉 ${esc(w.n)} · ${s.off} dias</b> <span>${s.a.getMonth()===s.b.getMonth()?s.a.getDate()+'–'+s.b.getDate()+' '+m(s.b):s.a.getDate()+' '+m(s.a)+' – '+s.b.getDate()+' '+m(s.b)}</span><i>▾</i>`;EX.mh=mh;EX.auto=w.mh||maxH(s.off);EX.off=s.off;exRaioBt()}
 function renderExh(){const box=document.getElementById('exh');if(!box)return;if(!window.d3){box.hidden=true;return}
  if(!renderExh.ini){renderExh.ini=1;if(EXM==='lista'&&!EX.guia){exModo('lista');return}document.querySelector('[data-tab=destinos] .mapband').hidden=true}
- if(EXM!=='mapa'&&!EX.guia)return;exAltura();
+ if(EXM!=='mapa'&&!EX.guia){try{exTopoUpd()}catch(e){}return}exAltura();
  if(!EXP){EXP=d3.geoNaturalEarth1().scale(175).translate([480,250]);EXG=d3.geoPath(EXP);exQ('.exland').setAttribute('d',MAP.land);exQ('.exct').innerHTML=CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}"></path>`).join('')}
  const w=dW(),k=vi(w),v=w.v[k],s=stats(v),O=exO(w),key=[Y,w.id,k,wOrig(w),st.vibe,st.fh,st.fp,cvCodes().join('+'),w.free?DFREE.a+DFREE.b:''].join('|');
  exQQ('[data-exp]').forEach(b=>{const on=inPlanQ(w.id,k,b.dataset.exp);b.classList.toggle('on',on);b.textContent=b.classList.contains('exic')?(on?'✓':'📌'):on?'✓ No plano':'Pôr no plano'});
@@ -5686,9 +5697,11 @@ window.exVolta=()=>{if(EX.mode)exVolta()};
 let EXM=LS.get('pontes_exmodo')==='lista'?'lista':'mapa',EXPOS=null;
 function exModo(m,q){const box=document.getElementById('exh'),band=document.querySelector('[data-tab=destinos] .mapband');if(!box||!band)return;EXM=m;LS.set('pontes_exmodo',m);
  const bar=document.getElementById('exbar'),dbr=document.getElementById('dbr'),dvar=document.getElementById('dvar'),wrap=band.querySelector('.wrap'),tool=band.querySelector('.dtool');
- if(m==='lista'){box.hidden=true;band.hidden=false;wrap.prepend(bar);try{drawMap()}catch(e){}wrap.insertBefore(dbr,tool);wrap.insertBefore(dvar,tool);exqFecha();
+ // Lista e Mapa usam a mesma barra (ponte, dias, distância, estilo, preço): na Lista o topo do mapa fica, sem o mapa
+ {const bd=box.querySelector('.expbody'),tp=box.querySelector('.extopo');if(bd){bd.appendChild(dbr);bd.appendChild(dvar)}if(tp&&bar.parentElement!==tp)tp.prepend(bar)}
+ if(m==='lista'){box.hidden=false;box.classList.add('lst');band.hidden=false;exFolha(0);try{exQ('.expsheet').hidden=true}catch(e){}try{drawMap()}catch(e){}exqFecha();try{exTopoUpd()}catch(e){}
   if(q!=null){const d=document.getElementById('dq');d.value=q;d.dispatchEvent(new Event('input',{bubbles:true}))}scrollTo(0,0);try{brCenter()}catch(e){}}
- else{const tp=box.querySelector('.extopo'),bd=box.querySelector('.expbody');tp.prepend(bar);bd.appendChild(dbr);bd.appendChild(dvar);box.hidden=false;band.hidden=true;scrollTo(0,0);EX.key='';renderExh()}
+ else{box.classList.remove('lst');box.hidden=false;band.hidden=true;scrollTo(0,0);EX.key='';renderExh()}
  bar.querySelectorAll('[data-exmodo]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.exmodo===m))}
 window.exModo=exModo;window.exModoAtual=()=>EXM;
 function exqFecha(){const r=document.getElementById('exqr');if(r){r.hidden=true;r.innerHTML=''}}
@@ -5734,7 +5747,7 @@ async function exToca(i){exQ('.exmini').className='exmini excd on';const w=dW(),
 const EXVI={tudo:'🌍',o:'🧭',p:'🏖️',c:'🏙️',n:'🌿',v:'❄️',k:'⛷️',m:'🤿'};
 function exRaioBt(){const g=exQ('.exflt');if(!g)return;const f=+st.fh,vb=VIBES.find(x=>x[0]===st.vibe)||VIBES[0],fp=+st.fp||0;
  const c=(k,on,t)=>`<button type="button" data-exf="${k}" class="${on?'on':''}" aria-haspopup="dialog">${t}<i>▾</i></button>`;
- g.innerHTML=c('raio',!!f,`✈️ ${f>=30?'qualquer distância':'até '+hrs(EX.mh)+' h'}`)+c('dias',0,`📅 ${EX.off} dias`)+c('estilo',st.vibe&&st.vibe!=='tudo',`${EXVI[vb[0]]||'✨'} ${esc(vb[1])}`)+c('preco',!!fp,`💶 ${fp?'até €'+fp:'qualquer preço'}`)}
+ g.innerHTML=c('raio',!!f,`✈️ ${f>=30?'qualquer distância':'até '+hrs(EX.mh)+' h'}`)+c('dias',0,`📅 ${EX.off} dias`)+c('estilo',st.vibe&&st.vibe!=='tudo',`${EXVI[vb[0]]||'✨'} ${esc(vb[1])}`)+c('preco',!!fp,`💶 ${fp?'até €'+fp:'qualquer preço'}`)+(NP()>1?'<button type="button" data-exmatch>💘 Match</button>':'')}
 function exFolha(kind,html){const r=exQ('.exraio');if(!kind){r.hidden=true;r.dataset.k='';return}
  if(r.dataset.k===kind&&!r.hidden){r.hidden=true;r.dataset.k='';return}
  const box=document.getElementById('exh').getBoundingClientRect(),b=exQ('.exflt').getBoundingClientRect();r.style.top=(b.bottom-box.top+6)/UIZ+'px';r.innerHTML=html;r.dataset.k=kind;r.hidden=false}
@@ -5747,7 +5760,7 @@ function exFiltro(k){if(k==='raio')return exRaio(exQ('.exraio').dataset.k!=='rai
  if(k==='preco')return exFolha('preco',`<b>💶 Quanto no voo?</b><small>Por pessoa, ida e volta, estimado.</small><div class="exgr">`+exOpts([['','qualquer'],['100','até €100'],['200','até €200'],['400','até €400'],['800','até €800']],st.fp||'','data-expv')+'</div>')}
 // a folha da ponte (datas) abre à esquerda, sob os filtros, no desktop; no celular segue subindo de baixo
 function exPonAbre(){const sh=exQ('.expsheet');sh.hidden=false;EX.calM=null;EX.pick=null;EX.qm=null;EX.fx=null;EX.qpScr=0;exCal();if(innerWidth>=760){const box=document.getElementById('exh').getBoundingClientRect(),b=exQ('.exflt').getBoundingClientRect(),top=b.bottom-box.top+8;
- sh.style.top=top/UIZ+'px';sh.style.maxHeight=Math.max(220,box.height-top-16)/UIZ+'px'}else{sh.style.top='';sh.style.maxHeight=''}try{brCenter()}catch(e){}}
+ sh.style.top=top/UIZ+'px';sh.style.maxHeight=Math.max(220,(document.getElementById('exh').classList.contains('lst')?innerHeight-b.bottom-24:box.height-top-16))/UIZ+'px'}else{sh.style.top='';sh.style.maxHeight=''}try{brCenter()}catch(e){}}
 // calendário da folha "Quando?": um mês por vez; pontes em faixa suave, o período escolhido em cor forte.
 // Tocar no calendário escolhe ida e volta (qualquer dia, até dentro de uma ponte); as pontes do mês ficam na lista logo abaixo.
 function exCal(){const sh=exQ('.expsheet');if(!sh)return;const fw=dW();if(!EX.qm)EX.qm=fw.flex?'flex':fw.free?'datas':'pontes';const q=EX.qm;
@@ -5786,7 +5799,7 @@ function exCalGrid(){const el=exQ('.excal');if(!el)return;const fw=dW(),sv=fw.fr
  ${pk?'':'<p class="calx mut calhint">Toque na ida e depois na volta. Os dias em faixa clara são pontes.</p>'}
  `;
  el.querySelector('.calg').onmouseover=e=>{if(!EX.pick)return;const b=e.target.closest('[data-cald]');if(!b)return;let a=EX.pick,z=b.dataset.cald;if(a>z)[a,z]=[z,a];el.querySelectorAll('[data-cald]').forEach(x=>{const k=x.dataset.cald;x.classList.toggle('prv',k>=a&&k<=z)})}}
-function exCalPonte(id){if(DFREE){DFREE.on=0;delete DFREE.flex;freeSave()}EX.pick=null;st.w=id;st.sel=null;DSHOW=24;save();render();exCal()}
+function exCalPonte(id){if(DFREE){DFREE.on=0;delete DFREE.flex;freeSave()}EX.pick=null;st.w=id;st.sel=null;DSHOW=24;save();render();exCal();try{exTopoUpd()}catch(e){}}
 function exCalDia(k){if(!EX.pick){EX.pick=k;return exCal()}
  exSetDatas(EX.pick,k)}
 function exRaioSet(v){st.fh=v;const d=$('#dfh');if(d)d.value=v;exFolha(0);save();render();try{renderExh()}catch(e){}}
@@ -5829,6 +5842,7 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
  const box=document.getElementById('exh');
  box.addEventListener('click',e=>{const t=e.target;let b;
   if((b=t.closest('[data-exf]'))){exPaisFim();return exFiltro(b.dataset.exf)}
+  if(t.closest('[data-exmatch]')){exFolha(0);return openMatch()}
   if((b=t.closest('[data-exrv]')))return exRaioSet(b.dataset.exrv);
   if((b=t.closest('[data-exvv]')))return exVibeSet(b.dataset.exvv);
   if((b=t.closest('[data-expv]')))return exPrecoSet(b.dataset.expv);
