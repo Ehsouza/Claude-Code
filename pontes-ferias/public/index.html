@@ -882,6 +882,8 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .vgcards button:disabled{opacity:.45}
 .vgct{margin:16px 0 8px;font-size:15px}.vgct small{color:var(--mut);font-weight:400}
 .vgck{display:flex;gap:8px;align-items:center;margin-top:18px;font-size:14px}
+.vgkq{width:100%;border:1px solid var(--bd);border-radius:12px;padding:10px 12px;min-height:44px;background:var(--bg);font-size:16px;margin:0 0 10px}
+.vgkt.vgkx{display:none}.vgkt[hidden]{display:none}.vgkf .vgkt.vgkx:not([hidden]){display:block}
 .vghr{display:flex;align-items:baseline;justify-content:space-between;gap:10px}.vghr .lnk{flex:none;font-size:14px;font-weight:600;color:var(--acc);background:none;border:0;padding:8px 0;min-height:40px}
 .vgpts .vgpt{flex:0 0 136px;height:120px}.vgpt .vgptx{padding:9px 10px}.vgpt .vgptx b{font-size:14px}
 .vgpts.vgptg{display:grid;grid-template-columns:repeat(2,1fr);overflow:visible;margin:0;padding:0}.vgpts.vgptg .vgpt{height:104px}
@@ -5104,13 +5106,13 @@ function vgW(){const q=VG.q,s=VG.step,body=[];VG.max=Math.max(VG.max||0,s);
   ${q.intent==='um'?'':(()=>{const kn=o=>Math.min(nights,8,Math.max(2,Math.round(nights/(o.p+.35)))),ks=Object.values(VG_RIT).map(kn);if(ks.every(x=>x===ks[0]))return`<p class="vgh vghx"><b>Ritmo</b> com ${N} dias cabem ${ks[0]} lugares, em qualquer ritmo</p>`;return`<p class="vgh vghx"><b>Ritmo</b> em ${N} dias</p><div class="vgrt">${Object.entries(VG_RIT).map(([k,o])=>{const n=kn(o);return`<button type="button" data-vgset="ritmo:${k}" aria-pressed="${q.ritmo===k}"><span class="vgrd" aria-hidden="true">${'<i></i>'.repeat(n)}</span><b>${o.n}</b><small>≈ ${n} lugares · ${o.t.replace(/ em cada lugar|, mais lugares/,'')}</small></button>`}).join('')}</div>`})()}`)}
  if(s===3){const K=vgKnown(),cs=q.surp?[]:q.paises,dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean)),kall=VG.kall||[];
   const L=D.filter(d=>ctry(d).some(c=>cs.includes(c)));
-  body.push(`<h3>Que lugares vocês já conhecem?</h3>${!L.length?'<p class="vgh">Como o país vai ser surpresa, marquem no resultado: cada parada tem "Já conheço".</p>':`<p class="vgh">Toquem onde já foram: o app evita repetir. Fica salvo para as próximas viagens.</p>${cs.map(c=>{const l=L.filter(d=>ctry(d).includes(c)),all=kall.includes(c),lv=all?l:l.slice(0,12);return`<h4 class="vgct">${flag(c)} ${esc(c)} <small>${l.length} lugares</small></h4><div class="vgkg">${lv.map(d=>vgPhCard('vgkt',`data-vgk="${esc(d[0])}" aria-pressed="${K.has(d[0])||dia.has(d[0])}"`,d[0],`<b>${esc(d[0])}</b><i>Já fomos</i>`)).join('')}</div>${l.length>12?`<button type="button" class="lnk vgmais" data-vgkall="${esc(c)}">${all?'Mostrar menos':'Ver todos os '+l.length}</button>`:''}`}).join('')}`}
+  body.push(`<h3>Que lugares vocês já conhecem?</h3>${!L.length?'<p class="vgh">Como o país vai ser surpresa, marquem no resultado: cada parada tem "Já conheço".</p>':`<p class="vgh">Toquem onde já foram: o app evita repetir. Fica salvo para as próximas viagens.</p>${cs.map(c=>{const l=L.filter(d=>ctry(d).includes(c)),all=kall.includes(c),kq=(VG.kq||{})[c]||'';return`<h4 class="vgct">${flag(c)} ${esc(c)} <small>${l.length} lugares</small></h4>${l.length>6?`<input type="search" class="vgkq" data-vgkq="${esc(c)}" value="${esc(kq)}" placeholder="🔎 Buscar cidade em ${esc(c)}" autocomplete="off" aria-label="Buscar lugar em ${esc(c)}">`:''}<div class="vgkg" data-vgkgc="${esc(c)}">${l.map((d,j)=>vgPhCard('vgkt'+(!all&&j>=12?' vgkx':''),`data-vgk="${esc(d[0])}" data-kn="${esc(norm(d[0]+' '+(ALIAS[d[0]]||'')))}" aria-pressed="${K.has(d[0])||dia.has(d[0])}"`,d[0],`<b>${esc(d[0])}</b><i>Já fomos</i>`)).join('')}</div><p class="vgh vgk0" hidden>Nada com esse nome em ${esc(c)}.</p>${l.length>12?`<button type="button" class="lnk vgmais" data-vgkall="${esc(c)}">${all?'Mostrar menos':'Ver todos os '+l.length}</button>`:''}`}).join('')}`}
   <label class="vgck"><input type="checkbox" id="vgik"${q.incKnown?' checked':''}> Pode sugerir lugares que já conhecemos</label>`)}
  const can=i=>i<=VG.max||[...Array(i).keys()].every(vgOkAt),now=s>=1&&s<3&&vgOkAt(0)&&vgOkAt(1);
  $('#vgds').innerHTML=`<div class="vghd"><div class="vgpr">${VG_STEPS.map((n,i)=>{const v=vgStepVal(i);return`<button type="button" data-vgstep="${i}" class="${i<s?'ok':i===s?'on':''}"${i===s?' aria-current="step"':''}${can(i)?'':' disabled'}><span>${n}</span><b>${v?esc(v):'&nbsp;'}</b></button>`}).join('')}</div><button type="button" class="vgx" data-vgclose aria-label="Fechar">✕</button></div>
  <div class="vgbd">${body.join('')}<p class="vger" id="vger" role="alert"></p></div>
  <div class="vgft"><button type="button" class="vgb2" data-vgprev ${s?'':'hidden'}>Voltar</button>${now?`<button type="button" class="vgnow" data-vgnow>${VG.id?'Refazer já':'Montar já'}</button>`:''}<button type="button" class="vgb1" data-vgnext>${s===3?(VG.id?'Refazer viagem':'Montar viagem'):'Próximo'}</button></div>`;
- document.querySelectorAll('#vgds .vgpim[data-ph]').forEach(el=>{const b=keep.get(el.dataset.ph);if(b){el.style.backgroundImage=b;el.dataset.phd=el.dataset.ph;el.closest('.noph')&&el.closest('.noph').classList.remove('noph')}});
+ document.querySelectorAll('#vgds .vgkq').forEach(i=>{if(i.value)vgKqApply(i)});document.querySelectorAll('#vgds .vgpim[data-ph]').forEach(el=>{const b=keep.get(el.dataset.ph);if(b){el.style.backgroundImage=b;el.dataset.phd=el.dataset.ph;el.closest('.noph')&&el.closest('.noph').classList.remove('noph')}});
  try{photoObs()}catch(e){}}
 // do Explorar: a ideia montada (paradas, noites e datas da ponte) vira uma viagem já pronta para ajustar
 function vgDeMonta(){const w=dW(),s=stats(w.v[vi(w)]),ps=(EX.stops||[]).filter(p=>vgD(p.nome));if(!ps.length){vgNew('ponte');return}
@@ -5160,6 +5162,11 @@ function vgPsDraw(){const i=$('#vgp'),box=$('#vgps');if(!i||!box||!VG)return;con
  box.hidden=false;i.setAttribute('aria-expanded','true')}
 function vgPsPick(c){if(!VG||!c)return;const q=VG.q;if(!q.paises.includes(c))q.paises.push(c);q.surp=false;vgWk();const g=$('#vgds .vgpg');if(g)g.scrollIntoView({block:'nearest',behavior:'smooth'})}
 document.addEventListener('input',e=>{if(VG&&e.target.id==='vgp')vgPsDraw()});
+// já foram: busca dentro de cada país (filtra os cartões, inclusive os que estavam escondidos no "Ver todos")
+function vgKqApply(inp){const c=inp.dataset.vgkq,n=norm(inp.value.trim()),g=inp.nextElementSibling;if(!g)return;(VG.kq=VG.kq||{})[c]=inp.value;let k=0;
+ g.classList.toggle('vgkf',!!n);g.querySelectorAll('.vgkt').forEach(t=>{const ok=!n||t.dataset.kn.includes(n);t.hidden=!ok;if(ok)k++});
+ const z=g.nextElementSibling,mb=z&&z.nextElementSibling;if(z)z.hidden=!(n&&!k);if(mb&&mb.matches('[data-vgkall]'))mb.hidden=!!n;try{photoObs()}catch(e){}}
+document.addEventListener('input',e=>{if(VG&&e.target.matches&&e.target.matches('.vgkq'))vgKqApply(e.target)});
 document.addEventListener('keydown',e=>{if(!VG||e.target.id!=='vgp')return;if(e.key==='Enter'){e.preventDefault();const b=$('#vgps [data-vgpq]');if(b)vgPsPick(b.dataset.vgpq)}else if(e.key==='Escape'&&!$('#vgps').hidden){e.preventDefault();e.stopPropagation();e.target.value='';vgPsDraw()}});
 document.addEventListener('pointerdown',e=>{const b=$('#vgps');if(b&&!b.hidden&&!e.target.closest('.vgpa'))b.hidden=true});
 
