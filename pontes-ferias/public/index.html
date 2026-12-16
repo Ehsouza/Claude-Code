@@ -516,6 +516,7 @@ dialog.tfd[open]{display:flex}dialog.tfd::backdrop{background:rgb(0 0 0/.5)}
 .dd[open]{animation:ddin .28s ease}
 @keyframes ddin{from{transform:translateX(40px);opacity:0}}
 .ddw::backdrop{background:rgb(0 0 0/.45)}
+.ddwant{font:inherit;font-size:.8rem;font-weight:600;margin:6px 0 2px;padding:5px 11px;border-radius:999px;border:1px solid var(--bd);background:transparent;color:var(--ink);cursor:pointer}.ddwant.on{background:color-mix(in srgb,var(--acc) 16%,transparent);border-color:var(--acc)}
 .dds{height:100%;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
 .ddgw{position:relative;flex:none;aspect-ratio:16/9;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 22%,var(--pan)),var(--pan))}
 .ddgw.noph{aspect-ratio:auto;height:64px}
@@ -1055,6 +1056,7 @@ a{text-underline-offset:3px}
 .anrm span{border-left:1px solid var(--bd);padding:0 0 6px 6px}
 .anrt{position:relative;height:46px;border-radius:12px;background:var(--pan)}
 .anrs{position:absolute;top:9px;bottom:9px;border:0;padding:0;border-radius:6px;background:var(--sub);cursor:pointer;min-width:7px;transition:transform .15s ease-out}
+.anrs::before{content:'';position:absolute;inset:-12px -3px}
 .anrs:hover,.anrs:focus-visible{transform:scaleY(1.25)}
 .anrs.pl{background:var(--acc)}.anrs.rc{background:var(--sun)}.anrs.rc.pl{background:var(--acc);box-shadow:inset 0 -4px 0 var(--sun)}.anrs.ps{opacity:.35}
 .anrn{position:absolute;top:-5px;bottom:-5px;width:2px;margin-left:-1px;background:var(--warn);border-radius:2px}
@@ -1474,6 +1476,7 @@ html.trab,html.trab body{overflow:hidden}
 .dxcd .exph{border:0}
 .dxcd .exph span{left:4px;bottom:4px}
 .dxcd.dxnx .exph span{background:var(--acc2)}
+.dxcd.dxnx .exph span{right:4px;text-align:center;white-space:nowrap;font-size:.66rem;padding:2px 4px}
 .dxcd .exbd{padding-right:0}
 .dxfl{display:flex;gap:4px;align-items:center;white-space:nowrap;overflow:hidden}
 .dxq{margin:2px 0 0;font-size:.8rem;font-style:italic;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -1506,7 +1509,7 @@ html.trab,html.trab body{overflow:hidden}
 .dhx .dxsheet.dpop{position:absolute!important;left:0!important;right:0;top:auto!important;bottom:0;width:auto;max-width:none;max-height:52%;margin:0;z-index:6;border-radius:22px 22px 0 0;border-bottom:0;box-shadow:0 -10px 30px rgba(0,0,0,.18);animation:exsobe .35s cubic-bezier(.3,.7,.2,1)}
 @media (min-width:760px){.dhx .dxsheet.dpop{left:auto!important;right:16px;bottom:16px;width:380px;border-radius:22px;border-bottom:1px solid var(--bd)}.dhx.ficha .dxctl{bottom:16px;right:410px}}
 
-.dxtt i{font-style:normal}
+.dxtt i{font-style:normal}.dxtt.dxtroca{cursor:pointer}
 [data-tab=grupos].dxon>.band.top h2{display:none}
 .dxwant.com{fill:var(--acc2)}
 .dxini{display:grid;place-items:center;font-size:2rem;font-weight:800;color:var(--forte);background:var(--pasA)!important}
@@ -1925,7 +1928,7 @@ html.trab,html.trab body{overflow:hidden}
 <div data-tab="destinos" hidden>
 <div class="exh" id="exh" aria-label="Ideias no mapa">
  <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="exland"/><g class="exct"></g><g class="exctn"></g><path class="exreach"/><g class="exrings"></g><g class="expts"></g><g class="exsegs"></g><g class="expins"></g><g class="exlabs"></g><text class="exveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
- <div class="extopo"><div class="exbar" id="exbar"><div class="exseg" role="group" aria-label="Ver como"><button type="button" data-exmodo="mapa" aria-pressed="true">🗺️ Mapa</button><button type="button" data-exmodo="lista" aria-pressed="false">📋 Lista</button></div><div class="exbusca"><input class="exq" id="exq" type="search" placeholder="Buscar destino ou país" aria-label="Buscar destino ou país" autocomplete="off" enterkeyhint="search"><div class="exqr" id="exqr" hidden></div></div></div><div class="exguia" hidden></div><button type="button" class="exres" data-expon aria-haspopup="dialog"></button><div class="exflt" role="group" aria-label="Filtros"></div></div>
+ <div class="extopo"><div class="exbar" id="exbar"><div class="exseg" role="group" aria-label="Ver como"><button type="button" data-exmodo="mapa" aria-pressed="true">🗺️ Mapa</button><button type="button" data-exmodo="lista" aria-pressed="false">📋 Lista</button></div><div class="exbusca"><input class="exq" id="exq" type="search" placeholder="Buscar destino" aria-label="Buscar destino ou país" autocomplete="off" enterkeyhint="search"><div class="exqr" id="exqr" hidden></div></div></div><div class="exguia" hidden></div><button type="button" class="exres" data-expon aria-haspopup="dialog"></button><div class="exflt" role="group" aria-label="Filtros"></div></div>
  <div class="exbaixo"><div class="extr" role="list"></div><div class="expt" aria-hidden="true"></div></div>
  <div class="expsheet" hidden role="dialog" aria-label="Escolher a ponte"><div class="exph2"><b>Quando?</b><button type="button" data-exponx>Pronto</button></div><div class="exqm" role="group" aria-label="Como escolher"><button type="button" data-exqm="pontes">🌉 Pontes</button><button type="button" data-exqm="datas">📅 Datas</button><button type="button" data-exqm="flex">🤸 Sou flexível</button></div><div class="exqp"></div><div class="exqd"></div><div class="excal"></div><div class="exqf"></div><div class="expbody"></div></div>
  <div class="exraio" hidden role="dialog" aria-label="Raio de busca"></div><div class="exctl"><button type="button" class="exsb" data-exsurp aria-label="Surpreenda-me"><i>✨</i><span>Surpresa</span></button><button type="button" class="exmb" aria-label="Ver o mundo"><i>🌍</i><span>Mundo</span></button><span class="exzm"><button type="button" data-exzoom="+" aria-label="Aproximar">＋</button><button type="button" data-exzoom="-" aria-label="Afastar">－</button></span></div>
@@ -4015,7 +4018,7 @@ function ddRender(){const n=DDN,d=dest(n),o=getE(n),g=GUIDE[n]||{},w=dW(),v=w.v[
  const mine=typeof me!=='undefined'&&me?(((st.mv||{})[me]||{})[Y+':'+st.w]||{})[n]:undefined;
  $('#dds').innerHTML=`<div class="ddgw"><div class="ddg" id="ddg"></div><button class="gx" data-ddx aria-label="Fechar">×</button><div class="ddn" id="ddn"></div><button class="ddar l" data-gp aria-label="Foto anterior" hidden>‹</button><button class="ddar r" data-gn aria-label="Próxima foto" hidden>›</button><button class="ddcapa" data-capa hidden>Usar como capa</button></div>
  <div class="ddb">
-  <header class="ddh"><div><h2 id="ddt">${esc(n)}</h2><p>${ctry(d).map(c=>`<span>${fl(c)}${esc(c)}</span>`).join('')}<span>${season(d,m)}</span></p><div class="dcx">${dPills(o,1)}</div></div><div class="ddsc2"><b>${nf(o.sc)}</b><span>nota para<br>${esc(w.n)}</span></div></header>
+  <header class="ddh"><div><h2 id="ddt">${esc(n)}</h2><p>${ctry(d).map(c=>`<span>${fl(c)}${esc(c)}</span>`).join('')}<span>${season(d,m)}</span></p>${(()=>{const c=ctry(d)[0],on=myWHas(c);return`<button type="button" class="ddwant${on?' on':''}" data-ddwant="${esc(c)}" aria-pressed="${on}">${on?'⭐ '+esc(pfix(c))+' nos desejos':'☆ Quero conhecer '+esc(pfix(c))}</button>`})()}<div class="dcx">${dPills(o,1)}</div></div><div class="ddsc2"><b>${nf(o.sc)}</b><span>nota para<br>${esc(w.n)}</span></div></header>
   <p class="ddab">${esc(g.sobre||d[8])}</p>
   <section class="ddnow"><h4>${w.free?'Nessas datas':'Nesta ponte'} · ${fmt(s.a)} → ${fmt(s.b)}</h4>
    <div class="ddk"><div><b>${o.hi}°</b><span>máxima em ${MES[m]}</span></div><div><b>${o.rn}</b><span>dias de chuva</span></div><div><b>${hrs(d[4])} h</b><span>${pr[0]||ORIGIN&&!ORIGIN.bcn&&d[4]>2?'de voo'+(oDirect(d)===true?', direto':oDirect(d)===false?', com escala':ORIGIN&&!ORIGIN.bcn?' (estimado)':''):'de carro'}</span></div><div><b>${s.off}</b><span>dias, ${s.vac} de férias</span></div></div>
@@ -4044,6 +4047,7 @@ function ddRender(){const n=DDN,d=dest(n),o=getE(n),g=GUIDE[n]||{},w=dW(),v=w.v[
 function ddVote(n,on){st.mv=st.mv||{};st.mv[me]=st.mv[me]||{};const k=Y+':'+st.w,cur=(st.mv[me][k]||{})[n];st.mv[me][k]=Object.assign({},st.mv[me][k],{[n]:on?1:cur===1?0:1});save();renderList();if(isMatch(n))toast(`<span class="ae">💘</span><div><small>Deu match!</small><b>Vocês dois querem ${esc(n)}</b></div>`)}
 $('#dd').addEventListener('click',e=>{if(e.target.id==='dd'){e.target.close();return}const b=e.target.closest('button');if(!b)return;const n=DDN;
  if(b.dataset.ddx!==undefined){$('#dd').close();return}
+ if(b.dataset.ddwant){togMyWant(b.dataset.ddwant);ddRender();return}
  if(b.dataset.gn!==undefined||b.dataset.gp!==undefined){const sg=$('#ddg');sg.scrollBy({left:(b.dataset.gn!==undefined?1:-1)*sg.clientWidth,behavior:'smooth'});return}
  if(b.dataset.ddadd!==undefined){togglePlan(st.w,vi(win(st.w)),n);ddRender();return}
  if(b.dataset.ddfree!==undefined){const v=dW().v[0],i=st.ex.findIndex(x=>x.t===n&&x.a===v[1]&&x.b===v[2]);if(i>=0)st.ex.splice(i,1);else st.ex.push({t:n,a:v[1],b:v[2],who:'dois'});save();render();ddRender();return}
@@ -4298,11 +4302,14 @@ function renderAno(){const box=document.getElementById('ano');if(!box)return;let
  const rows=planRows(),P2=PEOPLE().map(p=>({n:p.nome,used:rows.filter(r=>counts(r,p.id)).reduce((t,r)=>t+vacP(r.v,p.id),0),b:budOf(p.id)}));
  const itT=it.concat(tr,evV).sort((a,b)=>a.s.a-b.s.a),fu=itT.filter(x=>!x.past),pa=itT.filter(x=>x.past),fuP=fu.filter(x=>!x.tr&&!x.ev&&!x.sp),fuT=fu.filter(x=>x.tr).length,nPl=fu.filter(x=>x.pl).length,nx=rows.find(r=>r.s.a>=t0&&(r.ex==null||exGrupo(st.ex[r.ex]))),dd=nx?Math.round((nx.s.a-t0)/864e5):0;
  const lugar=calName(),hr=new Date().getHours(),eu=(PEOPLE().find(q=>q.id===me)||(NP()===1?PEOPLE()[0]:null)),nome=eu&&eu.nome&&eu.nome!=='Eu'?eu.nome:'',sau=(hr<5?'Boa noite':hr<12?'Bom dia':hr<19?'Boa tarde':'Boa noite')+(nome?', '+esc(nome):'')+' 👋';
- let h=`<header class="anh"><p class="angr">${sau}</p><h1 class="anhy"><span class="any">${Y}</span><span class="anc">${cvw()==='juntos'?'Pontes dos dois calendários: '+esc(calCodes().map(c=>calWho(c)+' em '+calName(c)).join(' · ')):'Pontes e viagens saindo de '+esc(lugar)}</span></h1>${cvSeg()}
+ let h=`<header class="anh"><p class="angr">${sau}</p><h1 class="anhy"><span class="any">${Y}</span><span class="anc">${cvw()==='juntos'?'Pontes dos dois calendários: '+esc(calCodes().map(c=>calWho(c)+' em '+calName(c)).join(' · ')):(()=>{let o='';try{o=origRec(curOrig()).nome||''}catch(e){}return o&&o!==lugar?'Feriados de '+esc(lugar)+' · saindo de '+esc(o):'Pontes e viagens saindo de '+esc(lugar)})()}</span></h1>${cvSeg()}
  <p class="ans"><b>${fuP.length} ${fuP.length===1?'ponte':'pontes'}</b> pela frente, <b>${nPl} com destino</b>${fuT?`, e <b>${fuT} ${fuT===1?'viagem':'viagens'}</b> fora das pontes`:''}. ${P2.map(p=>`${NP()>1?esc(p.n)+': ':''}${p.used} de ${p.b} dias de férias no plano`).join(' · ')}.</p>
  <div class="anr"><div class="anrm" aria-hidden="true">${MES.map(m=>`<span>${m}</span>`).join('')}</div><div class="anrt">${it.filter(x=>!x.sp).map(x=>`<button type="button" class="anrs${x.pl?' pl':''}${x.w.rec?' rc':''}${x.past?' ps':''}" style="left:${pc(x.s.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.s.b+864e5))-pc(x.s.a)).toFixed(2)}%" data-apgo="${x.w.id}" aria-label="${esc(x.w.n)}, ${fmt(x.s.a)}"></button>`).join('')}${tr.map(x=>`<button type="button" class="anrs pl tr${x.past?' ps':''}" style="left:${pc(x.a).toFixed(2)}%;width:${Math.max(1.2,pc(new Date(+x.b+864e5))-pc(x.a)).toFixed(2)}%" data-apgo="${x.key}" aria-label="${esc(x.n)}, ${fmt(x.a)}"></button>`).join('')}${t0>=yA&&t0<yB?`<i class="anrn" style="left:${pc(t0).toFixed(2)}%"></i>`:''}</div>
  <p class="anrl"><span><i class="pl"></i>com destino</span><span><i></i>ponte livre</span><span><i class="rc"></i>data especial</span>${t0>=yA&&t0<yB?'<span><i class="nw"></i>hoje</span>':''}</p></div></header>`;
- if(nx)h+=`<div class="cdn anx"><div class="cdm"><span class="cdk">Próxima viagem</span><b>${esc(nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d))}</b><span>${fmt(nx.s.a)} → ${fmt(nx.s.b)}${nx.ex==null?' · '+esc(nx.w.n):''}</span></div><div class="cdc">${dd===0?'<b class="cdd">Hoje</b><span>bora!</span>':dd===1?'<b class="cdd">Amanhã</b><span>bora!</span>':`<b class="cdd">${dd}</b><span>dias</span>`}</div></div>`;
+ // a próxima viagem vem da mesma lista de Viagens (pontes, férias e roteiros), para as duas telas concordarem
+ let vx=null;try{vx=vgAll().filter(x=>x.k!=='feita'&&x.a&&!isNaN(P(x.a))&&P(x.b)>=t0).sort((a,b)=>P(a.a)-P(b.a))[0]||null}catch(e){}
+ if(vx&&(!nx||P(vx.a)<=nx.s.a)){const da=Math.max(0,Math.round((P(vx.a)-t0)/864e5));h+=`<div class="cdn anx"><div class="cdm"><span class="cdk">Próxima viagem${vx.who?' · só '+esc(vx.who):''}</span><b>${esc(vx.t)}</b><span>${fmtR(P(vx.a),P(vx.b))}${vx.sub?' · '+esc(vx.sub):''}</span></div><div class="cdc">${da===0?'<b class="cdd">Hoje</b><span>bora!</span>':da===1?'<b class="cdd">Amanhã</b><span>bora!</span>':`<b class="cdd">${da}</b><span>dias</span>`}</div></div>`}
+ else if(nx)h+=`<div class="cdn anx"><div class="cdm"><span class="cdk">Próxima viagem</span><b>${esc(nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d))}</b><span>${fmt(nx.s.a)} → ${fmt(nx.s.b)}${nx.ex==null?' · '+esc(nx.w.n):''}</span></div><div class="cdc">${dd===0?'<b class="cdd">Hoje</b><span>bora!</span>':dd===1?'<b class="cdd">Amanhã</b><span>bora!</span>':`<b class="cdd">${dd}</b><span>dias</span>`}</div></div>`;
  const trow=x=>`<article class="apr pl trv${x.past?' ps':''}" id="ap-${x.key}" ${x.at} tabindex="0" role="button" aria-label="${esc(x.n)}: abrir a viagem">
   <div class="apd"><b>${x.a.getDate()}</b><span>${MES[x.a.getMonth()]}</span></div>
   <div class="apm"><h3>${esc(x.n)}</h3><p class="apv">${esc(x.sub)} · ${fmt(x.a)} → ${fmt(x.b)}${x.b.getFullYear()>Y?' de '+(Y+1):''}</p>
@@ -4859,7 +4866,7 @@ function renderDhx(force){const box=document.getElementById('dhx');if(!box)retur
  if((CURT!=='diario'&&CURT!=='grupos')||DX.play)return;const modo=CURT==='grupos'?'g':'eu',alvo=document.querySelector(`[data-tab=${CURT}]`);
  if(modo!==DX.modo||box.parentElement!==alvo){if(DXS)dPopClose();DX.modo=modo;DX.key='';const cap=modo==='g'&&alvo.querySelector('#gcapa');if(cap)cap.after(box);else alvo.prepend(box);box.classList.toggle('grupo',modo==='g')}desInit();dxAltura();if(modo==='g')try{grHome()}catch(e){console.error(e)}
  if(!DXP){DXP=d3.geoNaturalEarth1().scale(175).translate([480,250]);dxQ('.dxsea').setAttribute('d',MAP.sphere||'');dxQ('.dxc').innerHTML=CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}"></path>`).join('')}
- try{dxQ('.dxtt span').textContent=DX.modo==='g'?(GDOC&&GDOC.nome||(NP()>1?'Nosso grupo':'Seu grupo')):'Meu diário';dxQ('.dxtt i').textContent=DX.modo==='g'?'👥':'📔';dxQ('.dxmais').textContent=DX.modo==='g'?'↓ Grupos e convites':'↓ Viagens, notas e conquistas'}catch(e){}
+ try{dxQ('.dxtt span').textContent=DX.modo==='g'?(GDOC&&GDOC.nome||(NP()>1?'Nosso grupo':'Seu grupo')):NP()>1?'Diário de '+(dxMe().nome||'?')+' ⇄':'Meu diário';dxQ('.dxtt').classList.toggle('dxtroca',DX.modo!=='g'&&NP()>1);dxQ('.dxtt i').textContent=DX.modo==='g'?'👥':'📔';dxQ('.dxmais').textContent=DX.modo==='g'?'↓ Grupos e convites':'↓ Viagens, notas e conquistas'}catch(e){}
  const T=dxTrips(),nx=dxNext(),O=dxOrig();
  const key=JSON.stringify([DX.modo,dxMe().id,T.map(z=>[z.id,z.a,z.b,z.t,z.d,(z.c||[]).join(),avg(z),String(z.n||'').slice(0,90),z.who]),nx&&[nx.n,+nx.a],O.nome,PEOPLE().map(p=>[p.id,p.nome,mapOf(p).join()]),st.desejos||{},(st.want||[]).join(),document.documentElement.dataset.pal||'']);
  if(key===DX.key&&!force)return;const novo=key!==DX.key;DX.key=key;DX.O=O;
@@ -4965,6 +4972,7 @@ function dxToca(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return;const noPa
  const vaiA=i=>{const tr=dxQ('.dxtr'),c=tr.children[i];if(c)tr.scrollTo({left:c.offsetLeft-(tr.clientWidth-c.offsetWidth)/2,behavior:'smooth'});dxAtiva(i)};
  box.addEventListener('click',e=>{const t=e.target;
   if(t.closest('[data-dxplay]')){dxPlay();return}
+  if(t.closest('.dxtt.dxtroca')){const P_=PEOPLE(),i=P_.findIndex(p=>p.id===dxMe().id),nx=P_[(i+1)%P_.length];me=nx.id;try{localStorage.setItem('pontes_eu',me)}catch(x){}renderMe();renderDiary();renderDhx(true);toast(`<span class="ae">📔</span><div><small>Este aparelho agora é de</small><b>${esc(nx.nome)}</b></div>`);return}
   if(DX.play){dxFim();return}
   const z=t.closest('[data-dxz]');if(z){const id=z.dataset.dxz;DALL=true;dOpen.add(id);renderDiary();const el=document.querySelector(`#dlist [data-z="${CSS.escape(id)}"]`);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('dxfla');void el.offsetWidth;el.classList.add('dxfla');if(z.hasAttribute('data-dxnota')){const r=el.querySelector('.rt-me,.who-ask');if(r)setTimeout(()=>r.scrollIntoView({behavior:'smooth',block:'center'}),450)}}return}
   if(t.closest('[data-dxadd]')){tfOpen();return}
@@ -5286,7 +5294,7 @@ function vgW(){const q=VG.q,s=VG.step,body=[];VG.max=Math.max(VG.max||0,s);
 function vgDeMonta(){const w=dW(),s=stats(w.v[vi(w)]),ps=(EX.stops||[]).filter(p=>vgD(p.nome));if(!ps.length){vgNew('ponte');return}
  const nt=EX.nt||[],paises=[...new Set(ps.flatMap(p=>ctry(vgD(p.nome))))];
  const v={id:tid(),q:{modo:'datas',a:key(s.a),b:key(s.b),meses:[],dias:7,paises,surp:false,intent:ps.length>1?'varios':'um',obj:'tudo',ritmo:'medio',incKnown:false,orig:wOrig(w)},stops:ps.map((p,j)=>({n:p.nome,noites:Math.max(1,nt[j]||1)})),skip:[],skipC:[]};
- v.nome=ps.map(p=>p.nome).join(', ').replace(/, ([^,]*)$/,' e $1');vgSave(v);VGC=v.id;VGALT=null;VGADD=false;VGCAND=null;go('viagens');vgTab();scrollTo(0,0);toast('Viagem montada a partir da ideia. Troquem paradas e noites à vontade.')}
+ v.nome=nomesJ(ps.map(p=>p.nome));vgSave(v);VGC=v.id;VGALT=null;VGADD=false;VGCAND=null;go('viagens');vgTab();scrollTo(0,0);toast('Viagem montada a partir da ideia. Troquem paradas e noites à vontade.')}
 document.addEventListener('click',e=>{if(e.target.closest('[data-exajusta]')){e.preventDefault();vgDeMonta()}});
 function vgFinish(){const q=VG.q;const dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean));
  // o que foi tocado no passo 4 vai para st.known; o que veio pré-marcado do diário também
@@ -5381,7 +5389,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgqg
  if(g===GID){vgNew(null);return}// mesmo grupo: troca o conteúdo sem fechar (fechar e reabrir zerava a viagem pelo evento close atrasado)
  d.close();if(g==null)return;const G=GROUPS.find(x=>x.id===g);PEND={k:'vgnew'};toast('Abrindo '+esc(G?G.nome:'o grupo')+'…');FB.open(g)});
 function vgItGo(x){if(!x)return;if(x.fora&&FB&&x.g){PEND=x;toast('Abrindo '+esc(x.gn)+'…');FB.open(x.g);return}
- if(x.k==='ponte'){const[y,w]=String(x.ref).split('|');if(+y!==Y)setYear(+y);if(!WIN.some(z=>z.id===w)){toast('Essa ponte é do calendário de feriados de Barcelona. Para vê-la no Ano, escolham Barcelona em Feriados.');go('feriados');return}openPonte(w);return}
+ if(x.k==='ponte'){const[y,w]=String(x.ref).split('|');if(+y!==Y)setYear(+y);if(!WIN.some(z=>z.id===w)){toast('Essa ponte é do calendário de feriados de Barcelona. Para vê-la no Ano, escolham Barcelona em Feriados.');go('feriados');return}const pl=st.plan[w];if(pl&&pl.d&&dest(pl.d)){st.w=w;save();render();openDest(pl.d);return}openPonte(w);return}
  if(x.k==='viagem'){VGC=x.ref;VGALT=null;VGADD=false;VGCAND=null;if(CURT!=='viagens')go('viagens');vgTab();scrollTo(0,0);return}
  go(x.k==='feita'?'diario':'plano')}
 function pendRun(){const x=PEND;PEND=null;if(!x)return;setTimeout(()=>{try{if(x.k==='vgnew'){go('viagens');vgNew(x.pre||null)}else vgItGo(Object.assign({},x,{fora:0}))}catch(e){console.error(e)}},60)}
@@ -5426,6 +5434,8 @@ function vgShow(v){VGO=vgOrig(v.q);const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMe
 function vgPonte(q){if(q.modo!=='datas'||!q.a)return null;let best=null;WIN.forEach(w=>{if(w.free||w.id==='livre')return;w.v.forEach((v,j)=>{const a=v[1]>q.a?v[1]:q.a,b=v[2]<q.b?v[2]:q.b;if(a>b)return;const ov=(P(b)-P(a))/864e5+1,un=(Math.max(+P(v[2]),+P(q.b))-Math.min(+P(v[1]),+P(q.a)))/864e5+1,s=ov/un;if(!best||s>best.s)best={w,j,s}})});return best}
 // fotos da lista e do roteiro carregam ao aparecer na tela
 (()=>{const a=vgShow,b=vgList;vgShow=function(v){a(v);try{photoObs()}catch(e){}};vgList=function(){b();try{photoObs()}catch(e){}}})();
+// junta nomes com vírgulas e " e " no fim; se algum nome já tem " e " ("Zermatt e Cervinia"), fica só com vírgulas
+function nomesJ(a){return a.length<2?a.join(''):a.some(n=>/ e /.test(n))?a.join(', '):a.slice(0,-1).join(', ')+' e '+a[a.length-1]}
 function vgChain(p){const v=p&&p.vg&&vgGet(p.vg);return v&&v.stops.length>1?v.stops.map(s=>s.n).join(' → '):null}
 // roteiro (aba Roteiros) de uma viagem de várias paradas, nas datas da ponte do plano
 function vgTrip(w,pv,p){const v=vgGet(p.vg);VGO=vgOrig(v&&v.q);const S=v.stops.map(s=>vgD(s.n));if(S.some(x=>!x))return null;const wv=w.v[Math.min(pv,w.v.length-1)],s=stats(wv),a0=s.a;
@@ -5644,7 +5654,7 @@ async function exMonta(i,xo){const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=xo|
  EX.mode=1;EX.stops=stops;const box=document.getElementById('exh');box.classList.add('monta');exQ('svg').classList.remove('foco');const id=++EX.run;
  const tot=s.off-1,nt=stops.map((p,j)=>Math.floor(tot/stops.length)+(j<tot%stops.length?1:0)),seq=[O,...stops,O];EX.nt=nt;
  const r=exQ('.exrota');r.hidden=false;const on=inPlanQ(w.id,k,x.d[0]);if(EX.guia)exGuia(3);
- r.innerHTML=`<span class="exk">🧳 Montar · ${s.off} dias · ${esc(w.n)}</span><h3>${esc(stops.map(p=>p.nome).join(', ').replace(/, ([^,]*)$/,' e $1'))}</h3><div class="extrs"></div>
+ r.innerHTML=`<span class="exk">🧳 Montar · ${s.off} dias · ${esc(w.n)}</span><h3>${esc(nomesJ(stops.map(p=>p.nome)))}</h3><div class="extrs"></div>
   <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exp="${esc(x.d[0])}">${on?'✓ No plano':'Pôr no plano'}</button><button type="button" class="exmt" data-exajusta>Ajustar paradas e noites</button></div><button type="button" class="exvolta" data-exvolta>← Outras ideias</button>`;
  exLimpa(O);let H=0;for(let j=0;j<seq.length-1;j++){if(id!==EX.run)return;const a=seq[j],b=seq[j+1],hp=exHop(a,b);if(hp.m==='voo'&&(j===0||j===seq.length-2&&stops.length===1))hp.h=x.h;const ult=j===seq.length-2;const cw=sz(exQ('svg')).w||390;let vc=null;if(j===0)await exCam([a,b],600);else if(!ult)await exCam([a,b],800,Math.max(14,cw*.035));else{if(stops.length===1){await exCam([a],800,Math.max(18,cw*.045));await new Promise(r=>setTimeout(r,450))}if(id!==EX.run)return;vc=exCam([a,b],1500)}if(id!==EX.run)return;// perto nas paradas para ver o caminho; na volta a câmera abre junto com o avião// ida: mostra o voo; depois a câmera entra no país e fica nas paradas (a volta não puxa a câmera para fora)
   r.querySelector('.extrs').insertAdjacentHTML('beforeend',`<div class="extrr"><span>${hp.ic}</span>${esc(a.nome)} → ${esc(b.nome)}<small>${hp.m} · ${hrs(hp.h)} h</small></div>`+(j<stops.length?`<div class="extrr st"><span>●</span>${esc(b.nome)} · ${nt[j]} ${nt[j]===1?'noite':'noites'}</div>`:''));
