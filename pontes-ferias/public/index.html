@@ -2069,7 +2069,7 @@ html.trab,html.trab body{overflow:hidden}
   </details></div>
   <h3 class="rth">Passaporte</h3><p class="note" id="dpassn"></p>
   <div class="dpass" id="dpass"></div>
-  <h3 class="rth" id="dwanth">⭐ Queremos muito conhecer</h3><p class="note">Esses lugares sobem no ranking da aba Destinos e nunca ficam escondidos pelo filtro de já conhecidos. Também dá para marcar clicando no país no mapa.</p>
+  <h3 class="rth" id="dwanth">⭐ Queremos muito conhecer</h3><p class="note">Esses lugares sobem no ranking do Explorar e nunca ficam escondidos pelo filtro de já conhecidos. Também dá para marcar clicando no país no mapa.</p>
   <div class="dpass" id="dwant"></div>
   <form class="bf dwf" id="dwf"><input id="dwin" list="clist" placeholder="País ou ilha (ex.: Japão, Sardenha)" aria-label="País ou ilha que querem conhecer" autocomplete="off"><button type="submit" class="pri">⭐ Adicionar</button></form>
   <h3 class="rth">Conquistas</h3><p class="note" id="dachn"></p>
@@ -3917,13 +3917,14 @@ function ddRender(){const n=DDN,d=dest(n),o=getE(n),g=GUIDE[n]||{},w=dW(),v=w.v[
  <footer class="ddf">${w.free?(()=>{const sv=st.ex.some(x=>x.t===n&&x.a===v[1]&&x.b===v[2]);return`${sv?'<span class="inpl">✓ No plano</span><button class="tir" data-ddfree>tirar do plano</button>':'<button class="add" data-ddfree>Pôr no plano nessas datas</button>'}`})():`${inPlan?'<span class="inpl">✓ No plano</span><button class="tir" data-ddadd>tirar do plano</button>':'<button class="add" data-ddadd>'+(pl?'Trocar por '+esc(n):'Pôr no plano')+'</button>'}`}<button class="ddv ${mine===1?'on':''}" data-ddv title="Voto no match desta ponte">${mine===1?'💘 Quero!':'♡ Quero'}</button><button class="ddc" data-ddcmp aria-pressed="${CMP.includes(n)}">⇄ ${CMP.includes(n)?'Comparando':'Comparar'}</button></footer>`;
  if(GAL[n])fillGal(GAL[n]);else photoFor(n).then(u=>{const sg=$('#ddg');if(DDN===n&&u&&sg&&!sg.querySelector('.ddi')){sg.innerHTML='<div class="ddi"></div>';setPh(sg.firstChild,u,960)}});
  if(WX[n])fillWx(WX[n])}
+function ddVote(n,on){st.mv=st.mv||{};st.mv[me]=st.mv[me]||{};const k=Y+':'+st.w,cur=(st.mv[me][k]||{})[n];st.mv[me][k]=Object.assign({},st.mv[me][k],{[n]:on?1:cur===1?0:1});save();renderList();if(isMatch(n))toast(`<span class="ae">💘</span><div><small>Deu match!</small><b>Vocês dois querem ${esc(n)}</b></div>`)}
 $('#dd').addEventListener('click',e=>{if(e.target.id==='dd'){e.target.close();return}const b=e.target.closest('button');if(!b)return;const n=DDN;
  if(b.dataset.ddx!==undefined){$('#dd').close();return}
  if(b.dataset.gn!==undefined||b.dataset.gp!==undefined){const sg=$('#ddg');sg.scrollBy({left:(b.dataset.gn!==undefined?1:-1)*sg.clientWidth,behavior:'smooth'});return}
  if(b.dataset.ddadd!==undefined){togglePlan(st.w,vi(win(st.w)),n);ddRender();return}
  if(b.dataset.ddfree!==undefined){const v=dW().v[0],i=st.ex.findIndex(x=>x.t===n&&x.a===v[1]&&x.b===v[2]);if(i>=0)st.ex.splice(i,1);else st.ex.push({t:n,a:v[1],b:v[2],who:'dois'});save();render();ddRender();return}
  if(b.dataset.ddcmp!==undefined){toggleCmp(n);ddRender();return}
- if(b.dataset.ddv!==undefined){if(typeof me==='undefined'||!me){$('#dd').close();openMatch();return}st.mv=st.mv||{};st.mv[me]=st.mv[me]||{};const k=Y+':'+st.w,cur=(st.mv[me][k]||{})[n];st.mv[me][k]=Object.assign({},st.mv[me][k],{[n]:cur===1?0:1});save();renderList();ddRender();if(isMatch(n))toast(`<span class="ae">💘</span><div><small>Deu match!</small><b>Vocês dois querem ${esc(n)}</b></div>`);return}
+ if(b.dataset.ddv!==undefined){if(typeof me==='undefined'||!me){window.DDPEND=n;$('#dd').close();openMatch();toast(`<span class="ae">👋</span><div><small>Antes do voto</small><b>Diga quem é você: o ♡ em ${esc(n)} fica guardado</b></div>`);return}ddVote(n);ddRender();return}
  if(b.dataset.gow){st.w=b.dataset.gow;if(DFREE){DFREE.on=0;freeSave()}save();render();ddRender();$('#dds').scrollTop=0;return}});
 // comparar
 function toggleCmp(n){const i=CMP.indexOf(n);if(i>=0)CMP.splice(i,1);else{if(CMP.length>=3)CMP.shift();CMP.push(n)}renderList()}
@@ -4076,6 +4077,7 @@ function moreSheet(open){const sh=$('#tsheet'),b=$('.tmore');if(open===undefined
  const L=[['pontes','🗓️','Calendário das pontes'],['plano','📌','Plano e férias'],['roteiros','🗺️','Roteiros'],['feriados','🎉','Feriados']];
  sh.innerHTML=L.map(([t,i,n])=>`<a class="tsr" href="#${t}" data-go="${t}" data-sheet><span>${i}</span>${n}</a>`).join('')+`<a class="tsr" href="#" data-tour data-sheet><span>❓</span>Como funciona o Bora?</a>`;
  sh.hidden=false;b.setAttribute('aria-expanded','true')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#tsheet').hidden)moreSheet(false)});
 document.addEventListener('click',e=>{if(e.target.closest('.tmore')){moreSheet();return}if(!$('#tsheet').hidden&&(e.target.closest('[data-sheet]')||!e.target.closest('#tsheet')))moreSheet(false)});
 applyTabs();
 (()=>{const n=$('.tabs');if(!n)return;let tm=null,drag=null,sx=0,sy=0,eat=false,TMV=0;
@@ -4216,7 +4218,7 @@ function fillPonte(){const w=win(st.w),k=vi(w),v=w.v[k],s=stats(v),pl=st.plan[w.
  ${pl?`<div class="pnp"><span>No plano</span><b>${esc(vgChain(pl)||pl.d)}</b><button type="button" data-apd="${esc(pl.d)}">Ver destino</button><button type="button" data-aprm>Tirar do plano</button></div>`:''}
  <h3 class="pnh3">${pl?'Outras ideias para essas datas':'Melhores destinos para essas datas'}</h3>
  <div class="pnd">${top.map(o=>{const d=D[o.i],inp=inPlanQ(w.id,k,d[0]);return`<article class="pdt"><button type="button" class="pdph" data-ph="${esc(d[0])}" data-apd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}"><span class="pds">⭐ ${nf(o.sc)}</span></button><div class="pdb"><h4>${esc(d[0])}</h4><p>${esc(ctry(d).join(', '))}</p><p>${o.hi}° · ${hrs(d[4])} h de voo · €${o.pr}</p><button type="button" class="pdpl${inp?' on':''}" data-app="${esc(d[0])}" aria-pressed="${inp}">${inp?'✓ No plano':'Pôr no plano'}</button></div></article>`}).join('')}</div>
- <div class="pnf"><a href="#destinos" data-go="destinos" data-apclose>Ver todos os destinos</a><button type="button" data-vgnew="ponte">Montar viagem com várias paradas</button><a href="#pontes" data-go="pontes" data-apclose>Ver no calendário</a></div>`;
+ <div class="pnf"><a href="#destinos" data-go="destinos" data-apclose>Ver todos os destinos</a><button type="button" data-vgnew="ponte">Montar viagem</button><a href="#pontes" data-go="pontes" data-apclose>Ver no calendário</a></div>`;
  try{photoObs()}catch(e){}}
 document.addEventListener('click',e=>{const T=e.target;
  const gt=T.closest('[data-apgoto]');if(gt){go(gt.dataset.apgoto);return}
@@ -4717,7 +4719,7 @@ function dxCard(x,i,nz){const nos=NP()>1;
  if(x.k==='gt'){const G=x.G,m=pcorMap(),tod=[...G.all].filter(isC).length,alg=[...G.U].filter(c=>isC(c)&&!G.all.has(c)).length;
   return`<article class="excd dxcd dxgt" data-dxi="${i}"><div class="exph dxini dxgav" aria-hidden="true">${G.P_.slice(0,4).map(p=>`<i style="background:${pcVar(m[p.id])}">${esc((p.nome||'?').trim()[0]||'?').toUpperCase()}</i>`).join('')}</div><div class="exbd"><span class="exn">O grupo todo</span><b>Quem já foi aonde</b><small class="dxleg">${G.P_.map(p=>`<span>${pcBtn(p)}${esc(p.nome)}</span>`).join('')}<span><i class="pctd2"></i>todos</span>${G.P_.length>2?`<span><i class="pcmx" style="background:repeating-linear-gradient(45deg,${pcVar(m[G.P_[0].id])} 0 3px,${pcVar(m[G.P_[1].id])} 3px 6px)"></i>alguns</span>`:''}</small><small>${tod} ${tod===1?'país':'países'} onde todos já foram · ${alg} onde só ${G.P_.length>2?'alguns':'um'} foi</small><small class="dxdica">Toque na bolinha para trocar a cor</small></div></article>`}
  if(x.k==='nx'){const d=x.d;return`<article class="excd dxcd dxnx" data-dxi="${i}"><div class="exph${d?'':' noph'}"${d?` data-ph="${esc(d[0])}"`:''}><span>${dxEm(x.dd)}</span></div><div class="exbd"><span class="exn">✈️ Próximo capítulo</span><b>${esc(x.n)}</b><small>${esc(fmt(x.a))}${x.w?' · '+esc(x.w):''}</small><small>${x.dd>1?`Faltam ${x.dd} dias. Quando acabar, entra aqui sozinha.`:'Boa viagem! 🎒'}</small><div class="exbt"><button type="button" data-dxgo="viagens">Ver no plano</button></div></div></article>`}
- if(x.k==='zero')return`<article class="excd dxcd dxz0" data-dxi="${i}"><div class="exbd"><span class="exn">Capítulo 1</span><b>${nos?'O mapa de vocês começa aqui':'Seu mapa começa aqui'}</b><small>Cada viagem pinta um país no mapa. Registr${nos?'em':'e'} as que já fiz${nos?'eram':'eu'}, de qualquer ano, e veja a história ganhar forma.</small></div></article>`;
+ if(x.k==='zero'){const kn=[...dxKn(dxMe())].filter(isC).length;return`<article class="excd dxcd dxz0" data-dxi="${i}"><div class="exbd"><span class="exn">Capítulo 1</span><b>${kn?(kn===1?'1 país no mapa':kn+' países no mapa'):(nos?'O mapa de vocês começa aqui':'Seu mapa começa aqui')}</b><small>${kn?`Agora registr${nos?'em':'e'} uma viagem com datas: ela vira capítulo, com fotos e notas.`:`Cada viagem pinta um país no mapa. Registr${nos?'em':'e'} as que já f${nos?'izeram':'ez'}, de qualquer ano, ou marque só os países.`}</small><div class="exbt"><button type="button" class="exmt" data-dxadd>+ Registrar viagem</button><button type="button" class="exmt" data-dxmapa>${kn?'Marcar mais países':'Marcar países'}</button></div></div></article>`}
  const fl=c=>flag(c)+' '+esc(c);
  if(x.k==='des')return`<article class="excd dxcd dxdes" data-dxi="${i}"><div class="exph${x.f?'':' noph'}"${x.f?` data-ph="${esc(x.f)}"`:''}><span>⭐ ${x.l.length}</span></div><div class="exbd"><span class="exn">O que vem por aí</span><b>${x.l.length===1?'Seu desejo':'Seus desejos'}</b><small class="dxfl">${x.l.slice(0,3).map(fl).join(' · ')}${x.l.length>3?' +'+(x.l.length-3):''}</small><small>Toque num país do mapa para marcar o que você conhece e o que quer conhecer.</small></div></article>`;
  if(x.k==='pes'){const p=x.p,eu=p.id===dxMe().id;return`<article class="excd dxcd dxpes" data-dxi="${i}"><div class="exph dxini" style="--pcx:${pcVar(pcOf(p.id))}" aria-hidden="true">${esc((p.nome||'?').trim()[0]||'?').toUpperCase()}</div><div class="exbd"><span class="exn">${eu?'Você':'No grupo'}</span><b class="pcnm">${pcBtn(p)}${esc(p.nome)}</b><small>${x.n} ${x.n===1?'país':'países'} · ${x.d} ${x.d===1?'desejo':'desejos'}</small><small>${x.v} ${x.v===1?'viagem':'viagens'} no diário</small><small class="dxdica">O mapa mostra ${eu?'o seu':'o de '+esc(p.nome)}</small></div></article>`}
@@ -4842,6 +4844,7 @@ function dxToca(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return;const noPa
   if(DX.play){dxFim();return}
   const z=t.closest('[data-dxz]');if(z){const id=z.dataset.dxz;DALL=true;dOpen.add(id);renderDiary();const el=document.querySelector(`#dlist [data-z="${CSS.escape(id)}"]`);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('dxfla');void el.offsetWidth;el.classList.add('dxfla');if(z.hasAttribute('data-dxnota')){const r=el.querySelector('.rt-me,.who-ask');if(r)setTimeout(()=>r.scrollIntoView({behavior:'smooth',block:'center'}),450)}}return}
   if(t.closest('[data-dxadd]')){tfOpen();return}
+  if(t.closest('[data-dxmapa]')){const d=document.getElementById('dmdet');if(d){d.open=true;setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),60)}return}
   const g=t.closest('[data-dxgo]');if(g){go(g.dataset.dxgo);return}
   const gw=t.closest('[data-dxgw]');if(gw){togWant(gw.dataset.dxgw);return}
   const ds=t.closest('[data-dxdest]');if(ds){dxDest(ds.dataset.dxdest);return}
@@ -4892,7 +4895,7 @@ function renderAch(){const c=achCtx(),L=ACH.map(([id,e,t,d,f])=>{const[v,n]=f(c)
  const LS=L.sort((a,b)=>b.ok-a.ok||b.v/b.n-a.v/a.n),nok=LS.filter(a=>a.ok).length;$('#dach').innerHTML=(AALL?LS:LS.slice(0,nok+3)).map(a=>`<div class="ach${a.ok?' ok':''}" title="${esc(a.d)}"><span class="ae">${a.e}</span><b>${esc(a.t)}</b><span class="ad">${esc(a.d)}</span>${a.ok?'':`<span class="ap"><i style="width:${a.v/a.n*100}%"></i></span><span class="ad">${a.n>=1000?Math.round(a.v).toLocaleString('pt-BR')+' de '+a.n.toLocaleString('pt-BR'):a.v+' de '+a.n}</span>`}</div>`).join('')+(LS.length>nok+3?`<button type="button" class="mapb" data-aall>${AALL?'Mostrar menos':`Ver todas as ${LS.length}`}</button>`:'');
  $('#dachn').textContent=`${ok.length} de ${ACH.length} desbloqueadas`;
  const ids=ok.map(a=>a.id);if(achSeen){const nw=ok.filter(a=>!achSeen.includes(a.id));nw.slice(0,3).forEach(a=>toast(`<span class="ae">${a.e}</span><div><small>Nova conquista!</small><b>${esc(a.t)}</b></div>`));if(nw.length>3)toast(`<span class="ae">🏅</span><div><small>E mais</small><b>${nw.length-3} conquistas novas no Diário</b></div>`)}
- achSeen=ids;try{localStorage.setItem('pontes_ach',JSON.stringify(ids))}catch(e){}}
+ achSeen=[...new Set([...(achSeen||[]),...ids])];try{localStorage.setItem('pontes_ach',JSON.stringify(achSeen))}catch(e){}}
 // retrospectiva
 function wrapItems(y){const t=TODAY(),done=st.trips.filter(z=>P(z.a).getFullYear()===y),srcs=new Set(done.map(z=>z.src));
  const pl=st.plans[y]||{},Yd=YEARS[y],plan=Yd?Yd.WIN.filter(w=>pl[w.id]&&!srcs.has(y+':'+w.id)).map(w=>{const p=pl[w.id],v=w.v[Math.min(p.v,w.v.length-1)],dd=dest(p.d);return{id:'p'+w.id,t:p.d,d:p.d,a:v[1],b:v[2],who:'dois',c:dd?ctry(dd).map(cfix):[],r:{},planned:1}}).filter(z=>P(z.b)>=t):[];
@@ -4965,7 +4968,7 @@ function spin(names){const el=$('#spin');if(!el||!names.length)return;let i=0,t=
  const step=()=>{el.innerHTML=`<b>${esc(names[i%names.length])}</b>`;el.className='spin go';n++;if(n>=total){el.className='spin won';el.innerHTML=`<span>🎉 Vai ser</span><b>${esc(names[i%names.length])}</b><button class="add" data-mpick="${esc(names[i%names.length])}">Ver e pôr no plano</button>`;return}i++;t*=1.12;setTimeout(step,t)};step()}
 $('#mdlg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.mclose!==undefined){$('#mdlg').close();return}
- if(b.dataset.mme){me=b.dataset.mme;try{localStorage.setItem('pontes_eu',me)}catch(x){}renderMe();mRender();return}
+ if(b.dataset.mme){me=b.dataset.mme;try{localStorage.setItem('pontes_eu',me)}catch(x){}renderMe();if(window.DDPEND){const n=window.DDPEND;window.DDPEND=null;ddVote(n,1);toast(`<span class="ae">♡</span><div><small>Voto guardado</small><b>${esc(n)}</b></div>`)}mRender();return}
  if(b.dataset.mv){MV=b.dataset.mv;mRender();return}
  if(b.dataset.mvote){mVote(+b.dataset.mvote);return}
  if(b.dataset.mreset!==undefined){if(st.mv&&st.mv[me])delete st.mv[me][mkey()];save();mRender();return}
@@ -5119,7 +5122,7 @@ function vgPaisInfo(c,q){const r=vgPaisRank(q).find(x=>x.c===c);if(r)return r;co
 // lugar que representa cada estilo nos países escolhidos (ou no que dá para alcançar, se for surpresa)
 function vgVibeRep(q){const ms=vgMeses(q),m=ms[0],TS=taste(),cs=q.surp?null:new Set(q.paises);VGO=vgOrig(q);const mh=maxH(vgN(q))*1.3,K=vgKnown(),out={};
  const pool=D.filter(d=>cs?ctry(d).some(c=>cs.has(c)):vgFh(d)<=mh);
- VIBES.forEach(([k])=>{let b=null,bs=-1;pool.forEach(d=>{const s=vgSc1(d,k,m,TS);if(s==null)return;const v=s-(K.has(d[0])?1.5:0);if(v>bs){bs=v;b=d}});out[k]=b?{d:b,n:pool.filter(d=>vgTags(d,k)).length}:null});return out}
+ VIBES.forEach(([k])=>{let b=null,bs=-1,n=0;pool.forEach(d=>{const s=vgSc1(d,k,m,TS);if(s==null||s<5)return;n++;const v=s-(K.has(d[0])?1.5:0);if(v>bs){bs=v;b=d}});out[k]=b?{d:b,n}:null});return out}
 function vgPhCard(cls,attrs,ph,inner){return`<button type="button" class="${cls}${ph?'':' noph'}" ${attrs}><span class="vgpim"${ph?` data-ph="${esc(ph)}"`:''}></span><span class="vgpck" aria-hidden="true">✓</span><span class="vgptx">${inner}</span></button>`}
 function vgW(){const q=VG.q,s=VG.step,body=[];VG.max=Math.max(VG.max||0,s);
  const keep=new Map();document.querySelectorAll('#vgds .vgpim[data-ph]').forEach(el=>{if(el.style.backgroundImage)keep.set(el.dataset.ph,el.style.backgroundImage)});
@@ -5273,7 +5276,7 @@ function vgShow(v){VGO=vgOrig(v.q);const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMe
  const bd=q.modo==='flex'&&v.stops.length?vgBest(v):[];const K=vgKnown();
  const stop=(s,i)=>{const d=S[i];if(!d)return'';const sc=vgSc1(d,q.obj,m,taste()),pa=PR[d[0]]||['',0],alt=VGALT===i?vgAlts(v,i,C):null;
   return`<li class="vgst${s.fix?' fx':''}"><button type="button" class="vgsph" data-ph="${esc(d[0])}" data-vgdd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}">${sc!=null?`<span>⭐ ${nf(sc)}</span>`:''}</button><div class="vgsh"><span class="vgnu">${i+1}</span><div class="vgsn"><button type="button" class="vgnm" data-vgdd="${esc(d[0])}">${esc(d[0])}</button><small>${esc(d[1])}${K.has(d[0])?' · já conhecem':''}</small>
-   <div class="vgsm">${sc!=null?`<b>${nf(sc)}</b> em ${MES[m]}`:''} · ${d[6][m]}° · ${d[7][m]} dias de chuva${(d[9]||[]).includes(m+1)?' · <span class="vgw">época de risco</span>':''}</div></div>
+   <div class="vgsm">${sc!=null?`<b>${nf(sc)}</b> em ${MES[m]}`:''} · ${d[6][m]}° · ${d[7][m]} ${d[7][m]===1?'dia':'dias'} de chuva${(d[9]||[]).includes(m+1)?' · <span class="vgw">época de risco</span>':''}</div></div>
    <div class="vgnt" aria-label="Noites"><button type="button" data-vgnm="${i}" aria-label="Menos uma noite">−</button><b>${esc(s.noites)}</b><span>${s.noites===1?'noite':'noites'}</span><button type="button" data-vgnp="${i}" aria-label="Mais uma noite">+</button></div></div>
    <p class="vgbl">${esc(d[8])}</p>
    <div class="vgac"><button type="button" data-vgsw="${i}" aria-expanded="${VGALT===i}">Trocar</button><button type="button" data-vgfx="${i}" aria-pressed="${!!s.fix}">📌 ${s.fix?'Fixado':'Fixar'}</button><button type="button" data-vgkn="${i}">Já conheço</button><button type="button" data-vgrm="${i}">Tirar</button></div>
@@ -5295,7 +5298,7 @@ function vgShow(v){VGO=vgOrig(v.q);const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMe
  ${S.length?(()=>{const dd=vgDias(v);return`<details class="vgdd"${v.ddOpen?' open':''}><summary>Dia a dia · ${dd.length} dias</summary><ol>${dd.map(x=>`<li><b>${esc(x.t)}</b> <small>${esc(x.p)}</small><ul>${x.it.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></li>`).join('')}</ol><p class="vgh">Montado com o "o que fazer" e o "o que comer" do guia de cada lugar.</p></details>`})():''}
  ${(()=>{if(!S.length)return'';const pn=vgPonte(q);if(!pn)return q.modo==='datas'?'<p class="vgh">Essas datas não caem em nenhuma ponte do calendário de '+Y+'.</p>':'<p class="vgh">Escolham uma das melhores datas acima para poder pôr no plano.</p>';const p=st.plan[pn.w.id],on=p&&p.vg===v.id;return`<div class="vgpl"><button type="button" class="${on?'vgb2':'vgb1'}" data-vgplan="${pn.w.id}|${pn.j}">${on?'✓ No plano de ':'📅 Pôr no plano: '}${esc(pn.w.n)}</button>${p&&!on?`<small>Hoje o plano dessa ponte é ${esc(p.d)}; vai ser trocado.</small>`:''}</div>`})()}
  <div class="vgbtns"><button type="button" class="vgb1" data-vgredo>Refazer com outras opções</button>${q.surp?'<button type="button" class="vgb2" data-vgoc>Outro país</button>':''}<button type="button" class="vgb2" data-vgedit>Editar respostas</button><button type="button" class="vgb2 vgdel" data-vgdel>Apagar</button></div>
- <p class="vgh">Salva automaticamente e sincronizada entre os celulares. Os deslocamentos são estimados pela distância.</p>`}
+ <p class="vgh">${MEUID?'Salva automaticamente e sincronizada entre os celulares.':'Salva neste aparelho. Entre com sua conta para ver nos outros celulares.'} Os deslocamentos são estimados pela distância.</p>`}
 function vgPonte(q){if(q.modo!=='datas'||!q.a)return null;let best=null;WIN.forEach(w=>{if(w.free||w.id==='livre')return;w.v.forEach((v,j)=>{const a=v[1]>q.a?v[1]:q.a,b=v[2]<q.b?v[2]:q.b;if(a>b)return;const ov=(P(b)-P(a))/864e5+1,un=(Math.max(+P(v[2]),+P(q.b))-Math.min(+P(v[1]),+P(q.a)))/864e5+1,s=ov/un;if(!best||s>best.s)best={w,j,s}})});return best}
 // fotos da lista e do roteiro carregam ao aparecer na tela
 (()=>{const a=vgShow,b=vgList;vgShow=function(v){a(v);try{photoObs()}catch(e){}};vgList=function(){b();try{photoObs()}catch(e){}}})();
@@ -5528,7 +5531,7 @@ function exGuia(n,o,sem){const box=document.getElementById('exh'),g=exQ('.exguia
  const html=`<small>${T[0]}</small><b>${T[1]}</b><button type="button" data-exguiax>Pular</button>`;
  if(n>=3){g.hidden=true;const r=exQ('.exrota');let q=r.querySelector('.exrg');if(!q){q=document.createElement('div');q.className='exrg';r.prepend(q)}q.innerHTML=html;q.style.animation='none';void q.offsetWidth;q.style.animation=''}
  else{g.innerHTML=html;g.style.animation='none';void g.offsetWidth;g.style.animation=''}
- if(n===1)setTimeout(()=>{if(EX.guia===1)exGuia(2)},2800);
+ if(n===1)setTimeout(()=>{if(EX.guia===1)exGuia(2)},5000);
  if(n===2&&!sem){EX.at=-1;setTimeout(()=>{if(EX.guia===2&&!EX.mode)exAtiva(0)},500)}
  if(n===4){const b=exQ('.exrota [data-exp]');if(b&&!b.classList.contains('on'))b.classList.add('expulsa')}}
 function exGuiaFim(ok){const box=document.getElementById('exh');EX.guia=0;box.classList.remove('guia','g1');exQ('.exguia').hidden=true;exQQ('.exrg').forEach(e=>e.remove());exQQ('.expulsa').forEach(b=>b.classList.remove('expulsa'));
@@ -5683,7 +5686,7 @@ function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').g
  svg.addEventListener('wheel',e=>{e.preventDefault();EX.cam++;exZoom(Math.exp(e.deltaY*.0015),e.clientX,e.clientY)},{passive:false});
  const box=document.getElementById('exh');
  box.addEventListener('click',e=>{const t=e.target;let b;
-  if((b=t.closest('[data-exf]'))){exPaisFim();if(EX.guia)exGuiaFim(false);return exFiltro(b.dataset.exf)}
+  if((b=t.closest('[data-exf]'))){exPaisFim();return exFiltro(b.dataset.exf)}
   if((b=t.closest('[data-exrv]')))return exRaioSet(b.dataset.exrv);
   if((b=t.closest('[data-exvv]')))return exVibeSet(b.dataset.exvv);
   if((b=t.closest('[data-expv]')))return exPrecoSet(b.dataset.expv);
@@ -5752,7 +5755,7 @@ window.exGuiaIni=o=>{exModo('mapa');EX.guia=1;EX.gx=o||null;EX.key='';const box=
   if((b=t.closest('[data-exp]'))){const w=dW(),k=vi(w),n=b.dataset.exp,on=!inPlanQ(w.id,k,n);togglePlan(w.id,k,n);if(navigator.vibrate)navigator.vibrate(12);
    if(on){exFesta(b);if(EX.guia)setTimeout(()=>exGuiaFim(true),1100)}return}
   if(t.closest('[data-exlq]')){const q=document.getElementById('exq').value;document.getElementById('exq').value='';return exModo('lista',q)}
-  if(t.closest('[data-exguiax]'))return exGuiaFim(false);
+  if(t.closest('[data-exguiax]'))return exGuiaFim(true);
   if(t.closest('[data-exvolta]'))return exVolta();
   if((b=t.closest('.excd'))&&!t.closest('button')){b.scrollIntoView({inline:'center',behavior:'smooth',block:'nearest'});exAtiva(+b.dataset.i)}})})();
 window.renderExh=renderExh;
