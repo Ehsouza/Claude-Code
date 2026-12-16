@@ -5643,7 +5643,9 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
 async function exAtiva(i){if(i===EX.at||!EX.it[i]||EX.mode)return;EX.at=i;const id=++EX.run,w=dW(),O=exO(w),x=EX.it[i],B={nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3]};
  exQQ('.excd').forEach((e,k)=>e.classList.toggle('on',k===i));exQQ('.expt i').forEach((e,k)=>e.classList.toggle('on',k===i));
  exAt(x.o.i);exQ('svg').classList.add('foco');
- exLimpa(O);await exCam([O,B],700);if(id!==EX.run)return;const hp={m:'voo',ic:'✈️',km:exKm([O.lat,O.lon],[B.lat,B.lon])};await exAnda(exSeg(O,B,hp),hp.ic,900,id);if(id!==EX.run)return;exDot(B,'expin');exLab(B,B.nome,`${hp.ic} ${hrs(x.h)} h`)}
+ exLimpa(O);await exCam([O,B],700);if(id!==EX.run)return;const hp={m:'voo',ic:'✈️',km:exKm([O.lat,O.lon],[B.lat,B.lon])};await exAnda(exSeg(O,B,hp),hp.ic,900,id);if(id!==EX.run)return;exDot(B,'expin');exLab(B,B.nome,`${hp.ic} ${hrs(x.h)} h`);
+ // chegou: aproxima a cidade; a próxima ideia abre de novo até a casa
+ await new Promise(r=>setTimeout(r,500));if(id!==EX.run||EX.mode)return;const cw=sz(exQ('svg')).w||390;exCam([B],1000,Math.max(30,cw*.1))}
 // montar: a ideia escolhida e paradas vizinhas (60 a 450 km, tempo bom no mês), como no Criar viagem
 const exNoPais=(d,c)=>ILHA[c]?d[0]===c:!ILHA[d[0]]&&ctry(d).map(cfix).includes(c);
 function exVizinhas(stops,m,pais){const a=stops[stops.length-1],us=new Set(stops.map(p=>p.nome));
@@ -6072,7 +6074,7 @@ function grRender(){const el=$('#grl');if(!el)return;const P_=PEOPLE(),nm=a=>a.l
  const npl=o=>Object.values((o&&o.plans)||{}).reduce((n,y)=>n+Object.keys(y||{}).length,0);
  let h='';
  if(!USER){$('#grl0').textContent='Sem conta, o Bora guarda tudo só neste aparelho. Entre com Google para criar grupos (casal, família, amigos) e planejar junto.';
-  h=`<button type="button" class="grc on" data-grgo=""><h3>${esc(P_.length>1?'Neste aparelho':'Suas viagens')}<small>aberto</small></h3><span class="grp">${esc(nm(P_.map(p=>p.nome)))}</span><span class="grs">${stat(st.trips.length,npl(st))}</span></button>`
+  h=`<button type="button" class="grc on" data-grgo=""><h3>${esc(P_.length>1?dxNomes(PEOPLE().map(p=>p.nome)):'Suas viagens')}<small>aberto</small></h3><span class="grp">${esc(nm(P_.map(p=>p.nome)))}</span><span class="grs">${stat(st.trips.length,npl(st))}</span></button>`
    +(FB?`<button type="button" class="grc grn" data-grin><b>G</b>Entrar com Google</button>`:'')}
  else{$('#grl0').textContent='Cada grupo tem o próprio plano, viagens e diário. Toque num grupo para trocar.';
   h=GROUPS.map(g=>{const on=g.id===GID,pes=on?P_.map(p=>p.nome):(g.pes||[]),nt=on?st.trips.length:(g.nt||0),np=on?npl(st):(g.np||0);
@@ -6097,7 +6099,7 @@ function grPaint(){const G=dxGrupo();if(NP()<2){dxPinta(new Set(),G.U,pcVar(pcOf
  if(!PEOPLE().some(p=>p.id===GSEL)&&GSEL!=='ambos'&&!(GSEL==='juntos'&&grJuntos().J.size))GSEL='todos';
  if(GSEL==='todos')dxPintaG(G);else if(GSEL==='ambos')dxPinta(new Set(),G.all,'var(--pc-todos)');else if(GSEL==='juntos')dxPinta(grJuntos().J,new Set(),'');else{const x=G.S.find(y=>y[0].id===GSEL);dxPinta(new Set(),x?x[1]:new Set(),pcVar(pcOf(GSEL)))}
  document.querySelectorAll('[data-gsel]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.gsel===GSEL))}
-function grNome(){return GDOC&&GDOC.nome||(USER?(NP()>1?'Nosso grupo':'Seu grupo'):(NP()>1?'Neste aparelho':'Suas viagens'))}
+function grNome(){return GDOC&&GDOC.nome||(USER?(NP()>1?'Nosso grupo':'Seu grupo'):(NP()>1?dxNomes(PEOPLE().map(p=>p.nome)):'Suas viagens'))}
 function grMapUI(G){const box=document.getElementById('dhx');if(!box)return;let u=box.querySelector('.gmui');if(!u){u=document.createElement('div');u.className='gmui';box.appendChild(u)}
  const P_=G.P_,n=NP();if(n<2){u.innerHTML='';return}
  const so=p=>[...G.S.find(x=>x[0].id===p.id)[1]].filter(c=>isC(c)&&G.S.every(x=>x[0].id===p.id||!x[1].has(c))).length,tod=[...G.all].filter(isC).length,alg=[...G.U].filter(isC).length-tod-P_.reduce((a,p)=>a+so(p),0);
@@ -6124,7 +6126,7 @@ function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;con
  L+='</section>';
  // para onde querem ir: só o que o grupo vai fazer (plano e férias do grupo)
  let R=`<section class="gsec"><h2>${n>1?'Para onde querem ir':'Para onde você quer ir'}</h2><p class="gsub">${nx?`A próxima e o que está na ${n>1?'lista do grupo':'sua lista'}`:`O que está na ${n>1?'lista do grupo':'sua lista'}`}</p>`;
- if(nx){const dd=Math.max(0,Math.round((nx.s.a-t0)/864e5)),nm=nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d);R+=`<button type="button" class="gprox" ${nx.ex!=null?'data-grto="plano"':`data-grpon="${esc(nx.w.id)}"`}><span><small>Próxima viagem · ${fmtR(nx.s.a,nx.s.b)}</small><b>${esc(nm)}</b></span><span class="gcd">${dd===0?'<b>Hoje</b>':dd===1?'<b>Amanhã</b>':`<b>${dd}</b><small>dias</small>`}</span></button>`}
+ if(nx){const dd=Math.max(0,Math.round((nx.s.a-t0)/864e5)),nm=nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d);R+=`<button type="button" class="gprox" ${nx.ex!=null?'data-grto="plano"':`data-grpon="${esc(nx.w.id)}"`}><span><small>Próxima viagem${n>1?' juntos':''} · ${fmtR(nx.s.a,nx.s.b)}</small><b>${esc(nm)}</b></span><span class="gcd">${dd===0?'<b>Hoje</b>':dd===1?'<b>Amanhã</b>':`<b>${dd}</b><small>dias</small>`}</span></button>`}
  else R+=`<div class="gvz"><div><b>Nenhuma viagem marcada ainda</b>Escolham uma ponte ou datas e montem a próxima juntos.</div><button type="button" class="gpri" data-grnew>Montar viagem</button></div>`;
  const Ls=new Set(G.lis),ws=[...G.lis,...G.com.map(x=>x.c).filter(c=>!Ls.has(c))].slice(0,4);
  if(ws.length)R+=`<div class="gds">${ws.map(c=>{const ps=G.W.get(c)||[],f=dxFoto(c),q=ps.length>=n&&n>1?`⭐ ${nos} querem`:ps.length?`⭐ ${esc(dxNomes(ps.map(p=>p.nome)))} ${ps.length>1?'querem':'quer'}`:'⭐ na lista do grupo';
@@ -6143,7 +6145,7 @@ document.addEventListener('click',e=>{const T=e.target;
  const gt=T.closest('#gcols [data-grto]');if(gt){go(gt.dataset.grto);return}
  const gd=T.closest('#gcols [data-dxdest]');if(gd){dxDest(gd.dataset.dxdest);return}});
 // painel do grupo aberto (nome, pessoas, convite) e da conta
-function grPanel(){if(!USER){return`<div class="grx"><div class="grxh"><h3>${esc(PEOPLE().length>1?'Neste aparelho':'Suas viagens')}</h3><span class="grgo"><button type="button" class="mapb" data-grto="diario">Abrir o diário →</button><button type="button" class="mapb" data-grto="pontes">Ver as pontes →</button></span></div>`+(FB?'':`<div class="acp"><h4>Cópia de segurança</h4><div class="acf"><button type="button" class="mapb" data-acbk>Baixar cópia</button><button type="button" class="mapb" data-acrs>Restaurar cópia</button></div></div>`)+`</div>`}
+function grPanel(){if(!USER){return`<div class="grx"><div class="grxh"><h3>${esc(PEOPLE().length>1?dxNomes(PEOPLE().map(p=>p.nome)):'Suas viagens')}</h3><span class="grgo"><button type="button" class="mapb" data-grto="diario">Abrir o diário →</button><button type="button" class="mapb" data-grto="pontes">Ver as pontes →</button></span></div>`+(FB?'':`<div class="acp"><h4>Cópia de segurança</h4><div class="acf"><button type="button" class="mapb" data-acbk>Baixar cópia</button><button type="button" class="mapb" data-acrs>Restaurar cópia</button></div></div>`)+`</div>`}
  const g=GDOC||{},link=inviteUrl(),P_=PEOPLE(),meP=P_.find(p=>p.id===me),dono=g.dono===USER.uid,keep=(document.activeElement||{}).id;
  const who=p=>p.id===me?' <small>(você)</small>':!p.uid?' <small>(ainda sem conta)</small>':p.uid===g.dono?' <small>(criou o grupo)</small>':'';
  const canRm=p=>p.id!==me&&P_.length>1&&(!p.uid||dono);
