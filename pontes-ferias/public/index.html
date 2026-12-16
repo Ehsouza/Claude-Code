@@ -1518,7 +1518,9 @@ html.trab,html.trab body{overflow:hidden}
 .dxno{font-size:13px;color:var(--mut);margin:12px 0 0;line-height:1.45}.dxno .lnk{font-size:13px}
 .dpa button[aria-pressed=true].dpw{border-color:var(--acc);color:var(--acc)}
 
-.exct path{fill:transparent;stroke:none;cursor:pointer}
+.exct path{fill:transparent;stroke:color-mix(in srgb,var(--ink) 16%,transparent);stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer}
+.exctn text{font:600 10px Geist,system-ui,sans-serif;fill:var(--mut);opacity:.75;letter-spacing:.06em;text-transform:uppercase;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.exh.monta .exctn{opacity:.6}
 .exct path.sel{fill:color-mix(in srgb,var(--acc) 22%,transparent);stroke:var(--acc2);stroke-width:1.6;vector-effect:non-scaling-stroke}
 .exreach.longe{fill:color-mix(in srgb,var(--acc) 6%,transparent)}
 .exring{fill:none;stroke:var(--acc);stroke-opacity:.4;stroke-width:1;stroke-dasharray:2 4;vector-effect:non-scaling-stroke;pointer-events:none;animation:exring 1s ease-out both}
@@ -1922,7 +1924,7 @@ html.trab,html.trab body{overflow:hidden}
 </div>
 <div data-tab="destinos" hidden>
 <div class="exh" id="exh" aria-label="Ideias no mapa">
- <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="exland"/><g class="exct"></g><path class="exreach"/><g class="exrings"></g><g class="expts"></g><g class="exsegs"></g><g class="expins"></g><g class="exlabs"></g><text class="exveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
+ <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="exland"/><g class="exct"></g><g class="exctn"></g><path class="exreach"/><g class="exrings"></g><g class="expts"></g><g class="exsegs"></g><g class="expins"></g><g class="exlabs"></g><text class="exveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
  <div class="extopo"><div class="exbar" id="exbar"><div class="exseg" role="group" aria-label="Ver como"><button type="button" data-exmodo="mapa" aria-pressed="true">🗺️ Mapa</button><button type="button" data-exmodo="lista" aria-pressed="false">📋 Lista</button></div><div class="exbusca"><input class="exq" id="exq" type="search" placeholder="Buscar destino ou país" aria-label="Buscar destino ou país" autocomplete="off" enterkeyhint="search"><div class="exqr" id="exqr" hidden></div></div></div><div class="exguia" hidden></div><button type="button" class="exres" data-expon aria-haspopup="dialog"></button><div class="exflt" role="group" aria-label="Filtros"></div></div>
  <div class="exbaixo"><div class="extr" role="list"></div><div class="expt" aria-hidden="true"></div></div>
  <div class="expsheet" hidden role="dialog" aria-label="Escolher a ponte"><div class="exph2"><b>Quando?</b><button type="button" data-exponx>Pronto</button></div><div class="exqm" role="group" aria-label="Como escolher"><button type="button" data-exqm="pontes">🌉 Pontes</button><button type="button" data-exqm="datas">📅 Datas</button><button type="button" data-exqm="flex">🤸 Sou flexível</button></div><div class="exqp"></div><div class="exqd"></div><div class="excal"></div><div class="exqf"></div><div class="expbody"></div></div>
@@ -5558,7 +5560,10 @@ const exWait=ms=>new Promise(r=>setTimeout(r,ms));
 let EXP=null,EXG=null;
 function exO(w){const o=origRec(wOrig(w));return{nome:o.nome,lat:o.p[2],lon:o.p[3]}}
 function exXY(p){return EXP([p.lon,p.lat])}
+// ilhas ligadas ao continente por ponte ou estrada: dá para ir de carro
+const EX_PONTE=new Set(['Djerba','Krk','Lefkada','Ilha de Ré','Öland','Rügen','Usedom','Florianópolis','Ilha de Santa Catarina']);
 function exHop(a,b){const k=exKm([a.lat,a.lon],[b.lat,b.lon]);if(k>550)return{m:'voo',ic:'✈️',h:Math.round((.5+k/750)*2)/2,km:k};
+ if(a.d&&b.d&&!(EX_PONTE.has(a.nome)&&!vgIsl(b.d)||EX_PONTE.has(b.nome)&&!vgIsl(a.d))){try{const v=vgHop(a.d,b.d);if(v.m==='ferry')return Object.assign({},v,{km:k})}catch(e){}}
  const pa=x=>String(x.pais||'').split(',')[0].trim(),tr=VG_TREM.has(pa(a))&&VG_TREM.has(pa(b))&&k>60,rd=k*1.25;return{m:tr?'trem':'carro',ic:tr?'🚆':'🚗',h:Math.max(.5,Math.round((tr?.6+rd/105:.3+rd/75)*2)/2),km:k}}
 function exCam(pts,ms,mw){const svg=exQ('svg'),ps=pts.map(p=>Array.isArray(p)?p:exXY(p)),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]);
  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),vis=EX.mode?(innerWidth<760?[.2,.43]:[.1,.42]):EX.guia===1?[.2,.92]:[.2,.7],fr=vis[1]-vis[0];
@@ -5575,7 +5580,10 @@ function exDots(u){if(!EX.xy)return;const r=+(u*.4).toFixed(3),r2=+(2*r).toFixed
  EX.xy.forEach(([x,y],i)=>{(I.has(i)?B:A).push(`M${(x-r).toFixed(1)},${y.toFixed(1)}a${r},${r} 0 1,0 ${r2},0a${r},${r} 0 1,0 ${-r2},0`)});
  exQ('.expb:not(.in)').setAttribute('d',A.join(''));exQ('.expb.in').setAttribute('d',B.join(''))}
 function exEscQ(){const u=exU();clearTimeout(EX.escT);if(EX.uq&&Math.abs(Math.log(u/EX.uq))<.4){EX.escT=setTimeout(exEsc,140);return}exEsc()}
-function exEsc(){const u=exU();EX.uq=u;clearTimeout(EX.escT);exQQ('.exp').forEach(c=>c.setAttribute('r',u*(c.classList.contains('at')?2:c.classList.contains('id')?1.5:.4)));exDots(u);
+// nomes dos países conforme o zoom: só os que ficam grandes o bastante na tela, sem se encostar
+function exNomes(u){const g=exQ('.exctn');if(!g)return;if(!EX.ctbb||!EX.ctbb.length){EX.ctbb=exQQ('.exct path[data-c]').map(p=>{const c=CTN&&CTN.get(p.dataset.c),b=p.getBBox(),q=c&&c[3]!=null?EXP([c[4],c[3]]):[b.x+b.width/2,b.y+b.height/2];return{n:p.dataset.c,x:q[0],y:q[1],w:Math.min(b.width,b.height*2.2)}}).filter(o=>o.w>0).sort((a,b)=>b.w-a.w)}
+ const v=EX.vb,fs=u*2.7,min=v[2]*.08,box=[];let h='';for(const o of EX.ctbb){if(o.w<min)break;if(o.x<v[0]||o.x>v[0]+v[2]||o.y<v[1]||o.y>v[1]+v[3])continue;const tw=o.n.length*fs*.62,r=[o.x-tw/2,o.y-fs*.7,o.x+tw/2,o.y+fs*.7];if(tw>o.w*1.6&&o.w<v[2]*.25)continue;if(box.some(b=>r[0]<b[2]&&r[2]>b[0]&&r[1]<b[3]&&r[3]>b[1]))continue;box.push(r);h+=`<text x="${o.x.toFixed(1)}" y="${o.y.toFixed(1)}" style="font-size:${fs.toFixed(2)}px">${esc(o.n)}</text>`;if(box.length>=40)break}g.innerHTML=h}
+function exEsc(){const u=exU();EX.uq=u;clearTimeout(EX.escT);try{exNomes(u)}catch(e){}exQQ('.exp').forEach(c=>c.setAttribute('r',u*(c.classList.contains('at')?2:c.classList.contains('id')?1.5:.4)));exDots(u);
  exQQ('.exo,.expin').forEach(c=>c.setAttribute('r',u*1.3));exQQ('.exlab').forEach(t=>{t.style.fontSize=u*3.6+'px';t.style.strokeWidth=u*.8+'px';t.setAttribute('x',+t.dataset.x+u*2.2);t.setAttribute('y',+t.dataset.y-u*1.6)});
  exQQ('.exrl').forEach(t=>{t.style.fontSize=u*2.7+'px';t.style.strokeWidth=u*.7+'px';t.setAttribute('x',t.dataset.x);t.setAttribute('y',+t.dataset.y+u*2.6)});
  {const L=exQQ('.exlab'),W=u*28;L.forEach(t=>{t.style.display='';t.dataset.l='';t.removeAttribute('text-anchor')});
