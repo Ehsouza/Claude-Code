@@ -1227,6 +1227,25 @@ html.trab,html.trab body{overflow:hidden}
 .trarco text{font-size:13px;font-weight:600;fill:currentColor;opacity:0;transition:opacity .4s .9s}.trarco.vis text{opacity:1}
 .trbusca{height:56px;border-radius:16px;border:1.5px solid var(--bd);background:var(--pan);padding:0 18px;font:inherit;font-size:18px;color:var(--ink);width:100%;outline:none}
 .trbusca:focus{border-color:var(--acc)}
+.trmapa{position:relative;border-radius:18px;background:light-dark(rgb(0 0 0/.04),rgb(255 255 255/.05));padding:6px;margin:0 -4px}
+.trmapa svg{display:block;width:100%;height:auto}.trmapa path{fill:light-dark(#d9dbe0,#2a2b30);stroke:var(--bg);stroke-width:.5;transition:fill .35s ease}
+.trmapa path.on{fill:var(--acc)}
+.trmn{position:absolute;left:14px;bottom:10px;font-size:14px;color:var(--mut)}.trmn b{font-size:26px;color:var(--ink);font-weight:600;letter-spacing:-.02em;margin-right:2px}
+.trb2{height:48px;font-size:16px}
+.trpaises{display:flex;flex-wrap:wrap;gap:8px}
+.trpa{padding:9px 13px;border-radius:999px;font-size:15px;background:light-dark(rgb(0 0 0/.06),rgb(255 255 255/.08))!important;color:inherit!important;border:1.5px solid transparent;min-height:40px;transition:all .15s}
+.trpa[aria-pressed=true]{background:var(--acc)!important;color:var(--on,#fff)!important}
+.trs2{font-size:14px!important;opacity:.75}
+.trsonhos{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.trsn{position:relative;overflow:hidden;isolation:isolate;height:112px;border-radius:16px;padding:0;text-align:left;color:#fff!important;background:var(--deep,#1a3299)!important;transition:transform .15s}
+.trsn::after{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgb(0 0 0/.7),rgb(0 0 0/.05) 60%)}
+.trsnf{position:absolute;inset:0;background:center/cover no-repeat}
+.trsnx{position:absolute;z-index:2;left:10px;right:10px;bottom:8px;display:grid}.trsnx b{font-size:15px;font-weight:600}.trsnx small{font-size:12px;opacity:.85}
+.trsn i{position:absolute;z-index:2;top:8px;right:8px;font-style:normal;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgb(0 0 0/.3);filter:grayscale(1);opacity:.75;transition:all .2s}
+.trsn[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--acc2,#f0a98a)}.trsn[aria-pressed=true] i{filter:none;opacity:1;background:rgb(255 255 255/.9);transform:scale(1.1)}
+.trsn:active,.trpa:active{transform:scale(.96)}
+@media (min-width:560px){.trsonhos{grid-template-columns:repeat(3,1fr)}}
+
 .trlista{display:flex;flex-direction:column;gap:2px;margin:0 -6px;padding:0 6px}
 .trcid{display:flex;align-items:center;gap:12px;padding:12px 10px;border-radius:12px;text-align:left;font-size:17px;color:var(--ink)!important}
 .trcid:hover,.trcid:focus-visible{background:var(--pan)!important}.trcid small{color:var(--mut);margin-left:auto;font-size:13px}
@@ -2132,7 +2151,29 @@ html.trab,html.trab body{overflow:hidden}
     <p class="trsub" style="font-size:15px">Escolha uma para ver para onde ir:</p>
     <div class="trchips" id="trchips"></div>
    </div>
-   <div class="trpe"><button type="button" class="trcta" data-trgo="4">Para onde ir?</button></div>
+   <div class="trpe"><button type="button" class="trcta" data-trgo="6">Continuar</button></div>
+  </section>
+  <section class="trp" data-p="6">
+   <div class="trmid trtopo">
+    <span class="trkick" style="color:var(--acc)">Seu diário · 1 de 2</span>
+    <h2 class="trh2">Onde você já esteve?</h2>
+    <div class="trmapa"><svg viewBox="0 40 960 390" aria-hidden="true"><g id="trmg"></g></svg><div class="trmn"><b id="trmn">0</b> <span id="trml">países</span></div></div>
+    <input class="trbusca trb2" id="trbp" type="search" placeholder="Buscar país" autocomplete="off" aria-label="Buscar país">
+    <div class="trpaises" id="trpaises" role="group" aria-label="Países"></div>
+    <p class="trsub trs2">Vira o seu mapa no Diário, e o Explorar passa a mostrar o que ainda é novo para você.</p>
+   </div>
+   <div class="trpe"><button type="button" class="trcta" data-trgo="7">Continuar</button></div>
+  </section>
+  <section class="trp" data-p="7">
+   <div class="trmid trtopo">
+    <span class="trkick">Seu diário · 2 de 2</span>
+    <h2 class="trh2">E para onde sonha ir?</h2>
+    <p class="trsub trs2">Toque nos que dão vontade. Eles ganham prioridade nas ideias e ficam na sua lista de desejos.</p>
+    <div class="trsonhos" id="trsonhos"></div>
+    <input class="trbusca trb2" id="trbs" type="search" placeholder="Outro lugar ou país" autocomplete="off" aria-label="Buscar outro lugar ou país">
+    <div class="trpaises" id="trsres"></div>
+   </div>
+   <div class="trpe"><button type="button" class="trcta" data-trgo="4">Ver ideias no Explorar</button></div>
   </section>
   <section class="trp" data-p="4">
    <div class="trmid">
@@ -2151,7 +2192,7 @@ html.trab,html.trab body{overflow:hidden}
      <div class="trcarta"><span class="tre">🧳</span><div><b>Viagem e roteiro</b><p>Uma ou várias paradas, noites, roteiro dia a dia e custos.</p></div></div>
      <div class="trcarta"><span class="tre">💘</span><div><b>Junto com quem viaja</b><p>Cada um vota nos destinos; o app mostra onde vocês combinam.</p></div></div>
      <div class="trcarta"><span class="tre">📅</span><div><b>Plano do ano</b><p>O que vai em cada ponte e quantos dias de férias sobram para cada um.</p></div></div>
-     <div class="trcarta"><span class="tre">📔</span><div><b>Diário</b><p>Mapa de onde já foram, conquistas e a retrospectiva do ano.</p></div></div>
+     <div class="trcarta"><span class="tre">📔</span><div><b>Diário</b><p id="trdi">Mapa de onde já foram, conquistas e a retrospectiva do ano.</p></div></div>
     </div>
    </div>
    <div class="trpe trcol"><button type="button" class="trcta trcl" id="trfim">Abrir o meu ano</button><button type="button" class="trgoog" id="trgoog">Entrar com Google para salvar e convidar</button></div>
@@ -5480,7 +5521,7 @@ async function exMonta(i,xo){const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=xo|
 function exGuia(n,o,sem){const box=document.getElementById('exh'),g=exQ('.exguia');EX.guia=n;if(o)EX.gx=o;const x=EX.gx||{};
  box.classList.add('guia');box.classList.toggle('g1',n===1);g.hidden=false;
  const mes=x.m?x.m.toLocaleDateString('pt-BR',{month:'long'}):'';
- const T={1:['Passo 5 de 6 · seu alcance',`Com ${x.off} dias saindo de ${esc(x.cid||'')}, você chega até aqui.`],
+ const T={1:['Passo 7 de 8 · Explorar',`Este é o Explorar: com ${x.off} dias saindo de ${esc(x.cid||'')}, você chega até aqui.`],
   2:['Ideias para '+mes,'Arraste para ver as ideias. Gostou de uma? Toque em Montar viagem.'],
   3:['Montar','Olha a viagem se desenhando: paradas, noites e como chegar.'],
   4:['Gostou?','Ponha no plano para guardar 📌']}[n];
@@ -5731,7 +5772,9 @@ function trCal(o){const c=(o[4]||'').toUpperCase();if(o[1]==='BCN')return'BCN';
 const TR={at:0,auto:false,cid:null,sel:null,tm:[]};
 const trQ=s=>document.querySelector('#tour '+s),trQQ=s=>[...document.querySelectorAll('#tour '+s)];
 const trLater=(f,ms)=>TR.tm.push(setTimeout(f,ms));
-const TRCOR=[['var(--c0)','#fff'],['var(--bg)','var(--ink)'],['var(--c2)','var(--f2)'],['var(--c3)','var(--ink)'],['var(--c4)','var(--ink)'],['var(--c5)','#f2f2f3']];
+const TRCOR=[['var(--c0)','#fff'],['var(--bg)','var(--ink)'],['var(--c2)','var(--f2)'],['var(--c3)','var(--ink)'],['var(--c4)','var(--ink)'],['var(--c5)','#f2f2f3'],['var(--bg)','var(--ink)'],['var(--c4)','var(--ink)']];
+// ordem dos passos: abertura, cidade, truque, ano, diário (já foram, desejos), Explorar, final
+const TRO=[0,1,2,3,6,7,4,5];
 function trOpen(auto){const t=document.getElementById('tour');if(!t)return;TR.auto=!!auto;TR.t0=Date.now();TR.mexeu=0;if(!trOpen.lig){trOpen.lig=1;['pointerdown','keydown'].forEach(ev=>t.addEventListener(ev,()=>{TR.mexeu=1}))}TR.sel=null;t.hidden=false;document.documentElement.classList.add('trab');
  TR.cid=auto?null:VG_ORIG.find(o=>o[1]===(st.orig||'BCN'))||null;trGo(0)}
 function trClose(){const t=document.getElementById('tour');if(!t||t.hidden)return;TR.tm.forEach(clearTimeout);TR.tm=[];t.hidden=true;document.documentElement.classList.remove('trab');LS.set('pontes_wel','1');
@@ -5741,13 +5784,13 @@ function trMaybe(){const t=document.getElementById('tour');if(!t)return;
  if(new URLSearchParams(location.search).has('tour')&&!trMaybe.feito){trMaybe.feito=1;trOpen(true);TR.link=1;return}
  const novo=!LS.get('pontes_wel')&&!USER&&!(st.trips||[]).length&&!Object.keys(st.plan||{}).length&&!new URLSearchParams(location.search).get('g');
  if(novo&&t.hidden&&!trMaybe.feito){trMaybe.feito=1;trOpen(true)}else if(!novo&&!t.hidden&&TR.auto&&USER&&!TR.link&&!TR.mexeu&&Date.now()-(TR.t0||0)<4000)trClose()}// quem já tem conta e acabou de abrir: fecha; quem já está vendo o tour (ou veio pelo link ?tour) continua
-function trGo(p){if(p===2&&!TR.cid)p=1;if(p<0||p>5)return;if(p===4)return trExplora();TR.tm.forEach(clearTimeout);TR.tm=[];TR.at=p;
+function trGo(p){if(p===2&&!TR.cid)p=1;if(!TRO.includes(p))return;if(p===4)return trExplora();TR.tm.forEach(clearTimeout);TR.tm=[];TR.at=p;
  if(p>=2&&!TR.sel)TR.sel=trMelhor();
  trQQ('.trp').forEach(s=>{const k=+s.dataset.p;s.classList.toggle('on',k===p);s.classList.toggle('sai',k<p)});
- trQQ('#trbars i').forEach((b,k)=>{b.className=k<p?'ok':k===p?'at':''});
+ const pos=TRO.indexOf(p);trQQ('.trp').forEach(s=>{s.classList.toggle('sai',TRO.indexOf(+s.dataset.p)<pos)});trQQ('#trbars i').forEach((b,k)=>{b.className=k<pos?'ok':k===pos?'at':''});
  const t=document.getElementById('tour'),[bg,fg]=TRCOR[p];t.style.background=bg;t.style.color=fg;trQ('#trback').hidden=p===0;
  requestAnimationFrame(()=>{const m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(t).backgroundColor});
- [trP0,trP1,trP2,trP3,trP4,trP5][p]()}
+ [trP0,trP1,trP2,trP3,trP4,trP5,trP6,trP7][p]()}
 // As pontes do ano que ainda vêm, cada uma na versão que mais rende.
 function trPontes(){const t0=new Date();t0.setHours(0,0,0,0);
  return WIN.filter(w=>!w.rec&&w.v.some(v=>days(v[1],v[2]).some(d=>d.getDay()%6!==0&&HS.has(key(d))))).map(w=>{const k=vi(w),v=w.v[k];return{w,k,v,s:stats(v)}}).filter(x=>x.s.b>=t0).sort((a,b)=>a.s.a-b.s.a)}
@@ -5814,15 +5857,37 @@ function trExplora(){const x=TR.sel||trMelhor();if(!x||typeof window.exGuiaIni!=
  TR.tm.forEach(clearTimeout);TR.tm=[];document.getElementById('tour').hidden=true;document.documentElement.classList.remove('trab');LS.set('pontes_wel','1');
  const m=document.querySelector('meta[name=theme-color]');if(m)m.content=PALTC[document.documentElement.dataset.pal]||'#2450e6';
  window.exGuiaIni();SCR.destinos=0;render();go('destinos')}
+// 6 · diário: onde já esteve (países acendem no mapa)
+var TRPOP=['Espanha','Portugal','França','Itália','Reino Unido','Alemanha','Países Baixos','Bélgica','Suíça','Áustria','Grécia','Tchéquia','Croácia','Irlanda','Marrocos','Turquia','Egito','Estados Unidos','México','Brasil','Argentina','Chile','Peru','Japão','Tailândia','Islândia','Noruega','Hungria'];
+function trMeu(){try{return mapOf(dxMe())}catch(e){return[]}}
+function trP6(){const g=trQ('#trmg');if(!g.childElementCount)g.innerHTML=CT.map(c=>`<path data-c="${esc(c[0])}" d="${c[2]}"/>`).join('');trQ('#trbp').value='';trPaisLista('');trMapa()}
+function trMapa(){const M=new Set(trMeu());trQQ('#trmg path').forEach(p=>p.classList.toggle('on',M.has(p.dataset.c)));const n=M.size;trQ('#trmn').textContent=n;trQ('#trml').textContent=n===1?'país':'países'}
+function trPaisLista(q){const n=trNorm(q.trim()),M=trMeu(),cs=CT.map(c=>c[0]);
+ const L=n?cs.filter(c=>trNorm(c).includes(n)).sort((a,b)=>(trNorm(b).startsWith(n)-trNorm(a).startsWith(n))||a.localeCompare(b,'pt')).slice(0,14):[...new Set(M.concat(TRPOP))].filter(c=>CTN.has(c));
+ trQ('#trpaises').innerHTML=L.length?L.map(c=>`<button type="button" class="trpa" data-trpa="${esc(c)}" aria-pressed="${M.includes(c)}">${trFlag((CTN.get(c)||[])[1])} ${esc(c)}</button>`).join(''):`<p class="trs2">Nenhum país com “${esc(q)}”.</p>`}
+function trPaisTog(c,b){try{const me_=dxMe().id,kn=PEOPLE().filter(p=>mapOf(p).includes(c)).map(p=>p.id),on=kn.includes(me_);setKnows(c,on?kn.filter(x=>x!==me_):kn.concat(me_),1);b.setAttribute('aria-pressed',String(!on));if(!on&&navigator.vibrate)navigator.vibrate(8);trMapa()}catch(e){console.error(e)}}
+// 7 · diário: desejos, com foto
+var TRSONHO=['Kyoto','Reykjavík','Santorini','Cidade do Cabo','Bali','Nova York','Patagônia','Maldivas','Petra e Wadi Rum','Havana','Serengeti','Capadócia','Dolomitas','Lofoten','Rio de Janeiro','Marrakech'];
+function trP7(){const M=new Set(trMeu()),W=desOf(dxMe().id),L=TRSONHO.filter(n=>dest(n)&&!ctry(dest(n)).some(c=>M.has(c))).slice(0,8),ex=W.filter(n=>!L.includes(n));
+ trQ('#trsonhos').innerHTML=L.map(n=>{const d=dest(n);return`<button type="button" class="trsn" data-trsn="${esc(n)}" aria-pressed="${W.includes(n)}"><span class="trsnf" data-ph="${esc(n)}"></span><span class="trsnx"><b>${esc(n)}</b><small>${esc(ctry(d).join(', '))}</small></span><i aria-hidden="true">⭐</i></button>`}).join('');
+ trQ('#trbs').value='';trSonhoRes('');try{photoObs()}catch(e){}}
+function trSonhoRes(q){const n=trNorm(q.trim()),W=desOf(dxMe().id);let L=[];
+ if(n){L=[...new Set(D.map(d=>d[0]).filter(x=>trNorm(x).includes(n)).concat(CT.map(c=>c[0]).filter(c=>trNorm(c).includes(n))))].slice(0,8)}
+ else L=W.filter(x=>!trQ(`#trsonhos [data-trsn="${CSS.escape(x)}"]`));
+ trQ('#trsres').innerHTML=L.map(x=>`<button type="button" class="trpa" data-trsn="${esc(x)}" aria-pressed="${W.includes(pfix(x))}">${CTN.has(x)?trFlag(CTN.get(x)[1]):'⭐'} ${esc(x)}</button>`).join('')}
+function trSonhoTog(x,b){try{const id=dxMe().id,k=pfix(x),a=desOf(id),on=a.includes(k),nv=on?a.filter(y=>y!==k):a.concat(k);st.desejos=Object.assign({},st.desejos,{[id]:nv});LS.set('pontes_desejos',J_(nv));save();
+ trQQ(`[data-trsn="${CSS.escape(x)}"]`).forEach(e=>e.setAttribute('aria-pressed',String(!on)));if(!on&&navigator.vibrate)navigator.vibrate(8);if(b.closest('#trsres')&&trQ('#trbs').value){trQ('#trbs').value='';trSonhoRes('')}}catch(e){console.error(e)}}
 window.trFinal=()=>{const t=document.getElementById('tour');if(!t)return;t.hidden=false;document.documentElement.classList.add('trab');trGo(5)};
 // 5 · o que vem depois
 function trP5(){const x=TR.sel,pl=x&&st.plan[x.w.id];trQ('#trk5').textContent=pl?`🎉 ${pl.d} está no plano`:'E depois';
  trQQ('.trcarta').forEach(c=>c.classList.remove('vis'));trQQ('.trcarta').forEach((c,k)=>trLater(()=>c.classList.add('vis'),150+k*130));
- trQ('#trfim').textContent='Explorar à vontade';const g=trQ('#trgoog');g.hidden=!!USER||!FB}
-trQ('#trbars').innerHTML='<i></i>'.repeat(6);
+ trQ('#trfim').textContent='Explorar à vontade';try{const n=mapOf(dxMe()).length,w=desOf(dxMe().id).length;if(n||w)trQ('#trdi').textContent=`Seu mapa já tem ${n} ${n===1?'país':'países'}${w?` e ${w} ${w===1?'desejo':'desejos'}`:''}. Lá ficam as viagens feitas, as conquistas e a retrospectiva.`}catch(e){}const g=trQ('#trgoog');g.hidden=!!USER||!FB}
+trQ('#trbars').innerHTML='<i></i>'.repeat(TRO.length);
 document.getElementById('tour').addEventListener('click',e=>{const t=e.target;let b;
  if((b=t.closest('[data-trgo]')))return trGo(+b.dataset.trgo);
- if(t.closest('#trback'))return trGo(TR.at-1);
+ if(t.closest('#trback'))return trGo(TRO[TRO.indexOf(TR.at)-1]);
+ if((b=t.closest('[data-trpa]')))return trPaisTog(b.dataset.trpa,b);
+ if((b=t.closest('[data-trsn]')))return trSonhoTog(b.dataset.trsn,b);
  if(t.closest('#trskip'))return trClose();
  if((b=t.closest('[data-tric]')))return trEscolhe(b.dataset.tric);
  if(t.closest('[data-trcal]')){trClose();go('feriados');return}
@@ -5838,12 +5903,14 @@ document.getElementById('tour').addEventListener('click',e=>{const t=e.target;le
  if(t.closest('#trfim')){const x=TR.sel;trClose();if(x){st.w=x.w.id;save()}if(CURT!=='destinos')go('destinos');else if(window.exVolta)setTimeout(window.exVolta,350);return}
  if(t.closest('#trgoog')){trClose();if(FB)FB.login();return}});
 trQ('#trbusca').addEventListener('input',e=>trLista(e.target.value));
+trQ('#trbp').addEventListener('input',e=>trPaisLista(e.target.value));trQ('#trbs').addEventListener('input',e=>trSonhoRes(e.target.value));
+trQ('#trbs').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=trQ('#trsres [data-trsn]');if(b)b.click()}});trQ('#trbp').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=trQ('#trpaises [data-trpa]');if(b)b.click()}});
 trQ('#trbusca').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=trQ('.trcid');if(b)b.click()}});
 document.getElementById('tour').addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();trClose()}});
 // deslizar para os lados entre os passos
 (()=>{let x0=null;const p=document.getElementById('trpalco');p.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
- p.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)<60||e.target.closest('.trposters,.trchips,.trlista'))return;
-  if(dx<0&&TR.at!==1&&TR.at<5)trGo(TR.at+1);else if(dx>0)trGo(TR.at-1)})})();
+ p.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)<60||e.target.closest('.trposters,.trchips,.trlista,.trpaises,.trsonhos'))return;
+  const i=TRO.indexOf(TR.at);if(dx<0&&TR.at!==1&&TR.at!==5&&i<TRO.length-1)trGo(TRO[i+1]);else if(dx>0&&i>0)trGo(TRO[i-1])})})();
 document.addEventListener('click',e=>{if(e.target.closest('[data-tour]')){e.preventDefault();trOpen(false)}});
 trMaybe();
 
