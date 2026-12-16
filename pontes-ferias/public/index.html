@@ -882,9 +882,58 @@ dialog.vgd::backdrop{background:rgb(0 0 0/.5);backdrop-filter:blur(2px)}
 .vgcards button:disabled{opacity:.45}
 .vgct{margin:16px 0 8px;font-size:15px}.vgct small{color:var(--mut);font-weight:400}
 .vgck{display:flex;gap:8px;align-items:center;margin-top:18px;font-size:14px}
+.vgpr button{flex:1;min-width:0;border:0;border-top:3px solid var(--bd);background:none;text-align:left;padding:6px 0 0;display:grid;gap:1px;color:var(--mut);cursor:pointer}
+.vgpr button span{font-size:12px}.vgpr button b{font-size:12px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vgpr button.ok{border-color:var(--acc)}.vgpr button.on{border-color:var(--acc)}.vgpr button.on span{color:var(--acc);font-weight:600}.vgpr button:disabled{opacity:.45;cursor:default}
+.vghx b{color:var(--ink);font-weight:600;margin-right:6px}
+.vgnow{border:0;background:none;color:var(--acc);font-weight:600;min-height:44px;padding:0 8px;margin-left:auto}.vgft .vgnow+.vgb1{margin-left:0}
+.vgcal .calg button.pas{opacity:.28;cursor:default}
+.vgmes{display:grid;grid-template-columns:repeat(4,1fr)}
+.vgpt,.vgpc2,.vgvb,.vgkt{position:relative;overflow:hidden;isolation:isolate;border:0;padding:0;border-radius:16px;color:#fff;text-align:left;background:linear-gradient(140deg,var(--deep),color-mix(in srgb,var(--deep) 55%,#000));cursor:pointer;transition:transform .15s,box-shadow .15s}
+.vgpt::after,.vgpc2::after,.vgvb::after,.vgkt::after{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgb(0 0 0/.74),rgb(0 0 0/.18) 55%,rgb(0 0 0/.05));pointer-events:none}
+.vgpim{position:absolute;inset:0;z-index:0;background:center/cover no-repeat;transition:transform .5s ease,filter .2s}
+.vgptx{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;height:100%;padding:10px 12px}
+.vgptx b{font-size:15px;font-weight:600;line-height:1.2;text-shadow:0 1px 3px rgb(0 0 0/.4)}.vgptx b .fl{width:18px;height:auto;border-radius:3px;vertical-align:-2px;margin-right:2px}
+.vgptx small{font-size:12px;color:rgb(255 255 255/.86);line-height:1.3}
+.vgptx i{position:absolute;top:9px;left:10px;font-style:normal;font-size:11px;font-weight:600;background:rgb(255 255 255/.92);color:#111;border-radius:999px;padding:3px 8px}
+.vgpck{position:absolute;z-index:3;top:8px;right:8px;width:24px;height:24px;border-radius:50%;border:2px solid rgb(255 255 255/.9);background:rgb(0 0 0/.22);color:transparent;display:grid;place-items:center;font-size:13px;font-weight:700}
+.vgpt[aria-pressed=true],.vgpc2[aria-pressed=true],.vgvb[aria-pressed=true],.vgkt[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--acc),0 6px 18px -8px rgb(0 0 0/.5)}
+[aria-pressed=true]>.vgpck{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.vgvb:disabled{opacity:.4;cursor:default}
+@media (hover:hover){.vgpt:hover .vgpim,.vgpc2:hover .vgpim,.vgvb:not(:disabled):hover .vgpim,.vgkt:hover .vgpim{transform:scale(1.05)}}
+.vgpt:active,.vgpc2:active,.vgvb:active,.vgkt:active{transform:scale(.97)}
+.vgpts{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:2px 18px 8px;scrollbar-width:none}.vgpts::-webkit-scrollbar{display:none}
+.vgpt{flex:0 0 160px;height:150px;scroll-snap-align:start}
+.vgpt .vgptx em{position:absolute;top:10px;left:12px;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgb(255 255 255/.9)}
+.vgpt .vgptx i{position:static;background:none;color:#fff;padding:0;font-weight:500;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vgpg{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.vgpc2{aspect-ratio:5/4}
+.vgsurp{background:linear-gradient(135deg,var(--acc2),var(--deep))}.vgsurp::after{background:none}.vgsurp .vgptx em{font-style:normal;font-size:28px;margin-bottom:auto}
+.vgint,.vgrt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.vgint button,.vgrt button{border:1px solid var(--bd);background:var(--bg);border-radius:14px;padding:12px 10px;text-align:left;display:grid;align-content:start;gap:4px;min-height:64px}
+.vgint button small,.vgrt button small{color:var(--mut);font-size:12px;line-height:1.3}
+.vgint [aria-pressed=true],.vgrt [aria-pressed=true]{border-color:var(--acc);background:var(--tint);color:var(--acc)}
+.vgdots{display:flex;align-items:center;height:16px;margin-bottom:4px}.vgdots i{position:relative;width:9px;height:9px;border-radius:50%;background:var(--acc);flex:none}
+.vgdots i+i{margin-left:10px}.vgdots i+i::before{content:'';position:absolute;right:100%;top:3.5px;width:10px;height:2px;background:var(--sub)}
+.vd-um i+i{display:none}.vd-varios i:nth-child(4){display:none}.vd-multi i:nth-child(n+3){background:var(--acc2)}.vd-multi i:nth-child(3)::before{background:none;border-top:2px dashed var(--mid);height:0}
+.vgrd{display:flex;flex-wrap:wrap;gap:5px;min-height:16px;margin-bottom:4px;align-items:center}.vgrd i{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.vgvg{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.vgvb{height:104px}
+.vgkg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.vgkt{aspect-ratio:1}.vgkt .vgptx{padding:8px}.vgkt .vgptx b{font-size:13px}
+.vgkt .vgptx i{display:none;white-space:nowrap;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--acc);color:var(--on)}
+.vgkt[aria-pressed=true] .vgpim{filter:grayscale(1) brightness(.55)}.vgkt[aria-pressed=true] .vgptx i{display:block}
+@media (min-width:560px){.vgpg{grid-template-columns:repeat(3,1fr)}.vgkg{grid-template-columns:repeat(4,1fr)}.vgvg{grid-template-columns:repeat(4,1fr)}}
+@media (prefers-reduced-motion:reduce){.vgpim,.vgpt,.vgpc2,.vgvb,.vgkt{transition:none}}
 .vgli{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
 .vgcard{border:1px solid var(--bd);background:var(--bg);border-radius:16px;padding:14px;text-align:left;display:grid;gap:4px}
 .vgcard:hover{border-color:var(--mid)}.vgcard small{color:var(--mut)}.vgcard span{font-size:14px}
+.vgcov{position:relative;overflow:hidden;isolation:isolate;border-radius:20px;min-height:200px;margin:4px 0 6px;display:flex;align-items:flex-end;color:#fff;background:linear-gradient(140deg,var(--deep),color-mix(in srgb,var(--deep) 55%,#000))}
+.vgcov::after{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgb(0 0 0/.78),rgb(0 0 0/.15) 60%,rgb(0 0 0/.05));pointer-events:none}
+.vgcvt{position:relative;z-index:2;padding:16px 16px 14px}.vgcov .vgti{color:#fff;margin:0}.vgcov .vgwh{color:rgb(255 255 255/.85);margin-top:4px}.vgcov .vgren{filter:drop-shadow(0 1px 2px rgb(0 0 0/.5))}
+.vgcvs{position:absolute;z-index:2;top:12px;right:12px;display:flex}.vgcvs .vgpim{position:relative;inset:auto;width:44px;height:44px;border-radius:50%;border:2px solid #fff;margin-left:-12px;background-color:var(--deep)}
+.vgsph{display:block;width:calc(100% + 28px);height:130px;margin:-14px -14px 12px;border:0;border-radius:16px 16px 0 0;background:linear-gradient(140deg,var(--deep),color-mix(in srgb,var(--deep) 55%,#000)) center/cover no-repeat;position:relative;padding:0;cursor:pointer}
+.vgsph span{position:absolute;top:10px;left:10px;font-size:12px;font-weight:600;background:rgb(255 255 255/.92);color:#111;border-radius:999px;padding:3px 8px}
+.vgst{overflow:hidden}
+.vgcard.vgcp{padding-top:0;overflow:hidden}.vgcph{display:block;height:96px;margin:0 -14px 8px;background:linear-gradient(140deg,var(--deep),color-mix(in srgb,var(--deep) 55%,#000)) center/cover no-repeat}
 .vgtop{margin-bottom:8px}.vgbk{border:0;background:none;color:var(--acc);padding:6px 0;min-height:40px}
 .vgti{display:flex;align-items:center;gap:6px}.vgren{border:0;background:none;font-size:16px}
 .vgwh{color:var(--mut);font-size:14px;margin-top:6px}
@@ -4980,14 +5029,14 @@ function vgNew(pre){const w=win(st.w),s=stats(w.v[vi(w)]);
  if(pre&&pre.id)VG.id=pre.id;vgW();const dl=$('#vgd');if(!dl.open)dl.showModal()}
 function vgOk(){const q=VG.q;if(VG.step===0){if(q.modo==='datas'){if(!q.a||!q.b)return'Escolham a ida e a volta, ou toquem numa ponte.';if(q.b<q.a)return'A volta está antes da ida.';if(vgN(q)>60)return'Até 60 dias por viagem.'}else{if(!q.meses.length)return'Escolham pelo menos um mês.';if(!(+q.dias>=2))return'Quantos dias? Pelo menos 2.'}}
  if(VG.step===1&&!q.surp&&!q.paises.length)return'Escolham um país ou toquem em "Me surpreenda".';return''}
-var VG_STEPS=['Quando','Para onde','Estilo','Já conhecem'];
+var VG_STEPS=['Quando','Para onde','Estilo','Já foram'];
 // datas da viagem: calendário (toque na ida e na volta) e botões de um dia antes/depois em cada ponta
 function vgDatas(q){const a=q.a?P(q.a):null,b=q.b?P(q.b):null;if(!VG.calM){const r=a||new Date();VG.calM=new Date(r.getFullYear(),r.getMonth(),1)}
  const PT={};WIN.forEach(w=>{if(w.free)return;const t=stats(w.v[vi(w)]);days(key(t.a),key(t.b)).forEach(d=>{PT[key(d)]=PT[key(d)]||w})});
- const mes=M0=>{const y=M0.getFullYear(),m=M0.getMonth(),n=new Date(y,m+1,0).getDate(),p0=(new Date(y,m,1).getDay()+6)%7;let h='';for(let i=0;i<p0;i++)h+='<i></i>';
-  for(let d=1;d<=n;d++){const D_=new Date(y,m,d),k=key(D_),dw=D_.getDay(),inS=q.a&&q.b&&k>=q.a&&k<=q.b,c=['d'];if(PT[k]&&!inS)c.push('pt');if(inS)c.push('sel');if(inS&&k===q.a)c.push('ini');if(inS&&k===q.b)c.push('fim');if(HS.has(k))c.push('fer');if(dw%6===0)c.push('fds');if(VG.pk===k)c.push('pick');
+ const T0=key(new Date()),mes=M0=>{const y=M0.getFullYear(),m=M0.getMonth(),n=new Date(y,m+1,0).getDate(),p0=(new Date(y,m,1).getDay()+6)%7;let h='';for(let i=0;i<p0;i++)h+='<i></i>';
+  for(let d=1;d<=n;d++){const D_=new Date(y,m,d),k=key(D_),dw=D_.getDay(),inS=q.a&&q.b&&k>=q.a&&k<=q.b,c=['d'];if(PT[k]&&!inS)c.push('pt');if(inS)c.push('sel');if(inS&&k===q.a)c.push('ini');if(inS&&k===q.b)c.push('fim');if(HS.has(k))c.push('fer');if(dw%6===0)c.push('fds');if(VG.pk===k)c.push('pick');const pas=k<T0;if(pas)c.push('pas');
    if(PT[k]&&!inS){const pv=PT[key(new Date(y,m,d-1))],nx=PT[key(new Date(y,m,d+1))];if(pv!==PT[k]||dw===1)c.push('cpa');if(nx!==PT[k]||dw===0)c.push('cpb')}
-   h+=`<button type="button" class="${c.join(' ')}" data-vgcd="${k}"${PT[k]?` title="${esc(PT[k].n)}"`:''}>${d}</button>`}
+   h+=`<button type="button" class="${c.join(' ')}" data-vgcd="${k}"${PT[k]?` title="${esc(PT[k].n)}"`:''}${pas?' disabled':''}>${d}</button>`}
   return`<div class="vgmo"><b class="vgmn">${(x=>x[0].toUpperCase()+x.slice(1))(M0.toLocaleDateString('pt-BR',{month:'long'}))} ${M0.getFullYear()}</b><div class="calw">${['S','T','Q','Q','S','S','D'].map(x=>`<span>${x}</span>`).join('')}</div><div class="calg">${h}</div></div>`};
  const M=VG.calM,M2=new Date(M.getFullYear(),M.getMonth()+1,1);let sum='';
  if(a&&b&&b>=a){const t=stats(['',q.a,q.b]),liv=t.off-t.vac;sum=`<b>${t.off} ${t.off===1?'dia':'dias'}</b> · ${t.vac?`${t.vac} ${t.vac===1?'dia':'dias'} de férias`:'sem gastar férias'}${liv&&t.vac?` · ${liv} de fim de semana e feriado`:''}`}
@@ -4996,23 +5045,54 @@ function vgDatas(q){const a=q.a?P(q.a):null,b=q.b?P(q.b):null;if(!VG.calM){const
  return`<div class="vgdx">${pe('a','Ida')}${pe('b','Volta')}</div><p class="vgdsum" aria-live="polite">${sum}</p>
   <div class="vgcal"><div class="vgcn"><button type="button" data-vgcm="-1" aria-label="Mês anterior">‹</button><button type="button" data-vgcm="1" aria-label="Próximo mês">›</button></div><div class="vgcms">${mes(M)}${mes(M2)}</div>
   <p class="vgleg"><i class="l1"></i>pontes <i class="l2"></i>feriado <i class="l3"></i>sua viagem</p></div>`}
-function vgW(){const q=VG.q,s=VG.step,body=[];
+// ---- assistente visual: fotos nos cartões, barra de passos que mostra o que já foi escolhido ----
+var VG_VEM={tudo:'✨',o:'🧭',p:'🏖️',c:'🏛️',n:'🏞️',v:'🏔️',k:'⛷️',m:'🤿'},VGPR=null;
+function vgOkAt(s){const o=VG.step;VG.step=s;const m=vgOk();VG.step=o;return!m}
+function vgStepVal(i){const q=VG.q;
+ if(i===0){if(q.modo==='datas'){if(!(q.a&&q.b&&q.b>=q.a))return'';const a=P(q.a),b=P(q.b);return a.getMonth()===b.getMonth()?`${a.getDate()}–${b.getDate()} ${MES[a.getMonth()]}`:`${a.getDate()} ${MES[a.getMonth()]}–${b.getDate()} ${MES[b.getMonth()]}`}return q.meses.length?q.dias+' dias · '+q.meses.map(m=>MES[m]).join('/'):''}
+ if(i===1)return q.surp?'✨ Surpresa':q.paises.slice(0,2).join(', ')+(q.paises.length>2?' +'+(q.paises.length-2):'');
+ if(i===2)return(VG.max||0)>=2?(VIBES.find(x=>x[0]===q.obj)||['','Tudo'])[1]+(q.intent==='um'?'':' · '+(VG_RIT[q.ritmo]||VG_RIT.medio).n):'';
+ if(i===3)return(VG.max||0)>=3?'opcional':'';return''}
+// países que combinam com as datas: média dos 3 melhores lugares no mês, só o que dá para alcançar bem com os dias que vocês têm
+function vgPaisRank(q){const ms=vgMeses(q),N=vgN(q),ck=[q.orig,ms.join(','),N].join('|');if(VGPR&&VGPR.k===ck)return VGPR.r;
+ VGO=vgOrig(q);const mh=maxH(N)*1.3,TS=taste(),qq={modo:'flex',meses:ms,obj:'tudo'},by=new Map();
+ D.forEach(d=>{const fh=vgFh(d);if(!(fh<=mh))return;const sc=vgSc(d,qq,TS);if(sc==null)return;ctry(d).forEach(c=>{const a=by.get(c)||[];a.push({d,sc,fh});by.set(c,a)})});
+ const r=[...by.entries()].map(([c,a])=>{a.sort((x,y)=>y.sc-x.sc);const k=Math.min(3,a.length);return{c,d:a[0].d,fh:Math.min(...a.map(x=>x.fh)),n:a.length,s:a.slice(0,k).reduce((x,y)=>x+y.sc,0)/k-(a.length<2?.8:0)}}).sort((x,y)=>y.s-x.s);
+ VGPR={k:ck,r};return r}
+function vgPaisInfo(c,q){const r=vgPaisRank(q).find(x=>x.c===c);if(r)return r;const L=D.filter(d=>ctry(d).includes(c));VGO=vgOrig(q);return L.length?{c,d:L[0],fh:vgFh(L[0]),n:L.length,s:null}:{c,d:null,fh:null,n:0,s:null}}
+// lugar que representa cada estilo nos países escolhidos (ou no que dá para alcançar, se for surpresa)
+function vgVibeRep(q){const ms=vgMeses(q),m=ms[0],TS=taste(),cs=q.surp?null:new Set(q.paises);VGO=vgOrig(q);const mh=maxH(vgN(q))*1.3,K=vgKnown(),out={};
+ const pool=D.filter(d=>cs?ctry(d).some(c=>cs.has(c)):vgFh(d)<=mh);
+ VIBES.forEach(([k])=>{let b=null,bs=-1;pool.forEach(d=>{const s=vgSc1(d,k,m,TS);if(s==null)return;const v=s-(K.has(d[0])?1.5:0);if(v>bs){bs=v;b=d}});out[k]=b?{d:b,n:pool.filter(d=>vgTags(d,k)).length}:null});return out}
+function vgPhCard(cls,attrs,ph,inner){return`<button type="button" class="${cls}${ph?'':' noph'}" ${attrs}><span class="vgpim"${ph?` data-ph="${esc(ph)}"`:''}></span><span class="vgpck" aria-hidden="true">✓</span><span class="vgptx">${inner}</span></button>`}
+function vgW(){const q=VG.q,s=VG.step,body=[];VG.max=Math.max(VG.max||0,s);
+ const keep=new Map();document.querySelectorAll('#vgds .vgpim[data-ph]').forEach(el=>{if(el.style.backgroundImage)keep.set(el.dataset.ph,el.style.backgroundImage)});
  if(s===0){body.push(`<div class="vgor vgor0">Saindo de<button type="button" id="vgo">${esc(origRec(q.orig||st.orig).nome)} ▾</button><small>troque se essa viagem sai de outra cidade</small></div><h3>Quando vocês querem ir?</h3><div class="vgseg" role="group"><button type="button" data-vgset="modo:datas" aria-pressed="${q.modo==='datas'}">Datas certas</button><button type="button" data-vgset="modo:flex" aria-pressed="${q.modo==='flex'}">Sou flexível</button></div>`);
-  if(q.modo==='datas'){body.push(vgDatas(q)+`<p class="vgh">Partir de uma ponte de ${Y} (depois dá para esticar):</p><div class="vgch">${WIN.filter(w=>!w.free).map(w=>{const v=w.v[vi(w)],on=q.a===v[1]&&q.b===v[2];return`<button type="button" data-vgw="${w.id}" aria-pressed="${on}"><b>${esc(w.n)}</b><small>${fmt(P(v[1]))} → ${fmt(P(v[2]))}</small></button>`}).join('')}</div>`)}
-  else body.push(`<p class="vgh">Em que mês? Pode escolher mais de um.</p><div class="vgch vgm">${MES.map((m,i)=>`<button type="button" data-vgm="${i}" aria-pressed="${q.meses.includes(i)}">${m}</button>`).join('')}</div><p class="vgh">Quantos dias?</p><div class="vgch vgm">${[3,4,5,7,10,14,21].map(n=>`<button type="button" data-vgset="dias:${n}" aria-pressed="${+q.dias===n}">${n}</button>`).join('')}<label class="vgnum">outro<input type="number" id="vgn" min="2" max="60" value="${esc(q.dias)}"></label></div>`)}
- if(s===1){body.push(`<h3>Para onde?</h3><div class="vgpa"><input id="vgp" list="vgcl" placeholder="Digite um país (Itália, Japão…)" autocomplete="off"><datalist id="vgcl">${vgCountries().map(c=>`<option value="${esc(c)}">`).join('')}</datalist></div>
-  <div class="vgch">${q.paises.map(c=>`<button type="button" class="vgpc" data-vgpx="${esc(c)}" aria-pressed="true">${esc(c)} ✕</button>`).join('')}<button type="button" data-vgset="surp:${q.surp?0:1}" aria-pressed="${!!q.surp}">✨ Me surpreenda</button></div>
-  ${q.surp?'<p class="vgh">O app escolhe o país pelo clima, pelo objetivo e pela distância. Dá para pedir outro no resultado.</p>':''}
-  <p class="vgh">E a ideia é…</p><div class="vgcards">${Object.entries(VG_INT).map(([k,o])=>`<button type="button" data-vgset="intent:${k}" aria-pressed="${q.intent===k}"><b>${o.n}</b><small>${o.t}</small></button>`).join('')}</div>`)}
- if(s===2){body.push(`<h3>Que tipo de viagem?</h3><div class="vgch">${VIBES.map(([k,n])=>`<button type="button" data-vgset="obj:${k}" aria-pressed="${q.obj===k}">${n}</button>`).join('')}</div>
-  <p class="vgh">Ritmo</p><div class="vgcards">${Object.entries(VG_RIT).map(([k,o])=>`<button type="button" data-vgset="ritmo:${k}" aria-pressed="${q.ritmo===k}"${q.intent==='um'?' disabled':''}><b>${o.n}</b><small>${o.t}</small></button>`).join('')}</div>${q.intent==='um'?'<p class="vgh">Com "um lugar só" o ritmo não muda nada.</p>':''}`)}
- if(s===3){const K=vgKnown(),cs=q.surp?[]:q.paises,dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean));
-  const L=D.filter(d=>ctry(d).some(c=>cs.includes(c))).sort((a,b)=>a[0].localeCompare(b[0],'pt'));
-  body.push(`<h3>Que lugares vocês já conhecem?</h3>${!L.length?'<p class="vgh">Como o país vai ser surpresa, marquem no resultado: cada parada tem "Já conheço".</p>':`<p class="vgh">Toquem nos lugares onde já foram. Fica salvo para as próximas viagens.</p>${cs.map(c=>{const l=L.filter(d=>ctry(d).includes(c));return`<h4 class="vgct">${esc(c)} <small>${l.length} lugares</small></h4><div class="vgch">${l.map(d=>`<button type="button" data-vgk="${esc(d[0])}" aria-pressed="${K.has(d[0])||dia.has(d[0])}">${esc(d[0])}</button>`).join('')}</div>`}).join('')}`}
+  if(q.modo==='datas'){const t0=key(new Date()),PW=WIN.filter(w=>!w.free&&w.v[vi(w)][2]>=t0);
+   if(PW.length)body.push(`<p class="vgh vghx"><b>Pontes de ${Y}</b> um toque e as datas estão prontas</p><div class="vgpts">${PW.map(w=>{const v=w.v[vi(w)],t=stats(v),pl=st.plan[w.id],ph=pl&&pl.d&&dest(pl.d)?pl.d:null,on=q.a===v[1]&&q.b===v[2];
+    return vgPhCard('vgpt',`data-vgw="${w.id}" aria-pressed="${on}"`,ph,`<em>${MES[P(v[1]).getMonth()]}</em><b>${esc(w.n)}</b><small>${fmtR(P(v[1]),P(v[2]))}</small><small>${t.off} dias · ${t.vac?t.vac+' de férias':'sem férias'}</small>${ph?`<i>📍 ${esc(pl.d)}</i>`:''}`)}).join('')}</div><p class="vgh vghx"><b>Ou outras datas</b></p>`);
+   body.push(vgDatas(q))}
+  else body.push(`<p class="vgh">Em que mês? Pode escolher mais de um.</p><div class="vgch vgm vgmes">${MES.map((m,i)=>`<button type="button" data-vgm="${i}" aria-pressed="${q.meses.includes(i)}">${m}</button>`).join('')}</div><p class="vgh">Quantos dias?</p><div class="vgch vgm">${[3,4,5,7,10,14,21].map(n=>`<button type="button" data-vgset="dias:${n}" aria-pressed="${+q.dias===n}">${n}</button>`).join('')}<label class="vgnum">outro<input type="number" id="vgn" min="2" max="60" value="${esc(q.dias)}"></label></div>`)}
+ if(s===1){const R=vgPaisRank(q),ms=vgMeses(q),mm=ms.map(m=>MES[m]).join('/'),lim=VG.pmais?36:11,sel=q.paises.filter(c=>!R.slice(0,lim).some(r=>r.c===c)),show=sel.map(c=>vgPaisInfo(c,q)).concat(R.slice(0,lim));
+  body.push(`<h3>Para onde?</h3><div class="vgpa"><input id="vgp" list="vgcl" placeholder="🔎 Buscar um país (Itália, Japão…)" autocomplete="off"><datalist id="vgcl">${vgCountries().map(c=>`<option value="${esc(c)}">`).join('')}</datalist></div>
+  <p class="vgh vghx"><b>Combinam com ${esc(mm)}</b> pelo clima e pela distância · pode escolher mais de um</p>
+  <div class="vgpg">${vgPhCard('vgpc2 vgsurp',`data-vgset="surp:${q.surp?0:1}" aria-pressed="${!!q.surp}"`,null,`<em>✨</em><b>Me surpreenda</b><small>O app escolhe o país</small>`)}
+  ${show.map(r=>{const d=r.d,m=ms[0];return vgPhCard('vgpc2',`data-vgpt="${esc(r.c)}" aria-pressed="${q.paises.includes(r.c)}"`,d&&d[0],`<b>${flag(r.c)} ${esc(r.c)}</b><small>${d?`${d[6][m]<10?'❄️':d[6][m]<18?'⛅':'☀️'} ${d[6][m]}° · ✈️ ${hrs(r.fh)} h`:''}</small>${r.s!=null&&r.s>=7.5?'<i>bom agora</i>':''}`)}).join('')}</div>
+  ${R.length>lim?`<button type="button" class="lnk vgmais" data-vgpmais>${VG.pmais?'Mostrar menos':'Mais países'}</button>`:''}
+  <p class="vgh vghx"><b>E a ideia é…</b></p><div class="vgint">${Object.entries(VG_INT).map(([k,o])=>`<button type="button" data-vgset="intent:${k}" aria-pressed="${q.intent===k}"><span class="vgdots vd-${k}" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>${o.n}</b><small>${o.t}</small></button>`).join('')}</div>`)}
+ if(s===2){const RP=vgVibeRep(q),N=vgN(q),nights=Math.max(1,N-1),onde=q.surp?'no que dá para alcançar':'em '+q.paises.join(', ');
+  body.push(`<h3>Que tipo de viagem?</h3><p class="vgh">Exemplos ${esc(onde)} em ${esc(vgMeses(q).map(m=>MES[m]).join('/'))}.</p><div class="vgvg">${VIBES.slice().sort((a,b)=>!RP[a[0]]-!RP[b[0]]).map(([k,n])=>{const r=RP[k];return r?vgPhCard('vgvb',`data-vgset="obj:${k}" aria-pressed="${q.obj===k}"`,r.d[0],`<b>${VG_VEM[k]||''} ${n}</b><small>ex.: ${esc(r.d[0])}</small>`):`<button type="button" class="vgvb noph" disabled><span class="vgptx"><b>${VG_VEM[k]||''} ${n}</b><small>nada assim ${esc(onde)}</small></span></button>`}).join('')}</div>
+  ${q.intent==='um'?'':(()=>{const kn=o=>Math.min(nights,8,Math.max(2,Math.round(nights/(o.p+.35)))),ks=Object.values(VG_RIT).map(kn);if(ks.every(x=>x===ks[0]))return`<p class="vgh vghx"><b>Ritmo</b> com ${N} dias cabem ${ks[0]} lugares, em qualquer ritmo</p>`;return`<p class="vgh vghx"><b>Ritmo</b> em ${N} dias</p><div class="vgrt">${Object.entries(VG_RIT).map(([k,o])=>{const n=kn(o);return`<button type="button" data-vgset="ritmo:${k}" aria-pressed="${q.ritmo===k}"><span class="vgrd" aria-hidden="true">${'<i></i>'.repeat(n)}</span><b>${o.n}</b><small>≈ ${n} lugares · ${o.t.replace(/ em cada lugar|, mais lugares/,'')}</small></button>`}).join('')}</div>`})()}`)}
+ if(s===3){const K=vgKnown(),cs=q.surp?[]:q.paises,dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean)),kall=VG.kall||[];
+  const L=D.filter(d=>ctry(d).some(c=>cs.includes(c)));
+  body.push(`<h3>Que lugares vocês já conhecem?</h3>${!L.length?'<p class="vgh">Como o país vai ser surpresa, marquem no resultado: cada parada tem "Já conheço".</p>':`<p class="vgh">Toquem onde já foram: o app evita repetir. Fica salvo para as próximas viagens.</p>${cs.map(c=>{const l=L.filter(d=>ctry(d).includes(c)),all=kall.includes(c),lv=all?l:l.slice(0,12);return`<h4 class="vgct">${flag(c)} ${esc(c)} <small>${l.length} lugares</small></h4><div class="vgkg">${lv.map(d=>vgPhCard('vgkt',`data-vgk="${esc(d[0])}" aria-pressed="${K.has(d[0])||dia.has(d[0])}"`,d[0],`<b>${esc(d[0])}</b><i>Já fomos</i>`)).join('')}</div>${l.length>12?`<button type="button" class="lnk vgmais" data-vgkall="${esc(c)}">${all?'Mostrar menos':'Ver todos os '+l.length}</button>`:''}`}).join('')}`}
   <label class="vgck"><input type="checkbox" id="vgik"${q.incKnown?' checked':''}> Pode sugerir lugares que já conhecemos</label>`)}
- $('#vgds').innerHTML=`<div class="vghd"><div class="vgpr">${VG_STEPS.map((n,i)=>`<span class="${i<s?'ok':i===s?'on':''}">${n}</span>`).join('')}</div><button type="button" class="vgx" data-vgclose aria-label="Fechar">✕</button></div>
+ const can=i=>i<=VG.max||[...Array(i).keys()].every(vgOkAt),now=s>=1&&s<3&&vgOkAt(0)&&vgOkAt(1);
+ $('#vgds').innerHTML=`<div class="vghd"><div class="vgpr">${VG_STEPS.map((n,i)=>{const v=vgStepVal(i);return`<button type="button" data-vgstep="${i}" class="${i<s?'ok':i===s?'on':''}"${i===s?' aria-current="step"':''}${can(i)?'':' disabled'}><span>${n}</span><b>${v?esc(v):'&nbsp;'}</b></button>`}).join('')}</div><button type="button" class="vgx" data-vgclose aria-label="Fechar">✕</button></div>
  <div class="vgbd">${body.join('')}<p class="vger" id="vger" role="alert"></p></div>
- <div class="vgft"><button type="button" class="vgb2" data-vgprev ${s?'':'hidden'}>Voltar</button><button type="button" class="vgb1" data-vgnext>${s===3?(VG.id?'Refazer viagem':'Montar viagem'):'Próximo'}</button></div>`}
+ <div class="vgft"><button type="button" class="vgb2" data-vgprev ${s?'':'hidden'}>Voltar</button>${now?'<button type="button" class="vgnow" data-vgnow>Montar já</button>':''}<button type="button" class="vgb1" data-vgnext>${s===3?(VG.id?'Refazer viagem':'Montar viagem'):'Próximo'}</button></div>`;
+ document.querySelectorAll('#vgds .vgpim[data-ph]').forEach(el=>{const b=keep.get(el.dataset.ph);if(b){el.style.backgroundImage=b;el.dataset.phd=el.dataset.ph;el.closest('.noph')&&el.closest('.noph').classList.remove('noph')}});
+ try{photoObs()}catch(e){}}
 // do Explorar: a ideia montada (paradas, noites e datas da ponte) vira uma viagem já pronta para ajustar
 function vgDeMonta(){const w=dW(),s=stats(w.v[vi(w)]),ps=(EX.stops||[]).filter(p=>vgD(p.nome));if(!ps.length){vgNew('ponte');return}
  const nt=EX.nt||[],paises=[...new Set(ps.flatMap(p=>ctry(vgD(p.nome))))];
@@ -5029,16 +5109,21 @@ document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgcd
  if(ds.vgcm){const M=VG.calM;VG.calM=new Date(M.getFullYear(),M.getMonth()+(+ds.vgcm),1);vgWk();return}
  if(ds.vgsh){const[k,d]=ds.vgsh.split(':');if(!q[k])return;const x=P(q[k]);x.setDate(x.getDate()+(+d));q[k]=key(x);if(k==='a'&&q.b&&q.a>q.b)q.b=q.a;if(k==='b'&&q.a&&q.b<q.a)q.a=q.b;VG.pk=null;vgWk();return}
  const k=ds.vgcd;if(!VG.pk){VG.pk=k;q.a=k;q.b=''}else{if(k<VG.pk){q.a=k;q.b=VG.pk}else{q.a=VG.pk;q.b=k}VG.pk=null}vgWk()});
-document.addEventListener('click',e=>{const t=e.target.closest('[data-vgnew],[data-vgclose],[data-vgprev],[data-vgnext],[data-vgset],[data-vgw],[data-vgm],[data-vgpx],[data-vgk]');if(!t)return;
+document.addEventListener('click',e=>{const t=e.target.closest('[data-vgnew],[data-vgclose],[data-vgprev],[data-vgnext],[data-vgset],[data-vgw],[data-vgm],[data-vgpx],[data-vgk],[data-vgstep],[data-vgpt],[data-vgpmais],[data-vgkall],[data-vgnow]');if(!t)return;
  if(t.dataset.vgnew!==undefined){e.preventDefault();const pre=t.dataset.vgnew||null;if(!pre&&USER&&FB&&GROUPS.length>1&&!t.closest('#vgds'))return vgQual();vgNew(pre);return}
  if(!VG){return}
  const q=VG.q,ds=t.dataset;
  if(ds.vgclose!==undefined){VG=null;$('#vgd').close();return}
  if(ds.vgprev!==undefined){VG.step=Math.max(0,VG.step-1);vgW();return}
  if(ds.vgnext!==undefined){const m=vgOk();if(m){$('#vger').textContent=m;return}if(VG.step===3){vgFinish();return}VG.step++;if(VG.step===3&&q.surp){vgFinish();return}vgW();$('#vgds .vgbd').scrollTop=0;return}
- if(ds.vgset){const[k,x]=ds.vgset.split(':');q[k]=k==='dias'?+x:k==='surp'?!!+x:x;vgW();return}
+ if(ds.vgset){const[k,x]=ds.vgset.split(':');q[k]=k==='dias'?+x:k==='surp'?!!+x:x;if(k==='surp'&&q.surp)q.paises=[];if(k==='modo')vgW();else vgWk();return}
+ if(ds.vgstep){const to=+ds.vgstep;for(let j=0;j<to;j++)if(!vgOkAt(j)){VG.step=j;vgW();$('#vger').textContent=vgOk();return}VG.step=to;vgW();$('#vgds .vgbd').scrollTop=0;return}
+ if(ds.vgpt){const c=ds.vgpt;q.paises=q.paises.includes(c)?q.paises.filter(x=>x!==c):q.paises.concat(c);if(q.paises.length)q.surp=false;vgWk();return}
+ if(ds.vgpmais!==undefined){VG.pmais=!VG.pmais;vgWk();return}
+ if(ds.vgkall){const c=ds.vgkall,a=VG.kall||[];VG.kall=a.includes(c)?a.filter(x=>x!==c):a.concat(c);vgWk();return}
+ if(ds.vgnow!==undefined){if(vgOkAt(0)&&vgOkAt(1))vgFinish();return}
  if(ds.vgw){const w=win(ds.vgw),v=w.v[vi(w)];q.a=v[1];q.b=v[2];VG.pk=null;VG.calM=new Date(P(v[1]).getFullYear(),P(v[1]).getMonth(),1);vgWk();return}
- if(ds.vgm){const m=+ds.vgm;q.meses=q.meses.includes(m)?q.meses.filter(x=>x!==m):q.meses.concat(m).sort((a,b)=>a-b);vgW();return}
+ if(ds.vgm){const m=+ds.vgm;q.meses=q.meses.includes(m)?q.meses.filter(x=>x!==m):q.meses.concat(m).sort((a,b)=>a-b);vgWk();return}
  if(ds.vgpx){q.paises=q.paises.filter(c=>c!==ds.vgpx);vgW();return}
  if(ds.vgk){const n=ds.vgk,K=new Set(st.known||[]),on=t.getAttribute('aria-pressed')==='true';if(on)K.delete(n);else K.add(n);st.known=[...K];save();t.setAttribute('aria-pressed',String(!on));return}
 });
@@ -5071,12 +5156,15 @@ function vgAll(){let gid='',gn='';try{gid=GID||'';gn=GDOC&&GDOC.nome||''}catch(e
  if(multiG())GROUPS.filter(g=>g.id!==gid).forEach(g=>{(g.res||[]).forEach(x=>{if(x&&typeof x==='object'&&typeof x.t==='string')L.push(Object.assign({},x,{g:g.id,gn:g.nome||'Grupo',fora:1}))})});
  return L}
 var VGIT=[],VGPAST=false;
+// foto do cartão: primeira parada do roteiro, ou o destino que aparece no título
+function vgCardPh(x){try{if(x.k==='viagem'&&!x.fora){const v=vgGet(x.ref),n=v&&v.stops&&v.stops[0]&&v.stops[0].n;if(n&&dest(n))return n}
+ const t=String(x.t||'');if(dest(t))return t;return t.split(/ → |, | e /).find(n=>dest(n))||null}catch(e){return null}}
 var VGK={ponte:'🌉 Ponte',ferias:'🗓️ Férias',viagem:'🧳 Roteiro',feita:'📔 Diário'};
 function vgList(){const t0=new Date();t0.setHours(0,0,0,0);const all=vgAll(),mg=multiG();VGIT=all;
  const ok=d=>d&&!isNaN(P(d)),fu=all.filter(x=>x.k!=='feita'&&ok(x.a)&&P(x.b)>=t0).sort((a,b)=>P(a.a)-P(b.a)),sd=all.filter(x=>x.k==='viagem'&&!ok(x.a)),
   pa=all.filter(x=>x.k==='feita'||(x.k==='viagem'&&ok(x.b)&&P(x.b)<t0)).sort((a,b)=>P(b.a)-P(a.a));
  const card=x=>{const i=VGIT.indexOf(x),dd=ok(x.a)?Math.round((P(x.a)-t0)/864e5):null;
-  return`<button type="button" class="vgcard vgk-${esc(x.k)}${x.fora?' fora':''}" data-vgit="${i}"><span class="vgtag"><i>${VGK[x.k]||''}</i>${mg&&x.gn?`<em class="vggr">👥 ${esc(x.gn)}</em>`:''}${x.who?`<em class="vgso">Só ${esc(x.who)}</em>`:''}</span><b>${esc(x.t)}</b><small>${ok(x.a)?fmtR(P(x.a),P(x.b)):'sem data ainda'}${x.sub?' · '+esc(x.sub):''}${dd!=null&&dd>=0&&x.k!=='feita'?` · <span class="vgcd">${dd===0?'hoje':dd===1?'amanhã':'em '+dd+' dias'}</span>`:''}</small></button>`};
+  const ph=vgCardPh(x);return`<button type="button" class="vgcard vgk-${esc(x.k)}${x.fora?' fora':''}${ph?' vgcp':''}" data-vgit="${i}">${ph?`<span class="vgcph" data-ph="${esc(ph)}"></span>`:''}<span class="vgtag"><i>${VGK[x.k]||''}</i>${mg&&x.gn?`<em class="vggr">👥 ${esc(x.gn)}</em>`:''}${x.who?`<em class="vgso">Só ${esc(x.who)}</em>`:''}</span><b>${esc(x.t)}</b><small>${ok(x.a)?fmtR(P(x.a),P(x.b)):'sem data ainda'}${x.sub?' · '+esc(x.sub):''}${dd!=null&&dd>=0&&x.k!=='feita'?` · <span class="vgcd">${dd===0?'hoje':dd===1?'amanhã':'em '+dd+' dias'}</span>`:''}</small></button>`};
  const sec=(h,sub,a,more)=>a.length?`<section class="vgsec"><h3>${h}</h3>${sub?`<p class="note">${sub}</p>`:''}<div class="vgli">${a.map(card).join('')}</div>${more||''}</section>`:'';
  const np=8,paV=VGPAST?pa:pa.slice(0,np);
  $('#vgr').innerHTML=(fu.length||sd.length||pa.length?'':'<p class="note">Nenhuma viagem ainda. Marquem uma ponte no Ano, ou respondam quatro perguntas em “Criar viagem” e o app monta uma.</p>')
@@ -5107,7 +5195,7 @@ function vgShow(v){VGO=vgOrig(v.q);const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMe
  const first=S[0],last=S[S.length-1],pr=first?Math.round((vgPr(first)+vgPr(last))/20)*10:0;
  const bd=q.modo==='flex'&&v.stops.length?vgBest(v):[];const K=vgKnown();
  const stop=(s,i)=>{const d=S[i];if(!d)return'';const sc=vgSc1(d,q.obj,m,taste()),pa=PR[d[0]]||['',0],alt=VGALT===i?vgAlts(v,i,C):null;
-  return`<li class="vgst${s.fix?' fx':''}"><div class="vgsh"><span class="vgnu">${i+1}</span><div class="vgsn"><button type="button" class="vgnm" data-vgdd="${esc(d[0])}">${esc(d[0])}</button><small>${esc(d[1])}${K.has(d[0])?' · já conhecem':''}</small>
+  return`<li class="vgst${s.fix?' fx':''}"><button type="button" class="vgsph" data-ph="${esc(d[0])}" data-vgdd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}">${sc!=null?`<span>⭐ ${nf(sc)}</span>`:''}</button><div class="vgsh"><span class="vgnu">${i+1}</span><div class="vgsn"><button type="button" class="vgnm" data-vgdd="${esc(d[0])}">${esc(d[0])}</button><small>${esc(d[1])}${K.has(d[0])?' · já conhecem':''}</small>
    <div class="vgsm">${sc!=null?`<b>${nf(sc)}</b> em ${MES[m]}`:''} · ${d[6][m]}° · ${d[7][m]} dias de chuva${(d[9]||[]).includes(m+1)?' · <span class="vgw">época de risco</span>':''}</div></div>
    <div class="vgnt" aria-label="Noites"><button type="button" data-vgnm="${i}" aria-label="Menos uma noite">−</button><b>${esc(s.noites)}</b><span>${s.noites===1?'noite':'noites'}</span><button type="button" data-vgnp="${i}" aria-label="Mais uma noite">+</button></div></div>
    <p class="vgbl">${esc(d[8])}</p>
@@ -5116,8 +5204,9 @@ function vgShow(v){VGO=vgOrig(v.q);const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMe
  const hop=h=>h?`<li class="vghop"><span>${h.ic}</span>${h.m} · ~${vgHt(h.h)} · ${Math.round(h.km)} km <small>estimado</small></li>`:'';
  const ins=VGADD?vgIns(v,C):null;
  $('#vgr').innerHTML=`<div class="vgtop"><button type="button" class="vgbk" data-vgback>← Viagens</button>
+  <div class="vgcov${first?'':' noph'}"><span class="vgpim"${first?` data-ph="${esc(first[0])}"`:''}></span>${S.length>1?`<span class="vgcvs" aria-hidden="true">${S.slice(1,4).map(d=>d?`<span class="vgpim" data-ph="${esc(d[0])}"></span>`:'').join('')}</span>`:''}<div class="vgcvt">
   <h2 class="vgti">${esc(v.nome||vgName(v))} <button type="button" class="vgren" data-vgren aria-label="Renomear">✏️</button></h2>
-  <p class="vgwh">${(q.orig||'BCN')!=='BCN'?'saindo de '+esc(vgOrig(q).nome)+' · ':''}${esc(vgWhen(q))} · ${esc(q.surp?'surpresa: '+(v.auto||[]).join(', '):(q.paises||[]).join(', '))}${v.viz&&v.viz.length?' + vizinhos ('+esc(v.viz.join(', '))+')':''} · ${esc(VG_INT[q.intent]?VG_INT[q.intent].n:'')} · ${esc((VIBES.find(x=>x[0]===q.obj)||['','Tudo'])[1])}</p></div>
+  <p class="vgwh">${(q.orig||'BCN')!=='BCN'?'saindo de '+esc(vgOrig(q).nome)+' · ':''}${esc(vgWhen(q))} · ${esc(q.surp?'surpresa: '+(v.auto||[]).join(', '):(q.paises||[]).join(', '))}${v.viz&&v.viz.length?' + vizinhos ('+esc(v.viz.join(', '))+')':''} · ${esc(VG_INT[q.intent]?VG_INT[q.intent].n:'')} · ${esc((VIBES.find(x=>x[0]===q.obj)||['','Tudo'])[1])}</p></div></div></div>
  ${bd.length?`<section class="vgbd2"><h4>Melhores datas</h4><p class="vgh">Clima das paradas e quantos dias de férias cada opção custa (fins de semana e feriados de Barcelona não contam).</p><div class="vgch">${bd.map(b=>`<button type="button" data-vgbd="${b.a}|${b.b}"><b>${fmt(P(b.a))} → ${fmt(P(b.b))}</b><small>${b.vac} ${b.vac===1?'dia':'dias'} de férias · clima ${nf(b.cs)}${b.cf?' · choca com algo marcado':''}</small></button>`).join('')}</div></section>`:''}
  ${!S.length?`<p class="note">Não achamos lugares para essas respostas${q.incKnown?'':' (talvez porque vocês já conhecem os lugares daqui)'}. Tentem outro objetivo, outro mês ou outro país.</p>`:`<ol class="vgtl">
   <li class="vgfly"><span>✈️</span>${esc(VGO.nome)} → ${esc(first[0])} · ~${vgHt(vgFh(first))}${vgIata(first)?' · '+vgIata(first):''}${VGO.bcn?'':(r=>' <small>'+(r==null?'estimado':r>0?'direto':'com escala')+'</small>')(vgKm(VGO.p,first)<350?null:fhReal(VGO,first))}</li>
@@ -5130,6 +5219,8 @@ function vgShow(v){VGO=vgOrig(v.q);const q=v.q,S=v.stops.map(s=>vgD(s.n)),m=vgMe
  <div class="vgbtns"><button type="button" class="vgb1" data-vgredo>Refazer com outras opções</button>${q.surp?'<button type="button" class="vgb2" data-vgoc>Outro país</button>':''}<button type="button" class="vgb2" data-vgedit>Editar respostas</button><button type="button" class="vgb2 vgdel" data-vgdel>Apagar</button></div>
  <p class="vgh">Salva automaticamente e sincronizada entre os celulares. Os deslocamentos são estimados pela distância.</p>`}
 function vgPonte(q){if(q.modo!=='datas'||!q.a)return null;let best=null;WIN.forEach(w=>{if(w.free||w.id==='livre')return;w.v.forEach((v,j)=>{const a=v[1]>q.a?v[1]:q.a,b=v[2]<q.b?v[2]:q.b;if(a>b)return;const ov=(P(b)-P(a))/864e5+1,un=(Math.max(+P(v[2]),+P(q.b))-Math.min(+P(v[1]),+P(q.a)))/864e5+1,s=ov/un;if(!best||s>best.s)best={w,j,s}})});return best}
+// fotos da lista e do roteiro carregam ao aparecer na tela
+(()=>{const a=vgShow,b=vgList;vgShow=function(v){a(v);try{photoObs()}catch(e){}};vgList=function(){b();try{photoObs()}catch(e){}}})();
 function vgChain(p){const v=p&&p.vg&&vgGet(p.vg);return v&&v.stops.length>1?v.stops.map(s=>s.n).join(' → '):null}
 // roteiro (aba Roteiros) de uma viagem de várias paradas, nas datas da ponte do plano
 function vgTrip(w,pv,p){const v=vgGet(p.vg);VGO=vgOrig(v&&v.q);const S=v.stops.map(s=>vgD(s.n));if(S.some(x=>!x))return null;const wv=w.v[Math.min(pv,w.v.length-1)],s=stats(wv),a0=s.a;
