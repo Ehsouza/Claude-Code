@@ -517,6 +517,7 @@ dialog.tfd[open]{display:flex}dialog.tfd::backdrop{background:rgb(0 0 0/.5)}
 @keyframes ddin{from{transform:translateX(40px);opacity:0}}
 .ddw::backdrop{background:rgb(0 0 0/.45)}
 .stp.wcom{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent)}.wcn{font-size:.72em;font-weight:700;padding:1px 6px;border-radius:999px;background:color-mix(in srgb,var(--acc) 22%,transparent);margin-left:2px}.wsug{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}.wsug .note{flex-basis:100%}.stp.wadd{border-style:dashed}
+.demob{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom));z-index:60;font-size:12px;padding:6px 12px;border-radius:999px;background:#2b2140;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.25);white-space:nowrap}.demob a{color:#f4c46b;margin-left:8px;font-weight:600}@media (min-width:900px){.demob{bottom:14px}}
 .ddwant{font:inherit;font-size:.8rem;font-weight:600;margin:6px 0 2px;padding:5px 11px;border-radius:999px;border:1px solid var(--bd);background:transparent;color:var(--ink);cursor:pointer}.ddwant.on{background:color-mix(in srgb,var(--acc) 16%,transparent);border-color:var(--acc)}
 .dds{height:100%;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
 .ddgw{position:relative;flex:none;aspect-ratio:16/9;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 22%,var(--pan)),var(--pan))}
@@ -2237,6 +2238,35 @@ html.trab,html.trab body{overflow:hidden}
  </div>
 </div>
 <script src="d3.min.js"></script>
+<script>
+// modo teste (?demo): grupo fictício só neste aparelho, sem conta e sem tocar no Firebase. ?demo=novo recomeça, ?sairdemo sai.
+var DEMO=(function(){try{const q=new URLSearchParams(location.search);if(q.has('sairdemo')){sessionStorage.removeItem('pontes_demo');history.replaceState(null,'',location.pathname+location.hash);return false}
+ if(q.has('demo')){sessionStorage.setItem('pontes_demo','1');if(q.get('demo')==='novo')Object.keys(localStorage).filter(k=>k.indexOf('demo:')===0).forEach(k=>localStorage.removeItem(k));history.replaceState(null,'',location.pathname+location.hash)}
+ return sessionStorage.getItem('pontes_demo')==='1'}catch(e){return false}})();
+if(DEMO){const sp=Storage.prototype,g=sp.getItem,s=sp.setItem,r=sp.removeItem,k=function(t,x){return t===window.localStorage&&/^pontes/.test(x)?'demo:'+x:x};
+ sp.getItem=function(x){return g.call(this,k(this,x))};sp.setItem=function(x,v){return s.call(this,k(this,x),v)};sp.removeItem=function(x){return r.call(this,k(this,x))};
+ if(!localStorage.getItem('pontes2027')){const T=(id,t,d,a,b,who,c,r,n)=>({id,t,d,a,b,who,c,r,n,src:'demo:'+id});
+  localStorage.setItem('pontes2027',JSON.stringify({
+   pessoas:[{id:'lia',nome:'Lia'},{id:'bruno',nome:'Bruno',cal:'ES-MD'},{id:'carla',nome:'Carla',cal:'PT'},{id:'davi',nome:'Davi',cal:'ES-AN'}],
+   me:'Lia',
+   mapas:{lia:['Brasil','Espanha','Portugal','França','Itália','Marrocos','Grécia','Argentina','Chile','Reino Unido','Países Baixos','Mallorca'],
+    bruno:['Brasil','Espanha','Portugal','França','Alemanha','Tchéquia','Áustria','Hungria','Marrocos','Estados Unidos','México','Peru','Japão'],
+    carla:['Portugal','Espanha','França','Itália','Grécia','Croácia','Turquia','Egito','Marrocos','Tailândia','Vietnã','Islândia'],
+    davi:['Espanha','Portugal','Itália','Marrocos','Brasil','Colômbia','Cuba','Noruega','Suécia','Dinamarca']},
+   desejos:{lia:['Japão','Islândia','Noruega','Peru','Vietnã'],bruno:['Islândia','Noruega','Tailândia','Geórgia'],carla:['Japão','Peru','Noruega','Argentina'],davi:['Japão','Islândia','Grécia','Turquia']},
+   want:['Noruega','Japão','Geórgia'],
+   trips:[T('d1','Lisboa e Sintra','Lisboa','2025-04-17','2025-04-21','dois',['Portugal'],{lia:{g:9},bruno:{g:8},carla:{g:9},davi:{g:8}},'Pastel de nata todo dia e o pôr do sol no Miradouro.'),
+    T('d2','Marrakech','Marrakech','2025-10-10','2025-10-13',['lia','bruno','davi'],['Marrocos'],{lia:{g:8},bruno:{g:9},davi:{g:7}},'Bruno negociou um tapete por meia hora e não comprou.'),
+    T('d3','Roma','Roma','2024-12-06','2024-12-09',['lia','carla'],['Itália'],{lia:{g:10},carla:{g:9}},''),
+    T('d4','Atenas e ilhas','Atenas','2026-06-20','2026-06-28',['carla','davi'],['Grécia'],{carla:{g:9},davi:{g:9}},''),
+    T('d5','Porto','Porto','2026-03-19','2026-03-22','dois',['Portugal'],{lia:{g:8},bruno:{g:8},carla:{g:10}},'Faltou o Davi dar nota.')],
+   plans:{'2027':{santa:{v:0,d:'Sevilha'},merce:{v:1,d:'Atenas'},tots:{v:0,d:'Viena'}}},
+   busy:[{t:'Casamento da prima',a:'2027-05-14',b:'2027-05-17',who:'carla'},{t:'Congresso',a:'2027-09-20',b:'2027-09-24',who:'bruno'}],
+   ex:[{t:'Islândia (só a Lia)',a:'2027-08-02',b:'2027-08-12',who:'lia'}],
+   budget:25,budget2:22,m2:1,m3:1}));
+  localStorage.setItem('pontes_eu','lia');localStorage.setItem('pontes_wel','1');localStorage.setItem('pontes_tour','1')}
+ document.addEventListener('DOMContentLoaded',function(){const b=document.createElement('div');b.className='demob';b.innerHTML='🧪 Modo teste · grupo fictício neste aparelho <a href="?demo=novo">Recomeçar</a> <a href="?sairdemo">Sair</a>';document.body.appendChild(b)})}
+</script>
 <script>
 {
 // paleta do redesign: ?paleta=salvia|menta|pistache|original (o app lembra a escolha)
@@ -4901,7 +4931,7 @@ function dxCard(x,i,nz){const nos=NP()>1;
 let DXV='eu';try{DXV=localStorage.getItem('pontes_dxv')||'eu'}catch(e){}
 const dxVis=()=>NP()>1&&DXV==='g'?'g':'eu';
 function dxVisUI(){const v=dxVis(),b=document.getElementById('dxvis');
- if(b)b.innerHTML=NP()<2?`<span class="dxv1">📔 Meu diário</span>`:`<button type="button" data-dxv="eu" aria-pressed="${v==='eu'}">📔 ${esc(meFixed()&&MEUID?'Meu diário':(dxMe().nome||'Eu'))}</button><button type="button" data-dxv="g" aria-pressed="${v==='g'}">👥 ${esc((()=>{try{return grNome()}catch(e){return 'Grupo'}})())}</button>${meFixed()?'':`<button type="button" class="dxeu" data-dxeu title="Trocar quem usa este aparelho" aria-label="Trocar quem usa este aparelho">⇄</button>`}`;
+ if(b)b.innerHTML=NP()<2?`<span class="dxv1">📔 Meu diário</span>`:`<button type="button" data-dxv="eu" aria-pressed="${v==='eu'}">📔 ${esc(meFixed()&&MEUID?'Meu diário':(dxMe().nome||'Eu'))}</button><button type="button" data-dxv="g" aria-pressed="${v==='g'}">👥 ${esc((()=>{try{const n=GDOC&&GDOC.nome;return n&&n.length<=16?n:'Grupo'}catch(e){return 'Grupo'}})())}</button>${meFixed()?'':`<button type="button" class="dxeu" data-dxeu title="Trocar quem usa este aparelho" aria-label="Trocar quem usa este aparelho">⇄</button>`}`;
  const m=document.getElementById('dmeu'),g=document.getElementById('dgrpx');if(m)m.hidden=v!=='eu';if(g)g.hidden=v!=='g';
  const h=document.querySelector('[data-tab=diario] .dlh h3');if(h)h.textContent=v==='g'?'Viagens do grupo':NP()>1?'Minhas viagens':'Viagens'}
 // conquistas individuais: seguem a pessoa em qualquer grupo
@@ -6278,7 +6308,7 @@ document.addEventListener('change',e=>{const t=e.target;
 // quem é você no grupo: na primeira vez, escolhe uma das pessoas ainda sem conta ou entra como pessoa nova
 function whoAsk(){const free=PEOPLE().filter(p=>!p.uid);$('#acts').innerHTML=`<div class="acth"><h3>Quem é você neste grupo?</h3></div><p>O grupo “${esc((GDOC&&GDOC.nome)||'')}” já tem estas pessoas. Se uma delas é você, escolha para ficar com as suas notas e votos.</p><div class="acw">${free.map(p=>`<button type="button" class="mapb" data-acwho="${esc(p.id)}">Sou ${esc(p.nome)}</button>`).join('')}<button type="button" class="add" data-acwho="+">Sou uma pessoa nova</button></div>`;const d=$('#acct');if(!d.open)d.showModal()}
 (async()=>{try{
- const r=await fetch('/__/firebase/init.json');if(!r.ok)return;const cfg=await r.json();if(!cfg||!cfg.projectId)return;
+ if(DEMO)return; const r=await fetch('/__/firebase/init.json');if(!r.ok)return;const cfg=await r.json();if(!cfg||!cfg.projectId)return;
  const B='/fb/';// cópia local do Firebase 10.12.2 (nada de script vindo de fora)
  const [A,AU,FS]=await Promise.all(['firebase-app.js','firebase-auth.js','firebase-firestore.js'].map(f=>import(B+f)));
  const app=A.initializeApp(cfg),auth=AU.getAuth(app),db=FS.getFirestore(app),gref=g=>FS.doc(db,'grupos',g),legacy=FS.doc(db,'planos','compartilhado');
