@@ -79,6 +79,11 @@
 - Avaliações públicas a partir das notas do diário (precisa de muitos usuários, de uma parte pública no banco e de moderação).
 - Selo de época por destino (festival, auge da estação).
 
-## Nesta sessão
+## Andamento
 
-Fase 0 (0.1 e 0.2) e começo da Fase 1 (1.1 e 1.2), tudo no site de teste, com testes automáticos e capturas de tela antes de cada envio.
+- **17/12 · no site de teste:**
+  - 0.1 (o saldo por pessoa já existia em `st.bud`; entraram a semana de trabalho `st.wk` e o meio dia `st.meio`);
+  - 0.2 (`st.cid`, migrado de `st.known`);
+  - 1.1, 1.2, 1.3.
+- **1.4 já existia:** "Flexível · uma semana em setembro" nas datas do Explorar.
+- **Falta no 1.1:** as próprias pontes ainda são calculadas para quem trabalha de segunda a sexta. O custo de cada uma já usa a semana de cada pessoa.
