@@ -518,6 +518,22 @@ dialog.tfd[open]{display:flex}dialog.tfd::backdrop{background:rgb(0 0 0/.5)}
 .ddw::backdrop{background:rgb(0 0 0/.45)}
 .stp.wcom{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent)}.wcn{font-size:.72em;font-weight:700;padding:1px 6px;border-radius:999px;background:color-mix(in srgb,var(--acc) 22%,transparent);margin-left:2px}.wsug{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}.wsug .note{flex-basis:100%}.stp.wadd{border-style:dashed}
 .demob{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom));z-index:60;font-size:12px;padding:6px 12px;border-radius:999px;background:#2b2140;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.25);white-space:nowrap}.demob a{color:#f4c46b;margin-left:8px;font-weight:600}@media (min-width:900px){.demob{bottom:14px}}
+.mpkt{padding:12px 16px 4px;display:flex;flex-direction:column;gap:10px;border-bottom:1px solid var(--bd)}
+.mpkm{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--pan);align-self:flex-start}
+.mpkm button{font:inherit;font-weight:600;font-size:14px;border:0;background:transparent;color:var(--mut);border-radius:999px;padding:8px 14px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.mpkm button small{font-size:12px;font-weight:700;padding:1px 7px;border-radius:999px;background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.mpkm button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.12)}
+#mpkq{font:inherit;font-size:16px;width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);margin-bottom:8px}
+.mpkct{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -18px 10px;padding:0 18px}.mpkct::-webkit-scrollbar{display:none}
+.mpkct button{flex:none;font:inherit;font-size:13px;font-weight:600;border:1px solid var(--bd);background:transparent;color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer}
+.mpkct button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.vgpg.mpkg{margin-bottom:6px;grid-template-columns:repeat(3,1fr);gap:8px}.mpkc{aspect-ratio:1}.mpkc .vgptx{padding:8px 9px}.mpkc .vgptx b{font-size:13.5px}.mpkc .vgptx small{font-size:11px}.mpkc .vgpck{width:22px;height:22px;top:6px;right:6px}.mpkc .vgptx i{top:7px;left:7px;font-size:10px;padding:2px 6px}
+.mpksel{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.mpkch{font:inherit;font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:5px;border:1px solid color-mix(in srgb,var(--acc) 55%,transparent);background:color-mix(in srgb,var(--acc) 12%,transparent);color:var(--ink);border-radius:999px;padding:5px 8px 5px 10px;cursor:pointer}
+.mpkch i{font-style:normal;font-size:11px;color:var(--mut)}.mpkch[aria-pressed=false]{opacity:.45;text-decoration:line-through}.mpkch .fl{width:16px;height:auto;border-radius:2px}
+.mpkc.noph{background:linear-gradient(140deg,color-mix(in srgb,var(--deep) 80%,var(--acc2)),var(--deep))}
+.mpkn{align-self:center;font-size:13px}.mpk .vgft .vgb1{min-width:0;padding-left:28px;padding-right:28px}.mpkab{margin:6px 0 4px}
+@media (min-width:601px){.vgpg.mpkg{grid-template-columns:repeat(4,1fr)}}
 .ddwant{font:inherit;font-size:.8rem;font-weight:600;margin:6px 0 2px;padding:5px 11px;border-radius:999px;border:1px solid var(--bd);background:transparent;color:var(--ink);cursor:pointer}.ddwant.on{background:color-mix(in srgb,var(--acc) 16%,transparent);border-color:var(--acc)}
 .dds{height:100%;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
 .ddgw{position:relative;flex:none;aspect-ratio:16/9;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 22%,var(--pan)),var(--pan))}
@@ -2151,6 +2167,7 @@ html.trab,html.trab body{overflow:hidden}
 <dialog id="pnt" class="pnt" aria-labelledby="pntt"><div class="pnts" id="pnts"></div></dialog>
 <dialog id="dd" class="ddw" aria-labelledby="ddt"><div class="dds" id="dds"></div></dialog>
 <dialog id="vgd" class="vgd" aria-label="Criar viagem"><div class="vgds" id="vgds"></div></dialog>
+<dialog id="mpk" class="vgd mpk" aria-label="Marcar países"><div class="vgds" id="mpks"></div></dialog>
 <dialog id="cmpd" class="cmpd" aria-label="Comparar destinos"><div class="cmps" id="cmps"></div></dialog>
 <div class="cmpbar" id="cmpbar" hidden></div>
 <dialog id="wrap" class="wrapd" aria-label="Retrospectiva"></dialog>
@@ -3582,13 +3599,13 @@ function mapOf(p){if(MEUID&&p.uid===MEUID&&MYMAP)return MYMAP;if(p.uid&&PMAPS[p.
 function mapsDerive(){mapasInit();const P_=PEOPLE(),all=P_.map(p=>p.id),K=new Map();P_.forEach(p=>mapOf(p).forEach(c=>{if(!K.has(c))K.set(c,[]);if(!K.get(c).includes(p.id))K.get(c).push(p.id)}));
  st.seen=[...K.keys()];const w={};K.forEach((ids,c)=>{if(ids.length<all.length)w[c]=ids.length===1?ids[0]:ids});st.seenw=w}
 // muda quem conhece o país c: cada um só muda o próprio mapa (e o de quem ainda não tem conta)
-function setKnows(c,ids,quiet){mapasInit();const blocked=[];let mine=false;
+function setKnows(c,ids,quiet,noR){mapasInit();const blocked=[];let mine=false;
  PEOPLE().forEach(p=>{const cur=mapOf(p).includes(c),want=ids.includes(p.id);if(cur===want)return;
   if(MEUID&&p.uid===MEUID){MYMAP=want?[...(MYMAP||[]),c]:(MYMAP||[]).filter(x=>x!==c);mine=true}
   else if(MEUID&&p.uid){blocked.push(p.nome)}
   else{const a=(st.mapas[p.id]||[]).filter(x=>x!==c);if(want)a.push(c);st.mapas=Object.assign({},st.mapas,{[p.id]:a})}});
  if(mine)myMapSave();if(blocked.length&&!quiet)toast('Cada um cuida do próprio mapa: só '+esc(blocked.join(' e '))+' '+(blocked.length>1?'podem':'pode')+' mudar o '+(blocked.length>1?'deles':'seu')+'.');
- st.sel=null;save();render()}
+ st.sel=null;save();if(!noR)render()}
 // tira o país dos mapas que você pode mudar; quem tem conta e conhece continua conhecendo
 function unKnow(c){const keep=PEOPLE().filter(p=>MEUID&&p.uid&&p.uid!==MEUID&&mapOf(p).includes(c)).map(p=>p.id);setKnows(c,keep,1);if(keep.length)toast('Saiu do seu mapa. '+esc(keep.map(pname).join(' e '))+' ainda '+(keep.length>1?'conhecem':'conhece')+'.')}
 function myMapSave(){try{localStorage.setItem('pontes_mymap',JSON.stringify(MYMAP))}catch(e){}if(typeof FB!=='undefined'&&FB&&FB.putMap)FB.putMap()}
@@ -4863,7 +4880,7 @@ const DX={key:'',it:[],at:-1,run:0,cam:0,vb:[0,0,960,500],play:0,O:null,modo:'eu
 function dxMe(){const P_=PEOPLE();return P_.find(p=>p.id===me)||P_[0]}
 function desOf(pid){const r=(st.desejos||{})[pid];return Array.isArray(r)?r.map(pfix):[]}
 function myWHas(c){try{return desOf(dxMe().id).includes(pfix(c))}catch(e){return false}}
-function togMyWant(c){const k=pfix(c),id=dxMe().id,on=myWHas(k),a=desOf(id).filter(x=>x!==k);if(!on)a.push(k);st.desejos=Object.assign({},st.desejos,{[id]:a});LS.set('pontes_desejos',J_(a));save();render();if(!on)toast('⭐ '+esc(k)+' entrou nos seus desejos')}
+function togMyWant(c,noR){const k=pfix(c),id=dxMe().id,on=myWHas(k),a=desOf(id).filter(x=>x!==k);if(!on)a.push(k);st.desejos=Object.assign({},st.desejos,{[id]:a});LS.set('pontes_desejos',J_(a));save();if(noR)return;render();if(!on)toast('⭐ '+esc(k)+' entrou nos seus desejos')}
 function desInit(){try{const id=dxMe().id;if(desOf(id).length)return;const a=JSON.parse(LS.get('pontes_desejos')||'[]');if(Array.isArray(a)&&a.length){st.desejos=Object.assign({},st.desejos,{[id]:a.filter(x=>typeof x==='string')});save()}}catch(e){}}
 const dxKn=p=>new Set(mapOf(p).map(pfix));
 const dxTripsOf=pid=>st.trips.filter(z=>z.a&&z.b&&whoIds(z.who).includes(pid));
@@ -4977,21 +4994,75 @@ function renderMeu(){const w=document.getElementById('dmeuw');if(!w)return;const
  <div class="dmst">${[[C.length,C.length===1?'país':'países'],[cont.size,cont.size===1?'continente':'continentes'],[T.length,T.length===1?'viagem':'viagens'],[dias,dias===1?'dia viajando':'dias viajando']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}</div>
  <h3 class="rth">Meus países</h3><p class="note">${C.length} de 195 países (${(C.length/195*100).toFixed(1).replace('.',',')}% do mundo). Os que vêm das viagens entram sozinhos; os marcados à mão dá para tirar.</p>
  <div class="dpass">${C.length?C.map(chip).join(''):'<span class="note">Nenhum ainda.</span>'}</div>
- <form class="bf dwf" data-meuf="c"><input id="dmeuc" list="clist" placeholder="País onde já esteve (ex.: Portugal)" aria-label="País onde você já esteve" autocomplete="off"><button type="submit" class="pri">＋ Marcar</button></form>
+ <p class="mpkab"><button type="button" class="tfnew" data-mpkopen="c">🗺️ Marcar onde já fui</button></p>
  <h3 class="rth">⭐ Para onde sonho ir</h3><p class="note">Seus desejos sobem no ranking do Explorar.${n>1?' Os desejos de todo mundo aparecem juntos no diário do grupo.':''}</p>
  <div class="dpass">${dl.length?dl.map(x=>`<span class="stp wt"><span>⭐ ${flag(x)}${esc(x)}</span><button type="button" class="lnk" data-meudx="${esc(x)}" aria-label="Tirar ${esc(x)} dos desejos">×</button></span>`).join(''):'<span class="note">Nenhum ainda.</span>'}</div>
- <form class="bf dwf" data-meuf="d"><input list="clist" placeholder="País ou ilha (ex.: Japão, Sardenha)" aria-label="Lugar que você quer conhecer" autocomplete="off"><button type="submit" class="pri">⭐ Adicionar</button></form>
+ <p class="mpkab"><button type="button" class="tfnew" data-mpkopen="d">⭐ Escolher desejos</button></p>
  <h3 class="rth">Minhas conquistas</h3><p class="note">${ok.length} de ${ACH_EU.length} desbloqueadas${n>1?' · as do grupo ficam no diário do grupo':''}</p>
  <div class="dach">${achHtml(L,MEALL)}</div>${L.length>ok.length+3?`<p><button type="button" class="mapb" data-meall>${MEALL?'Mostrar menos':'Ver todas'}</button></p>`:''}`}
 document.addEventListener('click',e=>{const t=e.target;if(!t.closest('#dmeu'))return;let b;
  if((b=t.closest('[data-meux]'))){const c=b.dataset.meux,me_=dxMe().id;setKnows(c,PEOPLE().filter(q=>q.id!==me_&&mapOf(q).includes(c)).map(q=>q.id),1);renderDiary();return}
  if((b=t.closest('[data-meudx]'))){togMyWant(b.dataset.meudx);renderDiary();return}
- if(t.closest('[data-meall]')){MEALL=!MEALL;renderMeu()}});
+ if(t.closest('[data-meall]')){MEALL=!MEALL;renderMeu()}
+ if((b=t.closest('[data-mpkopen]'))){mpkOpen(b.dataset.mpkopen)}});
 document.addEventListener('submit',e=>{const f=e.target.closest('#dmeu [data-meuf]');if(!f)return;e.preventDefault();const i=f.querySelector('input'),v=pfix(i.value.trim());if(!v)return;
  const ok_=CTN.has(v)||ILHA[v]||D.some(d=>ctry(d).includes(v));if(!ok_){toast('Não achei “'+esc(i.value.trim())+'”. Escolha um país da lista.');return}
  if(f.dataset.meuf==='c'){const me_=dxMe().id;if(dxKn(dxMe()).has(v)){toast(esc(v)+' já está no seu mapa');i.value='';return}setKnows(v,[...new Set([...PEOPLE().filter(q=>mapOf(q).includes(v)).map(q=>q.id),me_])],1);toast('🗺️ '+esc(v)+' entrou no seu mapa')}
  else{if(!myWHas(v))togMyWant(v);else toast(esc(v)+' já está nos seus desejos')}
  i.value='';renderDiary()});
+// seletor de países do diário: buscar, tocar nas fotos, marcar onde já foi ou quer ir
+const MPK={m:'c',q:'',ct:'',all:0,mudou:0};let MPKI=null;
+const MPK_CT=['Europa','América do Sul','América do Norte','África','Ásia','Oceania','Ilhas'];
+const MPK_POP=['Portugal','Espanha','França','Itália','Reino Unido','Alemanha','Estados Unidos','Argentina','Brasil','México','Grécia','Países Baixos','Marrocos','Japão','Chile','Suíça'];
+function mpkIdx(){if(MPKI)return MPKI;const cnt=new Map(),ph=new Map();
+ D.forEach(d=>{ctry(d).map(cfix).forEach(c=>{cnt.set(c,(cnt.get(c)||0)+1);if(!ph.has(c))ph.set(c,d[0])});if(ILHA[d[0]]){cnt.set(d[0],(cnt.get(d[0])||0)+1);ph.set(d[0],d[0])}});
+ const L=[...CTN.keys()].map(c=>({c,ct:contOf(c)||'Ásia',il:0})).concat(Object.keys(ILHA).map(c=>({c,ct:'Ilhas',il:1})));
+ L.forEach(x=>{x.n=cnt.get(x.c)||0;x.ph=ph.get(x.c)||null;x.k=norm(x.c+' '+(ALIAS[x.c]||'')+(x.il?' '+ILHA[x.c]:''))});
+ return MPKI=L}
+const mpkOn=c=>MPK.m==='c'?dxSabe(dxMe()).has(c):myWHas(c);
+function mpkCard(x){const on=mpkOn(x.c),kn=MPK.m==='d'&&dxSabe(dxMe()).has(x.c);
+ return vgPhCard('vgpc2 mpkc',`data-mpk="${esc(x.c)}" aria-pressed="${on}"`,x.ph,`${kn?'<i>já foi</i>':''}<b>${flag(x.il?ILHA[x.c]:x.c)} ${esc(x.c)}</b><small>${x.il?esc(ILHA[x.c])+' · ':''}${x.n?x.n+(x.n>1?' lugares':' lugar')+' no app':'sem roteiro ainda'}</small>`)}
+function mpkCount(){const p=dxMe(),C=[...dxSabe(p)].filter(isC).length,dl=desOf(p.id).length;
+ const a=document.querySelector('#mpks [data-mpkm="c"] small'),b=document.querySelector('#mpks [data-mpkm="d"] small'),f=document.querySelector('#mpks .mpkn');
+ if(a)a.textContent=C;if(b)b.textContent=dl;if(f)f.textContent=MPK.m==='c'?`${C} de 195 países · ${(C/195*100).toFixed(1).replace('.',',')}% do mundo`:`${dl} ${dl===1?'desejo':'desejos'}`}
+function mpkBody(){const L=mpkIdx(),q=norm(MPK.q.trim()),p=dxMe(),sel=L.filter(x=>mpkOn(x.c)),h=[];
+ const grid=a=>`<div class="vgpg mpkg">${a.map(mpkCard).join('')}</div>`;
+ if(q){const r=L.filter(x=>x.k.includes(q)).sort((a,b)=>(b.k.startsWith(q)-a.k.startsWith(q))||(b.n-a.n)).slice(0,30);
+  h.push(r.length?`<p class="vgh vghx"><b>Resultados</b> toque para ${MPK.m==='c'?'marcar onde já foi':'pôr nos desejos'}</p>${grid(r)}`:`<p class="vgh">Nada com “${esc(MPK.q)}”. Tente o nome do país em português.</p>`);
+  return h.join('')}
+ if(sel.length)h.push(`<p class="vgh vghx"><b>${MPK.m==='c'?'Onde você já foi':'Seus desejos'}</b> ${(()=>{const i=sel.filter(x=>x.il).length,c=sel.length-i;return MPK.m==='c'?`${c} ${c===1?'país':'países'}${i?` · ${i} ${i===1?'ilha':'ilhas'}`:''}`:sel.length})()} · toque para tirar</p><div class="mpksel">${sel.sort((a,b)=>a.c.localeCompare(b.c,'pt')).map(x=>`<button type="button" class="mpkch" data-mpk="${esc(x.c)}" aria-pressed="true">${flag(x.il?ILHA[x.c]:x.c)}${esc(x.c)}<i aria-hidden="true">✕</i></button>`).join('')}</div>`);
+ else h.push(`<p class="vgh">${MPK.m==='c'?'Busque ou toque nos países onde você já esteve. Cada um pinta o seu mapa.':'Toque nos lugares que você quer conhecer: eles sobem no ranking do Explorar.'}</p>`);
+ const seen=new Set(sel.map(x=>x.c));let sug;
+ if(MPK.m==='c'){const cts=new Set(sel.map(x=>x.ct));sug=(sel.length?L.filter(x=>!x.il&&!seen.has(x.c)&&cts.has(x.ct)).sort((a,b)=>b.n-a.n):MPK_POP.map(c=>L.find(x=>x.c===c)).filter(Boolean)).slice(0,8)}
+ else{const amg=PEOPLE().filter(o=>o.id!==p.id).flatMap(o=>desOf(o.id)),kn=dxSabe(p);sug=[...new Set(amg)].map(c=>L.find(x=>x.c===c)).filter(x=>x&&!seen.has(x.c)).concat(L.filter(x=>!x.il&&!seen.has(x.c)&&!kn.has(x.c)&&!amg.includes(x.c)).sort((a,b)=>b.n-a.n)).slice(0,8)}
+ if(sug.length)h.push(`<p class="vgh vghx"><b>${MPK.m==='c'?(sel.length?'Talvez você também já tenha ido':'Os mais visitados'):'Ideias'}</b>${MPK.m==='d'&&NP()>1?' começando pelos desejos do grupo':''}</p>${grid(sug)}`);
+ const ct=MPK.ct||(()=>{const f={};sel.forEach(x=>f[x.ct]=(f[x.ct]||0)+1);return Object.keys(f).sort((a,b)=>f[b]-f[a])[0]||'Europa'})();
+ const lc=L.filter(x=>x.ct===ct&&!seen.has(x.c)).sort((a,b)=>a.c.localeCompare(b.c,'pt')),lim=MPK.all?lc.length:18;
+ h.push(`<p class="vgh vghx"><b>Por região</b></p><div class="mpkct" role="group" aria-label="Região">${MPK_CT.map(c=>`<button type="button" data-mpkct="${esc(c)}" aria-pressed="${c===ct}">${esc(c)}</button>`).join('')}</div>${grid(lc.slice(0,lim))}${lc.length>lim?`<button type="button" class="lnk vgmais" data-mpkall>Ver todos os ${lc.length} de ${esc(ct)}</button>`:''}`);
+ return h.join('')}
+function mpkPaint(keepScroll){const b=document.querySelector('#mpks .mpkb');if(!b)return;const y=b.scrollTop;b.innerHTML=mpkBody();if(keepScroll)b.scrollTop=y;else b.scrollTop=0;mpkCount();const pc=b.querySelector('[data-mpkct][aria-pressed=true]');if(pc){const r=pc.parentNode;r.scrollLeft=pc.offsetLeft-r.clientWidth/2+pc.offsetWidth/2}try{photoObs()}catch(e){}}
+function mpkOpen(m){const d=document.getElementById('mpk');if(!d)return;MPK.m=m==='d'?'d':'c';MPK.q='';MPK.ct='';MPK.all=0;MPK.mudou=0;
+ document.getElementById('mpks').innerHTML=`<div class="vghd"><b class="vgqt">${NP()>1?'Meu mapa':'Seu mapa'}</b><span style="flex:1"></span><button type="button" class="vgx" data-mpkx aria-label="Fechar">✕</button></div>
+ <div class="mpkt"><div class="mpkm" role="group" aria-label="O que marcar"><button type="button" data-mpkm="c" aria-pressed="${MPK.m==='c'}">✓ Já fui <small></small></button><button type="button" data-mpkm="d" aria-pressed="${MPK.m==='d'}">⭐ Quero ir <small></small></button></div>
+ <input id="mpkq" type="search" placeholder="🔎 Buscar país ou ilha (Japão, Sardenha…)" autocomplete="off" aria-label="Buscar país ou ilha"></div>
+ <div class="vgbd mpkb"></div><div class="vgft"><span class="mpkn note"></span><button type="button" class="vgb1" data-mpkx>Pronto</button></div>`;
+ mpkPaint();d.showModal();if(matchMedia('(hover:hover)').matches)setTimeout(()=>{const i=document.getElementById('mpkq');i&&i.focus()},60)}
+function mpkClose(){const d=document.getElementById('mpk');if(d&&d.open)d.close()}
+(()=>{const d=document.getElementById('mpk');if(!d)return;
+ d.addEventListener('close',()=>{if(MPK.mudou){MPK.mudou=0;render()}});
+ d.addEventListener('click',e=>{const t=e.target;if(t===d){mpkClose();return}let b;
+  if(t.closest('[data-mpkx]')){mpkClose();return}
+  if((b=t.closest('[data-mpkm]'))){MPK.m=b.dataset.mpkm;d.querySelectorAll('[data-mpkm]').forEach(x=>x.setAttribute('aria-pressed',x===b));MPK.ct='';MPK.all=0;mpkPaint();return}
+  if((b=t.closest('[data-mpkct]'))){MPK.ct=b.dataset.mpkct;MPK.all=0;mpkPaint(1);return}
+  if(t.closest('[data-mpkall]')){MPK.all=1;mpkPaint(1);return}
+  if((b=t.closest('[data-mpk]'))){const c=b.dataset.mpk,p=dxMe();
+   if(MPK.m==='c'){const kn=dxKn(p),sabe=dxSabe(p).has(c);
+    if(sabe&&!kn.has(c)){toast(esc(c)+' vem de uma viagem do diário');return}
+    const outros=PEOPLE().filter(q=>q.id!==p.id&&mapOf(q).includes(c)).map(q=>q.id);setKnows(c,sabe?outros:[...outros,p.id],1,1)}
+   else togMyWant(c,1);
+   MPK.mudou=1;const on=mpkOn(c);d.querySelectorAll(`[data-mpk="${CSS.escape(c)}"]`).forEach(x=>x.setAttribute('aria-pressed',on));mpkCount();if(navigator.vibrate)navigator.vibrate(8);return}});
+ d.addEventListener('input',e=>{if(e.target.id!=='mpkq')return;MPK.q=e.target.value;clearTimeout(mpkOpen.t);mpkOpen.t=setTimeout(()=>mpkPaint(),120)});
+ d.addEventListener('keydown',e=>{if(e.target.id==='mpkq'&&e.key==='Enter'){e.preventDefault();const f=d.querySelector('.mpkb [data-mpk]');if(f&&MPK.q.trim()){f.click();e.target.select()}}})})();
 function renderDhx(force){const box=document.getElementById('dhx');if(!box)return;const tab=box.closest('[data-tab]');
  if(!window.d3){box.hidden=true;tab.classList.remove('dxon');return}tab.classList.add('dxon');
  if(CURT==='grupos'){try{grHome()}catch(e){console.error(e)}return}
@@ -5109,7 +5180,7 @@ function dxToca(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return;const noPa
   if(DX.play){dxFim();return}
   const z=t.closest('[data-dxz]');if(z){const id=z.dataset.dxz;DALL=true;dOpen.add(id);renderDiary();const el=document.querySelector(`#dlist [data-z="${CSS.escape(id)}"]`);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('dxfla');void el.offsetWidth;el.classList.add('dxfla');if(z.hasAttribute('data-dxnota')){const r=el.querySelector('.rt-me,.who-ask');if(r)setTimeout(()=>r.scrollIntoView({behavior:'smooth',block:'center'}),450)}}return}
   if(t.closest('[data-dxadd]')){tfOpen();return}
-  if(t.closest('[data-dxmapa]')){const i=document.getElementById('dmeuc');if(i&&!document.getElementById('dmeu').hidden){i.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>i.focus(),400)}return}
+  if(t.closest('[data-dxmapa]')){mpkOpen('c');return}
   const g=t.closest('[data-dxgo]');if(g){go(g.dataset.dxgo);return}
   const gw=t.closest('[data-dxgw]');if(gw){togWant(gw.dataset.dxgw);return}
   const ds=t.closest('[data-dxdest]');if(ds){dxDest(ds.dataset.dxdest);return}
