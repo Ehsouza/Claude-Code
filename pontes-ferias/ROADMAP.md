@@ -90,3 +90,5 @@
 
 - Pontes seguem a semana de trabalho do grupo (um dia só é folga se for folga para todos).
 - Grupos: "Pontes que pesam igual" (2.1) mostra o custo de férias de cada pessoa nas próximas folgas.
+- 2.2 feito: gastos divididos por viagem (o quê, quanto, quem pagou, entre quem) e "Contas do grupo" em Grupos, com o saldo de cada um e as dívidas simplificadas (menor número de pagamentos, somando todas as viagens), botão Pago e histórico.
+- Correção: semana de trabalho, meio dia e cidades agora sincronizam com o grupo.
