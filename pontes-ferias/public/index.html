@@ -519,8 +519,8 @@ dialog.tfd[open]{display:flex}dialog.tfd::backdrop{background:rgb(0 0 0/.5)}
 .stp.wcom{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent)}.wcn{font-size:.72em;font-weight:700;padding:1px 6px;border-radius:999px;background:color-mix(in srgb,var(--acc) 22%,transparent);margin-left:2px}.wsug{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}.wsug .note{flex-basis:100%}.stp.wadd{border-style:dashed}
 .demob{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom));z-index:60;font-size:12px;padding:6px 12px;border-radius:999px;background:#2b2140;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.25);white-space:nowrap}.demob a{color:#f4c46b;margin-left:8px;font-weight:600}@media (min-width:900px){.demob{bottom:14px}}
 .mpkt{padding:12px 16px 4px;display:flex;flex-direction:column;gap:10px;border-bottom:1px solid var(--bd)}
-.mpkm{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--pan);align-self:flex-start}
-.mpkm button{font:inherit;font-weight:600;font-size:14px;border:0;background:transparent;color:var(--mut);border-radius:999px;padding:8px 14px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.mpkm{display:flex;gap:2px;padding:4px;border-radius:999px;background:var(--pan);align-self:flex-start;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.mpkm button{flex:none;font:inherit;font-weight:600;font-size:13.5px;border:0;background:transparent;color:var(--mut);border-radius:999px;padding:8px 11px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
 .mpkm button small{font-size:12px;font-weight:700;padding:1px 7px;border-radius:999px;background:color-mix(in srgb,var(--ink) 9%,transparent)}
 .mpkm button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.12)}
 #mpkq{font:inherit;font-size:16px;width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);margin-bottom:8px}
@@ -534,6 +534,14 @@ dialog.tfd[open]{display:flex}dialog.tfd::backdrop{background:rgb(0 0 0/.5)}
 .mpkc.noph{background:linear-gradient(140deg,color-mix(in srgb,var(--deep) 80%,var(--acc2)),var(--deep))}
 .mpkn{align-self:center;font-size:13px}.mpk .vgft .vgb1{min-width:0;padding-left:28px;padding-right:28px}.mpkab{margin:6px 0 4px}
 @media (min-width:601px){.vgpg.mpkg{grid-template-columns:repeat(4,1fr)}}
+.exwhy{color:var(--acc)!important;font-weight:600}
+.exbt .exkn{font-size:12.5px;white-space:nowrap}
+.wkr{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:8px 0 6px}
+.wkd{display:flex;gap:4px}.wkd button{font:inherit;font-size:12px;font-weight:600;width:30px;height:30px;border-radius:50%;border:1px solid var(--bd);background:transparent;color:var(--mut);cursor:pointer;padding:0}
+.wkd button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.wkm{font-size:12px;color:var(--mut);display:inline-flex;gap:6px;align-items:center}.wkm input{width:16px!important;height:16px!important;min-height:0!important;padding:0!important;margin:0;flex:none;accent-color:var(--acc)}
+.mpkct button b{font-size:11px;margin-left:3px;padding:0 6px;border-radius:999px;background:color-mix(in srgb,var(--acc) 25%,transparent)}
+.mpkct button .fl{width:16px;height:auto;border-radius:2px;margin-right:4px;vertical-align:-2px}
 .ddwant{font:inherit;font-size:.8rem;font-weight:600;margin:6px 0 2px;padding:5px 11px;border-radius:999px;border:1px solid var(--bd);background:transparent;color:var(--ink);cursor:pointer}.ddwant.on{background:color-mix(in srgb,var(--acc) 16%,transparent);border-color:var(--acc)}
 .dds{height:100%;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
 .ddgw{position:relative;flex:none;aspect-ratio:16/9;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 22%,var(--pan)),var(--pan))}
@@ -3578,7 +3586,14 @@ function calSync(){const cs=cvCodes(),all=calCodes(),fx=Array.isArray(st.fx)?st.
 function planDatas(){Object.keys(YEARS).forEach(y=>{const pl=(st.plans||{})[y];if(!pl)return;Object.keys(pl).forEach(id=>{const q=pl[id],w=(YEARS[y].WIN||[]).find(x=>x.id===id);if(!q||!w||w.plano&&!w.fora)return;
   const v=w.v[Math.min(q.v||0,w.v.length-1)];if(!v)return;if(q.a!==v[1]||q.b!==v[2]||q.n!==w.n){q.a=v[1];q.b=v[2];q.n=w.n}})})}
 // dias de férias de uma pessoa, pelo calendário dela
-function vacP(v,pid){const y=+String(v[1]).slice(0,4),O=YEARS[y]&&YEARS[y].offBy&&YEARS[y].offBy[calOf(pid)];if(!O)return stats(v).vac;return days(v[1],v[2]).filter(d=>d.getDay()%6!==0&&!O.has(key(d))).length}
+// semana de trabalho de cada pessoa (padrão seg a sex) e meio dia em 24 e 31/dez
+const WKD=['D','S','T','Q','Q','S','S'],WKN=['dom','seg','ter','qua','qui','sex','sáb'];
+function wkOf(pid){const a=(st.wk||{})[pid];return Array.isArray(a)&&a.length?a:[1,2,3,4,5]}
+function wkStd(pid){const a=wkOf(pid);return a.length===5&&[1,2,3,4,5].every(x=>a.includes(x))}
+function wkTxt(pid){if(wkStd(pid))return'seg a sex';return[1,2,3,4,5,6,0].filter(x=>wkOf(pid).includes(x)).map(x=>WKN[x]).join(', ')}
+function meioOf(pid){return!!(st.meio||{})[pid]}
+function vacDias(ds,off,pid){const W=new Set(wkOf(pid)),mh=meioOf(pid);return ds.filter(d=>W.has(d.getDay())&&!off.has(key(d))).reduce((t,d)=>t+(mh&&d.getMonth()===11&&(d.getDate()===24||d.getDate()===31)?.5:1),0)}
+function vacP(v,pid){const y=+String(v[1]).slice(0,4),O=(YEARS[y]&&YEARS[y].offBy&&YEARS[y].offBy[calOf(pid)])||HS;return vacDias(days(v[1],v[2]),O,pid)}
 function yearData(){calSync();const Yd=YEARS[Y];HOL=Yd.HOL;WIN=Yd.WIN;HS=Yd.off?new Set(Yd.off):new Set(HOL.map(h=>h[0]).concat(Yd.nx.map(x=>x[0])));HN=Object.fromEntries(HOL.map(h=>[h[0],h[2]]).concat(Yd.nx));if(!WIN.some(w=>w.id===st.w))st.w=(WIN.find(w=>!w.rec)||WIN[0]).id}
 normPlans();yearData();
 // ===== pessoas do grupo: st.pessoas=[{id,nome,uid?}]. Quem: 'dois' = todo o grupo (nome antigo), um id = só essa pessoa, ou lista de ids.
@@ -3661,6 +3676,10 @@ const places=d=>ILHA[d[0]]?[d[0]]:ctry(d).map(pfix);
 // estrelinha: lugares que querem muito conhecer (sobem no ranking dos destinos e nunca ficam escondidos)
 const wHas=c=>{const k=pfix(c);return(st.want||[]).some(x=>pfix(x)===k)};
 const isWant=d=>places(d).some(c=>wHas(c)||myWHas(c));
+// quem mais do grupo quer conhecer esse lugar (desejos de cada um)
+function othWant(d){try{const me_=dxMe().id,ps=places(d);return PEOPLE().filter(p=>p.id!==me_&&ps.some(c=>desOf(p.id).includes(c)))}catch(e){return[]}}
+// por que essa ideia aparece para você: desejo, desejo de alguém do grupo, ou parecido com uma viagem que você amou
+function exWhy(d,o){try{const ps=places(d);if(ps.some(c=>myWHas(c)))return'⭐ Está nos seus desejos';const ow=othWant(d);if(ow.length)return`💞 ${esc(dxNomes(ow.map(p=>p.nome)))} também ${ow.length>1?'querem':'quer'}`;if(ps.some(c=>wHas(c)))return'⭐ Na lista do grupo';const lk=o&&o.x&&o.x.lk;if(lk)return`💚 Parecido com ${esc(lk.t)} (nota ${nf(lk.g)})`}catch(e){}return''}
 function togWant(c){const k=pfix(c),on=wHas(k);st.want=(st.want||[]).filter(x=>pfix(x)!==k);if(!on)st.want.push(k);save();render()}
 const sKey=c=>{const k=pfix(c);return st.seen.find(x=>pfix(x)===k)};
 // lugares de uma viagem: países registrados e a ilha, se o destino for uma
@@ -3672,7 +3691,7 @@ function seenWho(d){const cs=places(d);if(!cs.every(sKey))return null;const ws=c
  const all=PEOPLE().map(p=>p.id),k=all.filter(id=>ws.every(w=>whoIds(w).includes(id)));return k.length===all.length?'dois':k.length?(k.length===1?k[0]:k):'um'}
 // filtro: 'nao' mostra todos, 'dois' esconde os que os dois conhecem, 'um' esconde se pelo menos um conhece; st.sshow = países mostrados mesmo assim
 const hsMode=()=>st.hs===false?'nao':st.hs===true||st.hs==null?'dois':st.hs;
-const seenHide=d=>{const w=seenWho(d),m=hsMode();if(!w||m==='nao'||isWant(d)||planIn(d[0]))return false;if(m==='dois'&&w!=='dois')return false;if(m!=='dois'&&m!=='um'&&(w==='um'||!whoIds(w).includes(m)))return false;if(places(d).some(c=>(st.sshow||[]).some(x=>pfix(x)===c)))return false;return(st.trips||[]).some(z=>z.d===d[0])||places(d).every(c=>nDest(c)<=1)};
+const seenHide=d=>{const m=hsMode();if(m!=='nao'&&!isWant(d)&&!planIn(d[0])){const cw=cidWho(d[0]);let eu_;try{eu_=dxMe().id}catch(e){}if(cw.length&&(cw.includes(eu_)||m==='um'||(m==='dois'&&cw.length>=PEOPLE().length)||cw.includes(m)))return true}const w=seenWho(d);if(!w||m==='nao'||isWant(d)||planIn(d[0]))return false;if(m==='dois'&&w!=='dois')return false;if(m!=='dois'&&m!=='um'&&(w==='um'||!whoIds(w).includes(m)))return false;if(places(d).some(c=>(st.sshow||[]).some(x=>pfix(x)===c)))return false;return(st.trips||[]).some(z=>z.d===d[0])||places(d).every(c=>nDest(c)<=1)};
 var NDC=null;function nDest(c){if(!NDC){NDC={};D.forEach(x=>places(x).forEach(p=>NDC[p]=(NDC[p]||0)+1))}return NDC[c]||0}
 const seenPill=w=>w?`<span class="pill">${w==='dois'?(NP()===1?'você já conhece':'já conhecem'):w==='um'?'cada um conhece uma parte':esc(swLbl(w))+(Array.isArray(w)?' já conhecem':' já conhece')}</span>`:'';
 const vi=w=>Math.min(st.v[w.id]??st.plan[w.id]?.v??w.d,w.v.length-1);
@@ -3695,7 +3714,7 @@ function fxJanelas(m,n){const t0=new Date();t0.setHours(0,0,0,0);t0.setDate(t0.g
  for(let d=1;d<=L;d++){const A=new Date(Y,m,d);if(A<t0)continue;const B=new Date(Y,m,d+n-1),a=key(A),b=key(B),t=stats(['',a,b]);o.push({a,b,vac:t.vac,fds:(A.getDay()%6===0||HS.has(a)?1:0)+(B.getDay()%6===0||HS.has(b)?1:0)})}
  o.sort((x,y)=>x.vac-y.vac||y.fds-x.fds||(x.a<y.a?-1:1));const r=[];for(const x of o){if(r.every(y=>Math.abs(P(y.a)-P(x.a))>=3*864e5))r.push(x);if(r.length>=3)break}return r.sort((x,y)=>x.a<y.a?-1:1)}
 function days(a,b){const r=[];for(let d=P(a);d<=P(b);d.setDate(d.getDate()+1))r.push(new Date(d));return r}
-function stats(v){const ds=days(v[1],v[2]);const vac=ds.filter(d=>d.getDay()%6!==0&&!HS.has(key(d))).length;return{off:ds.length,vac,a:ds[0],b:ds[ds.length-1],mid:ds[Math.floor(ds.length/2)]}}
+function stats(v){const ds=days(v[1],v[2]);let pid;try{pid=me}catch(e){}const vac=vacDias(ds,HS,pid);return{off:ds.length,vac,a:ds[0],b:ds[ds.length-1],mid:ds[Math.floor(ds.length/2)]}}
 function season(d,m){if(Math.abs(d[2])<23.5)return d[7][m]>=12?'estação chuvosa':'estação seca';const s=['inverno','inverno','primavera','primavera','primavera','verão','verão','verão','outono','outono','outono','inverno'][m];return d[2]>0?s:{inverno:'verão','verão':'inverno',primavera:'outono',outono:'primavera'}[s]}
 const clamp=x=>Math.max(0,Math.min(1,x));
 function seaTxt(t){if(!t||!t.length)return'—';const M=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];return t.length>=12?'o ano todo':M[t[0]-1]+' a '+M[t[t.length-1]-1]}
@@ -3747,7 +3766,7 @@ function rank(w,v,raw){
   out.push({i,sc:ec?(ec[0]==='t'?Math.min(10,8.2+.1*sc+ec[2]/385*.7):6.5*(Math.max(0,ec[1]-50)/50)**2*(.6+.04*sc)):Math.min(10,Math.max(0,sc+ta.b)),hi,rn,risk,pr,other,x:Object.keys(xx).length?xx:null});if(pk)out[out.length-1].sc=Math.max(0,out[out.length-1].sc-1.5);
  });
  if(!raw&&w.id!=='eclipse'){const U=ubiq(),cc={};out.sort((a,b)=>b.sc-a.sc);const fpX=+st.fp||0;out.forEach(o=>{if(fpX&&o.pr>fpX)return;const d=D[o.i],n=ctry(d)[0];const sp='kvm'.includes(st.vibe);o.sc=Math.max(0,o.sc-(sp?0:.45)*Math.max(0,(U.get(o.i)||0)-2)-(sp?.06:.6)*(cc[n]||0));cc[n]=(cc[n]||0)+1})}
- out.forEach(o=>{if(isWant(D[o.i]))o.sc=Math.min(10,o.sc+1);else if(o.x&&o.x.seen)o.sc=Math.max(0,o.sc-.7)});
+ out.forEach(o=>{if(isWant(D[o.i]))o.sc=Math.min(10,o.sc+1);else if(othWant(D[o.i]).length)o.sc=Math.min(10,o.sc+.5);else if(o.x&&o.x.seen)o.sc=Math.max(0,o.sc-.7)});
  if(w.id==='eclau'){const o=out.find(o=>D[o.i][0]==='Sydney');if(o)o.sc=10}
  out.sort((a,b)=>b.sc-a.sc);
  // viagem longa: garante algumas opções do outro lado do oceano entre as primeiras (senão quem sai da América do Sul nunca vê a Europa, e vice-versa)
@@ -4252,7 +4271,7 @@ document.addEventListener('click',e=>{const f=e.target.closest('[data-pfx]');if(
 function renderPlan(){
  const rows=planRows(),off=rows.reduce((t,r)=>t+r.s.off,0);
  const P2=PEOPLE().map(p=>{const k=p.id,used=rows.filter(r=>counts(r,k)).reduce((t,r)=>t+vacP(r.v,k),0),b=budOf(k);return{k,n:p.nome,used,b}});
- const bx=$('#buds');if(!bx.contains(document.activeElement)||bx.children.length!==P2.length)bx.innerHTML=P2.map(p=>`<div class="bp"><label>${esc(p.n)}${p.k===me&&NP()>1?' <small class="note">(você)</small>':''} <input type="number" min="0" max="60" inputmode="numeric" data-bud="${esc(p.k)}" value="${p.b}" aria-label="Dias de férias de ${esc(p.n)}"></label><div class="meter"><i></i></div><div class="bud-t"></div></div>`).join('');
+ const bx=$('#buds');if(!bx.contains(document.activeElement)||bx.children.length!==P2.length)bx.innerHTML=P2.map(p=>`<div class="bp"><label>${esc(p.n)}${p.k===me&&NP()>1?' <small class="note">(você)</small>':''} <input type="number" min="0" max="60" inputmode="numeric" data-bud="${esc(p.k)}" value="${p.b}" aria-label="Dias de férias de ${esc(p.n)}"></label><div class="wkr"><span class="note">Trabalha</span><div class="wkd" role="group" aria-label="Dias de trabalho de ${esc(p.n)}">${[1,2,3,4,5,6,0].map(d=>`<button type="button" data-wk="${esc(p.k)}:${d}" aria-pressed="${wkOf(p.k).includes(d)}" aria-label="${WKN[d]}">${WKD[d]}</button>`).join('')}</div><label class="wkm"><input type="checkbox" data-wkm="${esc(p.k)}"${meioOf(p.k)?' checked':''}> 24 e 31/dez é meio dia</label></div><div class="meter"><i></i></div><div class="bud-t"></div></div>`).join('');
  P2.forEach((p,i)=>{const el=bx.children[i];if(!el)return;const mt=el.querySelector('.meter');mt.classList.toggle('over',p.used>p.b);mt.firstElementChild.style.width=(p.b?Math.min(100,p.used/p.b*100):0)+'%';
   el.querySelector('.bud-t').textContent=p.used>p.b?`${p.used} de ${p.b} dias: passou ${p.used-p.b}`:`${p.used} de ${p.b} dias usados, sobram ${p.b-p.used}`});
  planExtras(rows,P2);
@@ -4266,6 +4285,8 @@ $('#plan').addEventListener('click',e=>{const b=e.target.closest('[data-x]');if(
 $('#exf').addEventListener('submit',e=>{e.preventDefault();const a=$('#ea').value,b=$('#eb').value||a,t=$('#et').value.trim()||'Férias';if(!a)return;st.ex.push({t,a:a<b?a:b,b:a<b?b:a,who:$('#ew').value});$('#et').value='';$('#ea').value='';$('#eb').value='';save();render()});
 // orçamento de férias por pessoa: st.bud={id:dias}; o plano antigo guardava budget (Edu) e budget2 (Chiara)
 function budOf(k){const b=st.bud||{};return b[k]!=null?+b[k]:k==='eu'&&st.budget!=null?+st.budget:k==='kiara'&&st.budget2!=null?+st.budget2:22}
+$('#buds').addEventListener('click',e=>{const b=e.target.closest('[data-wk]');if(!b)return;const[k,d]=b.dataset.wk.split(':'),n=+d,a=wkOf(k).filter(x=>x!==n);if(!wkOf(k).includes(n))a.push(n);if(!a.length){toast('Pelo menos um dia de trabalho');return}st.wk=Object.assign({},st.wk,{[k]:a.sort()});b.setAttribute('aria-pressed',String(a.includes(n)));save();render()});
+$('#buds').addEventListener('change',e=>{const c=e.target.closest('[data-wkm]');if(!c)return;st.meio=Object.assign({},st.meio,{[c.dataset.wkm]:c.checked?1:0});save();render()});
 $('#buds').addEventListener('input',e=>{const i=e.target.closest('[data-bud]');if(!i)return;st.bud=Object.assign({},st.bud,{[i.dataset.bud]:Math.max(0,+i.value||0)});save();renderPlan()});
 function icsPlan(){const rows=planRows(),d8=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`,es=x=>String(x).replace(/[\\;,]/g,m=>'\\'+m).replace(/\n/g,'\\n'),now=new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
  const ev=rows.map((r,i)=>{const e=new Date(r.s.b);e.setDate(e.getDate()+1);const nm=r.ex!=null?r.w.n:`${r.w.n}: ${r.d}`;return['BEGIN:VEVENT',`UID:bora-${Y}-${r.w.id}-${i}@pontes-ferias`,`DTSTAMP:${now}`,`DTSTART;VALUE=DATE:${d8(r.s.a)}`,`DTEND;VALUE=DATE:${d8(e)}`,`SUMMARY:${es('✈️ '+nm)}`,`DESCRIPTION:${es(`${r.s.off} dias livres, ${r.s.vac} de férias. Planejado no Bora?`)}`].concat(r.ex!=null?[]:['BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:-P60D',`DESCRIPTION:${es('Hora de comprar o voo para '+r.d)}`,'END:VALARM']).concat(['END:VEVENT']).join('\r\n')});
@@ -4995,6 +5016,9 @@ function renderMeu(){const w=document.getElementById('dmeuw');if(!w)return;const
  <h3 class="rth">Meus países</h3><p class="note">${C.length} de 195 países (${(C.length/195*100).toFixed(1).replace('.',',')}% do mundo). Os que vêm das viagens entram sozinhos; os marcados à mão dá para tirar.</p>
  <div class="dpass">${C.length?C.map(chip).join(''):'<span class="note">Nenhum ainda.</span>'}</div>
  <p class="mpkab"><button type="button" class="tfnew" data-mpkopen="c">🗺️ Marcar onde já fui</button></p>
+ <h3 class="rth">🏙️ Minhas cidades</h3><p class="note">${(()=>{const k=cidSabe(p.id).size;return k?`${k} ${k===1?'cidade':'cidades'}. Com elas, o Explorar mostra o que é novo para você até nos países que já conhece.`:'Opcional: marque as cidades que lembra, e o Explorar passa a sugerir lugares novos até nos países que você já conhece.'})()}</p>
+ ${(()=>{const K=[...cidSabe(p.id)].sort((a,b)=>a.localeCompare(b,'pt'));return K.length?`<div class="dpass">${K.slice(0,24).map(n=>`<span class="stp">${esc(n)}</span>`).join('')}${K.length>24?`<span class="note">+${K.length-24}</span>`:''}</div>`:''})()}
+ <p class="mpkab"><button type="button" class="tfnew" data-mpkopen="k">🏙️ Marcar cidades</button></p>
  <h3 class="rth">⭐ Para onde sonho ir</h3><p class="note">Seus desejos sobem no ranking do Explorar.${n>1?' Os desejos de todo mundo aparecem juntos no diário do grupo.':''}</p>
  <div class="dpass">${dl.length?dl.map(x=>`<span class="stp wt"><span>⭐ ${flag(x)}${esc(x)}</span><button type="button" class="lnk" data-meudx="${esc(x)}" aria-label="Tirar ${esc(x)} dos desejos">×</button></span>`).join(''):'<span class="note">Nenhum ainda.</span>'}</div>
  <p class="mpkab"><button type="button" class="tfnew" data-mpkopen="d">⭐ Escolher desejos</button></p>
@@ -5011,7 +5035,7 @@ document.addEventListener('submit',e=>{const f=e.target.closest('#dmeu [data-meu
  else{if(!myWHas(v))togMyWant(v);else toast(esc(v)+' já está nos seus desejos')}
  i.value='';renderDiary()});
 // seletor de países do diário: buscar, tocar nas fotos, marcar onde já foi ou quer ir
-const MPK={m:'c',q:'',ct:'',all:0,mudou:0};let MPKI=null;
+const MPK={m:'c',q:'',ct:'',all:0,mudou:0,pais:''};let MPKI=null;
 const MPK_CT=['Europa','América do Sul','América do Norte','África','Ásia','Oceania','Ilhas'];
 const MPK_POP=['Portugal','Espanha','França','Itália','Reino Unido','Alemanha','Estados Unidos','Argentina','Brasil','México','Grécia','Países Baixos','Marrocos','Japão','Chile','Suíça'];
 function mpkIdx(){if(MPKI)return MPKI;const cnt=new Map(),ph=new Map();
@@ -5019,13 +5043,25 @@ function mpkIdx(){if(MPKI)return MPKI;const cnt=new Map(),ph=new Map();
  const L=[...CTN.keys()].map(c=>({c,ct:contOf(c)||'Ásia',il:0})).concat(Object.keys(ILHA).map(c=>({c,ct:'Ilhas',il:1})));
  L.forEach(x=>{x.n=cnt.get(x.c)||0;x.ph=ph.get(x.c)||null;x.k=norm(x.c+' '+(ALIAS[x.c]||'')+(x.il?' '+ILHA[x.c]:''))});
  return MPKI=L}
-const mpkOn=c=>MPK.m==='c'?dxSabe(dxMe()).has(c):myWHas(c);
+const mpkOn=c=>MPK.m==='c'?dxSabe(dxMe()).has(c):MPK.m==='k'?cidSabe(dxMe().id).has(c):myWHas(c);
 function mpkCard(x){const on=mpkOn(x.c),kn=MPK.m==='d'&&dxSabe(dxMe()).has(x.c);
  return vgPhCard('vgpc2 mpkc',`data-mpk="${esc(x.c)}" aria-pressed="${on}"`,x.ph,`${kn?'<i>já foi</i>':''}<b>${flag(x.il?ILHA[x.c]:x.c)} ${esc(x.c)}</b><small>${x.il?esc(ILHA[x.c])+' · ':''}${x.n?x.n+(x.n>1?' lugares':' lugar')+' no app':'sem roteiro ainda'}</small>`)}
-function mpkCount(){const p=dxMe(),C=[...dxSabe(p)].filter(isC).length,dl=desOf(p.id).length;
+function mpkCount(){const p=dxMe(),C=[...dxSabe(p)].filter(isC).length,dl=desOf(p.id).length,nk=cidSabe(p.id).size;const kk=document.querySelector('#mpks [data-mpkm="k"] small');if(kk)kk.textContent=nk;
  const a=document.querySelector('#mpks [data-mpkm="c"] small'),b=document.querySelector('#mpks [data-mpkm="d"] small'),f=document.querySelector('#mpks .mpkn');
- if(a)a.textContent=C;if(b)b.textContent=dl;if(f)f.textContent=MPK.m==='c'?`${C} de 195 países · ${(C/195*100).toFixed(1).replace('.',',')}% do mundo`:`${dl} ${dl===1?'desejo':'desejos'}`}
-function mpkBody(){const L=mpkIdx(),q=norm(MPK.q.trim()),p=dxMe(),sel=L.filter(x=>mpkOn(x.c)),h=[];
+ if(a)a.textContent=C;if(b)b.textContent=dl;if(f)f.textContent=MPK.m==='c'?`${C} de 195 países · ${(C/195*100).toFixed(1).replace('.',',')}% do mundo`:MPK.m==='k'?`${nk} ${nk===1?'cidade':'cidades'}`:`${dl} ${dl===1?'desejo':'desejos'}`}
+function mpkCid(){const p=dxMe(),q=norm(MPK.q.trim()),K=cidSabe(p.id),h=[];
+ const card=d=>vgPhCard('vgpc2 mpkc',`data-mpkk="${esc(d[0])}" aria-pressed="${K.has(d[0])}"`,d[0],`<b>${esc(d[0])}</b><small>${flag(ctry(d)[0])} ${esc(ctry(d)[0])}</small>`),grid=a=>`<div class="vgpg mpkg">${a.map(card).join('')}</div>`;
+ if(q){const r=D.filter(d=>norm(d[0]+' '+(ALIAS[d[0]]||'')+' '+ctry(d).join(' ')).includes(q)).sort((a,b)=>norm(b[0]).startsWith(q)-norm(a[0]).startsWith(q)).slice(0,30);
+  return r.length?`<p class="vgh vghx"><b>Resultados</b> toque nas cidades onde você já esteve</p>${grid(r)}`:`<p class="vgh">Nada com “${esc(MPK.q)}”.</p>`}
+ const mine=[...dxSabe(p)].filter(c=>D.some(d=>ctry(d).map(cfix).includes(c)));const cnt=c=>D.filter(d=>K.has(d[0])&&ctry(d).map(cfix).includes(c)).length;
+ const nd=c=>D.filter(d=>ctry(d).map(cfix).includes(c)).length;mine.sort((a,b)=>cnt(b)-cnt(a)||nd(b)-nd(a));const pc=MPK.pais&&D.some(d=>ctry(d).map(cfix).includes(MPK.pais))?MPK.pais:mine[0];
+ h.push(`<p class="vgh">Opcional: marque as cidades que você lembra. O Explorar passa a sugerir lugares novos, mesmo nos países que você já conhece.</p>`);
+ if(!pc)return h.join('')+'<p class="vgh">Marque primeiro os países na aba “Já fui”, ou busque uma cidade.</p>';
+ h.push(`<p class="vgh vghx"><b>Países onde você já foi</b></p><div class="mpkct" role="group" aria-label="País">${(mine.includes(pc)?mine:[pc,...mine]).map(c=>`<button type="button" data-mpkpc="${esc(c)}" aria-pressed="${c===pc}">${flag(c)}${esc(c)}${cnt(c)?` <b>${cnt(c)}</b>`:''}</button>`).join('')}</div>`);
+ const L=D.filter(d=>ctry(d).map(cfix).includes(pc)).sort((a,b)=>(K.has(b[0])-K.has(a[0]))||((PR[b[0]]?1:0)-(PR[a[0]]?1:0))||a[0].localeCompare(b[0],'pt')),lim=MPK.all?L.length:12;
+ h.push(grid(L.slice(0,lim))+(L.length>lim?`<button type="button" class="lnk vgmais" data-mpkall>Ver todas as ${L.length} de ${esc(pc)}</button>`:''));
+ return h.join('')}
+function mpkBody(){if(MPK.m==='k')return mpkCid();const L=mpkIdx(),q=norm(MPK.q.trim()),p=dxMe(),sel=L.filter(x=>mpkOn(x.c)),h=[];
  const grid=a=>`<div class="vgpg mpkg">${a.map(mpkCard).join('')}</div>`;
  if(q){const r=L.filter(x=>x.k.includes(q)).sort((a,b)=>(b.k.startsWith(q)-a.k.startsWith(q))||(b.n-a.n)).slice(0,30);
   h.push(r.length?`<p class="vgh vghx"><b>Resultados</b> toque para ${MPK.m==='c'?'marcar onde já foi':'pôr nos desejos'}</p>${grid(r)}`:`<p class="vgh">Nada com “${esc(MPK.q)}”. Tente o nome do país em português.</p>`);
@@ -5041,12 +5077,16 @@ function mpkBody(){const L=mpkIdx(),q=norm(MPK.q.trim()),p=dxMe(),sel=L.filter(x
  h.push(`<p class="vgh vghx"><b>Por região</b></p><div class="mpkct" role="group" aria-label="Região">${MPK_CT.map(c=>`<button type="button" data-mpkct="${esc(c)}" aria-pressed="${c===ct}">${esc(c)}</button>`).join('')}</div>${grid(lc.slice(0,lim))}${lc.length>lim?`<button type="button" class="lnk vgmais" data-mpkall>Ver todos os ${lc.length} de ${esc(ct)}</button>`:''}`);
  return h.join('')}
 function mpkPaint(keepScroll){const b=document.querySelector('#mpks .mpkb');if(!b)return;const y=b.scrollTop;b.innerHTML=mpkBody();if(keepScroll)b.scrollTop=y;else b.scrollTop=0;mpkCount();const pc=b.querySelector('[data-mpkct][aria-pressed=true]');if(pc){const r=pc.parentNode;r.scrollLeft=pc.offsetLeft-r.clientWidth/2+pc.offsetWidth/2}try{photoObs()}catch(e){}}
-function mpkOpen(m){const d=document.getElementById('mpk');if(!d)return;MPK.m=m==='d'?'d':'c';MPK.q='';MPK.ct='';MPK.all=0;MPK.mudou=0;
+function mpkOpen(m){const d=document.getElementById('mpk');if(!d)return;MPK.m=m==='d'?'d':m==='k'?'k':'c';MPK.pais='';MPK.q='';MPK.ct='';MPK.all=0;MPK.mudou=0;
  document.getElementById('mpks').innerHTML=`<div class="vghd"><b class="vgqt">${NP()>1?'Meu mapa':'Seu mapa'}</b><span style="flex:1"></span><button type="button" class="vgx" data-mpkx aria-label="Fechar">✕</button></div>
- <div class="mpkt"><div class="mpkm" role="group" aria-label="O que marcar"><button type="button" data-mpkm="c" aria-pressed="${MPK.m==='c'}">✓ Já fui <small></small></button><button type="button" data-mpkm="d" aria-pressed="${MPK.m==='d'}">⭐ Quero ir <small></small></button></div>
- <input id="mpkq" type="search" placeholder="🔎 Buscar país ou ilha (Japão, Sardenha…)" autocomplete="off" aria-label="Buscar país ou ilha"></div>
+ <div class="mpkt"><div class="mpkm" role="group" aria-label="O que marcar"><button type="button" data-mpkm="c" aria-pressed="${MPK.m==='c'}">✓ Já fui <small></small></button><button type="button" data-mpkm="k" aria-pressed="${MPK.m==='k'}">🏙️ Cidades <small></small></button><button type="button" data-mpkm="d" aria-pressed="${MPK.m==='d'}">⭐ Quero ir <small></small></button></div>
+ <input id="mpkq" type="search" placeholder="🔎 Buscar país, ilha ou cidade" autocomplete="off" aria-label="Buscar país, ilha ou cidade"></div>
  <div class="vgbd mpkb"></div><div class="vgft"><span class="mpkn note"></span><button type="button" class="vgb1" data-mpkx>Pronto</button></div>`;
  mpkPaint();d.showModal();if(matchMedia('(hover:hover)').matches)setTimeout(()=>{const i=document.getElementById('mpkq');i&&i.focus()},60)}
+// Explorar: "Já fui" num cartão tira a ideia das sugestões (vai para as cidades da pessoa)
+document.addEventListener('click',e=>{const b=e.target.closest('#exh [data-exkn],[data-exknu]');if(!b)return;e.preventDefault();e.stopPropagation();
+ const n=b.dataset.exkn||b.dataset.exknu,on=!!b.dataset.exkn;cidTog(n,null,on);if(on&&st.sel===n)st.sel=null;save();EX.key='';try{renderExh()}catch(x){console.error(x)}
+ if(on){toast(`✓ ${esc(n)} foi para as suas cidades. Não vou mais sugerir. <button type="button" class="lnk" data-exknu="${esc(n)}">Desfazer</button>`)}},true);
 function mpkClose(){const d=document.getElementById('mpk');if(d&&d.open)d.close()}
 (()=>{const d=document.getElementById('mpk');if(!d)return;
  d.addEventListener('close',()=>{if(MPK.mudou){MPK.mudou=0;render()}});
@@ -5054,6 +5094,10 @@ function mpkClose(){const d=document.getElementById('mpk');if(d&&d.open)d.close(
   if(t.closest('[data-mpkx]')){mpkClose();return}
   if((b=t.closest('[data-mpkm]'))){MPK.m=b.dataset.mpkm;d.querySelectorAll('[data-mpkm]').forEach(x=>x.setAttribute('aria-pressed',x===b));MPK.ct='';MPK.all=0;mpkPaint();return}
   if((b=t.closest('[data-mpkct]'))){MPK.ct=b.dataset.mpkct;MPK.all=0;mpkPaint(1);return}
+  if((b=t.closest('[data-mpkpc]'))){MPK.pais=b.dataset.mpkpc;MPK.all=0;mpkPaint(1);return}
+  if((b=t.closest('[data-mpkk]'))){const n=b.dataset.mpkk,p=dxMe(),on=cidSabe(p.id).has(n);if(on&&!cidManual(p.id,n)){toast(esc(n)+' vem de uma viagem do diário');return}cidTog(n,p.id,!on);
+   if(!on){const c=cfix(ctry(dest(n)||[n,''])[0]||'');if(c&&isC(c)&&!dxSabe(p).has(c)){const outros=PEOPLE().filter(q=>q.id!==p.id&&mapOf(q).includes(c)).map(q=>q.id);setKnows(c,[...outros,p.id],1,1)}}
+   save();MPK.mudou=1;b.setAttribute('aria-pressed',String(!on));mpkCount();if(navigator.vibrate)navigator.vibrate(8);return}
   if(t.closest('[data-mpkall]')){MPK.all=1;mpkPaint(1);return}
   if((b=t.closest('[data-mpk]'))){const c=b.dataset.mpk,p=dxMe();
    if(MPK.m==='c'){const kn=dxKn(p),sabe=dxSabe(p).has(c);
@@ -5062,7 +5106,7 @@ function mpkClose(){const d=document.getElementById('mpk');if(d&&d.open)d.close(
    else togMyWant(c,1);
    MPK.mudou=1;const on=mpkOn(c);d.querySelectorAll(`[data-mpk="${CSS.escape(c)}"]`).forEach(x=>x.setAttribute('aria-pressed',on));mpkCount();if(navigator.vibrate)navigator.vibrate(8);return}});
  d.addEventListener('input',e=>{if(e.target.id!=='mpkq')return;MPK.q=e.target.value;clearTimeout(mpkOpen.t);mpkOpen.t=setTimeout(()=>mpkPaint(),120)});
- d.addEventListener('keydown',e=>{if(e.target.id==='mpkq'&&e.key==='Enter'){e.preventDefault();const f=d.querySelector('.mpkb [data-mpk]');if(f&&MPK.q.trim()){f.click();e.target.select()}}})})();
+ d.addEventListener('keydown',e=>{if(e.target.id==='mpkq'&&e.key==='Enter'){e.preventDefault();const f=d.querySelector('.mpkb [data-mpk],.mpkb [data-mpkk]');if(f&&MPK.q.trim()){f.click();e.target.select()}}})})();
 function renderDhx(force){const box=document.getElementById('dhx');if(!box)return;const tab=box.closest('[data-tab]');
  if(!window.d3){box.hidden=true;tab.classList.remove('dxon');return}tab.classList.add('dxon');
  if(CURT==='grupos'){try{grHome()}catch(e){console.error(e)}return}
@@ -5358,7 +5402,16 @@ function vgSc1(d,o,m,TS){const tg=vgTags(d,o);if(!tg)return null;const hi=d[6][m
  const rn=o==='k'&&ski&&ski.chuva?ski.chuva[m]*.3:d[7][m],pr=vgPr(d),pf=clamp(1-Math.log(Math.max(pr,30)/50)/Math.log(30)),risk=(d[9]||[]).includes(m+1)?2:0;
  let s=10*(.55*t+.3*(1-Math.min(rn,20)/20)+.15*pf)-risk;if(TS)s+=.5*tasteAdj(TS,d).b;if(isWant(d))s+=.8;return Math.max(0,Math.min(10,s))}
 function vgSc(d,q,TS){const ms=vgMeses(q);let s=0;for(const m of ms){const x=vgSc1(d,q.obj,m,TS);if(x==null)return null;s+=x}return s/ms.length}
-function vgKnown(){return new Set(st.known||[])}
+// cidades que cada pessoa conhece (antes era st.known, do grupo inteiro): as marcadas à mão e as das viagens do diário
+var CIDC=null,CIDT=0;
+function cidInit(){if(st.cid&&typeof st.cid==='object'&&!Array.isArray(st.cid))return;st.cid={};const k=Array.isArray(st.known)?st.known:[];if(k.length)PEOPLE().forEach(p=>{st.cid[p.id]=k.slice()})}
+function cidOf(pid){cidInit();const a=st.cid[pid];return Array.isArray(a)?a:[]}
+function cidMap(){const t=performance.now();if(CIDC&&t-CIDT<400)return CIDC;const M=new Map();PEOPLE().forEach(p=>{cidOf(p.id).forEach(n=>{if(!M.has(n))M.set(n,new Set());M.get(n).add(p.id)});(st.trips||[]).forEach(z=>{if(z.d&&z.b&&P(z.b)<new Date()&&whoIds(z.who).includes(p.id)){if(!M.has(z.d))M.set(z.d,new Set());M.get(z.d).add(p.id)}})});CIDC=M;CIDT=t;return M}
+function cidSabe(pid){const r=new Set();cidMap().forEach((ids,n)=>{if(ids.has(pid))r.add(n)});return r}
+function cidWho(n){const x=cidMap().get(n);return x?[...x]:[]}
+function cidManual(pid,n){return cidOf(pid).includes(n)}
+function cidTog(n,pid,on){cidInit();pid=pid||dxMe().id;const has=cidOf(pid).includes(n),want=on==null?!has:on,a=cidOf(pid).filter(x=>x!==n);if(want)a.push(n);st.cid=Object.assign({},st.cid,{[pid]:a});CIDC=null}
+function vgKnown(){return new Set(cidMap().keys())}
 function vgCountries(){return[...new Set(D.flatMap(ctry))].sort((a,b)=>a.localeCompare(b,'pt'))}
 // candidatos: lugares dos países escolhidos (e vizinhos, se combinar países), com nota no(s) mês(es)
 function vgCand(v){VGO=vgOrig(v.q);const q=v.q,TS=taste(),K=vgKnown(),N=vgN(q),ex=new Set([...(q.ex||[]),...(v.skip||[])]);
@@ -5484,9 +5537,9 @@ function vgW(){const q=VG.q,s=VG.step,body=[];VG.max=Math.max(VG.max||0,s);
  if(s===2){const RP=vgVibeRep(q),N=vgN(q),nights=Math.max(1,N-1),onde=q.surp?'no que dá para alcançar':'em '+q.paises.join(', ');
   body.push(`<h3>Que tipo de viagem?</h3><p class="vgh">Exemplos ${esc(onde)} em ${esc(vgMeses(q).map(m=>MES[m]).join('/'))}.</p><div class="vgvg">${VIBES.slice().sort((a,b)=>!RP[a[0]]-!RP[b[0]]).map(([k,n])=>{const r=RP[k];return r?vgPhCard('vgvb',`data-vgset="obj:${k}" aria-pressed="${q.obj===k}"`,r.d[0],`<b>${VG_VEM[k]||''} ${n}</b><small>ex.: ${esc(r.d[0])}</small>`):`<button type="button" class="vgvb noph" disabled><span class="vgptx"><b>${VG_VEM[k]||''} ${n}</b><small>nada assim ${esc(onde)}</small></span></button>`}).join('')}</div>
   ${q.intent==='um'?'':(()=>{const kn=o=>Math.min(nights,8,Math.max(2,Math.round(nights/(o.p+.35)))),ks=Object.values(VG_RIT).map(kn);if(ks.every(x=>x===ks[0]))return`<p class="vgh vghx"><b>Ritmo</b> com ${N} dias cabem ${ks[0]} lugares, em qualquer ritmo</p>`;return`<p class="vgh vghx"><b>Ritmo</b> em ${N} dias</p><div class="vgrt">${Object.entries(VG_RIT).map(([k,o])=>{const n=kn(o);return`<button type="button" data-vgset="ritmo:${k}" aria-pressed="${q.ritmo===k}"><span class="vgrd" aria-hidden="true">${'<i></i>'.repeat(n)}</span><b>${o.n}</b><small>≈ ${n} lugares · ${o.t.replace(/ em cada lugar|, mais lugares/,'')}</small></button>`}).join('')}</div>`})()}`)}
- if(s===3){const K=vgKnown(),cs=q.surp?[]:q.paises,dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean)),kall=VG.kall||[];
+ if(s===3){const K=cidSabe(dxMe().id),cs=q.surp?[]:q.paises,dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean)),kall=VG.kall||[];
   const L=D.filter(d=>ctry(d).some(c=>cs.includes(c)));
-  body.push(`<h3>Que lugares vocês já conhecem?</h3>${!L.length?'<p class="vgh">Como o país vai ser surpresa, marquem no resultado: cada parada tem "Já conheço".</p>':`<p class="vgh">Toquem onde já foram: o app evita repetir. Fica salvo para as próximas viagens.</p>${cs.map(c=>{const l=L.filter(d=>ctry(d).includes(c)),all=kall.includes(c),kq=(VG.kq||{})[c]||'';return`<h4 class="vgct">${flag(c)} ${esc(c)} <small>${l.length} lugares</small></h4>${l.length>6?`<input type="search" class="vgkq" data-vgkq="${esc(c)}" value="${esc(kq)}" placeholder="🔎 Buscar cidade em ${esc(c)}" autocomplete="off" aria-label="Buscar lugar em ${esc(c)}">`:''}<div class="vgkg" data-vgkgc="${esc(c)}">${l.map((d,j)=>vgPhCard('vgkt'+(!all&&j>=12?' vgkx':''),`data-vgk="${esc(d[0])}" data-kn="${esc(norm(d[0]+' '+(ALIAS[d[0]]||'')))}" aria-pressed="${K.has(d[0])||dia.has(d[0])}"`,d[0],`<b>${esc(d[0])}</b><i>Já fomos</i>`)).join('')}</div><p class="vgh vgk0" hidden>Nada com esse nome em ${esc(c)}.</p>${l.length>12?`<button type="button" class="lnk vgmais" data-vgkall="${esc(c)}">${all?'Mostrar menos':'Ver todos os '+l.length}</button>`:''}`}).join('')}`}
+  body.push(`<h3>Que lugares você já conhece?</h3>${!L.length?'<p class="vgh">Como o país vai ser surpresa, marquem no resultado: cada parada tem "Já conheço".</p>':`<p class="vgh">Toque onde já foi: o app evita repetir. Fica no seu diário e vale para as próximas viagens.</p>${cs.map(c=>{const l=L.filter(d=>ctry(d).includes(c)),all=kall.includes(c),kq=(VG.kq||{})[c]||'';return`<h4 class="vgct">${flag(c)} ${esc(c)} <small>${l.length} lugares</small></h4>${l.length>6?`<input type="search" class="vgkq" data-vgkq="${esc(c)}" value="${esc(kq)}" placeholder="🔎 Buscar cidade em ${esc(c)}" autocomplete="off" aria-label="Buscar lugar em ${esc(c)}">`:''}<div class="vgkg" data-vgkgc="${esc(c)}">${l.map((d,j)=>vgPhCard('vgkt'+(!all&&j>=12?' vgkx':''),`data-vgk="${esc(d[0])}" data-kn="${esc(norm(d[0]+' '+(ALIAS[d[0]]||'')))}" aria-pressed="${K.has(d[0])||dia.has(d[0])}"`,d[0],`<b>${esc(d[0])}</b><i>Já fui</i>`)).join('')}</div><p class="vgh vgk0" hidden>Nada com esse nome em ${esc(c)}.</p>${l.length>12?`<button type="button" class="lnk vgmais" data-vgkall="${esc(c)}">${all?'Mostrar menos':'Ver todos os '+l.length}</button>`:''}`}).join('')}`}
   <label class="vgck"><input type="checkbox" id="vgik"${q.incKnown?' checked':''}> Pode sugerir lugares que já conhecemos</label>`)}
  const can=i=>i<=VG.max||[...Array(i).keys()].every(vgOkAt),now=s>=1&&s<3&&vgOkAt(0)&&vgOkAt(1);
  $('#vgds').innerHTML=`<div class="vghd"><div class="vgpr">${VG_STEPS.map((n,i)=>{const v=vgStepVal(i);return`<button type="button" data-vgstep="${i}" class="${i<s?'ok':i===s?'on':''}"${i===s?' aria-current="step"':''}${can(i)?'':' disabled'}><span>${n}</span><b>${v?esc(v):'&nbsp;'}</b></button>`}).join('')}</div><button type="button" class="vgx" data-vgclose aria-label="Fechar">✕</button></div>
@@ -5501,7 +5554,7 @@ function vgDeMonta(){const w=dW(),s=stats(w.v[vi(w)]),ps=(EX.stops||[]).filter(p
  v.nome=nomesJ(ps.map(p=>p.nome));vgSave(v);VGC=v.id;VGALT=null;VGADD=false;VGCAND=null;go('viagens');vgTab();scrollTo(0,0);toast('Viagem montada a partir da ideia. Troquem paradas e noites à vontade.')}
 document.addEventListener('click',e=>{if(e.target.closest('[data-exajusta]')){e.preventDefault();vgDeMonta()}});
 function vgFinish(){const q=VG.q;const dia=new Set((st.trips||[]).map(t=>t.d).filter(Boolean));
- // o que foi tocado no passo 4 vai para st.known; o que veio pré-marcado do diário também
+ // o que foi tocado no passo 4 já foi para as cidades de quem tocou (st.cid)
  let v=VG.id&&vgGet(VG.id);v=v?JSON.parse(JSON.stringify(v)):{id:tid(),stops:[]};v.q=JSON.parse(JSON.stringify(q));v.skip=[];v.skipC=[];
  if(!VG.id)v.stops=[];vgGen(v);if(!v.nomeU)v.nome=vgName(v);vgSave(v);VG=null;$('#vgd').close();VGC=v.id;VGALT=null;VGADD=false;go('viagens');vgTab();setTimeout(()=>{const c=$('#vgr .vgtop');if(c)c.scrollIntoView({block:'start'})},60);toast('Viagem pronta ✓ Para mudar, toque nas respostas da capa.')}
 document.addEventListener('click',e=>{const ob=e.target.closest('#vgo');if(ob&&VG){oPick(ob,VG.q.orig||st.orig||'BCN',v=>{VG.q.orig=v;st.vgOrig=v;save();vgW()});return}});
@@ -5528,7 +5581,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-vgnew],[da
  if(ds.vgw){const w=win(ds.vgw),v=w.v[vi(w)];q.a=v[1];q.b=v[2];VG.pk=null;if(VG.ptall){VG.ptall=false;vgW();const on=$('#vgds .vgpt[aria-pressed=true]');if(on)on.scrollIntoView({block:'nearest',inline:'center'});return}VG.calM=new Date(P(v[1]).getFullYear(),P(v[1]).getMonth(),1);vgWk();return}
  if(ds.vgm){const m=+ds.vgm;q.meses=q.meses.includes(m)?q.meses.filter(x=>x!==m):q.meses.concat(m).sort((a,b)=>a-b);vgWk();return}
  if(ds.vgpx){q.paises=q.paises.filter(c=>c!==ds.vgpx);vgW();return}
- if(ds.vgk){const n=ds.vgk,K=new Set(st.known||[]),on=t.getAttribute('aria-pressed')==='true';if(on)K.delete(n);else K.add(n);st.known=[...K];save();t.setAttribute('aria-pressed',String(!on));return}
+ if(ds.vgk){const n=ds.vgk,on=t.getAttribute('aria-pressed')==='true';if(on&&!cidManual(dxMe().id,n)){toast(esc(n)+' vem de uma viagem do diário');return}cidTog(n,null,!on);save();t.setAttribute('aria-pressed',String(!on));return}
 });
 document.addEventListener('change',e=>{if(!VG)return;const q=VG.q,t=e.target;
  if(t.id==='vga'){q.a=t.value;if(!q.b||q.b<q.a)q.b=q.a;vgW()}else if(t.id==='vgb'){q.b=t.value;vgW()}
@@ -5683,7 +5736,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-vgopen],[d
    s.fn=1});return}
  if(ds.vgsw){VGALT=VGALT===i?null:i;VGADD=false;vgTab();return}
  if(ds.vgfx){vgMut(v=>{v.stops[i].fix=v.stops[i].fix?0:1});return}
- if(ds.vgkn){const n=vgGet(VGC).stops[i].n;st.known=[...new Set([...(st.known||[]),n])];vgMut(v=>{const al=vgAlts(v,i,vgCand(JSON.parse(JSON.stringify(v)))).filter(a=>!new Set(st.known).has(a.o.n));if(al[0])v.stops[i]=Object.assign({},v.stops[i],{n:al[0].o.n,sc:al[0].o.sc,fix:0});else v.stops.splice(i,1);vgNights(v)});return}
+ if(ds.vgkn){const n=vgGet(VGC).stops[i].n;cidTog(n,null,true);vgMut(v=>{const KK=vgKnown();const al=vgAlts(v,i,vgCand(JSON.parse(JSON.stringify(v)))).filter(a=>!KK.has(a.o.n));if(al[0])v.stops[i]=Object.assign({},v.stops[i],{n:al[0].o.n,sc:al[0].o.sc,fix:0});else v.stops.splice(i,1);vgNights(v)});return}
  if(ds.vgrm){vgMut(v=>{if(v.stops.length<=1)return;v.stops.splice(i,1);v.stops.forEach(s=>s.fn=0);vgNights(v)});VGALT=null;return}
  if(ds.vgpick){const[j,n]=ds.vgpick.split(/\|(.*)/);VGALT=null;vgMut(v=>{const c=VGCAND&&VGCAND.find(x=>x.n===n);v.stops[+j]=Object.assign({},v.stops[+j],{n,sc:c?c.sc:null,fix:1});const S=v.stops.map(s=>vgD(s.n)),o=vgOrder(S);v.stops=o.map(d=>v.stops.find(s=>s.n===d[0]))});return}
  if(ds.vgadd!==undefined){VGADD=!VGADD;VGALT=null;vgTab();return}
@@ -5841,7 +5894,7 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
  exAneis(O,mh,R1,RM);exQ('.exreach').classList.toggle('longe',R1>RM);
  const R0=Math.min(EX.R||R1*.2,RM),t0=performance.now();const g=t=>{if(id!==EX.run)return;const q=Math.max(0,Math.min(1,(t-t0)/900)),r=R0+(Rd-R0)*(1-(1-q)**3);exQ('.exreach').setAttribute('d',R1>RM?'':EXG(cir(r)));if(q<1)requestAnimationFrame(g)};requestAnimationFrame(g);EX.R=Rd;
  exCam(R1>2600&&out.length?[O,...out.slice(0,6).map(x=>({lat:x.d[2],lon:x.d[3]}))]:bb,900);
- exQ('.extr').innerHTML=out.map((x,i)=>{const d=x.d,on=inPlanQ(w.id,k,d[0]);return`<article class="excd" data-i="${i}"><button type="button" class="exph" data-ph="${esc(d[0])}" data-exd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}"><span>⭐ ${nf(x.o.sc)}</span></button><div class="exbd"><span class="exn">${i+1} de ${out.length}</span><b>${esc(d[0])}</b><small>${esc(ctry(d).join(', '))}</small><small>✈️ ${hrs(x.h)} h · ☀️ ${x.o.hi}° · ~€${x.o.pr}</small><div class="exbt"><button type="button" class="exmt" data-exm="${i}">Montar viagem</button><button type="button" class="expl exic${on?' on':''}" data-exp="${esc(d[0])}" aria-label="Pôr no plano" title="Pôr no plano">${on?'✓':'📌'}</button></div></div></article>`}).join('')
+ exQ('.extr').innerHTML=out.map((x,i)=>{const d=x.d,on=inPlanQ(w.id,k,d[0]);return`<article class="excd" data-i="${i}"><button type="button" class="exph" data-ph="${esc(d[0])}" data-exd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}"><span>⭐ ${nf(x.o.sc)}</span></button><div class="exbd"><span class="exn">${i+1} de ${out.length}</span><b>${esc(d[0])}</b><small>${esc(ctry(d).join(', '))}</small><small>✈️ ${hrs(x.h)} h · ☀️ ${x.o.hi}° · ~€${x.o.pr}</small>${(()=>{const y=exWhy(d,x.o);return y?`<small class="exwhy">${y}</small>`:''})()}<div class="exbt"><button type="button" class="exmt" data-exm="${i}">Montar viagem</button><button type="button" class="expl exic${on?' on':''}" data-exp="${esc(d[0])}" aria-label="Pôr no plano" title="Pôr no plano">${on?'✓':'📌'}</button><button type="button" class="exkn" data-exkn="${esc(d[0])}" aria-label="Já fui: não sugerir mais" title="Já fui: não sugerir mais">✓ Já fui</button></div></div></article>`}).join('')
   ||'<article class="excd on"><div class="exbd"><b>Nenhum destino para esses filtros</b><small>Troque o estilo ou a ponte.</small></div></article>';
  setTimeout(()=>{try{brCenter()}catch(e){}},80);exQ('.expt').innerHTML=out.map(()=>'<i></i>').join('');exQ('.extr').scrollLeft=0;exQ('.exrota').hidden=true;
  try{photoObs()}catch(e){}requestAnimationFrame(()=>{const b=exQ('.exbaixo');if(b&&b.offsetHeight)box.style.setProperty('--excb',(b.offsetHeight+10)+'px')});
@@ -6011,9 +6064,9 @@ function exAneis(O,mh,R1,RM){const g=exQ('.exrings'),hs=[1.5,3,5,8,13].filter(h=
  const f=t=>{const q=id===EX.run?Math.min(1,(t-t0)/950):1,e=1-(1-q)**3;pos(k0+(1-k0)*e);if(q<1)requestAnimationFrame(f);else L.forEach(t=>t.classList.remove('esp'))};requestAnimationFrame(f);exEsc()}
 // tocar num país (com zoom) abre os destinos dele e leva à lista já filtrada
 function exPaisFim(){exQQ('.exct .sel').forEach(p=>p.classList.remove('sel'));EX.pais=null}
-function exPaisCard(c){const mn=exQ('.exmini'),L=D.map((d,i)=>[d,i]).filter(([d])=>ILHA[c]?d[0]===c:!ILHA[d[0]]&&ctry(d).map(cfix).includes(c)),R=L.filter(([d,i])=>EX.rk.has(i)).sort((a,b)=>EX.rk.get(b[1]).o.sc-EX.rk.get(a[1]).o.sc),top=(R.length?R:L).slice(0,3),q=myWHas(c),f=top[0]&&top[0][0][0];
+function exPaisCard(c){const mn=exQ('.exmini'),L=D.map((d,i)=>[d,i]).filter(([d])=>ILHA[c]?d[0]===c:!ILHA[d[0]]&&ctry(d).map(cfix).includes(c)),KC=cidSabe(dxMe().id),kc=dxSabe(dxMe()).has(c),LN=kc?L.filter(([d])=>!KC.has(d[0])):L,R=LN.filter(([d,i])=>EX.rk.has(i)).sort((a,b)=>EX.rk.get(b[1]).o.sc-EX.rk.get(a[1]).o.sc),top=(R.length?R:LN).slice(0,3),q=myWHas(c),f=top[0]&&top[0][0][0];
  mn.className='exmini excd on expais';mn.hidden=false;
- mn.innerHTML=`<div class="exph${f?'':' noph'}"${f?` data-ph="${esc(f)}"`:''}></div><div class="exbd"><span class="exn">${flag(c)} ${L.length?`${L.length} ${L.length>1?'destinos':'destino'}${R.length?` · ${R.length} nesta ponte`:''}`:'Sem destinos ainda'}</span><b>${esc(c)}</b>${top.length?`<div class="expch">${top.map(([d,i])=>{const x=EX.rk.get(i);return`<button type="button" data-exti="${i}">${esc(d[0])}${x?` <span>⭐ ${nf(x.o.sc)}</span>`:''}</button>`}).join('')}</div>`:'<small>Ainda não temos destinos aqui.</small>'}<div class="exbt">${L.length?`<button type="button" class="exmt" data-expm="${esc(c)}">Montar viagem</button><button type="button" data-expl="${esc(c)}">Ver ${L.length>1?'os '+L.length:'o destino'}</button>`:''}<button type="button" data-exw="${esc(c)}" aria-pressed="${q}">${q?'⭐ Quero ir':'☆ Quero ir'}</button></div></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
+ mn.innerHTML=`<div class="exph${f?'':' noph'}"${f?` data-ph="${esc(f)}"`:''}></div><div class="exbd"><span class="exn">${flag(c)} ${L.length?`${L.length} ${L.length>1?'destinos':'destino'}${kc?` · ${LN.length} ${LN.length===1?'novo':'novos'} para você`:R.length?` · ${R.length} nesta ponte`:''}`:'Sem destinos ainda'}</span><b>${esc(c)}</b>${kc&&L.length&&LN.length<L.length?`<small>Você já conhece ${L.length-LN.length} ${L.length-LN.length===1?'lugar':'lugares'} daqui. Estas são ideias novas.</small>`:''}${top.length?`<div class="expch">${top.map(([d,i])=>{const x=EX.rk.get(i);return`<button type="button" data-exti="${i}">${esc(d[0])}${x?` <span>⭐ ${nf(x.o.sc)}</span>`:''}</button>`}).join('')}</div>`:'<small>Ainda não temos destinos aqui.</small>'}<div class="exbt">${L.length?`<button type="button" class="exmt" data-expm="${esc(c)}">Montar viagem</button><button type="button" data-expl="${esc(c)}">Ver ${L.length>1?'os '+L.length:'o destino'}</button>`:''}<button type="button" data-exw="${esc(c)}" aria-pressed="${q}">${q?'⭐ Quero ir':'☆ Quero ir'}</button></div></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
  try{photoObs()}catch(e){}}
 function exVaiMapa(){if(EXM!=='mapa')exModo('mapa');exQ('.expsheet').hidden=true;exFolha(0);if(EX.mode)try{exVolta()}catch(e){}if(EX.mundo)try{exMundo(0)}catch(e){}}
 function exPaisVai(c){EX.u0=EX.uc;exVaiMapa();exPaisFim();const p=exQ('.exct path[data-c="'+CSS.escape(c)+'"]');EX.pais=c;if(p)p.classList.add('sel');EX.run++;exPaisCard(c);
@@ -6325,7 +6378,7 @@ function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;con
  const rows=planRows(),nx=rows.filter(r=>r.s.b>=t0&&(r.ex==null||exGrupo(st.ex[r.ex])))[0];
  let L=`<section class="gsec"><h2>${n>1?'Quem está no grupo':'Você'}</h2><p class="gsub">${n>1?'Cada pessoa tem os próprios feriados e dias de férias. As pontes e o plano levam isso em conta.':'Seus feriados e dias de férias. Convide alguém para planejar junto.'}</p><div class="gpes">`;
  L+=P_.map(p=>{const used=rows.filter(r=>counts(r,p.id)).reduce((a,r)=>a+vacP(r.v,p.id),0),b=budOf(p.id),eu=p.id===me||n===1;
-  return`<div class="gpc"><span class="gpav" style="background:${pcVar(pcOf(p.id))}">${ini(p)}</span><div class="gpi"><b>${esc(p.nome||'?')}${eu?' <small>(você)</small>':''}</b><span>🗓️ Feriados de ${esc(calName(calOf(p.id)))}</span><span>🏖️ ${used} de ${b} dias de férias no plano</span>${USER&&n>1&&!p.uid?'<span class="gpw">ainda sem conta</span>':''}</div>${pcBtn(p)}</div>`}).join('');
+  return`<div class="gpc"><span class="gpav" style="background:${pcVar(pcOf(p.id))}">${ini(p)}</span><div class="gpi"><b>${esc(p.nome||'?')}${eu?' <small>(você)</small>':''}</b><span>🗓️ Feriados de ${esc(calName(calOf(p.id)))}</span>${wkStd(p.id)?'':`<span>💼 Trabalha ${esc(wkTxt(p.id))}</span>`}<span>🏖️ ${nf(used)} de ${b} dias de férias no plano</span>${USER&&n>1&&!p.uid?'<span class="gpw">ainda sem conta</span>':''}</div>${pcBtn(p)}</div>`}).join('');
  L+=`</div><div class="gacts2"><button type="button" class="gbtn" data-grto="feriados">Feriados de cada um</button><button type="button" class="gbtn" data-grto="plano">Férias e plano</button></div></section>`;
  let R=`<section class="gsec"><h2>${n>1?'Decidir juntos':'Planejar'}</h2>`;
  if(nx){const dd=Math.max(0,Math.round((nx.s.a-t0)/864e5)),nm=nx.ex!=null?nx.d:(vgChain(st.plan[nx.w.id])||nx.d);R+=`<button type="button" class="gprox" ${nx.ex!=null?'data-grto="plano"':`data-grpon="${esc(nx.w.id)}"`}><span><small>Próxima viagem${n>1?' do grupo':''} · ${fmtR(nx.s.a,nx.s.b)}</small><b>${esc(nm)}</b></span><span class="gcd">${dd===0?'<b>Hoje</b>':dd===1?'<b>Amanhã</b>':`<b>${dd}</b><small>dias</small>`}</span></button>`}
