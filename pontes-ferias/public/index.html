@@ -2317,7 +2317,7 @@ html.trab,html.trab body{overflow:hidden}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',liga);else liga();
  mq.addEventListener&&mq.addEventListener('change',pinta)})();
 var DEMO=(function(){try{const q=new URLSearchParams(location.search);if(q.has('sairdemo')){sessionStorage.removeItem('pontes_demo');history.replaceState(null,'',location.pathname+location.hash);return false}
- if(q.has('demo')){sessionStorage.setItem('pontes_demo','1');if(q.get('demo')==='novo')Object.keys(localStorage).filter(k=>k.indexOf('demo:')===0).forEach(k=>localStorage.removeItem(k));history.replaceState(null,'',location.pathname+location.hash)}
+ if(q.has('demo')){sessionStorage.setItem('pontes_demo','1');if(q.get('demo')==='novo')Object.keys(localStorage).filter(k=>k.indexOf('demo:')===0).forEach(k=>localStorage.removeItem(k));q.delete('demo');const qs=q.toString().replace(/=(&|$)/g,'$1');history.replaceState(null,'',location.pathname+(qs?'?'+qs:'')+location.hash)}
  return sessionStorage.getItem('pontes_demo')==='1'}catch(e){return false}})();
 if(DEMO){const sp=Storage.prototype,g=sp.getItem,s=sp.setItem,r=sp.removeItem,k=function(t,x){return t===window.localStorage&&/^pontes/.test(x)?'demo:'+x:x};
  sp.getItem=function(x){return g.call(this,k(this,x))};sp.setItem=function(x,v){return s.call(this,k(this,x),v)};sp.removeItem=function(x){return r.call(this,k(this,x))};
