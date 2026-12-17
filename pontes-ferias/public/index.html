@@ -1040,7 +1040,7 @@ a{text-underline-offset:3px}
 .topbar .in .tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc)}
 .topbar .in .tabs .ti{display:inline-flex;font-style:normal}.topbar .in .tabs .ti svg{width:19px;height:19px;margin:0}
 .tmore,.tsheet{display:none!important}
-.brand{order:1}.hbud{order:3}.sync{order:4}
+.brand{order:1}.hbud{order:3}.sync{order:4}.tema{order:3}
 .subnav{padding:18px max(5vw,16px) 0}
 .snin{max-width:1180px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
 .subnav a{flex:none;padding:7px 15px;border-radius:999px;font-size:14px;font-weight:500;color:var(--mut);text-decoration:none;border:1px solid var(--bd)}
@@ -1588,11 +1588,15 @@ html.trab,html.trab body{overflow:hidden}
 .dxwant{fill:#f2b632}.dxwant.com{fill:var(--pop,var(--acc2))}
 
 @media (prefers-color-scheme:dark){
- :root[data-pal] .exarc,:root[data-pal] .dxarc{filter:drop-shadow(0 0 4px color-mix(in srgb,var(--pop) 60%,transparent))}
- :root[data-pal] .exlab{fill:#fff}
- :root[data-pal] .exp.in{opacity:.25}
- :root[data-pal] .foco .exp.id:not(.at),:root[data-pal] .exp.id{opacity:1;fill:var(--pop)}
+:root:not([data-theme=light])[data-pal] .exarc,:root:not([data-theme=light])[data-pal] .dxarc{filter:drop-shadow(0 0 4px color-mix(in srgb,var(--pop) 60%,transparent))}
+:root:not([data-theme=light])[data-pal] .exlab{fill:#fff}
+:root:not([data-theme=light])[data-pal] .exp.in{opacity:.25}
+:root:not([data-theme=light])[data-pal] .foco .exp.id:not(.at),:root:not([data-theme=light])[data-pal] .exp.id{opacity:1;fill:var(--pop)}
 }
+:root[data-theme=dark][data-pal] .exarc,:root[data-theme=dark][data-pal] .dxarc{filter:drop-shadow(0 0 4px color-mix(in srgb,var(--pop) 60%,transparent))}
+:root[data-theme=dark][data-pal] .exlab{fill:#fff}
+:root[data-theme=dark][data-pal] .exp.in{opacity:.25}
+:root[data-theme=dark][data-pal] .foco .exp.id:not(.at),:root[data-theme=dark][data-pal] .exp.id{opacity:1;fill:var(--pop)}
 /* raio de busca: botão no mapa e a folha com as opções */
 .exctl .exrb.on{background:var(--forte,var(--acc));color:var(--forteon,#fff);border-color:transparent}
 .exraio{position:absolute;z-index:6;top:104px;right:68px;width:min(270px,calc(100% - 84px));background:light-dark(rgba(255,255,255,.97),rgba(20,22,21,.96));border:1px solid var(--bd);border-radius:18px;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;flex-direction:column;gap:6px;animation:exrIn .22s ease-out}
@@ -1611,12 +1615,12 @@ html.trab,html.trab body{overflow:hidden}
 .exring.fim{stroke-opacity:.9;stroke-width:1.5}
 .exrl{fill:var(--pop,var(--acc));opacity:.9}
 .foco .exband{fill-opacity:.05}
-@media (prefers-color-scheme:dark){.exband{fill-opacity:.06}.exring{stroke-opacity:.35}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .exband{fill-opacity:.06}:root:not([data-theme=light]) .exring{stroke-opacity:.35}}:root[data-theme=dark] .exband{fill-opacity:.06}:root[data-theme=dark] .exring{stroke-opacity:.35}
 .exreach{fill:transparent}
 .exband{fill-opacity:.045;animation:none}.exring{stroke-opacity:.2;stroke-width:1;animation:none}.exring.fim{stroke-opacity:.75;stroke-width:1.25}
 .exrl{opacity:.7;transition:opacity .4s}.exrl.fim{opacity:1}.exrl.esp{opacity:0;animation:none}
 .foco .exband{fill-opacity:.035}.foco .exring{stroke-opacity:.15}.foco .exring.fim{stroke-opacity:.55}.foco .exrl{opacity:.55}
-@media (prefers-color-scheme:dark){.exband{fill-opacity:.05}.exring{stroke-opacity:.25}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .exband{fill-opacity:.05}:root:not([data-theme=light]) .exring{stroke-opacity:.25}}:root[data-theme=dark] .exband{fill-opacity:.05}:root[data-theme=dark] .exring{stroke-opacity:.25}
 /* filtros no mapa */
 .exflt{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -68px 0 -12px;padding:0 12px 2px}
 .exctl{top:200px}.exh.mundo .exctl,.exh.guia .exctl{top:150px}.exflt::-webkit-scrollbar{display:none}
@@ -1881,7 +1885,11 @@ html.trab,html.trab body{overflow:hidden}
  .gmais,.dxmais,.stp .lnk{padding-block:10px}#calsel{padding-block:8px}.links a{display:inline-block;padding:12px 2px}
  button,a,[role=button],summary,select,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 }
+.tema{flex:none;width:34px;height:34px;display:inline-grid;place-items:center;border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:999px;font-size:16px;line-height:1;cursor:pointer;padding:0}
+.tema:hover{background:var(--pan)}
+@media (max-width:480px){.tema{width:30px;height:30px;font-size:14px}.topbar .in{gap:6px}.topbar .sync{padding:5px 10px;gap:5px}.brand{min-width:0;flex:1 1 auto;overflow:hidden}.brand>a{flex:none}#osel{min-width:0;flex:0 1 auto}#ysel{flex:none;min-width:82px}.brand>a{padding-right:2px}}
 </style>
+<script>try{var t=localStorage.getItem('bora_tema');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -1891,6 +1899,7 @@ html.trab,html.trab body{overflow:hidden}
  <nav class="tabs" aria-label="Seções"><a href="#ano" data-go="ano"><i class="ti" aria-hidden="true">🌉</i><span>Ano</span></a><a href="#destinos" data-go="destinos"><i class="ti" aria-hidden="true">🧭</i><span>Explorar</span></a><a href="#viagens" data-go="viagens"><i class="ti" aria-hidden="true">🧳</i><span>Viagens</span></a><a href="#grupos" data-go="grupos"><i class="ti" aria-hidden="true">👥</i><span>Grupos</span></a><a href="#diario" data-go="diario"><i class="ti" aria-hidden="true">📔</i><span>Diário</span></a><button type="button" class="tmore" aria-expanded="false" aria-controls="tsheet"><i class="ti" aria-hidden="true">☰</i><span>Mais</span></button></nav>
   <a class="ctx" id="hctx" href="#pontes" data-go="pontes"></a>
   <a class="hbud" id="hbud" href="#plano" data-go="plano"></a>
+  <button class="tema" id="tema" type="button" aria-label="Mudar para modo escuro" title="Modo claro ou escuro">🌙</button>
   <button class="sync out" id="sync" type="button" title="Sua conta"><i></i><span>Entrar</span></button>
  </div>
  <div class="tsheet" id="tsheet" hidden></div>
@@ -2240,6 +2249,11 @@ html.trab,html.trab body{overflow:hidden}
 <script src="d3.min.js"></script>
 <script>
 // modo teste (?demo): grupo fictício só neste aparelho, sem conta e sem tocar no Firebase. ?demo=novo recomeça, ?sairdemo sai.
+(function(){const r=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)'),esc=()=>r.dataset.theme?r.dataset.theme==='dark':mq.matches;
+ const pinta=()=>{const b=document.getElementById('tema');if(!b)return;const d=esc();b.textContent=d?'☀️':'🌙';b.setAttribute('aria-label',d?'Mudar para modo claro':'Mudar para modo escuro')};
+ const liga=()=>{pinta();const b=document.getElementById('tema');if(b)b.addEventListener('click',()=>{const t=esc()?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('bora_tema',t)}catch(e){}pinta()})};
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',liga);else liga();
+ mq.addEventListener&&mq.addEventListener('change',pinta)})();
 var DEMO=(function(){try{const q=new URLSearchParams(location.search);if(q.has('sairdemo')){sessionStorage.removeItem('pontes_demo');history.replaceState(null,'',location.pathname+location.hash);return false}
  if(q.has('demo')){sessionStorage.setItem('pontes_demo','1');if(q.get('demo')==='novo')Object.keys(localStorage).filter(k=>k.indexOf('demo:')===0).forEach(k=>localStorage.removeItem(k));history.replaceState(null,'',location.pathname+location.hash)}
  return sessionStorage.getItem('pontes_demo')==='1'}catch(e){return false}})();
