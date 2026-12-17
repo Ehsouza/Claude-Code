@@ -5075,13 +5075,13 @@ function dxToca(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return;const noPa
 (()=>{const box=document.getElementById('dhx');if(!box)return;const svg=box.querySelector('svg'),P_=new Map();let g=null;
  box.querySelector('.dxsheet').addEventListener('click',e=>{e.stopPropagation();const b=e.target.closest('button');if(!b)return;const D_=b.dataset;
   if(D_.dxk){dxTogKnow(D_.dxk);return}if(D_.dxw){togMyWant(D_.dxw);return}if(D_.dxgw){togWant(D_.dxgw);return}if(D_.dxdest){dxDest(D_.dxdest);return}if(D_.dxreg){dxReg(D_.dxreg);return}if(D_.dxgo){dPopClose();go(D_.dxgo);return}dpopClick(e)});
- svg.addEventListener('pointerdown',e=>{if(DX.play)return;svg.setPointerCapture(e.pointerId);P_.set(e.pointerId,[e.clientX,e.clientY]);DX.cam++;
+ svg.addEventListener('pointerdown',e=>{if(DX.play)return;if(e.isPrimary||e.pointerType==='mouse')P_.clear();try{svg.setPointerCapture(e.pointerId)}catch(x){}P_.set(e.pointerId,[e.clientX,e.clientY]);DX.cam++;
   g={t:performance.now(),mv:0,d:P_.size===2?Math.hypot(...[...P_.values()].reduce((a,b)=>[a[0]-b[0],a[1]-b[1]])):0}});
  svg.addEventListener('pointermove',e=>{if(!P_.has(e.pointerId)||!g)return;const o=P_.get(e.pointerId);P_.set(e.pointerId,[e.clientX,e.clientY]);
   if(P_.size===1){g.mv+=Math.abs(e.clientX-o[0])+Math.abs(e.clientY-o[1]);const[ax,ay]=dxPt(o[0],o[1]),[bx,by]=dxPt(e.clientX,e.clientY);dxVbSet([DX.vb[0]-(bx-ax),DX.vb[1]-(by-ay),DX.vb[2],DX.vb[3]])}
-  else if(P_.size===2){const[a,b]=[...P_.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);g.mv+=99;if(g.d)dxZoom(g.d/d,(a[0]+b[0])/2,(a[1]+b[1])/2);g.d=d}});
+  else if(P_.size===2){const[a,b]=[...P_.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);g.mv+=99;if(g.d&&d>20)dxZoom(Math.min(1.25,Math.max(.8,g.d/d)),(a[0]+b[0])/2,(a[1]+b[1])/2);g.d=d}});
  const fim=e=>{if(!P_.has(e.pointerId))return;P_.delete(e.pointerId);if(g&&!P_.size&&g.mv<16&&performance.now()-g.t<550)dxToca(e.clientX,e.clientY);if(!P_.size)g=null;else if(g)g.d=0};
- svg.addEventListener('pointerup',fim);svg.addEventListener('pointercancel',fim);
+ svg.addEventListener('pointerup',fim);svg.addEventListener('pointercancel',fim);svg.addEventListener('lostpointercapture',fim);
  svg.addEventListener('wheel',e=>{if(DX.play)return;e.preventDefault();DX.cam++;dxZoom(Math.exp(e.deltaY*.0015),e.clientX,e.clientY)},{passive:false});
  box.querySelector('[data-dxmundo]').addEventListener('click',e=>{e.stopPropagation();if(DXS)dPopClose();DX.run++;const all=[DX.O,...dxQQ('.dxpin').map(c=>[+c.getAttribute('cx'),+c.getAttribute('cy')])];DX.cam++;dxCam([[60,70],[900,440]],800)})})();
 
@@ -5694,7 +5694,7 @@ const EX_PONTE=new Set(['Djerba','Krk','Lefkada','Ilha de Ré','Öland','Rügen'
 function exHop(a,b){const k=exKm([a.lat,a.lon],[b.lat,b.lon]);if(k>550)return{m:'voo',ic:'✈️',h:Math.round((.5+k/750)*2)/2,km:k};
  if(a.d&&b.d&&!(EX_PONTE.has(a.nome)&&!vgIsl(b.d)||EX_PONTE.has(b.nome)&&!vgIsl(a.d))){try{const v=vgHop(a.d,b.d);if(v.m==='ferry')return Object.assign({},v,{km:k})}catch(e){}}
  const pa=x=>String(x.pais||'').split(',')[0].trim(),tr=VG_TREM.has(pa(a))&&VG_TREM.has(pa(b))&&k>60,rd=k*1.25;return{m:tr?'trem':'carro',ic:tr?'🚆':'🚗',h:Math.max(.5,Math.round((tr?.6+rd/105:.3+rd/75)*2)/2),km:k}}
-function exCam(pts,ms,mw){const svg=exQ('svg'),ps=pts.map(p=>Array.isArray(p)?p:exXY(p)),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]);
+function exCam(pts,ms,mw){if((EX.uc||0)!==(EX.u0||0))return Promise.resolve();const svg=exQ('svg'),ps=pts.map(p=>Array.isArray(p)?p:exXY(p)),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]);
  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),vis=EX.mode?(innerWidth<760?[.2,.43]:[.1,.42]):EX.guia===1?[.2,.92]:[.2,.7],fr=vis[1]-vis[0];
  const cw=sz(svg).w||360;let w=Math.max(mw||Math.max(70,cw*.18),(x1-x0)*1.5),h=Math.max(9,(y1-y0)*1.35)/fr;const a=cw/(sz(svg).h||500);if(w/h>a)h=w/a;else w=h*a;if(w>1500){w=1500;h=w/a}
  const to=[(x0+x1)/2-w*.44,(y0+y1)/2-h*((vis[0]+vis[1])/2),w,h],de=EX.vb.slice(),t0=performance.now(),tok=++EX.cam;
@@ -5743,7 +5743,7 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
  if(!EXP){EXP=d3.geoNaturalEarth1().scale(175).translate([480,250]);EXG=d3.geoPath(EXP);exQ('.exland').setAttribute('d',MAP.land);exQ('.exct').innerHTML=CT.filter(c=>c[2]).map(c=>`<path d="${c[2]}" data-c="${esc(c[0])}"></path>`).join('')}
  const w=dW(),k=vi(w),v=w.v[k],s=stats(v),O=exO(w),key=[Y,w.id,k,wOrig(w),st.vibe,st.fh,st.fp,cvCodes().join('+'),w.free?DFREE.a+DFREE.b:''].join('|');
  exQQ('[data-exp]').forEach(b=>{const on=inPlanQ(w.id,k,b.dataset.exp);b.classList.toggle('on',on);b.textContent=b.classList.contains('exic')?(on?'✓':'📌'):on?'✓ No plano':'Pôr no plano'});
- if(key===EX.key)return;EX.key=key;EX.mode=0;box.classList.remove('monta');exQ('svg').classList.remove('ov','foco');EX.at=-1;const id=++EX.run;
+ if(key===EX.key)return;EX.key=key;EX.u0=EX.uc;EX.mode=0;box.classList.remove('monta');exQ('svg').classList.remove('ov','foco');EX.at=-1;const id=++EX.run;
  let out=[],all=[];try{all=withO(wOrig(w),()=>rank(w,v).out.map(o=>({o,d:D[o.i],h:D[o.i][4]})));out=all.slice(0,10)}catch(e){}EX.it=out;EX.rk=new Map(all.map(x=>[x.o.i,x]));exMundo(0,1);
  const mh=st.fh?+st.fh:(w.mh||maxH(s.off)),R1=Math.max(300,(mh-.7)*780);
  exQ('.exres').innerHTML=`<b>🌉 ${esc(w.n)} · ${s.off} dias</b> <span>${(()=>{const m=d=>d.toLocaleDateString('pt-BR',{month:'short'}).replace('.','');return s.a.getMonth()===s.b.getMonth()?s.a.getDate()+'–'+s.b.getDate()+' '+m(s.b):s.a.getDate()+' '+m(s.a)+' – '+s.b.getDate()+' '+m(s.b)})()}</span><i>▾</i>`;EX.mh=mh;EX.auto=w.mh||maxH(s.off);EX.off=s.off;exRaioBt();
@@ -5761,7 +5761,7 @@ function renderExh(){const box=document.getElementById('exh');if(!box)return;if(
  setTimeout(()=>{try{brCenter()}catch(e){}},80);exQ('.expt').innerHTML=out.map(()=>'<i></i>').join('');exQ('.extr').scrollLeft=0;exQ('.exrota').hidden=true;
  try{photoObs()}catch(e){}requestAnimationFrame(()=>{const b=exQ('.exbaixo');if(b&&b.offsetHeight)box.style.setProperty('--excb',(b.offsetHeight+10)+'px')});
  if(EX.guia===1)exGuia(1,{off:s.off,cid:O.nome,mh,m:s.mid});else if(EX.surp){const o=EX.surp;EX.surp=null;setTimeout(()=>exSurpMostra(o),700)}else setTimeout(()=>{if(id===EX.run)exAtiva(0)},1100)}
-async function exAtiva(i){if(i===EX.at||!EX.it[i]||EX.mode)return;EX.at=i;const id=++EX.run,w=dW(),O=exO(w),x=EX.it[i],B={nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3]};
+async function exAtiva(i){if(i===EX.at||!EX.it[i]||EX.mode)return;EX.at=i;EX.u0=EX.uc;const id=++EX.run,w=dW(),O=exO(w),x=EX.it[i],B={nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3]};
  exQQ('.excd').forEach((e,k)=>e.classList.toggle('on',k===i));exQQ('.expt i').forEach((e,k)=>e.classList.toggle('on',k===i));
  exAt(x.o.i);exQ('svg').classList.add('foco');
  exLimpa(O);await exCam([O,B],700);if(id!==EX.run)return;const hp={m:'voo',ic:'✈️',km:exKm([O.lat,O.lon],[B.lat,B.lon])};await exAnda(exSeg(O,B,hp),hp.ic,900,id);if(id!==EX.run)return;exDot(B,'expin');exLab(B,B.nome,`${hp.ic} ${hrs(x.h)} h`);
@@ -5772,7 +5772,7 @@ const exNoPais=(d,c)=>ILHA[c]?d[0]===c:!ILHA[d[0]]&&ctry(d).map(cfix).includes(c
 function exVizinhas(stops,m,pais){const a=stops[stops.length-1],us=new Set(stops.map(p=>p.nome));
  return D.filter(d=>!us.has(d[0])&&(!pais||exNoPais(d,pais))).map(d=>({d,k:exKm([a.lat,a.lon],[d[2],d[3]])})).filter(x=>x.k>=60&&x.k<=450&&stops.every(p=>exKm([p.lat,p.lon],[x.d[2],x.d[3]])>60))
   .sort((x,y)=>((y.d[6][m]>=15&&y.d[6][m]<=32)-(x.d[6][m]>=15&&x.d[6][m]<=32))||(x.k-y.k)).slice(0,1).map(x=>({nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3],d:x.d}))}
-async function exMonta(i,xo){const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=xo||EX.it[i],m=s.mid.getMonth();if(!x)return;exMundo(0,1);
+async function exMonta(i,xo){EX.u0=EX.uc;const w=dW(),k=vi(w),s=stats(w.v[k]),O=exO(w),x=xo||EX.it[i],m=s.mid.getMonth();if(!x)return;exMundo(0,1);
  const mp=EX.mpais||null;EX.mpais=null;const stops=[{nome:x.d[0],pais:x.d[1],lat:x.d[2],lon:x.d[3],d:x.d}],n=s.off>=14?4:s.off>=9?3:s.off>=5?2:1;while(stops.length<n){const v=exVizinhas(stops,m,mp);if(!v.length)break;stops.push(v[0])}
  EX.mode=1;EX.stops=stops;const box=document.getElementById('exh');box.classList.add('monta');exQ('svg').classList.remove('foco');const id=++EX.run;
  const tot=s.off-1,nt=stops.map((p,j)=>Math.floor(tot/stops.length)+(j<tot%stops.length?1:0)),seq=[O,...stops,O];EX.nt=nt;
@@ -5839,7 +5839,7 @@ function exMundo(on,quieto){const box=document.getElementById('exh');if(!box)ret
 function exSurpresa(){const L=RECY();if(!L.length)return;EX.sp=EX.sp==null?Math.floor(Math.random()*L.length):(EX.sp+1)%L.length;const o=L[EX.sp];
  if(navigator.vibrate)navigator.vibrate(10);
  if(st.w!==o.w||vi(win(o.w))!==o.v||(DFREE&&DFREE.on)){st.w=o.w;st.v[o.w]=o.v;if(DFREE)DFREE.on=0;st.sel=null;save();EX.surp=o;render();if(EX.surp){EX.key='';renderExh()}}else exSurpMostra(o)}
-async function exSurpMostra(o){const w=win(o.w),k=o.v,s=stats(w.v[k]),O=exO(w),d=dest(o.d);if(!EX.mundo)EX.surpM=1;exMundo(1,1);exQ('svg').classList.remove('foco');
+async function exSurpMostra(o){EX.u0=EX.uc;const w=win(o.w),k=o.v,s=stats(w.v[k]),O=exO(w),d=dest(o.d);if(!EX.mundo)EX.surpM=1;exMundo(1,1);exQ('svg').classList.remove('foco');
  const mn=exQ('.exmini');mn.className='exmini excd on exsurp';const on=inPlanQ(o.w,k,o.d);
  mn.innerHTML=`<div class="exbd"><span class="exsk">✨ Essa data vale a viagem</span><b>${esc(o.t)}</b><small>${esc(fmt(s.a))} → ${esc(fmt(s.b))} · ${s.off} dias · ${s.vac?s.vac+' de férias':'sem férias'}${d?' · ✈️ '+hrs(withO(wOrig(w),()=>d[4]))+' h':''}</small><p>${esc(o.why)}</p>
   <div class="exbt"><button type="button" class="expl${on?' on':''}" data-exsp>${on?'✓ No plano':'Pôr no plano'}</button>${d?'<button type="button" class="exmt" data-exmm>Montar viagem</button>':''}<button type="button" data-exsurp>Outra ✨</button></div></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
@@ -5847,7 +5847,7 @@ async function exSurpMostra(o){const w=win(o.w),k=o.v,s=stats(w.v[k]),O=exO(w),d
  const id=++EX.run;exLimpa(O);if(!d)return;const B={nome:d[0],pais:d[1],lat:d[2],lon:d[3]};
  exAt(D.indexOf(d));
  await exCam([O,B],900);if(id!==EX.run)return;await exAnda(exSeg(O,B,{m:'voo'}),'✨',1000,id);if(id!==EX.run)return;exDot(B,'expin');exLab(B,d[0])}
-async function exToca(i){exQ('.exmini').className='exmini excd on';const w=dW(),O=exO(w),d=D[i];if(!d)return;const x=EX.rk.get(i)||{o:null,d,h:withO(wOrig(w),()=>D[i][4])},B={nome:d[0],pais:d[1],lat:d[2],lon:d[3]};
+async function exToca(i){EX.u0=EX.uc;exQ('.exmini').className='exmini excd on';const w=dW(),O=exO(w),d=D[i];if(!d)return;const x=EX.rk.get(i)||{o:null,d,h:withO(wOrig(w),()=>D[i][4])},B={nome:d[0],pais:d[1],lat:d[2],lon:d[3]};
  exAt(i);const id=++EX.run;exLimpa(O);
  const mn=exQ('.exmini');mn.hidden=false;mn.innerHTML=`<button type="button" class="exph" data-ph="${esc(d[0])}" data-exd="${esc(d[0])}" aria-label="Ver ${esc(d[0])}">${x.o?`<span>⭐ ${nf(x.o.sc)}</span>`:''}</button><div class="exbd"><b>${esc(d[0])}</b><small>${esc(ctry(d).join(', '))}</small><small>✈️ ${hrs(x.h)} h${x.o?` · ☀️ ${x.o.hi}° · ~€${x.o.pr}`:' · fora do alcance desses dias'}</small><div class="exbt"><button type="button" class="exmt" data-exmm="${i}">Montar viagem</button><button type="button" data-exd="${esc(d[0])}">Ver</button></div></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
  try{photoObs()}catch(e){}EX.mini=x;
@@ -5931,24 +5931,24 @@ function exPaisCard(c){const mn=exQ('.exmini'),L=D.map((d,i)=>[d,i]).filter(([d]
  mn.innerHTML=`<div class="exph${f?'':' noph'}"${f?` data-ph="${esc(f)}"`:''}></div><div class="exbd"><span class="exn">${flag(c)} ${L.length?`${L.length} ${L.length>1?'destinos':'destino'}${R.length?` · ${R.length} nesta ponte`:''}`:'Sem destinos ainda'}</span><b>${esc(c)}</b>${top.length?`<div class="expch">${top.map(([d,i])=>{const x=EX.rk.get(i);return`<button type="button" data-exti="${i}">${esc(d[0])}${x?` <span>⭐ ${nf(x.o.sc)}</span>`:''}</button>`}).join('')}</div>`:'<small>Ainda não temos destinos aqui.</small>'}<div class="exbt">${L.length?`<button type="button" class="exmt" data-expm="${esc(c)}">Montar viagem</button><button type="button" data-expl="${esc(c)}">Ver ${L.length>1?'os '+L.length:'o destino'}</button>`:''}<button type="button" data-exw="${esc(c)}" aria-pressed="${q}">${q?'⭐ Quero ir':'☆ Quero ir'}</button></div></div><button type="button" class="exminix" data-exminix aria-label="Fechar">✕</button>`;
  try{photoObs()}catch(e){}}
 function exVaiMapa(){if(EXM!=='mapa')exModo('mapa');exQ('.expsheet').hidden=true;exFolha(0);if(EX.mode)try{exVolta()}catch(e){}if(EX.mundo)try{exMundo(0)}catch(e){}}
-function exPaisVai(c){exVaiMapa();exPaisFim();const p=exQ('.exct path[data-c="'+CSS.escape(c)+'"]');EX.pais=c;if(p)p.classList.add('sel');EX.run++;exPaisCard(c);
+function exPaisVai(c){EX.u0=EX.uc;exVaiMapa();exPaisFim();const p=exQ('.exct path[data-c="'+CSS.escape(c)+'"]');EX.pais=c;if(p)p.classList.add('sel');EX.run++;exPaisCard(c);
  const k=CTN.get(c);if(k&&k[3]!=null){const b=p?p.getBBox():{width:60,height:60},r=Math.min(14,Math.max(3,Math.sqrt(b.width*b.height)/9));EX.cam++;exCam([{lat:k[3]+r*.6,lon:k[4]-r},{lat:k[3]-r*.6,lon:k[4]+r}],700)}}
-async function exDestVai(i){exVaiMapa();exPaisFim();const d=D[i];if(!d)return;const B={lat:d[2],lon:d[3]},O=exO(dW());EX.cam++;await exCam([O,B],600);const r=EX.run+1;await exToca(i);if(EX.run===r){EX.cam++;exCam([B],700,exMw([B]))}}
+async function exDestVai(i){EX.u0=EX.uc;exVaiMapa();exPaisFim();const d=D[i];if(!d)return;const B={lat:d[2],lon:d[3]},O=exO(dW());EX.cam++;await exCam([O,B],600);const r=EX.run+1;await exToca(i);if(EX.run===r){EX.cam++;exCam([B],700,exMw([B]))}}
 function exPais(cx,cy){const el=document.elementFromPoint(cx,cy),p=el&&el.closest&&el.closest('#exh .exct path[data-c]');if(!p){if(EX.pais){exQ('.exmini').hidden=true;exPaisFim()}return}
- const c=p.dataset.c;exPaisFim();EX.pais=c;p.classList.add('sel');EX.run++;exPaisCard(c);
+ const c=p.dataset.c;exPaisFim();EX.pais=c;EX.u0=EX.uc;p.classList.add('sel');EX.run++;exPaisCard(c);
  const k=CTN.get(c),b=p.getBBox();if(k&&k[3]!=null){const r=Math.min(14,Math.max(3,Math.sqrt(b.width*b.height)/9));EX.cam++;exCam([{lat:k[3]+r*.6,lon:k[4]-r},{lat:k[3]-r*.6,lon:k[4]+r}],600)}}
 // toque dentro de um país: só um ponto bem perto do dedo ganha do país; no mar (ilhas pequenas) a área é maior
 function exNear(cx,cy){const r=exQ('svg').getBoundingClientRect(),m=exQ('svg').getScreenCTM();if(!m)return-1;const noPais=document.elementsFromPoint(cx,cy).some(x=>x.matches&&x.matches('#exh .exct path[data-c]'));const vis=new Set(exQQ('.expid [data-i]').map(c=>+c.dataset.i));let best=-1,bd=(noPais?8:EX.vb[2]>420?14:22)**2;
  (EX.xy||[]).forEach(([x,y],i)=>{const q=new DOMPoint(x,y).matrixTransform(m),dx=q.x-cx,dy=q.y-cy,dd=dx*dx+dy*dy;if(noPais&&!vis.has(i)&&dd>16)return;if(dd<bd){bd=dd;best=i}});return best}
 (()=>{const svg=document.querySelector('#exh svg');if(!svg)return;const P=new Map();let g=null;
- svg.addEventListener('pointerdown',e=>{svg.setPointerCapture(e.pointerId);P.set(e.pointerId,[e.clientX,e.clientY]);EX.cam++;
+ svg.addEventListener('pointerdown',e=>{EX.uc=(EX.uc||0)+1;if(e.isPrimary||e.pointerType==='mouse')P.clear();try{svg.setPointerCapture(e.pointerId)}catch(x){}P.set(e.pointerId,[e.clientX,e.clientY]);EX.cam++;
   g={t:performance.now(),x:e.clientX,y:e.clientY,mv:0,d:P.size===2?Math.hypot(...[...P.values()].reduce((a,b)=>[a[0]-b[0],a[1]-b[1]])):0}});
  svg.addEventListener('pointermove',e=>{if(!P.has(e.pointerId)||!g)return;const o=P.get(e.pointerId);P.set(e.pointerId,[e.clientX,e.clientY]);
   if(P.size===1){const dx=e.clientX-o[0],dy=e.clientY-o[1];g.mv+=Math.abs(dx)+Math.abs(dy);const[ax,ay]=exPt(o[0],o[1]),[bx,by]=exPt(e.clientX,e.clientY);exVbSet([EX.vb[0]-(bx-ax),EX.vb[1]-(by-ay),EX.vb[2],EX.vb[3]])}
-  else if(P.size===2){const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);g.mv+=99;if(g.d)exZoom(g.d/d,(a[0]+b[0])/2,(a[1]+b[1])/2);g.d=d}});
+  else if(P.size===2){const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);g.mv+=99;if(g.d&&d>20)exZoom(Math.min(1.25,Math.max(.8,g.d/d)),(a[0]+b[0])/2,(a[1]+b[1])/2);g.d=d}});
  const fim=e=>{if(!P.has(e.pointerId))return;P.delete(e.pointerId);if(g&&!P.size&&g.mv<16&&performance.now()-g.t<550){const i=exNear(e.clientX,e.clientY);if(i>=0){exPaisFim();exToca(i)}else exPais(e.clientX,e.clientY)}if(!P.size)g=null;else if(g)g.d=0};
- svg.addEventListener('pointerup',fim);svg.addEventListener('pointercancel',fim);
- svg.addEventListener('wheel',e=>{e.preventDefault();EX.cam++;exZoom(Math.exp(e.deltaY*.0015),e.clientX,e.clientY)},{passive:false});
+ svg.addEventListener('pointerup',fim);svg.addEventListener('pointercancel',fim);svg.addEventListener('lostpointercapture',fim);
+ svg.addEventListener('wheel',e=>{e.preventDefault();EX.cam++;EX.uc=(EX.uc||0)+1;exZoom(Math.exp(e.deltaY*.0015),e.clientX,e.clientY)},{passive:false});
  const box=document.getElementById('exh');
  box.addEventListener('click',e=>{const t=e.target;let b;
   if((b=t.closest('[data-exf]'))){exPaisFim();return exFiltro(b.dataset.exf)}
