@@ -87,3 +87,6 @@
   - 1.1, 1.2, 1.3.
 - **1.4 já existia:** "Flexível · uma semana em setembro" nas datas do Explorar.
 - **Falta no 1.1:** as próprias pontes ainda são calculadas para quem trabalha de segunda a sexta. O custo de cada uma já usa a semana de cada pessoa.
+
+- Pontes seguem a semana de trabalho do grupo (um dia só é folga se for folga para todos).
+- Grupos: "Pontes que pesam igual" (2.1) mostra o custo de férias de cada pessoa nas próximas folgas.
