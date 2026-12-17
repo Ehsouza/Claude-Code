@@ -4861,6 +4861,7 @@ const setR=(z,f)=>{z.r=z.r||{};z.r[me]=Object.assign({},z.r[me]);f(z.r[me]);save
 document.addEventListener('click',e=>{if(!e.target.closest('#dlist,#tpb'))return;
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.me){me=b.dataset.me;try{localStorage.setItem('pontes_eu',me)}catch(x){}renderDiary();renderMe();return}
+ if(b.dataset.gsgo!==undefined){const td=$('#tpd');if(td.open)td.close();go('grupos');setTimeout(()=>{const e=document.getElementById('gcontas');if(e)e.scrollIntoView({behavior:'smooth',block:'start'})},300);return}
  const z=zOf(e);if(!z)return;
  if(b.dataset.rg){const n=+b.dataset.rg;setR(z,r=>{r.g=r.g===n?undefined:n});return}
  if(b.dataset.rc){const c=b.dataset.rc,n=+b.dataset.n;setR(z,r=>{r[c]=r[c]===n?undefined:n});return}
@@ -4870,7 +4871,6 @@ document.addEventListener('click',e=>{if(!e.target.closest('#dlist,#tpb'))return
   if(!v){toast('Coloque o valor');f.querySelector('[data-gsv]').focus();return}z.gs=[...(z.gs||[]),{id:Math.random().toString(36).slice(2,9),n:n||'Gasto',v,p,w:w.length===gsPs(z).length?[]:w}];z.sp=Math.round(gsTot(z));dOpen.add(z.id);save();renderDiary();
   setTimeout(()=>{const i=document.querySelector(`#dlist [data-z="${CSS.escape(z.id)}"] [data-gsn]`);if(i)i.focus({preventScroll:true})},50);return}
  if(b.dataset.gsrm){z.gs=(z.gs||[]).filter(g=>g.id!==b.dataset.gsrm);z.sp=z.gs.length?Math.round(gsTot(z)):z.sp;save();renderDiary();return}
- if(b.dataset.gsgo!==undefined){const td=$('#tpd');if(td.open)td.close();go('grupos');setTimeout(()=>{const e=document.getElementById('gcontas');if(e)e.scrollIntoView({behavior:'smooth',block:'start'})},300);return}
  if(b.dataset.del!==undefined){if(confirm(`Apagar a viagem "${z.t}" do diário? As notas e lembranças dela também somem.`)){st.trips=st.trips.filter(x=>x!==z);if(z.src)(st.tripsx=st.tripsx||[]).push(z.src);save();renderDiary()}}
 });
 document.addEventListener('toggle',e=>{if(!e.target.closest||!e.target.closest('#dlist'))return;const el=e.target.closest('[data-z]');if(el&&e.target.matches('details'))e.target.open?dOpen.add(el.dataset.z):dOpen.delete(el.dataset.z)},true);
