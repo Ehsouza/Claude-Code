@@ -1240,7 +1240,8 @@ html.trab,html.trab body{overflow:hidden}
 .trh2{font-size:clamp(27px,7.2vw,38px);line-height:1.06;letter-spacing:-.03em;font-weight:600;margin:0;font-family:Geist,system-ui,sans-serif}
 .trsub{font-size:17px;line-height:1.45;opacity:.85;max-width:30em;margin:0}
 .trkick{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
-.trnota{font-size:13.5px;opacity:.85;margin:0}.trnota button{text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.trnota{font-size:13.5px;opacity:.85;margin:0}
+.trcfg{display:grid;gap:16px;margin:22px 0 14px;text-align:left}.trcf{display:grid;gap:7px}.trcf>span{font-size:13px;font-weight:600;color:var(--mut)}.trcf select,.trcf input{font:inherit;font-size:16px;padding:11px 12px;border-radius:12px;border:1px solid var(--bd);background:var(--pan);color:var(--ink);width:100%}.trcfl input{width:110px}.trwk button{width:38px;height:38px;font-size:14px}.trcfm{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mut)}.trcfm input{width:18px;height:18px;margin:0}.trnota button{text-decoration:underline;text-underline-offset:3px;font-weight:600}
 .trlogo{font-size:clamp(64px,19vw,104px);font-weight:600;letter-spacing:-.05em;line-height:.9;display:flex;align-items:center;gap:.12em}
 .trlogo b{width:.2em;height:.2em;border-radius:50%;background:#ff8a5c;display:inline-block;animation:trpulsa 2.4s ease-in-out infinite}
 @keyframes trpulsa{50%{transform:scale(1.35)}}
@@ -2204,6 +2205,21 @@ html.trab,html.trab body{overflow:hidden}
     <input class="trbusca" id="trbusca" placeholder="Buscar cidade" autocomplete="off" aria-label="Cidade">
     <div class="trlista" id="trlista" role="listbox" aria-label="Cidades"></div>
    </div>
+  </section>
+  <section class="trp" data-p="8">
+   <div class="trmid trtopo">
+    <span class="trkick" style="color:var(--acc)">Seu calendário</span>
+    <h2 class="trh2">Feriados e dias de trabalho</h2>
+    <p class="trsub" style="color:var(--mut);opacity:1">As pontes saem daqui: um feriado só vira ponte se cair num dia em que você trabalharia.</p>
+    <div class="trcfg">
+     <label class="trcf"><span>Feriados de</span><select id="trcalsel" aria-label="Feriados de qual lugar"></select></label>
+     <div class="trcf"><span id="trwkl">Dias em que você trabalha</span><div class="wkd trwk" id="trwk" role="group" aria-labelledby="trwkl"></div></div>
+     <label class="trcf trcfl"><span>Dias de férias por ano</span><input type="number" id="trbud" min="0" max="60" inputmode="numeric"></label>
+     <label class="trcfm"><input type="checkbox" id="trmeio"> 24 e 31 de dezembro são meio dia de trabalho</label>
+    </div>
+    <p class="trnota" id="trcfn" style="opacity:1;color:var(--mut)"></p>
+   </div>
+   <div class="trpe"><button type="button" class="trcta" data-trgo="2">Achar minhas pontes</button></div>
   </section>
   <section class="trp" data-p="2">
    <div class="trmid">
@@ -6188,9 +6204,9 @@ function trCal(o){const c=(o[4]||'').toUpperCase();if(o[1]==='BCN')return'BCN';
 const TR={at:0,auto:false,cid:null,sel:null,tm:[]};
 const trQ=s=>document.querySelector('#tour '+s),trQQ=s=>[...document.querySelectorAll('#tour '+s)];
 const trLater=(f,ms)=>TR.tm.push(setTimeout(f,ms));
-const TRCOR=[['var(--c0)','#fff'],['var(--bg)','var(--ink)'],['var(--c2)','var(--f2)'],['var(--c3)','var(--ink)'],['var(--c4)','var(--ink)'],['var(--c5)','#f2f2f3'],['var(--bg)','var(--ink)'],['var(--c4)','var(--ink)']];
+const TRCOR=[['var(--c0)','#fff'],['var(--bg)','var(--ink)'],['var(--c2)','var(--f2)'],['var(--c3)','var(--ink)'],['var(--c4)','var(--ink)'],['var(--c5)','#f2f2f3'],['var(--bg)','var(--ink)'],['var(--c4)','var(--ink)'],['var(--bg)','var(--ink)']];
 // ordem dos passos: abertura, cidade, truque, ano, diário (já foram, desejos), Explorar, final
-const TRO=[0,1,2,3,6,7,4,5];
+const TRO=[0,1,8,2,3,6,7,4,5];
 function trOpen(auto){const t=document.getElementById('tour');if(!t)return;TR.auto=!!auto;TR.t0=Date.now();TR.mexeu=0;if(!trOpen.lig){trOpen.lig=1;['pointerdown','keydown'].forEach(ev=>t.addEventListener(ev,()=>{TR.mexeu=1}))}TR.sel=null;t.hidden=false;document.documentElement.classList.add('trab');
  TR.cid=auto?null:VG_ORIG.find(o=>o[1]===(st.orig||'BCN'))||null;trGo(0)}
 function trClose(){const t=document.getElementById('tour');if(!t||t.hidden)return;TR.tm.forEach(clearTimeout);TR.tm=[];t.hidden=true;document.documentElement.classList.remove('trab');LS.set('pontes_wel','1');
@@ -6200,16 +6216,16 @@ function trMaybe(){const t=document.getElementById('tour');if(!t)return;
  if(new URLSearchParams(location.search).has('tour')&&!trMaybe.feito){trMaybe.feito=1;trOpen(true);TR.link=1;return}
  const novo=!LS.get('pontes_wel')&&!USER&&!(st.trips||[]).length&&!Object.keys(st.plan||{}).length&&!new URLSearchParams(location.search).get('g');
  if(novo&&t.hidden&&!trMaybe.feito){trMaybe.feito=1;trOpen(true)}else if(!novo&&!t.hidden&&TR.auto&&USER&&!TR.link&&!TR.mexeu&&Date.now()-(TR.t0||0)<4000)trClose()}// quem já tem conta e acabou de abrir: fecha; quem já está vendo o tour (ou veio pelo link ?tour) continua
-function trGo(p){if(p===2&&!TR.cid)p=1;if(!TRO.includes(p))return;if(p===4)return trExplora();TR.tm.forEach(clearTimeout);TR.tm=[];TR.at=p;
+function trGo(p){if((p===2||p===8)&&!TR.cid)p=1;if(!TRO.includes(p))return;if(p===4)return trExplora();TR.tm.forEach(clearTimeout);TR.tm=[];TR.at=p;
  if(p>=2&&!TR.sel)TR.sel=trMelhor();
  trQQ('.trp').forEach(s=>{const k=+s.dataset.p;s.classList.toggle('on',k===p);s.classList.toggle('sai',k<p)});
  const pos=TRO.indexOf(p);trQQ('.trp').forEach(s=>{s.classList.toggle('sai',TRO.indexOf(+s.dataset.p)<pos)});trQQ('#trbars i').forEach((b,k)=>{b.className=k<pos?'ok':k===pos?'at':''});
  const t=document.getElementById('tour'),[bg,fg]=TRCOR[p];t.style.background=bg;t.style.color=fg;trQ('#trback').hidden=p===0;
  requestAnimationFrame(()=>{const m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(t).backgroundColor});
- [trP0,trP1,trP2,trP3,trP4,trP5,trP6,trP7][p]()}
+ [trP0,trP1,trP2,trP3,trP4,trP5,trP6,trP7,trP8][p]()}
 // As pontes do ano que ainda vêm, cada uma na versão que mais rende.
 function trPontes(){const t0=new Date();t0.setHours(0,0,0,0);
- return WIN.filter(w=>!w.rec&&w.v.some(v=>days(v[1],v[2]).some(d=>d.getDay()%6!==0&&HS.has(key(d))))).map(w=>{const k=vi(w),v=w.v[k];return{w,k,v,s:stats(v)}}).filter(x=>x.s.b>=t0).sort((a,b)=>a.s.a-b.s.a)}
+ const WG=wkGrp();return WIN.filter(w=>!w.rec&&w.v.some(v=>days(v[1],v[2]).some(d=>WG.has(d.getDay())&&HS.has(key(d))))).map(w=>{const k=vi(w),v=w.v[k];return{w,k,v,s:stats(v)}}).filter(x=>x.s.b>=t0).sort((a,b)=>a.s.a-b.s.a)}
 // Para o truque: entre todas as versões das pontes, a que mais rende com 1 dia de férias.
 function trMelhor(){const t0=new Date();t0.setHours(0,0,0,0);const ps=trPontes();let best=null;
  ps.forEach(x=>x.w.v.forEach((v,k)=>{const s=stats(v);if(s.vac===1&&s.b>=t0&&(!best||s.off>best.s.off))best={w:x.w,k,v,s}}));
@@ -6242,14 +6258,26 @@ function trEscolhe(ia){const o=VG_ORIG.find(x=>x[1]===ia);if(!o)return;TR.cid=o;
  st.orig=o[1];try{oselTxt()}catch(e){}VGCAND=null;UBK='';
  const c=trCal(o),tem=Object.keys(st.plan||{}).length||(st.trips||[]).length||(st.viagens||[]).length;if(c&&!tem){st.cal=c;CALK='';calLoad(c)}save();// quem já tem plano (ex.: abriu o link do tour) não troca o calendário do grupo
  const t0=Date.now(),pronto=()=>{if(c&&c!=='BCN'&&!FERC[c]&&Date.now()-t0<5000)return setTimeout(pronto,150);
-  CALK='';yearData();st.sel=null;applyYear();render();trGo(2)};setTimeout(pronto,500)}
+  CALK='';yearData();st.sel=null;applyYear();render();trGo(8)};setTimeout(pronto,500)}
+// 1b · o calendário: feriados, dias de trabalho e férias de quem está fazendo o tour
+function trPid(){const e=meP();return e?e.id:(PEOPLE()[0]||{}).id}
+function trP8(){const k=trPid(),sel=trQ('#trcalsel');if(!sel.options.length)sel.innerHTML=calOpts();sel.value=meP()?calOf(k):calCode();
+ const W=wkOf(k);trQ('#trwk').innerHTML=[1,2,3,4,5,6,0].map(d=>`<button type="button" data-trwk="${d}" aria-pressed="${W.includes(d)}" aria-label="${WKN[d]}">${WKD[d]}</button>`).join('');
+ trQ('#trbud').value=budOf(k);trQ('#trmeio').checked=!!(st.meio||{})[k];trCfN()}
+function trCfN(){const n=trPontes().length;trQ('#trcfn').textContent=n?`Com isso, ${Y} tem ${n} ${n===1?'ponte':'pontes'} pela frente.`:`As pontes de ${Y} já passaram.`}
+function trCfMuda(){TR.sel=null;CALK='';yearData();st.sel=null;save();try{applyYear()}catch(e){}render();trCfN()}
+document.addEventListener('click',e=>{const b=e.target.closest('#trwk [data-trwk]');if(!b)return;const k=trPid(),n=+b.dataset.trwk,a=wkOf(k).filter(x=>x!==n);if(!wkOf(k).includes(n))a.push(n);if(!a.length){toast('Pelo menos um dia de trabalho');return}
+ st.wk=Object.assign({},st.wk,{[k]:a.sort()});b.setAttribute('aria-pressed',String(a.includes(n)));trCfMuda()});
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='trcalsel'){const c=t.value;calSet(c);if(c!=='BCN'&&!FERC[c]){const t0=Date.now(),w=()=>{if(!FERC[c]&&Date.now()-t0<5000)return setTimeout(w,150);trCfMuda()};setTimeout(w,150)}else trCfN();TR.sel=null}
+ else if(t.id==='trmeio'){st.meio=Object.assign({},st.meio,{[trPid()]:t.checked?1:0});save();render()}});
+document.addEventListener('input',e=>{if(e.target.id!=='trbud')return;st.bud=Object.assign({},st.bud,{[trPid()]:Math.max(0,Math.min(60,+e.target.value||0))});save();try{renderPlan()}catch(x){}});
 // 2 · o truque, com a ponte que mais rende com 1 dia de férias
 function trP2(){const x=TR.sel=TR.sel||trMelhor();if(!x){trGo(3);return}
  const a=new Date(+x.s.a-864e5),b=new Date(+x.s.b+864e5),dias=[];
- for(let d=new Date(a);d<=b;d=new Date(+d+864e5)){const k=key(d),fora=d<x.s.a||d>x.s.b;dias.push({d:new Date(d),p:!fora,t:fora?'x':d.getDay()%6===0?'fds':HS.has(k)?'fer':'vac'})}
+ for(let d=new Date(a);d<=b;d=new Date(+d+864e5)){const k=key(d),fora=d<x.s.a||d>x.s.b;dias.push({d:new Date(d),p:!fora,t:fora?'x':!wkGrp().has(d.getDay())?'fds':HS.has(k)?'fer':'vac'})}
  const f=dias.find(d=>d.t==='fer');trQ('#trt2').textContent=f?`${HN[key(f.d)]||'O feriado'} cai numa ${DOWL[f.d.getDay()]}, ${f.d.getDate()} de ${f.d.toLocaleDateString('pt-BR',{month:'long'})}.`:x.w.n;
  trSemana(trQ('#trsem2'),dias);trQ('#trconta').classList.remove('vis');trQ('#trcn').textContent='0';
- trQ('#trcal').innerHTML=`Feriados de <b>${esc(calName())}</b> · <button type="button" data-trcal>trocar</button>`;
+ trQ('#trcal').innerHTML=`Feriados de <b>${esc(calName())}</b> · <button type="button" data-trgo="8">trocar</button>`;
  const tf=trRevela(trQ('#trsem2'),dias,trQ('#trarco2'),'',300);
  trLater(()=>{trQ('#trconta').classList.add('vis');trConta(trQ('#trcn'),x.s.off,700);trQ('#trct').textContent=`dias livres com ${x.s.vac===1?'1 dia':x.s.vac+' dias'} de férias`},tf+500)}
 // 3 · o ano inteiro
