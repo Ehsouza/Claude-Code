@@ -5614,7 +5614,11 @@ function vgBest(v){const q=v.q,N=vgN(q),TS=taste(),now=new Date(),out=[];
  out.sort((x,y)=>y.s-x.s);const r=[];for(const o of out){if(r.some(x=>!(o.b<x.a||o.a>x.b)))continue;r.push(o);if(r.length>=4)break}return r}
 
 // ---------- assistente ----------
-function vgNew(pre){const w=win(st.w),s=stats(w.v[vi(w)]);
+var VGQOK=0,VGQPRE=null;
+// toda viagem nova passa por "Para quem é essa viagem?"; a ponte vira datas antes de trocar de espaço
+function vgNew(pre){if(pre==='ponte'){const w0=win(st.w),s0=stats(w0.v[vi(w0)]);pre={q:{a:key(s0.a),b:key(s0.b),orig:wOrig(w0)}}}
+ if(!VGQOK&&!(pre&&pre.id)&&vgPrecisaQual()){VGQPRE=pre||null;return vgQual()}VGQOK=0;
+ const w=win(st.w),s=stats(w.v[vi(w)]);
  VG={step:0,id:null,q:Object.assign({modo:'datas',a:pre==='ponte'?key(s.a):'',b:pre==='ponte'?key(s.b):'',meses:[],dias:7,paises:[],surp:false,intent:'varios',obj:'tudo',ritmo:'medio',incKnown:false,orig:pre==='ponte'?wOrig(win(st.w)):st.vgOrig||st.orig||'BCN'},pre&&pre.q||{})};
  if(pre&&pre.id)VG.id=pre.id;vgW();const dl=$('#vgd');if(!dl.open)dl.showModal()}
 function vgOk(){const q=VG.q;if(VG.step===0){if(q.modo==='datas'){if(!q.a||!q.b)return'Escolham a ida e a volta, ou toquem numa ponte.';if(q.b<q.a)return'A volta está antes da ida.';if(vgN(q)>60)return'Até 60 dias por viagem.'}else{if(!q.meses.length)return'Escolham pelo menos um mês.';if(!(+q.dias>=2))return'Quantos dias? Pelo menos 2.'}}
@@ -5706,7 +5710,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgcd
  if(ds.vgsh){const[k,d]=ds.vgsh.split(':');if(!q[k])return;const x=P(q[k]);x.setDate(x.getDate()+(+d));q[k]=key(x);if(k==='a'&&q.b&&q.a>q.b)q.b=q.a;if(k==='b'&&q.a&&q.b<q.a)q.a=q.b;VG.pk=null;vgWk();return}
  const k=ds.vgcd;if(!VG.pk){VG.pk=k;q.a=k;q.b=''}else{if(k<VG.pk){q.a=k;q.b=VG.pk}else{q.a=VG.pk;q.b=k}VG.pk=null}vgWk()});
 document.addEventListener('click',e=>{const t=e.target.closest('[data-vgnew],[data-vgclose],[data-vgprev],[data-vgnext],[data-vgset],[data-vgw],[data-vgm],[data-vgpx],[data-vgk],[data-vgstep],[data-vgpt],[data-vgpmais],[data-vgkall],[data-vgnow],[data-vgpq],[data-vgptall]');if(!t)return;
- if(t.dataset.vgnew!==undefined){e.preventDefault();const pre=t.dataset.vgnew||null;if(!pre&&!t.closest('#vgds')&&vgPrecisaQual())return vgQual();vgNew(pre);return}
+ if(t.dataset.vgnew!==undefined){e.preventDefault();const pre=t.dataset.vgnew||null;if(t.closest('#vgds'))VGQOK=1;vgNew(pre);return}
  if(!VG){return}
  const q=VG.q,ds=t.dataset;
  if(ds.vgclose!==undefined){VG=null;$('#vgd').close();return}
@@ -5791,30 +5795,33 @@ function spPessoal(id){return typeof id==='string'&&id.indexOf('eu-')===0}
 function spAqui(){try{return spPessoal(GID)||!!st.pessoal}catch(e){return!!st.pessoal}}
 // os grupos (sem o pessoal): com conta, os do Firebase; sem conta, o grupo deste aparelho
 function spGrupos(){if(USER)return GROUPS.filter(g=>!spPessoal(g.id)).map(g=>({id:g.id,nome:g.nome||'Grupo',n:g.n||1}));
- if(!spPessoal(GID))return NP()>1?[{id:GID,nome:grNome(),n:NP()}]:[];const g=LS.get('pontes_spg');return g!=null?[{id:g,nome:LS.get('pontes_spgn')||'Grupo',n:2}]:[]}
+ if(!spPessoal(GID))return NP()>1?[{id:spCur(),nome:grNome(),n:NP()}]:[];const g=LS.get('pontes_spg');return g!=null?[{id:g,nome:LS.get('pontes_spgn')||'Grupo',n:2}]:[]}
+function spCur(){return GID==null?'@local':GID}
+function spIs(id){return id===spCur()}
 function spTem(){return spGrupos().length>0}
 // muda de espaço; o pessoal nasce com o calendário, a semana, as férias e as cidades de quem o cria
-function spGo(id,depois){if(id===GID){if(depois)depois();return}
+function spGo(id,depois){if(spIs(id)){if(depois)depois();return}
  const eu=meP(),seed=eu&&!spAqui()?{nome:eu.nome||'Eu',cal:calOf(eu.id),wk:wkOf(eu.id),bud:budOf(eu.id),meio:(st.meio||{})[eu.id]||0,cid:cidOf(eu.id).slice()}:null;
- if(!spPessoal(GID)){LS.set('pontes_spg',GID);LS.set('pontes_spgn',grNome())}
- if(USER&&FB){if(depois)PEND={k:'vgnew'};if(spPessoal(id)&&!GROUPS.some(g=>g.id===id)){FB.create('Só eu',false,null,id).then(()=>spSeed(seed)).catch(e=>toast('Não deu para abrir o seu espaço: '+esc(e.code||'')))}else{toast(spPessoal(id)?'Abrindo o seu espaço…':'Abrindo o grupo…');FB.open(id)}return}
- ctxSwitch(id);if(spPessoal(id)&&(!st.pessoal||!(st.pessoas||[]).length))spSeed(seed);else{try{grHome()}catch(e){}}if(depois)depois()}
+ if(!spPessoal(GID)){LS.set('pontes_spg',spCur());LS.set('pontes_spgn',grNome())}
+ if(USER&&FB){if(depois)PEND={k:'vgnew',pre:VGQPRE};if(spPessoal(id)&&!GROUPS.some(g=>g.id===id)){FB.create('Só eu',false,null,id).then(()=>spSeed(seed)).catch(e=>toast('Não deu para abrir o seu espaço: '+esc(e.code||'')))}else{toast(spPessoal(id)?'Abrindo o seu espaço…':'Abrindo o grupo…');FB.open(id)}return}
+ ctxSwitch(id==='@local'?undefined:id);if(spPessoal(id)&&(!st.pessoal||!(st.pessoas||[]).length))spSeed(seed);else{try{grHome()}catch(e){}}if(depois)depois()}
 function spSeed(o){st.pessoal=1;const p0=(st.pessoas||[])[0]||{id:'eu',nome:'Eu'};st.pessoas=[p0];if(o){if(!p0.nome||p0.nome==='Eu')p0.nome=o.nome;p0.cal=o.cal;st.cal=o.cal;st.wk={[p0.id]:o.wk};st.bud={[p0.id]:o.bud};st.meio={[p0.id]:o.meio};st.cid={[p0.id]:o.cid||[]}}
  me=p0.id;try{localStorage.setItem('pontes_eu',me)}catch(e){}CALK='';try{yearData();applyYear()}catch(e){}save();render();try{grHome()}catch(e){}}
 // para quem é a viagem: o "Só eu" sempre aparece, depois os grupos
 function vgPrecisaQual(){return spTem()||NP()>1}
 function vgQual(){VG=null;const G=spGrupos(),eu=spEuId();$('#vgds').innerHTML=`<div class="vghd"><b class="vgqt">Para quem é essa viagem?</b><button type="button" class="vgx" data-vgclose aria-label="Fechar">✕</button></div><div class="vgqual">
  <button type="button" data-vgqg="${esc(eu)}" class="vgqeu"><b>🙋 Só eu</b><small>${GID===eu?'aberto agora · ':''}uma viagem só sua: não vai para nenhum grupo e fica no seu diário</small></button>
- ${G.map(g=>`<button type="button" data-vgqg="${esc(g.id)}"><b>👥 ${esc(g.nome)}</b><small>${g.id===GID?'aberto agora · ':''}com o grupo; no próximo passo você escolhe quem vai</small></button>`).join('')}</div>`;const d=$('#vgd');if(!d.open)d.showModal()}
-document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgqg],#vgds [data-vgclose]');if(!t||VG)return;const d=$('#vgd'),g=t.dataset.vgqg;
- if(g===GID){vgNew(null);return}
- if(!USER||!FB){spGo(g,()=>vgNew(null));return}// mesmo grupo: troca o conteúdo sem fechar (fechar e reabrir zerava a viagem pelo evento close atrasado)
+ ${G.map(g=>`<button type="button" data-vgqg="${esc(g.id)}"><b>👥 ${esc(g.nome)}</b><small>${spIs(g.id)?'aberto agora · ':''}com o grupo; no próximo passo você escolhe quem vai</small></button>`).join('')}</div>`;const d=$('#vgd');if(!d.open)d.showModal()}
+document.addEventListener('click',e=>{const t=e.target.closest('#vgds [data-vgqg],#vgds [data-vgclose]');if(!t||VG)return;const d=$('#vgd'),g=t.dataset.vgqg;if(g==null){if(d.open)d.close();return}// o ✕ só fecha (antes caía no spGo e trocava de espaço)
+ if(g!=null&&spIs(g)){vgQGo();return}
+ if(!USER||!FB){spGo(g,vgQGo);return}// mesmo grupo: troca o conteúdo sem fechar (fechar e reabrir zerava a viagem pelo evento close atrasado)
  d.close();if(g==null)return;spGo(g,true)});
+function vgQGo(){VGQOK=1;const p=VGQPRE;VGQPRE=null;vgNew(p)}
 function vgItGo(x){if(!x)return;if(x.fora&&FB&&x.g){PEND=x;toast('Abrindo '+esc(x.gn)+'…');FB.open(x.g);return}
  if(x.k==='ponte'){const[y,w]=String(x.ref).split('|');if(+y!==Y)setYear(+y);if(!WIN.some(z=>z.id===w)){toast('Essa ponte é de outro calendário de feriados. Para vê-la no Ano, escolham esse calendário em Feriados.');go('feriados');return}const pl=st.plan[w];if(pl&&pl.d&&dest(pl.d)){st.w=w;save();render();openDest(pl.d);return}openPonte(w);return}
  if(x.k==='viagem'){VGC=x.ref;VGALT=null;VGADD=false;VGCAND=null;if(CURT!=='viagens')go('viagens');vgTab();scrollTo(0,0);return}
  go(x.k==='feita'?'diario':'plano')}
-function pendRun(){const x=PEND;PEND=null;if(!x)return;setTimeout(()=>{try{if(x.k==='vgnew'){go('viagens');vgNew(x.pre||null)}else vgItGo(Object.assign({},x,{fora:0}))}catch(e){console.error(e)}},60)}
+function pendRun(){const x=PEND;PEND=null;if(!x)return;setTimeout(()=>{try{if(x.k==='vgnew'){go('viagens');VGQOK=1;vgNew(x.pre||null)}else vgItGo(Object.assign({},x,{fora:0}))}catch(e){console.error(e)}},60)}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-vgit],[data-vgpast],[data-vggo]');if(!t)return;
  if(t.dataset.vgpast!==undefined){VGPAST=!VGPAST;vgList();return}
  if(t.dataset.vggo){const[g,k,...r]=t.dataset.vggo.split('|');const G=GROUPS.find(x=>x.id===g);vgItGo({fora:1,g,gn:G?G.nome:'grupo',k,ref:r.join('|')});return}
@@ -6549,7 +6556,7 @@ function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;con
  const U=[...G.U].filter(isC),A=[...G.all].filter(isC),nos=n===2?'os dois':'todos',ini=p=>esc(((p.nome||'?').trim()[0]||'?').toUpperCase());
  const {tj,J}=grJuntos(),JC=[...J].filter(isC);
  const frase=spAqui()?'Seu espaço pessoal: viagens só suas, com o seu calendário e as suas férias. Elas não vão para nenhum grupo e ficam no seu diário.':n>1?`${n} pessoas planejando juntas${tj.length?`, com ${tj.length} ${tj.length===1?'viagem':'viagens'} no diário do grupo`:''}.`:'Só você por enquanto. Convide alguém para planejar viagens juntos: cada um com os próprios feriados e férias.';
- cap.innerHTML=`<div class="wrap gcw"><div class="gtt"><div class="gav" aria-hidden="true">${P_.slice(0,6).map(p=>`<i style="background:${pcVar(pcOf(p.id))}">${ini(p)}</i>`).join('')}${P_.length>6?`<i class="gmore">+${P_.length-6}</i>`:''}</div>${(()=>{const G=spGrupos();if(!G.length)return'';const eu=spEuId(),L=[{id:eu,nome:'🙋 Só eu'}].concat(G.map(g=>({id:g.id,nome:g.nome})));return`<div class="gsw" role="group" aria-label="Seus espaços">${L.map(g=>`<button type="button" data-grsw="${esc(g.id)}" aria-pressed="${g.id===GID||(g.id===eu&&spAqui())}">${esc(g.nome||'Grupo')}</button>`).join('')}</div>`})()}<h1>${esc(grNome())}</h1><p class="glede">${frase}</p></div>
+ cap.innerHTML=`<div class="wrap gcw"><div class="gtt"><div class="gav" aria-hidden="true">${P_.slice(0,6).map(p=>`<i style="background:${pcVar(pcOf(p.id))}">${ini(p)}</i>`).join('')}${P_.length>6?`<i class="gmore">+${P_.length-6}</i>`:''}</div>${(()=>{const G=spGrupos();if(!G.length)return'';const eu=spEuId(),L=[{id:eu,nome:'🙋 Só eu'}].concat(G.map(g=>({id:g.id,nome:g.nome})));return`<div class="gsw" role="group" aria-label="Seus espaços">${L.map(g=>`<button type="button" data-grsw="${esc(g.id)}" aria-pressed="${spIs(g.id)||(g.id===eu&&spAqui())}">${esc(g.nome||'Grupo')}</button>`).join('')}</div>`})()}<h1>${esc(grNome())}</h1><p class="glede">${frase}</p></div>
   <div class="gacts">${spAqui()?'':`<button type="button" class="gbtn${n<2?' pri':''}" data-grinv>${USER?(n<2?'＋ Convidar alguém':'＋ Convidar'):'Entrar para convidar'}</button>`}<button type="button" class="gbtn" data-grcfg>⚙️ ${spAqui()?'Grupos':'Grupo'}</button></div></div>`;
  // Grupos é sobre as pessoas e a organização; as memórias (mapa, viagens juntos, lista e conquistas) ficam no diário do grupo
  const rows=planRows(),nx=rows.filter(r=>r.s.b>=t0&&(r.ex==null||exGrupo(st.ex[r.ex])))[0];
