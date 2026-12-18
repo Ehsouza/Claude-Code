@@ -1932,7 +1932,7 @@ html.trab,html.trab body{overflow:hidden}
 .tema{flex:none;width:34px;height:34px;display:inline-grid;place-items:center;border:1px solid var(--bd);background:var(--bg);color:var(--ink);border-radius:999px;font-size:16px;line-height:1;cursor:pointer;padding:0}
 .tema:hover{background:var(--pan)}
 @media (max-width:480px){.tema{width:30px;height:30px;font-size:14px}.topbar .in{gap:6px}.topbar .sync{padding:5px 10px;gap:5px}.brand{min-width:0;flex:1 1 auto;overflow:hidden}.brand>a{flex:none}#osel{min-width:0;flex:0 1 auto}#ysel{flex:none;min-width:82px}.brand>a{padding-right:2px}}
-</style>
+.sbmk{display:block;height:0;scroll-margin-top:var(--toph,62px)}.sbn{flex:none;position:sticky;top:var(--toph,62px);z-index:6;display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;padding:10px 0;margin:0 0 14px;background:var(--bg);border-bottom:1px solid var(--bd)}.sbn::-webkit-scrollbar{display:none}.sbn button{flex:1 0 auto;justify-content:center;font:inherit;font-size:14px;font-weight:600;min-height:38px;padding:7px 12px;border-radius:999px;border:1px solid var(--bd);background:transparent;color:var(--mut);cursor:pointer;display:inline-flex;align-items:center;gap:6px}.sbn button small{font-size:11.5px;font-weight:600;min-width:18px;padding:1px 6px;border-radius:999px;background:color-mix(in srgb,var(--ink) 10%,transparent);color:inherit}.sbn button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}.sbn button[aria-selected=true] small{background:color-mix(in srgb,var(--bg) 22%,transparent)}.sbn button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}#tpb .sbmk{scroll-margin-top:52px}#tpb .sbn{top:52px;margin:4px 0 12px}.dxsbw{padding-top:4px}[data-sbcur="viagens"] [data-sbg]:not([data-sbg="viagens"]){display:none!important}[data-sbcur="paises"] [data-sbg]:not([data-sbg="paises"]){display:none!important}[data-sbcur="desejos"] [data-sbg]:not([data-sbg="desejos"]){display:none!important}[data-sbcur="conquistas"] [data-sbg]:not([data-sbg="conquistas"]){display:none!important}[data-sbcur="contas"] [data-sbg]:not([data-sbg="contas"]){display:none!important}[data-sbcur="decidir"] [data-sbg]:not([data-sbg="decidir"]){display:none!important}[data-sbcur="pessoas"] [data-sbg]:not([data-sbg="pessoas"]){display:none!important}[data-sbcur="notas"] [data-sbg]:not([data-sbg="notas"]){display:none!important}[data-sbcur="lem"] [data-sbg]:not([data-sbg="lem"]){display:none!important}[data-sbcur="gastos"] [data-sbg]:not([data-sbg="gastos"]){display:none!important}.gcols[data-sbroot]{display:block}.gcols[data-sbroot] .gsec+.gsec{margin-top:40px}.dxsbn{margin-bottom:0}#tpb .tdi>summary{display:none}#tpb .tdi{border:0;padding:0;margin:0}#tpb[data-sbroot] .tps{border-top:0;padding-top:0;margin-top:0}#tpb[data-sbroot] .tplem .tc{padding-top:0}#tpb .tc .rt-me{border-top:0;padding-top:0}.dxsbn{margin-inline:auto}@media(min-width:700px){.sbn button{flex:none;padding-inline:18px}}@media(min-width:601px){.topbar .in .tabs{flex:0 0 auto}.topbar .in .tabs a{flex:none}.topbar .in .brand,.topbar .in #sync{flex:none}.topbar .in #hbud{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}@media(min-width:601px) and (max-width:1800px){.topbar .in #hbud{display:none}}.topbar .in .tabs .tmore{flex:none}@media(min-width:601px) and (max-width:1000px){.topbar .in .tabs .ti{display:none}}@media(min-width:601px) and (max-width:1100px){.topbar .in .tabs{flex:1 1 0;min-width:0;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}.topbar .in .tabs::-webkit-scrollbar{display:none}.topbar .in .tabs a,.topbar .in .tabs .tmore{padding-inline:10px}}</style>
 <script>try{var t=localStorage.getItem('bora_tema');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -2107,17 +2107,18 @@ html.trab,html.trab body{overflow:hidden}
  </div>
 </section>
 </div>
-<div data-tab="diario" hidden>
+<div data-tab="diario" hidden data-sbroot="dx" data-sbcur="viagens">
 <div class="exh dhx" id="dhx" aria-label="O mapa das viagens de vocês">
  <div class="exmap"><svg viewBox="0 0 960 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="dxsea"/><g class="dxc"></g><g class="dxarcs"></g><g class="dxpins"></g><g class="dxlabs"></g><text class="dxveh" text-anchor="middle" dominant-baseline="central"></text></svg></div>
  <div class="dxtopo"><div class="dxrow"><div class="dxvis" id="dxvis" role="group" aria-label="Qual diário"></div><button type="button" class="dxplay" data-dxplay>▶ A história</button></div><div class="dxst" aria-live="polite"></div></div>
  <div class="dxano" aria-live="polite"></div>
- <div class="exbaixo"><div class="extr dxtr" role="list"></div><div class="expt dxpt" aria-hidden="true"></div><button type="button" class="dxmais" data-dxmais>↓ Notas, passaporte e conquistas</button></div>
+ <div class="exbaixo"><div class="extr dxtr" role="list"></div><div class="expt dxpt" aria-hidden="true"></div><button type="button" class="dxmais" data-dxmais>↓ Países, desejos e conquistas</button></div>
  <div class="dxctl"><button type="button" data-dxmundo aria-label="Ver o mundo todo"><i>🌍</i><span>Mundo</span></button></div>
  <div class="dpop dxsheet" hidden role="dialog" aria-label="Detalhes do lugar"></div>
  <div class="extip dxtip" hidden></div>
 </div>
-<section class="band top">
+<i class="sbmk" aria-hidden="true"></i><nav class="sbn wrap dxsbn" data-sbn="dx" role="tablist" aria-label="Seções do diário"><button type="button" role="tab" data-sbk="viagens" aria-selected="true">Viagens</button><button type="button" role="tab" data-sbk="paises" aria-selected="false">Países</button><button type="button" role="tab" data-sbk="desejos" aria-selected="false">Desejos</button><button type="button" role="tab" data-sbk="conquistas" aria-selected="false">Conquistas</button></nav>
+<section class="band top" data-sbg="viagens">
  <div class="wrap">
   <div class="dhd"><div><h2 id="dh2">Diário</h2><p class="lede">As viagens que vocês já fizeram, de qualquer ano, com notas, lembranças e o mapa de onde já estiveram juntos. As viagens do plano entram aqui sozinhas quando acabam.</p></div><p class="dme" id="dme"></p></div>
   <div id="dnext"></div>
@@ -2127,13 +2128,13 @@ html.trab,html.trab body{overflow:hidden}
 </section>
 <section class="band">
  <div class="wrap">
-  <div class="dlh"><h3 class="rth">Viagens</h3><button type="button" class="tfnew" data-tfopen>＋ Registrar uma viagem</button></div>
+  <div data-sbg="viagens"><div class="dlh"><h3 class="rth">Viagens</h3><button type="button" class="tfnew" data-tfopen>＋ Registrar uma viagem</button></div>
   <p class="note tfm" id="tfm" aria-live="polite"></p>
   <div id="dlist"></div>
-  <datalist id="tdl"></datalist><datalist id="cdl"></datalist>
+  </div><datalist id="tdl"></datalist><datalist id="cdl"></datalist>
   
   <div id="dgrpx">
-  <details class="dmdet" id="dmdet"><summary><h3 class="rth">🗺️ Mapa detalhado</h3><span class="note">Marcar países que já conhecem ou querem conhecer</span></summary>
+  <div data-sbg="paises"><details class="dmdet" id="dmdet" open><summary><h3 class="rth">🗺️ Mapa detalhado</h3><span class="note">Marcar países que já conhecem ou querem conhecer</span></summary>
   <div class="dmbar"><div class="dmy" id="dmy" role="group" aria-label="Filtrar por ano"></div><button type="button" class="dmplay" id="dmplay">▶ Ver a evolução</button></div>
   <div class="dmapw"><div class="dmbox"><svg id="dmap" viewBox="0 18 960 446" role="img" aria-label="Mapa dos países visitados. Clique num país para ver as viagens."></svg>
    <div class="dmz"><button type="button" data-dz="1.6" aria-label="Aproximar">+</button><button type="button" data-dz="0.625" aria-label="Afastar">−</button><button type="button" data-dz="0" aria-label="Ver o mundo todo">⟲</button><button type="button" data-fs aria-label="Tela cheia" title="Tela cheia">⛶</button></div>
@@ -2141,13 +2142,13 @@ html.trab,html.trab body{overflow:hidden}
    <p class="dleg"><span><i class="pin"></i>Viagem (cor pela nota)</span><span><i class="on"></i>Fomos juntos</span><span class="dlgp" id="dlgP"></span><span><i class="wst">★</i>Queremos muito conhecer</span><span class="note">Clique num país · arraste e use a roda ou os dedos para dar zoom</span></p>
   </div></details>
   <h3 class="rth">Passaporte</h3><p class="note" id="dpassn"></p>
-  <div class="dpass" id="dpass"></div>
-  <h3 class="rth" id="dwanth">⭐ Queremos muito conhecer</h3><p class="note">Esses lugares sobem no ranking do Explorar e nunca ficam escondidos pelo filtro de já conhecidos. Também dá para marcar clicando no país no mapa.</p>
+  <div class="dpass" id="dpass"></div></div>
+  <div data-sbg="desejos"><h3 class="rth" id="dwanth">⭐ Queremos muito conhecer</h3><p class="note">Esses lugares sobem no ranking do Explorar e nunca ficam escondidos pelo filtro de já conhecidos. Também dá para marcar clicando no país no mapa.</p>
   <div class="dpass" id="dwant"></div>
   <form class="bf dwf" id="dwf"><input id="dwin" list="clist" placeholder="País ou ilha (ex.: Japão, Sardenha)" aria-label="País ou ilha que querem conhecer" autocomplete="off"><button type="submit" class="pri">⭐ Adicionar</button></form>
-  <h3 class="rth">Conquistas</h3><p class="note" id="dachn"></p>
+  </div><div data-sbg="conquistas"><h3 class="rth">Conquistas</h3><p class="note" id="dachn"></p>
   <div class="dach" id="dach"></div>
-  <div id="drankw" hidden><h3 class="rth">Notas</h3><div class="drank" id="drank"></div></div>
+  <div id="drankw" hidden><h3 class="rth">Notas</h3><div class="drank" id="drank"></div></div></div>
   </div>
  </div>
 </section>
@@ -4737,15 +4738,15 @@ function tpRender(){const x=tpGet(TP.k),b=$('#tpb');if(!x){$('#tpd').close();ret
  if(x.k==='viagem')ac.push(`<button type="button" data-tpvg="${esc(x.ref)}">🧳 Abrir roteiro</button>`);if(x.k==='ferias')ac.push(`<button type="button" data-tpplano>🗓️ Férias no plano</button>`);
  if(x.z&&x.z.d&&dest(x.z.d))ac.push(`<button type="button" data-tpdest="${esc(x.z.d)}">🧭 ${esc(x.z.d)}</button>`);
  const H=x.hold,G=H.gs||[],tot=gsTot(H),T=G.length?gsAcerto(gsSaldo(H)):[],grp=ps.length>1;
- const gas=grp?`<section class="tps"><div class="tpsh"><h3>💸 Gastos</h3><button type="button" class="gbtn pri" data-tpgs>＋ Registrar gasto</button></div>
+ const gas=grp?`<section class="tps" data-sbg="gastos"><div class="tpsh"><h3>💸 Gastos</h3><button type="button" class="gbtn pri" data-tpgs>＋ Registrar gasto</button></div>
   ${G.length?`<p class="tpn">${gsEur(tot)} no total · ${gsEur(tot/ps.length)} por pessoa</p><ul class="gsl">${G.map(g=>`<li><span><b>${esc(g.n||'Gasto')}</b><small>${esc(gsNome(g.p))} pagou${g.w&&g.w.length&&g.w.length<ps.length?' · dividido com '+esc(dxNomes(g.w.map(gsNome))):''}</small></span><em>${gsEur(+g.v||0)}</em><button type="button" class="gsrm" data-tprm="${esc(g.id)}" aria-label="Apagar ${esc(g.n||'gasto')}">×</button></li>`).join('')}</ul>
   <div class="gss"><span class="gsfl">Nesta viagem</span>${T.length?T.map(t=>`<div class="gst gstv"><span>${esc(gsNome(t.de))} deve <b>${gsEur(t.v)}</b> a ${esc(gsNome(t.para))}</span></div>`).join(''):'<p class="gsq">Cada um pagou a sua parte.</p>'}${gsGrupo().T.length?`<button type="button" class="gsgo" data-gsgo>Acertar contas no grupo →</button>`:''}</div>`
   :`<p class="tpn">${x.k==='feita'?'Registre quem pagou o quê.':'Antes, durante ou depois: registre quem pagou o quê.'} O app diz quem paga quem.</p>`}</section>`:'';
- const lem=x.z?`<section class="tps tplem"><h3>📖 Lembranças e notas</h3>${tripCard2(x.z,1)}</section>`:`<section class="tps"><h3>📖 Lembranças</h3><p class="tpn">Quando a viagem acabar, ela entra no diário${grp?' do grupo':''}. Aqui ficam as notas de cada um, as fotos e o que ${grp?'fizeram':'fez'}.</p></section>`;
+ const lem=x.z?`<section class="tps tplem">${tripCard2(x.z,1)}</section>`:`<section class="tps" data-sbg="lem"><h3>📖 Lembranças</h3><p class="tpn">Quando a viagem acabar, ela entra no diário${grp?' do grupo':''}. Aqui ficam as notas de cada um, as fotos e o que ${grp?'fizeram':'fez'}.</p></section>`;
  b.innerHTML=`<div class="vghd"><b class="vgqt">${esc(VGK[x.k]||'Viagem')}</b><button type="button" class="vgx" data-tpx aria-label="Fechar">✕</button></div>
  <div class="tpcov${ph?'':' noph'}"${ph?` data-ph="${esc(ph)}"`:''}><div class="tpct"><h2>${esc(x.t)}</h2><p>${x.a?fmtR(P(x.a),P(x.b))+' · ':''}<b>${esc(tpStatus(x))}</b></p></div></div>
  <div class="tpwho">${ps.map(p=>`<span><i style="background:${pcVar(pcOf(p.id))}">${ini(p)}</i>${esc(p.nome||'?')}</span>`).join('')}</div>
- ${ac.length?`<div class="tpac">${ac.join('')}</div>`:''}${gas}${lem}`;try{photoObs()}catch(e){}}
+ ${ac.length?`<div class="tpac">${ac.join('')}</div>`:''}${(()=>{const GI=grp?[{k:'gastos',l:'Gastos',n:G.length||''}]:[],LI=[{k:'lem',l:'Lembranças'}],I=x.z?[{k:'notas',l:'Notas'}].concat(LI,GI):GI.concat(LI);SBV.tp=null;const nv=sbNav('tp',I);b.dataset.sbroot='tp';b.dataset.sbcur=SBV.tp;return nv})()}${gas}${lem}`;try{photoObs()}catch(e){}}
 document.addEventListener('click',e=>{const T=e.target;const o=T.closest('[data-tpopen]');if(o){e.preventDefault();tpOpen(o.dataset.tpopen);return}
  if(!T.closest('#tpd'))return;const d=$('#tpd'),x=tpGet(TP.k);
  if(T.closest('[data-tpx]')||T.id==='tpd'){d.close();return}if(!x)return;
@@ -4781,8 +4782,8 @@ function tripCard2(z,inTp){
  const n=tDays(z),av=avg(z),g=z.d&&GUIDE[z.d],est=estCost(z),items=[...(g?g.fazer.map(iname):[]),...(z.xi||[])],done=z.done||[];
  const al=/^https?:\/\//.test(z.al||'')?z.al:'';
  const hp=z.d&&dest(z.d);return`<article class="tc${hp?' tcp':''}" data-z="${esc(z.id)}">${hp?`<div class="tcph" data-tph="${esc(z.d)}"></div>`:''}<header><div><h3>${esc(z.t)}</h3>${Array.isArray(z.stops)&&z.stops.length>1&&z.t!==z.stops.join(' → ')?`<p class="tcr">${z.stops.map(esc).join(' → ')}</p>`:''}<p>${fmtR(P(z.a),P(z.b))} · ${n} ${n>1?'dias':'dia'} · ${esc(whoTxt(z.who))}</p>${(z.c||[]).length?`<p class="tcc">${z.c.map(c=>`<span>${flag(c)}${esc(c)}</span>`).join('')}</p>`:''}</div>${av!=null?`<div class="tav"><b>${nf(av)}</b><span>${raters(z).length>1?'nota do casal':'nota'}</span></div>`:''}</header>
- ${rateBlock(z)}
- ${inTp?'':`<p class="tpgo"><button type="button" class="lnk" data-tpopen="z:${esc(z.id)}">Abrir a viagem →</button></p>`}<details class="tdi"${inTp||dOpen.has(z.id)?' open':''}><summary>Diário, fotos e gastos${z.n||al||done.length||z.sp?' ·  preenchido':''}${(z.gs||[]).length&&gsAcerto(gsSaldo(z)).length&&gsGrupo().T.length?' · <b class="gspend">contas a acertar</b>':''}</summary>
+ ${inTp?`<div data-sbg="notas">${rateBlock(z)}</div>`:rateBlock(z)}
+ ${inTp?'':`<p class="tpgo"><button type="button" class="lnk" data-tpopen="z:${esc(z.id)}">Abrir a viagem →</button></p>`}<details class="tdi"${inTp?' data-sbg="lem"':''}${inTp||dOpen.has(z.id)?' open':''}><summary>Diário, fotos e gastos${z.n||al||done.length||z.sp?' ·  preenchido':''}${(z.gs||[]).length&&gsAcerto(gsSaldo(z)).length&&gsGrupo().T.length?' · <b class="gspend">contas a acertar</b>':''}</summary>
   <label class="fld">Lembranças<textarea data-f="n" rows="3" placeholder="O melhor jantar, o perrengue, a piada interna…">${esc(z.n||'')}</textarea></label>
   <label class="fld">Link do álbum de fotos<input data-f="al" type="url" value="${esc(z.al||'')}" placeholder="Cole o link do Google Fotos ou do iCloud"></label>${al?`<p><a href="${esc(al)}" target="_blank" rel="noopener">Abrir álbum ↗</a></p>`:''}
   <div class="fld">O que fizeram${items.length?` <span class="note">${items.filter(i=>done.includes(i)).length} de ${items.length}</span>`:''}<div class="cks">${items.map(i=>`<label class="ck"><input type="checkbox" data-ck="${esc(i)}"${done.includes(i)?' checked':''}> ${esc(i)}</label>`).join('')}</div><input class="ckin" data-addck placeholder="Adicionar algo que fizeram e apertar Enter"></div>
@@ -4808,7 +4809,7 @@ function contLL(la,lo){
  if(lo<60&&la>35)return'Europa';
  if(la<-10&&lo>110)return'Oceania';
  return'Ásia'}
-function renderDiary(){try{tpRefresh()}catch(e){}
+function renderDiary(){try{tpRefresh()}catch(e){}try{const R=document.querySelector('[data-sbroot=dx]'),k=sbCur('dx',['viagens','paises','desejos','conquistas']);R.dataset.sbcur=k;R.querySelectorAll('[data-sbk]').forEach(b=>b.setAttribute('aria-selected',b.dataset.sbk===k))}catch(e){}
  autoHist();try{dxVisUI()}catch(e){}try{renderMeu()}catch(e){}
  try{$('#dh2').textContent=NP()>1?'Diário do grupo':'Seu diário'}catch(e){}
  const t=TODAY(),T=st.trips.slice().sort((a,b)=>P(b.a)-P(a.a));
@@ -4863,7 +4864,7 @@ const setR=(z,f)=>{z.r=z.r||{};z.r[me]=Object.assign({},z.r[me]);f(z.r[me]);save
 document.addEventListener('click',e=>{if(!e.target.closest('#dlist,#tpb'))return;
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.me){me=b.dataset.me;try{localStorage.setItem('pontes_eu',me)}catch(x){}renderDiary();renderMe();return}
- if(b.dataset.gsgo!==undefined){const td=$('#tpd');if(td.open)td.close();go('grupos');setTimeout(()=>{const e=document.getElementById('gcontas');if(e)e.scrollIntoView({behavior:'smooth',block:'start'})},300);return}
+ if(b.dataset.gsgo!==undefined){const td=$('#tpd');if(td.open)td.close();SBV.gr='contas';go('grupos');setTimeout(()=>{sbGo('gr','contas',1)},300);return}
  const z=zOf(e);if(!z)return;
  if(b.dataset.rg){const n=+b.dataset.rg;setR(z,r=>{r.g=r.g===n?undefined:n});return}
  if(b.dataset.rc){const c=b.dataset.rc,n=+b.dataset.n;setR(z,r=>{r[c]=r[c]===n?undefined:n});return}
@@ -5111,7 +5112,7 @@ function dxCard(x,i,nz){const nos=NP()>1;
  if(x.k==='com'||x.k==='guia'||x.k==='lis1'){const on=wHas(x.c),f=dxFoto(x.c);
   const cap=x.k==='com'?'💞 Desejo em comum':x.k==='guia'?'🧭 Tem guia no grupo':'⭐ Na lista do grupo',sub=x.k==='com'?`${esc(dxNomes(x.ps.map(p=>p.nome)))} querem conhecer`:x.k==='guia'?`${esc(dxNomes(x.g.map(p=>p.nome)))} já ${x.g.length>1?'foram':'foi'} · ${esc(x.a.nome)} quer ir`:(x.ps.length?`${esc(dxNomes(x.ps.map(p=>p.nome)))} ${x.ps.length===1?'quer':'querem'} conhecer`:'Na lista para conhecer');
   return`<article class="excd dxcd" data-dxi="${i}"><div class="exph${f?'':' noph'}"${f?` data-ph="${esc(f)}"`:''}></div><div class="exbd"><span class="exn">${cap}</span><b>${flag(x.c)} ${esc(x.c)}</b><small>${sub}</small><div class="exbt">${x.k==='lis1'?'':`<button type="button" class="${on?'expl on':'exmt'}" data-dxgw="${esc(x.c)}">${on?'✓ Na lista':'⭐ Pôr na lista'}</button>`}<button type="button" class="${x.k==='lis1'?'exmt':''}" data-dxdest="${esc(x.c)}">Ver destinos</button></div></div></article>`}
- if(x.k==='conv')return`<article class="excd dxcd dxadd" data-dxi="${i}"><div class="exph" aria-hidden="true">👥</div><div class="exbd"><span class="exn">Juntem os mapas</span><b>Convide alguém</b><small>Quando entrar mais gente, o mapa mostra o que todos já conhecem e o que querem conhecer juntos.</small><div class="exbt"><button type="button" class="exmt" data-dxmais>Convidar</button></div></div></article>`;
+ if(x.k==='conv')return`<article class="excd dxcd dxadd" data-dxi="${i}"><div class="exph" aria-hidden="true">👥</div><div class="exbd"><span class="exn">Juntem os mapas</span><b>Convide alguém</b><small>Quando entrar mais gente, o mapa mostra o que todos já conhecem e o que querem conhecer juntos.</small><div class="exbt"><button type="button" class="exmt" data-grinv>Convidar</button></div></div></article>`;
  if(x.k==='add')return`<article class="excd dxcd dxadd" data-dxi="${i}"><div class="exph" aria-hidden="true">✍️</div><div class="exbd"><span class="exn">Mais um capítulo</span><b>Registrar uma viagem</b><small>De qualquer ano. Ela entra no mapa, nos números e na história.</small><div class="exbt"><button type="button" class="exmt" data-dxadd>+ Registrar</button></div></div></article>`;
  const z=x.z,d=z.d&&dest(z.d),y=P(z.a).getFullYear(),n=tDays(z),av=avg(z),pl=dxPl(z),nt=String(z.n||'').trim();
  return`<article class="excd dxcd" data-dxi="${i}"><div class="exph${d?'':' noph'}"${d?` data-ph="${esc(d[0])}"`:''}><span>${y}</span></div><div class="exbd"><span class="exn">Capítulo ${x.c} de ${nz}</span><b>${esc(z.t)}</b><small>${fmtR(P(z.a),P(z.b))} · ${n} ${n>1?'dias':'dia'}</small>${pl.length?`<small class="dxfl">${pl.slice(0,2).map(c=>flag(c)+' '+esc(c)).join(' · ')}${pl.length>2?' +'+(pl.length-2):''}</small>`:''}${nt?`<p class="dxq">“${esc(nt.slice(0,90))}”</p>`:''}<div class="exbt"><button type="button" class="exmt" data-dxz="${esc(z.id)}">📖 Lembranças</button>${av!=null?`<span class="dxav">⭐ ${nf(av)}</span>`:`<button type="button" data-dxz="${esc(z.id)}" data-dxnota>Dar nota</button>`}</div></div></article>`}
@@ -5148,19 +5149,19 @@ function renderMeu(){const w=document.getElementById('dmeuw');if(!w)return;const
  if(achSeenEu){ok.filter(a=>!achSeenEu.includes(a.id)).slice(0,2).forEach(a=>toast(`<span class="ae">${a.e}</span><div><small>Conquista sua!</small><b>${esc(a.t)}</b></div>`))}
  achSeenEu=[...new Set([...(achSeenEu||[]),...ok.map(a=>a.id)])];try{localStorage.setItem('pontes_ach_eu',JSON.stringify(achSeenEu))}catch(e){}
  const chip=x=>kn.has(x)?`<span class="stp"><span>${flag(x)}${esc(x)}</span><button type="button" class="lnk" data-meux="${esc(x)}" aria-label="Tirar ${esc(x)} do meu mapa">×</button></span>`:`<span class="stp" title="Está numa viagem do diário">${flag(x)}${esc(x)}</span>`;
- w.innerHTML=`<div class="dmh"><h2>${n>1?'Meu diário':'Seu diário'}</h2><p class="lede">Onde você já esteve, com qualquer grupo ou sem grupo, e para onde sonha ir.${n>1?' É só seu: no diário do grupo, o mapa aparece somado com o das outras pessoas.':''}</p></div>
+ w.innerHTML=`<div data-sbg="paises"><div class="dmh"><h2>${n>1?'Meu diário':'Seu diário'}</h2><p class="lede">Onde você já esteve, com qualquer grupo ou sem grupo, e para onde sonha ir.${n>1?' É só seu: no diário do grupo, o mapa aparece somado com o das outras pessoas.':''}</p></div>
  <div class="dmst">${[[C.length,C.length===1?'país':'países'],[cont.size,cont.size===1?'continente':'continentes'],[T.length,T.length===1?'viagem':'viagens'],[dias,dias===1?'dia viajando':'dias viajando']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}</div>
  <h3 class="rth">Meus países</h3><p class="note">${C.length} de 195 países (${(C.length/195*100).toFixed(1).replace('.',',')}% do mundo). Os que vêm das viagens entram sozinhos; os marcados à mão dá para tirar.</p>
  <div class="dpass">${C.length?C.map(chip).join(''):'<span class="note">Nenhum ainda.</span>'}</div>
  <p class="mpkab"><button type="button" class="tfnew" data-mpkopen="c">🗺️ Marcar onde já fui</button></p>
  <h3 class="rth">🏙️ Minhas cidades</h3><p class="note">${(()=>{const k=cidSabe(p.id).size;return k?`${k} ${k===1?'cidade':'cidades'}. Com elas, o Explorar mostra o que é novo para você até nos países que já conhece.`:'Opcional: marque as cidades que lembra, e o Explorar passa a sugerir lugares novos até nos países que você já conhece.'})()}</p>
  ${(()=>{const K=[...cidSabe(p.id)].sort((a,b)=>a.localeCompare(b,'pt'));return K.length?`<div class="dpass">${K.slice(0,24).map(n=>`<span class="stp">${esc(n)}</span>`).join('')}${K.length>24?`<span class="note">+${K.length-24}</span>`:''}</div>`:''})()}
- <p class="mpkab"><button type="button" class="tfnew" data-mpkopen="k">🏙️ Marcar cidades</button></p>
- <h3 class="rth">⭐ Para onde sonho ir</h3><p class="note">Seus desejos sobem no ranking do Explorar.${n>1?' Os desejos de todo mundo aparecem juntos no diário do grupo.':''}</p>
+ <p class="mpkab"><button type="button" class="tfnew" data-mpkopen="k">🏙️ Marcar cidades</button></p></div>
+ <div data-sbg="desejos"><h3 class="rth">⭐ Para onde sonho ir</h3><p class="note">Seus desejos sobem no ranking do Explorar.${n>1?' Os desejos de todo mundo aparecem juntos no diário do grupo.':''}</p>
  <div class="dpass">${dl.length?dl.map(x=>`<span class="stp wt"><span>⭐ ${flag(x)}${esc(x)}</span><button type="button" class="lnk" data-meudx="${esc(x)}" aria-label="Tirar ${esc(x)} dos desejos">×</button></span>`).join(''):'<span class="note">Nenhum ainda.</span>'}</div>
- <p class="mpkab"><button type="button" class="tfnew" data-mpkopen="d">⭐ Escolher desejos</button></p>
- <h3 class="rth">Minhas conquistas</h3><p class="note">${ok.length} de ${ACH_EU.length} desbloqueadas${n>1?' · as do grupo ficam no diário do grupo':''}</p>
- <div class="dach">${achHtml(L,MEALL)}</div>${L.length>ok.length+3?`<p><button type="button" class="mapb" data-meall>${MEALL?'Mostrar menos':'Ver todas'}</button></p>`:''}`}
+ <p class="mpkab"><button type="button" class="tfnew" data-mpkopen="d">⭐ Escolher desejos</button></p></div>
+ <div data-sbg="conquistas"><h3 class="rth">Minhas conquistas</h3><p class="note">${ok.length} de ${ACH_EU.length} desbloqueadas${n>1?' · as do grupo ficam no diário do grupo':''}</p>
+ <div class="dach">${achHtml(L,MEALL)}</div>${L.length>ok.length+3?`<p><button type="button" class="mapb" data-meall>${MEALL?'Mostrar menos':'Ver todas'}</button></p>`:''}</div>`}
 document.addEventListener('click',e=>{const t=e.target;if(!t.closest('#dmeu'))return;let b;
  if((b=t.closest('[data-meux]'))){const c=b.dataset.meux,me_=dxMe().id;setKnows(c,PEOPLE().filter(q=>q.id!==me_&&mapOf(q).includes(c)).map(q=>q.id),1);renderDiary();return}
  if((b=t.closest('[data-meudx]'))){togMyWant(b.dataset.meudx);renderDiary();return}
@@ -5365,7 +5366,7 @@ function dxToca(cx,cy){const m=dxQ('svg').getScreenCTM();if(!m)return;const noPa
   const g=t.closest('[data-dxgo]');if(g){go(g.dataset.dxgo);return}
   const gw=t.closest('[data-dxgw]');if(gw){togWant(gw.dataset.dxgw);return}
   const ds=t.closest('[data-dxdest]');if(ds){dxDest(ds.dataset.dxdest);return}
-  if(t.closest('[data-dxmais]')){const b=document.querySelector('[data-tab=diario] .dlh');if(b)b.scrollIntoView({behavior:'smooth',block:'start'});return}
+  if(t.closest('[data-dxmais]')){sbGo('dx','paises','suave');return}
   const cd=t.closest('.dxcd');if(cd&&!t.closest('button')){vaiA(+cd.dataset.dxi)}});
  const det=document.getElementById('dmdet');if(det)det.addEventListener('toggle',()=>{if(det.open)try{dmScale();dmFit(1)}catch(e){}})}}
 
@@ -6559,6 +6560,17 @@ function grMapUI(G){const box=document.getElementById('dhx');if(!box)return;let 
  const nos=n===2?'os dois':'todos',JN=[...grJuntos().J].filter(isC).length;
  u.innerHTML=`<div class="gseg" role="group" aria-label="Ver no mapa"><button type="button" data-gsel="todos" aria-pressed="${GSEL==='todos'}">Todos</button>${P_.map(p=>`<button type="button" data-gsel="${esc(p.id)}" aria-pressed="${GSEL===p.id}"><i class="gdot" style="background:${pcVar(pcOf(p.id))}"></i>${esc(p.nome)}</button>`).join('')}<button type="button" data-gsel="ambos" aria-pressed="${GSEL==='ambos'}" title="Países que cada um já conhece, mesmo em viagens separadas"><i class="gdot" style="background:var(--pc-todos)"></i>${n===2?'Os dois conhecem':'Todos conhecem'}</button>${JN?`<button type="button" data-gsel="juntos" aria-pressed="${GSEL==='juntos'}" title="Viagens que vocês fizeram juntos"><i class="gdot gjt"></i>Juntos <b>${JN}</b></button>`:''}</div>
  <div class="gleg">${P_.map(p=>`<span>${pcBtn(p)}só ${esc(p.nome)} <b>${so(p)}</b></span>`).join('')}${alg>0?`<span><i class="gdot gmx" style="background:repeating-linear-gradient(45deg,${pcVar(pcOf(P_[0].id))} 0 3px,${pcVar(pcOf(P_[1].id))} 3px 6px)"></i>alguns <b>${alg}</b></span>`:''}<span><i class="gdot" style="background:var(--pc-todos)"></i>${nos} conhecem <b>${tod}</b></span><span class="gdica">Toque na bolinha do seu nome para trocar a cor</span></div>`}
+// sub-abas: uma seção por vez nas telas longas (Grupos, Diário, página da viagem); a escolha fica guardada
+var SBV={};
+function sbCur(key,ks){let c=SBV[key];if(!c)try{c=localStorage.getItem('pontes_sb:'+key)}catch(e){}if(!ks.includes(c))c=ks[0];SBV[key]=c;return c}
+function sbNav(key,items){if(items.length<2){SBV[key]=items[0]&&items[0].k;return''}const c=sbCur(key,items.map(i=>i.k));
+ return`<i class="sbmk" aria-hidden="true"></i><nav class="sbn" data-sbn="${key}" role="tablist" aria-label="Seções">${items.map(i=>`<button type="button" role="tab" data-sbk="${i.k}" aria-selected="${i.k===c}">${i.l}${i.n?`<small>${i.n}</small>`:''}</button>`).join('')}</nav>`}
+function sbGo(key,k,rolar){SBV[key]=k;try{localStorage.setItem('pontes_sb:'+key,k)}catch(e){}const R=document.querySelector(`[data-sbroot="${key}"]`);if(!R)return;R.dataset.sbcur=k;
+ R.querySelectorAll(`[data-sbn="${key}"] [data-sbk]`).forEach(b=>b.setAttribute('aria-selected',b.dataset.sbk===k));
+ const m=R.querySelector('.sbmk'),nv=R.querySelector('.sbn');if(!m)return;const top=m.getBoundingClientRect().top,lim=nv?nv.getBoundingClientRect().top:0;
+ if(rolar||top<lim-1)m.scrollIntoView({block:'start',behavior:rolar==='suave'?'smooth':'auto'});const b=nv&&nv.querySelector('[aria-selected=true]');if(b&&b.scrollIntoView)b.scrollIntoView({block:'nearest',inline:'nearest'})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-sbk]');if(!b)return;const n=b.closest('[data-sbn]');if(!n)return;sbGo(n.dataset.sbn,b.dataset.sbk)});
+document.addEventListener('keydown',e=>{const b=e.target.closest&&e.target.closest('[data-sbk]');if(!b||!['ArrowLeft','ArrowRight'].includes(e.key))return;const L=[...b.parentNode.children],i=L.indexOf(b),nx=L[(i+(e.key==='ArrowRight'?1:-1)+L.length)%L.length];nx.focus();nx.click()});
 function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;const G=dxGrupo(),P_=G.P_,n=NP(),t0=new Date();t0.setHours(0,0,0,0);
  const U=[...G.U].filter(isC),A=[...G.all].filter(isC),nos=n===2?'os dois':'todos',ini=p=>esc(((p.nome||'?').trim()[0]||'?').toUpperCase());
  const {tj,J}=grJuntos(),JC=[...J].filter(isC);
@@ -6567,7 +6579,7 @@ function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;con
   <div class="gacts">${spAqui()?'':`<button type="button" class="gbtn${n<2?' pri':''}" data-grinv>${USER?(n<2?'＋ Convidar alguém':'＋ Convidar'):'Entrar para convidar'}</button>`}<button type="button" class="gbtn" data-grcfg>⚙️ ${spAqui()?'Grupos':'Grupo'}</button></div></div>`;
  // Grupos é sobre as pessoas e a organização; as memórias (mapa, viagens juntos, lista e conquistas) ficam no diário do grupo
  const rows=planRows(),nx=rows.filter(r=>r.s.b>=t0&&(r.ex==null||exGrupo(st.ex[r.ex])))[0];
- let L=`<section class="gsec"><h2>${n>1?'Quem está no grupo':'Você'}</h2><p class="gsub">${n>1?'Cada pessoa tem os próprios feriados e dias de férias. As pontes e o plano levam isso em conta.':'Seus feriados e dias de férias. Convide alguém para planejar junto.'}</p><div class="gpes">`;
+ let L=`<section class="gsec" data-sbg="pessoas"><h2>${n>1?'Quem está no grupo':'Você'}</h2><p class="gsub">${n>1?'Cada pessoa tem os próprios feriados e dias de férias. As pontes e o plano levam isso em conta.':'Seus feriados e dias de férias. Convide alguém para planejar junto.'}</p><div class="gpes">`;
  L+=P_.map(p=>{const used=rows.filter(r=>counts(r,p.id)).reduce((a,r)=>a+vacP(r.v,p.id),0),b=budOf(p.id),eu=p.id===me||n===1;
   return`<div class="gpc"><span class="gpav" style="background:${pcVar(pcOf(p.id))}">${ini(p)}</span><div class="gpi"><b>${esc(p.nome||'?')}${eu?' <small>(você)</small>':''}</b><span>🗓️ Feriados de ${esc(calName(calOf(p.id)))}</span>${wkStd(p.id)?'':`<span>💼 Trabalha ${esc(wkTxt(p.id))}</span>`}<span>🏖️ ${nf(used)} de ${b} dias de férias no plano</span>${USER&&n>1&&!p.uid?'<span class="gpw">ainda sem conta</span>':''}</div>${pcBtn(p)}</div>`}).join('');
  L+=`</div><div class="gacts2"><button type="button" class="gbtn" data-grto="feriados">Feriados de cada um</button><button type="button" class="gbtn" data-grto="plano">Férias e plano</button></div></section>`;
@@ -6576,12 +6588,12 @@ function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;con
  const nj=x=>x%1?nf(x):String(x);
  if(n>1){const J_=[];try{WIN.forEach(w=>{const v=w.v[vi(w)];if(!v||P(v[1])<t0)return;const c=P_.map(p=>vacP(v,p.id)),mx=Math.max(...c),mn=Math.min(...c),off=days(v[1],v[2]).length;if(mx<=0&&off<3)return;J_.push({w,v,c,mx,mn,off,sc:(mx-mn)*3+c.reduce((a,x)=>a+x,0)/c.length-off*.6})})}catch(e){}
   J_.sort((a,b)=>a.sc-b.sc);const top=J_.slice(0,4).sort((a,b)=>P(a.v[1])-P(b.v[1]));
-  if(top.length)L+=`<section class="gsec"><h2>Pontes que pesam igual</h2><p class="gsub">As próximas folgas em que ninguém gasta muito mais férias que os outros. Conta os feriados e a semana de trabalho de cada um.</p><div class="gjus">${top.map(o=>`<button type="button" class="gju" data-grpon="${esc(o.w.id)}"><span class="gjh"><b>${fmtR(P(o.v[1]),P(o.v[2]))}</b><small>${o.off} dias de folga${o.mx===o.mn?(o.mx?` · ${nj(o.mx)} ${o.mx===1?'dia':'dias'} de férias para cada um`:' · sem gastar férias'):''}</small></span>${o.mx===o.mn?'':`<span class="gjc">${P_.map((p,i)=>`<i style="--pc:${pcVar(pcOf(p.id))}" title="${esc(p.nome||'?')}"><em>${ini(p)}</em>${nj(o.c[i])}</i>`).join('')}</span>`}</button>`).join('')}</div></section>`}
+  if(top.length)L+=`<section class="gsec" data-sbg="decidir"><h2>Pontes que pesam igual</h2><p class="gsub">As próximas folgas em que ninguém gasta muito mais férias que os outros. Conta os feriados e a semana de trabalho de cada um.</p><div class="gjus">${top.map(o=>`<button type="button" class="gju" data-grpon="${esc(o.w.id)}"><span class="gjh"><b>${fmtR(P(o.v[1]),P(o.v[2]))}</b><small>${o.off} dias de folga${o.mx===o.mn?(o.mx?` · ${nj(o.mx)} ${o.mx===1?'dia':'dias'} de férias para cada um`:' · sem gastar férias'):''}</small></span>${o.mx===o.mn?'':`<span class="gjc">${P_.map((p,i)=>`<i style="--pc:${pcVar(pcOf(p.id))}" title="${esc(p.nome||'?')}"><em>${ini(p)}</em>${nj(o.c[i])}</i>`).join('')}</span>`}</button>`).join('')}</div></section>`}
  const JJ=L;L='';
  // contas do grupo, simplificadas como no Splitwise: o saldo líquido de cada um e o menor número de pagamentos
  if(n>1){const{TZ,TV,S,T,tot,ing}=gsGrupo(),Q=st.gq||[],GX=st.gx||[];
-  if(!TZ.length)L+=`<section class="gsec" id="gcontas"><h2>Contas do grupo</h2><p class="gsub">Quem pagou o quê, em viagem ou não. O app diz quem paga quem, com o menor número de pagamentos.</p><button type="button" class="gbtn pri" data-gsopen>＋ Registrar gasto</button></section>`;
-  else L+=`<section class="gsec" id="gcontas"><div class="gsht"><h2>Contas do grupo</h2><button type="button" class="gbtn pri" data-gsopen>＋ Registrar gasto</button></div><p class="gsub">${gsEur(tot)} em gastos divididos${TV.length?` em ${TV.length} ${TV.length===1?'viagem':'viagens'}`:''}${GX.length?`${TV.length?' e':''} ${GX.length} ${GX.length===1?'gasto':'gastos'} sem viagem`:''}.</p>
+  if(!TZ.length)L+=`<section class="gsec" id="gcontas" data-sbg="contas"><h2>Contas do grupo</h2><p class="gsub">Quem pagou o quê, em viagem ou não. O app diz quem paga quem, com o menor número de pagamentos.</p><button type="button" class="gbtn pri" data-gsopen>＋ Registrar gasto</button></section>`;
+  else L+=`<section class="gsec" id="gcontas" data-sbg="contas"><div class="gsht"><h2>Contas do grupo</h2><button type="button" class="gbtn pri" data-gsopen>＋ Registrar gasto</button></div><p class="gsub">${gsEur(tot)} em gastos divididos${TV.length?` em ${TV.length} ${TV.length===1?'viagem':'viagens'}`:''}${GX.length?`${TV.length?' e':''} ${GX.length} ${GX.length===1?'gasto':'gastos'} sem viagem`:''}.</p>
   <div class="gsbal">${P_.map(p=>{const v=S[p.id]||0;return`<div class="gsb${v>.005?' pos':v<-.005?' neg':''}"><span class="gpav" style="background:${pcVar(pcOf(p.id))}">${ini(p)}</span><b>${esc(p.nome||'?')}</b><em>${v>.005?'recebe '+gsEur(v):v<-.005?'deve '+gsEur(-v):'quite'}</em></div>`}).join('')}</div>
   <div class="gss gssg">${T.length?`<span class="gsfl">${T.length===1?'Basta 1 pagamento':`Bastam ${T.length} pagamentos`}${ing>T.length?` · simplificado de ${ing}`:''}</span>`+T.map(t=>`<div class="gst"><span><b>${esc(gsNome(t.de))}</b> paga <b>${gsEur(t.v)}</b> para <b>${esc(gsNome(t.para))}</b></span><button type="button" data-grgsok="${esc(t.de)}|${esc(t.para)}|${t.v}">Pago</button></div>`).join(''):'<p class="gsq">✓ Ninguém deve nada a ninguém.</p>'}</div>
   ${GX.length?`<details class="gsh2"><summary>Gastos sem viagem (${GX.length})</summary><ul class="gsl">${GX.map(g=>`<li><span><b>${esc(g.n||'Gasto')}</b><small>${esc(gsNome(g.p))} pagou${g.at?' · '+esc(g.at):''}</small></span><em>${gsEur(+g.v||0)}</em><button type="button" class="gsrm" data-grgxrm="${esc(g.id)}" aria-label="Apagar ${esc(g.n||'gasto')}">×</button></li>`).reverse().join('')}</ul></details>`:''}${Q.length?`<details class="gsh2"><summary>Pagamentos feitos (${Q.length})</summary><ul class="gsl">${Q.map((q,k)=>`<li><span><b>${esc(gsNome(q.de))} → ${esc(gsNome(q.para))}</b>${q.at?`<small>${esc(q.at)}</small>`:''}</span><em>${gsEur(q.v)}</em><button type="button" class="gsrm" data-grgsrm="${k}" aria-label="Desfazer pagamento">×</button></li>`).reverse().join('')}</ul></details>`:''}</section>`}
@@ -6590,7 +6602,7 @@ function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;con
  const IT=tpItens(),ok=d=>d&&!isNaN(P(d)),FU=IT.filter(x=>x.k!=='feita'&&ok(x.a)&&P(x.b)>=t0).sort((a,b)=>P(a.a)-P(b.a)),PA=IT.filter(x=>x.k==='feita').sort((a,b)=>P(b.a)-P(a.a)),SD=IT.filter(x=>x.k==='viagem'&&!ok(x.a));
  const gtot=x=>{const g=tpGet(x.tk,IT);return g?gsTot(g.hold):0};
  const vcard=x=>{const ph=tpPh(x),gt=gtot(x);return`<button type="button" class="gvc" data-tpopen="${esc(x.tk)}"><span class="gvph${ph?'':' noph'}"${ph?` data-ph="${esc(ph)}"`:''}></span><span class="gvt"><b>${esc(x.t)}</b><small>${ok(x.a)?fmtR(P(x.a),P(x.b)):'sem data ainda'}${x.who?' · só '+esc(x.who):''}</small><small class="gvs">${esc(tpStatus(x))}${gt?` · 💸 ${gsEur(gt)}`:''}</small></span></button>`};
- let V=`<section class="gsec gviag"><div class="gsht"><h2>Viagens ${n>1?'do grupo':''}</h2><button type="button" class="gbtn pri" data-grnew>＋ Criar viagem</button></div>`;
+ let V=`<section class="gsec gviag" data-sbg="viagens"><div class="gsht"><h2>Viagens ${n>1?'do grupo':''}</h2><button type="button" class="gbtn pri" data-grnew>＋ Criar viagem</button></div>`;
  if(FU.length){const h=FU[0],ph=tpPh(h),dd=Math.max(0,Math.round((P(h.a)-t0)/864e5)),ag=P(h.a)<=t0;V+=`<button type="button" class="gvhero${ph?'':' noph'}" data-tpopen="${esc(h.tk)}"${ph?` data-ph="${esc(ph)}"`:''}><span class="gvhx"><small>${ag?'Acontecendo agora':'Próxima viagem'} · ${fmtR(P(h.a),P(h.b))}</small><b>${esc(h.t)}</b></span><span class="gcd">${ag?'<b>Agora</b>':dd===1?'<b>Amanhã</b>':`<b>${dd}</b><small>dias</small>`}</span></button>`}
  const rest=FU.slice(1,4).concat(SD.slice(0,2)),pa=PA.slice(0,3);
  if(rest.length)V+=`<h3 class="gvh3">Depois</h3><div class="gvli">${rest.map(vcard).join('')}</div>`;
@@ -6598,10 +6610,11 @@ function grHome(){const cap=$('#gcapa'),col=$('#gcols');if(!cap||!col)return;con
  if(!FU.length&&!pa.length&&!SD.length)V+=`<p class="gsub">Nenhuma viagem ainda. Criem uma, ou marquem uma ponte no Ano: ela aparece aqui, com gastos, roteiro e lembranças num lugar só.</p>`;
  if(FU.length+PA.length+SD.length>1+rest.length+pa.length)V+=`<div class="gacts2"><button type="button" class="gbtn" data-grto="viagens">Ver todas as viagens</button></div>`;
  V+=`</section>`;
- let R=`<section class="gsec"><h2>${n>1?'Decidir juntos':'Planejar'}</h2>`;
+ let R=`<section class="gsec" data-sbg="decidir"><h2>${n>1?'Decidir juntos':'Planejar'}</h2>`;
 
  R+=`<div class="gtools">${n>1?`<button type="button" class="gtool" data-grmatch><i>💘</i><b>Match de destinos</b><small>Cada um vota; o que todos querem vira match.</small></button>`:''}<button type="button" class="gtool" data-grnew><i>🧳</i><b>Montar uma viagem</b><small>Quatro perguntas e o roteiro sai pronto.</small></button><button type="button" class="gtool" data-grdiario><i>📔</i><b>Diário ${n>1?'do grupo':''}</b><small>${n>1?'Quem já foi aonde, viagens juntos, lista e conquistas do grupo.':'Suas viagens, países e conquistas.'}</small></button></div></section>`;
- col.innerHTML=V+CC+R+JJ+PP;try{photoObs()}catch(e){}}
+ const nPg=n>1?gsGrupo().T.length:0,SI=[{k:'viagens',l:'Viagens'}].concat(n>1?[{k:'contas',l:'Contas',n:nPg||''}]:[]).concat([{k:'decidir',l:n>1?'Decidir':'Planejar'},{k:'pessoas',l:n>1?'Pessoas':'Você'}]);
+ col.dataset.sbroot='gr';const nav=sbNav('gr',SI);col.dataset.sbcur=SBV.gr;col.innerHTML=nav+V+CC+R+JJ+PP;try{photoObs()}catch(e){}}
 document.addEventListener('click',e=>{const T=e.target;
  const sw=T.closest('[data-grsw]');if(sw){spGo(sw.dataset.grsw);return}
  const sb=T.closest('[data-gsel]');if(sb){GSEL=sb.dataset.gsel;grPaint();dxStars();return}
