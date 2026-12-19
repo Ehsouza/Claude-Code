@@ -93,3 +93,16 @@
 - 2.2 feito: gastos divididos por viagem (o quê, quanto, quem pagou, entre quem) e "Contas do grupo" em Grupos, com o saldo de cada um e as dívidas simplificadas (menor número de pagamentos, somando todas as viagens), botão Pago e histórico.
 - Correção: semana de trabalho, meio dia e cidades agora sincronizam com o grupo.
 - Página da viagem: cada viagem (ponte, férias, roteiro ou do diário) abre a mesma página, de Viagens, Diário ou Grupos, com quem vai, atalhos (datas, destino, roteiro), gastos e lembranças. Grupos começa pelas viagens do grupo. Gastos podem ser lançados antes e durante a viagem e passam para o diário quando ela acaba.
+
+- **19/12 · no site de teste:**
+  - **Motor:**
+    - Saldo que sobrou do ano anterior, com data de vencimento e aviso.
+    - Férias coletivas da empresa, que descontam do banco.
+    - Períodos sem poder tirar férias, que contam como data ocupada.
+    - Pontes de janeiro não começam mais no ano anterior.
+    - "Copiar plano" conta os dias de férias de cada pessoa.
+  - **3.1 Monte meu ano:** testado e tirado por enquanto. A sugestão não ficava clara e não dava para ver nem editar. Precisa de um desenho bem mais intuitivo.
+  - **Saldo de férias:** só a própria pessoa muda o próprio saldo e a semana de trabalho. Com login, membros sem conta continuam editáveis.
+  - **3.2 Lotação:** `feriados/lotacao.py` gera `lotacao.json`, que diz, para cada data, quantas regiões de cada país têm feriado. As pontes ganham "menos gente", "país todo viaja" ou "Europa cheia".
+  - **3.3 Pedido de férias:** texto pronto com os dias de férias de cada pessoa, agrupados em blocos.
+  - Contas estilo Splitwise (2.2 refeito): moedas, divisões, pagamento parcial e edição.
