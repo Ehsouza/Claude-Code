@@ -101,7 +101,8 @@
     - Períodos sem poder tirar férias, que contam como data ocupada.
     - Pontes de janeiro não começam mais no ano anterior.
     - "Copiar plano" conta os dias de férias de cada pessoa.
-  - **3.1 Monte meu ano:** três planos para comparar (mais dias de folga, uma viagem grande, feriadões longos). Cabem no saldo de quem tem menos e se aplicam com um toque, com desfazer.
+  - **3.1 Monte meu ano:** testado e tirado por enquanto. A sugestão não ficava clara e não dava para ver nem editar. Precisa de um desenho bem mais intuitivo.
+  - **Saldo de férias:** só a própria pessoa muda o próprio saldo e a semana de trabalho. Com login, membros sem conta continuam editáveis.
   - **3.2 Lotação:** `feriados/lotacao.py` gera `lotacao.json`, que diz, para cada data, quantas regiões de cada país têm feriado. As pontes ganham "menos gente", "país todo viaja" ou "Europa cheia".
   - **3.3 Pedido de férias:** texto pronto com os dias de férias de cada pessoa, agrupados em blocos.
   - Contas estilo Splitwise (2.2 refeito): moedas, divisões, pagamento parcial e edição.
